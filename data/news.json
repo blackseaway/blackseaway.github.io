@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:55:43Z",
+ "updated": "2026-11-28T23:52:57Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -7630,6 +7630,29 @@
    "img_checked": true
   },
   {
+   "id": "fa0e72d3089d",
+   "lang": "en",
+   "title": "Millet prices strengthen on Ukrainian FOB Odesa amid Black Sea risks — CMB News",
+   "titles": {
+    "en": "Millet prices strengthen on Ukrainian FOB Odesa amid Black Sea risks — CMB News"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVluUkEyU3lxUWZvc19SY29YblpaZHJtYWFGZjRvaHlub3gwT1VydDdWNHc4UVNkcTBrYWpKejJIS3FnTFZRS1VLUnNCTzZPdjhPTWRSYWZHbS1tTjh0cjVwb1Zvd2x1VXZVX3REOW4xNlhUeVRDNHdudVd3bk5iTEprVWRYZkg1eGtsMGlxUDJsT1dteC12QjlpbXU?oc=5",
+   "source": "CMB News",
+   "published": "2026-11-22T02:00:08Z",
+   "fetched": "2026-11-28T23:50:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "prices"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "229921bdaec1",
    "lang": "en",
    "title": "Russian warship sinks off Libya as suspected Ukrainian strikes take war beyond Black Sea",
@@ -8188,7 +8211,9 @@
    "lang": "en",
    "title": "Bulgaria's defence minister and Austrian ambassador discuss Black Sea security",
    "titles": {
-    "en": "Bulgaria's defence minister and Austrian ambassador discuss Black Sea security"
+    "en": "Bulgaria's defence minister and Austrian ambassador discuss Black Sea security",
+    "ro": "Ministrul apărării din Bulgaria și ambasadorul Austriei discută despre securitatea Mării Negre",
+    "bg": "Министърът на отбраната на България и австрийският посланик обсъждат сигурността в Черно море"
    },
    "summary": "Defence minister Dimitar Stoyanov and Austrian ambassador Andrea Ikic-Böhm talked about shipping, hybrid threats and the Black Sea hub. Bulgaria and Romania are preparing a memorandum on the hub.",
    "url": "https://burgasmedia.com/news/ministarat-na-otbranata-i-poslanikat-na-avstriya-obsadiha-sigurnostta-v-cherno-more?lang=en",
@@ -8409,7 +8434,9 @@
    "lang": "bg",
    "title": "Черно море след ударите: Два кораба се носят край Калиакра, трети потъна",
    "titles": {
-    "bg": "Черно море след ударите: Два кораба се носят край Калиакра, трети потъна"
+    "bg": "Черно море след ударите: Два кораба се носят край Калиакра, трети потъна",
+    "en": "The Black Sea in the aftermath of the strikes: Two ships are adrift off Kaliakra, a third has sunk",
+    "ro": "Marea Neagră după atacuri: Două nave plutesc în derivă lângă Kaliakra, a treia s-a scufundat"
    },
    "summary": "Два търговски кораба, поразени в българската изключителна икономическа зона в Черно море, продължават да дрейфуват югоизточно от нос Калиакра. Междувременно останките от трети плавателен съд са потъна ...",
    "url": "https://blitz.bg/obshtestvo/cherno-more-sled-udarite-dva-koraba-se-nosyat-kray-kaliakra-treti-potana_news1183365.html",
@@ -8454,7 +8481,9 @@
    "lang": "bg",
    "title": "Плетенчук: Русия изстреля над 20 ракети срещу Украйна от кораби и подводници в Черно море",
    "titles": {
-    "bg": "Плетенчук: Русия изстреля над 20 ракети срещу Украйна от кораби и подводници в Черно море"
+    "bg": "Плетенчук: Русия изстреля над 20 ракети срещу Украйна от кораби и подводници в Черно море",
+    "en": "Pletenchuk: Russia has fired more than 20 missiles at Ukraine from ships and submarines in the Black Sea",
+    "ro": "Pletenchuk: Rusia a lansat peste 20 de rachete împotriva Ucrainei de pe nave și submarine din Marea Neagră"
    },
    "summary": "През изминалата нощ, 20 ноември, руската армия изведе корабите си в Черно море, откъдето те извършиха над 20 ракетни изстрелвания по време на масираната атака срещу Украйна.",
    "url": "https://novini.bg/article/2026112010495874511",
@@ -8530,7 +8559,9 @@
    "lang": "en",
    "title": "Moscow Makes Unexpected Move Toward Ankara: Russia Proposes Black Sea Security Agreement",
    "titles": {
-    "en": "Moscow Makes Unexpected Move Toward Ankara: Russia Proposes Black Sea Security Agreement"
+    "en": "Moscow Makes Unexpected Move Toward Ankara: Russia Proposes Black Sea Security Agreement",
+    "ro": "Moscova face o mișcare neașteptată față de Ankara: Rusia propune un acord privind securitatea în Marea Neagră",
+    "bg": "Москва прави неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море"
    },
    "summary": "Russian Ambassador Sergey Vershinin said Moscow is holding a “quiet dialogue” with Ankara on the future of the S-400 systems ...",
    "url": "https://fakti.bg/en/world/1102775-moscow-makes-unexpected-move-toward-ankara-russia-proposes-black-sea-security-agreement",
@@ -10616,34 +10647,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "da091e865170",
-   "lang": "ro",
-   "title": "O navă care transporta gaze naturale de la Alexandria către portul românesc Midia S-A SCUFUNDAT în Marea Neagră. CE S-A ÎNTÂMPLAT cu cei 19 membri ai echipajului?",
-   "titles": {
-    "ro": "O navă care transporta gaze naturale de la Alexandria către portul românesc Midia S-A SCUFUNDAT în Marea Neagră. CE S-A ÎNTÂMPLAT cu cei 19 membri ai echipajului?"
-   },
-   "summary": "Noi detalii despre nava scufundată în această dimineață în Marea Neagră. Iată anunțul făcut despre cei 19 membri ai echipajului ...",
-   "url": "https://www.radioimpuls.ro/o-nava-care-transporta-gaze-naturale-de-la-alexandria-catre-portul-romanesc-midia-s-a-scufundat-in-marea-neagra-ce-s-a-intamplat-cu-cei-19-membri-ai-echipajului-20550873",
-   "source": "Radio Impuls",
-   "published": "2026-11-17T07:07:00Z",
-   "fetched": "2026-11-28T21:54:00Z",
-   "image": "https://cdn.knd.ro/media/521/2942/1792/20550873/1/nava-scufundata-marea-neagra.jpg?width=1200&height=630",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.P-a9g1GcW1VRUTdGZgnOWw&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Noi.md",
-     "url": "https://noi.md/md/in-lume/in-marea-neagra-a-fost-atacata-nava-transportoare-de-gaze-gas-husky-echipajul-a-fost-salvat"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
