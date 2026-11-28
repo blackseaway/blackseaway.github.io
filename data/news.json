@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:01:55Z",
+ "updated": "2026-11-28T20:57:54Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -20,7 +20,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "İlke Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUdhVFBiY3IxNGlwM1hkNTZYVHJiS0h1bTI2ZHFid0czTkpRQnNOeE01ZXpHbkVxNWRCUHBxeUV6TnVwcnE4QlQ3MVNtendxMWxMTVV5aVJzTDBqTDVaaC1tTnBEdjd6VVdjajBSWjFYZG5zdVVmV01hWDZEckgwcmRjaTU4VWVfRi14Y3Q3RXNfck9EdWJBQlM2MTNWZE9hZGFfVUNvR3VqUTUxMUhDOGpHY3l4cGVuakxrbzdNbHluOGluU3c?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7256,7 +7261,9 @@
    "lang": "bg",
    "title": "Кой ли удря кораби край бреговете ни? 21 от 22 атаки в Черно море са руски",
    "titles": {
-    "bg": "Кой ли удря кораби край бреговете ни? 21 от 22 атаки в Черно море са руски"
+    "bg": "Кой ли удря кораби край бреговете ни? 21 от 22 атаки в Черно море са руски",
+    "en": "Who is attacking ships off our coast? 21 out of 22 attacks in the Black Sea have been carried out by Russia",
+    "ro": "Oare cine atacă navele de lângă coastele noastre? 21 din 22 de atacuri din Marea Neagră sunt rusești"
    },
    "summary": "Русия следва търговските маршрути на корабите и се опитва да прекъсне украинския износ и внос, заяви Томас Алекса, старшият анализатор на британската компания ...",
    "url": "https://zashtoto.com/2026/11/22/koj-li-udrya-korabi-kraj-bregovete-ni-21-ot-22-ataki-v-cherno-more-sa-ruski/",
@@ -7403,7 +7410,9 @@
    "lang": "bg",
    "title": "Борисов: Путин казва, че удря кораби в Черно море, Радев не му вярва",
    "titles": {
-    "bg": "Борисов: Путин казва, че удря кораби в Черно море, Радев не му вярва"
+    "bg": "Борисов: Путин казва, че удря кораби в Черно море, Радев не му вярва",
+    "en": "Borisov: Putin says he is striking ships in the Black Sea, but Radev does not believe him",
+    "ro": "Borisov: Putin spune că lovește nave în Marea Neagră, iar Radev nu îl crede"
    },
    "summary": "„Не го правя, за да плаша някого, но когато самият президент на Русия казва, че атакува търговски кораби в Черно море, Радев продължава да не вярва и на Путин , и да чака доказателства.",
    "url": "https://novini.bg/article/2026112212165333703",
@@ -7434,7 +7443,9 @@
    "lang": "bg",
    "title": "Борисов: Путин си призна за корабите в Черно море, а Радев чакал още доказателства",
    "titles": {
-    "bg": "Борисов: Путин си призна за корабите в Черно море, а Радев чакал още доказателства"
+    "bg": "Борисов: Путин си призна за корабите в Черно море, а Радев чакал още доказателства",
+    "en": "Borisov: Putin admitted to the ships in the Black Sea, whilst Radev was waiting for further evidence",
+    "ro": "Borisov: Putin a recunoscut prezența navelor în Marea Neagră, iar Radev aștepta dovezi suplimentare"
    },
    "summary": "Докато говореше за Черно море, Борисов напомни, че на 18 ноември Международният форум за договаряне прие актуализиран списък на морските рискови и военни зони. На него Черно море бе вписано като нова ...",
    "url": "https://www.dnes.bg/a/1-bulgaria/743246-borisov-putin-si-prizna-za-korabite-v-cherno-more-a-radev-chakal-oshte-dokazatelstva",
@@ -7546,7 +7557,9 @@
    "lang": "en",
    "title": "Naydenov: Putin acknowledged Russia’s role in the attacks in the Black Sea",
    "titles": {
-    "en": "Naydenov: Putin acknowledged Russia’s role in the attacks in the Black Sea"
+    "en": "Naydenov: Putin acknowledged Russia’s role in the attacks in the Black Sea",
+    "ro": "Naydenov: Putin a recunoscut rolul Rusiei în atacurile din Marea Neagră",
+    "bg": "Найденов: Путин призна ролята на Русия в атаките в Черно море"
    },
    "summary": "The former defense minister said the strikes aim to block commercial routes to Ukrainian ports. Bulgaria has no radars capable of detecting small drones 50–70 nautical miles away ...",
    "url": "https://fakti.bg/en/mnenia/1103389-naydenov-putin-acknowledged-russias-role-in-the-attacks-in-the-black-sea",
