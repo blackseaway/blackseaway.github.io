@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:56:43Z",
+ "updated": "2026-11-28T22:55:43Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -259,6 +259,34 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ba940b907b42",
+   "lang": "bg",
+   "title": "Извънредно в Черно море: Танкерът „Кайрос“ заседна край Созопол след скъсване на котва",
+   "titles": {
+    "bg": "Извънредно в Черно море: Танкерът „Кайрос“ заседна край Созопол след скъсване на котва",
+    "en": "Emergency in the Black Sea: The tanker ‘Kairos’ has run aground off Sozopol after its anchor broke",
+    "ro": "Situație de urgență în Marea Neagră: Tankerul „Kairos” s-a împotmolit în largul orașului Sozopol după ce i s-a rupt ancora"
+   },
+   "summary": "анкерът „Кайрос“, който преди близо година заседна край Ахтопол, е скъсал котва заради бурното море и силния вятър и е започнал да дрейфа в посока Созопол. В крайна сметка плавателният съд е заседнал ...",
+   "url": "https://darik.bg/izvanredno-v-cherno-more-tankerat-kairos-zasedna-krai-sozopol-sled-skasvane-na-kotva~553790.html",
+   "source": "darik",
+   "published": "2026-11-28T01:53:00Z",
+   "fetched": "2026-11-28T22:53:02Z",
+   "image": "https://www.bta.bg/upload/11922641/viber_image_2025-12-15_11-15-06-636.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.kMDt8Oe8JqjcdRqK02Eitg&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://www.bta.bg/bg/news/bulgaria/1256769-tankerat-kayros-zasedna-kray-sozopol-saobshtiha-ot-ministerstvoto-na-transpor"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -8022,7 +8050,9 @@
    "lang": "en",
    "title": "The Black Sea's new threat is falling from the sky",
    "titles": {
-    "en": "The Black Sea's new threat is falling from the sky"
+    "en": "The Black Sea's new threat is falling from the sky",
+    "ro": "Noua amenințare a Mării Negre vine din cer",
+    "bg": "Новата заплаха за Черно море пада от небето"
    },
    "summary": "According to Romania’s Defence Ministry, the Navy has destroyed nine drifting naval mines since the beginning of the war, out of 164 neutralised across the Black Sea. Separately, the ministry has ...",
    "url": "https://www.rapporteur.com/news/the-black-seas-new-threat-is-falling-from-the-sky/",
@@ -8046,7 +8076,9 @@
    "lang": "ro",
    "title": "Dan Neculăescu, despre rachetele ajunse în Polonia și atacurile din Marea Neagră: „Am mai văzut această escaladare”",
    "titles": {
-    "ro": "Dan Neculăescu, despre rachetele ajunse în Polonia și atacurile din Marea Neagră: „Am mai văzut această escaladare”"
+    "ro": "Dan Neculăescu, despre rachetele ajunse în Polonia și atacurile din Marea Neagră: „Am mai văzut această escaladare”",
+    "en": "Dan Neculăescu, on the missiles that reached Poland and the attacks in the Black Sea: “We’ve seen this kind of escalation before”",
+    "bg": "Дан Некулаеску за ракетите, достигнали Полша, и атаките в Черно море: „Вече сме виждали подобно ескалиране“"
    },
    "summary": "Ministrul Afacerilor Externe, Dan Neculăescu, a atras atenția asupra escaladării tensiunilor de securitate din regiune, evocând incidentele din Marea Neagră, rachetele ajunse pe teritoriul Poloniei și ...",
    "url": "https://adevarul.ro/politica/dan-neculaescu-despre-rachetele-ajunse-in-polonia-2573248.html",
@@ -8132,7 +8164,9 @@
    "lang": "ro",
    "title": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică. Florin Jipa: „Pentru ...",
    "titles": {
-    "ro": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică. Florin Jipa: „Pentru ..."
+    "ro": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică. Florin Jipa: „Pentru ...",
+    "en": "Nicușor Dan fears 2028 because of the elections, whilst Romania has no defence and Russian attacks in the Black Sea are intensifying. Florin Jipa: “For ...",
+    "bg": "Никушор Дан се страхува от 2028 г. заради изборите, докато Румъния няма отбрана, а руските атаки в Черно море се засилват. Флорин Джипа: „За ..."
    },
    "summary": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică ...",
    "url": "https://alephnews.ro/guvern/nicusor-dan-se-teme-de-anul-2028-din-cauza-alegerilor-in-timp-ce-romania-nu-are-aparare-iar-atacurile-rusesti-din-marea-neagra-se-intensifica-florin-jipa-pentru-noi-cine-se-ingrijoreaza/",
@@ -10534,6 +10568,34 @@
    "also": []
   },
   {
+   "id": "b37169de03c9",
+   "lang": "en",
+   "title": "Second tanker in two days sinks off Bulgaria’s Black Sea coast",
+   "titles": {
+    "en": "Second tanker in two days sinks off Bulgaria’s Black Sea coast"
+   },
+   "summary": "A Liberia-flagged gas tanker sank in Bulgaria’s exclusive economic zone in the Black Sea on Nov. 17, according to the Defense Ministry.",
+   "url": "https://www.hurriyetdailynews.com/second-tanker-in-two-days-sinks-off-bulgarias-black-sea-coast-229533",
+   "source": "Hürriyet Daily News",
+   "published": "2026-11-17T08:00:00Z",
+   "fetched": "2026-11-28T22:53:02Z",
+   "image": "https://image.hurimg.com/i/hurriyet/75/200x200/6afc4e70c757abf65693730f.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.s4r9-QIB6cL9zp0fBj6uQg&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Orlando Sentinel",
+     "url": "https://www.orlandosentinel.com/2026/11/17/merchant-ship-sinks-black-sea-coast/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "66f72ad8efb7",
    "lang": "en",
    "title": "How NATO states on the Black Sea are being drawn into Ukraine war escalation",
@@ -10576,7 +10638,12 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Noi.md",
+     "url": "https://noi.md/md/in-lume/in-marea-neagra-a-fost-atacata-nava-transportoare-de-gaze-gas-husky-echipajul-a-fost-salvat"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10619,51 +10686,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.6EHkT9rUtUyDQbb6KpFYvw&pid=News",
    "topics": [
     "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "81afb89c5fed",
-   "lang": "ro",
-   "title": "Alertă Marea Neagră – O navă-cisternă încărcată cu propan care trebuia să ajungă în Portul Midia din România s-a scufundat lângă Bulgaria",
-   "titles": {
-    "ro": "Alertă Marea Neagră – O navă-cisternă încărcată cu propan care trebuia să ajungă în Portul Midia din România s-a scufundat lângă Bulgaria"
-   },
-   "summary": "Alertă Marea Neagră - O navă-cisternă ce transporta propan s-a scufundat marţi în Marea Neagră, la aproximativ 50 de mile marine est de localitatea de coastă bulgară Beala, cel mai probabil după ce a ...",
-   "url": "https://www.economica.net/alerta-marea-neagra-o-nava-cisterna-incarcata-cu-propan-care-trebuia-sa-ajunga-in-portul-midia-din-romania-s-a-scufundat-langa-bulgaria_996196.html",
-   "source": "Economica.net",
-   "published": "2026-11-17T06:00:00Z",
-   "fetched": "2026-11-28T21:54:00Z",
-   "image": "https://www.economica.net/wp-content/uploads/2026/11/port-midia-remorcher-436.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fb9N6LBkgpHNX3x34epd4g&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "34040f107bb9",
-   "lang": "ro",
-   "title": "Acasa » Eveniment » România a confiscat o navă în Marea Neagră. Avea armament cât să arunce în aer un oraș întreg. Ce au descoperit autoritățile",
-   "titles": {
-    "ro": "Acasa » Eveniment » România a confiscat o navă în Marea Neagră. Avea armament cât să arunce în aer un oraș întreg. Ce au descoperit autoritățile"
-   },
-   "summary": "Descoperire alarmantă în Marea Neagră. Ce navă a confiscat România. Află toate detaliile cu privire la acest aspect.",
-   "url": "https://www.b1tv.ro/eveniment/descoperire-alarmanta-in-marea-neagra-ce-nava-a-confiscat-romania-1750741.html",
-   "source": "B1TV.ro",
-   "published": "2026-11-17T05:41:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
     "shipping"
    ],
    "places": [],
