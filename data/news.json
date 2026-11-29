@@ -1,6 +1,33 @@
 {
- "updated": "2026-11-29T11:03:03Z",
+ "updated": "2026-11-29T11:58:35Z",
  "items": [
+  {
+   "id": "e99cab5e892e",
+   "lang": "bg",
+   "title": "Още един кораб потопен в Черно море",
+   "titles": {
+    "bg": "Още един кораб потопен в Черно море",
+    "en": "Yet another ship sunk in the Black Sea",
+    "ro": "Încă o navă scufundată în Marea Neagră"
+   },
+   "summary": "Руските сили поразиха през нощта логистичния център „Мирс“ в Одеса, който е бил използван за съхранение на военни товари. Руски дронове са поразили товарен кораб в Черно море, на 93 км югозападно от О ...",
+   "url": "https://filternews.bg/osthe-edin-korab-potopen-v-cherno-more/",
+   "source": "filternews",
+   "published": "2026-11-29T03:00:00Z",
+   "fetched": "2026-11-29T11:55:50Z",
+   "image": "https://filternews.bg/wp-content/uploads/2026/11/rusiya.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TU0yJaL2Ic3K0QY317coAQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "d78bd9364e69",
    "lang": "ro",
@@ -78,6 +105,57 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUdhVFBiY3IxNGlwM1hkNTZYVHJiS0h1bTI2ZHFid0czTkpRQnNOeE01ZXpHbkVxNWRCUHBxeUV6TnVwcnE4QlQ3MVNtendxMWxMTVV5aVJzTDBqTDVaaC1tTnBEdjd6VVdjajBSWjFYZG5zdVVmV01hWDZEckgwcmRjaTU4VWVfRi14Y3Q3RXNfck9EdWJBQlM2MTNWZE9hZGFfVUNvR3VqUTUxMUhDOGpHY3l4cGVuakxrbzdNbHluOGluU3c?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "9ce467a91ea2",
+   "lang": "ro",
+   "title": "Incident alarmant în Marea Neagră. Nave avariate de drone, ajunse periculos de aproape de litoralul românesc și bulgăresc",
+   "titles": {
+    "ro": "Incident alarmant în Marea Neagră. Nave avariate de drone, ajunse periculos de aproape de litoralul românesc și bulgăresc",
+    "en": "Alarming incident in the Black Sea. Ships damaged by drones have come dangerously close to the Romanian and Bulgarian coasts",
+    "bg": "Тревожен инцидент в Черно море. Кораби, повредени от дронове, се приближиха опасно близо до румънското и българското крайбрежие"
+   },
+   "summary": "Două nave lovite de drone în Marea Neagră au ajuns să pună probleme autorităților. Una a eșuat pe țărmul Bulgariei, după ce a luat foc în urma unui atac ucrainean. Cealaltă a fost adusă pe litoralul r ...",
+   "url": "https://www.euronews.ro/articole/incident-alarmant-in-marea-neagra-nave-avariate-de-drone-ajunse-periculos-de-apro",
+   "source": "Euronews România",
+   "published": "2026-11-28T15:18:00Z",
+   "fetched": "2026-11-29T11:55:50Z",
+   "image": "https://www.datocms-assets.com/43475/1795953209-nava-marea-neagra.png?auto=format&fit=max&w=1200",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xp_teYatAt8v_zwWLJ4v1Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f81ed3e4043c",
+   "lang": "ro",
+   "title": "Situația actualizată Toate porturile maritime de la Marea Neagră sunt închise. Cum se circulă pe drumurile din județul Constanța",
+   "titles": {
+    "ro": "Situația actualizată Toate porturile maritime de la Marea Neagră sunt închise. Cum se circulă pe drumurile din județul Constanța",
+    "en": "Latest update: All seaports on the Black Sea are closed. What are the traffic conditions on the roads in Constanța County?",
+    "bg": "Актуална информация: Всички морски пристанища на Черно море са затворени. Какво е състоянието на движението по пътищата в окръг Констанца"
+   },
+   "summary": "Institutia Prefectului Judetul Constanta a transmis, duminica, 29 noiembrie 2026, la ora 13 00, o informare privind situatia din judet, in contextul fenomenelor meteorologice din ultimele zile.",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/situatia-actualizata-toate-porturile-maritime-de-la-marea-neagra-sunt-inchise-cum-se-circula-pe-drumurile-din-judetul-constanta-962275.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-11-28T15:14:00Z",
+   "fetched": "2026-11-29T11:55:50Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2023/02/08/C%C4%82T%C4%82/manevre.JPG",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oWQI17myi-bjM25DRJhpMg&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1223,6 +1301,28 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "104cbf4e352f",
+   "lang": "en",
+   "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
+   "titles": {
+    "en": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUZiY3ctX2pCRVZSWlk0TDdSckNBTVlTRTBzcC1FSllsZjU2cE1mdWJfY1dBRUk0UUZMSjNGbldzbmpvOW1yb2xHX1pQWFVXaF92ZzM2d0RnTlVQS2huZEZoQVhXMmlZME1xRl8wd1RNOTNkN2Z1V0lfa05sZTdORDFrOUo1UkVNT0RReDVQRXNGQjRISzhCbU5IdnVRZ0V6Z2k0NUJiREFiSkRh?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-11-27T08:00:00Z",
+   "fetched": "2026-11-29T11:55:50Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10150,7 +10250,9 @@
    "lang": "ro",
    "title": "FOTO Peste 43.000 de perechi de mănuși suspectate că sunt contrafăcute, descoperite în Portul Constanța Sud-Agigea. Marfă de peste 2,3 milioane de euro, indisponibilizată",
    "titles": {
-    "ro": "FOTO Peste 43.000 de perechi de mănuși suspectate că sunt contrafăcute, descoperite în Portul Constanța Sud-Agigea. Marfă de peste 2,3 milioane de euro, indisponibilizată"
+    "ro": "FOTO Peste 43.000 de perechi de mănuși suspectate că sunt contrafăcute, descoperite în Portul Constanța Sud-Agigea. Marfă de peste 2,3 milioane de euro, indisponibilizată",
+    "en": "PHOTO: Over 43,000 pairs of gloves suspected of being counterfeit have been discovered at the Port of Constanța Sud-Agigea. Goods worth over 2.3 million euros have been seized.",
+    "bg": "СНИМКА: Над 43 000 чифта ръкавици, за които се подозира, че са фалшиви, бяха открити в пристанището на Констанца Юг-Агигеа. Стоката, на стойност над 2,3 милиона евро, беше иззета."
    },
    "summary": "Politistii si inspectorii vamali din Constanta au descoperit 43.756 de perechi de manusi pentru femei si barbati, purtand denumirea sau insemnele unor marci protejate, intr-un container sosit din ...",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-peste-43-000-de-perechi-de-manusi-suspectate-ca-sunt-contrafacute-descoperite-in-portul-constanta-sud-agigea-marfa-de-peste-2-3-milioane-de-euro-960944.html",
@@ -10695,106 +10797,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "aba6c64f695b",
-   "lang": "en",
-   "title": "For a second day running, a merchant ship sinks off Bulgaria’s Black Sea coast",
-   "titles": {
-    "en": "For a second day running, a merchant ship sinks off Bulgaria’s Black Sea coast"
-   },
-   "summary": "The gas carrier GAS HUSKY, en route from Alexandria, Egypt, to the Romanian port of Midia, is the second merchant ship to sink off Bulgaria’s coast in two days. The 19 crew members were rescued and ...",
-   "url": "https://www.orlandosentinel.com/2026/11/17/merchant-ship-sinks-black-sea-coast/",
-   "source": "Orlando Sentinel",
-   "published": "2026-11-17T08:54:00Z",
-   "fetched": "2026-11-29T09:58:31Z",
-   "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/11/Bulgaria_Ship_Sinks_52_12-1.jpg?w=2000&h=1333",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3Bl-83vW4SpFkdYvnS9lDQ&pid=News",
-   "topics": [
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d9708d0fc711",
-   "lang": "ro",
-   "title": "Justiție Constanța Disputa juridică pentru un teren de aproximativ 11.000 mp din Portul Constanța se mută la Tribunalul Constanța",
-   "titles": {
-    "ro": "Justiție Constanța Disputa juridică pentru un teren de aproximativ 11.000 mp din Portul Constanța se mută la Tribunalul Constanța"
-   },
-   "summary": "Pe rolul Tribunalului Constanta a fost inregistrat la data de 16 noiembrie 2026 dosarul 26742 212 2025 la Sectia a II-a Civila ce are ca obiect obligatia de a face. Stadiul procesual este apel.",
-   "url": "https://www.ziuaconstanta.ro/stiri/justitie/justitie-constanta-disputa-juridica-pentru-un-teren-de-aproximativ-11-000-mp-din-portul-constanta-se-muta-la-tribunalul-constanta-960835.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-17T08:15:00Z",
-   "fetched": "2026-11-26T06:09:03Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/ZIUA/Justitie%20fotografii/avocati-4.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.aBxp6lsUPajdnDP4JqE9sw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "b4abc5e13d6d",
-   "lang": "bg",
-   "title": "Капитанът на GAS HUSKY: Корабът е ударен четири пъти СНИМКИ",
-   "titles": {
-    "bg": "Капитанът на GAS HUSKY: Корабът е ударен четири пъти СНИМКИ"
-   },
-   "summary": "Поразени са машинното отделение и мостикът, твърди капитанът. Всички 19 филипински моряци са евакуирани край Варна, а двама са откарани в болница ...",
-   "url": "https://fakti.bg/bulgaria/1101881-kapitanat-na-gas-husky-korabat-e-udaren-chetiri-pati-snimki",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-11-17T08:06:00Z",
-   "fetched": "2026-11-27T15:04:17Z",
-   "image": "https://www.bing.com/th?id=ONUT.Mge6F5-Xz2kHfa-gah1iGQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Mge6F5-Xz2kHfa-gah1iGQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e8818783a289",
-   "lang": "bg",
-   "title": "Нова атака в Черно море. Още един кораб е поразен с дронове - на 50 мили от Бяла",
-   "titles": {
-    "bg": "Нова атака в Черно море. Още един кораб е поразен с дронове - на 50 мили от Бяла"
-   },
-   "summary": "Танкерът GAS HUSKY (плаващ под либерийски флаг, IMO: 9507764) е бил поразен от дронове на около 55 морски мили югоизточно от Варна, в рамките на изключителната икономическа зона на България. Това ...",
-   "url": "https://clubz.bg/181954",
-   "source": "Клуб 'Z'",
-   "published": "2026-11-17T08:04:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://clubz.bg/media/148/opaaa-21.og.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.J5OCq9meo-Ebg1Xvq_UIpA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "varna"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
