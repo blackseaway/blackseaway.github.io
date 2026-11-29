@@ -1,6 +1,58 @@
 {
- "updated": "2026-11-29T11:58:35Z",
+ "updated": "2026-11-29T13:10:13Z",
  "items": [
+  {
+   "id": "5f973489b3e7",
+   "lang": "ro",
+   "title": "Portul Constanța, învinsă și în deplasarea de la Agigea. Gloria Băneasa și Axiopolis Cernavodă au pierdut și ele",
+   "titles": {
+    "ro": "Portul Constanța, învinsă și în deplasarea de la Agigea. Gloria Băneasa și Axiopolis Cernavodă au pierdut și ele",
+    "en": "Constanța Port suffered another defeat in their away match at Agigea. Gloria Băneasa and Axiopolis Cernavodă also lost",
+    "bg": "„Порт Констанца“ претърпя поражение и в гостуването си в Агигеа. „Глория Банеаса“ и „Аксиополис Чернавода“ също загубиха"
+   },
+   "summary": "Etapa cu numarul 15 din Liga a III-a, seria a IV-a, a adus fata in fata doua echipe din judetul Constanta CS Agigea si Portul Constanta. Meciul disputat in conditii meteo extrem de dificile, ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/sport/portul-constanta-invinsa-si-in-deplasarea-de-la-agigea-gloria-baneasa-si-axiopolis-cernavoda-au-pierdut-si-ele-962265.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-11-29T03:48:00Z",
+   "fetched": "2026-11-29T13:07:25Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/29/portul-agigea.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.YY3tg-Y9GaK9eIqPhMfnXQ&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a785c7229edf",
+   "lang": "ro",
+   "title": "Toate porturile maritime sunt închise, iar pe drumurile naționale din județul Constanța se circulă în condiții de iarnă. Prefectura prezintă bilanțul intervențiilor ...",
+   "titles": {
+    "ro": "Toate porturile maritime sunt închise, iar pe drumurile naționale din județul Constanța se circulă în condiții de iarnă. Prefectura prezintă bilanțul intervențiilor ...",
+    "en": "All seaports are closed, and traffic on the national roads in Constanța County is proceeding under winter conditions. The Prefecture has provided a summary of the emergency response operations ...",
+    "bg": "Всички морски пристанища са затворени, а по националните пътища в окръг Констанца движението се осъществява при зимни условия. Префектурата представя отчета за проведените интервенции ..."
+   },
+   "summary": "Prefectura Constanța a transmis, duminică, 29 noiembrie 2026, o nouă informare privind situația la nivelul județului, în contextul avertizărilor meteorologice de vreme deosebit de rece și intensificăr ...",
+   "url": "https://www.ctnews.ro/toate-porturile-maritime-sunt-inchise-iar-pe-drumurile-nationale-din-judetul-constanta-se-circula-in-conditii-de-iarna-prefectura-prezinta-bilantul-interventiilor-in-urma-fenomenelor-meteorologice/",
+   "source": "ctnews",
+   "published": "2026-11-29T03:20:00Z",
+   "fetched": "2026-11-29T13:07:25Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2021/12/cod-galben-vant.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IcdT5A-V7N9LXjTz-lfC-A&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "e99cab5e892e",
    "lang": "bg",
@@ -128,32 +180,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f81ed3e4043c",
-   "lang": "ro",
-   "title": "Situația actualizată Toate porturile maritime de la Marea Neagră sunt închise. Cum se circulă pe drumurile din județul Constanța",
-   "titles": {
-    "ro": "Situația actualizată Toate porturile maritime de la Marea Neagră sunt închise. Cum se circulă pe drumurile din județul Constanța",
-    "en": "Latest update: All seaports on the Black Sea are closed. What are the traffic conditions on the roads in Constanța County?",
-    "bg": "Актуална информация: Всички морски пристанища на Черно море са затворени. Какво е състоянието на движението по пътищата в окръг Констанца"
-   },
-   "summary": "Institutia Prefectului Judetul Constanta a transmis, duminica, 29 noiembrie 2026, la ora 13 00, o informare privind situatia din judet, in contextul fenomenelor meteorologice din ultimele zile.",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/situatia-actualizata-toate-porturile-maritime-de-la-marea-neagra-sunt-inchise-cum-se-circula-pe-drumurile-din-judetul-constanta-962275.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-28T15:14:00Z",
-   "fetched": "2026-11-29T11:55:50Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2023/02/08/C%C4%82T%C4%82/manevre.JPG",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.oWQI17myi-bjM25DRJhpMg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -1006,6 +1032,10 @@
     {
      "source": "albapesurse",
      "url": "https://www.albapesurse.ro/gabriel-oprea-protectie-urgenta-pentru-romania-la-marea-neagra/28/11/2026/129621/"
+    },
+    {
+     "source": "Realitatea.NET",
+     "url": "https://www.realitatea.net/stiri/politica/gabriel-oprea-cere-constituirea-unui-scut-integrat-de-protectie-la-marea-neagra-romania-are-nevoie-urgenta-de-un-scut-de-protectie-b2qhm2"
     }
    ],
    "img_tried": true,
@@ -1082,7 +1112,12 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziua de Constanța",
+     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/situatia-actualizata-toate-porturile-maritime-de-la-marea-neagra-sunt-inchise-cum-se-circula-pe-drumurile-din-judetul-constanta-962275.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10278,7 +10313,9 @@
    "lang": "bg",
    "title": "Кораби потъват край България, а Радев и Йотова мълчат",
    "titles": {
-    "bg": "Кораби потъват край България, а Радев и Йотова мълчат"
+    "bg": "Кораби потъват край България, а Радев и Йотова мълчат",
+    "en": "Ships are sinking off the coast of Bulgaria, yet Radev and Yotova remain silent",
+    "ro": "Navele se scufundă în largul Bulgariei, iar Radev și Yotova păstrează tăcerea"
    },
    "summary": "Докато кораби потъват в Черно море, Румен Радев награждава заслужили спортисти, а Илияна Йотова посещава форуми в Камбоджа. Мина Киркова за оглушителното мълчание на президента и премиера: ...",
    "url": "https://www.dw.com/bg/korabi-potvat-kraj-blgaria-a-radev-i-jotova-mlcat/a-79981460",
@@ -10301,7 +10338,9 @@
    "lang": "ro",
    "title": "Transportul țițeiului kazah prin Marea Neagră, discutat la Bruxelles. Miza pentru România și Portul Constanța",
    "titles": {
-    "ro": "Transportul țițeiului kazah prin Marea Neagră, discutat la Bruxelles. Miza pentru România și Portul Constanța"
+    "ro": "Transportul țițeiului kazah prin Marea Neagră, discutat la Bruxelles. Miza pentru România și Portul Constanța",
+    "en": "Transport of Kazakh crude oil via the Black Sea discussed in Brussels. What is at stake for Romania and the Port of Constanța",
+    "bg": "Транспортът на казахстански суров нефт през Черно море – тема на обсъждане в Брюксел. Залогът за Румъния и пристанището в Констанца"
    },
    "summary": "Dezvoltarea coridoarelor economice, energetice și de transport dintre Europa și Asia Centrală, securitatea maritimă la Marea Neagră și asigurarea continuității transportului de țiței kazah prin sistem ...",
    "url": "https://atacdeconstanta.com/transportul-titeiului-kazah-prin-marea-neagra-discutat-la-bruxelles-miza-pentru-romania-si-portul-constanta/",
@@ -10774,29 +10813,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "c0b011d912e0",
-   "lang": "ro",
-   "title": "NATO monitorizează mai atent Marea Neagră, dar nu a luat nicio decizie concretă pentru noi capabilităţi de apărare în România",
-   "titles": {
-    "ro": "NATO monitorizează mai atent Marea Neagră, dar nu a luat nicio decizie concretă pentru noi capabilităţi de apărare în România"
-   },
-   "summary": "O navă cisternă încărcată cu propan s-a scufundat la 50 de mile marine de ţărmul Bulgariei marţi, 17 noiembrie. Naufragiul a avut loc la aproximativ 14 mile marine de locul unde luni s-a scufundat car ...",
-   "url": "https://www.dcnews.ro/nato-monitorizeaza-mai-atent-marea-neagra-dar-nu-a-luat-nicio-decizie-concreta-pentru-noi-capabilitati-de-aparare-in-romania_1096881.html",
-   "source": "DCNews",
-   "published": "2026-11-17T09:17:00Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/11/17/nato-monitorizeaza-mai-atent-marea-neagra-dar-nu-a-luat-nicio-decizie-concreta-pentru-noi-capabilitati-de-aparare-in-romania-5468004.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RG4tSwjvMMRFrXTYpVK8mA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
