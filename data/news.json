@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:26:10Z",
+ "updated": "2026-11-29T09:01:14Z",
  "items": [
   {
    "id": "8283b10fe583",
@@ -73,6 +73,53 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5cd3db8fc0a9",
+   "lang": "ro",
+   "title": "Alertă la Vadu! O navă cargo avariată a eșuat pe litoralul românesc. Furtuna îngreunează intervenția",
+   "titles": {
+    "ro": "Alertă la Vadu! O navă cargo avariată a eșuat pe litoralul românesc. Furtuna îngreunează intervenția",
+    "en": "Alert in Vadu! A damaged cargo ship has run aground on the Romanian coast. The storm is hampering rescue efforts",
+    "bg": "Тревога във Ваду! Повреден товарен кораб се е засякъл на румънското крайбрежие. Бурята затруднява спасителната операция"
+   },
+   "summary": "Furtuna de pe Marea Neagră a atins duminică, 29 noiembrie, intensitatea de gradul 7–8 pe scara Beaufort, corespunzătoare unui vânt puternic și unei furtuni moderate. În larg, valurile ating și chiar d ...",
+   "url": "https://www.realitatea.net/stiri/vremea/alerta-la-vadu-o-nava-cargo-avariata-intr-un-atac-cu-drona-in-ucraina-a-esuat-pe-litoralul-romanesc-furtuna-ingreuneaza-interventia-nagqxx",
+   "source": "Realitatea.NET",
+   "published": "2026-11-28T12:08:00Z",
+   "fetched": "2026-11-29T08:58:04Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/11/nava-esuata-la-vadi-video-ionutvadupescarilor-XrLqhO.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.GFYIgMwoNkHkAzPueUZtwg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7c87e91334f2",
+   "lang": "bg",
+   "title": "Яхт клуб „Порт Бургас“ отпразнува 50 г. с ново споразумение - Maritime.bg",
+   "titles": {
+    "bg": "Яхт клуб „Порт Бургас“ отпразнува 50 г. с ново споразумение - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50WmxQWE01TF9ZMlFhaXB6ejh3aml3TF9mMEEzM2drNFJCaFJuV2hObzhFYTlSVmVOY2ZPc21tbWlrWGVjQVE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-11-28T10:30:12Z",
+   "fetched": "2026-11-29T08:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "burgas"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -9773,7 +9820,9 @@
    "lang": "ro",
    "title": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC",
    "titles": {
-    "ro": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC"
+    "ro": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC",
+    "en": "VIDEO: INCREDIBLE footage from Constanța South Port – Agigea: Two lorries have caught FIRE",
+    "bg": "ВИДЕО: НЕВЕРОЯТНИ кадри от пристанището „Констанца Юг“ – Агигеа: Два камиона са се възпламенили"
    },
    "summary": "Pompierii se deplasează, la această oră, în zona Portului Constanța Sud - Agigea (aproape de cladirea Romtrans).",
    "url": "https://ziarulamprenta.ro/stirile-zilei/video-imagini-incredibile-din-portul-constanta-sud-agigea-doua-camioane-au-luat-foc/604046/",
@@ -9861,7 +9910,9 @@
    "lang": "ro",
    "title": "Vânt de dezgheț pe rutele cerealelor din Marea Neagră? Negocierile Turciei ar putea schimba jocul pentru România",
    "titles": {
-    "ro": "Vânt de dezgheț pe rutele cerealelor din Marea Neagră? Negocierile Turciei ar putea schimba jocul pentru România"
+    "ro": "Vânt de dezgheț pe rutele cerealelor din Marea Neagră? Negocierile Turciei ar putea schimba jocul pentru România",
+    "en": "A breath of fresh air for the Black Sea grain routes? Turkey’s negotiations could be a game-changer for Romania",
+    "bg": "Наближава ли размразяване на ситуацията по маршрутите за износ на зърнени култури от Черно море? Преговорите на Турция биха могли да променят ситуацията за Румъния"
    },
    "summary": "Turcia încearcă să dezlege nodul transporturilor de cereale din Marea Neagră și poartă negocieri cu Ucraina, Rusia și mai multe state europene pentru reluarea livrărilor către piețele internaționale ...",
    "url": "https://www.stiripesurse.ro/vant-de-dezghet-pe-rutele-cerealelor-din-marea-neagra-negocierile-turciei-ar-putea-schimba-jocul-pentru-romania_3937748",
@@ -9884,7 +9935,9 @@
    "lang": "en",
    "title": "Crimea bridge strike another blow to Russia in Black Sea battle with Ukraine",
    "titles": {
-    "en": "Crimea bridge strike another blow to Russia in Black Sea battle with Ukraine"
+    "en": "Crimea bridge strike another blow to Russia in Black Sea battle with Ukraine",
+    "ro": "Atacul asupra podului din Crimeea reprezintă o nouă lovitură pentru Rusia în confruntarea cu Ucraina din Marea Neagră",
+    "bg": "Ударът по моста в Крим нанася поредния удар на Русия в сблъсъка с Украйна в Черно море"
    },
    "summary": "K yiv’s pinpoint strike on the bridge linking Russia to occupied Crimea this week not only dented Kremlin prestige before a summit with the US and China, but refocused attention on the Black Sea as a ...",
    "url": "https://www.irishtimes.com/world/europe/2026/11/19/crimea-bridge-strike-another-blow-to-russia-in-black-sea-battle-with-ukraine/",
@@ -10722,62 +10775,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "b37169de03c9",
-   "lang": "en",
-   "title": "Second tanker in two days sinks off Bulgaria’s Black Sea coast",
-   "titles": {
-    "en": "Second tanker in two days sinks off Bulgaria’s Black Sea coast"
-   },
-   "summary": "A Liberia-flagged gas tanker sank in Bulgaria’s exclusive economic zone in the Black Sea on Nov. 17, according to the Defense Ministry.",
-   "url": "https://www.hurriyetdailynews.com/second-tanker-in-two-days-sinks-off-bulgarias-black-sea-coast-229533",
-   "source": "Hürriyet Daily News",
-   "published": "2026-11-17T08:00:00Z",
-   "fetched": "2026-11-28T22:53:02Z",
-   "image": "https://image.hurimg.com/i/hurriyet/75/200x200/6afc4e70c757abf65693730f.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.s4r9-QIB6cL9zp0fBj6uQg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Orlando Sentinel",
-     "url": "https://www.orlandosentinel.com/2026/11/17/merchant-ship-sinks-black-sea-coast/"
-    },
-    {
-     "source": "The Baltimore Sun",
-     "url": "https://www.baltimoresun.com/2026/11/17/merchant-ship-sinks-black-sea-coast/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "66f72ad8efb7",
-   "lang": "en",
-   "title": "How NATO states on the Black Sea are being drawn into Ukraine war escalation",
-   "titles": {
-    "en": "How NATO states on the Black Sea are being drawn into Ukraine war escalation"
-   },
-   "summary": "Attacks on cargo vessels off the coast of NATO alliance members Romania and Bulgaria have surged in recent weeks, the latest fallout from the escalating fighting between Russia and Ukraine in the ...",
-   "url": "https://www.reuters.com/world/europe/how-nato-states-black-sea-are-being-drawn-into-ukraine-war-escalation-2026-11-15/",
-   "source": "Reuters",
-   "published": "2026-11-17T07:51:00Z",
-   "fetched": "2026-11-27T20:06:13Z",
-   "image": "https://www.bing.com/th?id=ONUT.W9J-MF42YA9DxT3R_vmbxA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.W9J-MF42YA9DxT3R_vmbxA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
