@@ -1,6 +1,33 @@
 {
- "updated": "2026-11-29T06:10:31Z",
+ "updated": "2026-11-29T07:26:10Z",
  "items": [
+  {
+   "id": "8283b10fe583",
+   "lang": "bg",
+   "title": "Новият български кораб за противоминна борба „Бриз“ премина Босфора и се отправи към Бургас",
+   "titles": {
+    "bg": "Новият български кораб за противоминна борба „Бриз“ премина Босфора и се отправи към Бургас",
+    "en": "The new Bulgarian mine-hunting vessel ‘Briz’ passed through the Bosphorus and set sail for Burgas",
+    "ro": "Noua navă bulgară de luptă împotriva minelor „Briz” a traversat Bosforul și s-a îndreptat spre Burgas"
+   },
+   "summary": "Военният плавателен съд е първият от общо седем, които страната ни ще придобие от Белгия и Нидерландия за лов на мини в Черно море ...",
+   "url": "https://bgvoice.com/noviiat-bulgarski-korab-za-protivominna-borba-briz-premina-bosfora-i-se-otpravi-kum-burgas",
+   "source": "bgvoice",
+   "published": "2026-11-28T18:00:00Z",
+   "fetched": "2026-11-29T07:21:24Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/11/bellis01_179589619964-1200w.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-ofTDy_G5JyvF_9KOLlMKQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "burgas",
+    "bosphorus"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "2160b81672b4",
    "lang": "en",
@@ -9666,7 +9693,9 @@
    "lang": "ro",
    "title": "Incendiu în Portul Constanța! Două camioane au fost cuprinse de flăcări: pompierii au intervenit de urgență",
    "titles": {
-    "ro": "Incendiu în Portul Constanța! Două camioane au fost cuprinse de flăcări: pompierii au intervenit de urgență"
+    "ro": "Incendiu în Portul Constanța! Două camioane au fost cuprinse de flăcări: pompierii au intervenit de urgență",
+    "en": "Fire at the Port of Constanța! Two lorries were engulfed in flames: the fire brigade rushed to the scene",
+    "bg": "Пожар в пристанището на Констанца! Два камиона бяха обхванати от пламъци: пожарникарите се притекоха на помощ"
    },
    "summary": "Un incendiu a izbucnit joi, 19 noiembrie, la un camion aflat în Portul Constanța Sud-Agigea, în apropierea clădirii Romtrans. Flăcările s-au extins ulterior și la un al doilea camion parcat în apropie ...",
    "url": "https://www.realitatea.net/stiri/social/incendiu-in-portul-constanta-doua-camioane-au-fost-cuprinse-de-flacari-pompierii-au-intervenit-de-urgenta-ayn5ba",
@@ -9690,7 +9719,9 @@
    "lang": "bg",
    "title": "Маршрутът на дроновете, потопили кораба GAS HUSKY край Варна (ВИДЕО)",
    "titles": {
-    "bg": "Маршрутът на дроновете, потопили кораба GAS HUSKY край Варна (ВИДЕО)"
+    "bg": "Маршрутът на дроновете, потопили кораба GAS HUSKY край Варна (ВИДЕО)",
+    "en": "The route taken by the drones that sank the GAS HUSKY off the coast of Varna (VIDEO)",
+    "ro": "Traseul dronelor care au scufundat nava GAS HUSKY în largul orașului Varna (VIDEO)"
    },
    "summary": "Откъде дойдоха дроновете, които удариха кораба GAS HUSKY в изключителната икономическа зона на България? При скорост от 25 възела, на морски дрон, тръгнал ...",
    "url": "https://www.actualno.com/society/marshrutyt-na-dronovete-potopili-koraba-gas-husky-kraj-varna-video-news_2664589.html",
@@ -9716,7 +9747,9 @@
    "lang": "ro",
    "title": "Două tiruri au ars în Portul Constanța Sud-Agigea. Pompierii au lichidat incendiul",
    "titles": {
-    "ro": "Două tiruri au ars în Portul Constanța Sud-Agigea. Pompierii au lichidat incendiul"
+    "ro": "Două tiruri au ars în Portul Constanța Sud-Agigea. Pompierii au lichidat incendiul",
+    "en": "Two lorries caught fire at the Port of Constanța Sud-Agigea. Firefighters put out the fire",
+    "bg": "Два камиона изгоряха в пристанището на Констанца Юг-Агигеа. Пожарникарите потушиха пожара"
    },
    "summary": "Două tiruri în flăcări, în Portul Constanța Sud-Agigea. Pompierii intervin cu două mașini pentru stingerea incendiului.",
    "url": "https://www.g4media.ro/doua-tiruri-in-flacari-in-portul-constanta-sud-agigea-pompierii-intervin-pentru-stingerea-incendiului.html",
@@ -10745,29 +10778,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "3cd82a4b804b",
-   "lang": "en",
-   "title": "Russia Deepens its Attacks on Black Sea Shipping",
-   "titles": {
-    "en": "Russia Deepens its Attacks on Black Sea Shipping"
-   },
-   "summary": "October was a bad month for Russian attacks on shipping hugging the western coast of the Black Sea. But November is beginning to look even ...",
-   "url": "https://maritime-executive.com/article/russia-deepens-its-attacks-on-black-sea-shipping",
-   "source": "The Maritime Executive",
-   "published": "2026-11-17T06:42:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://maritime-executive.com/media/images/article/Photos/Wreckage_Salvage/Emil-drifting-Bulgaria.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
