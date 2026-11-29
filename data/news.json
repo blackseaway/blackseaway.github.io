@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:55:55Z",
+ "updated": "2026-11-29T16:58:44Z",
  "items": [
   {
    "id": "c804cde937a1",
@@ -300,7 +300,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Puterea.ro",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblVMX0k5T1lRY1VNRWNIOUxadThYeEdCV1JWV2YyQjFfVi1VOUJCcFQ1U3NPdmVWUlhSbGV6RktodnBMY0M4aWRZVThIcW1qcDJBNTJvNzJyamtwMXc0dFpKTlBXSUNVazYwVW80QWJRZ1g5MU1ISGZFbVY2Njk4QlduT0Q1SkFZTmZHNlJublA4YUhzNXRzcVJFS1lTdms?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10105,42 +10110,6 @@
    "img_checked": true
   },
   {
-   "id": "eedd0d651543",
-   "lang": "en",
-   "title": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack",
-   "titles": {
-    "en": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack"
-   },
-   "summary": "Nineteen Filipino seafarers were rescued after their vessel was hit in an apparent drone attack and sank in the Black Sea off Bulgaria on Nov. 17, ...",
-   "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack",
-   "source": "Philippine News Agency",
-   "published": "2026-11-19T01:39:16Z",
-   "fetched": "2026-11-25T12:37:24Z",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Inquirer.net",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2s1R0ZvLUtmOFhpakNPZFhtTzBxQWJFdlJ0ODRlZDNmLVgyaFBIYnBST0d5cjdnSmtwbkhpN0NSa1VIelExVWloVHY3SHJ3UHF5dnlxcE1HaFVabTR0WS1meDBfUkdzZ2dILW93b0paenVxYnVpVVhhYWo4TVZFT3kxT1lTUkpfem5ud3ZZeDcxUHRCOEgzVWJYTdIBoAFBVV95cUxQM3NvenJOMnRZTks0YTRpUUhQZldoWFFsMFZGS1pfbkRZUGIzMXhUZjBCc0xXZmt1c0VqVzhOVllvaGJhMGNNMjBfZ0Q5SEZJUmhfbnE1YkZxaEFYV0RvWk56TWEzN0Y4SGdza3VXeGprQ0phdDdScktOTFdPeFB0MnVMRXBVUm0tN2RkWlBQQnZqakhPXzJBaEFkVDhZdEI4?oc=5"
-    },
-    {
-     "source": "Inquirer.net",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFRZUlMajVXV3VtS3Eta1VheUVFUm85VnpvOV8ydXJSaXdXb3EySjZpbVQ2RjBRenZHZV84UFVicXprZjV5WE9LMjdMWE1jWTNDeUxldDNxREVOS1JDSWJ6VURqejEzb0hxd3NNMVl3Y2prM3JrbzNLc3ZHOW5iVlF5Z1A5Z1dhZlpGdERBZG9uNzlHNVB0U3FCbzlFZ9IBowFBVV95cUxQNm9Sd0NnU2wzNmVBN3A1bHAzRmZ3TVdlRTBQWmdGNUZQUEViS1hFSEFnSHZacEJXdDAzWjhuMjBENTY1NXFpcURNcEY0REtIcWpkYldyMld1NVVlUU1MRXMzbC1OSlJFallfYmdhQ1pTVHFKWEM3cWNYMXNET1RQZjRLTDh6a0NOZ01xT09QLWs1Q1dHQlVhY3FHelhHQnM0MXo0?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVREUjhLeElhUjA0aVFpZVNJdTBjcHFYU0RmSWpEMVFmQS15ZlNWRXhQalBOSEJtNnhLQWk4MFZyLWdUdGxPcmRseFUxZFk3TnpZSUpmRnE0bFV2Q3BTLUE3TU1CZ3Y0bTVRTFI4cC1nMmRMVmlWUjhOSjV1LVZkRXBLLV9SUjB4LS1rclN6b1Y3bWtKdlAtVS00VVVQdFVEdzRnTlYzRWQ3ZlFKc0JaMjlGT3lnQkV5SE83M3hIa0JfS3hkdHRzUFBuUng3NVlLMnBDZVpR?oc=5"
-    }
-   ],
-   "image": "",
-   "img_tried": true,
-   "fallback_image": "",
-   "img_checked": true
-  },
-  {
    "id": "67c1a257e235",
    "lang": "en",
    "title": "Bulgaria Has Taken All Possible Measures With Regard to Black Sea Drone Attacks, Prime Minister Says 2026",
@@ -10756,14 +10725,33 @@
    "places": [],
    "img_tried": true,
    "img_checked": true,
-   "also": []
+   "also": [
+    {
+     "source": "Philippine News Agency",
+     "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack"
+    },
+    {
+     "source": "Inquirer.net",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2s1R0ZvLUtmOFhpakNPZFhtTzBxQWJFdlJ0ODRlZDNmLVgyaFBIYnBST0d5cjdnSmtwbkhpN0NSa1VIelExVWloVHY3SHJ3UHF5dnlxcE1HaFVabTR0WS1meDBfUkdzZ2dILW93b0paenVxYnVpVVhhYWo4TVZFT3kxT1lTUkpfem5ud3ZZeDcxUHRCOEgzVWJYTdIBoAFBVV95cUxQM3NvenJOMnRZTks0YTRpUUhQZldoWFFsMFZGS1pfbkRZUGIzMXhUZjBCc0xXZmt1c0VqVzhOVllvaGJhMGNNMjBfZ0Q5SEZJUmhfbnE1YkZxaEFYV0RvWk56TWEzN0Y4SGdza3VXeGprQ0phdDdScktOTFdPeFB0MnVMRXBVUm0tN2RkWlBQQnZqakhPXzJBaEFkVDhZdEI4?oc=5"
+    },
+    {
+     "source": "Inquirer.net",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFRZUlMajVXV3VtS3Eta1VheUVFUm85VnpvOV8ydXJSaXdXb3EySjZpbVQ2RjBRenZHZV84UFVicXprZjV5WE9LMjdMWE1jWTNDeUxldDNxREVOS1JDSWJ6VURqejEzb0hxd3NNMVl3Y2prM3JrbzNLc3ZHOW5iVlF5Z1A5Z1dhZlpGdERBZG9uNzlHNVB0U3FCbzlFZ9IBowFBVV95cUxQNm9Sd0NnU2wzNmVBN3A1bHAzRmZ3TVdlRTBQWmdGNUZQUEViS1hFSEFnSHZacEJXdDAzWjhuMjBENTY1NXFpcURNcEY0REtIcWpkYldyMld1NVVlUU1MRXMzbC1OSlJFallfYmdhQ1pTVHFKWEM3cWNYMXNET1RQZjRLTDh6a0NOZ01xT09QLWs1Q1dHQlVhY3FHelhHQnM0MXo0?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVREUjhLeElhUjA0aVFpZVNJdTBjcHFYU0RmSWpEMVFmQS15ZlNWRXhQalBOSEJtNnhLQWk4MFZyLWdUdGxPcmRseFUxZFk3TnpZSUpmRnE0bFV2Q3BTLUE3TU1CZ3Y0bTVRTFI4cC1nMmRMVmlWUjhOSjV1LVZkRXBLLV9SUjB4LS1rclN6b1Y3bWtKdlAtVS00VVVQdFVEdzRnTlYzRWQ3ZlFKc0JaMjlGT3lnQkV5SE83M3hIa0JfS3hkdHRzUFBuUng3NVlLMnBDZVpR?oc=5"
+    }
+   ]
   },
   {
    "id": "b44684fd4836",
    "lang": "bg",
    "title": "Поредна атака: Дронове потопиха танкер с пропан-бутан край Варна",
    "titles": {
-    "bg": "Поредна атака: Дронове потопиха танкер с пропан-бутан край Варна"
+    "bg": "Поредна атака: Дронове потопиха танкер с пропан-бутан край Варна",
+    "en": "Yet another attack: Drones sank a propane-butane tanker off the coast of Varna",
+    "ro": "Un nou atac: niște drone au scufundat un tanc de transport cu propan-butan în largul orașului Varna"
    },
    "summary": "Аварийният радиобуй на плаващия под либерийски флаг газовоз GAS HUSKY (IMO: 9507764) се е активирал тази сутрин, съобщава Нова телевизия. Последната известна позиция на плавателния съд е на 14,5 ...",
    "url": "https://news.bg/regions/poredna-ataka-dronove-potopiha-tanker-s-propan-butan-kray-varna.html",
@@ -10788,7 +10776,9 @@
    "lang": "bg",
    "title": "Седми кораб е поразен в Черно море за малко повече от месец (ОБЗОР)",
    "titles": {
-    "bg": "Седми кораб е поразен в Черно море за малко повече от месец (ОБЗОР)"
+    "bg": "Седми кораб е поразен в Черно море за малко повече от месец (ОБЗОР)",
+    "en": "A seventh ship has been struck in the Black Sea in just over a month (OVERVIEW)",
+    "ro": "Al șaptelea vas a fost lovit în Marea Neagră în puțin mai mult de o lună (SINTEZĂ)"
    },
    "summary": "Танкерът GAS HUSKY, натоварен с 3400 тона газ пропан-бутан, е пътувал от Александрия в Египет към румънското пристанище Мидия ...",
    "url": "https://btvnovinite.bg/bulgaria/sedmi-korab-e-porazen-v-cherno-more-za-malko-poveche-ot-mesec-19-morjaci-sa-spaseni-obzor.html",
@@ -10812,7 +10802,9 @@
    "lang": "ro",
    "title": "O navă care aducea GPL în România a devenit bombă cu ceas după ce s-a scufundat în Marea Neagră",
    "titles": {
-    "ro": "O navă care aducea GPL în România a devenit bombă cu ceas după ce s-a scufundat în Marea Neagră"
+    "ro": "O navă care aducea GPL în România a devenit bombă cu ceas după ce s-a scufundat în Marea Neagră",
+    "en": "A ship carrying LPG to Romania has become a ticking time bomb after sinking in the Black Sea",
+    "bg": "Кораб, превозващ втечнен нефтен газ (LPG) за Румъния, се превърна в „бомба със закъснение“, след като потъна в Черно море"
    },
    "summary": "Nicio zi fără o alertă pe Marea Neagră! O navă încărcată cu gaz de butelii s-a scufundat azi-dimineaţă la 100 de kilometri de Vama Veche din cauza unui atac cu drone. Pericol de poluare şi după eşuare ...",
    "url": "https://observatornews.ro/eveniment/o-nava-care-aducea-gpl-in-romania-a-devenit-bomba-cu-ceas-dupa-ce-sa-scufundat-in-marea-neagra-672631.html",
@@ -10841,6 +10833,32 @@
      "url": "https://trumedia.ro/actualitate/o-nava-cisterna-gpl-romaniei-scufundata/"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "dd341e355bff",
+   "lang": "en",
+   "title": "Two vessels sink in Black Sea as grain cargoes shift north",
+   "titles": {
+    "en": "Two vessels sink in Black Sea as grain cargoes shift north",
+    "ro": "Două nave s-au scufundat în Marea Neagră, în timp ce încărcăturile de cereale sunt redirecționate spre nord",
+    "bg": "Два кораба потъват в Черно море, докато зърнените товари се пренасочват на север"
+   },
+   "summary": "Conflict in the Black Sea continues to spill over into the waters of neighbouring states after two cargoships sank off Bulgaria ...",
+   "url": "https://www.lloydslist.com/LL1159049/Two-vessels-sink-in-Black-Sea-as-grain-cargoes-shift-north",
+   "source": "Lloyd's List",
+   "published": "2026-11-17T10:54:00Z",
+   "fetched": "2026-11-29T16:55:53Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/dry-bulk/2026-new-pictures/general-cargoship-betul-8_black-sea-casualty.png?rev=75de63a43d07496da1c045118c4ef6cc",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rfy1zCEDXE5mMBbPEgqVAA&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
    "img_tried": true,
    "img_checked": true
   }
