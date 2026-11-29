@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T10:01:29Z",
+ "updated": "2026-11-29T11:03:03Z",
  "items": [
+  {
+   "id": "d78bd9364e69",
+   "lang": "ro",
+   "title": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
+   "titles": {
+    "ro": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
+    "en": "Maritime alert in the Black Sea: The oil tanker KAIROS has run aground on the rocks near Sozopol",
+    "bg": "Морска тревога в Черно море: Нефтеният танкер „КАИРОС“ се е разбил в скалите в близост до Созопол"
+   },
+   "summary": "Petrolierul KAIROS din „flota fantomă” a Rusiei a eșuat pe stânci lângă Sozopol, iar în jurul navei au apărut pete de combustibil. Tancul petrolier KAIROS, o navă de mari dimensiuni aflată pe lista de ...",
+   "url": "https://www.radioconstanta.ro/2026/11/29/alerta-maritima-in-marea-neagra-tancul-petrolier-kairos-esuat-pe-stanci-in-apropiere-de-sozopol/",
+   "source": "radioconstanta",
+   "published": "2026-11-29T02:45:00Z",
+   "fetched": "2026-11-29T10:57:59Z",
+   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/11/933052439_1482296773877676_8634188329129745739_n.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.CK0OrDyaYa1w3BImi7Ll9Q&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "8283b10fe583",
    "lang": "bg",
@@ -9959,32 +9984,6 @@
    "img_checked": true
   },
   {
-   "id": "4ff9dc46354f",
-   "lang": "ro",
-   "title": "Marea Neagră - transformată într-un câmp de luptă pentru navele comerciale",
-   "titles": {
-    "ro": "Marea Neagră - transformată într-un câmp de luptă pentru navele comerciale",
-    "en": "The Black Sea – turned into a battlefield for commercial vessels",
-    "bg": "Черно море – превърнато в бойно поле за търговски кораби"
-   },
-   "summary": "* Radu Oprea, Ministrul Apărării: \"Este o ameninţare care creşte în zona noastră”Valul de atacuri cu drone din această toamnă a adus războiul ruso-ucrainean la câteva mile marine de litoralul României ...",
-   "url": "https://www.bursa.ro/marea-neagra-transformata-intr-un-camp-de-lupta-pentru-navele-comerciale-43890167",
-   "source": "BURSA",
-   "published": "2026-11-18T14:00:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/610983.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.YphxzZLr6a9Bg1mCx--h_g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
    "id": "1cede4c0d04d",
    "lang": "ro",
    "title": "Libertatea Ştiri Știri România În ciuda atacurilor dese asupra navelor din Marea Neagră, traficul maritim către și dinspre România crește, dar exportul de cereale ...",
@@ -10059,14 +10058,21 @@
    "places": [],
    "img_tried": true,
    "img_checked": true,
-   "also": []
+   "also": [
+    {
+     "source": "BURSA",
+     "url": "https://www.bursa.ro/marea-neagra-transformata-intr-un-camp-de-lupta-pentru-navele-comerciale-43890167"
+    }
+   ]
   },
   {
    "id": "53e390efdb77",
    "lang": "ro",
    "title": "Marea Neagră, în flăcări: 90 de nave blocate la Sulina, iar fermierul român ”plătește„ nota de plată",
    "titles": {
-    "ro": "Marea Neagră, în flăcări: 90 de nave blocate la Sulina, iar fermierul român ”plătește„ nota de plată"
+    "ro": "Marea Neagră, în flăcări: 90 de nave blocate la Sulina, iar fermierul român ”plătește„ nota de plată",
+    "en": "The Black Sea in flames: 90 ships stranded at Sulina, whilst Romanian farmers ‘foot the bill’",
+    "bg": "Черно море в пламъци: 90 кораба са блокирани в Сулина, а румънският земеделски производител „плаща“ сметката"
    },
    "summary": "Drumul cerealelor românești spre piețele externe trece printr-una dintre cele mai tensionate perioade din ultimii ani. Navele sunt atacate cu drone, cozile din rada Sulina cresc, iar armatorii iau în ...",
    "url": "https://agrointel.ro/363542/marea-neagra-in-flacari-90-de-nave-blocate-la-sulina-iar-fermierul-roman-plateste-nota-de-plata",
@@ -10092,7 +10098,9 @@
    "lang": "bg",
    "title": "Военният министър: Не е важно чии са дроновете в Черно море, ако те са заплаха за България",
    "titles": {
-    "bg": "Военният министър: Не е важно чии са дроновете в Черно море, ако те са заплаха за България"
+    "bg": "Военният министър: Не е важно чии са дроновете в Черно море, ако те са заплаха за България",
+    "en": "Defence Minister: It does not matter who owns the drones in the Black Sea, if they pose a threat to Bulgaria",
+    "ro": "Ministrul Apărării: Nu contează cui aparțin dronele din Marea Neagră, dacă acestea reprezintă o amenințare pentru Bulgaria"
    },
    "summary": "По думите му снимки на дронове са изпратени на съюзниците, но от тях все още не е получен отговор за произхода им ...",
    "url": "https://webcafe.bg/bulgaria/voenniyat-ministar-ne-e-vazhno-chii-sa-dronovete-v-cherno-more-ako-te-sa-zaplaha-za-balgariya.html",
@@ -10115,7 +10123,9 @@
    "lang": "en",
    "title": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened",
    "titles": {
-    "en": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened"
+    "en": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened",
+    "ro": "Zelenskyy a dispus consolidarea protecției porturilor și a rutelor de transport al cerealelor din Marea Neagră",
+    "bg": "Зеленски разпореди да се засили защитата на пристанищата и маршрутите за превоз на зърно в Черно море"
    },
    "summary": "Ukrainian President Volodymyr Zelenskyy heard briefings from intelligence and military officials on the security situation in the Black Sea and along grain export routes. Following the meeting, ...",
    "url": "https://ua.news/en/war-vs-rf/zelenskii-doruchiv-posiliti-zakhist-portiv-i-zernovikh-marshrutiv-u-chornomu-mori",
