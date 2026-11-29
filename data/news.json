@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:05:29Z",
+ "updated": "2026-11-29T05:16:26Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -5777,6 +5777,29 @@
    "also": []
   },
   {
+   "id": "64c4eb634d7d",
+   "lang": "en",
+   "title": "Russian intelligence agent sentenced to 15 years in prison for spying near Odesa port",
+   "titles": {
+    "en": "Russian intelligence agent sentenced to 15 years in prison for spying near Odesa port"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHdyQ1gyYmtfU3F0Umt0LXBCUmhvZWM3bmtobEJEWTFxVWdJMmM5OE1oRmtIbHF2UFhVTWtxWXhiVExnWUxxSkdPZ1VPRXBQdjdOc2xsVTJ5TUEteDlDbUd4T2RQX2YzTjE2d1IwU0NCY2pwTGNDdmxnbzJuSmN2THdyNkhfLU9TTVg4Y1l3?oc=5",
+   "source": "Mezha.net",
+   "published": "2026-11-23T14:05:39Z",
+   "fetched": "2026-11-29T05:13:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "f1899f9723d9",
    "lang": "ro",
    "title": "România, tot mai expusă atacurilor Rusiei în Marea Neagră. Avertismentul unui analist britanic în securitate maritimă",
@@ -9351,7 +9374,9 @@
    "lang": "en",
    "title": "Romania's Black Sea gas project could curb need for LNG via Greece from 2027",
    "titles": {
-    "en": "Romania's Black Sea gas project could curb need for LNG via Greece from 2027"
+    "en": "Romania's Black Sea gas project could curb need for LNG via Greece from 2027",
+    "ro": "Proiectul românesc privind gazul din Marea Neagră ar putea reduce necesarul de GNL provenit din Grecia începând cu 2027",
+    "bg": "Газовият проект на Румъния в Черно море може да намали нуждата от втечнен природен газ през Гърция от 2027 г."
    },
    "summary": "Romania's Black Sea Neptun Deep gas project will strengthen the country's role as a regional exporter, including to Ukraine, from 2027 and could cut the need fo ...",
    "url": "https://www.bairdmaritime.com/shipping/tankers/gas/romanias-black-sea-gas-project-could-curb-need-for-lng-via-greece-from-2027",
@@ -9394,7 +9419,9 @@
    "lang": "bg",
    "title": "„Земята не е плоска“: Радев иронизира критиците си за сигурността в Черно море",
    "titles": {
-    "bg": "„Земята не е плоска“: Радев иронизира критиците си за сигурността в Черно море"
+    "bg": "„Земята не е плоска“: Радев иронизира критиците си за сигурността в Черно море",
+    "en": "“The Earth isn’t flat”: Radev mocks his critics over security in the Black Sea",
+    "ro": "„Pământul nu este plat”: Radev îi ironizează pe criticii săi cu privire la securitatea din Marea Neagră"
    },
    "summary": "Премиерът призна, че България няма капацитет за постоянно въздушно наблюдение на морето, и отхвърли възможността за директно финансиране на военна помощ за ...",
    "url": "https://eurocom.bg/2026/11/19/zemyata-ne-e-ploska-radev-ironizira-krititsite-si-za-sigurnostta-v-cherno-more/",
@@ -9437,7 +9464,9 @@
    "lang": "bg",
    "title": "Мирчев поиска КСНС и план за Черно море, атакува позицията на Радев за Русия",
    "titles": {
-    "bg": "Мирчев поиска КСНС и план за Черно море, атакува позицията на Радев за Русия"
+    "bg": "Мирчев поиска КСНС и план за Черно море, атакува позицията на Радев за Русия",
+    "en": "Mirchev called for a meeting of the National Security and Defence Council and a plan for the Black Sea, and criticised Radev’s stance on Russia",
+    "ro": "Mirchev a solicitat o reuniune a Consiliului Superior de Securitate Națională (CSNS) și un plan privind Marea Neagră, criticând poziția lui Radev față de Rusia"
    },
    "summary": "Ивайло Мирчев разкритикува президента Румен Радев за липса на стратегия за сигурност в Черно море и поиска свикване на КСНС за морската отбрана.",
    "url": "https://eurocom.bg/2026/11/19/mirchev-poiska-ksns-i-plan-za-cherno-more-atakuva-pozitsiyata-na-radev-za-rusiya/",
@@ -9505,7 +9534,9 @@
    "lang": "en",
    "title": "President Iotova: At This Stage, I Have No Plans for Another National Security Council Meeting on Black Sea Security",
    "titles": {
-    "en": "President Iotova: At This Stage, I Have No Plans for Another National Security Council Meeting on Black Sea Security"
+    "en": "President Iotova: At This Stage, I Have No Plans for Another National Security Council Meeting on Black Sea Security",
+    "ro": "Președinta Iotova: În acest moment, nu am în plan o altă reuniune a Consiliului de Securitate Națională privind securitatea în Marea Neagră",
+    "bg": "Президент Иотова: На този етап нямам планове за поредно заседание на Съвета за национална сигурност, посветено на сигурността в Черно море"
    },
    "summary": "At this stage, I have no plans to convene a new meeting of the Consultative Council for National Security to discuss Bulgarias maritime security.",
    "url": "https://bntnews.bg/news/president-iotova-at-this-stage-i-have-no-plans-for-another-national-security-council-meeting-on-black-sea-security-1423118news.html",
@@ -10725,32 +10756,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "8433e6fc7ce5",
-   "lang": "ro",
-   "title": "Ministrul Apărării, despre atacurile cu drone din Marea Neagră: „Este o amenințare care crește“",
-   "titles": {
-    "ro": "Ministrul Apărării, despre atacurile cu drone din Marea Neagră: „Este o amenințare care crește“"
-   },
-   "summary": "Ministrul Apărării, Ștefan Radu Oprea, spune că alertele de dronă din zona Tulcea și Sulina s-au înmulțit, amintind că, recent, patru nave au fost lovite lângă Sulina. Amenințarea afectează și ...",
-   "url": "https://stirileprotv.ro/stiri/politic/ministrul-apararii-despre-atacurile-cu-drone-din-marea-neagra-este-o-amenintare-care-creste.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-11-17T02:41:00Z",
-   "fetched": "2026-11-29T02:57:24Z",
-   "image": "https://stirileprotv.ro/img/2026/11/17/084030/radu-oprea-armata-2-facebook-mapn.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1153%2C0%2C43&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nZe1V1NDMO6okwk2wtRVHQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
