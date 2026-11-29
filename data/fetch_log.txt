@@ -1,15 +1,15 @@
 [fetch]  31/ 42 kept  Google News en
-[fetch]  12/ 29 kept  Google News en
-[fetch]  24/ 49 kept  Google News en
-[fetch]   8/ 29 kept  Google News en
+[fetch]  13/ 29 kept  Google News en
+[fetch]  26/ 51 kept  Google News en
+[fetch]   6/  9 kept  Google News en
 [fetch]  26/ 35 kept  Google News en
-[fetch]  16/ 47 kept  Google News en
-[fetch]  11/ 31 kept  Google News en
-[fetch]   8/ 30 kept  Google News ro
+[fetch]  11/ 27 kept  Google News en
+[fetch]  12/ 30 kept  Google News en
+[fetch]   8/ 31 kept  Google News ro
 [fetch]   6/ 14 kept  Google News ro
 [fetch]  10/ 27 kept  Google News ro
 [fetch]   8/ 11 kept  Google News ro
-[fetch]   8/ 28 kept  Google News bg
+[fetch]  15/ 61 kept  Google News bg
 [fetch]   3/ 12 kept  Google News bg
 [fetch]   3/ 23 kept  Google News bg
 [fetch]   2/  8 kept  Google News en
@@ -23,7 +23,7 @@
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
-[fetch]   0/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   1/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
@@ -31,25 +31,25 @@
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch]   0/  0 kept  Novinite.com
 [fetch]   1/196 kept  Digi24
-[fetch]   2/ 20 kept  БТА
+[fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   7/ 11 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News en
+[fetch]   7/ 11 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
 [fetch]   8/  8 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
 [fetch]  10/ 11 kept  Bing News bg
-[fetch]   7/ 11 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   8/  8 kept  Bing News en
 [fetch]   6/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   4/ 11 kept  Bing News ro
+[fetch]   6/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   3/ 12 kept  Bing News ro
+[fetch]   4/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News bg
 [fetch]   6/ 12 kept  Bing News bg
@@ -59,10 +59,10 @@
 [fetch]   4/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]   6/ 11 kept  Bing News en
+[fetch]  12/ 12 kept  Bing News ro
 [fetch]  11/ 12 kept  Bing News ro
-[fetch]  10/ 11 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News bg
-[fetch]   2/ 10 kept  Bing News bg
+[fetch]   5/ 11 kept  Bing News bg
 [fetch]   4/ 12 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
@@ -73,9 +73,10 @@
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   1/ 75 kept  GDELT en
-[images] 1/1 pictures found
-[images] verified 1: 1 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 134470 chars
-[news] +8 new, 400 total, 11 from the last 24 h, newest 2026-11-28T16:35:55Z
-[weather] 8/8 ports updated
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[images] 0/0 pictures found
+[images] verified 0: 0 usable on the site
+[deepl] translated 8 headlines, used this month ≈ 135084 chars
+[news] +7 new, 400 total, 10 from the last 24 h, newest 2026-11-28T16:35:55Z
+[weather] odesa: <urlopen error _ssl.c:994: The handshake operation timed out>
+[weather] 7/8 ports updated

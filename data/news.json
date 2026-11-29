@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:59:34Z",
+ "updated": "2026-11-29T04:05:29Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -1819,7 +1819,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Baird Maritime",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUVJ1bkpXa0V3blFlbUNNOHdpajF4OTJNQ3Y0MUVJdVVCeXlqYkZpdmk3MWJtYjhpNjVjY2hrUzRseVJhVHNEa0w3dVlwQzRneUUtd2MzRkxhX0h5akY4SmdiTlRBR3AzLXk4X3pDcjg5OUR1RFdyZm1OSzBXZ05kUWM0elBUZEtxOTNlZzk1TGVYZEtGLWxvd0RQQVhxLVZMWjR2akIzTHBJcWd2NHZFT3E2S3dKbnN5NHk5d3ZZNNIBzAFBVV95cUxNcWw4NzYteW1MZHl3NDZ1ZmNOb1lZVzM0RkdGM2ZZd0J4YmNBb1FXTHI1X0JCS0JscGNtdnhjREdIZEprNTRyLTg2Z3FBV2lndk45OUw4bjdBdEtLeDBZaGJ6N20wSmxqYVZ5MVM2UjJ4dUZDcTRXWExKTG1ZcE1YODF4ZjVUU1g2QkMtYnFMN04xYkNrTW5VXzdZM0h5RFk4T2FybGgyTVYxSUlqSThDUVhRc08xang4UndzRVFEdm1sdXpUOXgtMnNnSG0?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9157,7 +9162,9 @@
    "lang": "en",
    "title": "Bulgaria, Turkey and Romania plan naval group to counter drones in the Black Sea",
    "titles": {
-    "en": "Bulgaria, Turkey and Romania plan naval group to counter drones in the Black Sea"
+    "en": "Bulgaria, Turkey and Romania plan naval group to counter drones in the Black Sea",
+    "ro": "Bulgaria, Turcia și România intenționează să înființeze un grup naval pentru a combate dronele din Marea Neagră",
+    "bg": "България, Турция и Румъния планират да сформират военноморска група за противодействие на дроновете в Черно море"
    },
    "summary": "The group will be built around NATO's Black Sea mine countermeasures force, with its headquarters in Turkey, defence minister Dimitar Stoyanov said.",
    "url": "https://burgasmedia.com/news/balgariya-turciya-i-rumaniya-gotvyat-voennomorska-grupirovka-sreshtu-dronove-v-cherno-more?lang=en",
@@ -9267,7 +9274,9 @@
    "lang": "en",
    "title": "Black Sea mine-clearing group to hold two meetings in December",
    "titles": {
-    "en": "Black Sea mine-clearing group to hold two meetings in December"
+    "en": "Black Sea mine-clearing group to hold two meetings in December",
+    "ro": "Grupul de deminare din Marea Neagră va organiza două reuniuni în decembrie",
+    "bg": "Групата за разминиране в Черно море ще проведе две срещи през декември"
    },
    "summary": "Defence ministers and military chiefs from Bulgaria, Romania and Turkey will meet in Bucharest and in Ankara or Istanbul, Dimitar Stoyanov said.",
    "url": "https://burgasmedia.com/news/dve-sreshti-prez-dekemvri-za-protivominnata-grupirovka-v-cherno-more?lang=en",
@@ -9290,7 +9299,9 @@
    "lang": "ro",
    "title": "Noua Ialtă începe la Sulina: Rusia cere la masa negocierilor ce testează cu drone în Marea Neagră",
    "titles": {
-    "ro": "Noua Ialtă începe la Sulina: Rusia cere la masa negocierilor ce testează cu drone în Marea Neagră"
+    "ro": "Noua Ialtă începe la Sulina: Rusia cere la masa negocierilor ce testează cu drone în Marea Neagră",
+    "en": "A new Yalta begins in Sulina: Russia demands to know at the negotiating table who is conducting drone tests in the Black Sea",
+    "bg": "„Новата Ялта“ започва в Сулина: Русия поставя на масата за преговори въпроса за това кой провежда изпитания с дронове в Черно море"
    },
    "summary": "Pe 20 iulie 1936, la Montreux, statele interesate de soarta strâmtorilor au semnat convenția care aducea înapoi sub controlul Turciei Bosforul și Dardanelele și limita accesul navelor de război ale st ...",
    "url": "https://www.digi24.ro/opinii/agora-digi/noua-ialta-incepe-la-sulina-rusia-cere-la-masa-negocierilor-ce-testeaza-cu-drone-in-marea-neagra-4044517",
@@ -9316,7 +9327,9 @@
    "lang": "bg",
    "title": "Ивайло Мирчев обвини Радев в бездействие за сигурността в Черно море",
    "titles": {
-    "bg": "Ивайло Мирчев обвини Радев в бездействие за сигурността в Черно море"
+    "bg": "Ивайло Мирчев обвини Радев в бездействие за сигурността в Черно море",
+    "en": "Ivaylo Mirchev accused Radev of failing to act on security in the Black Sea",
+    "ro": "Ivaylo Mirchev l-a acuzat pe Radev de inacțiune în ceea ce privește securitatea în Marea Neagră"
    },
    "summary": "Съпредседателят на \"Да, България\" Ивайло Мирчев разкритикува премиера Румен Радев за позициите му относно войната в Украйна и сигурността в Черно море, като настоя правителството да представи ...",
    "url": "https://news.bg/politics/ivaylo-mirchev-obvini-radev-v-bezdeystvie-za-sigurnostta-v-cherno-more.html",
