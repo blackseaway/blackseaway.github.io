@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:21:48Z",
+ "updated": "2026-11-29T02:59:34Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -311,6 +311,10 @@
     {
      "source": "БТА",
      "url": "https://www.bta.bg/bg/news/bulgaria/1256769-tankerat-kayros-zasedna-kray-sozopol-saobshtiha-ot-ministerstvoto-na-transpor"
+    },
+    {
+     "source": "БТА",
+     "url": "https://www.bta.bg/bg/news/bulgaria/1256761-tankerat-kayros-zasedna-kray-sozopol-saobshtiha-ot-ministerstvoto-na-transpor"
     }
    ],
    "img_checked": true
@@ -1843,6 +1847,10 @@
     {
      "source": "Aleph News",
      "url": "https://alephnews.ro/guvern/cbs-marea-neagra-risca-sa-atraga-sua-intr-un-razboi-cu-rusia-incidentele-maritime-au-crescut-de-zece-ori/"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/cbs-marea-neagra-risca-sa-atraga-nato-intr-un-razboi-cu-rusia-incidentele-maritime-au-crescut-de-zece-ori/"
     }
    ],
    "img_tried": true,
@@ -2298,6 +2306,10 @@
     {
      "source": "Marine Insight",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aTzlFY29GZEV1bVVuNlpqa1JEZTJ1OWFmZjcwSlV6WDFzeEFfaFZKTmFiek5iMUp6NFhaUjgzSEhFSFFhUlE1LTI5UEx1c3J4SjFqLXVnakF3T3VFcTdjSG8zd1FqT19IWGV4cnpOVUM4bi15?oc=5"
+    },
+    {
+     "source": "Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUpzSkxidW5sd05vOUNQOFZhY1otOVZWcFZobUE4VkdHSVVaRFR6UW5aTVRxVlgzYjlOLUdOYmVPUVRzUkZtQVAwcURQNmlRRVdkWnZfQVZuajJpSldMYW9fZHRQQzlCZjR6TlNYN1hubVFtd2dRcHBZQ3poeHc2U0tGV2w5YjVyYWxPUXNwaFR0SlNiMHJrWXpvMmRGNU4zVkN4anNpM2NfdmhzemlWbzJKM29XNEVqT0h1QTdMWF93RXR0Vzc4Y1Y1NUw2U1Z4bDRGM2tXazU3Q3ZLT1E?oc=5"
     }
    ],
    "img_tried": true,
@@ -8606,32 +8618,12 @@
    "places": [],
    "img_tried": true,
    "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "c99d19d74be4",
-   "lang": "bg",
-   "title": "Москва с неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море",
-   "titles": {
-    "bg": "Москва с неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море",
-    "en": "Moscow makes an unexpected move towards Ankara: Russia proposes a security agreement for the Black Sea",
-    "ro": "Moscova face o mișcare neașteptată față de Ankara: Rusia propune un acord privind securitatea în Marea Neagră"
-   },
-   "summary": "Русия е готова да постигне споразумение с Турция и да предприеме съвместни стъпки за гарантиране на безопасното корабоплаване в Черно море. Това заяви руският посланик в Анкара Сергей Вершинин в ...",
-   "url": "https://fakti.bg/world/1102775-moskva-s-neochakvan-hod-kam-ankara-rusia-predlaga-sporazumenie-za-sigurnostta-v-cherno-more",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-11-20T02:42:00Z",
-   "fetched": "2026-11-26T15:05:51Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/793/moskva-s-neochakvan-hod-kam-ankara-rusia-predlaga-sporazumenie-za-sigurnostta-v-cherno-more-2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Bvd82YX85KDkVI7rM4U1cw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
+   "also": [
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1102775-moskva-s-neochakvan-hod-kam-ankara-rusia-predlaga-sporazumenie-za-sigurnostta-v-cherno-more"
+    }
+   ]
   },
   {
    "id": "7831c0b59566",
@@ -8720,7 +8712,9 @@
    "lang": "ro",
    "title": "Premierul Bulgariei a explicat de ce țara sa nu este în prezent în măsură să distrugă dronele din Marea Neagră. „Pirații își fac de cap”",
    "titles": {
-    "ro": "Premierul Bulgariei a explicat de ce țara sa nu este în prezent în măsură să distrugă dronele din Marea Neagră. „Pirații își fac de cap”"
+    "ro": "Premierul Bulgariei a explicat de ce țara sa nu este în prezent în măsură să distrugă dronele din Marea Neagră. „Pirații își fac de cap”",
+    "en": "The Bulgarian Prime Minister explained why his country is currently unable to destroy the drones in the Black Sea. “The pirates are running riot.”",
+    "bg": "Премиерът на България обясни защо страната му в момента не е в състояние да унищожи дроновете в Черно море. „Пиратите си правят каквото си искат“"
    },
    "summary": "Premierul Rumen Radev a declarat că Bulgaria nu este în prezent în măsură să distrugă dronele care operează în Marea Neagră, din cauza unor limitări tehnico-militare, adăugând că țara sa colaborează c ...",
    "url": "https://ziare.com/bulgaria/drone-distruse-marea-neagra-2048839",
@@ -8748,7 +8742,9 @@
    "lang": "ro",
    "title": "Premierul Rumen Radev: Bulgaria nu poate doborî dronele din Marea Neagră, din motive tehnice/ Opoziţia a cerut convocarea Consiliului Consultativ pentru Securitate ...",
    "titles": {
-    "ro": "Premierul Rumen Radev: Bulgaria nu poate doborî dronele din Marea Neagră, din motive tehnice/ Opoziţia a cerut convocarea Consiliului Consultativ pentru Securitate ..."
+    "ro": "Premierul Rumen Radev: Bulgaria nu poate doborî dronele din Marea Neagră, din motive tehnice/ Opoziţia a cerut convocarea Consiliului Consultativ pentru Securitate ...",
+    "en": "Prime Minister Rumen Radev: Bulgaria cannot shoot down drones in the Black Sea for technical reasons / The opposition has called for a meeting of the Security Advisory Council ...",
+    "bg": "Премиерът Румен Радев: България не може да сваля дроновете в Черно море по технически причини / Опозицията поиска свикването на Консултативния съвет по сигурността ..."
    },
    "summary": "Premierul Rumen Radev a declarat că Bulgaria nu este în prezent în măsură să distrugă dronele care operează în Marea Neagră, din cauza unor limitări tehnico-militare, adăugând că ţara sa colaborează c ...",
    "url": "https://www.news.ro/externe/premierul-rumen-radev-bulgaria-dobori-dronele-marea-neagra-motive-tehnice-opozitia-cerut-convocarea-consiliului-consultativ-securitate-nationala-presedinta-iotova-considera-necesara-asemenea-1922401720002026110822999564",
@@ -8865,7 +8861,9 @@
    "lang": "en",
    "title": "Moscow drops plan for energy and Black Sea truce after Crimean Bridge strike",
    "titles": {
-    "en": "Moscow drops plan for energy and Black Sea truce after Crimean Bridge strike"
+    "en": "Moscow drops plan for energy and Black Sea truce after Crimean Bridge strike",
+    "ro": "Moscova renunță la planul privind armistițiul în domeniul energetic și în zona Mării Negre, după atacul asupra podului din Crimeea",
+    "bg": "Москва се отказва от плана за енергийно споразумение и примирие в Черно море след удара по Кримския мост"
    },
    "summary": "Moscow is dropping any plan to discuss a ceasefire covering energy infrastructure and Black Sea shipping following Ukraine’s strikes on the Crimean ...",
    "url": "https://shippingtelegraph.com/shipping-reports/moscow-drops-plan-for-energy-and-black-sea-truce-after-crimean-bridge-strike/",
@@ -8936,7 +8934,9 @@
    "lang": "bg",
    "title": "Никушор Дан: Черно море е под силен натиск заради атаки с дронове",
    "titles": {
-    "bg": "Никушор Дан: Черно море е под силен натиск заради атаки с дронове"
+    "bg": "Никушор Дан: Черно море е под силен натиск заради атаки с дронове",
+    "en": "Nicushor Dan: The Black Sea is under intense pressure due to drone attacks",
+    "ro": "Nicușor Dan: Marea Neagră se află sub o presiune puternică din cauza atacurilor cu drone"
    },
    "summary": "Черно море е подложено на силен натиск заради атаки с дронове, поражения по кораби и натиск върху критична инфраструктура. Това заяви румънският президент Никушор Дан по време на 15-ото издание на „Бу ...",
    "url": "https://budnaera.com/2026m/2026-11/26-11-20-48557.html",
@@ -10657,6 +10657,10 @@
     {
      "source": "Orlando Sentinel",
      "url": "https://www.orlandosentinel.com/2026/11/17/merchant-ship-sinks-black-sea-coast/"
+    },
+    {
+     "source": "The Baltimore Sun",
+     "url": "https://www.baltimoresun.com/2026/11/17/merchant-ship-sinks-black-sea-coast/"
     }
    ],
    "img_tried": true,
@@ -10708,6 +10712,32 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
+  },
+  {
+   "id": "8433e6fc7ce5",
+   "lang": "ro",
+   "title": "Ministrul Apărării, despre atacurile cu drone din Marea Neagră: „Este o amenințare care crește“",
+   "titles": {
+    "ro": "Ministrul Apărării, despre atacurile cu drone din Marea Neagră: „Este o amenințare care crește“"
+   },
+   "summary": "Ministrul Apărării, Ștefan Radu Oprea, spune că alertele de dronă din zona Tulcea și Sulina s-au înmulțit, amintind că, recent, patru nave au fost lovite lângă Sulina. Amenințarea afectează și ...",
+   "url": "https://stirileprotv.ro/stiri/politic/ministrul-apararii-despre-atacurile-cu-drone-din-marea-neagra-este-o-amenintare-care-creste.html",
+   "source": "Știrile PRO TV",
+   "published": "2026-11-17T02:41:00Z",
+   "fetched": "2026-11-29T02:57:24Z",
+   "image": "https://stirileprotv.ro/img/2026/11/17/084030/radu-oprea-armata-2-facebook-mapn.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1153%2C0%2C43&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.nZe1V1NDMO6okwk2wtRVHQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
   }
  ]
 }
