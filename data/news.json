@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:59:35Z",
+ "updated": "2026-11-29T15:55:55Z",
  "items": [
   {
    "id": "c804cde937a1",
@@ -46,6 +46,60 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "13f7f2a2b990",
+   "lang": "en",
+   "title": "Satellite imagery reveals Black Sea-style defenses at Libya’s Benghazi port",
+   "titles": {
+    "en": "Satellite imagery reveals Black Sea-style defenses at Libya’s Benghazi port",
+    "ro": "Imaginile din satelit dezvăluie sisteme de apărare similare celor de la Marea Neagră în portul Benghazi din Libia",
+    "bg": "Спътникови снимки разкриват укрепления, подобни на тези по Черно море, в либийското пристанище Бенгази"
+   },
+   "summary": "The outlet noted that the newly installed protective booms resemble those Russia uses at its Black Sea ports and near the bridge across the Kerch Strait. The satellite image also shows the Russian dry ...",
+   "url": "https://www.msn.com/en-us/news/other/satellite-imagery-reveals-black-sea-style-defenses-at-libya-s-benghazi-port/ar-AA2iu0M7",
+   "source": "The New Voice of Ukraine on MSN",
+   "published": "2026-11-29T07:32:00Z",
+   "fetched": "2026-11-29T15:53:45Z",
+   "image": "https://www.bing.com/th?id=ONUT.qRlcdAjj8MmXToxAICM2Bw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.qRlcdAjj8MmXToxAICM2Bw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "kerch"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3768581e3438",
+   "lang": "ro",
+   "title": "România vrea să lege Constanța de Odesa și porturile din Balcani printr-un nou coridor la Marea Neagră. Proiectul discutat la Bruxelles",
+   "titles": {
+    "ro": "România vrea să lege Constanța de Odesa și porturile din Balcani printr-un nou coridor la Marea Neagră. Proiectul discutat la Bruxelles",
+    "en": "Romania wants to link Constanța to Odessa and the ports in the Balkans via a new Black Sea corridor. The project was discussed in Brussels",
+    "bg": "Румъния иска да свърже Констанца с Одеса и пристанищата в Балканите чрез нов коридор към Черно море. Проектът беше обсъден в Брюксел"
+   },
+   "summary": "Constanța ar putea fi conectată cu Odesa printr-un nou coridor strategic la Marea Neagră, în cadrul unui proiect care vizează și legături cu porturile din Balcani. Planul este susținut în negocierile ...",
+   "url": "https://www.antena3.ro/be-eu/romania-vrea-sa-lege-constanta-de-odesa-si-porturile-din-balcani-printr-un-nou-coridor-la-marea-neagra-proiectul-discutat-la-bruxelles-813041.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-11-29T07:09:00Z",
+   "fetched": "2026-11-29T15:53:45Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/11/29/romania-vrea-sa-lege-constanta-de-odesa-si-porturile-din-balcani-printr-un-nou-coridor-la-marea-neagra-proiectul-discutat-la-bruxelles-1123213.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.1Rfn_yQvBCBUWtYW-Ij3XQ&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa",
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10296,31 +10350,6 @@
    "also": []
   },
   {
-   "id": "c3170956fbd8",
-   "lang": "bg",
-   "title": "Военният министър: Не е важно чии са дроновете в Черно море, ако те са заплаха за България",
-   "titles": {
-    "bg": "Военният министър: Не е важно чии са дроновете в Черно море, ако те са заплаха за България",
-    "en": "Defence Minister: It does not matter who owns the drones in the Black Sea, if they pose a threat to Bulgaria",
-    "ro": "Ministrul Apărării: Nu contează cui aparțin dronele din Marea Neagră, dacă acestea reprezintă o amenințare pentru Bulgaria"
-   },
-   "summary": "По думите му снимки на дронове са изпратени на съюзниците, но от тях все още не е получен отговор за произхода им ...",
-   "url": "https://webcafe.bg/bulgaria/voenniyat-ministar-ne-e-vazhno-chii-sa-dronovete-v-cherno-more-ako-te-sa-zaplaha-za-balgariya.html",
-   "source": "Webcafe.bg",
-   "published": "2026-11-18T07:38:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://static.webcafe.bg/uploads/images/77/0577/400577/1200x675.jpg?_=20260911121821",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.13bB2vw4IAerNug8BOfgzA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
    "id": "ef98f3158702",
    "lang": "en",
    "title": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened",
@@ -10620,6 +10649,10 @@
     {
      "source": "Флагман.Бг",
      "url": "https://www.flagman.bg/article/394425"
+    },
+    {
+     "source": "Webcafe.bg",
+     "url": "https://webcafe.bg/bulgaria/voenniyat-ministar-ne-e-vazhno-chii-sa-dronovete-v-cherno-more-ako-te-sa-zaplaha-za-balgariya.html"
     }
    ],
    "img_tried": true,
@@ -10681,7 +10714,9 @@
    "lang": "bg",
    "title": "Два кораба потънаха в Черно море за 24 часа: Въпросът за сигурността отново на дневен ред",
    "titles": {
-    "bg": "Два кораба потънаха в Черно море за 24 часа: Въпросът за сигурността отново на дневен ред"
+    "bg": "Два кораба потънаха в Черно море за 24 часа: Въпросът за сигурността отново на дневен ред",
+    "en": "Two ships sank in the Black Sea within 24 hours: The issue of safety is back on the agenda",
+    "ro": "Două nave s-au scufundat în Marea Neagră în decurs de 24 de ore: Problema securității revine în prim-plan"
    },
    "summary": "Два търговски кораба бяха атакувани и потънаха в Черно море в рамките на около 24 часа. Общо 31 моряци бяха спасени с участието на Военновъздушните сили.",
    "url": "https://novavarna.net/2026/11/18/%D0%B4%D0%B2%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D0%BF%D0%BE%D1%82%D1%8A%D0%BD%D0%B0%D1%85%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5-%D0%B7%D0%B0-24-%D1%87%D0%B0/",
@@ -10703,7 +10738,9 @@
    "lang": "bg",
    "title": "За 2 дни 2 потопени кораба в българските води на Черно море, спасиха 19 филипински моряци (Обзор)",
    "titles": {
-    "bg": "За 2 дни 2 потопени кораба в българските води на Черно море, спасиха 19 филипински моряци (Обзор)"
+    "bg": "За 2 дни 2 потопени кораба в българските води на Черно море, спасиха 19 филипински моряци (Обзор)",
+    "en": "Two ships sank in Bulgarian waters of the Black Sea within two days; 19 Filipino seafarers were rescued (Overview)",
+    "ro": "În decurs de două zile, două nave s-au scufundat în apele bulgare ale Mării Negre; 19 marinari filipinezi au fost salvați (Sinteză)"
    },
    "summary": "Капитанът съобщи за 4 удара, но не уточнява дали са от дронове За по-малко от две денонощия втори екипаж моряци бе спасен от български военни, след като корабът му бе ударен и потопен в българския уча ...",
    "url": "https://www.24chasa.bg/bulgaria/article/23949060",
@@ -10804,29 +10841,6 @@
      "url": "https://trumedia.ro/actualitate/o-nava-cisterna-gpl-romaniei-scufundata/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "dd341e355bff",
-   "lang": "en",
-   "title": "Two vessels sink in Black Sea as grain cargoes shift north",
-   "titles": {
-    "en": "Two vessels sink in Black Sea as grain cargoes shift north"
-   },
-   "summary": "Conflict in the Black Sea continues to spill over into the waters of neighbouring states after two cargoships sank off Bulgaria ...",
-   "url": "https://www.lloydslist.com/LL1159049/Two-vessels-sink-in-Black-Sea-as-grain-cargoes-shift-north",
-   "source": "Lloyd's List",
-   "published": "2026-11-17T10:54:00Z",
-   "fetched": "2026-11-26T09:22:37Z",
-   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/dry-bulk/2026-new-pictures/general-cargoship-betul-8_black-sea-casualty.png?rev=75de63a43d07496da1c045118c4ef6cc",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rfy1zCEDXE5mMBbPEgqVAA&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
