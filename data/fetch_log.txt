@@ -1,15 +1,15 @@
-[fetch]  32/ 44 kept  Google News en
-[fetch]  12/ 29 kept  Google News en
-[fetch]  24/ 49 kept  Google News en
-[fetch]   9/ 30 kept  Google News en
+[fetch]  34/ 51 kept  Google News en
+[fetch]  16/ 51 kept  Google News en
+[fetch]  23/ 48 kept  Google News en
+[fetch]   6/  9 kept  Google News en
 [fetch]  27/ 36 kept  Google News en
-[fetch]  18/ 47 kept  Google News en
-[fetch]  11/ 31 kept  Google News en
-[fetch]   8/ 30 kept  Google News ro
+[fetch]  11/ 27 kept  Google News en
+[fetch]  11/ 30 kept  Google News en
+[fetch]   8/ 31 kept  Google News ro
 [fetch]   7/ 15 kept  Google News ro
-[fetch]  10/ 28 kept  Google News ro
+[fetch]   6/ 19 kept  Google News ro
 [fetch]   8/ 11 kept  Google News ro
-[fetch]  16/ 62 kept  Google News bg
+[fetch]  15/ 61 kept  Google News bg
 [fetch]   5/ 14 kept  Google News bg
 [fetch]   3/ 22 kept  Google News bg
 [fetch]   2/  8 kept  Google News en
@@ -17,13 +17,13 @@
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  1 kept  Google News en
-[fetch]   0/  7 kept  Google News en
+[fetch]   0/  6 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
-[fetch]   0/  0 kept  Splash247
+[fetch]   0/ 10 kept  Splash247
 [fetch]   1/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
@@ -36,37 +36,37 @@
 [fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
 [fetch]  12/ 12 kept  Bing News en
+[fetch]  11/ 11 kept  Bing News en
 [fetch]   7/ 11 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
-[fetch]   7/  8 kept  Bing News en
-[fetch]   9/ 12 kept  Bing News ro
+[fetch]   8/  8 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
 [fetch]  10/ 11 kept  Bing News bg
-[fetch]   9/ 11 kept  Bing News en
-[fetch]   8/  8 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
+[fetch]   8/  8 kept  Bing News en
+[fetch]   3/  9 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]  11/ 12 kept  Bing News ro
 [fetch]   3/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News ro
-[fetch]  12/ 12 kept  Bing News bg
+[fetch]  11/ 12 kept  Bing News bg
 [fetch]   6/ 12 kept  Bing News bg
-[fetch]   1/  4 kept  Bing News bg
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   3/  9 kept  Bing News bg
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   2/ 11 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   3/ 11 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
 [fetch]   7/ 11 kept  Bing News en
-[fetch]  12/ 12 kept  Bing News ro
-[fetch]  10/ 11 kept  Bing News ro
-[fetch]   7/ 11 kept  Bing News bg
+[fetch]  11/ 12 kept  Bing News ro
+[fetch]  11/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News bg
 [fetch]   3/ 10 kept  Bing News bg
 [fetch]   4/ 12 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   1/ 11 kept  Bing News en
+[fetch]   1/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
@@ -74,8 +74,8 @@
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[images] 0/0 pictures found
-[images] verified 1: 0 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 132798 chars
-[news] +20 new, 400 total, 13 from the last 24 h, newest 2026-11-28T16:35:55Z
+[images] 1/1 pictures found
+[images] verified 1: 1 usable on the site
+[deepl] translated 8 headlines, used this month ≈ 133582 chars
+[news] +18 new, 400 total, 12 from the last 24 h, newest 2026-11-28T16:35:55Z
 [weather] 8/8 ports updated

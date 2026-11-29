@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:52:57Z",
+ "updated": "2026-11-29T01:21:48Z",
  "items": [
   {
    "id": "2160b81672b4",
@@ -70,6 +70,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e114a14a65df",
+   "lang": "en",
+   "title": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
+   "titles": {
+    "en": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
+    "ro": "Kievul caută să obțină un armistițiu în regiunea Mării Negre, în timp ce Rusia își intensifică cererile privind petrolul",
+    "bg": "Киев се стреми към примирие в Черно море, докато Русия настоява за удовлетворяване на изискванията си за петрол"
+   },
+   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
+   "url": "https://radiomoldova.md/p/90810",
+   "source": "radiomoldova",
+   "published": "2026-11-28T09:26:00Z",
+   "fetched": "2026-11-29T01:19:03Z",
+   "image": "https://storage.radiomoldova.md/images/b667e23e-a0b5-4655-abb7-f74866d0651c.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pzh5_WcxUsewpboLcyYuwA&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -318,6 +344,10 @@
     {
      "source": "RFI",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMDh3dDRnREdkS0RmS3ZPbDg4X20zRmxYcDJ0d2dBWFMxTTZVZ1h4NFVsSUNqSVN6LS1nX0JoWGlYSndJTWpFYzlrR3F2eWpwbHNKMVlFZEt1cUhJdnF6bTNJSFlxdWRwd29pREJhVGxVY3M0NzNaOFpMNmNpQ1YyNlpSTXNKMU9MWGZQTEE0a1ZBM0ZienNZcWU1Mkc5QVdEZEtFRUVQc3VFTEltR2g1bV85MkZlWmlQWWYzcGFuTjl5Z2YxckZFLTBnNFU1TVFQVk1ZRUhR?oc=5"
+    },
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3407913/"
     }
    ],
    "img_tried": true,
@@ -8583,7 +8613,9 @@
    "lang": "bg",
    "title": "Москва с неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море",
    "titles": {
-    "bg": "Москва с неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море"
+    "bg": "Москва с неочакван ход към Анкара: Русия предлага споразумение за сигурността в Черно море",
+    "en": "Moscow makes an unexpected move towards Ankara: Russia proposes a security agreement for the Black Sea",
+    "ro": "Moscova face o mișcare neașteptată față de Ankara: Rusia propune un acord privind securitatea în Marea Neagră"
    },
    "summary": "Русия е готова да постигне споразумение с Турция и да предприеме съвместни стъпки за гарантиране на безопасното корабоплаване в Черно море. Това заяви руският посланик в Анкара Сергей Вершинин в ...",
    "url": "https://fakti.bg/world/1102775-moskva-s-neochakvan-hod-kam-ankara-rusia-predlaga-sporazumenie-za-sigurnostta-v-cherno-more",
@@ -8606,7 +8638,9 @@
    "lang": "ro",
    "title": "Bulgaria nu poate distruge dronele care atacă navele din Marea Neagră din cauza unor limitări tehnico-militare",
    "titles": {
-    "ro": "Bulgaria nu poate distruge dronele care atacă navele din Marea Neagră din cauza unor limitări tehnico-militare"
+    "ro": "Bulgaria nu poate distruge dronele care atacă navele din Marea Neagră din cauza unor limitări tehnico-militare",
+    "en": "Bulgaria is unable to shoot down the drones attacking ships in the Black Sea due to technical and military constraints",
+    "bg": "България не може да унищожи дроновете, които атакуват корабите в Черно море, поради технически и военни ограничения"
    },
    "summary": "Premierul Rumen Radev a relatat presei că Bulgaria nu este, în prezent, în măsură să distrugă dronele care atacă nave în Marea Neagră, din cauza unor limitări tehnico-militare. Bulgaria colaborează cu ...",
    "url": "https://www.ziaruldeiasi.ro/stiri/bulgaria-nu-poate-distruge-dronele-care-ataca-navele-din-marea-neagra-din-cauza-unor-limitari-tehnico-militare--1912238.html",
@@ -8660,7 +8694,9 @@
    "lang": "ro",
    "title": "VIDEO Cinci bărbați, reținuți într-un dosar de contrabandă cu motorină în Portul Constanța. Percheziții la Constanța, Năvodari și Cumpăna",
    "titles": {
-    "ro": "VIDEO Cinci bărbați, reținuți într-un dosar de contrabandă cu motorină în Portul Constanța. Percheziții la Constanța, Năvodari și Cumpăna"
+    "ro": "VIDEO Cinci bărbați, reținuți într-un dosar de contrabandă cu motorină în Portul Constanța. Percheziții la Constanța, Năvodari și Cumpăna",
+    "en": "VIDEO: Five men arrested in connection with a diesel smuggling case at the Port of Constanța. Searches carried out in Constanța, Năvodari and Cumpăna",
+    "bg": "ВИДЕО: Пет мъже са задържани по дело за контрабанда на дизелово гориво в пристанището на Констанца. Проведени са обиски в Констанца, Наводари и Кумпана"
    },
    "summary": "Cinci bărbați au fost reținuți pentru 24 de ore, în urma unor percheziții domiciliare desfășurate joi, 19 noiembrie, în municipiul Constanța, orașul Năvodari și comuna Cumpăna, într-un dosar penal de ...",
    "url": "https://www.ctnews.ro/video-cinci-barbati-retinuti-intr-un-dosar-de-contrabanda-cu-motorina-in-portul-constanta-perchezitii-la-constanta-navodari-si-cumpana/",
@@ -10664,29 +10700,6 @@
    "fetched": "2026-11-25T13:50:37Z",
    "image": "https://maritime-executive.com/media/images/article/Photos/Wreckage_Salvage/Emil-drifting-Bulgaria.jpg",
    "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "9086c87ba887",
-   "lang": "en",
-   "title": "Seafarers injured as two vessels struck in Black Sea off Bulgaria",
-   "titles": {
-    "en": "Seafarers injured as two vessels struck in Black Sea off Bulgaria"
-   },
-   "summary": "Two merchant vessels have sunk following reported drone attacks in the Black Sea, with several seafarers injured and 31 crew rescued.",
-   "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
-   "source": "Seatrade Maritime",
-   "published": "2026-11-17T06:08:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.6EHkT9rUtUyDQbb6KpFYvw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6EHkT9rUtUyDQbb6KpFYvw&pid=News",
    "topics": [
     "attacks",
     "shipping"
