@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T14:15:48Z",
+ "updated": "2026-11-29T14:59:35Z",
  "items": [
+  {
+   "id": "c804cde937a1",
+   "lang": "bg",
+   "title": "Румъния затвори пристанищата си в Черно море заради бурно време и студове",
+   "titles": {
+    "bg": "Румъния затвори пристанищата си в Черно море заради бурно време и студове",
+    "en": "Romania has closed its Black Sea ports due to stormy weather and freezing temperatures",
+    "ro": "România și-a închis porturile de la Marea Neagră din cauza vremii nefavorabile și a frigului"
+   },
+   "summary": "Черноморските пристанища на Румъния са затворени заради бурно и студено време, което ще се влошава. Снеговалежи и силни ветрове създадоха проблеми в няколко региона на страната през нощта срещу неделя. Движението по републикански път в...",
+   "url": "https://www.dnevnik.bg/skorost/2026/11/29/4985893_rumuniia_zatvori_pristanishtata_si_v_cherno_more/?ref=rss",
+   "source": "Дневник",
+   "published": "2026-11-29T14:14:00Z",
+   "fetched": "2026-11-29T14:56:54Z",
+   "image": "https://img.dnevnik.bg/shimg/zx350c_4985896.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "1aa8eadcf76b",
    "lang": "bg",
@@ -1375,6 +1400,29 @@
    "image": "",
    "fallback_image": "",
    "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "561a69536dff",
+   "lang": "en",
+   "title": "Cargo ship strike in Black Sea kills 1, Russia open to Black Sea talks",
+   "titles": {
+    "en": "Cargo ship strike in Black Sea kills 1, Russia open to Black Sea talks"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2NiU0NreWUzQlFUbmpXVFJ1bUhReFJNbWlmMXhsVDNHRjBGQzAxbHdsNmlaYTZvaGhJQWs0MXVBNUE1Wld5OWxJS1ltOXgtWWowcHBoeERZYTZUVzh4U0RZTERKd0VrWEh1MFVNNUVrVnFadzFHeWhnVV81QTBTVHpfYjdXZ05yaDctZ3FtdmRYbU4yS1hJQjQ5NEp2SlZWNHNKa0tYWEtvbUtXeWt5SDFsMU5VUQ?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-11-27T08:00:00Z",
+   "fetched": "2026-11-29T14:56:54Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
@@ -9741,30 +9789,6 @@
    "img_checked": true
   },
   {
-   "id": "d7cbc1a57167",
-   "lang": "bg",
-   "title": "Мирчев поиска КСНС и план за Черно море, атакува позицията на Радев за Русия",
-   "titles": {
-    "bg": "Мирчев поиска КСНС и план за Черно море, атакува позицията на Радев за Русия",
-    "en": "Mirchev called for a meeting of the National Security and Defence Council and a plan for the Black Sea, and criticised Radev’s stance on Russia",
-    "ro": "Mirchev a solicitat o reuniune a Consiliului Superior de Securitate Națională (CSNS) și un plan privind Marea Neagră, criticând poziția lui Radev față de Rusia"
-   },
-   "summary": "Ивайло Мирчев разкритикува президента Румен Радев за липса на стратегия за сигурност в Черно море и поиска свикване на КСНС за морската отбрана.",
-   "url": "https://eurocom.bg/2026/11/19/mirchev-poiska-ksns-i-plan-za-cherno-more-atakuva-pozitsiyata-na-radev-za-rusiya/",
-   "source": "eurocom",
-   "published": "2026-11-19T08:24:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://eurocom.bg/wp-content/uploads/2026/11/bgnes-12982364-1600x900.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NXBjdMWJ65Q6iu3YN0gsoA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
    "id": "5a6278bb5095",
    "lang": "ro",
    "title": "FOTO.Gruparea navală MCM Black Sea, escală în Portul Constanța",
@@ -10538,14 +10562,21 @@
    "places": [],
    "img_tried": true,
    "img_checked": true,
-   "also": []
+   "also": [
+    {
+     "source": "eurocom",
+     "url": "https://eurocom.bg/2026/11/19/mirchev-poiska-ksns-i-plan-za-cherno-more-atakuva-pozitsiyata-na-radev-za-rusiya/"
+    }
+   ]
   },
   {
    "id": "aaa6ba0e5c3f",
    "lang": "bg",
    "title": "Атаки срещу кораби в Черно море: Експерти призоваха за по-твърди действия от България и Румъния",
    "titles": {
-    "bg": "Атаки срещу кораби в Черно море: Експерти призоваха за по-твърди действия от България и Румъния"
+    "bg": "Атаки срещу кораби в Черно море: Експерти призоваха за по-твърди действия от България и Румъния",
+    "en": "Attacks on ships in the Black Sea: Experts have called for tougher action from Bulgaria and Romania",
+    "ro": "Atacuri împotriva navelor din Marea Neagră: Experții au solicitat măsuri mai ferme din partea Bulgariei și a României"
    },
    "summary": "Бившият заместник-министър на отбраната Йордан Божилов предложи операция на Европейския съюз за защита на търговското корабоплаване, подобна на тази в Червено море ...",
    "url": "https://btvnovinite.bg/predavania/tazi-sutrin/ataki-sreshtu-korabi-v-cherno-more-eksperti-prizovaha-za-po-tvardi-dejstvija-ot-balgarija-i-rumanija.html",
@@ -10568,7 +10599,9 @@
    "lang": "bg",
    "title": "Изслушват военния министър за поразените кораби в Черно море",
    "titles": {
-    "bg": "Изслушват военния министър за поразените кораби в Черно море"
+    "bg": "Изслушват военния министър за поразените кораби в Черно море",
+    "en": "Defence Minister to be questioned over the ships sunk in the Black Sea",
+    "ro": "Ministrul Apărării este audiat în legătură cu navele avariate din Marea Neagră"
    },
    "summary": "Продължават разследванията на атаките с дронове срещу кораби в българските териториални води на Черно море. Броят на ударените плавателни съдове вече е сед... Прочетете цялата новина тук на Vesti.bg ...",
    "url": "https://www.vesti.bg/bulgaria/izslushvat-voenniia-ministyr-za-porazenite-korabi-v-cherno-more-6276547",
@@ -10597,7 +10630,9 @@
    "lang": "en",
    "title": "Black Sea: tanker engulfed in flames. The vessel’s captain: “We were hit by drones”",
    "titles": {
-    "en": "Black Sea: tanker engulfed in flames. The vessel’s captain: “We were hit by drones”"
+    "en": "Black Sea: tanker engulfed in flames. The vessel’s captain: “We were hit by drones”",
+    "ro": "Marea Neagră: un petrolier cuprins de flăcări. Căpitanul navei: „Am fost loviți de drone”",
+    "bg": "Черно море: танкер обхванат от пламъци. Капитанът на кораба: „Бяхме ударени от дронове“"
    },
    "summary": "The gas tanker Gas Husky was struck in the Black Sea off the coast of Bulgaria, sustaining serious damage that caused it to sink. All 19 crew members were rescued by the Bulgarian authorities.",
    "url": "https://www.repubblica.it/en/world/2026/11/18/video/black_sea_alleged_drone_attack_on_a_gas_tanker__the_vessel_engulfed_in_flames-425732546/",
@@ -10794,29 +10829,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "fee7df7b56a4",
-   "lang": "en",
-   "title": "EU targets threefold rise in Middle Corridor freight by 2030 amid Black Sea security threats",
-   "titles": {
-    "en": "EU targets threefold rise in Middle Corridor freight by 2030 amid Black Sea security threats"
-   },
-   "summary": "The European Union aims to triple freight volumes along the Middle Corridor by 2030, cutting transit times between Europe and Asia as growing security threats in the Black Sea raise concerns over ...",
-   "url": "https://anewz.tv/region/central-asia/26848/eu-aims-to-triple-middle-corridor-freight-by-2030/news",
-   "source": "anewz",
-   "published": "2026-11-17T10:44:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://anewz.tv/data/images/2026-11-17/39551_9ea875d9c49697f87d66dc0dca724e9114d91a8a5db79e3d14498d9f2a1a0aea-1280x720-1_gd.jpeg?t=1794929981",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
