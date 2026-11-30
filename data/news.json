@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-30T13:32:47Z",
+ "updated": "2026-11-30T15:19:29Z",
  "items": [
+  {
+   "id": "4b0062517d83",
+   "lang": "bg",
+   "title": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
+   "titles": {
+    "bg": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
+    "en": "Russia struck a cargo ship carrying military supplies for Ukraine in the Black Sea",
+    "ro": "Rusia a lovit în Marea Neagră o navă de marfă care transporta bunuri militare destinate Ucrainei"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Cb1NLNDdyUGZLVllXRTc3d0ZqaWRYV2JHRVVVVmVRakd6eTBMb1lIbnhlQ2hFUC1IeVZhd2JXMTJyNE0yQ2R6Z2JFdmxZN3FVU3I3TU0xenNKZUEyWTBlVWhlYw?oc=5",
+   "source": "www.24chasa.bg",
+   "published": "2026-11-30T14:59:00Z",
+   "fetched": "2026-11-30T15:16:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "4a0b484af022",
    "lang": "en",
@@ -286,6 +309,31 @@
    "img_checked": true
   },
   {
+   "id": "ef5951cb9e25",
+   "lang": "bg",
+   "title": "Бойко Ноев: България има право да сваля дронове в Черно море, но няма политическа воля",
+   "titles": {
+    "bg": "Бойко Ноев: България има право да сваля дронове в Черно море, но няма политическа воля",
+    "en": "Boyko Noev: Bulgaria has the right to shoot down drones in the Black Sea, but there is no political will to do so",
+    "ro": "Boiko Noev: Bulgaria are dreptul să doboare drone în Marea Neagră, dar nu există voință politică"
+   },
+   "summary": "Бившият министър на отбраната Бойко Ноев анализира сигурността в Черно море, предлага мисия на ЕС и критикува позицията на Румен Радев за дроновете и Украйна.",
+   "url": "https://eurocom.bg/2026/11/30/boyko-noev-balgariya-ima-pravo-da-svalya-dronove-v-cherno-more-no-nyama-politicheska-volya/",
+   "source": "eurocom",
+   "published": "2026-11-29T18:39:00Z",
+   "fetched": "2026-11-30T15:16:43Z",
+   "image": "https://eurocom.bg/wp-content/uploads/2026/11/ek-local-b965b249-d9ef-41c1-bad1-759a16d54e9a-1600x900.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7m-FlGpH4ovvcBPn01nrJg&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "90f77df76a10",
    "lang": "ro",
    "title": "Haine, încălțăminte și accesorii de 52 de milioane de lei au fost descoperite în Portul Constanța. Unde ar fi ajuns marfa",
@@ -462,29 +510,6 @@
    "img_checked": true
   },
   {
-   "id": "d78bd9364e69",
-   "lang": "ro",
-   "title": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
-   "titles": {
-    "ro": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
-    "en": "Maritime alert in the Black Sea: The oil tanker KAIROS has run aground on the rocks near Sozopol",
-    "bg": "Морска тревога в Черно море: Нефтеният танкер „КАИРОС“ се е разбил в скалите в близост до Созопол"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTJBNUNkUXRrNTIyRnZBb3NWdHh1UUVuU1phV2NfY09aX3B0NndFM0lHS1psTG1ycWNDYW82U0V0SGFMZVdldmRCaWxtUTJTMm5IbXR0bU95NnRsZVRJZmZKdlA2VTRvcF90bkpqSGlVZ2Y4QXpvQVhrRnRvV0dqVksyYlJLSGdMWktUVjh4SHlnQTdjV3pxbmxHZlNqREtOdDRxbVJjV1JVWDZHUnl0QUhKeW16Z2xaRzhoUDh2TFI5OHZ2b1VfSzNiM2xMdFotd004?oc=5",
-   "source": "Radio Constanța",
-   "published": "2026-11-29T08:46:48Z",
-   "fetched": "2026-11-30T12:12:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "13f7f2a2b990",
    "lang": "en",
    "title": "Satellite imagery reveals Black Sea-style defenses at Libya’s Benghazi port",
@@ -624,6 +649,10 @@
     {
      "source": "Wake Up Singapore",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1waFpGUXZpby0yUS1YNGxzTHhDSHFmOU45WW5Fa2RPVF9uOGxBRlE3SWlRS0ltUXhJQlAzOXI1UU1UR1ZPTW9sRWdoOUN2TGN2bVRjQWtBeElDekpKLWdN?oc=5"
+    },
+    {
+     "source": "Radio Constanța",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTJBNUNkUXRrNTIyRnZBb3NWdHh1UUVuU1phV2NfY09aX3B0NndFM0lHS1psTG1ycWNDYW82U0V0SGFMZVdldmRCaWxtUTJTMm5IbXR0bU95NnRsZVRJZmZKdlA2VTRvcF90bkpqSGlVZ2Y4QXpvQVhrRnRvV0dqVksyYlJLSGdMWktUVjh4SHlnQTdjV3pxbmxHZlNqREtOdDRxbVJjV1JVWDZHUnl0QUhKeW16Z2xaRzhoUDh2TFI5OHZ2b1VfSzNiM2xMdFotd004?oc=5"
     }
    ],
    "img_tried": true,
@@ -1775,6 +1804,29 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5f0ed40fe588",
+   "lang": "en",
+   "title": "‘Far Beyond the Black Sea’: Russia’s Satellite Network Could Extend Its Drone Reach",
+   "titles": {
+    "en": "‘Far Beyond the Black Sea’: Russia’s Satellite Network Could Extend Its Drone Reach",
+    "ro": "„Mult dincolo de Marea Neagră”: Rețeaua de sateliți a Rusiei ar putea extinde raza de acțiune a dronelor sale",
+    "bg": "„Далеч отвъд Черно море“: Руската спътникова мрежа може да разшири обхвата на дроновете ѝ"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5Z3pLbS1BWWtKU25VdEtqMlJzbE9TTUhKQTYycXJRcG5VWV9sb2FEZzJTUHRlZWVab25qQmltbVUxYlZrdTYwZVdZdw?oc=5",
+   "source": "Kyiv Post",
+   "published": "2026-11-27T12:45:31Z",
+   "fetched": "2026-11-30T15:16:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -6181,7 +6233,9 @@
    "lang": "bg",
    "title": "Черно море стана най-смъртоносната зона за корабоплаване: Над 570 поразени кораба и 40 загинали моряци",
    "titles": {
-    "bg": "Черно море стана най-смъртоносната зона за корабоплаване: Над 570 поразени кораба и 40 загинали моряци"
+    "bg": "Черно море стана най-смъртоносната зона за корабоплаване: Над 570 поразени кораба и 40 загинали моряци",
+    "en": "The Black Sea has become the deadliest area for shipping: over 570 ships damaged and 40 seafarers killed",
+    "ro": "Marea Neagră a devenit cea mai periculoasă zonă pentru navigație: peste 570 de nave avariate și 40 de marinari decedați"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3BOMDJ2Yk9fNkhkZjNkazRQT3ZUT09XTFhUdGh0VDNtbEVqZnJZU0pCbG5OUkp0TllnZEg3ai02TXZpNGMxektWZHJNX1NWYWxVVThfRnAzbnRHSkNYLWl6QkV3VjV0YTFiUEt2QkVMZWtNZjhER3AteUdpNHlzdXR4WVpWcUVrRWxQc19NRElmdXNXNWYtMTVhVm4?oc=5",
@@ -10835,58 +10889,6 @@
    "topics": [
     "policy",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1cede4c0d04d",
-   "lang": "ro",
-   "title": "Libertatea Ştiri Știri România În ciuda atacurilor dese asupra navelor din Marea Neagră, traficul maritim către și dinspre România crește, dar exportul de cereale ...",
-   "titles": {
-    "ro": "Libertatea Ştiri Știri România În ciuda atacurilor dese asupra navelor din Marea Neagră, traficul maritim către și dinspre România crește, dar exportul de cereale ...",
-    "en": "Libertatea News Romania News Despite frequent attacks on ships in the Black Sea, maritime traffic to and from Romania is increasing, but grain exports ...",
-    "bg": "Libertatea Новини Новини от Румъния Въпреки честите нападения срещу кораби в Черно море, морският трафик към и от Румъния нараства, но износът на зърнени култури ..."
-   },
-   "summary": "Aflat la reuniunea miniștrilor de Externe și ai Apărării din Uniunea Europeană, ministrul Apărării, Radu Oprea, a spus, marți, 18 noiembrie, că „în zona noastră este o amenințare care crește”, iar sit ...",
-   "url": "https://www.libertatea.ro/stiri/in-ciuda-atacurilor-dese-asupra-navelor-din-marea-neagra-traficul-maritim-catre-si-dinspre-romania-creste-dar-exportul-de-cereale-ucrainene-prin-portul-constanta-a-scazut-dramatic-0k9mtkp",
-   "source": "Libertatea",
-   "published": "2026-11-18T13:08:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.xZx3K95JL1urTiFSpNjbyQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xZx3K95JL1urTiFSpNjbyQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "c1681c9f1075",
-   "lang": "ro",
-   "title": "UE oferă 50 de milioane de euro pentru securitatea la Marea Neagră, plus 10 milioane de euro pentru capacitățile de căutare și salvare ale României. Ministrul Oprea cere ...",
-   "titles": {
-    "ro": "UE oferă 50 de milioane de euro pentru securitatea la Marea Neagră, plus 10 milioane de euro pentru capacitățile de căutare și salvare ale României. Ministrul Oprea cere ...",
-    "en": "The EU is providing 50 million euros for security in the Black Sea, plus 10 million euros for Romania’s search and rescue capabilities. Minister Oprea is calling for ...",
-    "bg": "ЕС отпуска 50 милиона евро за сигурността в Черно море, както и 10 милиона евро за капацитета на Румъния в областта на търсенето и спасяването. Министър Опреа изисква ..."
-   },
-   "summary": "Ministrul român al Apărării, Radu Oprea, aflat la Bruxelles, a prezentat importanța strategică a Mării Negre pentru securitatea europeană și euroatlantică și a subliniat ''necesitatea asigurării liber ...",
-   "url": "https://ziare.com/atacuri-marea-neagra/flota-fantoma-2048554",
-   "source": "Ziare.com",
-   "published": "2026-11-18T11:14:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://s2.ziareromania.ro/?mmid=9b3d656afe830b31fb",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.JO1f3d1qySaFgXcDTtKgNw&pid=News",
-   "topics": [
-    "policy",
-    "insurance"
    ],
    "places": [],
    "also": [],
