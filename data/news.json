@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:18:45Z",
+ "updated": "2026-11-30T20:15:44Z",
  "items": [
   {
    "id": "d22c10a95204",
@@ -48,6 +48,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c844551d6f32",
+   "lang": "en",
+   "title": "Ukraine considers grain transit through Belarus to Baltic ports - Reuters",
+   "titles": {
+    "en": "Ukraine considers grain transit through Belarus to Baltic ports - Reuters",
+    "ro": "Ucraina ia în considerare tranzitul cerealelor prin Belarus către porturile baltice - Reuters",
+    "bg": "Украйна обмисля транзитно преминаване на зърно през Беларус към пристанищата на Балтийско море – Ройтерс"
+   },
+   "summary": "Ukraine is considering the possibility of transporting grain by rail through Belarus to Baltic ports, as Russia has blocked the \"corridor\" for exports in the Black Sea, according to Reuters. New grain ...",
+   "url": "https://www.msn.com/en-us/news/other/ukraine-considers-grain-transit-through-belarus-to-baltic-ports-reuters/ar-AA2iyGXT",
+   "source": "RBC Ukraine on MSN",
+   "published": "2026-11-30T11:32:48Z",
+   "fetched": "2026-11-30T20:13:34Z",
+   "image": "https://www.bing.com/th?id=ONUT.RgpN0knIXPXAkluLy6bU2w&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RgpN0knIXPXAkluLy6bU2w&pid=News",
+   "topics": [
+    "shipping",
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -280,31 +306,6 @@
      "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-o-primeste-miercuri-la-cotroceni-pe-presedinta-bulgariei-iliana-iotova-securitatea-la-marea-neagra-pe-agenda-discutiilor-4058233"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "0c7ccf9f5cce",
-   "lang": "bg",
-   "title": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
-   "titles": {
-    "bg": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
-    "en": "Explosion in the Black Sea: Russia strikes a ship carrying military supplies for Ukraine",
-    "ro": "Explozie în Marea Neagră: Rusia a lovit o navă care transporta mărfuri militare destinate Ucrainei"
-   },
-   "summary": "Русия атакува и порази пореден товарен кораб в Черно море. Според Москва корабът е превозвал стоки с двойно предназначение за украинската армия. Това съобщи ...",
-   "url": "https://www.marica.bg/svqt/vzriv-v-cherno-more-rusiq-udari-korab-s-voenni-stoki-za-ukrayna",
-   "source": "Марица",
-   "published": "2026-11-30T00:00:00Z",
-   "fetched": "2026-11-30T19:15:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -938,6 +939,10 @@
     {
      "source": "marica.bg",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVgxM1VLS2ZDSFpTTGZiMjV3RUhPRXhVbGQ3Q3poM0k4TDB5VjUwT0FRX1o2RGt3ZHU4OXNQdDFBUk4zdlY4SUN6NnhpaUZMYno2YW1RaWZWQnYtTjlyQTU5SHU5Zi1YdC1qS2xvV2pRNXU3cVp4RGRrNnNFZHh6NHQyRWdERnc3UjZKOE05NEt3eUIxWll5Qkt30gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5"
+    },
+    {
+     "source": "Марица",
+     "url": "https://www.marica.bg/svqt/vzriv-v-cherno-more-rusiq-udari-korab-s-voenni-stoki-za-ukrayna"
     }
    ],
    "img_checked": true,
@@ -6559,38 +6564,6 @@
    "also": []
   },
   {
-   "id": "29b05e47de6b",
-   "lang": "ro",
-   "title": "Alertă pe Dunăre și în Marea Neagră. Nave militare, elicoptere și avioane NATO caută mine marine și fragmente de drone",
-   "titles": {
-    "ro": "Alertă pe Dunăre și în Marea Neagră. Nave militare, elicoptere și avioane NATO caută mine marine și fragmente de drone",
-    "en": "Alert on the Danube and in the Black Sea. NATO warships, helicopters and aircraft are searching for sea mines and drone debris",
-    "bg": "Тревога по река Дунав и в Черно море. Военни кораби, хеликоптери и самолети на НАТО търсят морски мини и части от дронове"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONmcwRHRFWGNWSkFDZHJ0bHNIUjVKOVR6c1ZHaTJQNEM5djZLaElLQWRLR0tDaHBvcGRQclJwb3ZhUEJMUWo0NjRCdGV1eEtuS0xBUGtlUV8td1FXaWswT2VKQnpad0U5LVU2MUtLXzI5MzVESjBOU2JzN0JybXVFVHVER2lCaml6cFFtby1MUUc0UW9aZkNHekFZVk1UOW56Nm11SmhDMm9ySUwtZml6V2k5Tm93ajh5dUlIZmpFNFpieDk4eDUtRXVwbXBLTGRhajBzRw?oc=5",
-   "source": "Constanța 100%",
-   "published": "2026-11-23T17:10:14Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "FocusPress",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPM0JPUkptM0hXT2dlYVNWbjY1R2hROExRcTNLeklQTW9rU0NhUEZaTl9feFhVd3BYbVE1SWtETTNta2dRNzBaRC00RFk5UWpFN2s0OUNVcURhRmxFZW1RMzl6TkFIUXZMQ3Y0WWwxaWx6eE4wanBUaFJfTVhIbkRNTDV6UUhIblBiWEhzWWtQUTlIVllKQzQ5UG4zU0g2bXdISmhtQXp1c3RHMUk1WWtCbW5wTy1UQWhKU01PTElhMzEtS19KUVFSNUVUbGp2UXk4clBLazl3b2JOQWZnUG9uNzRXMmNQWnZ2OFJZeUpaYkZHR2FBOVV3ZVRKSEM1V2Q5d0pPVW16d1VBMW9LV1NV?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "7959d2f4d781",
    "lang": "en",
    "title": "Russia rules out new Black Sea grain deal at UN meeting",
@@ -6637,7 +6610,9 @@
    "lang": "ro",
    "title": "Traficul maritim în Marea Neagră românească, dar și în zona economică, afectat de 4 nave străine scufundate sau eșuate. 3 au fost atacate de drone, iar a patra a suferit o explozie",
    "titles": {
-    "ro": "Traficul maritim în Marea Neagră românească, dar și în zona economică, afectat de 4 nave străine scufundate sau eșuate. 3 au fost atacate de drone, iar a patra a suferit o explozie"
+    "ro": "Traficul maritim în Marea Neagră românească, dar și în zona economică, afectat de 4 nave străine scufundate sau eșuate. 3 au fost atacate de drone, iar a patra a suferit o explozie",
+    "en": "Maritime traffic in the Romanian Black Sea, as well as in the exclusive economic zone, has been disrupted by four foreign vessels that have sunk or run aground. Three were attacked by drones, whilst the fourth suffered an explosion",
+    "bg": "Морският трафик в румънската част на Черно море, както и в икономическата зона, е засегнат от 4 чуждестранни кораба, потънали или заседнали. Три от тях са били атакувани от дронове, а четвъртият е претърпял експлозия"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR3ZMWFl1VzFpNUlrbGhCSnluRUh1UTBPaWpjdXVueHNNM1lRb2ZzR0h6b2Z5UVdpdTB5MGM4bEZHN3BXRm9ORWllTHZEZFBWcHlsanZBUWE2eW9oNWRlWGFTNE5CWFN3OE8wclZuVHJETWF1Q1o0cEtSVWhzcXhUbkh5N2JxdzhGUi0wQUZ4YXZ3bG5Ybk84WnVJcklWMHNDdVM2Snh0dFVnNE1ycGZEMVRMdkg0YS1DY2RiLTNLajRDVWlBUEUwTGozUkh0VkhzQ2xRYUJ5SnlUUE5JWThYRG9iZGxPcUdRbTM5NVRCdUR0dGh6dUxsRWlUcVRFNWRWTGxvNG1iVjZwb2FOV2xCVzZncTZTQQ?oc=5",
@@ -6659,7 +6634,9 @@
    "lang": "en",
    "title": "23 Indians Killed in West Asia Conflict, Five Dead in Black Sea Shipping Attacks",
    "titles": {
-    "en": "23 Indians Killed in West Asia Conflict, Five Dead in Black Sea Shipping Attacks"
+    "en": "23 Indians Killed in West Asia Conflict, Five Dead in Black Sea Shipping Attacks",
+    "ro": "23 de indieni au fost uciși în conflictul din Asia de Vest, iar cinci persoane au murit în atacurile asupra navelor din Marea Neagră",
+    "bg": "23 индийци загинаха при конфликта в Западна Азия, пет души загинаха при нападения срещу кораби в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2tKUWdGZHpTaTdJWEcxaXhJVFRPLXR1cjJybjZvUk5XOHZNa0xzVDZ5MTBHdG5KYkVqZDBIVzlHVzF2T3pUTUJ6Qk1zY1BLb2tETFVrY1gxRmtlaVVBNGluUEM4ZlRjSVZQa3VHQ093NmlzMFNKRTRPUU1CVDBJMUNvYV81U0RqYzZsdmFzNW5CcHpqT3ZuLUNGUlhMNUFOUlBtRHRrU0VLSjN2?oc=5",
@@ -7679,6 +7656,10 @@
     {
      "source": "ZIUA de Constanta",
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVjlyY2N5NDFMbjNDRFo0QU4yTEg0U0NCSW5aT2tDVjc5MXNxZ21YcXJ2YVYtQTRDcGJ6RENNUnJ3aTFCYmRiaklqU0JNakN3SHRfd2JHcVE3UEFTc1RvVkNqbW12bFBoR3owRVJCNnROa1RIXzRxSW9Pd2xGMHRqWS00MHhmSjhtaEI1QVhWZUQwV3NVRWZRU2ZYR2VSSTNibTI1ZmRPdG82WjZneDByVVBIWlFidExjLXVXVGRsLXRhVVpUby1rSlJ4M3NyRVJ1Wm9sclRKaDhDS2Zjd2RoeTBsSURXcFlTellMS012U3FZcl9MWmxDcW9ObGVmSm5rcjAzcXBNVnQ2ejR5NWI1RHR5RVBIbjFYZk1JODlCaVVjQQ?oc=5"
+    },
+    {
+     "source": "Constanța 100%",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONmcwRHRFWGNWSkFDZHJ0bHNIUjVKOVR6c1ZHaTJQNEM5djZLaElLQWRLR0tDaHBvcGRQclJwb3ZhUEJMUWo0NjRCdGV1eEtuS0xBUGtlUV8td1FXaWswT2VKQnpad0U5LVU2MUtLXzI5MzVESjBOU2JzN0JybXVFVHVER2lCaml6cFFtby1MUUc0UW9aZkNHekFZVk1UOW56Nm11SmhDMm9ySUwtZml6V2k5Tm93ajh5dUlIZmpFNFpieDk4eDUtRXVwbXBLTGRhajBzRw?oc=5"
     }
    ]
   },
@@ -10910,6 +10891,36 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "eb5aaee87af1",
+   "lang": "en",
+   "title": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
+   "titles": {
+    "en": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
+    "ro": "19 membri ai echipajului filipinez sunt în siguranță după atacul cu dronă asupra unui petrolier cu GPL în Marea Neagră – DMW",
+    "bg": "19 филипински членове на екипажа са в безопасност след атака с дрон срещу танкер за втечнен нефтен газ в Черно море – DMW"
+   },
+   "summary": "All 19 Filipino crew members aboard the Liberia-flagged liquefied petroleum gas (LPG) tanker MT GAS HUSKY are safe and in stable condition, the Department of Migrant Workers (DMW) confirmed. This ...",
+   "url": "https://www.dzrh.com.ph/post/19-filipino-crew-members-safe-after-drone-attack-on-lpg-tanker-in-black-sea-dmw",
+   "source": "dzrh",
+   "published": "2026-11-19T03:06:00Z",
+   "fetched": "2026-11-30T20:13:34Z",
+   "image": "https://dzrh-bucket.s3.ap-southeast-1.amazonaws.com/featuredimage/2026/11/r62a3ZRn_B41bJp_Ceyb-.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.feApm82LSWzzeBqOX6lCKw&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/asia/19-filipinos-safe-after-drone-attack-sinks-lpg-tanker-in-black-sea-off-bulgaria"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   }
