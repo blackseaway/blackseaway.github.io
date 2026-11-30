@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T16:24:27Z",
+ "updated": "2026-11-30T18:15:26Z",
  "items": [
+  {
+   "id": "d22c10a95204",
+   "lang": "bg",
+   "title": "Нова атака в Черно море! Русия порази товарен кораб",
+   "titles": {
+    "bg": "Нова атака в Черно море! Русия порази товарен кораб",
+    "en": "Another attack in the Black Sea! Russia has struck a cargo ship",
+    "ro": "Un nou atac în Marea Neagră! Rusia a lovit o navă de marfă"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUYxSVBKWGZjdmZTVjIyMkNDd1pkd19iSnVqbk95Y1dSbVNCSWt4dWc3RENqRWZQR0p1NjNwN2JQbm5VX29rc1NkYlN0OTd1eG4xLWZHSzRVM2lVb2RRWmlDRW1fSnhtbkFkS1pva25hUW4wRnhrRXlkdkFmTzBRckFVU2R1UVYtWjVKSE83VGxVY0RYLXhab01lV2ZSQlda?oc=5",
+   "source": "Стандарт нюз",
+   "published": "2026-11-30T16:07:27Z",
+   "fetched": "2026-11-30T18:12:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "4a0b484af022",
    "lang": "en",
@@ -288,6 +312,31 @@
    "img_checked": true
   },
   {
+   "id": "9bf56d54598f",
+   "lang": "bg",
+   "title": "Русия удари кораб в Черно море",
+   "titles": {
+    "bg": "Русия удари кораб в Черно море",
+    "en": "Russia struck a ship in the Black Sea",
+    "ro": "Rusia a lovit o navă în Marea Neagră"
+   },
+   "summary": "Руски военни са поразили товарен кораб в Черно море, за който твърдят, че е превозвал стоки с двойно предназначение и военни доставки за Въоръжените сили на Украйна (ВСУ). Това обяви в понеделник ...",
+   "url": "https://blitz.bg/svyat/rusiya-udari-korab-v-cherno-more_news1185027.html",
+   "source": "Блиц",
+   "published": "2026-11-29T20:40:00Z",
+   "fetched": "2026-11-30T18:12:35Z",
+   "image": "https://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "afec73e0992a",
    "lang": "en",
    "title": "Black Sea fighting boosts Russia’s Arctic port of Murmansk",
@@ -442,6 +491,39 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "4b0062517d83",
+   "lang": "bg",
+   "title": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
+   "titles": {
+    "bg": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
+    "en": "Russia struck a cargo ship carrying military supplies for Ukraine in the Black Sea",
+    "ro": "Rusia a lovit în Marea Neagră o navă de marfă care transporta bunuri militare destinate Ucrainei"
+   },
+   "summary": "Руските военни са поразили товарен кораб в Черно море, за който твърдят, че е превозвал стоки с двойно предназначение за украинската армия. Това съобщи руското министерство на отбраната в публикация в ...",
+   "url": "https://skandal.bg/news/17960512115174/rusiya-porazi-tovaren-korab-s-voenni-stoki-za-ukrayna-v-cherno-more",
+   "source": "skandal.bg",
+   "published": "2026-11-29T16:00:00Z",
+   "fetched": "2026-11-30T18:12:35Z",
+   "image": "https://www.bing.com/th?id=ONUT.IFU4SOJR-w8Q-d18MNib7w&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IFU4SOJR-w8Q-d18MNib7w&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24026411"
+    },
+    {
+     "source": "marica.bg",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVgxM1VLS2ZDSFpTTGZiMjV3RUhPRXhVbGQ3Q3poM0k4TDB5VjUwT0FRX1o2RGt3ZHU4OXNQdDFBUk4zdlY4SUN6NnhpaUZMYno2YW1RaWZWQnYtTjlyQTU5SHU5Zi1YdC1qS2xvV2pRNXU3cVp4RGRrNnNFZHh6NHQyRWdERnc3UjZKOE05NEt3eUIxWll5Qkt30gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1635,6 +1717,30 @@
      "url": "https://fakti.bg/bulgaria/1105531-ambrey-namalavat-plavaniata-kam-balgarskite-pristanishta"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "d196ff3a53ae",
+   "lang": "en",
+   "title": "Black Sea",
+   "titles": {
+    "en": "Black Sea",
+    "ro": "Marea Neagră",
+    "bg": "Черно море"
+   },
+   "summary": "There is growing tension between the U.S. and Russia following the downing of an American drone earlier this week. CBS News has learned the fighter pilots who took out the drone over the Black Sea ...",
+   "url": "https://www.cbsnews.com/tag/black-sea/",
+   "source": "CBS News",
+   "published": "2026-11-27T16:00:00Z",
+   "fetched": "2026-11-30T18:12:35Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2015/04/29/340c23e5-e5a3-40ef-bf68-dcc84ef47c4b/thumbnail/1200x630/6e2e666786e7a06c8786e0cd609401f5/restrictedimagesub.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vI4MBo8FaI0axq78T6XqPQ&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10793,120 +10899,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "37311daf73bb",
-   "lang": "ro",
-   "title": "Incendiu în Portul Constanța! Două camioane au fost cuprinse de flăcări: pompierii au intervenit de urgență",
-   "titles": {
-    "ro": "Incendiu în Portul Constanța! Două camioane au fost cuprinse de flăcări: pompierii au intervenit de urgență",
-    "en": "Fire at the Port of Constanța! Two lorries were engulfed in flames: the fire brigade rushed to the scene",
-    "bg": "Пожар в пристанището на Констанца! Два камиона бяха обхванати от пламъци: пожарникарите се притекоха на помощ"
-   },
-   "summary": "Un incendiu a izbucnit joi, 19 noiembrie, la un camion aflat în Portul Constanța Sud-Agigea, în apropierea clădirii Romtrans. Flăcările s-au extins ulterior și la un al doilea camion parcat în apropie ...",
-   "url": "https://www.realitatea.net/stiri/social/incendiu-in-portul-constanta-doua-camioane-au-fost-cuprinse-de-flacari-pompierii-au-intervenit-de-urgenta-ayn5ba",
-   "source": "Realitatea.NET",
-   "published": "2026-11-19T04:28:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/11/incendiu-camion-captura-video-ziua-de-constanta-P7hRVT.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.REDW9rNr1tNYzdJ63czA6A&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "eb5aaee87af1",
-   "lang": "en",
-   "title": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
-   "titles": {
-    "en": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
-    "ro": "19 membri ai echipajului filipinez sunt în siguranță după atacul cu dronă asupra unui petrolier cu GPL în Marea Neagră – DMW",
-    "bg": "19 филипински членове на екипажа са в безопасност след атака с дрон срещу танкер за втечнен нефтен газ в Черно море – DMW"
-   },
-   "summary": "All 19 Filipino crew members aboard the Liberia-flagged liquefied petroleum gas (LPG) tanker MT GAS HUSKY are safe and in stable condition, the Department of Migrant Workers (DMW) confirmed. This ...",
-   "url": "https://www.dzrh.com.ph/post/19-filipino-crew-members-safe-after-drone-attack-on-lpg-tanker-in-black-sea-dmw",
-   "source": "dzrh",
-   "published": "2026-11-19T03:06:00Z",
-   "fetched": "2026-11-30T04:26:17Z",
-   "image": "https://dzrh-bucket.s3.ap-southeast-1.amazonaws.com/featuredimage/2026/11/r62a3ZRn_B41bJp_Ceyb-.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.feApm82LSWzzeBqOX6lCKw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/asia/19-filipinos-safe-after-drone-attack-sinks-lpg-tanker-in-black-sea-off-bulgaria"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "538dd9c5c442",
-   "lang": "ro",
-   "title": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC",
-   "titles": {
-    "ro": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC",
-    "en": "VIDEO: INCREDIBLE footage from Constanța South Port – Agigea: Two lorries have caught FIRE",
-    "bg": "ВИДЕО: НЕВЕРОЯТНИ кадри от пристанището „Констанца Юг“ – Агигеа: Два камиона са се възпламенили"
-   },
-   "summary": "Pompierii se deplasează, la această oră, în zona Portului Constanța Sud - Agigea (aproape de cladirea Romtrans).",
-   "url": "https://ziarulamprenta.ro/stirile-zilei/video-imagini-incredibile-din-portul-constanta-sud-agigea-doua-camioane-au-luat-foc/604046/",
-   "source": "ziarulamprenta",
-   "published": "2026-11-19T01:48:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://informatia-zilei.ro/wp-content/uploads/2026/11/screenshot18-1795077204.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.KbW8T1OknpViYh0-Rd7ykw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Informaţia Zilei",
-     "url": "https://informatia-zilei.ro/doua-camioane-au-ars-in-portul-constanta/"
-    },
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/doua-tiruri-in-flacari-in-portul-constanta-sud-agigea-pompierii-intervin-pentru-stingerea-incendiului.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "67c1a257e235",
-   "lang": "en",
-   "title": "Bulgaria Has Taken All Possible Measures With Regard to Black Sea Drone Attacks, Prime Minister Says 2026",
-   "titles": {
-    "en": "Bulgaria Has Taken All Possible Measures With Regard to Black Sea Drone Attacks, Prime Minister Says 2026"
-   },
-   "summary": "We have taken all possible measures,” Prime Minister Rumen Radev told journalists regarding drone strikes on ships... Bulgaria Has Taken All Possible Measures ...",
-   "url": "https://balgarianovinite.com/en/bulgaria-has-taken-all-possible-measures-with/",
-   "source": "balgarianovinite",
-   "published": "2026-11-18T23:53:00Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
