@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T22:09:21Z",
+ "updated": "2026-11-30T23:22:39Z",
  "items": [
+  {
+   "id": "aeeeb61c4cc3",
+   "lang": "en",
+   "title": "Black Sea Ship Attacks May Be Plot to Blame Russia: MP",
+   "titles": {
+    "en": "Black Sea Ship Attacks May Be Plot to Blame Russia: MP",
+    "ro": "Atacurile asupra navelor din Marea Neagră ar putea fi un complot menit să arunce vina pe Rusia: deputat",
+    "bg": "Атаките срещу кораби в Черно море може да са заговор, целящ да се обвини Русия: депутат"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnhkdDl1aWNmM2tCWEhYTnFFOWJNYmdqR0Vkd2d6cXRjMWVjUWJLdFJYbFVPU3NNeFZtUHRJbGVuMHA5VEVBbTVSRmd3NmE2ZEhKZnZDUXZVdXZUSENnb0VXbVNJYkhIazhZckR5aWVDaGNVRTY4UUVabWh3bWdVWmFLaVN4QjJtdktCME1qWS1xMUNoTGZ1M2FR?oc=5",
+   "source": "Военное дело",
+   "published": "2026-11-30T19:21:02Z",
+   "fetched": "2026-11-30T23:19:59Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "dc7abeaeff6e",
    "lang": "en",
@@ -43,6 +67,30 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7edc51994cf9",
+   "lang": "en",
+   "title": "First Thing Today | Black Sea strikes lift wheat as crude eyes 20% November drop",
+   "titles": {
+    "en": "First Thing Today | Black Sea strikes lift wheat as crude eyes 20% November drop",
+    "ro": "Primele știri ale zilei | Grevele de la Marea Neagră determină creșterea prețului grâului, în timp ce petrolul se îndreaptă spre o scădere de 20% în noiembrie",
+    "bg": "Първото събитие днес | Сделките на Черноморската борса повишават цените на пшеницата, докато петролът се очаква да отбележи спад от 20% през ноември"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmZaN0ZIZGR4NW9kdFQ4aGF5dFhhcjBQOUFXNzFFN0o1RmRIa1owNDBLOTE2akR1c1c4cTlGM2xsM2Jaa2xsSURSRTJ2a1JuazZDLWRGcEcxVmZFbTNVWUdrbVo5VDdlaXNvYXM3dFdiWUhWRzVXazdNb0hJbnRLVmRXdVlBd1FTRXNmZXJ0VTNydHg2QVMxcDJpWGtZdWQzaGdmZ3YwQWh5aUtWNWd2STNRWE5BNmJHYjQ3Q2lURk5qaG9OZDlvdw?oc=5",
+   "source": "Pro Farmer",
+   "published": "2026-11-30T12:21:59Z",
+   "fetched": "2026-11-30T23:19:59Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -93,6 +141,32 @@
     "shipping",
     "grain",
     "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c2d8aa7b0e92",
+   "lang": "en",
+   "title": "Bulgarian MP Suspects Third Party Behind Black Sea Ship Attacks Aimed at Blaming Russia",
+   "titles": {
+    "en": "Bulgarian MP Suspects Third Party Behind Black Sea Ship Attacks Aimed at Blaming Russia",
+    "ro": "Un deputat bulgar suspectează că în spatele atacurilor asupra navelor din Marea Neagră se află o terță parte, cu scopul de a da vina pe Rusia",
+    "bg": "Български депутат подозира, че зад атаките срещу кораби в Черно море, целящи да се хвърли вината върху Русия, стои трета страна"
+   },
+   "summary": "Bulgarian MP Ivelin Pyrvanov suggests a third party may be attacking ships in the Black Sea to blame Russia, while NATO and EU help investigate the incidents.",
+   "url": "https://voennoedelo.com/en/posts/id22879-black-sea-ship-attacks-may-be-plot-to-blame-russia-mp",
+   "source": "Voennoe Delo",
+   "published": "2026-11-30T11:21:00Z",
+   "fetched": "2026-11-30T23:19:59Z",
+   "image": "https://voennoedelo.com/uploads/en_materials/big/qYd6WCfgIA8mgwVTrNFG.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ai66Jb6TrLC_IfPYGE-X9w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -329,31 +403,6 @@
      "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-o-primeste-miercuri-la-cotroceni-pe-presedinta-bulgariei-iliana-iotova-securitatea-la-marea-neagra-pe-agenda-discutiilor-4058233"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "32484cb4083d",
-   "lang": "bg",
-   "title": "Русия удари още един товарен кораб в Черно море",
-   "titles": {
-    "bg": "Русия удари още един товарен кораб в Черно море",
-    "en": "Russia has struck yet another cargo ship in the Black Sea",
-    "ro": "Rusia a lovit încă o navă de marfă în Marea Neagră"
-   },
-   "summary": "Руски военни са поразили товарен кораб в Черно море, за който твърдят, че е превозвал военни доставки за Въоръжените сили на Украйна (ВСУ). Това обяви днес... Прочетете цялата новина тук на Vesti.bg ...",
-   "url": "https://www.vesti.bg/sviat/rusiia-udari-oshte-edin-tovaren-korab-v-cherno-more-6277776",
-   "source": "Vesti.bg",
-   "published": "2026-11-30T01:01:00Z",
-   "fetched": "2026-11-30T22:06:29Z",
-   "image": "https://m3.netinfo.bg/media/images/51421/51421588/1920-1080-f.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Pe-BNcJjiq7U-pzaiSfcDA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -766,7 +815,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Vesti.bg",
+     "url": "https://www.vesti.bg/sviat/rusiia-udari-oshte-edin-tovaren-korab-v-cherno-more-6277776"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -7388,7 +7442,9 @@
    "lang": "en",
    "title": "Ukraine claims Libya strikes as attacks on Russian shipping spread",
    "titles": {
-    "en": "Ukraine claims Libya strikes as attacks on Russian shipping spread"
+    "en": "Ukraine claims Libya strikes as attacks on Russian shipping spread",
+    "ro": "Ucraina susține că loviturile din Libia reprezintă atacuri, pe fondul extinderii atacurilor asupra transportului maritim rus",
+    "bg": "Украйна твърди, че ударите в Либия са част от разширяващата се серия от атаки срещу руски кораби"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazQydkx5S3cwazI0Y3o2NUExbEk3LUxkalFEY1hnc2xoRUt1djVFNVdqQ21GdDVyTUQyY1NDX3hHVEpoT1VpS041Z3l0ekVZOGU3OGQyWDREMk05SVZ4d0JvYjl5aVE0aUZoQXZweERJS2x1dzk2NDM1MzI2VmdkaE9vcnRWRlJWLU43SXZ1SUhIQVpjSzRFejJhR01ET3VpMkFBQW5R?oc=5",
@@ -10875,54 +10931,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.1tkas_2FkDeQXXqwa9ZO9A&pid=News",
    "topics": [
     "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e6c43d7f3801",
-   "lang": "ro",
-   "title": "Libertatea Ştiri Știri România Nicușor Dan avertizează la Bucharest Forum 2026: „Europa este acum sub atac hibrid, iar Marea Neagră este sub un asalt puternic”",
-   "titles": {
-    "ro": "Libertatea Ştiri Știri România Nicușor Dan avertizează la Bucharest Forum 2026: „Europa este acum sub atac hibrid, iar Marea Neagră este sub un asalt puternic”",
-    "en": "Libertatea News Romania News Nicușor Dan warns at the Bucharest Forum 2026: “Europe is now under hybrid attack, and the Black Sea is under heavy assault”",
-    "bg": "Libertatea Новини Новини от Румъния Никушор Дан предупреждава на „Bucharest Forum 2026“: „Европа в момента е подложена на хибридна атака, а Черно море е подложено на силен натиск“"
-   },
-   "summary": "Președintele României, Nicușor Dan, a participat joi, 19 noiembrie 2026, la evenimentul Bucharest Forum 2026, organizat de Institutul Aspen România și German Marshall Fund. Șeful statului a lansat un ...",
-   "url": "https://www.libertatea.ro/stiri/nicusor-dan-bucharest-forum-2026-europa-atac-hibrid-marea-neagra-neptun-deep-fzdj8sl",
-   "source": "Libertatea",
-   "published": "2026-11-19T06:50:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://images.libertatea.ro/1/FGOk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84M2RjZGE3MzVmNjcxZTczODc0NmU4NWE5OGZmOWI5Yi5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gXxaMs0mP18qPrcZ1qhr_Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "893b715708fa",
-   "lang": "en",
-   "title": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack",
-   "titles": {
-    "en": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack"
-   },
-   "summary": "Nineteen Filipino seafarers were rescued after their vessel was hit in an apparent drone attack and sank in the Black Sea off Bulgaria on Nov. 17, ...",
-   "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack",
-   "source": "Philippine News Agency",
-   "published": "2026-11-19T06:38:00Z",
-   "fetched": "2026-11-30T10:31:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "also": [],
