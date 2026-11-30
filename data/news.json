@@ -1,6 +1,60 @@
 {
- "updated": "2026-11-30T10:34:28Z",
+ "updated": "2026-11-30T12:15:17Z",
  "items": [
+  {
+   "id": "4a0b484af022",
+   "lang": "en",
+   "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
+   "titles": {
+    "en": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
+    "ro": "Prețul grâului crește pe fondul unor noi atacuri în regiunea Mării Negre, care sporesc riscurile legate de transportul maritim",
+    "bg": "Цената на пшеницата се повишава, тъй като новите атаки в Черно море увеличават рисковете за морските превози"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhakJ0dktsMjdQX1pWY3FhTjBadFV5NDlMaDZEWEFmb2xvbzV6TXhmSE9TMGNrZ2ptSk5wdER1d3FhTlBXTmhmdEtlenJ2aENMZjFPdG1tN0FzLW4xb1FRX01peHFxVjFYeEp5Q2I1UlN1MkhyeVlKRnpSY3JZdw?oc=5",
+   "source": "Insurance Journal",
+   "published": "2026-11-30T11:46:56Z",
+   "fetched": "2026-11-30T12:12:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "62b75216ec7f",
+   "lang": "en",
+   "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
+   "titles": {
+    "en": "Wheat Rises as Black Sea Shipping Risks Intensify",
+    "ro": "Prețul grâului crește pe fondul intensificării riscurilor legate de transportul maritim pe Marea Neagră",
+    "bg": "Цената на пшеницата се повишава на фона на засилващите се рискове за корабоплаването в Черно море"
+   },
+   "summary": "Wheat rose above $5.7 per bushel, climbing off its lowest level since February as escalating attacks in the Black Sea raised concerns over further disruptions to grain exports. Ukraine struck an oil refinery in Russia over the weekend, while Russian forces hit a dry-cargo vessel near Odesa. At…",
+   "url": "https://www.hellenicshippingnews.com/wheat-rises-as-black-sea-shipping-risks-intensify/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-11-30T11:00:33Z",
+   "fetched": "2026-11-30T12:12:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain",
+    "energy"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "f5ca8d422dbe",
    "lang": "en",
@@ -223,6 +277,33 @@
    "img_checked": true
   },
   {
+   "id": "90f77df76a10",
+   "lang": "ro",
+   "title": "Haine, încălțăminte și accesorii de 52 de milioane de lei au fost descoperite în Portul Constanța. Unde ar fi ajuns marfa",
+   "titles": {
+    "ro": "Haine, încălțăminte și accesorii de 52 de milioane de lei au fost descoperite în Portul Constanța. Unde ar fi ajuns marfa",
+    "en": "Clothing, footwear and accessories worth 52 million lei were discovered at the Port of Constanța. Where might the goods have ended up?",
+    "bg": "В пристанището на Констанца бяха открити дрехи, обувки и аксесоари на стойност 52 милиона леи. Къде биха стигнали стоките?"
+   },
+   "summary": "Poliţiştii de frontieră au descoperit peste 70.000 de produse susceptibile a fi contrafăcute, printre care jachete, treninguri, pantofi sport, curele şi eşarfe, într-un container sosit din Indonezia î ...",
+   "url": "https://stirileprotv.ro/stiri/actualitate/haine-incaltaminte-si-accesorii-de-52-de-milioane-de-lei-au-fost-descoperite-in-portul-constanta-unde-ar-fi-ajuns-marfa.html",
+   "source": "Știrile PRO TV",
+   "published": "2026-11-29T18:34:00Z",
+   "fetched": "2026-11-30T12:12:22Z",
+   "image": "https://stirileprotv.ro/img/2026/11/30/103430/bunuri-contrafacute.jpg?fm=jpg&q=80&fit=crop&crop=885%2C499%2C0%2C17&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.w3pfm7ylB5X-kxe845hQ5A&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b9b08ba18ad9",
    "lang": "en",
    "title": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
@@ -368,28 +449,24 @@
    "img_checked": true
   },
   {
-   "id": "c27efcf2e0a0",
+   "id": "d78bd9364e69",
    "lang": "ro",
-   "title": "Alertă în Marea Neagră: Un petrolier din „flota fantomă” a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în mare",
+   "title": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
    "titles": {
-    "ro": "Alertă în Marea Neagră: Un petrolier din „flota fantomă” a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în mare",
-    "en": "Alert in the Black Sea: An oil tanker from Russia’s ‘ghost fleet’ has run aground on the Bulgarian coast. Fuel spills in the sea",
-    "bg": "Тревога в Черно море: Танкер от „флота-призрак“ на Русия се е засял на българското крайбрежие. Петролни петна в морето"
+    "ro": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol"
    },
-   "summary": "Un petrolier de 274 de metri lungime, aflat pe lista sancțiunilor internaționale pentru transportul petrolului rusesc, a eșuat pe stânci în apropierea stațiunii bulgare Sozopol ...",
-   "url": "https://www.stiripesurse.ro/alerta-in-marea-neagra-un-petrolier-din-flota-fantoma-a-rusiei-a-esuat-pe-litoralul-bulgariei_3940814",
-   "source": "Stiri pe surse",
-   "published": "2026-11-29T11:07:00Z",
-   "fetched": "2026-11-29T20:00:32Z",
-   "image": "https://www.bing.com/th?id=ONUT.7PJ5qPutYBb_JMsd-R-xIw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7PJ5qPutYBb_JMsd-R-xIw&pid=News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTJBNUNkUXRrNTIyRnZBb3NWdHh1UUVuU1phV2NfY09aX3B0NndFM0lHS1psTG1ycWNDYW82U0V0SGFMZVdldmRCaWxtUTJTMm5IbXR0bU95NnRsZVRJZmZKdlA2VTRvcF90bkpqSGlVZ2Y4QXpvQVhrRnRvV0dqVksyYlJLSGdMWktUVjh4SHlnQTdjV3pxbmxHZlNqREtOdDRxbVJjV1JVWDZHUnl0QUhKeW16Z2xaRzhoUDh2TFI5OHZ2b1VfSzNiM2xMdFotd004?oc=5",
+   "source": "Radio Constanța",
+   "published": "2026-11-29T08:46:48Z",
+   "fetched": "2026-11-30T12:12:22Z",
+   "image": "",
+   "fallback_image": "",
    "topics": [
-    "policy",
     "energy"
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -614,6 +691,35 @@
     {
      "source": "İlke Haber Ajansı",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUdhVFBiY3IxNGlwM1hkNTZYVHJiS0h1bTI2ZHFid0czTkpRQnNOeE01ZXpHbkVxNWRCUHBxeUV6TnVwcnE4QlQ3MVNtendxMWxMTVV5aVJzTDBqTDVaaC1tTnBEdjd6VVdjajBSWjFYZG5zdVVmV01hWDZEckgwcmRjaTU4VWVfRi14Y3Q3RXNfck9EdWJBQlM2MTNWZE9hZGFfVUNvR3VqUTUxMUhDOGpHY3l4cGVuakxrbzdNbHluOGluU3c?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "25e9f4254997",
+   "lang": "ro",
+   "title": "Un petrolier din „flota fantomă\" a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în Marea Neagră",
+   "titles": {
+    "ro": "Un petrolier din „flota fantomă\" a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în Marea Neagră",
+    "en": "An oil tanker from Russia’s ‘ghost fleet’ has run aground on the Bulgarian coast. Fuel spills in the Black Sea",
+    "bg": "Танкер от „фантомната флота“ на Русия се е засял на българското крайбрежие. Петролни петна в Черно море"
+   },
+   "summary": "Un petrolier de 274 de metri lungime, aflat pe lista sancțiunilor internaționale pentru transportul petrolului rusesc, a eșuat pe stânci în apropierea stațiunii bulgare Sozopol, în urma furtunii ...",
+   "url": "https://www.ziuanews.ro/stiri/un-petrolier-din-flota-fantoma-a-rusiei-a-e-uat-pe-litoralul-bulgariei-pete-de-combustibil-in-marea-neagra-1597966",
+   "source": "ZiuaNews.ro",
+   "published": "2026-11-28T16:00:00Z",
+   "fetched": "2026-11-30T12:12:22Z",
+   "image": "https://www.bing.com/th?id=ONUT.7PJ5qPutYBb_JMsd-R-xIw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.o3HuUa-P7iS0NMCyLp_86Q&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/alerta-in-marea-neagra-un-petrolier-din-flota-fantoma-a-rusiei-a-esuat-pe-litoralul-bulgariei_3940814"
     }
    ],
    "img_checked": true
@@ -10781,115 +10887,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "ef98f3158702",
-   "lang": "en",
-   "title": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened",
-   "titles": {
-    "en": "Zelenskyy ordered the protection of ports and grain shipping routes in the Black Sea to be strengthened",
-    "ro": "Zelenskyy a dispus consolidarea protecției porturilor și a rutelor de transport al cerealelor din Marea Neagră",
-    "bg": "Зеленски разпореди да се засили защитата на пристанищата и маршрутите за превоз на зърно в Черно море"
-   },
-   "summary": "Ukrainian President Volodymyr Zelenskyy heard briefings from intelligence and military officials on the security situation in the Black Sea and along grain export routes. Following the meeting, ...",
-   "url": "https://ua.news/en/war-vs-rf/zelenskii-doruchiv-posiliti-zakhist-portiv-i-zernovikh-marshrutiv-u-chornomu-mori",
-   "source": "UA.NEWS",
-   "published": "2026-11-18T07:33:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://cdn-cabinet.ua.news/uploads/images/no-image.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "8fe70952c281",
-   "lang": "ro",
-   "title": "FOTO Peste 43.000 de perechi de mănuși suspectate că sunt contrafăcute, descoperite în Portul Constanța Sud-Agigea. Marfă de peste 2,3 milioane de euro, indisponibilizată",
-   "titles": {
-    "ro": "FOTO Peste 43.000 de perechi de mănuși suspectate că sunt contrafăcute, descoperite în Portul Constanța Sud-Agigea. Marfă de peste 2,3 milioane de euro, indisponibilizată",
-    "en": "PHOTO: Over 43,000 pairs of gloves suspected of being counterfeit have been discovered at the Port of Constanța Sud-Agigea. Goods worth over 2.3 million euros have been seized.",
-    "bg": "СНИМКА: Над 43 000 чифта ръкавици, за които се подозира, че са фалшиви, бяха открити в пристанището на Констанца Юг-Агигеа. Стоката, на стойност над 2,3 милиона евро, беше иззета."
-   },
-   "summary": "Politistii si inspectorii vamali din Constanta au descoperit 43.756 de perechi de manusi pentru femei si barbati, purtand denumirea sau insemnele unor marci protejate, intr-un container sosit din ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-peste-43-000-de-perechi-de-manusi-suspectate-ca-sunt-contrafacute-descoperite-in-portul-constanta-sud-agigea-marfa-de-peste-2-3-milioane-de-euro-960944.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-18T06:28:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/18/ANA/ipj-ct-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1rLjHOoAr3wAV-3hNMAvpQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "bf54d0fe6773",
-   "lang": "ro",
-   "title": "Transportul țițeiului kazah prin Marea Neagră, discutat la Bruxelles. Miza pentru România și Portul Constanța",
-   "titles": {
-    "ro": "Transportul țițeiului kazah prin Marea Neagră, discutat la Bruxelles. Miza pentru România și Portul Constanța",
-    "en": "Transport of Kazakh crude oil via the Black Sea discussed in Brussels. What is at stake for Romania and the Port of Constanța",
-    "bg": "Транспортът на казахстански суров нефт през Черно море – тема на обсъждане в Брюксел. Залогът за Румъния и пристанището в Констанца"
-   },
-   "summary": "Dezvoltarea coridoarelor economice, energetice și de transport dintre Europa și Asia Centrală, securitatea maritimă la Marea Neagră și asigurarea continuității transportului de țiței kazah prin sistem ...",
-   "url": "https://atacdeconstanta.com/transportul-titeiului-kazah-prin-marea-neagra-discutat-la-bruxelles-miza-pentru-romania-si-portul-constanta/",
-   "source": "atacdeconstanta",
-   "published": "2026-11-18T03:54:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.yKhw9XzJTaxZmxJr1o1T2Q&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.yKhw9XzJTaxZmxJr1o1T2Q&pid=News",
-   "topics": [
-    "policy",
-    "insurance",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "330b0fa19a7a",
-   "lang": "en",
-   "title": "Previous Ukraine port calls could expose ships to drone attacks in Black Sea",
-   "titles": {
-    "en": "Previous Ukraine port calls could expose ships to drone attacks in Black Sea",
-    "ro": "Anteriorele escală în porturile din Ucraina ar putea expune navele la atacuri cu drone în Marea Neagră",
-    "bg": "Предишни посещения в украински пристанища могат да изложат корабите на риск от атаки с дронове в Черно море"
-   },
-   "summary": "When you click on “Accept all”, you consent to ads on this site being customized to a personal profile we or our advertising partners may have about you. Choose “Customize or Reject all” if you want ...",
-   "url": "https://www.tradewindsnews.com/casualties/previous-ukraine-port-calls-could-expose-ships-to-drone-attacks-in-black-sea/2-1-2076262",
-   "source": "TradeWinds",
-   "published": "2026-11-18T03:08:00Z",
-   "fetched": "2026-11-26T09:22:37Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/d43832dea342c1b5a715a52ead8cc87e?crop=1600%2C800%2Cx0%2Cy266%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
