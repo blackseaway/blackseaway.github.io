@@ -1,29 +1,6 @@
 {
- "updated": "2026-11-30T15:19:29Z",
+ "updated": "2026-11-30T16:24:27Z",
  "items": [
-  {
-   "id": "4b0062517d83",
-   "lang": "bg",
-   "title": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
-   "titles": {
-    "bg": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
-    "en": "Russia struck a cargo ship carrying military supplies for Ukraine in the Black Sea",
-    "ro": "Rusia a lovit în Marea Neagră o navă de marfă care transporta bunuri militare destinate Ucrainei"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Cb1NLNDdyUGZLVllXRTc3d0ZqaWRYV2JHRVVVVmVRakd6eTBMb1lIbnhlQ2hFUC1IeVZhd2JXMTJyNE0yQ2R6Z2JFdmxZN3FVU3I3TU0xenNKZUEyWTBlVWhlYw?oc=5",
-   "source": "www.24chasa.bg",
-   "published": "2026-11-30T14:59:00Z",
-   "fetched": "2026-11-30T15:16:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
   {
    "id": "4a0b484af022",
    "lang": "en",
@@ -98,6 +75,31 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e28b80e510a8",
+   "lang": "bg",
+   "title": "Русия порази логистичен център в Одеса и кораб в Черно море",
+   "titles": {
+    "bg": "Русия порази логистичен център в Одеса и кораб в Черно море",
+    "en": "Russia struck a logistics centre in Odessa and a ship in the Black Sea",
+    "ro": "Rusia a lovit un centru logistic din Odesa și o navă din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVFlTzI0NllZRUN1VmxiUkx5V2F2aFl0TDUxWENnampXdkJFMTY2dTNPalJidFJ6Y1VwaWVMRFJCMHQ0N3JfNDhGMnk0blg2YTNibWhvbERwZ09YVS1iY1Qta1ROOF9oelcxNTNFWUZ1SWxXUjJhLWJaTlBVTXZVTm53djZyLUc4cWJZcjFqWHJLVjdINnE5ck52RVVIbnR3?oc=5",
+   "source": "Lupa BG",
+   "published": "2026-11-30T09:34:52Z",
+   "fetched": "2026-11-30T16:21:45Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -309,6 +311,30 @@
    "img_checked": true
   },
   {
+   "id": "24b79fa09149",
+   "lang": "ro",
+   "title": "Nazare leagă noua Bancă pentru Apărare de nevoile României la Marea Neagră. Ce investiții consideră importante pentru securitatea țării",
+   "titles": {
+    "ro": "Nazare leagă noua Bancă pentru Apărare de nevoile României la Marea Neagră. Ce investiții consideră importante pentru securitatea țării",
+    "en": "Nazare links the new Defence Bank to Romania’s needs in the Black Sea region. What investments does he consider important for the country’s security?",
+    "bg": "Назаре свързва новата Банка за отбрана с нуждите на Румъния в Черноморския регион. Какви инвестиции счита за важни за сигурността на страната"
+   },
+   "summary": "Nazare leagă investițiile la Marea Neagră de noua Bancă pentru Apărare și explică de ce porturile, căile ferate și energia contează pentru securitate.",
+   "url": "https://www.b1tv.ro/eveniment/nazare-despre-dsrb-si-investitiile-la-marea-neagra-1756281.html",
+   "source": "B1TV.ro",
+   "published": "2026-11-29T19:04:00Z",
+   "fetched": "2026-11-30T16:21:45Z",
+   "image": "https://www.bing.com/th?id=ONUT.g1e4LTeYhLVFCxLPwy4bmA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.g1e4LTeYhLVFCxLPwy4bmA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ef5951cb9e25",
    "lang": "bg",
    "title": "Бойко Ноев: България има право да сваля дронове в Черно море, но няма политическа воля",
@@ -356,7 +382,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "România Liberă",
+     "url": "https://romanialibera.ro/la-zi/aproape-70-500-de-produse-suspectate-ca-sunt-contrafacute-descoperite-in-portul-constanta-marfa-valoreaza-52-de-milioane-de-lei/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -813,7 +844,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "www.24chasa.bg",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Cb1NLNDdyUGZLVllXRTc3d0ZqaWRYV2JHRVVVVmVRakd6eTBMb1lIbnhlQ2hFUC1IeVZhd2JXMTJyNE0yQ2R6Z2JFdmxZN3FVU3I3TU0xenNKZUEyWTBlVWhlYw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -915,6 +951,31 @@
     "policy",
     "grain",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "25c481c1b6a2",
+   "lang": "en",
+   "title": "Ukraine offers Black Sea truce to resume food exports",
+   "titles": {
+    "en": "Ukraine offers Black Sea truce to resume food exports",
+    "ro": "Ucraina propune un armistițiu în regiunea Mării Negre pentru reluarea exporturilor de produse alimentare",
+    "bg": "Украйна предлага примирие в Черно море, за да възобнови износа на храни"
+   },
+   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
+   "url": "https://moldova1.md/p/91426",
+   "source": "moldova1",
+   "published": "2026-11-28T09:26:00Z",
+   "fetched": "2026-11-30T16:21:45Z",
+   "image": "https://storage.moldova1.md/images/f0613980-12cc-4318-9504-7cd11500b540.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -1633,6 +1694,33 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "995fb8499966",
+   "lang": "en",
+   "title": "Odessa grain ships hit as Zelensky warns of a new massive Russian strike",
+   "titles": {
+    "en": "Odessa grain ships hit as Zelensky warns of a new massive Russian strike",
+    "ro": "Navele de transport de cereale din Odesa au fost lovite, în timp ce Zelenski avertizează asupra unui nou atac rus de amploare",
+    "bg": "Зърнопревозни кораби в Одеса са били ударени, докато Зеленски предупреждава за нов масивен руски удар"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHNMWDRTWFVxZzUwTjdEU1YwcDYtcVhGaFhMbkJFVWJkdVdVWTJ3ZlV1NzRxLWloRkU5dzQ1ZzNreExUYl9hSHh6czA4ZF9iM2RPWS1TQVNMZ3ROalBwYmdGVWhWSUxHc2k0YWtRdkV5MFF1Vzk4QVp6LXRQSjNyN1I5RHdRb1R1X3cwa3I5RQ?oc=5",
+   "source": "Il Politico Web",
+   "published": "2026-11-27T14:35:03Z",
+   "fetched": "2026-11-30T16:21:45Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10813,81 +10901,6 @@
    "topics": [
     "policy",
     "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7a4e25c0db5f",
-   "lang": "ro",
-   "title": "Vânt de dezgheț pe rutele cerealelor din Marea Neagră? Negocierile Turciei ar putea schimba jocul pentru România",
-   "titles": {
-    "ro": "Vânt de dezgheț pe rutele cerealelor din Marea Neagră? Negocierile Turciei ar putea schimba jocul pentru România",
-    "en": "A breath of fresh air for the Black Sea grain routes? Turkey’s negotiations could be a game-changer for Romania",
-    "bg": "Наближава ли размразяване на ситуацията по маршрутите за износ на зърнени култури от Черно море? Преговорите на Турция биха могли да променят ситуацията за Румъния"
-   },
-   "summary": "Turcia încearcă să dezlege nodul transporturilor de cereale din Marea Neagră și poartă negocieri cu Ucraina, Rusia și mai multe state europene pentru reluarea livrărilor către piețele internaționale ...",
-   "url": "https://www.stiripesurse.ro/vant-de-dezghet-pe-rutele-cerealelor-din-marea-neagra-negocierile-turciei-ar-putea-schimba-jocul-pentru-romania_3937748",
-   "source": "Stiri pe surse",
-   "published": "2026-11-18T22:20:00Z",
-   "fetched": "2026-11-26T08:22:03Z",
-   "image": "https://www.bing.com/th?id=ONUT.fI0GuPjZrRE6cm2rK4eRIw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fI0GuPjZrRE6cm2rK4eRIw&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "efad0f8bb0ad",
-   "lang": "en",
-   "title": "Crimea bridge strike another blow to Russia in Black Sea battle with Ukraine",
-   "titles": {
-    "en": "Crimea bridge strike another blow to Russia in Black Sea battle with Ukraine",
-    "ro": "Atacul asupra podului din Crimeea reprezintă o nouă lovitură pentru Rusia în confruntarea cu Ucraina din Marea Neagră",
-    "bg": "Ударът по моста в Крим нанася поредния удар на Русия в сблъсъка с Украйна в Черно море"
-   },
-   "summary": "K yiv’s pinpoint strike on the bridge linking Russia to occupied Crimea this week not only dented Kremlin prestige before a summit with the US and China, but refocused attention on the Black Sea as a ...",
-   "url": "https://www.irishtimes.com/world/europe/2026/11/19/crimea-bridge-strike-another-blow-to-russia-in-black-sea-battle-with-ukraine/",
-   "source": "The Irish Times",
-   "published": "2026-11-18T21:59:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.irishtimes.com/resizer/v2/2W75GQMVF5CDPE6GDQCZOR74PM.jpg?smart=true&auth=2529eff73b51fd752cfe502b70b5a3e2e6dddea3983d8b4c88482cc33c417a3d&width=1200&height=630",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ETaFVftKIApuplVYIcCLEQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "caf0c61e3c33",
-   "lang": "en",
-   "title": "GERB Urges PM to Look at Romania’s Measures to Protect Black Sea Shipping 2026",
-   "titles": {
-    "en": "GERB Urges PM to Look at Romania’s Measures to Protect Black Sea Shipping 2026"
-   },
-   "summary": "GERB-UDF Thursday urged Prime Minister Rumen Radev to look at the measures Romania is taking to protect shipping in... GERB Urges PM to Look at Romania's Measur ...",
-   "url": "https://balgarianovinite.com/en/gerb-urges-look-romania-measures-protect-black/",
-   "source": "balgarianovinite",
-   "published": "2026-11-18T21:05:00Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
     "shipping"
    ],
    "places": [],
