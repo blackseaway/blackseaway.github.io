@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:12:42Z",
+ "updated": "2026-11-30T04:28:59Z",
  "items": [
   {
    "id": "afec73e0992a",
@@ -43,6 +43,30 @@
    "topics": [
     "shipping",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "fe6c15002fe9",
+   "lang": "en",
+   "title": "Black Sea: Concerns grow over Romania’s Neptun Deep natural gas project",
+   "titles": {
+    "en": "Black Sea: Concerns grow over Romania’s Neptun Deep natural gas project",
+    "ro": "Marea Neagră: Crește îngrijorarea cu privire la proiectul românesc de gaze naturale „Neptun Deep”",
+    "bg": "Черно море: Нарастват опасенията относно румънския проект за добив на природен газ „Нептун Дийп“"
+   },
+   "summary": "Romania’s largest natural gas project is scheduled to begin production in 2027, but mounting tensions in the Black Sea are raising concerns about the security of its offshore facilities.",
+   "url": "https://table.media/en/security/news/black-sea-concerns-grow-over-romanias-neptun-deep-natural-gas-project",
+   "source": "Table.Media",
+   "published": "2026-11-29T16:00:00Z",
+   "fetched": "2026-11-30T04:26:17Z",
+   "image": "https://www.bing.com/th?id=ONUT.a3AfuOx6-9cE2yilbeC8cA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.a3AfuOx6-9cE2yilbeC8cA&pid=News",
+   "topics": [
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -261,6 +285,10 @@
     {
      "source": "Stiripesurse",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZDE5eW05Xy13dncyOG9od3pyakhjQzMwRUNicHVJamlEZ3UtaGxxRHFMYjVENFRBaXdfbnNoUHcwdnhlUmNoWmNISUQzczlSOGJ5eDk2a3lhOTYyZ3A3Zjd6V3pibmRTQWo4TmlNUnhIZG5fdXRPMFJPT2pJWV9HSm5NUXQyZkpkd0poMWRkY25FTUx0MktMdnFLWFpPQnNoOTV6TlJ0OGZFZHA0eTBmVWFrbUpBM3FLbThyNFpPZllvTEE2Rlg0dg?oc=5"
+    },
+    {
+     "source": "Wake Up Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1waFpGUXZpby0yUS1YNGxzTHhDSHFmOU45WW5Fa2RPVF9uOGxBRlE3SWlRS0ltUXhJQlAzOXI1UU1UR1ZPTW9sRWdoOUN2TGN2bVRjQWtBeElDekpKLWdN?oc=5"
     }
    ],
    "img_tried": true,
@@ -5309,7 +5337,9 @@
    "lang": "en",
    "title": "PRYSMIAN: THE BLACK SEA ENERGY CORRIDOR COULD TRANSFORM EUROPE’S POWER CONNECTIONS AND CREATE MAJOR OPPORTUNITIES FOR ITALY",
    "titles": {
-    "en": "PRYSMIAN: THE BLACK SEA ENERGY CORRIDOR COULD TRANSFORM EUROPE’S POWER CONNECTIONS AND CREATE MAJOR OPPORTUNITIES FOR ITALY"
+    "en": "PRYSMIAN: THE BLACK SEA ENERGY CORRIDOR COULD TRANSFORM EUROPE’S POWER CONNECTIONS AND CREATE MAJOR OPPORTUNITIES FOR ITALY",
+    "ro": "PRYSMIAN: CORIDORUL ENERGETIC AL MĂRII NEAGRE AR PUTEA TRANSFORMA REȚEAUA DE TRANSMISIE A ENERGIEI DIN EUROPA ȘI AR PUTEA CREA OPORTUNITĂȚI IMPORTANTE PENTRU ITALIA",
+    "bg": "PRYSMIAN: ЕНЕРГИЙНИЯТ КОРИДОР НА ЧЕРНО МОРЕ МОЖЕ ДА ПРОМЕНИ ЕНЕРГИЙНИТЕ ВРЪЗКИ В ЕВРОПА И ДА СЪЗДАДЕ ЗНАЧИТЕЛНИ ВЪЗМОЖНОСТИ ЗА ИТАЛИЯ"
    },
    "summary": "During Italian Minister of Foreign Affairs Antonio Tajani’s visit to Azerbaijan and his meetings with Economy Minister Mikayil Jabbarov, Raul Gil, EVP Transmission at Prysmian, highlighted the ...",
    "url": "https://www.prysmian.com/en/insight/people-and-life/prysmian-the-black-sea-energy-corridor-could-transform-europes-power-connections-and-create-major-opportunities-for-italy",
@@ -10190,6 +10220,36 @@
    "also": []
   },
   {
+   "id": "eb5aaee87af1",
+   "lang": "en",
+   "title": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
+   "titles": {
+    "en": "19 Filipino crew members safe after drone attack on LPG Tanker in Black Sea – DMW",
+    "ro": "19 membri ai echipajului filipinez sunt în siguranță după atacul cu dronă asupra unui petrolier cu GPL în Marea Neagră – DMW",
+    "bg": "19 филипински членове на екипажа са в безопасност след атака с дрон срещу танкер за втечнен нефтен газ в Черно море – DMW"
+   },
+   "summary": "All 19 Filipino crew members aboard the Liberia-flagged liquefied petroleum gas (LPG) tanker MT GAS HUSKY are safe and in stable condition, the Department of Migrant Workers (DMW) confirmed. This ...",
+   "url": "https://www.dzrh.com.ph/post/19-filipino-crew-members-safe-after-drone-attack-on-lpg-tanker-in-black-sea-dmw",
+   "source": "dzrh",
+   "published": "2026-11-19T03:06:00Z",
+   "fetched": "2026-11-30T04:26:17Z",
+   "image": "https://dzrh-bucket.s3.ap-southeast-1.amazonaws.com/featuredimage/2026/11/r62a3ZRn_B41bJp_Ceyb-.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.feApm82LSWzzeBqOX6lCKw&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/asia/19-filipinos-safe-after-drone-attack-sinks-lpg-tanker-in-black-sea-off-bulgaria"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "538dd9c5c442",
    "lang": "ro",
    "title": "VIDEO Imagini INCREDIBILE din Portul Constanța Sud - Agigea: Două camioane au luat FOC",
@@ -10542,6 +10602,32 @@
    "img_checked": true
   },
   {
+   "id": "1782c8b88cd8",
+   "lang": "en",
+   "title": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
+   "titles": {
+    "en": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
+    "ro": "O navă cisternă pentru GPL care s-a scufundat marți în largul Bulgariei a fost lovită de proiectile, afirmă un oficial",
+    "bg": "Танкерът за втечнен нефтен газ, който потъна във вторник край бреговете на България, е бил ударен от снаряди, заяви официален представител"
+   },
+   "summary": "A liquefied petroleum gas tanker that sank off Bulgaria's Black Sea coast on Tuesday had been struck by projectiles, a regional governor and maritime security sources said, ...",
+   "url": "https://www.yahoo.com/news/articles/lpg-tanker-sank-off-bulgaria-103424292.html",
+   "source": "Yahoo",
+   "published": "2026-11-18T02:34:00Z",
+   "fetched": "2026-11-30T04:26:17Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/65460b3a3b09994ed0ad5c08ea9d940ad624192084a066e020d3be6a5ea2616f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F0a4da051c1af88dd8d5f3574caaa5f88.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-VpmeKAHiJ-sxDJxBOnW9A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "471490be7935",
    "lang": "ro",
    "title": "Nava Gas Husky, care se îndrepta spre Portul Midia, ar fi fost lovită de patru ori înainte să se scufunde. Ce spune căpitanul",
@@ -10806,84 +10892,6 @@
    "places": [
     "varna"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f70ba1283c0b",
-   "lang": "ro",
-   "title": "O navă care aducea GPL în România a devenit bombă cu ceas după ce s-a scufundat în Marea Neagră",
-   "titles": {
-    "ro": "O navă care aducea GPL în România a devenit bombă cu ceas după ce s-a scufundat în Marea Neagră",
-    "en": "A ship carrying LPG to Romania has become a ticking time bomb after sinking in the Black Sea",
-    "bg": "Кораб, превозващ втечнен нефтен газ (LPG) за Румъния, се превърна в „бомба със закъснение“, след като потъна в Черно море"
-   },
-   "summary": "Nicio zi fără o alertă pe Marea Neagră! O navă încărcată cu gaz de butelii s-a scufundat azi-dimineaţă la 100 de kilometri de Vama Veche din cauza unui atac cu drone. Pericol de poluare şi după eşuare ...",
-   "url": "https://observatornews.ro/eveniment/o-nava-care-aducea-gpl-in-romania-a-devenit-bomba-cu-ceas-dupa-ce-sa-scufundat-in-marea-neagra-672631.html",
-   "source": "Observator News",
-   "published": "2026-11-17T11:17:00Z",
-   "fetched": "2026-11-30T01:26:16Z",
-   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/11/17/055qPxzuJwR_3O.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Nsu0s18-p4mdVZSbL_GZCw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "dd341e355bff",
-   "lang": "en",
-   "title": "Two vessels sink in Black Sea as grain cargoes shift north",
-   "titles": {
-    "en": "Two vessels sink in Black Sea as grain cargoes shift north",
-    "ro": "Două nave s-au scufundat în Marea Neagră, în timp ce încărcăturile de cereale sunt redirecționate spre nord",
-    "bg": "Два кораба потъват в Черно море, докато зърнените товари се пренасочват на север"
-   },
-   "summary": "Conflict in the Black Sea continues to spill over into the waters of neighbouring states after two cargoships sank off Bulgaria ...",
-   "url": "https://www.lloydslist.com/LL1159049/Two-vessels-sink-in-Black-Sea-as-grain-cargoes-shift-north",
-   "source": "Lloyd's List",
-   "published": "2026-11-17T10:54:00Z",
-   "fetched": "2026-11-29T20:56:33Z",
-   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/dry-bulk/2026-new-pictures/general-cargoship-betul-8_black-sea-casualty.png?rev=75de63a43d07496da1c045118c4ef6cc",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rfy1zCEDXE5mMBbPEgqVAA&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "aba6c64f695b",
-   "lang": "en",
-   "title": "For a second day running, a merchant ship sinks off Bulgaria’s Black Sea coast",
-   "titles": {
-    "en": "For a second day running, a merchant ship sinks off Bulgaria’s Black Sea coast",
-    "ro": "Pentru a doua zi consecutivă, o navă comercială se scufundă în largul coastei bulgare de la Marea Neagră",
-    "bg": "За втори пореден ден търговски кораб потъва край българското Черноморие"
-   },
-   "summary": "The gas carrier GAS HUSKY, en route from Alexandria, Egypt, to the Romanian port of Midia, is the second merchant ship to sink off Bulgaria’s coast in two days. The 19 crew members were rescued and ...",
-   "url": "https://www.orlandosentinel.com/2026/11/17/merchant-ship-sinks-black-sea-coast/",
-   "source": "Orlando Sentinel",
-   "published": "2026-11-17T08:54:00Z",
-   "fetched": "2026-11-30T03:10:31Z",
-   "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/11/Bulgaria_Ship_Sinks_52_12-1.jpg?w=2000&h=1333",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3Bl-83vW4SpFkdYvnS9lDQ&pid=News",
-   "topics": [
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
