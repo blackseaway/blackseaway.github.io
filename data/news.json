@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-30T08:56:30Z",
+ "updated": "2026-11-30T10:34:28Z",
  "items": [
+  {
+   "id": "f5ca8d422dbe",
+   "lang": "en",
+   "title": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast",
+   "titles": {
+    "en": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast",
+    "ro": "Nava-cisternă abandonată „Kairos” s-a eșuat în apropierea orașului Sozopol din Bulgaria, pe coasta Mării Negre",
+    "bg": "Изоставеният танкер „Кайрос“ се е засядал в близост до българския град Созопол на брега на Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3VHdXBBWUdxaGVKeFkzSnZEVTcyeEZyNkhtNnROaXkzS0J0X0kya3I5cjF3MDNaLTBxOXpuU1Z3VkVRUGdPVERLdHFuSEFobUVIQ1ZDeXJFMGU2eENFenItWlg1aERYalZ1SHd1bE9WZE8tTFhLeE05TlliWUV0RUxjaURBekZrTk03UEJiZ2UyRVlpOGVpLUFDQjFmN0NzUGE0Z1hR?oc=5",
+   "source": "БНР Новини",
+   "published": "2026-11-30T10:05:37Z",
+   "fetched": "2026-11-30T10:31:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "ad1dedc57635",
    "lang": "en",
@@ -119,6 +142,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8618eb17ec6a",
+   "lang": "en",
+   "title": "Ukraine says Russia wants oil in Black Sea grain truce",
+   "titles": {
+    "en": "Ukraine says Russia wants oil in Black Sea grain truce",
+    "ro": "Ucraina susține că Rusia vrea petrol în schimbul armistițiului privind transportul de cereale pe Marea Neagră",
+    "bg": "Украйна твърди, че Русия иска петрол в замяна на примирие за зърното в Черно море"
+   },
+   "summary": "Kyiv wants the sea truce limited to farm cargoes and says oil belongs in a wider energy deal. Ukraine needs at least 2mn tonnes a month of extra export capacity, and grain stocks ...",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-says-russia-wants-oil-095122324.html",
+   "source": "Yahoo",
+   "published": "2026-11-30T01:51:00Z",
+   "fetched": "2026-11-30T10:31:39Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/4f79d3888abbcf3802e30bbd82ab053a0aa6df2d3a5d88f83d4fd3a756a4a1ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2F10cb40ba3eb00b1df26b887e446ea723.jpg_up.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HRVFAw7r6Yi4c2dw5E_AKg&pid=News",
+   "topics": [
+    "shipping",
+    "grain",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -276,6 +325,46 @@
     "constanta"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7a8f0d103e4a",
+   "lang": "ro",
+   "title": "FOTO Captură în Portul Constanța. Peste 70.000 de produse suspectate că sunt contrafăcute, în valoare de 52 de milioane de lei",
+   "titles": {
+    "ro": "FOTO Captură în Portul Constanța. Peste 70.000 de produse suspectate că sunt contrafăcute, în valoare de 52 de milioane de lei",
+    "en": "PHOTO: Seizure at the Port of Constanța. Over 70,000 items suspected of being counterfeit, worth 52 million lei",
+    "bg": "СНИМКА: Задържани стоки в пристанището на Констанца. Над 70 000 артикула, за които се подозира, че са фалшиви, на стойност 52 милиона леи"
+   },
+   "summary": "Politistii de frontiera din cadrul Garzii de Coasta au descoperit, in Portul Constanta, in urma unui control efectuat asupra unui container sosit din Indonezia, mai multe articole de vestimentatie, ..",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-captura-in-portul-constanta-peste-70-000-de-produse-suspectate-ca-sunt-contrafacute-in-valoare-de-52-de-milioane-de-lei-962350.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-11-29T12:43:00Z",
+   "fetched": "2026-11-30T10:31:39Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/30/C%C4%82T%C4%82/garda-fundal.JPG",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.GD3MgtFJh5COgDct_JW3nA&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/social/peste-70-000-de-produse-susceptibile-a-fi-contrafacute-in-valoare-de-52-de-milioane-de-lei-descoperite-in-portul-constanta-23852004"
+    },
+    {
+     "source": "Realitatea.NET",
+     "url": "https://www.realitatea.net/stiri/social/captura-uriasa-in-portul-constanta-peste-70000-de-produse-suspectate-ca-sunt-contrafacute-in-valoare-de-52-de-milioane-de-lei-d48mcu"
+    },
+    {
+     "source": "ct100.ro",
+     "url": "https://www.ct100.ro/captura-de-52-de-milioane-de-lei-in-portul-constanta/"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -5896,7 +5985,9 @@
    "lang": "en",
    "title": "Russia and Ukraine clash at UN over attacks on shipping, energy strikes",
    "titles": {
-    "en": "Russia and Ukraine clash at UN over attacks on shipping, energy strikes"
+    "en": "Russia and Ukraine clash at UN over attacks on shipping, energy strikes",
+    "ro": "Rusia și Ucraina se confruntă la ONU pe tema atacurilor asupra transportului maritim și a grevelor din sectorul energetic",
+    "bg": "Русия и Украйна влязоха в конфликт в ООН по повод атаките срещу кораби и енергийните удари"
    },
    "summary": "NEW YORK — Russia and Ukraine traded accusations on Monday at the UN Security Council over escalating attacks on Black Sea shipping and energy infrastructure as Moscow ruled out reviving a grain deal.",
    "url": "https://www.msn.com/en-ae/news/featured/russia-and-ukraine-clash-at-un-over-attacks-on-shipping-energy-strikes/ar-AA2i6iI2",
@@ -7373,6 +7464,10 @@
     {
      "source": "Splash247",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnZkSkVWSEpxSUNhb0tlSWJRdFRuQXRfLW0yLW9lQ0ZaazdmeWN6RUNoUGJnOVpoVUpXclkxdDF6LWN0Y2MwOGtlZkl4a0hUZ1h4OFdKWTBnVlk4Ml9wZUc5b1BxNjlWS2xtb2FrR3dyTHBEN2JrNTk0QUJFZmd5VFBUWVkwZw?oc=5"
+    },
+    {
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVlRGdDBNbkdiQXFKcWNtN2FBZzdwRXVEYzBtTGV2a3draTZQZkpMd1IzSmtlMnZoRXZDT1FlbUduN0hOR1JQbUlsQWpXNE80WjhNQTkwVU1ybnNjenBhZm9FUzZCVHZJTFlac0dXdUxHa0hTV1BoUTVmZF9qMEE4bVNZaTdTVU8ta3duY25FSUFqaUMxQnRXcTRaM0NxOTQyWUhrV2txMGNnUzJVQTBSOFB0LTUxTEVmUUVVU0VWWkpNVEozR05aRk1jNXJoNmh0b1Z5T1BXR294dzNqOVFmSm9kNGFUTF9rdW1tQkgwUlNsZzY5cGJqYUJTNGNfSS1YYXNB0gGIAkFVX3lxTFAtTXJpeS0yb2RHY1JOZWdwNmFnMTA1ZktTeExRWDFfcHdKbEQ5RTBGMHAzVkl2bkVNSGRpMjkzLUdsNzZlVjFIWTNaTEl2dy1zcUNMTjRPcU53dHJFenhUbmJlVDB3bmFsYTB2cGVHNkZtZ2pFT0hTNks1d24tVnhfS3BEenJuZHRmLXhfbGY1eXZscTU1a0F0Y3B6OHNMVWtxVzRzUGgxMzNMWmFnalpqQmNRbXJqbms5S1hVRXh2cEItVzJuNkRBT0lHT3QyMFJtanZYU0M3NVdTLWtyTWs3cXBDOVBOeFZrZG1CbjFINURFcmgtallLR0xLUHVmNzlQTGxRNjVDSw?oc=5"
     }
    ],
    "img_checked": true,
@@ -10316,6 +10411,29 @@
    "also": []
   },
   {
+   "id": "893b715708fa",
+   "lang": "en",
+   "title": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack",
+   "titles": {
+    "en": "DMW: 19 Filipino seafarers rescued in Black Sea drone attack"
+   },
+   "summary": "Nineteen Filipino seafarers were rescued after their vessel was hit in an apparent drone attack and sank in the Black Sea off Bulgaria on Nov. 17, ...",
+   "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack",
+   "source": "Philippine News Agency",
+   "published": "2026-11-19T06:38:00Z",
+   "fetched": "2026-11-30T10:31:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0a2736b09bf7",
    "lang": "en",
    "title": "GERB calls on Radev for a plan to protect the Black Sea from drones",
@@ -10772,127 +10890,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "1782c8b88cd8",
-   "lang": "en",
-   "title": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
-   "titles": {
-    "en": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
-    "ro": "O navă cisternă pentru GPL care s-a scufundat marți în largul Bulgariei a fost lovită de proiectile, afirmă un oficial",
-    "bg": "Танкерът за втечнен нефтен газ, който потъна във вторник край бреговете на България, е бил ударен от снаряди, заяви официален представител"
-   },
-   "summary": "A liquefied petroleum gas tanker that sank off Bulgaria's Black Sea coast on Tuesday had been struck by projectiles, a regional governor and maritime security sources said, ...",
-   "url": "https://www.yahoo.com/news/articles/lpg-tanker-sank-off-bulgaria-103424292.html",
-   "source": "Yahoo",
-   "published": "2026-11-18T02:34:00Z",
-   "fetched": "2026-11-30T04:26:17Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/65460b3a3b09994ed0ad5c08ea9d940ad624192084a066e020d3be6a5ea2616f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F0a4da051c1af88dd8d5f3574caaa5f88.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-VpmeKAHiJ-sxDJxBOnW9A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/lpg-tanker-that-sank-off-bulgaria-was-hit-by-projectiles-official/article71715541.ece"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "471490be7935",
-   "lang": "ro",
-   "title": "Nava Gas Husky, care se îndrepta spre Portul Midia, ar fi fost lovită de patru ori înainte să se scufunde. Ce spune căpitanul",
-   "titles": {
-    "ro": "Nava Gas Husky, care se îndrepta spre Portul Midia, ar fi fost lovită de patru ori înainte să se scufunde. Ce spune căpitanul",
-    "en": "The Gas Husky, which was heading for Midia Port, is reported to have been struck four times before sinking. What the captain has to say",
-    "bg": "Корабът „Gas Husky“, който се е насочвал към пристанището в Мидия, е бил ударен четири пъти, преди да потъне. Какво казва капитанът"
-   },
-   "summary": "Căpitanul navei Gas Husky, scufundată marți în Marea Neagră, în apropiere de Capul Kaliakra, a declarat că petrolierul încărcat cu propan ar fi fost lovit de patru ori, inclusiv în zona punții de coma ...",
-   "url": "https://cugetliber.ro/stiri-eveniment-nava-gas-husky-care-se-indrepta-spre-portul-midia-ar-fi-fost-lovita-de-patru-ori-inainte-sa-se-scufunde-ce-spune-capitanul-570171",
-   "source": "Cuget Liber",
-   "published": "2026-11-18T01:17:00Z",
-   "fetched": "2026-11-28T21:54:00Z",
-   "image": "https://www.bing.com/th?id=ONUT.k6w8J984b846J-ZFu0g0vQ&pid=News",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "B1TV.ro",
-     "url": "https://www.b1tv.ro/eveniment/a-fost-lovit-noi-detalii-despre-petrolierul-scufundat-in-marea-neagra-1751063.html"
-    },
-    {
-     "source": "Wall-Street.ro",
-     "url": "https://www.wall-street.ro/articol/international/nava-gpl-lovita-de-proiectile-in-marea-neagra.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "65238ff528cc",
-   "lang": "bg",
-   "title": "ДБ поиска спешен КСНС: В Черно море все още потъват кораби",
-   "titles": {
-    "bg": "ДБ поиска спешен КСНС: В Черно море все още потъват кораби",
-    "en": "The Defence Ministry has called for an urgent meeting of the National Security and Defence Council: Ships are still sinking in the Black Sea",
-    "ro": "DB a solicitat o ședință de urgență a Consiliului Superior de Securitate Națională: În Marea Neagră încă se scufundă nave"
-   },
-   "summary": "Ивайло Мирчев настоява за спешно свикване на КСНС заради потъващи кораби в Черно море и липсата на отговори. Божидар Божанов коментира Бюджет 2027 и избора на ВСС.",
-   "url": "https://novavarna.net/2026/11/18/%d0%b4%d0%b1-%d0%bf%d0%be%d0%b8%d1%81%d0%ba%d0%b0-%d1%81%d0%bf%d0%b5%d1%88%d0%b5%d0%bd-%d0%ba%d1%81%d0%bd%d1%81-%d0%b2-%d1%87%d0%b5%d1%80%d0%bd%d0%be-%d0%bc%d0%be%d1%80%d0%b5-%d0%b2%d1%81%d0%b5/",
-   "source": "Нова Варна",
-   "published": "2026-11-18T01:13:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://novavarna.net/wp-content/uploads/2026/11/ivailo-mirchev-bojidar-bojanov-db-Copy.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.P8Rid1liXGxb0t7wkFQftg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "eurocom",
-     "url": "https://eurocom.bg/2026/11/19/mirchev-poiska-ksns-i-plan-za-cherno-more-atakuva-pozitsiyata-na-radev-za-rusiya/"
-    }
-   ]
-  },
-  {
-   "id": "aaa6ba0e5c3f",
-   "lang": "bg",
-   "title": "Атаки срещу кораби в Черно море: Експерти призоваха за по-твърди действия от България и Румъния",
-   "titles": {
-    "bg": "Атаки срещу кораби в Черно море: Експерти призоваха за по-твърди действия от България и Румъния",
-    "en": "Attacks on ships in the Black Sea: Experts have called for tougher action from Bulgaria and Romania",
-    "ro": "Atacuri împotriva navelor din Marea Neagră: Experții au solicitat măsuri mai ferme din partea Bulgariei și a României"
-   },
-   "summary": "Бившият заместник-министър на отбраната Йордан Божилов предложи операция на Европейския съюз за защита на търговското корабоплаване, подобна на тази в Червено море ...",
-   "url": "https://btvnovinite.bg/predavania/tazi-sutrin/ataki-sreshtu-korabi-v-cherno-more-eksperti-prizovaha-za-po-tvardi-dejstvija-ot-balgarija-i-rumanija.html",
-   "source": "bTV Новините",
-   "published": "2026-11-18T00:45:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.nDbn6Xd1Qhyi9JPASbCBVg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nDbn6Xd1Qhyi9JPASbCBVg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
