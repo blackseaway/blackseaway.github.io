@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:00:20Z",
+ "updated": "2026-11-30T22:09:21Z",
  "items": [
   {
    "id": "dc7abeaeff6e",
@@ -329,6 +329,31 @@
      "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-o-primeste-miercuri-la-cotroceni-pe-presedinta-bulgariei-iliana-iotova-securitatea-la-marea-neagra-pe-agenda-discutiilor-4058233"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "32484cb4083d",
+   "lang": "bg",
+   "title": "Русия удари още един товарен кораб в Черно море",
+   "titles": {
+    "bg": "Русия удари още един товарен кораб в Черно море",
+    "en": "Russia has struck yet another cargo ship in the Black Sea",
+    "ro": "Rusia a lovit încă o navă de marfă în Marea Neagră"
+   },
+   "summary": "Руски военни са поразили товарен кораб в Черно море, за който твърдят, че е превозвал военни доставки за Въоръжените сили на Украйна (ВСУ). Това обяви днес... Прочетете цялата новина тук на Vesti.bg ...",
+   "url": "https://www.vesti.bg/sviat/rusiia-udari-oshte-edin-tovaren-korab-v-cherno-more-6277776",
+   "source": "Vesti.bg",
+   "published": "2026-11-30T01:01:00Z",
+   "fetched": "2026-11-30T22:06:29Z",
+   "image": "https://m3.netinfo.bg/media/images/51421/51421588/1920-1080-f.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pe-BNcJjiq7U-pzaiSfcDA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7084,7 +7109,9 @@
    "lang": "en",
    "title": "Near Bulgaria: Analyst Attributes 21 Black Sea Ship Attacks to Russia",
    "titles": {
-    "en": "Near Bulgaria: Analyst Attributes 21 Black Sea Ship Attacks to Russia"
+    "en": "Near Bulgaria: Analyst Attributes 21 Black Sea Ship Attacks to Russia",
+    "ro": "În apropierea Bulgariei: un analist atribuie Rusiei cele 21 de atacuri asupra navelor din Marea Neagră",
+    "bg": "В близост до България: Анализатор приписва на Русия 21 нападения над кораби в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjdybzR0LWtqcDhrNjg2amIzU3B5UmdObzljU3h1YWx0UTdrbXRHUHhxRlVta0pJRGE2YlFiNmk5eFIyMFVFcFR4YnJtcE9OVmJybFJKeFdENWtCYmZ6elk0S2l0REdLYzNJTGd4OUpCcGdDT3RYQjVsVmxTX1ZJSzVHazliLWtZUk9BaTJqcE81ZkczRTdudlpYMmR0REREcW5RXzE2eGc4a1p2bDVwaE1R?oc=5",
@@ -7135,7 +7162,9 @@
    "lang": "ro",
    "title": "MApN mobilizează nave militare în Marea Neagră și pe Dunăre. Forțele Navale intensifică misiunile de supraveghere",
    "titles": {
-    "ro": "MApN mobilizează nave militare în Marea Neagră și pe Dunăre. Forțele Navale intensifică misiunile de supraveghere"
+    "ro": "MApN mobilizează nave militare în Marea Neagră și pe Dunăre. Forțele Navale intensifică misiunile de supraveghere",
+    "en": "The Ministry of National Defence is deploying military vessels in the Black Sea and on the Danube. The Navy is stepping up its surveillance operations",
+    "bg": "Министерството на отбраната мобилизира военни кораби в Черно море и по река Дунав. Военноморските сили засилват мисиите за наблюдение"
    },
    "summary": "Capital > Știri de ultimă oră > MApN mobilizează nave militare în Marea Neagră și pe Dunăre. Forțele Navale intensifică misiunile de supraveghere 13:30 Bursa de Valori București a deschis în creștere ...",
    "url": "https://www.capital.ro/mapn-mobilizeaza-nave-militare-in-marea-neagra-si-pe-dunare-fortele-navale-intensifica-misiunile-de-supraveghere.html",
@@ -7334,7 +7363,9 @@
    "lang": "ro",
    "title": "28 Octombrie 2026 - Încă o navă comercială atacată cu drone în apropiere de coasta Bulgariei: incendiu la bord",
    "titles": {
-    "ro": "28 Octombrie 2026 - Încă o navă comercială atacată cu drone în apropiere de coasta Bulgariei: incendiu la bord"
+    "ro": "28 Octombrie 2026 - Încă o navă comercială atacată cu drone în apropiere de coasta Bulgariei: incendiu la bord",
+    "en": "28 October 2026 – Another commercial vessel attacked by drones off the Bulgarian coast: fire on board",
+    "bg": "28 октомври 2026 г. – Още един търговски кораб е атакуван с дронове в близост до българското крайбрежие: възникна пожар на борда"
    },
    "summary": "O navă comercială a fost ținta unui atac cu drone în Marea Neagră, aproape de coasta Bulgariei, miercuri, 28 octombrie, al cincilea atac de acest tip în zonă în ultima lună. Autoritățile ...",
    "url": "https://ziare.com/cautare/ziua-armatei-in-romania-pag87",
@@ -10889,31 +10920,6 @@
    "fetched": "2026-11-30T10:31:39Z",
    "image": "",
    "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0a2736b09bf7",
-   "lang": "en",
-   "title": "GERB calls on Radev for a plan to protect the Black Sea from drones",
-   "titles": {
-    "en": "GERB calls on Radev for a plan to protect the Black Sea from drones",
-    "ro": "GERB îi solicită lui Radev un plan de protejare a Mării Negre împotriva dronelor",
-    "bg": "ГЕРБ призовава Радев да представи план за защита на Черно море от дронове"
-   },
-   "summary": "Hristo Gadjev and Daniel Mitov called for specific systems and measures to protect shipping in the Bulgarian area of responsibility ...",
-   "url": "https://fakti.bg/en/bulgaria/1102573-gerb-calls-on-radev-for-a-plan-to-protect-the-black-sea-from-drones",
-   "source": "Fakti.bg",
-   "published": "2026-11-19T06:24:00Z",
-   "fetched": "2026-11-26T09:22:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.4REds9vhBQf8Cq7ErKFKHQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4REds9vhBQf8Cq7ErKFKHQ&pid=News",
    "topics": [
     "attacks",
     "shipping"
