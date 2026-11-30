@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:15:17Z",
+ "updated": "2026-11-30T13:32:47Z",
  "items": [
   {
    "id": "4a0b484af022",
@@ -103,29 +103,6 @@
    "img_checked": true
   },
   {
-   "id": "c0a3c0e03319",
-   "lang": "ro",
-   "title": "Nicușor Dan o primește miercuri la Cotroceni pe președinta Bulgariei, Iliana Iotova. Securitatea la Marea Neagră, pe agenda discuțiilor",
-   "titles": {
-    "ro": "Nicușor Dan o primește miercuri la Cotroceni pe președinta Bulgariei, Iliana Iotova. Securitatea la Marea Neagră, pe agenda discuțiilor",
-    "en": "Nicușor Dan will welcome the President of Bulgaria, Iliana Iotova, to Cotroceni on Wednesday. Security in the Black Sea region is on the agenda for the talks",
-    "bg": "Никушор Дан ще приеме в сряда в Котроцени президента на България Илиана Йотова. Сигурността в Черноморския регион е сред темите на разговорите"
-   },
-   "summary": "Președintele Nicușor Dan o va primi miercuri, la Palatul Cotroceni, pe președinta Bulgariei, Iliana Iotova, aflată într-o vizită oficială în România. Securitatea la Marea Neagră, protejarea navigației și consolidarea cooperării bilaterale se numără printre principalele teme ale discuțiilor. Cei doi…",
-   "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-o-primeste-miercuri-la-cotroceni-pe-presedinta-bulgariei-iliana-iotova-securitatea-la-marea-neagra-pe-agenda-discutiilor-4058233",
-   "source": "Digi24",
-   "published": "2026-11-30T07:16:47Z",
-   "fetched": "2026-11-30T08:53:45Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NzU2Ml8yNTk3/NTYyX3Byb2ZpbWVkaWEtMDc1NDAxMDE0/Mi5qcGcmaGFzaD01NzVlMjYyMjY1M2Q1NzlmZGZmNTlhMDU0MWIzODM5Mw==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "66ca4f1bff5b",
    "lang": "en",
    "title": "What The Rize Drone Crash Means For Black Sea Security",
@@ -222,6 +199,38 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a268f72cde4d",
+   "lang": "ro",
+   "title": "Președinta Bulgariei vine miercuri în România. Securitatea la Marea Neagră, pe agenda discuțiilor cu Nicușor Dan",
+   "titles": {
+    "ro": "Președinta Bulgariei vine miercuri în România. Securitatea la Marea Neagră, pe agenda discuțiilor cu Nicușor Dan",
+    "en": "The President of Bulgaria is due to visit Romania on Wednesday. Security in the Black Sea region is on the agenda for talks with Nicușor Dan",
+    "bg": "Президентът на България пристига в Румъния в сряда. Сигурността в Черно море е сред темите на разговорите с Никушор Дан"
+   },
+   "summary": "Președintele Nicușor Dan o va primi miercuri, 2 decembrie, la Palatul Cotroceni, pe președinta Bulgariei, Iliana Iotova, care va efectua o vizită oficială în România. Cei doi șefi de stat se vor depla ...",
+   "url": "https://www.mediafax.ro/politic/presedinta-bulgariei-vine-miercuri-in-romania-securitatea-la-marea-neagra-pe-agenda-discutiilor-cu-nicusor-dan-23851937",
+   "source": "Mediafax",
+   "published": "2026-11-30T01:19:00Z",
+   "fetched": "2026-11-30T13:30:23Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NzU2Ml8yNTk3/NTYyX3Byb2ZpbWVkaWEtMDc1NDAxMDE0/Mi5qcGcmaGFzaD01NzVlMjYyMjY1M2Q1NzlmZGZmNTlhMDU0MWIzODM5Mw==.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.bSQcQVhU7Q6ymfkgdqNA8A&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "radioconstanta",
+     "url": "https://www.radioconstanta.ro/2026/11/30/presedinta-bulgariei-vine-in-romania-securitatea-la-marea-neagra-discutata-cu-presedintele-nicusor-dan/"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-o-primeste-miercuri-la-cotroceni-pe-presedinta-bulgariei-iliana-iotova-securitatea-la-marea-neagra-pe-agenda-discutiilor-4058233"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -443,6 +452,10 @@
     {
      "source": "ct100.ro",
      "url": "https://www.ct100.ro/captura-de-52-de-milioane-de-lei-in-portul-constanta/"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://www.news.ro/eveniment/peste-70-000-de-produse-susceptibile-a-fi-contrafacute-in-valoare-de-52-de-milioane-de-lei-descoperite-in-portul-constanta-bunurile-erau-destinate-unei-firme-din-ucraina-si-proveneau-din-indonezia-1922401430392026111123019534"
     }
    ],
    "img_tried": true,
@@ -453,7 +466,9 @@
    "lang": "ro",
    "title": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
    "titles": {
-    "ro": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol"
+    "ro": "Alertă maritimă în Marea Neagră: Tancul petrolier KAIROS eșuat pe stânci în apropiere de Sozopol",
+    "en": "Maritime alert in the Black Sea: The oil tanker KAIROS has run aground on the rocks near Sozopol",
+    "bg": "Морска тревога в Черно море: Нефтеният танкер „КАИРОС“ се е разбил в скалите в близост до Созопол"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTJBNUNkUXRrNTIyRnZBb3NWdHh1UUVuU1phV2NfY09aX3B0NndFM0lHS1psTG1ycWNDYW82U0V0SGFMZVdldmRCaWxtUTJTMm5IbXR0bU95NnRsZVRJZmZKdlA2VTRvcF90bkpqSGlVZ2Y4QXpvQVhrRnRvV0dqVksyYlJLSGdMWktUVjh4SHlnQTdjV3pxbmxHZlNqREtOdDRxbVJjV1JVWDZHUnl0QUhKeW16Z2xaRzhoUDh2TFI5OHZ2b1VfSzNiM2xMdFotd004?oc=5",
@@ -1530,6 +1545,29 @@
      "url": "https://fakti.bg/bulgaria/1105531-ambrey-namalavat-plavaniata-kam-balgarskite-pristanishta"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "27c0aa202fcd",
+   "lang": "en",
+   "title": "Yotova discusses Black Sea security and support for Ukraine with ambassadors",
+   "titles": {
+    "en": "Yotova discusses Black Sea security and support for Ukraine with ambassadors",
+    "ro": "Yotova discută cu ambasadorii despre securitatea Mării Negre și sprijinul acordat Ucrainei",
+    "bg": "Йотова обсъжда с посланиците въпросите за сигурността в Черно море и подкрепата за Украйна"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUlCcXdCX0xoWVBMejhxaG53Zkd4dEx6amtzWk5BUnRJQ2JxV3VseGQwbUxhVkd1RjgwaklCdVptY3QyQ3VuWl9vUERrSTJBZW9oZmpJN2xIV3N5bUNIdW1IVDVGblRPUnJaZXdYcFlaMWg3c291R1U1MFhaX09ibm52Q0hMd21tU2U0VXFyS2hqV3ptdDVHWTFfSVYyNHdQRjViTnVWd0N6bUprYUU5VVZIcjJqZVnSAbcBQVVfeXFMTm1JQnF3Ql9MaFlQTHo4cWhud2ZHeHRMemprc1pOQVJ0SUNicVd1bHhkMG1MYVZHdUY4MGpJQnVabWN0MkN1blpfb1BEa0kyQWVvaGZqSTdsSFdzeW1DSHVtSFQ1Rm5UT1JyWmV3WHBZWjFoN3NvdUdVNTBYWl9PYm5udkNITHdtbVNlNFVxcktoald6bXQ1R1kxX0lWMjR3UEY1Yk51VndDem1Ka2FFOVVWSHIyamVZ?oc=5",
+   "source": "BurgasMedia",
+   "published": "2026-11-27T15:12:50Z",
+   "fetched": "2026-11-30T13:30:23Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -5446,6 +5484,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "dcf8636f669e",
+   "lang": "en",
+   "title": "Drones and Sea Power: A Revolution in Naval Warfare?",
+   "titles": {
+    "en": "Drones and Sea Power: A Revolution in Naval Warfare?",
+    "ro": "Dronele și puterea maritimă: o revoluție în războiul naval?",
+    "bg": "Дронове и морска мощ: революция във военноморското дело?"
+   },
+   "summary": "Will drones revolutionize naval warfare? The Black Sea, Red Sea, and Hormuz show navies absorbing naval drones, while merchant shipping stays exposed.",
+   "url": "https://www.geopoliticalmonitor.com/drones-and-sea-power-a-revolution-in-naval-warfare/",
+   "source": "Geopolitical Monitor",
+   "published": "2026-11-24T05:20:00Z",
+   "fetched": "2026-11-30T13:30:23Z",
+   "image": "https://www.geopoliticalmonitor.com/wp-content/uploads/2026/11/usv-ranger-mariner-js-kumano-ibp-23-2-970x466-1.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TIW-ESs-JhMXmeUNaL6CSw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10829,64 +10892,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "c014ad4da28e",
-   "lang": "en",
-   "title": "The Black Sea, Transformed into a Battlefield for Commercial Vessels",
-   "titles": {
-    "en": "The Black Sea, Transformed into a Battlefield for Commercial Vessels",
-    "ro": "Marea Neagră, transformată într-un câmp de luptă pentru navele comerciale",
-    "bg": "Черно море – превърнато в бойно поле за търговски кораби"
-   },
-   "summary": "A growing threat in our regionThe wave of drone attacks this autumn has brought the Russo-Ukrainian War to within a few nautical miles of the Romanian and Bulgarian coastlines. Commercial vessels ...",
-   "url": "https://www.bursa.ro/the-black-sea-transformed-into-a-battlefield-for-commercial-vessels-85890169",
-   "source": "Bursa",
-   "published": "2026-11-18T08:44:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/610985.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IRMra3aFgAH69YQB0-nHEA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "BURSA",
-     "url": "https://www.bursa.ro/marea-neagra-transformata-intr-un-camp-de-lupta-pentru-navele-comerciale-43890167"
-    }
-   ]
-  },
-  {
-   "id": "53e390efdb77",
-   "lang": "ro",
-   "title": "Marea Neagră, în flăcări: 90 de nave blocate la Sulina, iar fermierul român ”plătește„ nota de plată",
-   "titles": {
-    "ro": "Marea Neagră, în flăcări: 90 de nave blocate la Sulina, iar fermierul român ”plătește„ nota de plată",
-    "en": "The Black Sea in flames: 90 ships stranded at Sulina, whilst Romanian farmers ‘foot the bill’",
-    "bg": "Черно море в пламъци: 90 кораба са блокирани в Сулина, а румънският земеделски производител „плаща“ сметката"
-   },
-   "summary": "Drumul cerealelor românești spre piețele externe trece printr-una dintre cele mai tensionate perioade din ultimii ani. Navele sunt atacate cu drone, cozile din rada Sulina cresc, iar armatorii iau în ...",
-   "url": "https://agrointel.ro/363542/marea-neagra-in-flacari-90-de-nave-blocate-la-sulina-iar-fermierul-roman-plateste-nota-de-plata",
-   "source": "Agrointeligența",
-   "published": "2026-11-18T07:53:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://agrointel.ro/wp-content/uploads/2026/11/atac-nave-marea-neagra.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.lH-y7jLVftsn_hjXFFUdDg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "danube"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
