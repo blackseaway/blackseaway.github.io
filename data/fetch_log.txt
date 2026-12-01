@@ -1,26 +1,26 @@
-[fetch]  26/ 56 kept  Google News en
-[fetch]  13/ 23 kept  Google News en
+[fetch]  27/ 56 kept  Google News en
+[fetch]  13/ 36 kept  Google News en
 [fetch]  13/ 30 kept  Google News en
 [fetch]   5/ 10 kept  Google News en
-[fetch]  27/ 51 kept  Google News en
-[fetch]   4/ 30 kept  Google News en
-[fetch]  12/ 30 kept  Google News en
-[fetch]  12/ 51 kept  Google News ro
+[fetch]  27/ 52 kept  Google News en
+[fetch]  10/ 53 kept  Google News en
+[fetch]  15/ 53 kept  Google News en
+[fetch]  12/ 50 kept  Google News ro
 [fetch]   3/  6 kept  Google News ro
 [fetch]   3/ 17 kept  Google News ro
 [fetch]   6/  7 kept  Google News ro
-[fetch]  11/ 57 kept  Google News bg
-[fetch] FAIL https://news.google.com/rss/search?q=%22%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%20%D0%BC%D0%BE%D1%8: HTTP Error 429: Too Many Requests
+[fetch]  12/ 57 kept  Google News bg
+[fetch]   4/ 12 kept  Google News bg
 [fetch]   3/ 11 kept  Google News bg
 [fetch]   1/  7 kept  Google News en
-[fetch]   2/  2 kept  Google News en
+[fetch]   2/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Aec.europa.eu%20%22Black%20Sea%22%20when%3A7d&h: HTTP Error 429: Too Many Requests
-[fetch]   0/  1 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Aundocs.org%20%22Black%20Sea%22%20when%3A7d&hl=: HTTP Error 429: Too Many Requests
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Aimo.org%20%22Black%20Sea%22%20when%3A7d&hl=en-: HTTP Error 429: Too Many Requests
+[fetch]   0/  9 kept  Google News en
+[fetch]   0/  0 kept  Google News en
+[fetch]   0/  0 kept  Google News en
+[fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
 [fetch]   0/ 10 kept  Splash247
@@ -30,52 +30,53 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   4/260 kept  Digi24
-[fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
+[fetch]   4/259 kept  Digi24
+[fetch]   0/ 20 kept  БТА
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
 [fetch]  12/ 12 kept  Bing News en
-[fetch]   4/ 11 kept  Bing News en
+[fetch]   3/  9 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   9/ 11 kept  Bing News bg
-[fetch]   6/ 11 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
-[fetch]   4/  8 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   3/ 12 kept  Bing News ro
-[fetch]  10/ 12 kept  Bing News ro
-[fetch]   6/ 11 kept  Bing News bg
-[fetch]   6/ 11 kept  Bing News bg
-[fetch]   3/  7 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
-[fetch]   3/ 12 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News bg
+[fetch]   6/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
-[fetch]   5/ 11 kept  Bing News en
+[fetch]   3/  8 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]   4/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News ro
+[fetch]   7/ 12 kept  Bing News bg
+[fetch]   8/ 10 kept  Bing News bg
+[fetch]   3/  7 kept  Bing News bg
+[fetch]   9/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   4/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   6/ 11 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News ro
 [fetch]   6/ 11 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News bg
-[fetch]   5/  9 kept  Bing News bg
+[fetch]   3/  8 kept  Bing News bg
 [fetch]   3/ 10 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News en
+[fetch]   9/ 11 kept  Bing News en
+[fetch]   0/ 12 kept  Bing News en
+[fetch]   1/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]   0/ 10 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   3/ 75 kept  GDELT en
+[images] Seatrade Maritime: HTTP Error 403: Forbidden
 [images] 1/2 pictures found
 [images] verified 4: 2 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 167682 chars
-[news] +10 new, 400 total, 29 from the last 24 h, newest 2026-12-01T22:00:43Z
+[deepl] translated 8 headlines, used this month ≈ 168160 chars
+[news] +15 new, 400 total, 28 from the last 24 h, newest 2026-12-01T22:00:43Z
 [weather] 8/8 ports updated

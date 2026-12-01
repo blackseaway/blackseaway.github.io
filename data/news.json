@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:03:59Z",
+ "updated": "2026-12-01T23:54:37Z",
  "items": [
   {
    "id": "5577b14ea277",
@@ -160,7 +160,9 @@
    "lang": "bg",
    "title": "Турция съобщи за дрейфащ кораб в Черно море - Maritime.bg",
    "titles": {
-    "bg": "Турция съобщи за дрейфащ кораб в Черно море - Maritime.bg"
+    "bg": "Турция съобщи за дрейфащ кораб в Черно море - Maritime.bg",
+    "en": "Turkey reports a ship adrift in the Black Sea - Maritime.bg",
+    "ro": "Turcia a anunțat prezența unei nave în derivă în Marea Neagră - Maritime.bg"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ta09jUEhpY1RlUXJ1bzF3M0tvZ3hYVkFVV29DQVB6S1R1aVQxcUZ5WTRJd3lsSFY3enE0NlVFU2RpT1cxRHc?oc=5",
@@ -205,7 +207,9 @@
    "lang": "en",
    "title": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return",
    "titles": {
-    "en": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return"
+    "en": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return",
+    "ro": "Prețurile grâului în regiunea Mării Negre, 1 decembrie 2026: reapariția primelor de risc",
+    "bg": "Цени на пшеницата в Черноморието, 1 декември 2026 г.: Връщане на рисковите премии"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0J3ZkpPamhUbnRBYjlMRU05Q3VieUpVT2ZTcmc2OXVsX1pwNzJDTkcyc3Q0WFcwUHR2U3VjZkpOSk9SMDhLYWN0WVUtVDVjQkZULWhLLVlXZUJOeHFwRU51bGtsa1NLaWoxMUpRMFdSUGR3dkx0ODY5Ni1nc2hPQ2djV2hNZG1Sd0RvNGV3V1pGaXFKdGc?oc=5",
@@ -224,26 +228,53 @@
    "img_checked": true
   },
   {
-   "id": "a43d4441e30a",
-   "lang": "bg",
-   "title": "Черно море изхвърли преобърнат кораб край Истанбул - Maritime.bg",
+   "id": "1ea008744b09",
+   "lang": "en",
+   "title": "Nordic American Tankers eyes record year as earnings surge",
    "titles": {
-    "bg": "Черно море изхвърли преобърнат кораб край Истанбул - Maritime.bg",
-    "en": "Black Sea washes up capsized ship off Istanbul - Maritime.bg",
-    "ro": "Marea Neagră a aruncat la țărm o navă răsturnată în apropiere de Istanbul - Maritime.bg"
+    "en": "Nordic American Tankers eyes record year as earnings surge",
+    "ro": "Nordic American Tankers se îndreaptă spre un an record, pe fondul creșterii semnificative a profiturilor",
+    "bg": "„Nordic American Tankers“ очаква рекордна година на фона на скока в печалбите"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE96QzhmdDJLVmxRUWZqYzBUVEcyQWJYUktqM1FRZFp4aHpzLXE3ZnFlQmU4UktsS3JGZ1NlX2xKVE1aMVZrYWc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-01T14:53:30Z",
-   "fetched": "2026-12-01T15:22:03Z",
-   "image": "",
-   "fallback_image": "",
+   "summary": "Suezmax earnings double in fourth quarter as NAT forecasts record profits despite financial impact of a Black Sea drone attack.",
+   "url": "https://www.seatrade-maritime.com/tankers/nordic-american-tankers-eyes-record-year-as-earnings-surge",
+   "source": "Seatrade Maritime",
+   "published": "2026-12-01T15:08:00Z",
+   "fetched": "2026-12-01T23:52:32Z",
+   "image": "https://www.bing.com/th?id=ONUT.20brQwhgCb8CbbXv4-6Evg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.20brQwhgCb8CbbXv4-6Evg&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "38f4e507e097",
+   "lang": "en",
+   "title": "Zim restarts Black Sea service suspended by the Contship Jet sinking",
+   "titles": {
+    "en": "Zim restarts Black Sea service suspended by the Contship Jet sinking",
+    "ro": "Zim relansează serviciul pe Marea Neagră, suspendat în urma scufundării navei Contship Jet",
+    "bg": "„Зим“ възобновява линията по Черно море, преустановена след потъването на кораба „Contship Jet“"
+   },
+   "summary": "TradeWinds is the essential source of global shipping business news and commentary. Our subscription service offers the highest quality product to our professional readers, with valued journalism, ...",
+   "url": "https://www.tradewindsnews.com/containers/zim-restarts-black-sea-service-suspended-by-the-contship-jet-sinking/2-1-2082443",
+   "source": "TradeWinds",
+   "published": "2026-12-01T15:01:00Z",
+   "fetched": "2026-12-01T23:52:32Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/964a6890838023a293c13f75ebc767ba?crop=2400%2C1200%2Cx0%2Cy42%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.G-Cc7jcO7WFBe8K7X7my6g&pid=News",
    "topics": [
     "shipping"
    ],
    "places": [],
+   "trusted": true,
    "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -613,7 +644,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Maritime.bg - Морският портал",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE96QzhmdDJLVmxRUWZqYzBUVEcyQWJYUktqM1FRZFp4aHpzLXE3ZnFlQmU4UktsS3JGZ1NlX2xKVE1aMVZrYWc?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -3436,6 +3472,27 @@
    "img_checked": true
   },
   {
+   "id": "0b44ffe0dacf",
+   "lang": "en",
+   "title": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model",
+   "titles": {
+    "en": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1Q2R0wtRmNnSG45c0xJY0lOUTdSUjRoeHlzQVhSMWlhcnpObU9CRnVMcmZ5V2YwRi0zOGU5X1FDZXIyOUx1dEU0Rmk4WDJlSEo4Ty04aXdGNkdvWHFHS0lXdlJndmxya3lOdDJfdWhQd1JDbDhhZmZYVUdMS2duUG1wQ2lPS0tRS1luYllJU0VoYncwc0NmZ1M0MWpqM2djb2cyYjhYdmFzclNZRkJGdG4zcU5VQ3NTVFhVbVVFNzY4Zw?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-11-27T08:00:00Z",
+   "fetched": "2026-12-01T23:52:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "22a7867c3b5f",
    "lang": "bg",
    "title": "Украинското зърно през Констанца се увеличи пет пъти - Maritime.bg",
@@ -5635,6 +5692,28 @@
    "topics": [
     "policy",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "3c9f4e9e2538",
+   "lang": "en",
+   "title": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
+   "titles": {
+    "en": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-11-25T08:00:00Z",
+   "fetched": "2026-12-01T23:52:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -10830,81 +10909,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "aad3a01b4bb0",
-   "lang": "en",
-   "title": "Bulgaria's defence minister and Austrian ambassador discuss Black Sea security",
-   "titles": {
-    "en": "Bulgaria's defence minister and Austrian ambassador discuss Black Sea security",
-    "ro": "Ministrul apărării din Bulgaria și ambasadorul Austriei discută despre securitatea Mării Negre",
-    "bg": "Министърът на отбраната на България и австрийският посланик обсъждат сигурността в Черно море"
-   },
-   "summary": "Defence minister Dimitar Stoyanov and Austrian ambassador Andrea Ikic-Böhm talked about shipping, hybrid threats and the Black Sea hub. Bulgaria and Romania are preparing a memorandum on the hub.",
-   "url": "https://burgasmedia.com/news/ministarat-na-otbranata-i-poslanikat-na-avstriya-obsadiha-sigurnostta-v-cherno-more?lang=en",
-   "source": "burgasmedia",
-   "published": "2026-11-20T10:42:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://burgasmedia.com/uploads/images/img_6b0077ffa841b1.27863977.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.iYlmr95CXFOcMUsvg34GGA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/bulgaria/1102953-dimitar-stoyanov-and-the-austrian-ambassador-discuss-security-in-the-black-sea-and-the-region"
-    }
-   ]
-  },
-  {
-   "id": "15afe3da0f2b",
-   "lang": "bg",
-   "title": "Атанасов пита Радев как брани националната ни сигурност в Черно море",
-   "titles": {
-    "bg": "Атанасов пита Радев как брани националната ни сигурност в Черно море",
-    "en": "Atanasov asks Radev how he is safeguarding our national security in the Black Sea",
-    "ro": "Atanasov îl întreabă pe Radev cum apără securitatea noastră națională în Marea Neagră"
-   },
-   "summary": "Депутатът от \"Демократична България\" Атанас Атанасов отправи въпрос към премиера Румен Радев по реда на парламентарния контрол. Той иска да знае как министър-председателя защитава националната сигурно ...",
-   "url": "https://news.bg/politics/atanasov-pita-radev-kak-brani-natsionalnata-ni-sigurnost-v-cherno-more.html",
-   "source": "News.bg",
-   "published": "2026-11-20T10:40:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://webnews.bg/uploads/images/04/8504/778504/1200x675.jpg?_=1789403996",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UMK8K8u0sowyrmy40Tgn6w&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "8665dc42d36e",
-   "lang": "en",
-   "title": "Black Sea danger zone expanded as seafarer war risk protections widened",
-   "titles": {
-    "en": "Black Sea danger zone expanded as seafarer war risk protections widened"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZEUwMlpaWnBxRU41SHV3X3FTTXlWUU1MUDFBM1cwd1lTNi01SFVGYlBWX3BBdUR4bFgxUHo2eEVwWFRMNmh2eDdmQ3JTYWl4b1Y3R2hoRXJpQWNzR2FDYmxUcjZ2eTB6cEZmM0M1ODJyMmIyVjNoZENyMUdHWnp4NWFnblRBeGRraks4S2pGQWtVVlpzQzJDVmpB?oc=5",
-   "source": "Splash247",
-   "published": "2026-11-20T09:01:33Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "insurance"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
   }
  ]
 }
