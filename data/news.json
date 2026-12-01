@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:22:39Z",
+ "updated": "2026-12-01T01:55:52Z",
  "items": [
   {
    "id": "aeeeb61c4cc3",
@@ -3438,6 +3438,29 @@
     "policy",
     "attacks",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6bd722ad7080",
+   "lang": "en",
+   "title": "Black Sea Drone Attacks: How Russia Changed the Situation",
+   "titles": {
+    "en": "Black Sea Drone Attacks: How Russia Changed the Situation",
+    "ro": "Atacurile cu drone din Marea Neagră: Cum a schimbat Rusia situația",
+    "bg": "Атаки с дронове в Черно море: Как Русия промени ситуацията"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3VvUjdLWXJleHBCM2tvMTNITWMyZGFiMXktRWNaYlVqV0VQNGxWdzgzQ18zTm1Yelk2dHFWcGNIczV0eUl2UjVONTUzSjJHT09oMWgyT0VjTTJ0WnBWUjlHWHdBQVdUSkdhYWx5cTJCNi1yak56b0xGNjhEMWY1eDRkZy1LakVDVHFjMU9wd3hXS09GSVJiNjZCSjNhUQ?oc=5",
+   "source": "Военное дело",
+   "published": "2026-11-26T10:01:03Z",
+   "fetched": "2026-12-01T01:53:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -6946,6 +6969,10 @@
     {
      "source": "Times of Oman",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdG92VnRrNHo0Y2cxSVNjNmJrcEpBeUktdVhEd1pueWFUV2ZOOUZOSjI1OXZ1bmxIVnpoekwtSk5pY3kzVmZvZ3hnRUdhbzlCNllUWGNCdk1YY0gtT3p1aWc0MjM2RFNGRFVCckZTRHRKRFQ3UUNROXhYSWFNQmd3bWZFamdMSkxuem5DWUZSeVluYnhwd1hmcTdLS2M3dHpjNWVKQl9UVlhhQnFPeDJHN21GVnE3bFI4UVhXamUzTEpZRG8yNnRqSQ?oc=5"
+    },
+    {
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzRVdzNzQUwzQlZqcFhWb2hFUWRVUEp3cE9vRmIzMHd3RksyQWZNN2prVmFud3lJMVFYcTlJbWs0XzlKZmhkTVNReloxQ1JxQVFnYjlUeTJMZGg1MjRhZ3lyUm1ZMmJLN3ZDTGo3cjJ6eS03c3Rka3pWMW5aZTRrZ3JQYV94d1hqZFV5TDlEWXozdzhfYmlIVmw4U1JnZUE0Vllkb3NIYXBxN0xZOVB6UmctdndxY1ozN1F6MllSeFkycDl0aTZMWmt6Sk9ucy1O0gHXAUFVX3lxTE8zX3o2Y3hjTFZZbWEwemdQNnRHRzk1MUNOM2x4d0pEZWIxUE53VE03VkVwdkNCR015RHRfT3E1c2lsYVBvSHBkeHdwbkhMR0pSaFFpTXZwUzcySGxaMkZZaHFvemdZTWN2Ql9nRDJZWE11NGNnaXJtRG5ZOVBEa0JSb0NDa3ZGaVZzc0FaSldiVU16Y0Y2NUNEUHg4RGFHQnRwY2NvbzVKSnVzNlRvZlpQdGVuV21JN3ZyQ2Q5bVYyXzJXMDliTV9nekNSeThwLUVtbWdzUHZB?oc=5"
     }
    ],
    "img_checked": true
@@ -7467,7 +7494,9 @@
    "lang": "bg",
    "title": "Възраждане: Кризата в Черно море застрашава хиляди работни места в корабния бранш - Maritime.bg",
    "titles": {
-    "bg": "Възраждане: Кризата в Черно море застрашава хиляди работни места в корабния бранш - Maritime.bg"
+    "bg": "Възраждане: Кризата в Черно море застрашава хиляди работни места в корабния бранш - Maritime.bg",
+    "en": "Vazrazhdane: The crisis in the Black Sea threatens thousands of jobs in the shipping industry - Maritime.bg",
+    "ro": "Vazrazhdane: Criza din Marea Neagră pune în pericol mii de locuri de muncă în sectorul naval - Maritime.bg"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rUTVNVmdwOUVkb3ROQXBVYWdwcTVkWmhVUDNBT1RRNW8wU2NkWjJLRmc2UWxBSWdsLWlQWVlWc0pFTm1zeHc?oc=5",
@@ -7488,7 +7517,9 @@
    "lang": "en",
    "title": "Russia-Ukraine war latest : Moscow strikes Odesa port and Black Sea cargo ship",
    "titles": {
-    "en": "Russia-Ukraine war latest : Moscow strikes Odesa port and Black Sea cargo ship"
+    "en": "Russia-Ukraine war latest : Moscow strikes Odesa port and Black Sea cargo ship",
+    "ro": "Ultimele știri despre războiul dintre Rusia și Ucraina: Moscova lovește portul din Odesa și o navă de marfă din Marea Neagră",
+    "bg": "Последни новини за войната между Русия и Украйна: Москва нанася удари по пристанището в Одеса и товарния кораб в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjlMNXlLQVdhLTZ2ZmtkODJoMjVvZ0FTZV9wOHNJUXdRM01NaF9CQVJieldrZG1KOXNaU080Nlh0T0dnQWpzWEttTnRaUUtLV05TZV93amI0WFREUjZELWtxaTBYQ2U5aDBZeGUtQ0JoNEt6c0FqMFFzTDltQk5KZVRibGFwZ0dOeDVVOTMyNmtFUjFMVTJaX0Y5NHJydw?oc=5",
@@ -7597,7 +7628,9 @@
    "lang": "en",
    "title": "Ukraine’s Benghazi Strike: How Ukraine is Threatening Russia’s Naval Logistics Beyond The Black Sea",
    "titles": {
-    "en": "Ukraine’s Benghazi Strike: How Ukraine is Threatening Russia’s Naval Logistics Beyond The Black Sea"
+    "en": "Ukraine’s Benghazi Strike: How Ukraine is Threatening Russia’s Naval Logistics Beyond The Black Sea",
+    "ro": "Atacul Ucrainei asupra Benghazi: Cum amenință Ucraina logistica navală a Rusiei dincolo de Marea Neagră",
+    "bg": "Украинската атака в Бенгази: Как Украйна заплашва военноморската логистика на Русия отвъд Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDU2NVpWeXRUR29iRmUxRDBYelFXQU0zbnhLdDkxYVFkaE1CR0pGSHJpcmJ2WW00NHlub3VTdk9veV96VjNFbU0zTnpwcTl1QXdGRVJwNkphdTVzLV9Va0Z3R1NZSlpFaF9JZlgzdDVYdVFwUmpYaUdSRzNHVjNLUjhvQmZzZ3NhUnZfSEl1aERVVkdidDZwNW9xMUo5NHdIa3VpdVRDeU9nRk5IYWpObVZCRE1NTjRVRGxzLWZpcW1BM2wtVlHSAcYBQVVfeXFMTzQ1NjVaVnl0VEdvYkZlMUQwWHpRV0FNM254S3Q5MWFRZGhNQkdKRkhyaXJidlltNDR5bm91U3ZPb3lfelYzRW1NM056cHE5dUF3RkVScDZKYXU1cy1fVWtGd0dTWUpaRWhfSWZYM3Q1WHVRcFJqWGlHUkczR1YzS1I4b0Jmc2dzYVJ2X0hJdWhEVVZHYnQ2cDVvcTFKOTR3SGt1aXVUQ3lPZ0ZOSGFqTm1WQkRNTU40VURscy1maXFtQTNsLVZR?oc=5",
@@ -10912,30 +10945,6 @@
      "url": "https://www.novinite.com/articles/241703/Bulgaria%27s+President+Rules+Out+New+Security+Council+Meeting+on+the+Black+Sea+for+Now"
     }
    ]
-  },
-  {
-   "id": "9244b39d9e08",
-   "lang": "ro",
-   "title": "Ministrul Apărării, Radu Oprea, avertizează că amenințările din Marea Neagră afectează economiile României, Bulgariei și Ucrainei",
-   "titles": {
-    "ro": "Ministrul Apărării, Radu Oprea, avertizează că amenințările din Marea Neagră afectează economiile României, Bulgariei și Ucrainei",
-    "en": "Defence Minister Radu Oprea warns that threats in the Black Sea are affecting the economies of Romania, Bulgaria and Ukraine",
-    "bg": "Министърът на отбраната Раду Опреа предупреждава, че заплахите в Черно море засягат икономиките на Румъния, България и Украйна"
-   },
-   "summary": "Ministrul Apărării Naţionale, Radu Oprea, a declarat că securitatea în Marea Neagră este indisolubil legată de economie, logistică, transport, import şi ...",
-   "url": "https://trumedia.ro/politica/ministrul-radu-oprea-securitate-economie/",
-   "source": "trumedia.ro",
-   "published": "2026-11-19T07:19:00Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "https://trumedia.ro/wp-content/uploads/2026/07/images.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1tkas_2FkDeQXXqwa9ZO9A&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
