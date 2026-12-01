@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-01T01:55:52Z",
+ "updated": "2026-12-01T04:11:34Z",
  "items": [
+  {
+   "id": "6aced5e489e4",
+   "lang": "ro",
+   "title": "Analiză Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere",
+   "titles": {
+    "ro": "Analiză Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere",
+    "en": "Analysis: Ukraine’s grain and Russia’s oil – the stakes in the Black Sea ceasefire. Why the two sides cannot see eye to eye",
+    "bg": "Анализ: Зърнените култури на Украйна и петролът на Русия – залозите на примирието в Черно море. Защо двете страни не могат да се разберат"
+   },
+   "summary": "Ucraina încearcă să-și protejeze exporturile agricole, în timp ce Rusia vrea garanții pentru transporturile de petrol. Cele două interese economice complică negocierile pentru securizarea navigației î ...",
+   "url": "https://adevarul.ro/securitate-si-aparare/cerealele-ucrainei-si-petrolul-rusiei-mizele-2575253.html",
+   "source": "Adevărul",
+   "published": "2026-11-30T20:00:00Z",
+   "fetched": "2026-12-01T04:08:43Z",
+   "image": "https://cdn.adh.reperio.news/image-9/938dc804-696f-4686-85d4-5e5be8836d77/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ABW2uL-qETdBSoNOJVCm-w&pid=News",
+   "topics": [
+    "grain",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Adevarul.ro",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzU0bXFLTFVjUDVzRWN5Vm5HSnBXVjdmd0ZOUHM5ZGZSMWphNkhDcUVzMFVuQWVJb3dVaW4wc081aS1sMEtjaUdHaTg5dHpLZFhOY0MzT01zaGxxeE13MmdHUmVFeENtRWVUM29NM0h3bDdWLTl2TDdoRTMxb2JWamlmUUZwSW44RTVHR3pGR3ZKMUZIRnpMV05nZVZELWpC?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "aeeeb61c4cc3",
    "lang": "en",
@@ -70,6 +100,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d67d665c9db9",
+   "lang": "bg",
+   "title": "Илюстративна снимка: Плавателни съдове на финландската брегова охрана гасят пожар, възникнал ...",
+   "titles": {
+    "bg": "Илюстративна снимка: Плавателни съдове на финландската брегова охрана гасят пожар, възникнал ...",
+    "en": "File photo: Finnish Coast Guard vessels are extinguishing a fire that broke out ...",
+    "ro": "Fotografie ilustrativă: Navele Gărzii de Coastă finlandeze sting un incendiu izbucnit ..."
+   },
+   "summary": "Руските военни са поразили товарен кораб в Черно море, превозващ стоки с двойно предназначение за украинската армия, предаде Ройтерс, като се подова на на публикация в приложението Телеграм на Министе ...",
+   "url": "https://www.bta.bg/bg/news/world/1257676-rusiya-e-porazila-plavatelen-sad-v-cherno-more-prevozvasht-stoki-s-dvoyno-predn",
+   "source": "БТА",
+   "published": "2026-11-30T15:24:00Z",
+   "fetched": "2026-12-01T04:08:43Z",
+   "image": "https://www.bing.com/th?id=ONUT.yVrHLFDZr_9LEVubNBuC7Q&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yVrHLFDZr_9LEVubNBuC7Q&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -5897,6 +5951,32 @@
    "img_checked": true
   },
   {
+   "id": "6a0cce8e90a7",
+   "lang": "en",
+   "title": "Russian attacks on the ports of Odessa and off the coasts of Romania and Bulgaria. It is “the deadliest route”",
+   "titles": {
+    "en": "Russian attacks on the ports of Odessa and off the coasts of Romania and Bulgaria. It is “the deadliest route”",
+    "ro": "Atacurile rusești asupra porturilor din Odesa și în largul coastelor României și Bulgariei. Este „cea mai periculoasă rută”",
+    "bg": "Руски атаки срещу пристанищата в Одеса и край бреговете на Румъния и България. Това е „най-смъртоносният маршрут“"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3p2dmFIeHpSNUxDdTBGLTd4d3dwQUpMNl8xUlliNEhmRjRKMzdQU2xLeHpMMmt5STlIUElHQjJDeDBISkdTeW9pTDJqYjJCMmhlZEhDa05sekczUDNzSHhiVHFVQnJhVHNDVmhKbnNINzlPaTFhQV9lQVJkLVdUZEtyQTBaRGFSeUYtcUR0aFI1MTRLSml3enRrcnVtU2dRVW1KRzdfT2lkLUpHVWEzRV9mdmF4NE5pTUN0MGowTzA1U1NKTnNWVjJqQ3gwRk1sLXV3ZF9jNWR0b2FZOVNHN0phUWZMNTUzV2VkOHVmVHZjckF1M1dB?oc=5",
+   "source": "Il Foglio",
+   "published": "2026-11-24T05:00:00Z",
+   "fetched": "2026-12-01T04:08:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "45cadd6f43fd",
    "lang": "en",
    "title": "300 Ship Attacks Make Black Sea The Deadliest Maritime Route Of 2026 As Grain Shipments Plunge 63%",
@@ -7890,7 +7970,9 @@
    "lang": "bg",
    "title": "Министър Стоянов и посланикът на САЩ в НАТО Матю Уитакър обсъдиха ситуацията в Черно море - Maritime.bg",
    "titles": {
-    "bg": "Министър Стоянов и посланикът на САЩ в НАТО Матю Уитакър обсъдиха ситуацията в Черно море - Maritime.bg"
+    "bg": "Министър Стоянов и посланикът на САЩ в НАТО Матю Уитакър обсъдиха ситуацията в Черно море - Maritime.bg",
+    "en": "Minister Stoyanov and the US Ambassador to NATO, Matthew Whitaker, discussed the situation in the Black Sea - Maritime.bg",
+    "ro": "Ministrul Stoyanov și ambasadorul SUA la NATO, Matthew Whitaker, au discutat despre situația din Marea Neagră - Maritime.bg"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LMHNVRU5HWFB3VGkxOUs3Q2pJUjFlOFFtOTZYVm9PVThmYUJabmphZ2IyWE1hdE1wVWstY3dpWmdOMHh4LWc?oc=5",
@@ -10870,81 +10952,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "5a6278bb5095",
-   "lang": "ro",
-   "title": "FOTO.Gruparea navală MCM Black Sea, escală în Portul Constanța",
-   "titles": {
-    "ro": "FOTO.Gruparea navală MCM Black Sea, escală în Portul Constanța"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjdxaEdjVHZha29YV0pONkQyZjIxU0ZLekNnVnVLbWx4cV96S0pZR3c1ZWdWY3JwXy1DaE9MQzktbEVERUtYVFIwTFllaXE3N2xLbGtMSllJbGs4ZVYyblJNcVN1QmRGdVN0X0VIdU9uWk5uc2JHVjRVUmpIeVZIcnN6M2RsZXoydzRmYkx3OG5NRVF1YUtReGM1YjlldHFabFJlZ1ozeUJnMFVjTVJlbWtfbVVBMnJGZUVyYQ?oc=5",
-   "source": "ZIUA de Constanta",
-   "published": "2026-11-19T08:06:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9220f9b3fa36",
-   "lang": "en",
-   "title": "Previous Ukraine port calls could put ships in Black Sea firing line",
-   "titles": {
-    "en": "Previous Ukraine port calls could put ships in Black Sea firing line"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTm80WUFQeEl0Q1F2TkdPcUJDN2pTN1ZDSWc5WEVkOHo4QWZBRENOS0VPQ21kY0tDUWlXNENiYzVKOFNsZXV4WktNc2xqRFBkdHFMS3B0c1o4T1l1WTlpR2JVR3dPMzh0aWZUeDRZNm4zZnAtWF9tWW1FNDFoc2dFaktFODJGU1FlRm9WcEhTYUpBMDBXVVE?oc=5",
-   "source": "Splash247",
-   "published": "2026-11-19T07:55:56Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ba45e3b9e2cf",
-   "lang": "en",
-   "title": "President Iotova: At This Stage, I Have No Plans for Another National Security Council Meeting on Black Sea Security",
-   "titles": {
-    "en": "President Iotova: At This Stage, I Have No Plans for Another National Security Council Meeting on Black Sea Security",
-    "ro": "Președinta Iotova: În acest moment, nu am în plan o altă reuniune a Consiliului de Securitate Națională privind securitatea în Marea Neagră",
-    "bg": "Президент Иотова: На този етап нямам планове за поредно заседание на Съвета за национална сигурност, посветено на сигурността в Черно море"
-   },
-   "summary": "At this stage, I have no plans to convene a new meeting of the Consultative Council for National Security to discuss Bulgarias maritime security.",
-   "url": "https://bntnews.bg/news/president-iotova-at-this-stage-i-have-no-plans-for-another-national-security-council-meeting-on-black-sea-security-1423118news.html",
-   "source": "BNT News",
-   "published": "2026-11-19T07:38:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://bntnews.bg/f/news/b/1423/cbcd85fbd167b9240c76c3c3afc7709f.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ucrt6ii9y0tZ6s1K0QcxZA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Novinite",
-     "url": "https://www.novinite.com/articles/241703/Bulgaria%27s+President+Rules+Out+New+Security+Council+Meeting+on+the+Black+Sea+for+Now"
-    }
-   ]
   }
  ]
 }
