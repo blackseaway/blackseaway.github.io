@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-01T09:52:01Z",
+ "updated": "2026-12-01T12:25:38Z",
  "items": [
+  {
+   "id": "1f6c9686addc",
+   "lang": "en",
+   "title": "Sanctioned tanker grounds for the second time in Black Sea",
+   "titles": {
+    "en": "Sanctioned tanker grounds for the second time in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamU1SEluYWtfTFNrMlJMU0tNZE9FSkxVaTdubWNkak9QMHUtdVE2cHlVSDdOaWNqZzFrTVktQWFzSXBnelBUbkpZNkgtVWFqV3dwMXZqbHZOT0F5NDF1c2ZIWDFFaXlxdlNtZS04SjVTdjNGODZMdlpTWjhNVHlIRmJFUGhZSFBjYkd3aFpYb1ZmVUgtdWJwMGJvZw?oc=5",
+   "source": "Lloyd's List",
+   "published": "2026-12-01T12:00:34Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "274a9e0bd866",
+   "lang": "en",
+   "title": "Black Sea grain stocks set to surge by 48% as storage risks mount",
+   "titles": {
+    "en": "Black Sea grain stocks set to surge by 48% as storage risks mount"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVZBYmtieGZNVW9xTXFIWDg0TGlHalVhVFVmd2x6X0lyQVVRR29Zc0tobGVvb0xCSy16TnVscFNjUS1DQmhDQm1oWnFqVVZJeV8yMmhGS3o0SmVXcmJLdXdEa1pnYWhhRXI2RUhLcXBkYkMtWjFxTXRrZFNFR1R4Qk9jcHFGX0VoTVRrNUNnUWtWSl9jMzBnMDJ5WWdJQkhnOU44?oc=5",
+   "source": "Miller Magazine",
+   "published": "2026-12-01T11:09:07Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8ecdea950f42",
+   "lang": "ro",
+   "title": "Marea Neagră devine mai greu de navigat pentru unele nave. Insulele Cook au impus restricții, inclusiv pe rutele comerciale spre Constanța",
+   "titles": {
+    "ro": "Marea Neagră devine mai greu de navigat pentru unele nave. Insulele Cook au impus restricții, inclusiv pe rutele comerciale spre Constanța"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnJSN1lzY2dFRUROMFVIZzB6cVBmWFVJQ2R0cjdUSDdRMHB1NzN4TTdqNmxGMS1EX2ctcWRXTjNFUkN6d29wMlJzMEZ1eWV4dXF2Q3oyQjgtUXViY3Y1ZHNrekdPRmM0WHFTMms1M0R0aWtEcHFOSXZiNnVzd3lIcjlrc0NqZzd3MFAzVjR3ZmJwUQ?oc=5",
+   "source": "Adevarul.ro",
+   "published": "2026-12-01T09:49:28Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "face52e06cc1",
    "lang": "en",
@@ -91,27 +158,51 @@
    "img_checked": true
   },
   {
-   "id": "ef6ff59509c7",
-   "lang": "ro",
-   "title": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO. „Pericolul...",
+   "id": "37d2f78f3145",
+   "lang": "bg",
+   "title": "Опасността е много голяма: Атаките в Черно море могат да предизвикат пряка война между Русия и ...",
    "titles": {
-    "ro": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO. „Pericolul...",
-    "en": "Warning: Attacks in the Black Sea could trigger a direct war between Russia and NATO. “The danger...",
-    "bg": "Предупреждение: Атаките в Черно море биха могли да предизвикат пряка война между Русия и НАТО. „Опасността..."
+    "bg": "Опасността е много голяма: Атаките в Черно море могат да предизвикат пряка война между Русия и ...",
+    "en": "The danger is very great: attacks in the Black Sea could trigger a direct war between Russia and ...",
+    "ro": "Pericolul este foarte mare: atacurile din Marea Neagră pot declanșa un război direct între Rusia și ..."
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUDdrOUliaExaWGVoNkpkNTk2c2kwSnZBUlVkdWFBMFdnUmJmSEtXaXptbnlUZnZrYXdoZGRtUUZUZ096RmdncDFtUjRnZUF5Vmo0WFBDN0hYVlcyaFliZjRHaVBqdnVsVFdrc3JvWWkyUTF6cUwzTWkwX1pkQ0hSMGM4LUxvalRZTFdBbGxCVlZqTjB6NWpQVGhKQXVqd25fY1pqQ1ZFbmhDYWFncHpjdUhLTnpzNGdFV2dzT1dtWGlTZ3JHN3VCaTRtakIwU2hOZnl2WXc1eXhZN3FUSl9YUzhCSDA4czhiekY5bWptcG90NzJvOEpWS2p2Z1BhQTd10gGLAkFVX3lxTE9wOUlhOGtqbERLa2VRZnZfMmUySzVtUDJJbkE2YWhQODZyU2ZQWE8xMUZSaURjZEVaU3JmYlhYRTdoUmkwc3JSbHhmb1BZX05icENBakljMm40MEh0NVlZem5ESjExbHdnSnpEQ2x5SjJJMHlYRGphNm1lMFBlYlk0VlFXYXVhcWloTFZhcVh0ZGJXbGhGb0xKNlE0SExLSFVHbWozQTlmUmpZYVpLLW9rai11bW9HNDFrZjhjVHBVSnp4c2k0TXBEQlNEZ0lyZ004QXUzMFl2OU5DYXJadlpqOVVybmN5d1B6czBUNm1kdUdlN29qcFE4V3gwRkhoSHBGRHktTHNPSG8yYw?oc=5",
-   "source": "Digi24",
-   "published": "2026-12-01T05:00:10Z",
-   "fetched": "2026-12-01T06:28:09Z",
-   "image": "",
+   "summary": "Ескалацията на атаките срещу търговски кораби в Черно море представлява сериозна заплаха за цяла Европа и може да провокира пряка военна конфронтация между Русия и НАТО, според германския експерт по м ...",
+   "url": "https://www.dnes.bg/a/2-svyat/744306-opasnostta-e-mnogo-golyama-atakite-v-cherno-more-mogat-da-predizvikat-pryaka-voyna-mezhdu-rusiya-i-nato",
+   "source": "DNES.BG",
+   "published": "2026-12-01T03:52:00Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "https://www.dnes.bg/media/files/resized/article/1280x720/c31/91581f54b190c323820e906900910c31-ea19ea29-f107-41cb-bd77-f17bd863fa7c1.jpeg",
    "fallback_image": "",
    "topics": [
-    "policy",
-    "attacks"
+    "shipping"
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6f699c358426",
+   "lang": "bg",
+   "title": "Кая Калас бие тревога за кризата в Черно море",
+   "titles": {
+    "bg": "Кая Калас бие тревога за кризата в Черно море",
+    "en": "Kaya Kalas sounds the alarm over the crisis in the Black Sea",
+    "ro": "Kaya Callas trage un semnal de alarmă cu privire la criza din Marea Neagră"
+   },
+   "summary": "Остър призив за незабавно прекратяване на огъня в Черно море и възстановяване на свободното корабоплаване отправи върховният ...",
+   "url": "https://filternews.bg/kaya-kalas-bie-trevoga-za-krizata-v-cherno-more/",
+   "source": "filternews",
+   "published": "2026-12-01T02:40:00Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "https://filternews.bg/wp-content/uploads/2026/12/img_5246-1176x655-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.l6qpjiARBrAsYQtmQhMuIw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -136,6 +227,37 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d80544330533",
+   "lang": "ro",
+   "title": "Analiză Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO. „Pericolul e foarte, foarte mare”",
+   "titles": {
+    "ro": "Analiză Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO. „Pericolul e foarte, foarte mare”",
+    "en": "Analysis: Warning – Attacks in the Black Sea could trigger a direct war between Russia and NATO. “The danger is very, very great”",
+    "bg": "Анализ и предупреждение: Атаките в Черно море биха могли да предизвикат пряка война между Русия и НАТО. „Опасността е много, много голяма“"
+   },
+   "summary": "Escaladarea atacurilor asupra navelor comerciale din Marea Neagră reprezintă un pericol major pentru întreaga Europă și ar putea provoca o confruntare militară directă între Rusia și NATO. Avertisment ...",
+   "url": "https://www.digi24.ro/stiri/externe/ue/avertisment-atacurile-din-marea-neagra-ar-putea-declansa-un-razboi-direct-intre-rusia-si-nato-pericolul-e-foarte-foarte-mare-4049843",
+   "source": "Digi24",
+   "published": "2026-11-30T23:00:00Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIzJTJGMzA4Mzk0Ml8zMDgz/OTQyX3Byb2ZpbWVkaWEtMTE1Mzk0NTI4/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0zZTA1MGFiMmRhZGQ1NGY3NjZmOWQ1YzA4MGRmNjQ2YQ==.thumb.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XOyCzQn15m-lSosfr6Ia_w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUDdrOUliaExaWGVoNkpkNTk2c2kwSnZBUlVkdWFBMFdnUmJmSEtXaXptbnlUZnZrYXdoZGRtUUZUZ096RmdncDFtUjRnZUF5Vmo0WFBDN0hYVlcyaFliZjRHaVBqdnVsVFdrc3JvWWkyUTF6cUwzTWkwX1pkQ0hSMGM4LUxvalRZTFdBbGxCVlZqTjB6NWpQVGhKQXVqd25fY1pqQ1ZFbmhDYWFncHpjdUhLTnpzNGdFV2dzT1dtWGlTZ3JHN3VCaTRtakIwU2hOZnl2WXc1eXhZN3FUSl9YUzhCSDA4czhiekY5bWptcG90NzJvOEpWS2p2Z1BhQTd10gGLAkFVX3lxTE9wOUlhOGtqbERLa2VRZnZfMmUySzVtUDJJbkE2YWhQODZyU2ZQWE8xMUZSaURjZEVaU3JmYlhYRTdoUmkwc3JSbHhmb1BZX05icENBakljMm40MEh0NVlZem5ESjExbHdnSnpEQ2x5SjJJMHlYRGphNm1lMFBlYlk0VlFXYXVhcWloTFZhcVh0ZGJXbGhGb0xKNlE0SExLSFVHbWozQTlmUmpZYVpLLW9rai11bW9HNDFrZjhjVHBVSnp4c2k0TXBEQlNEZ0lyZ004QXUzMFl2OU5DYXJadlpqOVVybmN5d1B6czBUNm1kdUdlN29qcFE4V3gwRkhoSHBGRHktTHNPSG8yYw?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -265,24 +387,24 @@
    "img_checked": true
   },
   {
-   "id": "a139d474360a",
-   "lang": "bg",
-   "title": "Калас призова за спиране на огъня в Черно море и свободно корабоплаване",
+   "id": "384c48e00a0b",
+   "lang": "ro",
+   "title": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să ...",
    "titles": {
-    "bg": "Калас призова за спиране на огъня в Черно море и свободно корабоплаване",
-    "en": "Kallas called for a ceasefire in the Black Sea and freedom of navigation",
-    "ro": "Kallas a făcut un apel la încetarea focului în Marea Neagră și la libera navigație"
+    "ro": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să ...",
+    "en": "Russian Embassy issues strong reaction to Romanian Foreign Minister’s statements on the attacks in the Black Sea: “Political short-sightedness and hypocrisy. It only serves to ...”",
+    "bg": "Руското посолство реагира остро на изявленията на румънския външен министър относно атаките в Черно море: „Политическа късогледство и лицемерие. Това само..."
    },
-   "summary": "Според върховния представител на ЕС по външната политика е необходимо да се постигне напредък и Украйна отново да изнася зърно към по-бедните страни по света ...",
-   "url": "https://dnes.dir.bg/svyat/kalas-prizova-za-spirane-na-oganya-v-cherno-more-i-svobodno-koraboplavane",
-   "source": "Dnes.dir.bg",
-   "published": "2026-11-30T17:12:00Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "https://static.dir.bg/uploads/images/2026/12/01/3053296/800x480.jpg?_=1796118731",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Mzix4Ee1ICVXU9X_DKt8LA&pid=News",
+   "summary": "Ambasada Rusiei în România a publicat luni seară o reacție la declarațiile ministrului de externe Dan Neculăescu cu privire la amenințarea rusă în zona Mării ...",
+   "url": "https://hotnews.ro/ambasada-rusiei-reactie-vehementa-la-declaratiile-ministrului-roman-de-externe-privind-atacurile-din-marea-neagra-miopie-politica-si-ipocrizie-nu-face-decat-sa-agraveze-tensiunile-2418577",
+   "source": "HotNews.ro",
+   "published": "2026-11-30T16:23:00Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "https://hotnews.ro/wp-content/uploads/2026/10/profimedia-1142909864.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.lGO9aFI4uBou_1gZMvRlhA&pid=News",
    "topics": [
-    "shipping",
-    "grain"
+    "policy",
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -379,7 +501,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Dnes.dir.bg",
+     "url": "https://dnes.dir.bg/svyat/kalas-prizova-za-spirane-na-oganya-v-cherno-more-i-svobodno-koraboplavane"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -9626,6 +9753,29 @@
    ]
   },
   {
+   "id": "885f879af3ed",
+   "lang": "ro",
+   "title": "Ministrul de Externe: Atacuri în Marea Neagră, rachete deasupra Poloniei şi o tentativă de asasinat în Danemarca, apropie şi mai mult aliaţii NATO",
+   "titles": {
+    "ro": "Ministrul de Externe: Atacuri în Marea Neagră, rachete deasupra Poloniei şi o tentativă de asasinat în Danemarca, apropie şi mai mult aliaţii NATO"
+   },
+   "summary": "Ministrul de Externe: Atacuri în Marea Neagră, rachete deasupra Poloniei şi o tentativă de asasinat în Danemarca, apropie şi mai mult aliaţii NATO ...",
+   "url": "https://epochtimes-romania.com/news/ministrul-de-externe-atacuri-in-marea-neagra-rachete-deasupra-poloniei-si-o-tentativa-de-asasinat-in-danemarca-apropie-si-mai-mult-aliatii-nato---397970",
+   "source": "Epoch Times România",
+   "published": "2026-11-21T15:59:00Z",
+   "fetched": "2026-12-01T12:22:43Z",
+   "image": "https://image.epochtimes-romania.com/2026/10/2026_10_21_394_1792583793_rsz_crp.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZLsfMya2c-ps2bjhFnML7w&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0c7ae8413ddd",
    "lang": "ro",
    "title": "Zona de risc din Marea Neagră s-a extins în largul României. Unele transporturi au deja suprataxe de 30-70 de dolari pe container",
@@ -10788,161 +10938,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "958f37620be0",
-   "lang": "bg",
-   "title": "Никушор Дан: Черно море е под силен натиск заради атаки с дронове",
-   "titles": {
-    "bg": "Никушор Дан: Черно море е под силен натиск заради атаки с дронове",
-    "en": "Nicushor Dan: The Black Sea is under intense pressure due to drone attacks",
-    "ro": "Nicușor Dan: Marea Neagră se află sub o presiune puternică din cauza atacurilor cu drone"
-   },
-   "summary": "Черно море е подложено на силен натиск заради атаки с дронове, поражения по кораби и натиск върху критична инфраструктура. Това заяви румънският президент Никушор Дан по време на 15-ото издание на „Бу ...",
-   "url": "https://budnaera.com/2026m/2026-11/26-11-20-48557.html",
-   "source": "БУДНАЕРА",
-   "published": "2026-11-19T16:00:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.budnaera.com/2026m/2026-11-pix/26-11-20-48557.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EsA6hi-KqOQ1k7-faC9C0Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "6a93631f9eb3",
-   "lang": "bg",
-   "title": "Путин потвърди за руски атаки по търговски кораби в Черно море",
-   "titles": {
-    "bg": "Путин потвърди за руски атаки по търговски кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0hpUWtYWWxWMkZkUE4ya2FOc1BHQ2l5ZTFxMTlhRjlFUGNUdTJlVHFiNXJKS1JtNGpiM2JwQXZoYmhrVFJadTdsVmx3MlMyd3QxbnJYQ0JRVmJLNFBiOWN5a2FWWFRydXhfMEg3a3hzNmJiUVIwXzJrcmp0Qjg1MkhBTnZiSW5UTVNhUUlxUC1vLTZULUV0cFZn?oc=5",
-   "source": "Евроком",
-   "published": "2026-11-19T15:44:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Bgonair",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVNOSU1JQnFhcFZ5SE4xaUlkTXBERHo1aG96MXV0WFo0bWhFQ25Cbzc1T2FBNm5pVUtsdlJtNTlpNzdVdHFrUWdHbHpfVm9WalA2OUo2OC1DUVJfcmdFejBLS2pVR0F0d1dPYkRvbUhaQlFvblVoSXhzZFBDX0pvdGstTzJLMDdzME85TkQ3S0JVSjZid3dYUmpfdmdjb0lTTGJCdjdNTE5EQQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "d1da3465d89c",
-   "lang": "bg",
-   "title": "Черно море под обстрел: Русия атакува нови кораби и се закани с още удари",
-   "titles": {
-    "bg": "Черно море под обстрел: Русия атакува нови кораби и се закани с още удари"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFV4ZEFKclRnNHlEV2F2TVdSeGlCREZDUUtHRlE5d0l4aG5ReXVBbGtHdUdQUVZiQ0JrcHQ2ckF4Z29MSkVkRjhVUXNYZ3V1ZXYtX1BBdkJPeWM5TnVOOThyWVB4cE9MbmFKZmhuTXBmNjZvdEZZTDdTdEVpS1h4NWZxUTN3cVBxRER1U3g3WllLRVM5Q3U1bXVoaHEtWVdBc0ZWaVJzLVNLRzQ?oc=5",
-   "source": "Евроком",
-   "published": "2026-11-19T15:16:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "aadc6733e70f",
-   "lang": "en",
-   "title": "Putin Takes Responsibility for Black Sea Attacks Near Bulgaria and Romania",
-   "titles": {
-    "en": "Putin Takes Responsibility for Black Sea Attacks Near Bulgaria and Romania"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzhqeFlFNF8ySkZjVEFlSXI1LXR0Vjg5SlZxX251WmVRLUNGTUZES3JNdW5TYmpadW14MnNPN2RTc1QyRlJNNGFFSmEtZi11YVZCbktMbDlDZlgwMW9Xa2EtTTcydW9KaEVpcmhobDVnZlBNSmdfZmZJSzMtd0NveDNGQ1ZuTEY2NjRqRlMzN25XMFVMZDZDNXFNR1JLT0RpMVNXcURPZEJsUQ?oc=5",
-   "source": "BGNES",
-   "published": "2026-11-19T15:09:41Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ad81f06a1930",
-   "lang": "ro",
-   "title": "Securitatea la Marea Neagră, miză economică majoră. Riscurile maritime se reflectă în prețuri și costurile de transport",
-   "titles": {
-    "ro": "Securitatea la Marea Neagră, miză economică majoră. Riscurile maritime se reflectă în prețuri și costurile de transport"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNF93M3RXR2ZLcE1hLXB4SjNxc3FpT3pCbkFZTW5jblJ5SE1sUjFIeGllVWFmd1VlOHRQS1FPRTNwTWlwaUtPSXp6MWVhVFlheDhFZWhjVlB5TlJSRW5TclZ0STl2SmFMNHBKMlc0Z2ZhbEhucUM1Wm9QT1NiN1FnWkJ4d25Gc2dGaG15NUNyMVFNRVhZTnlPMV84Sl9DV1hMTVAzNjM0Uk5lSXkzLVkxR0tQMDA0azVkVXdxWnhSbU9qa0FCSTV5VHc4ZmtxaXgzNHcweXNoOHZoa1loRU5pd3YtSkNpckc0YWhSVlQ5RGlFeUpHbjd2RE9R?oc=5",
-   "source": "DailyBusiness.ro",
-   "published": "2026-11-19T14:29:55Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "702a0cf62523",
-   "lang": "bg",
-   "title": "Путин призна за руските удари срещу кораби в Черно море",
-   "titles": {
-    "bg": "Путин призна за руските удари срещу кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEVRNml3a1JoMDRqcFh4bmpweFNScGhPLWNQZldWSlBZU3RyU0d3ZlN6YmxpWERNOUUzR0otZ1U2Q2czRktpNG5BcWFRS0VPWVgwS1FfQUxmMW56NGt3akZrRVBTRnA0TDg1V0RmVGlsZXhMSW5tZXRPWVJHVGZzRmJ4YU16cGdOY1MwQzA0MjJZX2twa0t1UjNpODM5WDVzRGFvZE9keW5kX0tM?oc=5",
-   "source": "Новини СЕГА",
-   "published": "2026-11-19T14:27:43Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "marica.bg",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekpBS2YtNlotWWJsa3AyN3JOQUlBWFRjanpOQXlHMTFlRF9ydHR6RGZhTTg3ekx5TndQTGNJbGluUjQ0WDNXbXpHNm1VQnRKdDhJR256NGl6YldEMExFNzlyUzM5SEx6cmMtb2xwYWJJckdMaVJvR3lBZUxkR3hMMlFMYTVoZ2pTMXIySEJXRTcxdmxE0gGaAUFVX3lxTE9oQ3ItT2ltZnNvNUQzWVdJQzM3VklPeFBtblZQajkzVENzemJMU1FqdVdhODBTOC0wRmFZZzNrN1ZyTDFJUkl2OFYxT2ZrdWFqMGtqWEw5ZTc0RXJyUUFwcG81WlhObTFHLVotbFF4Q0UwbHQ1YjZ6eFNKai1QcTNRVEpsbGdJdmt6clFTb1JYMktUSVNNYzA5Qmc?oc=5"
-    },
-    {
-     "source": "Ruse news",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXNoTlNGNVdvb1l5OGJXZTJJYzdJWVVFakVkZ2sxTHRzYVBmRUxQOHpIYmtYYlV3eWlfYlRoMmNDeTI4bk1nLTBqVEMzWWlicFVOQzZjWXBNNWNuNEpYRzhaQmRVbEt1WkotNGcySHJzSGtxSHlHbks1VHVUcUdyYV9nQVVzZFBmMFBoY29yczVzVHBPNDNOR0ZBWVVHanZs?oc=5"
-    },
-    {
-     "source": "Tribune.bg",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwT1RsMDJ0b2tacE1vTGc2WDgzU3V0TzJRc1NpYk5DYW1veTI5WnJiaFhtRWtWOUdmSWVCSHQ5YlQ2X1dDUWZZZXZ5TXJsUDRwSGJLVHludC16T1lJTmxPeERRSC1WQVZGZmJsM0xZcw?oc=5"
-    },
-    {
-     "source": "Vesti.bg",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaUNGR25NSU5XTUZzZ1JlRXVTVFFBX2lJeUhHc3lQckQtMkk3N2t3UVhsOHh0WC0yN2w2aFpWOFJMRHFENXhSY0Y4NTVOdEEwSmNwT25Na1B1akh3X3NId2E4NFdWVmU1VmFLRHVjNVJJOTNUWGYtSXpEeElvQXd6OUltcTJBSWJva01BdkRDMWE?oc=5"
-    }
-   ],
-   "img_checked": true
   }
  ]
 }
