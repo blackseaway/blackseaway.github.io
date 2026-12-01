@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-01T20:10:44Z",
+ "updated": "2026-12-01T22:03:59Z",
  "items": [
+  {
+   "id": "5577b14ea277",
+   "lang": "en",
+   "title": "Samsung Heavy Wins Two High-Value Ship Orders",
+   "titles": {
+    "en": "Samsung Heavy Wins Two High-Value Ship Orders",
+    "ro": "Samsung Heavy câștigă două comenzi de nave de mare valoare",
+    "bg": "„Samsung Heavy“ спечели две поръчки за кораби с висока стойност"
+   },
+   "summary": "Samsung Heavy Industries is accelerating efforts to strengthen profitability by continuing an order rally centered on high value-added vessels through the end of the year. Samsung Heavy Industries said on Dec. 1 that it had won orders for a total of two ships worth 535.4 billion won ($401.55…",
+   "url": "https://www.hellenicshippingnews.com/samsung-heavy-wins-two-high-value-ship-orders/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-01T22:00:43Z",
+   "fetched": "2026-12-01T22:00:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [
+    "samsun"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9256a163dc97",
+   "lang": "en",
+   "title": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
+   "titles": {
+    "en": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
+    "ro": "Dolarul australian slab și problemele din regiunea Mării Negre susțin prețurile cerealelor | The Land",
+    "bg": "Слабият австралийски долар и проблемите в Черно море подкрепят цените на зърното | The Land"
+   },
+   "summary": "",
+   "url": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
+   "source": "theland.com.au",
+   "published": "2026-12-01T21:30:00Z",
+   "fetched": "2026-12-01T22:00:57Z",
+   "image": "https://www.theland.com.au/images/transform/v1/crop/frm/5Q2j7ezUfQBfUJsaqK3gfB/71093dd8-8dec-4438-a598-1979a41b7655.JPG/r0_425_6000_3575_w1200_h630_fmax.jpg",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "northqueenslandregister.com.au",
+     "url": "https://www.northqueenslandregister.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/"
+    }
+   ],
+   "img_checked": true
+  },
   {
    "id": "8d8b7e18e7b9",
    "lang": "en",
@@ -53,7 +109,9 @@
    "lang": "bg",
    "title": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
    "titles": {
-    "bg": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб"
+    "bg": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
+    "en": "Rough seas have washed up an as yet unidentified capsized ship on the shore near Istanbul",
+    "ro": "Marea agitată a împins spre țărm, în apropiere de Istanbul, o navă răsturnată, încă neidentificată"
    },
    "summary": "Кораб, за който се предполага, че се е преобърнал в Черно море заради буря, е изхвърлен на брега в района на Караджакьой, община Чаталджа в Истанбул, намиращ се в европейската част на Турция, съобщи агенция ИХА. Предполага се, че плавателният съд може да е някой от танкерите за гориво, поразени по…",
    "url": "https://www.bta.bg/bg/news/balkans/1258764-burnoto-more-iztlaska-kray-brega-blizo-do-istanbul-vse-oshte-neidentifitsiran-pr",
@@ -528,6 +586,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.l6qpjiARBrAsYQtmQhMuIw&pid=News",
    "topics": [
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "13a8712c7dbb",
+   "lang": "bg",
+   "title": "Кораб, изхвърлен край Истанбул, може да е танкер, поразен във войната",
+   "titles": {
+    "bg": "Кораб, изхвърлен край Истанбул, може да е танкер, поразен във войната",
+    "en": "A ship washed up near Istanbul may be a tanker damaged during the war",
+    "ro": "O navă eșuată în largul Istanbulului ar putea fi un petrolier avariat în timpul războiului"
+   },
+   "summary": "Буря в Черно море е изхвърлила преобърнат кораб на брега край Истанбул. Екипите допускат, че плавателният съд може да е танкер, поразен във войната.",
+   "url": "https://paragraf.bg/korab-izhvarlen-kraj-istanbul-mozhe-da-e-tanker-porazen-vav-vojnata/",
+   "source": "paragraf",
+   "published": "2026-12-01T01:37:00Z",
+   "fetched": "2026-12-01T22:00:57Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796161081169993.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.WlldQZkvEi6JePXmnA2piw&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -1147,6 +1230,28 @@
    "img_checked": true
   },
   {
+   "id": "1173e55b1ecd",
+   "lang": "en",
+   "title": "Chicago wheat gains as Black Sea shipping is hit and Pakistan boosts tender",
+   "titles": {
+    "en": "Chicago wheat gains as Black Sea shipping is hit and Pakistan boosts tender"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlI3R0lockl0bE90clBwdE9EcFJwM2pGZDVFVmxFT01uV3JnV2hham1iOG1kNTZ3cl9mNWdzVkJEaXhQYU5zaXBLdDNjaHRhdlpvUm5zYnVWNFloR1FMck5HdHFGS2hROVZxTnk2SHpXMVhiTUFyN2ROekZvZnhtVnJrV0o5a0R0a01sWFNIS1JSTHVTN0lvS3BKUzgtNFhXM0kyUlZfbFRMUQ?oc=5",
+   "source": "Marine News Magazine",
+   "published": "2026-11-30T08:00:00Z",
+   "fetched": "2026-12-01T22:00:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "ad1dedc57635",
    "lang": "en",
    "title": "Crude Oil Black Sea Routes, 30 Nov 2026: Risk Premium in Focus",
@@ -1464,36 +1569,6 @@
    "img_checked": true
   },
   {
-   "id": "b9b08ba18ad9",
-   "lang": "en",
-   "title": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
-   "titles": {
-    "en": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
-    "ro": "Prețul grâului crește pe fondul perturbărilor în transportul maritim din Marea Neagră, care restrâng oferta globală",
-    "bg": "Цената на пшеницата се повишава, тъй като прекъсванията в превоза на товари от Черно море ограничават световните доставки"
-   },
-   "summary": "Chicago wheat futures rose 0.6% to $5.94-1/2 a bushel as Black Sea shipping disruptions and strong import demand tightened the supply outlook.",
-   "url": "https://finance.biggo.com/news/00e54556-6fb2-47be-919c-1d04ebadf550",
-   "source": "finance.biggo",
-   "published": "2026-11-29T17:56:00Z",
-   "fetched": "2026-11-30T03:10:31Z",
-   "image": "https://img.biggo.com/zHOvxHOh1Y0MW0pjytFIs2xTZAIO1tmtuA6_etS0nHw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzAwZTU0NTU2LTZmYjItNDdiZS05MTljLTFkMDRlYmFkZjU1MF8xNzk2MDA0MDM3X2RlZmF1bHQuanBn.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzVhUHFHUGNhV092ZTNOcVBkMktwRE5fQkRXY2cwVTF2bjYyU3M3aXZmR1dpSTViSGZqWlpnRHpPaTF3bk9DY2ljSHhXQmlJa096TUVpdzFkbE9FNU50SXlUUGR6bThOUmlseGVRcEYxZ3diV1FZWXpBaFBVTHNUS09obVdXZ043LWFJc2VGOWVJRmMydmc?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "fe6c15002fe9",
    "lang": "en",
    "title": "Black Sea: Concerns grow over Romania’s Neptun Deep natural gas project",
@@ -1607,6 +1682,40 @@
     {
      "source": "News.ro",
      "url": "https://www.news.ro/eveniment/peste-70-000-de-produse-susceptibile-a-fi-contrafacute-in-valoare-de-52-de-milioane-de-lei-descoperite-in-portul-constanta-bunurile-erau-destinate-unei-firme-din-ucraina-si-proveneau-din-indonezia-1922401430392026111123019534"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "87762684a1af",
+   "lang": "en",
+   "title": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
+   "titles": {
+    "en": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
+    "ro": "Prețul grâului crește pe fondul perturbărilor în transportul maritim din Marea Neagră, care restrâng oferta globală",
+    "bg": "Цената на пшеницата се повишава, тъй като прекъсванията в превоза на товари от Черно море ограничават световните доставки"
+   },
+   "summary": "Chicago wheat futures rose 0.6% to $5.94-1/2 a bushel as Black Sea shipping disruptions and strong import demand tightened the supply outlook.",
+   "url": "https://finance.biggo.com/news/00e54556-6fb2-47be-919c-1d04ebadf550",
+   "source": "finance.biggo",
+   "published": "2026-11-29T08:00:00Z",
+   "fetched": "2026-12-01T22:00:57Z",
+   "image": "https://img.biggo.com/zHOvxHOh1Y0MW0pjytFIs2xTZAIO1tmtuA6_etS0nHw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzAwZTU0NTU2LTZmYjItNDdiZS05MTljLTFkMDRlYmFkZjU1MF8xNzk2MDA0MDM3X2RlZmF1bHQuanBn.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Marine News Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWXllMzZDaVBhWlE4UUQxT0VxTE1TSDBMNkk4LXlNQzl5Mk1ZX1JET1AwdGlQTUNzdHFSZFp1bWQzb3hsZVlyUHVSQjZvRHFnUlUtTW92VXpOa1BaVHN3czhlMWZyQ08yT000aUYxdzRYeXlJdUtWbWJKU0p1aHJYbjFtVXdwQ1I3MGg3T2x4SUE4S0ZGSHBibDhYMXNnREFMRzAyXzRwV0I?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzVhUHFHUGNhV092ZTNOcVBkMktwRE5fQkRXY2cwVTF2bjYyU3M3aXZmR1dpSTViSGZqWlpnRHpPaTF3bk9DY2ljSHhXQmlJa096TUVpdzFkbE9FNU50SXlUUGR6bThOUmlseGVRcEYxZ3diV1FZWXpBaFBVTHNUS09obVdXZ043LWFJc2VGOWVJRmMydmc?oc=5"
     }
    ],
    "img_tried": true,
@@ -10792,97 +10901,6 @@
    "fallback_image": "",
    "topics": [
     "insurance"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "96b88199ec44",
-   "lang": "en",
-   "title": "19 Pinoy seafarers safe from Black Sea drone attack",
-   "titles": {
-    "en": "19 Pinoy seafarers safe from Black Sea drone attack"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGhwX0lTeXF4YWVFWHJTaHJKSHIyNWFXR1NaMVBaclRyZkJ0MzE3alBmUml6RFpaNGZxQTFvMEpHX2lwY3pHUlJkWUg0RE5lTUpDaUV4WWNFeDl1SEdqeW5XZ09MUFhaeVdCNzJ3RVdYMHhfbGI2ZUJOU2hQWWNLYkVFZlJfWVhKcnN1cHpfUF9CRmd3LVA4Yg?oc=5",
-   "source": "Malaya Business Insight",
-   "published": "2026-11-20T08:42:29Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9552a0d3c3ef",
-   "lang": "ro",
-   "title": "Șase persoane, cercetate într-un dosar de furt de motorină din Portul Constanța. Peste 2.180 de litri de carburant ar fi fost preluați de pe o navă sub pavilion străin",
-   "titles": {
-    "ro": "Șase persoane, cercetate într-un dosar de furt de motorină din Portul Constanța. Peste 2.180 de litri de carburant ar fi fost preluați de pe o navă sub pavilion străin",
-    "en": "Six people are under investigation in connection with a case of diesel theft at the Port of Constanța. Over 2,180 litres of fuel are alleged to have been taken from a ship flying a foreign flag",
-    "bg": "Шест лица са обект на разследване по дело за кражба на дизелово гориво в пристанището на Констанца. Повече от 2 180 литра гориво са били откраднати от кораб под чужд флаг"
-   },
-   "summary": "La data de 20.11.2026 procurorul de caz din cadrul Parchetului de pe langa Judecatoria Constanta a dispus luarea masurii controlului judiciar pe o perioada de 60 de zile, incepand cu data de ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/justitie/sase-persoane-cercetate-intr-un-dosar-de-furt-de-motorina-din-portul-constanta-peste-2-180-de-litri-de-carburant-ar-fi-fost-preluati-de-pe-o-nava-sub-pavilion-961279.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-20T08:25:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/20/Gabriela/justitie-pixabay.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.aoakva1Sd1VCnw7eCUQptg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "f9501b0d87fe",
-   "lang": "en",
-   "title": "Black Sea grain shipments: several countries consider roles as guarantors",
-   "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-11-20T08:00:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0b44ffe0dacf",
-   "lang": "en",
-   "title": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model",
-   "titles": {
-    "en": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1Q2R0wtRmNnSG45c0xJY0lOUTdSUjRoeHlzQVhSMWlhcnpObU9CRnVMcmZ5V2YwRi0zOGU5X1FDZXIyOUx1dEU0Rmk4WDJlSEo4Ty04aXdGNkdvWHFHS0lXdlJndmxya3lOdDJfdWhQd1JDbDhhZmZYVUdMS2duUG1wQ2lPS0tRS1luYllJU0VoYncwc0NmZ1M0MWpqM2djb2cyYjhYdmFzclNZRkJGdG4zcU5VQ3NTVFhVbVVFNzY4Zw?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-11-20T08:00:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
    ],
    "places": [],
    "also": [],
