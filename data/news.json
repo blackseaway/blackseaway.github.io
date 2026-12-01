@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-01T18:07:41Z",
+ "updated": "2026-12-01T20:10:44Z",
  "items": [
+  {
+   "id": "8d8b7e18e7b9",
+   "lang": "en",
+   "title": "EU Wheat Eyes Pakistan Tender Amid Black Sea Disruption",
+   "titles": {
+    "en": "EU Wheat Eyes Pakistan Tender Amid Black Sea Disruption",
+    "ro": "Piața grâului din UE își îndreaptă atenția către licitația din Pakistan, pe fondul perturbărilor din regiunea Mării Negre",
+    "bg": "ЕС проявява интерес към търг за пшеница в Пакистан на фона на прекъсванията в доставките от Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFdvQXhtOWxTQWFJb2NmOXpCT0JFbXdUcTlubHptMGttc0RyVk00VjJNcENQSUZpeGM2VHB1RnZmbF9UMWJvSU5tVGwyaVY1T0M5cXFPMzBUWEJrN0psWERrTDRFdEFiRFRxZ2xPeFRXNnBiaHZKTWxOREloUS05NXBOaEN0eFByMzh1aQ?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-01T19:55:31Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "62c4b603d237",
+   "lang": "bg",
+   "title": "76 петролни разлива в изключителната икономическа зона на България в Черно море за 1 г.",
+   "titles": {
+    "bg": "76 петролни разлива в изключителната икономическа зона на България в Черно море за 1 г.",
+    "en": "76 oil spills in Bulgaria’s exclusive economic zone in the Black Sea over the course of one year",
+    "ro": "76 de deversări de petrol în zona economică exclusivă a Bulgariei din Marea Neagră într-un an."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX05RZVhTazFOaWZ4aTJla0dxdmNlYXRjZWhfb1ROZWViTnN3WkotT3pUNlkxMDFiLUFGa25QVzhYX0E3MkVwMmVUSkxIeUdsMVc3QnV4c0VpdkswV2hWbnk4d2NEWlY0a1BVODFTT2lhd0lJTjI5QXpvOVc2Zlo0M29fOV9zMmkwQWI5QzBHMWNtVk9wTUVvc1FNN01ycmotRUJNUkFQTWR5bXp3VGlsdWE1RQ?oc=5",
+   "source": "Обективно",
+   "published": "2026-12-01T18:48:10Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "37cd8055d40e",
    "lang": "bg",
@@ -21,7 +68,8 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "2e27721cc8d9",
@@ -141,6 +189,28 @@
    "img_checked": true
   },
   {
+   "id": "f9ea170f900d",
+   "lang": "en",
+   "title": "Black Sea shipping under growing threats as drones hit container ships",
+   "titles": {
+    "en": "Black Sea shipping under growing threats as drones hit container ships"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNTZQajVKSUUtX0dNemJxRFl6Y3BCT19PVW1WZ21wSVI4Nm0zREU1U2RIS1BjbmROc2VTNVF2SVZHV0xqTGtQTG5WODFiZV8wV3pzN2dWSkVnSWdmNTdxZ0dIRENlYjTSAVxBVV95cUxORXAya0hPMU11TTFuTE5sQjZIN2U1ZE5BcE5Ccmx2QWhNdUVpYjBfcW4zUGxSSGItaGRmTXhsY19MWUhhSVI1NzNzSGgzbi0tbTBZdkVwanNPMTNNWQ?oc=5",
+   "source": "Modern Ghana",
+   "published": "2026-12-01T12:45:28Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "44f28a8a6654",
    "lang": "bg",
    "title": "Сагата с BADR ще продължи още години, танкерът остава край Бургас - Maritime.bg",
@@ -207,6 +277,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "522fcdac9505",
+   "lang": "bg",
+   "title": "site.btaВоенноморските сили посрещнаха минен ловец „Бриз“ - първия от общо седем кораба за ...",
+   "titles": {
+    "bg": "site.btaВоенноморските сили посрещнаха минен ловец „Бриз“ - първия от общо седем кораба за ...",
+    "en": "site.bta The Navy welcomed the minesweeper ‘Briz’ – the first of a total of seven ships for …",
+    "ro": "site.bta Forțele Navale au întâmpinat nava de vânătoare de mine „Briz” – prima dintre cele șapte nave destinate..."
+   },
+   "summary": "Новопридобитият кораб на Военноморските сили (ВМС) на Република България минен ловец „Бриз“, с бордови номер 61, пристигна в пункта за постоянна дислокация във Военноморска база - Бургас. На 30 октом ...",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1258809-voennomorskite-sili-posreshtnaha-minen-lovets-briz-parviya-ot-obshto-sedem-k",
+   "source": "БТА",
+   "published": "2026-12-01T11:20:00Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "https://www.bing.com/th?id=ONUT.XA6bKNB-tLI0ctvrLOtpyg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XA6bKNB-tLI0ctvrLOtpyg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "burgas"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -294,6 +390,31 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "be0aad6b9952",
+   "lang": "en",
+   "title": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker",
+   "titles": {
+    "en": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkJuenlMWTdLRFkzQlU0cFJqaEpCRWVnZzJlQTdyRFdXZWM2TEYyRnNjMVAyZzdDSFV3VzNqZGo0cVlWYXNfazNncWFKYmk4WmY3aTJsM1I4dEU0emRUX2ZTdTlSMWlCR3d2Y0hkWVVpdGFISzQybGVRelozaXZJaEVCUEo5cFY2V1k1VnJQV3FMS2VQcmxoTDZYXzU1N2NOWEU1UkFheFU4a3lSZjZtejdnOFBoYkJVUzhWVg?oc=5",
+   "source": "DD News",
+   "published": "2026-12-01T09:04:17Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "tuapse"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -623,6 +744,28 @@
    "img_checked": true
   },
   {
+   "id": "73fbf76e93c5",
+   "lang": "en",
+   "title": "Spread of war’s repercussions beyond Black Sea is creating new risks, - Turkish Ministry of Defence",
+   "titles": {
+    "en": "Spread of war’s repercussions beyond Black Sea is creating new risks, - Turkish Ministry of Defence"
+   },
+   "summary": "The Turkish Ministry of Defence has stated that the spillover of the Russian-Ukrainian war beyond the Black Sea poses a threat to maritime security and regional stability.",
+   "url": "https://censor.net/en/news/4036549/spread-of-war-s-repercussions-beyond-black-sea-is-creating-new-risks-turkish-ministry-of-defence",
+   "source": "Censor.NET",
+   "published": "2026-11-30T17:12:00Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "384c48e00a0b",
    "lang": "ro",
    "title": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să ...",
@@ -693,6 +836,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "fcaeffc2e6aa",
+   "lang": "en",
+   "title": "European Wheat Prices Rise As Hopes of Black Sea Peace Fade",
+   "titles": {
+    "en": "European Wheat Prices Rise As Hopes of Black Sea Peace Fade",
+    "ro": "Prețurile grâului la nivel european cresc pe măsură ce speranțele privind pacea în regiunea Mării Negre se estompează",
+    "bg": "Цените на пшеницата в Европа се повишават, докато надеждите за мир в Черноморския регион избледняват"
+   },
+   "summary": "Euronext wheat edged higher on Tuesday to hold near a six-week high, supported by a technical bounce in Chicago and continuing ...",
+   "url": "https://www.maritimeprofessional.com/news/european-wheat-prices-rise-hopes-424604",
+   "source": "Maritime Professional",
+   "published": "2026-11-30T16:00:00Z",
+   "fetched": "2026-12-01T20:07:57Z",
+   "image": "https://images.maritimeprofessional.com/images/maritime/w800/adobe-stockedval-175376.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BJAA6sVptesyFtNlVpanWg&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10714,188 +10883,6 @@
    "fallback_image": "",
    "topics": [
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6dcc06101770",
-   "lang": "ro",
-   "title": "Vânătorul de mine M 271 a revenit în Portul Constanța după o misiune în Marea Neagră alături de nave din",
-   "titles": {
-    "ro": "Vânătorul de mine M 271 a revenit în Portul Constanța după o misiune în Marea Neagră alături de nave din"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZFRwc3MxZWpOYzVXUG9ZNW9jUk43R2xJbUhBcDJQQVFJcGJvWUdKS3pqMjFFTWQwMjFIUmsyTWh3Q3V2eldCMW95UmR0dFFyX1YwakVHa05ONFNteVFTUVpHOG1ON01kZkZZRVRsZ3ZoOWgwTDV3RWNyMDBpMnNjTE83NGlLQ2U2Nnc4bGdZNEVLSXI4OVd5clA3RTFRanZrMWhlRkhSSmx0Z0JBN21aYVVzYm8xNVB0eWxxdU9WcXEyVzBxbnVOdEczcVc1blpEWVFGa2ZzWUg4V21CMEsyc9IB5gFBVV95cUxPYjA3M1FCb3N3eXhMdEZXamhMUG5aM0kyY0tTeEQ0RC1leFlNMy05VG9XM2UtQUtOU1VqcTBpZ2huanRCS185NVE3VnNoY1c4eFBBbVVKS1FpcjFIVzdKTlpZQUJiSnBHcmk3V2Z1WEZiR1FHazFiVFI1TXRwLVUzTWxnWklCX2RSeHhzZFFLSFllRmxaMmJWM3dfUS16WVVxWW1zeE9PcGZiQzlCaVduOUF3RkcxdjI3T29IMHpBdkFsZW1uSDhNczhkeUpUMENRbDNBbkhIQnItUzAzNGFZNlU5OE5Xdw?oc=5",
-   "source": "Ordinea.RO",
-   "published": "2026-11-20T07:54:56Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "CugetLiber.ro",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObUZ1dmxGY1BxWDV4bWlsOXBkZWhrdWJXVWd0OVZhU2hnb196Q1BHVU9CVWFOVm82T2FFelM2RElvWVNMX194OWdudTNzdUVHQjMydmpBQ0VRQjl2MGV4WUFwdEhQdElTTURuUE5PRFdiNXZicTQzZHBvWFd0YzdrOW5ZOWpjeTlfd3ZyMGtUTGxpS05VbzZyUmtXUTMxeDltVUVRRkE2U0RaSTZlcVNWS1lCLVZqZE15aVc2QXdGTTc5QWdOSGRpWTlkSGloQVZ5SHJfRTRyNWtKM2tPOUJFN2luc1g3UQ?oc=5"
-    },
-    {
-     "source": "Constanta TV",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTUtZR0tDTlRCbmppbkNLcWswTEtwQzhobFhpN09XT2ZaekJRS1R2aUZzT3pqY1dIdUVsSV9SZzVUdmNsaVM1WE11WGNSN0I3ZVBGQTYtMnVkQjhGZnBWVFdEYm9UYjVONVZaNDE5a29JbTZRTm5iNmpuWkVtMmhqQmJnN0hIeGIzMDNKSHQ3RTU2TG9iYTc2LWRURC1SWFhYZFNNZkgwZGFxNFdHZE9FSGFnck9PSkZhM0h6MjNCNkxNMHllRkVRRElfaDlqRDBkZ3hyLXlCWEk0Qmt5T0ZNNlVHdw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "a2fe027941e2",
-   "lang": "en",
-   "title": "Russia claims strikes on vessels as Zelenskyy preps ‘action plan’ to protect grain shipping",
-   "titles": {
-    "en": "Russia claims strikes on vessels as Zelenskyy preps ‘action plan’ to protect grain shipping"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWVBWeE9kU0dhSUc0eVE1Y29aRjJKYnBxS21GQ1plS3RvUlF1RVZUNFZPcEpfVWQwN1BNV2pGekk2NldiY0NRT3YwRjFSMWw0V0hxVFBPdzR2S3dBY0NSZFFfSHVTdnJFcWo0UGxCMW5rbk14SnQyclJrNTVPUUlaa3Zkc2N3Smp3RkRiVFVRc0lDVEZFczlDRVJCVkdjRkZqZDZYcTEwZVIxZTcwRjFWU1BQOF92WHA5SW1FcDNBSzliN0g4emc3X3NwMkxkQlFrdDRMQThnNU12Y28?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-11-20T07:30:27Z",
-   "fetched": "2026-11-26T09:27:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "37318c28f409",
-   "lang": "bg",
-   "title": "Черно море след ударите: Два кораба се носят край Калиакра, трети потъна",
-   "titles": {
-    "bg": "Черно море след ударите: Два кораба се носят край Калиакра, трети потъна",
-    "en": "The Black Sea in the aftermath of the strikes: Two ships are adrift off Kaliakra, a third has sunk",
-    "ro": "Marea Neagră după atacuri: Două nave plutesc în derivă lângă Kaliakra, a treia s-a scufundat"
-   },
-   "summary": "Два търговски кораба, поразени в българската изключителна икономическа зона в Черно море, продължават да дрейфуват югоизточно от нос Калиакра. Междувременно останките от трети плавателен съд са потъна ...",
-   "url": "https://blitz.bg/obshtestvo/cherno-more-sled-udarite-dva-koraba-se-nosyat-kray-kaliakra-treti-potana_news1183365.html",
-   "source": "Блиц",
-   "published": "2026-11-20T07:25:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.bing.com/th?id=ONUT.1AumX3Sw5L9XKm-rx8FpeA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1AumX3Sw5L9XKm-rx8FpeA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "d7f1d36b5049",
-   "lang": "bg",
-   "title": "Последните два ударени кораба в българската икономическа зона в Черно море все още не са потънали",
-   "titles": {
-    "bg": "Последните два ударени кораба в българската икономическа зона в Черно море все още не са потънали"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2M3M2lXbkp4dFIzNjhOWThEa18tT00zaWpzYWJnVjlfOTZTMEVxYkJOY2NDWjg1U09sZHUwMVNoRmFaQzdoNXBJeGx0cFhNeUJ1dzhBYmhqbFdUZERURzN6elk2S2lDMmwyS3hGOUxjWGVHRDBtOW1meExVcU96Ym40cTdXakowZHpQbUhNR0o2NDF0SlJyekRRN2RxeVBE?oc=5",
-   "source": "Dnevnik.bg",
-   "published": "2026-11-20T06:17:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fe0b31748edc",
-   "lang": "bg",
-   "title": "Плетенчук: Русия изстреля над 20 ракети срещу Украйна от кораби и подводници в Черно море",
-   "titles": {
-    "bg": "Плетенчук: Русия изстреля над 20 ракети срещу Украйна от кораби и подводници в Черно море",
-    "en": "Pletenchuk: Russia has fired more than 20 missiles at Ukraine from ships and submarines in the Black Sea",
-    "ro": "Pletenchuk: Rusia a lansat peste 20 de rachete împotriva Ucrainei de pe nave și submarine din Marea Neagră"
-   },
-   "summary": "През изминалата нощ, 20 ноември, руската армия изведе корабите си в Черно море, откъдето те извършиха над 20 ракетни изстрелвания по време на масираната атака срещу Украйна.",
-   "url": "https://novini.bg/article/2026112010495874511",
-   "source": "Новини.бг",
-   "published": "2026-11-20T05:23:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://sportal365images.com/process/smp-images-production/novini.bg/11112026/27d9cb20-e6bc-4a9c-b50f-19c0596216e9.jpg?operations=crop(0:875:5503:3970),fit(1280:720)",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Z64T6moQKoLRTW39hMvUZA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "288d93dac5dc",
-   "lang": "ro",
-   "title": "Contrabandă în Portul Constanța: sute de litri de motorină, transferate dintr-o șalupă într-o dubă",
-   "titles": {
-    "ro": "Contrabandă în Portul Constanța: sute de litri de motorină, transferate dintr-o șalupă într-o dubă",
-    "en": "Smuggling at the Port of Constanța: hundreds of litres of diesel transferred from a motorboat to a van",
-    "bg": "Контрабанда в пристанището на Констанца: стотици литра дизелово гориво, прехвърлени от моторна лодка в микробус"
-   },
-   "summary": "Contrabandă cu motorină descoperită în Portul Constanța. Cinci bărbați au fost reținuți, după ce polițiștii au făcut șase percheziții în Constanța, Năvodari și Cumpăna. În urma ...",
-   "url": "https://observatornews.ro/eveniment/contrabanda-in-portul-constanta-sute-de-litri-de-motorina-transferate-dintro-salupa-intro-duba-672911.html",
-   "source": "Observator News",
-   "published": "2026-11-20T03:26:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F20%2F672911%2Fconstanta-c0a76357.jpg&w=1200&h=630&c=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.dLhg-HAaoeXxZ8R-40joOA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "B1TV.ro",
-     "url": "https://www.b1tv.ro/eveniment/contrabanda-cu-motorina-in-portul-constanta-1751960.html"
-    }
-   ]
-  },
-  {
-   "id": "a974948cbb4d",
-   "lang": "en",
-   "title": "NATO steps up air surveillance over Black Sea amid escalating maritime attacks",
-   "titles": {
-    "en": "NATO steps up air surveillance over Black Sea amid escalating maritime attacks"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSU9ldTd1LU9WNU1oTEVlNHJadkZRNEV6SS1DR2dCVGFRcTVJUjdoZTRJU0NaUlJWZnFiNUl6N0JRdHBwNnc2dGozSEtxY1hJNTlldEFjRUZpM1ktWF9VSUQ3dDN6Tm5qcGFfVjBWNkRKbmRIRE15cW1xVVZfcmpfRy11M2RhVVhKOGZucW5TaDluXzFhWDdRdU9ZZ2thV2R5?oc=5",
-   "source": "EUalive",
-   "published": "2026-11-20T03:22:07Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
    ],
    "places": [],
    "also": [],

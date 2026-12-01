@@ -1,17 +1,17 @@
-[fetch]  27/ 58 kept  Google News en
-[fetch]  13/ 23 kept  Google News en
-[fetch]  14/ 30 kept  Google News en
+[fetch]  20/ 31 kept  Google News en
+[fetch]  13/ 37 kept  Google News en
+[fetch]  16/ 43 kept  Google News en
 [fetch]   5/ 11 kept  Google News en
-[fetch]  24/ 49 kept  Google News en
-[fetch]  10/ 52 kept  Google News en
+[fetch]  25/ 50 kept  Google News en
+[fetch]   8/ 52 kept  Google News en
 [fetch]  14/ 54 kept  Google News en
-[fetch]  14/ 49 kept  Google News ro
+[fetch]   9/ 29 kept  Google News ro
 [fetch]   3/  6 kept  Google News ro
-[fetch]   4/ 18 kept  Google News ro
+[fetch]   3/ 18 kept  Google News ro
 [fetch]   6/  8 kept  Google News ro
 [fetch]   7/ 26 kept  Google News bg
-[fetch]   4/ 13 kept  Google News bg
-[fetch]   3/ 12 kept  Google News bg
+[fetch]   5/ 14 kept  Google News bg
+[fetch]   3/ 11 kept  Google News bg
 [fetch]   1/  7 kept  Google News en
 [fetch]   2/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
@@ -30,43 +30,43 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   4/247 kept  Digi24
-[fetch]   1/ 20 kept  БТА
+[fetch]   4/255 kept  Digi24
+[fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
 [fetch]  12/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News ro
-[fetch]  11/ 12 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News en
-[fetch]   3/  7 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News ro
+[fetch]   3/  8 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
+[fetch]   1/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   3/ 12 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News ro
+[fetch]  10/ 11 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   2/  8 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News ro
 [fetch]   8/ 11 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News bg
-[fetch]   3/  9 kept  Bing News bg
-[fetch]   9/ 12 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   2/ 12 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News ro
-[fetch]   7/ 11 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News bg
+[fetch]   6/ 11 kept  Bing News bg
+[fetch]   3/  8 kept  Bing News bg
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   4/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   6/ 11 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News ro
+[fetch]   4/ 11 kept  Bing News ro
+[fetch]   7/ 12 kept  Bing News bg
 [fetch]   4/  8 kept  Bing News bg
 [fetch]   3/ 10 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   1/ 11 kept  Bing News en
+[fetch]   1/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  9 kept  Bing News en
@@ -74,8 +74,11 @@
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   1/ 75 kept  GDELT en
-[images] 2/2 pictures found
-[images] verified 9: 4 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 166538 chars
-[news] +13 new, 400 total, 25 from the last 24 h, newest 2026-12-01T17:28:12Z
+[images] БТА: HTTP Error 429: Too Many Requests
+[images] БТА: HTTP Error 429: Too Many Requests
+[images] Censor.NET: HTTP Error 403: Forbidden
+[images] 1/4 pictures found
+[images] verified 7: 2 usable on the site
+[deepl] translated 8 headlines, used this month ≈ 167128 chars
+[news] +16 new, 400 total, 28 from the last 24 h, newest 2026-12-01T19:55:31Z
 [weather] 8/8 ports updated
