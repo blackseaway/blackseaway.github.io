@@ -180,6 +180,8 @@
       <p><span class="gof-score" style="color:${COLORS[v.tier]}">${v.score}</span>/100 · <b>${esc(T.tiers[v.tier])}</b></p>
       ${v.dark ? `<div class="gof-warn">⚫ ${esc(T.dark_now)} – ${fmt(v.ts)}</div>` : ""}
       ${v.false_flag_reason ? `<div class="gof-warn">⚑ ${esc(v.false_flag_reason)}</div>` : ""}
+      ${v.flag_warning ? `<div class="gof-warn">⚑ ${esc(T.flag_change)}: ${esc(v.flag_warning)}</div>` : ""}
+      ${(v.tags || []).length ? `<p>${v.tags.map((t) => `<span class="badge tier-red">${esc(T.tags[t] || t)}</span>`).join(" ")}</p>` : ""}
       ${v.watch ? `<div class="gof-warn">👁 ${esc(T.watch)}: ${esc(v.watch)}</div>` : ""}
       <h3>${esc(T.identity)}</h3><dl>
         ${row(T.imo, esc(v.imo || T.unknown))}${row(T.mmsi, esc(v.mmsi))}${row(T.flag, esc(v.flag || T.unknown))}${row(T.callsign, esc(v.callsign))}

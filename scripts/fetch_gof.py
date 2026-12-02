@@ -107,7 +107,8 @@ def load_sanctions(now: float) -> dict:
         risk = (r.get("risk") or "").strip()
         risks[risk] = risks.get(risk, 0) + 1
         ds = [d.strip() for d in (r.get("datasets") or "").replace(",", ";").split(";") if d.strip()]
-        progs = sorted({lab for d in ds for pre, lab in PROGRAMS.items() if d.startswith(pre)})
+        # programs count only for real sanctions; detention or watchlist mentions are shown but not scored
+        progs = sorted({lab for d in ds for pre, lab in PROGRAMS.items() if d.startswith(pre)}) if "sanction" in risk else []
         rec = {"name": r.get("caption", ""), "risk": risk, "programs": progs, "flag": (r.get("flag") or "").upper(),
                "url": r.get("url", ""), "gur": any(d.startswith("ua_war_sanctions") for d in ds),
                "aliases": (r.get("aliases") or "")[:200]}
@@ -248,9 +249,13 @@ def main():
         reasons = []
         if mid in cfg.get("false_flag_mids", {}):
             reasons.append(f"MMSI country code {mid} ({cfg['false_flag_mids'][mid]}) has no open ship register")
-        if sanc and sanc.get("flag") and flag and sanc["flag"] != flag:
-            reasons.append(f"AIS flag {flag} differs from registry flag {sanc['flag']}")
         v["false_flag"], v["false_flag_reason"] = bool(reasons), "; ".join(reasons)
+        # flag change is a warning only (registry data can lag behind a legal re-flagging)
+        rf = (sanc or {}).get("flag", "")[:2].upper()
+        v["flag_warning"] = f"AIS flag {flag} differs from the flag in sanctions records ({rf})" if rf and flag and rf != flag else ""
+        risk = (sanc or {}).get("risk", "")
+        v["tags"] = [t for t, hit in (("shadow_fleet", "mare.shadow" in risk), ("detained", "mare.detained" in risk),
+                                      ("watchlist", "reg.warn" in risk or "poi" in risk)) if hit]
 
         # anti-spoofing and track
         last = next((pt for pt in reversed(v["track"]) if not pt[5]), None)
@@ -416,7 +421,7 @@ def write_public(cfg, state, archive, passages, jamming, now):
         fx = v.get("facts") or {}
         cur.append({k: v.get(k) for k in ("mmsi", "imo", "name", "callsign", "ship_type", "flag", "destination", "draught",
                                            "sog", "cog", "heading", "pos", "ts", "score", "tier", "breakdown", "sanctions",
-                                           "sanction_rec", "false_flag_reason", "watch", "laden", "visited_port",
+                                           "sanction_rec", "false_flag_reason", "flag_warning", "tags", "watch", "laden", "visited_port",
                                            "inferred_destination", "first_seen")}
                    | {"dark": bool(v.get("open", {}).get("dark")), "facts": fx,
                       "entry": v.get("entry"), "gaps_30d": sum(1 for t in v.get("gaps", []) if t > now - 30 * DAY)})

@@ -282,7 +282,13 @@
    "disclaimer": "Risk scores are analytical OSINT assessments based on open data, not official legal determinations by any court or government body. No crew lists or personal data of seafarers are collected.",
    "sources": "Data: Fintraffic / Digitraffic AIS (CC BY 4.0), OpenSanctions (CC BY-NC 4.0), GUR “War & Sanctions”, GPSJam.org, OpenStreetMap and OpenSeaMap contributors.",
    "dossier_for": "OSINT dossier",
-   "generated": "Generated"
+   "generated": "Generated",
+   "flag_change": "Flag change",
+   "tags": {
+    "shadow_fleet": "Shadow fleet (register)",
+    "detained": "Detention record (port state control)",
+    "watchlist": "On a watchlist"
+   }
   },
   "nav_gof": "Gulf of Finland",
   "seo_gof_title": "Gulf of Finland shadow fleet tracker – live risk map",
@@ -571,7 +577,13 @@
    "disclaimer": "Scorurile de risc sunt evaluări analitice OSINT bazate pe date deschise, nu decizii juridice oficiale ale vreunei instanțe sau autorități. Nu se colectează liste de echipaj sau date personale ale marinarilor.",
    "sources": "Date: Fintraffic / Digitraffic AIS (CC BY 4.0), OpenSanctions (CC BY-NC 4.0), GUR „War & Sanctions”, GPSJam.org, contribuitorii OpenStreetMap și OpenSeaMap.",
    "dossier_for": "Dosar OSINT",
-   "generated": "Generat"
+   "generated": "Generat",
+   "flag_change": "Schimbare de pavilion",
+   "tags": {
+    "shadow_fleet": "Flota din umbră (registru)",
+    "detained": "Reținere (control al statului portului)",
+    "watchlist": "Pe o listă de urmărire"
+   }
   },
   "nav_gof": "Golful Finic",
   "seo_gof_title": "Monitor flota din umbră în Golful Finic – hartă live a riscurilor",
@@ -860,7 +872,13 @@
    "disclaimer": "Оценките на риска са аналитични OSINT оценки въз основа на отворени данни, а не официални правни решения на съд или държавен орган. Не се събират екипажни списъци или лични данни на моряци.",
    "sources": "Данни: Fintraffic / Digitraffic AIS (CC BY 4.0), OpenSanctions (CC BY-NC 4.0), ГУР „War & Sanctions“, GPSJam.org, сътрудниците на OpenStreetMap и OpenSeaMap.",
    "dossier_for": "OSINT досие",
-   "generated": "Създадено"
+   "generated": "Създадено",
+   "flag_change": "Смяна на флага",
+   "tags": {
+    "shadow_fleet": "Сенчест флот (регистър)",
+    "detained": "Задържане (контрол от държавата на пристанището)",
+    "watchlist": "В списък за наблюдение"
+   }
   },
   "nav_gof": "Финският залив",
   "seo_gof_title": "Сенчестият флот във Финския залив – карта на рисковете на живо",
