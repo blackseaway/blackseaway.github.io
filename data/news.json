@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:46:11Z",
+ "updated": "2026-12-02T13:51:41Z",
  "items": [
   {
    "id": "bb84026d39b6",
@@ -331,6 +331,30 @@
    "fetched": "2026-12-02T13:15:58Z",
    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169121-mediafax_foto-alexandru_nechez-1-scaled.jpg",
    "fallback_image": "http://www.bing.com/th?id=ONUT.eu7IRpJCKBrIi63DUZrZuw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "74d90bd7759f",
+   "lang": "ro",
+   "title": "Nicușor Dan o primește la Cotroceni pe președinta Bulgariei. Miza strategică a întâlnirii: securitatea la Marea Neagră și protejarea infrastructurii critice",
+   "titles": {
+    "ro": "Nicușor Dan o primește la Cotroceni pe președinta Bulgariei. Miza strategică a întâlnirii: securitatea la Marea Neagră și protejarea infrastructurii critice",
+    "en": "Nicușor Dan welcomes the President of Bulgaria to Cotroceni. The strategic focus of the meeting: security in the Black Sea region and the protection of critical infrastructure",
+    "bg": "Никушор Дан посреща в Котроцени президента на България. Стратегическата цел на срещата: сигурността в Черно море и защитата на критичната инфраструктура"
+   },
+   "summary": "Președintele Nicușor Dan o primește la Palatul Cotroceni pe președinta Bulgariei, Iliana Iotova. Cei doi lideri vor discuta despre securitatea regiunii Mării Negre, cooperarea bilaterală și protejarea ...",
+   "url": "https://www.realitatea.net/stiri/politica/nicusor-dan-o-primeste-la-cotroceni-pe-presedinta-bulgariei-miza-strategica-a-intalnirii-securitatea-la-marea-neagra-si-protejarea-infrastructurii-critice-qnld7p",
+   "source": "Realitatea.NET",
+   "published": "2026-12-02T03:11:00Z",
+   "fetched": "2026-12-02T13:48:40Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/presedintele-nicusor-dan-foto-presidencyro-Y0hZym.webp",
+   "fallback_image": "",
    "topics": [
     "policy"
    ],
@@ -959,30 +983,6 @@
    "img_checked": true
   },
   {
-   "id": "6eadce7cdb1f",
-   "lang": "bg",
-   "title": "Йотова в Букурещ: сигурността в Черно море в центъра на разговорите",
-   "titles": {
-    "bg": "Йотова в Букурещ: сигурността в Черно море в центъра на разговорите",
-    "en": "Yotova in Bucharest: Black Sea security at the centre of discussions",
-    "ro": "Yotova la București: securitatea în Marea Neagră, în centrul discuțiilor"
-   },
-   "summary": "Президентът Илияна Йотова пристига днес в Букурещ за официално посещение по покана на румънския държавен глава Никушор Дан. Това е първата ѝ двустранна визита ...",
-   "url": "https://town.bg/jotova-v-bukuresth-sigurnostta-v-cherno-more-v-czentara-na-razgovorite/",
-   "source": "town",
-   "published": "2026-12-01T13:15:00Z",
-   "fetched": "2026-12-02T10:41:18Z",
-   "image": "https://town.bg/wp-content/uploads/2026/12/jotova-v-bukuresth-sigurnostta-v-cherno-more-v-czentara-na-razgovorite.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BqCMmeYJCm_a-cuez67ekA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "f9ea170f900d",
    "lang": "en",
    "title": "Black Sea shipping under growing threats as drones hit container ships",
@@ -1210,7 +1210,9 @@
    "lang": "bg",
    "title": "50 млн. евро срещу дроновете в Черно море: Достатъчни ли са за сигурността ни?",
    "titles": {
-    "bg": "50 млн. евро срещу дроновете в Черно море: Достатъчни ли са за сигурността ни?"
+    "bg": "50 млн. евро срещу дроновете в Черно море: Достатъчни ли са за сигурността ни?",
+    "en": "€50 million to counter drones in the Black Sea: Is that enough to ensure our security?",
+    "ro": "50 de milioane de euro pentru combaterea dronelor din Marea Neagră: Sunt suficiente pentru securitatea noastră?"
    },
    "summary": "Президентът Илияна Йотова посещава Румъния за разговори с Никушор Дан. Теми: сигурност в Черно море, атаки с дронове и двустранно сътрудничество.",
    "url": "https://eurocom.bg/2026/12/02/50-mln-evro-sreshtu-dronovete-v-cherno-more-dostatachni-li-sa-za-sigurnostta-ni/",
@@ -1233,7 +1235,9 @@
    "lang": "bg",
    "title": "Киев и Москва си размениха удари срещу кораби при Азов и Одеса",
    "titles": {
-    "bg": "Киев и Москва си размениха удари срещу кораби при Азов и Одеса"
+    "bg": "Киев и Москва си размениха удари срещу кораби при Азов и Одеса",
+    "en": "Kiev and Moscow exchanged fire at ships off the coast of Azov and Odessa",
+    "ro": "Kievul și Moscova au schimbat lovituri împotriva navelor în largul Azovului și al Odesei"
    },
    "summary": "Русия и Украйна си размениха удари срещу кораби тази нощ, предадоха Ройтерс и ТАСС. Отломки от дрон са нанесли щети върху два търговски кораба в руското пристанище Азов, написа губернаторът на ...",
    "url": "https://dnes.dir.bg/svyat/kiev-i-moskva-si-razmeniha-udari-sreshtu-korabi-pri-azov-i-odesa",
@@ -1264,7 +1268,9 @@
    "lang": "bg",
    "title": "Русия порази кораб на ВСУ във водите на Черно море",
    "titles": {
-    "bg": "Русия порази кораб на ВСУ във водите на Черно море"
+    "bg": "Русия порази кораб на ВСУ във водите на Черно море",
+    "en": "Russia struck a Ukrainian Navy vessel in the Black Sea",
+    "ro": "Rusia a lovit o navă a Forțelor Armate ale Ucrainei în apele Mării Negre"
    },
    "summary": "Във водите на Черно море, източно от Одеса, бе поразен товарен кораб, превозващ товари с двойно предназначение за нуждите на Въоръжените сили на Украйна (ВСУ).",
    "url": "https://www.focus-news.net/novini/mejdunarodni/Rusiya-porazi-korab-na-VSU-vuv-vodite-na-Cherno-more-3065583",
@@ -2046,6 +2052,10 @@
     {
      "source": "Bulgaria ON AIR",
      "url": "https://www.bgonair.bg/a/2-bulgaria/438381-yotova-i-nikushor-dan-obsazhdat-sigurnostta-v-cherno-more"
+    },
+    {
+     "source": "town",
+     "url": "https://town.bg/jotova-v-bukuresth-sigurnostta-v-cherno-more-v-czentara-na-razgovorite/"
     }
    ],
    "img_tried": true,
@@ -10551,32 +10561,6 @@
    "also": []
   },
   {
-   "id": "c13ff6c39f10",
-   "lang": "en",
-   "title": "Ukraine's Campaign Against Russian Naval Assets Far Beyond The Black Sea Enters A New Phase (Updated)",
-   "titles": {
-    "en": "Ukraine's Campaign Against Russian Naval Assets Far Beyond The Black Sea Enters A New Phase (Updated)"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1haUmg3dmlNRjNBY2M4a3NHNk01OGNxZzk5UWZ3bmgzcnZPdnZZU2VKWE82cXk3dlAxY1dPeUJfUlo5ZGxEcjFUQ1o1V1hqM051S0VsNFV0UERzSW4zVkx4X192UjVBdWVORjE5a0Z5eHRtMHczUTA4bnlfcU1KdFJLam5BaTZ6aHRvSlpndzU4Z05QVWlLeWtXeUluWGc5cE04bTh4ZmNQOWExMFp4TXFYRl8?oc=5",
-   "source": "TWZ",
-   "published": "2026-11-22T22:26:09Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjk5Rm5DU3VwTE5BRHRmLWNzd1RvMDQxcEZEV1p0MEtXR0JfNXRoenBnWjZMMERraEo1U2p3WUpGQzZPRFJLQjEyNFVsOUhqakk0TzVyQnpJM1lpSUZuREM4NHRkek1uQzl5bjJBQUlncFN5cTROR2h0ZEZmQUhMSnhibHhBY0NhYzJJZ2NaQzZyMUl1ZFpsd3RjY1ladzE5QjdNa0xSV1J5SE1TWHV4bnVwMHYzN0xiTVRIck1vNGFHYnFVZzd2RHJhN203UdIBygFBVV95cUxPQXFISHViQ1BMcEU5Z0lsaEVxWGt0blZuUjBlSzdGYU5WQjdIYXRubWFyY09XcFRjc1RMMVZtRWFvbVpMRGxzMXp3dVVrNkt6ZWtOOFlRYTFncVFQN1psWmlWWldHR25ST29XN3NRem1YZ0FsaTZWT21YaHlSTV90WTJjOVVhaUpzeU5qMjEwUHNCSWppc1lfZHlHaHdlMGdqcC1lUlRlcnVVSXR5aWhNbXFVSVYwNFZhbDJjY2o2OXQ3YktsZHpKMGFB?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "96897a56513c",
    "lang": "bg",
    "title": "Главният механик на танкера LISBON издъхна след медицинска евакуация във Варна",
@@ -10648,6 +10632,38 @@
     {
      "source": "Economedia.ro",
      "url": "https://economedia.ro/atacurile-din-marea-neagra-testeaza-limitele-nato-18-incidente-au-vizat-nave-comerciale-in-largul-coastelor-bulgariei-si-romaniei.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ad8ee9e41ee1",
+   "lang": "en",
+   "title": "Ukraine opens new phase of attacks on Russian naval assets far beyond Black Sea — TWZ",
+   "titles": {
+    "en": "Ukraine opens new phase of attacks on Russian naval assets far beyond Black Sea — TWZ"
+   },
+   "summary": "Ukraine’s campaign of strikes against Russian naval capabilities and ships far beyond the Black Sea appears to be entering a new phase, defense news outlet The War Zone reported.",
+   "url": "https://english.nv.ua/nation/ukraine-expands-naval-strikes-beyond-black-sea-after-sinking-russian-corvette-merkuriy-twz-50661649.html",
+   "source": "The New Voice of Ukraine",
+   "published": "2026-11-22T17:37:00Z",
+   "fetched": "2026-12-02T13:48:40Z",
+   "image": "https://www.bing.com/th?id=ONUT.7UTvYUcQ2aaUIDHr6yR0yw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7UTvYUcQ2aaUIDHr6yR0yw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "TWZ",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1haUmg3dmlNRjNBY2M4a3NHNk01OGNxZzk5UWZ3bmgzcnZPdnZZU2VKWE82cXk3dlAxY1dPeUJfUlo5ZGxEcjFUQ1o1V1hqM051S0VsNFV0UERzSW4zVkx4X192UjVBdWVORjE5a0Z5eHRtMHczUTA4bnlfcU1KdFJLam5BaTZ6aHRvSlpndzU4Z05QVWlLeWtXeUluWGc5cE04bTh4ZmNQOWExMFp4TXFYRl8?oc=5"
+    },
+    {
+     "source": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjk5Rm5DU3VwTE5BRHRmLWNzd1RvMDQxcEZEV1p0MEtXR0JfNXRoenBnWjZMMERraEo1U2p3WUpGQzZPRFJLQjEyNFVsOUhqakk0TzVyQnpJM1lpSUZuREM4NHRkek1uQzl5bjJBQUlncFN5cTROR2h0ZEZmQUhMSnhibHhBY0NhYzJJZ2NaQzZyMUl1ZFpsd3RjY1ladzE5QjdNa0xSV1J5SE1TWHV4bnVwMHYzN0xiTVRIck1vNGFHYnFVZzd2RHJhN203UdIBygFBVV95cUxPQXFISHViQ1BMcEU5Z0lsaEVxWGt0blZuUjBlSzdGYU5WQjdIYXRubWFyY09XcFRjc1RMMVZtRWFvbVpMRGxzMXp3dVVrNkt6ZWtOOFlRYTFncVFQN1psWmlWWldHR25ST29XN3NRem1YZ0FsaTZWT21YaHlSTV90WTJjOVVhaUpzeU5qMjEwUHNCSWppc1lfZHlHaHdlMGdqcC1lUlRlcnVVSXR5aWhNbXFVSVYwNFZhbDJjY2o2OXQ3YktsZHpKMGFB?oc=5"
     }
    ],
    "img_tried": true,
