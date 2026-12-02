@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:26:51Z",
+ "updated": "2026-12-02T13:46:11Z",
  "items": [
   {
    "id": "bb84026d39b6",
@@ -48,6 +48,29 @@
    "places": [
     "crimea"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ba86df691c69",
+   "lang": "en",
+   "title": "European wheat prices fall 7% in November as Black Sea export risks intensify",
+   "titles": {
+    "en": "European wheat prices fall 7% in November as Black Sea export risks intensify"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTBCZFJXVXFwTmF6M0Q2czRJdXB5SVBiYU9IdGp3SS03TndoeU90NW1YV2FrRnVUZlJiWUlkRHF4VVVNUTk2M083YVVaYnlQejBNSE1fejVBU1NrTzJVNGRXQmY3LWt5RlYxVHkxWnFEZkxCUEhndHhVYnhIRzdIZThxbUt0U0VlaVczaE5sbGJ3aFpWVmdKcEF6b3NKbWp2Ymc?oc=5",
+   "source": "Milling Middle East & Africa",
+   "published": "2026-12-02T12:50:54Z",
+   "fetched": "2026-12-02T13:43:50Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain",
+    "prices"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -243,6 +266,32 @@
    "img_checked": true
   },
   {
+   "id": "a00c0518d75d",
+   "lang": "en",
+   "title": "Russian grain exports: Baltic ports handle 65 percent of volumes amid Black Sea restrictions",
+   "titles": {
+    "en": "Russian grain exports: Baltic ports handle 65 percent of volumes amid Black Sea restrictions",
+    "ro": "Exporturile rusești de cereale: porturile baltice gestionează 65% din volume pe fondul restricțiilor din Marea Neagră",
+    "bg": "Руски износ на зърно: Пристанищата в Балтийско море обработват 65 процента от обемите на фона на ограниченията в Черно море"
+   },
+   "summary": "Discover how the shift from Black Sea to Baltic ports created a massive infrastructure bottleneck and why Latvia faces a 1.6 billion euro economic dilemma.",
+   "url": "https://pravdareport.com/news/business/175259-baltic-grain-export-bottleneck-latvia/",
+   "source": "PravdaReport",
+   "published": "2026-12-02T04:36:00Z",
+   "fetched": "2026-12-02T13:43:50Z",
+   "image": "https://pravdareport.com/image/preview/article/2/5/9/175259_amp.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "436b60701c7b",
    "lang": "en",
    "title": "Bulgaria rules out covering Black Sea war-risk insurance costs",
@@ -335,41 +384,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "74d294c8378b",
-   "lang": "ro",
-   "title": "Președinta Bulgariei, Iliana Iotova, în vizită în România. Securitatea la Marea Neagră, pe agenda discuțiilor cu Nicușor Dan | AUDIO",
-   "titles": {
-    "ro": "Președinta Bulgariei, Iliana Iotova, în vizită în România. Securitatea la Marea Neagră, pe agenda discuțiilor cu Nicușor Dan | AUDIO",
-    "en": "Bulgarian President Iliana Iotova is visiting Romania. Security in the Black Sea region is on the agenda for her talks with Nicușor Dan | AUDIO",
-    "bg": "Президентът на България Илияна Йотова е на посещение в Румъния. Сигурността в Черно море е сред темите на разговорите с Никушор Дан | АУДИО"
-   },
-   "summary": "Iliana Iotova va merge în această după-amiază, alături de președintele Nicușor Dan, la Constanța, unde vor vizita Centrul de comandă și control de la Marea Neagră, prin care Garda de Coastă monitorize ...",
-   "url": "https://www.europafm.ro/iliana-iotova-vizita-romania-securitate-marea-neagra/",
-   "source": "Europa FM",
-   "published": "2026-12-02T02:15:00Z",
-   "fetched": "2026-12-02T10:41:18Z",
-   "image": "https://www.europafm.ro/wp-content/uploads/2026/12/Romania-Bulgaria-foto-shutterstock.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3al-9SW1pwb1GtrU5cbchA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Radio România Actualități",
-     "url": "https://www.romania-actualitati.ro/stiri/politica/siguranta-navelor-comerciale-in-marea-neagra-pe-agenda-intalnirii-presedintilor-romaniei-si-bulgariei-id238437.html"
-    },
-    {
-     "source": "info-sud-est",
-     "url": "https://www.info-sud-est.ro/nicusor-dan-si-presedinta-bulgariei-iliana-iotova-in-portul-militar-constanta-discutii-despre-atacurile-cu-drone-in-marea-neagra-si-securitatea-regionala-urmareste-live-pe-ise/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -528,6 +542,33 @@
    "img_checked": true
   },
   {
+   "id": "0a280aef1057",
+   "lang": "en",
+   "title": "Dry cargo vessel ALYA BEREN, carrying Ukrainian grain, ran aground near Istanbul; efforts to rescue crew are ongoing. PHOTO",
+   "titles": {
+    "en": "Dry cargo vessel ALYA BEREN, carrying Ukrainian grain, ran aground near Istanbul; efforts to rescue crew are ongoing. PHOTO",
+    "ro": "Nava de marfă uscată ALYA BEREN, care transporta cereale din Ucraina, s-a eșuat în apropiere de Istanbul; operațiunile de salvare a echipajului sunt în curs de desfășurare. FOTO",
+    "bg": "Корабът за сухи товари „АЛЯ БЕРЕН“, превозващ украинско зърно, се заседна край Истанбул; продължават усилията за спасяване на екипажа. СНИМКА"
+   },
+   "summary": "The dry cargo vessel ALYA BEREN, which was sailing from Izmail to Italy, ran aground due to a storm and is taking on water. There are 10 seafarers on board.",
+   "url": "https://censor.net/en/news/4036663/dry-cargo-vessel-alya-beren-carrying-ukrainian-grain-ran-aground-near-istanbul-efforts-to-rescue",
+   "source": "Censor.NET",
+   "published": "2026-12-01T18:12:00Z",
+   "fetched": "2026-12-02T13:43:50Z",
+   "image": "https://images.cnscdn.com/b/3/3/6/b336b942f5d03a2dabee609f9500f2b8/1200x630.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-Xx2xNmsmEXO_lITz_yF1Q&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "izmail"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "37cd8055d40e",
    "lang": "bg",
    "title": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
@@ -605,6 +646,31 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9a04f9560505",
+   "lang": "en",
+   "title": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence",
+   "titles": {
+    "en": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence",
+    "ro": "Ucraina testează drone navale echipate cu radare poloneze SKYctrl pentru a consolida apărarea aeriană a Mării Negre",
+    "bg": "Украйна тества военноморски дронове, оборудвани с полски радари SKYctrl, за укрепване на противовъздушната отбрана в Черно море"
+   },
+   "summary": "Ukraine has tested uncrewed naval vessels equipped with Polish APS SKYctrl radar systems to detect aerial threats over the Black Sea at an early stage.",
+   "url": "https://militarnyi.com/en/news/ukraine-tests-naval-drones-equipped-with-polish-skyctrl-radars-to-strengthen-black-sea-air-defence/",
+   "source": "militarnyi",
+   "published": "2026-12-01T16:24:00Z",
+   "fetched": "2026-12-02T13:43:50Z",
+   "image": "https://militarnyi.com/wp-content/uploads/2026/11/SKYctrl-1-scaled-1.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -854,6 +920,18 @@
     {
      "source": "G4Media.ro",
      "url": "https://www.g4media.ro/presedinta-bulgariei-si-a-inceput-vizita-in-romania-impreuna-cu-presedintele-nicusor-dan-va-vizita-portul-militar-constanta.html"
+    },
+    {
+     "source": "Europa FM",
+     "url": "https://www.europafm.ro/iliana-iotova-vizita-romania-securitate-marea-neagra/"
+    },
+    {
+     "source": "Radio România Actualități",
+     "url": "https://www.romania-actualitati.ro/stiri/politica/siguranta-navelor-comerciale-in-marea-neagra-pe-agenda-intalnirii-presedintilor-romaniei-si-bulgariei-id238437.html"
+    },
+    {
+     "source": "info-sud-est",
+     "url": "https://www.info-sud-est.ro/nicusor-dan-si-presedinta-bulgariei-iliana-iotova-in-portul-militar-constanta-discutii-despre-atacurile-cu-drone-in-marea-neagra-si-securitatea-regionala-urmareste-live-pe-ise/"
     }
    ],
    "img_checked": true
@@ -885,7 +963,9 @@
    "lang": "bg",
    "title": "Йотова в Букурещ: сигурността в Черно море в центъра на разговорите",
    "titles": {
-    "bg": "Йотова в Букурещ: сигурността в Черно море в центъра на разговорите"
+    "bg": "Йотова в Букурещ: сигурността в Черно море в центъра на разговорите",
+    "en": "Yotova in Bucharest: Black Sea security at the centre of discussions",
+    "ro": "Yotova la București: securitatea în Marea Neagră, în centrul discuțiilor"
    },
    "summary": "Президентът Илияна Йотова пристига днес в Букурещ за официално посещение по покана на румънския държавен глава Никушор Дан. Това е първата ѝ двустранна визита ...",
    "url": "https://town.bg/jotova-v-bukuresth-sigurnostta-v-cherno-more-v-czentara-na-razgovorite/",
@@ -10874,88 +10954,6 @@
    ],
    "places": [],
    "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d559aef1dda1",
-   "lang": "en",
-   "title": "Black Sea Security Crisis Costs Bulgaria Ship-Repair Orders and Jobs",
-   "titles": {
-    "en": "Black Sea Security Crisis Costs Bulgaria Ship-Repair Orders and Jobs"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTm1hbEtkOHhBY2Zrd1g2RGFiVC1iOFVzR1RueUZqc0pSbk84bUZZOE9yejlKYS1fTVJURHhfVGRBc3VSZ05sSk5HY1Vvd0xVbFd6RkNGMDgwU2JCRkg4RkNYYTg3TzJUWVhjRTVYYkMxcUJ0WnBjcmNwRlVhTFZsUFFCcGxzUndHUHprOU1JT2pMSjRScUJDTzhzSlN1QXRXTzE0T0RuRThuU3VFcVE?oc=5",
-   "source": "Novinite.com",
-   "published": "2026-11-22T08:09:50Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9c10c7216fcc",
-   "lang": "en",
-   "title": "Russia acknowledges strike on a dry cargo ship near Odesa",
-   "titles": {
-    "en": "Russia acknowledges strike on a dry cargo ship near Odesa"
-   },
-   "summary": "Russia reported a strike on a dry cargo ship in the Black Sea, northeast of Odesa. According to the Russian Ministry of Defence, the vessel was carrying dual-use cargo for the Ukrainian armed forces.",
-   "url": "https://fakti.bg/en/world/1103467-russia-acknowledges-strike-on-a-dry-cargo-ship-near-odesa",
-   "source": "Fakti.bg",
-   "published": "2026-11-22T08:03:00Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "https://www.bing.com/th?id=ONUT.iG8NUecPXmf0ZqykJ4DYLQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.CCLgxW2fcgsMxsvpD6QLhA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/world/1103665-russia-reports-strikes-on-port-and-cargo-ship-near-odesa"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDF4V3dTTFhYNWgyakJkZmtKQm1VY01LYnI4b3ZWeENpQ3ZOdGJwNWJYZ1RXR2NfVWVhZnRrR056NUk3NkdCdHp1ckYyS1kzNG45VEFUTUkyRW1wSmhtZmJqTUdBVWxqcDBoREJNSFUwaTRRRmhtNWhSSlptRlpsOF8zT2ZCOHJ3OEtuZEdWTFotN18wWkUwTWRxWQ?oc=5"
-    },
-    {
-     "source": "Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN0FYN3hQV2F5bXRCakFMR2FJYk1ZYk1aVXZ3bklGQndXeHprYnVQaGFkWUh0SFZ0M2c5cURzd2RJYTJyRWtXcHhTY2NMaHdvTlVFSXQ3VTUtdldnTHhhN2pPdDlkZS0wZW9uOFNMN2lTd1N0SGRnZVRfRnVrS3NfRXJ5SE50VXRWUngxSjBBMnRNMlB2cjIwSFp1M2lSSUlwVEx0VjBzRWdCSEZlM0VMa3Q0ckVfQXRMWXdwNzMtY1gtbFN5SWc5dlltS1dsWlhqUC01VldmSzhyUQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "a28e2a2e8bbe",
-   "lang": "ro",
-   "title": "Premierul Bulgariei, despre dronele din Marea Neagră: „Mi-aș dori să le distrugem, dar nu este posibil”",
-   "titles": {
-    "ro": "Premierul Bulgariei, despre dronele din Marea Neagră: „Mi-aș dori să le distrugem, dar nu este posibil”"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVi02RkJLeHFTclAxQ0V0TnhJdV9lOVlVVmRZVnlzVDhZNzl3R0xwN1VibEZyX3VsVUhvbmRsaTBwMm5KVE1JMFpVVW83aDIzZXdKSkJzUjRtc3dIbmFlU1Q3V2FIS1VOVDdRQ2Zrc0psMjdPcTZXWWdMb3owYm1va2NzMGdvR2E4LU9JTFRLcmtYTU1Xd2NGYW52TzB6MHl0dVJUUDhFY3liYVZ2U19EY3c5dW5yWFZPclZMb0JsSUlTU21LaDBNbEFVd0V6WGY2bjFkUFhDOGpyd1JjTEE?oc=5",
-   "source": "CugetLiber.ro",
-   "published": "2026-11-22T08:00:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }
