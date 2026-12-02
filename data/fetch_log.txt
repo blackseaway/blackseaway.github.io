@@ -1,21 +1,21 @@
-[fetch]  23/ 52 kept  Google News en
-[fetch]  11/ 22 kept  Google News en
-[fetch]  12/ 28 kept  Google News en
-[fetch]   6/ 18 kept  Google News en
+[fetch]  18/ 30 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20war%20risk%20insurance%20when%3A7: HTTP Error 429: Too Many Requests
+[fetch]  15/ 41 kept  Google News en
+[fetch]   6/ 16 kept  Google News en
 [fetch]  19/ 31 kept  Google News en
-[fetch]   5/ 27 kept  Google News en
-[fetch]  10/ 31 kept  Google News en
+[fetch]  11/ 52 kept  Google News en
+[fetch]  13/ 54 kept  Google News en
 [fetch]   8/ 25 kept  Google News ro
 [fetch]   3/  7 kept  Google News ro
 [fetch]   4/ 19 kept  Google News ro
 [fetch]   5/  6 kept  Google News ro
 [fetch]   7/ 28 kept  Google News bg
-[fetch]   6/ 14 kept  Google News bg
+[fetch]   7/ 16 kept  Google News bg
 [fetch]   1/  6 kept  Google News bg
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Alloydslist.com%20%22Black%20Sea%22%20when%3A7d: HTTP Error 429: Too Many Requests
+[fetch]   1/  6 kept  Google News en
 [fetch]   3/  5 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Anavalnews.com%20%22Black%20Sea%22%20when%3A7d&: HTTP Error 429: Too Many Requests
+[fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  9 kept  Google News en
 [fetch]   0/  1 kept  Google News en
@@ -30,7 +30,7 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   1/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   3/250 kept  Digi24
+[fetch]   4/251 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
@@ -39,48 +39,43 @@
 [fetch]   3/ 12 kept  Bing News en
 [fetch]   7/ 11 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
-[fetch]   9/ 11 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News ro
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]  10/ 11 kept  Bing News bg
+[fetch]   9/ 10 kept  Bing News bg
 [fetch]   6/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
-[fetch]   4/ 10 kept  Bing News en
-[fetch]   5/ 12 kept  Bing News en
-[fetch]  10/ 12 kept  Bing News ro
+[fetch]   2/  8 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]   4/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]   6/ 10 kept  Bing News bg
 [fetch]   6/ 11 kept  Bing News bg
-[fetch]   5/  7 kept  Bing News bg
+[fetch]   5/ 10 kept  Bing News bg
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   5/ 12 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
-[fetch]   7/ 11 kept  Bing News en
+[fetch]   5/ 11 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News ro
 [fetch]   8/ 11 kept  Bing News ro
-[fetch]   8/ 11 kept  Bing News bg
+[fetch]   6/ 11 kept  Bing News bg
 [fetch]   4/ 10 kept  Bing News bg
-[fetch]   3/ 12 kept  Bing News en
+[fetch]   3/ 10 kept  Bing News en
 [fetch]   7/ 10 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   1/ 10 kept  Bing News en
+[fetch]   1/ 11 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  9 kept  Bing News en
+[fetch]   0/ 10 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   4/ 75 kept  GDELT en
-[images] bTV Новините: HTTP Error 403: Forbidden
-[images] rapporteur.com: HTTP Error 403: Forbidden
-[images] NewsBytes: HTTP Error 403: Forbidden
-[images] 1/4 pictures found
-[images] verified 10: 5 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 171614 chars
-[news] +22 new, 400 total, 31 from the last 24 h, newest 2026-12-02T12:52:00Z
-[weather] odesa: <urlopen error _ssl.c:994: The handshake operation timed out>
-[weather] danube: <urlopen error _ssl.c:994: The handshake operation timed out>
-[weather] 6/8 ports updated
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[images] 3/3 pictures found
+[images] verified 4: 3 usable on the site
+[deepl] translated 8 headlines, used this month ≈ 177332 chars
+[news] +13 new, 400 total, 34 from the last 24 h, newest 2026-12-02T13:23:07Z
+[weather] 8/8 ports updated
