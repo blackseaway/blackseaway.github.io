@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-02T02:19:52Z",
+ "updated": "2026-12-02T04:37:06Z",
  "items": [
+  {
+   "id": "0500c23a5317",
+   "lang": "bg",
+   "title": "Президентът Илияна Йотова ще посети Букурещ и Констанца; сигурността в Черно море е основен повод за визитата ѝ в Румъния",
+   "titles": {
+    "bg": "Президентът Илияна Йотова ще посети Букурещ и Констанца; сигурността в Черно море е основен повод за визитата ѝ в Румъния",
+    "en": "President Iliana Yotova is to visit Bucharest and Constanța; security in the Black Sea is the main reason for her visit to Romania",
+    "ro": "Președinta Iliana Iotova va efectua o vizită la București și Constanța; securitatea în Marea Neagră constituie motivul principal al vizitei sale în România"
+   },
+   "summary": "Днес президентът на България Илияна Йотова ще бъде на официално посещение в Румъния по покана на своя румънски колега Никушор Дан, съобщават от администрацията на държавния глава. Тя ще бъде посрещната с официална церемония в двореца Котрочени в Букурещ в 10 ч. местно (и българско) време, след…",
+   "url": "https://www.bta.bg/bg/news/balkans/1258671-prezidentat-iliyana-yotova-shte-poseti-bukuresht-i-konstantsa-sigurnostta-v-che",
+   "source": "БТА",
+   "published": "2026-12-02T03:57:00Z",
+   "fetched": "2026-12-02T04:34:15Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "fc22c4686637",
+   "lang": "ro",
+   "title": "Türkiye warns Russia-Ukraine war’s spillover beyond Black Sea could threaten maritime security",
+   "titles": {
+    "ro": "Türkiye warns Russia-Ukraine war’s spillover beyond Black Sea could threaten maritime security",
+    "en": "Turkey warns that the spillover of the Russia-Ukraine war beyond the Black Sea could threaten maritime security",
+    "bg": "Турция предупреждава, че разширяването на войната между Русия и Украйна извън Черно море може да застраши морската сигурност"
+   },
+   "summary": "Turkish Defense Minister Yaşar Güler warned that the Russia-Ukraine war’s spillover beyond the Black Sea could pose new risks to maritime security and regional stability.",
+   "url": "https://www.ukrinform.net/rubric-ato/4190597-turkiye-warns-russiaukraine-wars-spillover-beyond-black-sea-could-threaten-maritime-security.html",
+   "source": "Ukrinform",
+   "published": "2026-12-02T02:22:00Z",
+   "fetched": "2026-12-02T04:34:15Z",
+   "image": "https://static.ukrinform.com/photos/2025_06/thumb_files/630_360_1749309364-281.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "5577b14ea277",
    "lang": "en",
@@ -105,6 +153,29 @@
    "img_checked": true
   },
   {
+   "id": "f8781078ec00",
+   "lang": "bg",
+   "title": "Екипаж на вертолет „Кугър“ спаси 31 души от два поразени кораба в Черно море",
+   "titles": {
+    "bg": "Екипаж на вертолет „Кугър“ спаси 31 души от два поразени кораба в Черно море",
+    "en": "A crew on a ‘Cougar’ helicopter rescued 31 people from two stricken ships in the Black Sea",
+    "ro": "Echipajul unui elicopter „Cougar” a salvat 31 de persoane de pe două nave avariate în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3RQRi1BRS05cno0NllGWHV0V09CdWprQ0tmZHRtSWlLd3dWcUNIVTVJRUNkY2d5b3h2Tk5WMW1LelE1ZXdfS3BPNE15RUZwRnFMa0lCSVRHcFNkVnJ2NlI3Q19ISUVwRmxRS2xmN3VaMlNyVjJEZ0xRYkl0bjZzMEMtbGhGLWxCUHd6Rk8yVDR4UWozTUVNVHVwdVljUUxpV00tSkpua0x4UdIBrwFBVV95cUxQeUpiUkNRdzZzY3loUXRsS0RrcVBiN1JtbU9MU1RRUnhxMG5OcTlLazZQVHpjOENFTUtEYnZXUVA3UldXSTFrOWNfYTFsS0RadDh6eV80LUlCamI5Y3JPdUt3bHJUeDdtSFJaSG04c0VrY1k2ZDRRcGEyXzcySzBzV29CRWhUS0pBdG5JWjZBRHRUZTJqQkNtTTJBNVdpLTFfZ1NNcVd1WTdNS2dDTno4?oc=5",
+   "source": "BurgasMedia",
+   "published": "2026-12-01T18:39:45Z",
+   "fetched": "2026-12-02T04:34:15Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "37cd8055d40e",
    "lang": "bg",
    "title": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
@@ -181,6 +252,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ff0ca9a37de0",
+   "lang": "bg",
+   "title": "Бурното море блокира корабоплаването във Варна, \"Кайрос\" остава заседнал край Созопол",
+   "titles": {
+    "bg": "Бурното море блокира корабоплаването във Варна, \"Кайрос\" остава заседнал край Созопол",
+    "en": "Rough seas have brought shipping to a standstill in Varna; the ‘Kairos’ remains stranded off Sozopol",
+    "ro": "Marea agitată a blocat navigația în Varna, nava „Kairos” a rămas blocată lângă Sozopol"
+   },
+   "summary": "Сложна остава обстановката по българското Черноморие в ранните часове на 2 декември. Силният северен и североизточен вятър продължава да затруднява корабоплаването, като най-сериозното ограничение към ...",
+   "url": "https://www.topnovini.com/story/639761479",
+   "source": "topnovini",
+   "published": "2026-12-01T16:00:00Z",
+   "fetched": "2026-12-02T04:34:15Z",
+   "image": "https://www.topnovini.com/api/v1/images/639761479?v=989ca1ac&w=920&h=576",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1143,6 +1240,14 @@
     {
      "source": "Искра.бг",
      "url": "https://www.iskra.bg/yotova-zanimava-na-klyuchova-vizita-v-rumaniya-sled-atakite-s-dronove-v-cherno-more/"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://fakti.bg/en/world/1106760-iotova-discusses-black-sea-security-in-romania"
+    },
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1106760-iotova-obsajda-sigurnostta-v-cherno-more-v-rumania"
     }
    ],
    "img_tried": true,
@@ -10841,94 +10946,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7e1157248bf6",
-   "lang": "ro",
-   "title": "Dan Neculăescu, despre rachetele ajunse în Polonia și atacurile din Marea Neagră: „Am mai văzut această escaladare”",
-   "titles": {
-    "ro": "Dan Neculăescu, despre rachetele ajunse în Polonia și atacurile din Marea Neagră: „Am mai văzut această escaladare”",
-    "en": "Dan Neculăescu, on the missiles that reached Poland and the attacks in the Black Sea: “We’ve seen this kind of escalation before”",
-    "bg": "Дан Некулаеску за ракетите, достигнали Полша, и атаките в Черно море: „Вече сме виждали подобно ескалиране“"
-   },
-   "summary": "Ministrul Afacerilor Externe, Dan Neculăescu, a atras atenția asupra escaladării tensiunilor de securitate din regiune, evocând incidentele din Marea Neagră, rachetele ajunse pe teritoriul Poloniei și ...",
-   "url": "https://adevarul.ro/politica/dan-neculaescu-despre-rachetele-ajunse-in-polonia-2573248.html",
-   "source": "Adevărul",
-   "published": "2026-11-20T15:10:00Z",
-   "fetched": "2026-11-26T08:39:03Z",
-   "image": "https://cdn.adh.reperio.news/image-6/6efa9f19-2dca-4928-9553-a98e2cdb29fa/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.lIUwA_SKmgjG54nz83yKWQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "105be6ff9a23",
-   "lang": "bg",
-   "title": "Нови развития с поразените кораби в Черно море! Един потъна, два още са на повърхността",
-   "titles": {
-    "bg": "Нови развития с поразените кораби в Черно море! Един потъна, два още са на повърхността"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNQ29XMWw1NndDbXlWd0tPZ2pFV3owY1k3T2dRMG9sMzg5MkZiM2NoVkM4THBNZ3RCUU1OWW1lZUlvYTdLY0JTWnk2bFJPYWxSeEFOdzNDdXhBUUk1elVUVVBfZ3JPNm5wNnU4S251Z2xoNlVUbmZRSTcwQ09uUFp1d0toNEtoVzhJejFCZFVuQlVxTS05S1RwUnNaczEwUDZEbU5IaFhBTG5UWXE3aGtUSzVlZFpmejU2X0NDZUtCQzZjWVpZM3RONGNwNHB4ZElxNi13ZFE5Q2ZHS2JpdDNvc1M1VnZfZlZpWmZGUkFEYkFmZkRFOHVUc1Zkend2Z1dDZkhfWkplQ3FGLTFjYUhhbHlEMHpJdkhRN0ZhQUlSUHNiQjNCRjVMVDJhUmhsZGU1LWc?oc=5",
-   "source": "Telegraph.bg",
-   "published": "2026-11-20T14:27:55Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "de51a13dbc06",
-   "lang": "en",
-   "title": "Russia launches more than 20 Kalibr missiles from the Black Sea ᐉ News from Fakti.bg - World",
-   "titles": {
-    "en": "Russia launches more than 20 Kalibr missiles from the Black Sea ᐉ News from Fakti.bg - World"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSi1xSmZrRXhGTWl6T2o2MmZrWE51U2g4Y1R4MlNwYnBkNnZMWG5ud181eTNUWmkzMFlOemw3enJEUWZVekJXdy1DeTc0Sm9LNkpDYnRMbERlblA0SXZDbGp0R1loZmwtbFV4dnpXWUJ5N3psNGZ6ZHdUMGcwT01aR2N2Q2F3cTFsS29Bbzc3NTZxU3RKU0Z3clB2eHBYdw?oc=5",
-   "source": "Fakti.bg",
-   "published": "2026-11-20T13:39:00Z",
-   "fetched": "2026-11-26T15:01:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d375519668c3",
-   "lang": "ro",
-   "title": "Regatul Unit și Norvegia investesc peste 100 de milioane de lire sterline în două nave militare pentru Ucraina; obiectivul este protejarea rutelor comerciale din Marea Neagră",
-   "titles": {
-    "ro": "Regatul Unit și Norvegia investesc peste 100 de milioane de lire sterline în două nave militare pentru Ucraina; obiectivul este protejarea rutelor comerciale din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPQmVIUmMyQWVMeGUwN3MwR1VINkNlVl9xb1lvQy1lbVVJX2trckN4cmZpOTNpWkc4ZTg2Yk9ub2hpSnRhbE94aFJ3ckJTTThKeUJzbmNqcFVmUnRlYzhjalUyUGYwbnlLVWNhR3otZzQxUzQ5QnFrc09wUFJrS0VqdTFlUkxBMFZhMmhCX21ieTlJYlFpbWRnSDFGNmZjcE5zVFhPd1U1SERRUHJ6YmxmNkpxOUlXVy1PR0xKUEdFR00tOWdkSzJCRHZBWEFBWmpJMS11S09vWVB2QzNua2pGRFVuRWVSRTZBT2JFS1kwMG1jd25kb0M1VXdOUHlGTE9zYXQ5T1JtbExfQ0tSeW1QMVFQckdqVlFwcU9PSGwzcENwM2lRNWFNTmdJWkZSb05w?oc=5",
-   "source": "Financial Intelligence",
-   "published": "2026-11-20T13:29:21Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
