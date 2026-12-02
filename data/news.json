@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:54:37Z",
+ "updated": "2026-12-02T02:19:52Z",
  "items": [
   {
    "id": "5577b14ea277",
@@ -125,7 +125,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "NewsPoint.bg",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2c1bFBTY2tzT21CcHNrSHhVdWhfMHZCeENYaWZfMnd6bmZ1MGZvakJ5XzRtVFpHU2JOTG83ZHk4V0VSMnA2bUo0akg1LVgxNXNKMkg0Q1N4Y2NRLVZBQTVSYzdGc0NCZ0JTalc2S2kzcG5XYUxpZzh3bEtiLWhMWEIybUszREZ2VC1majdjLVVSUEFXVmtr?oc=5"
+    }
+   ],
    "img_checked": true,
    "img_tried": true
   },
@@ -282,7 +287,9 @@
    "lang": "en",
    "title": "Black Sea shipping under growing threats as drones hit container ships",
    "titles": {
-    "en": "Black Sea shipping under growing threats as drones hit container ships"
+    "en": "Black Sea shipping under growing threats as drones hit container ships",
+    "ro": "Transportul maritim pe Marea Neagră se confruntă cu amenințări tot mai mari, pe măsură ce dronele atacă navele de containere",
+    "bg": "Корабоплаването в Черно море е изправено пред нарастващи заплахи, след като дронове атакуват контейнеровози"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNTZQajVKSUUtX0dNemJxRFl6Y3BCT19PVW1WZ21wSVI4Nm0zREU1U2RIS1BjbmROc2VTNVF2SVZHV0xqTGtQTG5WODFiZV8wV3pzN2dWSkVnSWdmNTdxZ0dIRENlYjTSAVxBVV95cUxORXAya0hPMU11TTFuTE5sQjZIN2U1ZE5BcE5Ccmx2QWhNdUVpYjBfcW4zUGxSSGItaGRmTXhsY19MWUhhSVI1NzNzSGgzbi0tbTBZdkVwanNPMTNNWQ?oc=5",
@@ -329,7 +336,9 @@
    "lang": "en",
    "title": "Sanctioned tanker grounds for the second time in Black Sea",
    "titles": {
-    "en": "Sanctioned tanker grounds for the second time in Black Sea"
+    "en": "Sanctioned tanker grounds for the second time in Black Sea",
+    "ro": "Un petrolier supus sancțiunilor s-a împotmolit pentru a doua oară în Marea Neagră",
+    "bg": "Танкер, на който са наложени санкции, засяда за втори път в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamU1SEluYWtfTFNrMlJMU0tNZE9FSkxVaTdubWNkak9QMHUtdVE2cHlVSDdOaWNqZzFrTVktQWFzSXBnelBUbkpZNkgtVWFqV3dwMXZqbHZOT0F5NDF1c2ZIWDFFaXlxdlNtZS04SjVTdjNGODZMdlpTWjhNVHlIRmJFUGhZSFBjYkd3aFpYb1ZmVUgtdWJwMGJvZw?oc=5",
@@ -352,7 +361,9 @@
    "lang": "ro",
    "title": "Atacuri cu drone la Marea Neagră: de ce nu se aplică Articolul 5",
    "titles": {
-    "ro": "Atacuri cu drone la Marea Neagră: de ce nu se aplică Articolul 5"
+    "ro": "Atacuri cu drone la Marea Neagră: de ce nu se aplică Articolul 5",
+    "en": "Drone attacks in the Black Sea: why Article 5 is not being invoked",
+    "bg": "Атаки с дронове в Черно море: защо не се прилага член 5"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNk80Ny1LaTJITGRBY0J2b0tOblBkbnI3SHRod0VZMmNRaFhnZjFfb3B5VDNKSUVFWGItcUZGd0NzQ295REtadElIZ0N0UHhFckl0cWRGSnRQRFZmMmh5bTBVTHlpNDRVY1dtOHM2NlA4bnBiT2dnNDIzTmNRTWZKazBHQ0MtdjhjdE5BeW10eE1ScUQ3RFllZl9PbWg0aXdBcjAw?oc=5",
@@ -1003,6 +1014,32 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "26ec95222f6e",
+   "lang": "bg",
+   "title": "site.bta„Възраждане“ - Бургас поиска оставката на директора на „Морска администрация“ заради ...",
+   "titles": {
+    "bg": "site.bta„Възраждане“ - Бургас поиска оставката на директора на „Морска администрация“ заради ...",
+    "en": "site.bta “Vazrazhdane” – Burgas has called for the resignation of the director of the “Maritime Administration” because of ...",
+    "ro": "site.bta „Vazrazhdane” – Burgas a cerut demisia directorului „Administrației Maritime” din cauza..."
+   },
+   "summary": "Оставката на директора на „Морска администрация“ - Бургас Живко Петров поискаха от структурата на партия „Възраждане“ в Бургас заради действията на институцията по случая с авариралия танкер „Кайрос“.",
+   "url": "https://www.bta.bg/bg/news/bulgaria/1257543--vazrazhdane-burgas-poiska-ostavkata-na-direktora-na-morska-administratsiya-",
+   "source": "БТА",
+   "published": "2026-11-30T15:24:00Z",
+   "fetched": "2026-12-02T02:17:04Z",
+   "image": "https://www.bta.bg/upload/14169498/viber_image_2026-11-30_13-49-33-273.jpg?l=750",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [
+    "burgas"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -2111,6 +2148,10 @@
     {
      "source": "Марица",
      "url": "https://www.marica.bg/svqt/vzriv-v-cherno-more-rusiq-udari-korab-s-voenni-stoki-za-ukrayna"
+    },
+    {
+     "source": "Apa.az",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0gwUVgtRVo1MTRZam1YbnhhUldOdDk0VjM5dFNkY243VWxKdWE2bTRuNEh6bDVGcXRSaE1OS2VjRngzZV9KeWNUR1JlQ3BEUDF2V3d5NUVIM2ZYSnI4OG93MW9tcTBISFBuRzNrTTlNN2Z1Vy00aFJxb21DYjR1bGZqU1BJUDhwTEZnTE9LS3RqUV93cTJ2WWtmSmQ1NjMxX0lBMmVoYVZvRVdXeklGclZ5aWdwMmF6RjdnTUR2Z0xicHR5X0dYQjhIdlFaNlE?oc=5"
     }
    ],
    "img_checked": true,
@@ -3757,6 +3798,10 @@
     {
      "source": "Marine Insight",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXlJejVJb1RQeHJSd204eGhQLURGandZWXNkSDNsV3ZRMGZIeTRBamdWVm5rMWtSaWNhUG40UWJiSjJsMkNrWGZLVlpDS0lOTkZxaWs3TUtvV19hSUU5cWNyaVlKVUNkQWk0aHRaVzVPd1otbDZ3RWZHVzZ5NzdTM2prM1dVSjBlUlhxYW9HS0F4a0NNRDNFbmtwWHVHS0NCY1ZaNl9URlV4cy1mVHB2Zw?oc=5"
+    },
+    {
+     "source": "TradeWinds",
+     "url": "https://www.tradewindsnews.com/casualties/russia-strikes-two-greek-grain-ships-running-blockade-of-ukraines-ports/2-1-2080549"
     }
    ],
    "img_tried": true,
@@ -10885,30 +10930,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "ff455c2511bb",
-   "lang": "ro",
-   "title": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică. Florin Jipa: „Pentru ...",
-   "titles": {
-    "ro": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică. Florin Jipa: „Pentru ...",
-    "en": "Nicușor Dan fears 2028 because of the elections, whilst Romania has no defence and Russian attacks in the Black Sea are intensifying. Florin Jipa: “For ...",
-    "bg": "Никушор Дан се страхува от 2028 г. заради изборите, докато Румъния няма отбрана, а руските атаки в Черно море се засилват. Флорин Джипа: „За ..."
-   },
-   "summary": "Nicușor Dan se teme de anul 2028 din cauza alegerilor, în timp ce România nu are apărare, iar atacurile rusești din Marea Neagră se intensifică ...",
-   "url": "https://alephnews.ro/guvern/nicusor-dan-se-teme-de-anul-2028-din-cauza-alegerilor-in-timp-ce-romania-nu-are-aparare-iar-atacurile-rusesti-din-marea-neagra-se-intensifica-florin-jipa-pentru-noi-cine-se-ingrijoreaza/",
-   "source": "Aleph News",
-   "published": "2026-11-20T12:51:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://media.alephnews.ro/2026/11/nn.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vnB33N8HVutZlzztSptecg&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
