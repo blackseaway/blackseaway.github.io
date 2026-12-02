@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:16:14Z",
+ "updated": "2026-12-02T23:01:15Z",
  "items": [
   {
    "id": "73e618712dfa",
@@ -276,7 +276,16 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "observatornews",
+     "url": "https://observatornews.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-674218.html"
+    },
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/politica/nicusor-dan-securitate-marea-neagra-pozitii-identice-romania-bulgaria-1051062.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -434,48 +443,6 @@
     {
      "source": "Ziarul de Iași",
      "url": "https://www.ziaruldeiasi.ro/stiri/romania-si-bulgaria-in-aceeasi-pozitie-privind-securitatea-la-marea-neagra-nicutor-dan-a-discutat-cu-presedinta-republicii-bulgaria-iliana-iotova-despre-masuri-si-planuri--1915884.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "397cc85f2336",
-   "lang": "ro",
-   "title": "Romania and Bulgaria discuss Black Sea security amid several deadly drone attacks",
-   "titles": {
-    "ro": "Romania and Bulgaria discuss Black Sea security amid several deadly drone attacks",
-    "en": "Romania and Bulgaria discuss Black Sea security following a number of deadly drone attacks",
-    "bg": "Румъния и България обсъждат сигурността в Черно море на фона на редица смъртоносни атаки с дронове"
-   },
-   "summary": "Romanian President Nicușor Dan hosted his Bulgarian counterpart, President Iliana Yotova, on Wednesday for discussions aimed at enhancing Black Sea security. This meeting took place in response to a ...",
-   "url": "https://www.europeaninterest.eu/romania-and-bulgaria-discuss-black-sea-security-amid-several-deadly-drone-attacks/",
-   "source": "European Interest",
-   "published": "2026-12-02T08:03:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://www.europeaninterest.eu/wp-content/uploads/2026/12/BG-RO-defence.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7eQepHKWiCI4iiJzvyQ7NA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "WRAL",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZkl3M0hYUHhmMElWc3lyV04ySDh4SjBFQUxOSDd0YkZDXzJ0dGZlMjlVdGF6RFpkdjVaQ1V2ZVVXLXU2NjNMdDR2U3EyNUF1Q2ZVMFQ5Y1RMNnd6TVpiRXlvN0tGWEhGTkphbHhUajNOZ0diUWx6QVh6RXBFU040WWdTZEd0endYMmczeU1OZkRoMW9KTzFoX0ZmMXJMNlFId1A3eUxGcXNTWnpQRnZhY1lMcDJ1dkR5bk5xM0IzLTdTNXJM?oc=5"
-    },
-    {
-     "source": "eKathimerini.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2VvbXNoQm4wMFVLVEp2cjZ1ZVVVVXlVa0NGUEphQUdUQnlMYWNtWng2SlkzLVgzVjdZZzcycDh2NDRHSTRGdUM0REtQWmh4REhiR2duRUs2aVNKcTVzeEpMVVJuYVEyamw0aU9SMkdtMkFMdFY1ZGo2U0J3TDVoX19oZWh1U0JhdjZjUjBCdngyMW1FZVJiM0VvWFZSaXdEQklkSG5wTGszamhoUkVESXRxcm1HV0pLTTBtOGZUNllGWHMzV00tRndxLUJ6VlJiclE?oc=5"
-    },
-    {
-     "source": "European Interest",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVg4TXhmeVc1X3VLSnhZYzRVSG1vUWctVVR3LTdrcnhVdjZXbzhwREFVRjZOQWdxbHlWQ0RPREhmUVgxSlMyaWFYS2N2U1NyREtCWldtV00zd2R4cW1WYTVGUlpSNnNfSDFVOU5XNHM1VEhJSU9HMHU2Vmc4amxoQzJ6R0Y4Q3oyS0p1YnV6eEV1RmhnSUxBRXBITS11RkFNSmZvM3E3RWYxRllGVG0tOHpmV00?oc=5"
-    },
-    {
-     "source": "WTOP News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1lnVVJLSEI3dUhZcndkelNPZ05ueXltamdvbE1zS1d6OEp2c3VTV1ozQ2JKaXZjYXY0ejN6SnRrY1VIQjB2bFlqckNIeFgwb0U5dnNHTUk4cTgtSlBVTnlxSUpsUTFWTzFFdVduZ1luZmJENExMcnI1MHRyMU5pVVJ4VlotM2xHSUxKamVaRlliZmVZcTBMTHFPRGpoc191T3FsZ0lMZkl2SUdMOE1nVzlyRTFmOVI0S2J1XzFIVQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -829,6 +796,51 @@
    "img_checked": true
   },
   {
+   "id": "abf03abd21c0",
+   "lang": "ro",
+   "title": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks",
+   "titles": {
+    "ro": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks",
+    "en": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks",
+    "bg": "Румъния и България обсъждат сигурността в Черно море след поредица от смъртоносни атаки с дронове"
+   },
+   "summary": "Romanian President Nicușor Dan has hosted Bulgarian President Iliana Yotova for talks on strengthening Black Sea security.",
+   "url": "https://www.newsday.com/news/nation/romania-bulgaria-black-sea-security-drones-nato-y72025",
+   "source": "Newsday",
+   "published": "2026-12-02T01:47:00Z",
+   "fetched": "2026-12-02T22:58:19Z",
+   "image": "https://www.europeaninterest.eu/wp-content/uploads/2026/12/BG-RO-defence.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Go--sO99bGsZEDUx0z_L_w&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "European Interest",
+     "url": "https://www.europeaninterest.eu/romania-and-bulgaria-discuss-black-sea-security-amid-several-deadly-drone-attacks/"
+    },
+    {
+     "source": "WRAL",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZkl3M0hYUHhmMElWc3lyV04ySDh4SjBFQUxOSDd0YkZDXzJ0dGZlMjlVdGF6RFpkdjVaQ1V2ZVVXLXU2NjNMdDR2U3EyNUF1Q2ZVMFQ5Y1RMNnd6TVpiRXlvN0tGWEhGTkphbHhUajNOZ0diUWx6QVh6RXBFU040WWdTZEd0endYMmczeU1OZkRoMW9KTzFoX0ZmMXJMNlFId1A3eUxGcXNTWnpQRnZhY1lMcDJ1dkR5bk5xM0IzLTdTNXJM?oc=5"
+    },
+    {
+     "source": "eKathimerini.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2VvbXNoQm4wMFVLVEp2cjZ1ZVVVVXlVa0NGUEphQUdUQnlMYWNtWng2SlkzLVgzVjdZZzcycDh2NDRHSTRGdUM0REtQWmh4REhiR2duRUs2aVNKcTVzeEpMVVJuYVEyamw0aU9SMkdtMkFMdFY1ZGo2U0J3TDVoX19oZWh1U0JhdjZjUjBCdngyMW1FZVJiM0VvWFZSaXdEQklkSG5wTGszamhoUkVESXRxcm1HV0pLTTBtOGZUNllGWHMzV00tRndxLUJ6VlJiclE?oc=5"
+    },
+    {
+     "source": "European Interest",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVg4TXhmeVc1X3VLSnhZYzRVSG1vUWctVVR3LTdrcnhVdjZXbzhwREFVRjZOQWdxbHlWQ0RPREhmUVgxSlMyaWFYS2N2U1NyREtCWldtV00zd2R4cW1WYTVGUlpSNnNfSDFVOU5XNHM1VEhJSU9HMHU2Vmc4amxoQzJ6R0Y4Q3oyS0p1YnV6eEV1RmhnSUxBRXBITS11RkFNSmZvM3E3RWYxRllGVG0tOHpmV00?oc=5"
+    },
+    {
+     "source": "WTOP News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1lnVVJLSEI3dUhZcndkelNPZ05ueXltamdvbE1zS1d6OEp2c3VTV1ozQ2JKaXZjYXY0ejN6SnRrY1VIQjB2bFlqckNIeFgwb0U5dnNHTUk4cTgtSlBVTnlxSUpsUTFWTzFFdVduZ1luZmJENExMcnI1MHRyMU5pVVJ4VlotM2xHSUxKamVaRlliZmVZcTBMTHFPRGpoc191T3FsZ0lMZkl2SUdMOE1nVzlyRTFmOVI0S2J1XzFIVQ?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "4fe44e6252de",
    "lang": "bg",
    "title": "Нов инцидент с кораб в Черно море",
@@ -882,7 +894,9 @@
    "lang": "ro",
    "title": "Black Sea Maritime Security Hub va avea sediul la Constanţa, din toamna anului 2028, spune președintele Dan",
    "titles": {
-    "ro": "Black Sea Maritime Security Hub va avea sediul la Constanţa, din toamna anului 2028, spune președintele Dan"
+    "ro": "Black Sea Maritime Security Hub va avea sediul la Constanţa, din toamna anului 2028, spune președintele Dan",
+    "en": "The Black Sea Maritime Security Hub will be based in Constanța from autumn 2028, says President Dan",
+    "bg": "Центърът за морска сигурност на Черно море ще бъде със седалище в Констанца от есента на 2028 г., заяви президентът Дан"
    },
    "summary": "Preşedintele Nicuşor Dan a vorbit la Constanța și despre viitorul Black Sea Maritime Security Hub. Acesta a declarat că sediul definitiv al hub-ului să fie la Constanţa, în toamna anului 2028, scrie N ...",
    "url": "https://www.ziaruldeiasi.ro/stiri/black-sea-maritime-security-hub-va-avea-sediul-la-constanta-din-toamna-anului-2028-spune-presedintele-dan--1915911.html",
@@ -906,7 +920,9 @@
    "lang": "ro",
    "title": "Cum a răspuns Nicușor Dan, întrebat despre „cauzele și modul” în care drona ucraineană a ajuns în Portul Constanța acum 6 luni",
    "titles": {
-    "ro": "Cum a răspuns Nicușor Dan, întrebat despre „cauzele și modul” în care drona ucraineană a ajuns în Portul Constanța acum 6 luni"
+    "ro": "Cum a răspuns Nicușor Dan, întrebat despre „cauzele și modul” în care drona ucraineană a ajuns în Portul Constanța acum 6 luni",
+    "en": "How Nicușor Dan responded when asked about “the reasons and the manner” in which the Ukrainian drone ended up in the Port of Constanța six months ago",
+    "bg": "Как отговори Никушор Дан, когато беше попитан за „причините и начина“, по който украинската дрона се е озовала в пристанището на Констанца преди 6 месеца"
    },
    "summary": "Preşedintele Nicuşor Dan a fost întrebat miercuri, 2 decembrie, la Constanța, în conferinţa de presă comună cu preşedinta Bulgariei, Iliana Iotova, dacă mai sunt noutăți despre dosarul privind drona u ...",
    "url": "https://www.libertatea.ro/stiri/cum-a-raspuns-nicusor-dan-intrebat-despre-cauzele-si-modul-in-care-drona-ucraineana-a-ajuns-in-portul-constanta-acum-6-luni-qenj0mr",
@@ -982,7 +998,9 @@
    "lang": "ro",
    "title": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”",
    "titles": {
-    "ro": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”"
+    "ro": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”",
+    "en": "Nicușor Dan, on the investigation into the explosion on the ship in the Black Sea: “We cannot say that nothing has happened in the last six months”",
+    "bg": "Никушор Дан за разследването на експлозията на кораба в Черно море: „Не можем да кажем, че за шест месеца нищо не се е случило“"
    },
    "summary": "Întrebat la Constanța de ce nu a fost făcut public raportul preliminar privind explozia care a avariat o navă în urmă cu șase luni, Nicușor Dan a invocat progresele în doborârea dronelor și sprijinul ...",
    "url": "https://adevarul.ro/politica/nicusor-dan-despre-ancheta-exploziei-navei-din-2576118.html",
@@ -3443,6 +3461,30 @@
    "img_checked": true
   },
   {
+   "id": "c725e9658561",
+   "lang": "ro",
+   "title": "Atac marea neagra",
+   "titles": {
+    "ro": "Atac marea neagra"
+   },
+   "summary": "O dronă de atac rusească Shahed a lovit o navă comercială chineză în Marea Neagră, a declarat purtătorul de cuvânt al Marinei Ucrainene, Dmytro Pletenchuk, pe 18 mai. Potrivit lui Pletenchuk ...",
+   "url": "https://ziare.com/atac-marea-neagra/",
+   "source": "Ziare.com",
+   "published": "2026-11-29T07:29:00Z",
+   "fetched": "2026-12-02T22:58:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3768581e3438",
    "lang": "ro",
    "title": "România vrea să lege Constanța de Odesa și porturile din Balcani printr-un nou coridor la Marea Neagră. Proiectul discutat la Bruxelles",
@@ -3565,6 +3607,10 @@
     {
      "source": "Radio Constanța",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTJBNUNkUXRrNTIyRnZBb3NWdHh1UUVuU1phV2NfY09aX3B0NndFM0lHS1psTG1ycWNDYW82U0V0SGFMZVdldmRCaWxtUTJTMm5IbXR0bU95NnRsZVRJZmZKdlA2VTRvcF90bkpqSGlVZ2Y4QXpvQVhrRnRvV0dqVksyYlJLSGdMWktUVjh4SHlnQTdjV3pxbmxHZlNqREtOdDRxbVJjV1JVWDZHUnl0QUhKeW16Z2xaRzhoUDh2TFI5OHZ2b1VfSzNiM2xMdFotd004?oc=5"
+    },
+    {
+     "source": "Stiri.md",
+     "url": "https://stiri.md/article/international/alerta-de-poluare-in-marea-neagra-dupa-ce-un-petrolier-a-esuat-in-bulgaria"
     }
    ],
    "img_tried": true,
@@ -10421,6 +10467,10 @@
     {
      "source": "Agenția de presă Rador",
      "url": "https://www.rador.ro/2026/11/23/fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra/"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://www.news.ro/eveniment/ministerul-apararii-fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra-misiunile-programate-in-aceasta-saptamana-1922401423212026111923006438"
     }
    ],
    "img_checked": true
@@ -10950,27 +11000,6 @@
      "url": "https://www.kaldata.com/it-%d0%bd%d0%be%d0%b2%d0%b8%d0%bd%d0%b8/%d0%b4%d0%b2%d0%b0-%d0%bf%d0%be%d1%82%d0%be%d0%bf%d0%b5%d0%bd%d0%b8-%d0%ba%d0%be%d1%80%d0%b0%d0%b1%d0%b0-%d0%b1%d0%b5%d0%b7-%d0%bd%d0%b8%d1%82%d0%be-%d0%bf%d1%80%d0%be%d0%b8%d0%b7%d0%b2%d0%b5%d0%b4-731033.html"
     }
    ]
-  },
-  {
-   "id": "c17fd9881e21",
-   "lang": "ro",
-   "title": "VIDEO Răspuns la atacurile Rusiei în Marea Neagră. Corveta Mercur de 196.000.000 $, scufundată în Libia",
-   "titles": {
-    "ro": "VIDEO Răspuns la atacurile Rusiei în Marea Neagră. Corveta Mercur de 196.000.000 $, scufundată în Libia"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWFPVEREVXNzMUZMOGNmV3AwUkZ6Z2FZM2YwWnNIay1DU1U5LTBsQU5RZXBYNW5nWm9NQ2VMaTRhcXlpb0s3Y1N3Ty1FelgyX19GTTUtTlI2VFVhMlhDelZFcnZUNms4MWNEel9MNVhEcDBleG9zR191SU9GU2Z0dzRxZDMzTnVXR1hnRlpUN3JkTXNmV1h1T1piYWozWHdiRW1QTDA4YVhaU1BrZ3c3dTdYaVdMU0tnT3pkZFVseDRfclJLYm83bGJpWQ?oc=5",
-   "source": "Newsweek România",
-   "published": "2026-11-23T05:53:00Z",
-   "fetched": "2026-11-29T14:13:36Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
   }
  ]
 }
