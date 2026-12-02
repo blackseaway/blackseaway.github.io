@@ -56,6 +56,54 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-02T21:16:26Z",
+   "dir": "out",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 55,
+   "tier": "yellow",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-02T21:16:28Z",
+   "dir": "out",
+   "mmsi": "631010148",
+   "imo": "9213313",
+   "name": "NOVAM",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-02T21:16:28Z",
+   "dir": "in",
+   "mmsi": "246878000",
+   "imo": "9617698",
+   "name": "CORAL ENERGY",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-02T21:16:18Z",
+   "dir": "out",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 55,
+   "tier": "yellow",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
