@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% set page_id = 'gof' %}
+{% set title = t.seo_gof_title %}
+{% set description = t.seo_gof_desc %}
+{% set g = t.gof %}
+{% block head %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="alternate" type="application/rss+xml" title="{{ g.title }}" href="{{ url('gof-alerts.xml') }}">
+{% endblock %}
+{% block meta_extra %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"Dataset","name": g.title,"description": t.seo_gof_desc,
+ "url": cfg.base_url ~ '/' ~ lang ~ '/gulf-of-finland.html', "isAccessibleForFree": true, "spatialCoverage": {"@type":"Place","name":"Gulf of Finland",
+ "geo":{"@type":"GeoShape","box":"59.0 22.5 60.8 30.5"}}, "creator":{"@type":"Organization","name":"Black Sea Way"},
+ "distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl": cfg.base_url ~ '/data/gof.json'}]}|tojson }}</script>
+{% endblock %}
+{% block content %}
+<div class="wrap block gof">
+  <h1 class="page-title">{{ g.title }}</h1>
+  <p class="lede">{{ g.intro }}</p>
+  <p class="gof-status" id="gof-status" aria-live="polite">…</p>
+
+  <section class="gof-stats" aria-label="{{ g.week }}">
+    <div class="gof-period" role="group">
+      <button type="button" class="chip on" data-period="week">{{ g.week }}</button>
+      <button type="button" class="chip" data-period="month">{{ g.month }}</button>
+    </div>
+    <div class="gof-tiles" id="gof-tiles"></div>
+  </section>
+
+  <div class="gof-toolbar">
+    <input type="search" id="gof-q" placeholder="{{ g.search_ph }}" aria-label="{{ g.search_ph }}">
+    <div class="gof-filters" role="group">
+      {% for k in ['all','red','eu','ru','noice','dark'] %}<button type="button" class="chip{% if k=='all' %} on{% endif %}" data-filter="{{ k }}">{{ g['f_' ~ k] }}</button>{% endfor %}
+    </div>
+  </div>
+
+  <div class="gof-main">
+    <div class="gof-mapwrap">
+      <div id="gof-map" class="gof-map" role="application" aria-label="{{ g.title }}"></div>
+      <details class="gof-layers" open><summary>{{ g.layers }}</summary>
+        {% for k in ['gate','ferry','cables','ports','jam','sea'] %}<label><input type="checkbox" data-layer="{{ k }}" {% if k not in ['jam','sea'] %}checked{% endif %}> {{ g['l_' ~ k] }}</label>{% endfor %}
+      </details>
+      <div class="gof-legend"><span class="dot red"></span>{{ g.tiers.red }} 61–100 <span class="dot yellow"></span>{{ g.tiers.yellow }} 31–60 <span class="dot green"></span>{{ g.tiers.green }} 0–30</div>
+    </div>
+    <aside class="gof-feed" aria-label="{{ g.alerts }}">
+      <h2>{{ g.alerts }}</h2>
+      <ol id="gof-alerts" class="gof-alerts"></ol>
+      <p><button type="button" class="linkbtn" id="gof-csv-inc">{{ g.csv_inc }}</button></p>
+    </aside>
+  </div>
+
+  <section class="section">
+    <h2 class="section-title">{{ g.vessels }}</h2>
+    <div class="table-scroll"><table class="data gof-table">
+      <thead><tr><th>{{ g.th_name }}</th><th>IMO</th><th>{{ g.th_flag }}</th><th>{{ g.th_score }}</th><th>{{ g.th_dest }}</th><th>{{ g.th_status }}</th><th>{{ g.th_seen }}</th></tr></thead>
+      <tbody id="gof-rows"></tbody>
+    </table></div>
+    <p><button type="button" class="linkbtn" id="gof-csv-all">{{ g.csv_all }}</button></p>
+  </section>
+
+  <section class="section gof-sub">
+    <h2 class="section-title">{{ g.subscribe }}</h2>
+    <p>📡 <a href="{{ url('gof-alerts.xml') }}">{{ g.rss }}</a></p>
+    <p id="gof-tg" hidden>✈️ <a href="#" rel="noopener">{{ g.telegram }}</a></p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">{{ g.how_title }}</h2>
+    <p>{{ g.how_text }}</p>
+    <table class="data"><tbody id="gof-weights"></tbody></table>
+    <h3>{{ g.method_title }}</h3>
+    <ul>{% for m in g.method %}<li>{{ m }}</li>{% endfor %}</ul>
+    <p class="note">{{ g.limits }}</p>
+  </section>
+  <p class="gof-disclaimer">{{ g.disclaimer }}<br>{{ g.sources }}</p>
+</div>
+
+<div class="gof-drawer" id="gof-drawer" role="dialog" aria-modal="false" aria-labelledby="gof-d-title" hidden>
+  <div class="gof-drawer-in" id="gof-dossier"></div>
+</div>
+<script id="gof-i18n" type="application/json">{{ g|tojson }}</script>
+<script id="gof-cfg" type="application/json">{{ {"data": url('data/gof.json'), "tracks": url('data/gof-tracks.json'), "lang": lang, "weights": gof_weights}|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://unpkg.com/mqtt@5/dist/mqtt.min.js" crossorigin="" defer></script>
+<script src="{{ url('assets/gof.js') }}" defer></script>
+{% endblock %}

@@ -1,0 +1,52 @@
+{
+ "_note": "Settings for the Gulf of Finland Maritime Risk Monitor. Coordinates are [lon, lat]. Cable and corridor routes are approximate and not for navigation.",
+ "bbox": {"lat_min": 59.0, "lat_max": 60.8, "lon_min": 22.5, "lon_max": 30.5},
+ "coverage": {"_note": "Area where Finnish AIS stations reliably hear ships; dark-vessel alerts only inside it", "lon_min": 22.95, "lon_max": 27.4},
+ "gate": {"name": "Hanko – Osmussaar entry line", "line": [[22.96, 59.80], [23.37, 59.31]]},
+ "ferry_corridor": {"name": "Helsinki – Tallinn ferry corridor", "buffer_km": 3.0, "line": [[24.96, 60.15], [24.90, 59.85], [24.77, 59.45]]},
+ "cables": [
+  {"id": "estlink1", "name": "Estlink 1 (power)", "buffer_km": 2.0, "line": [[24.56, 59.46], [24.60, 59.80], [24.66, 60.12]]},
+  {"id": "estlink2", "name": "Estlink 2 (power)", "buffer_km": 2.0, "line": [[26.95, 59.47], [26.30, 59.90], [25.78, 60.25]]},
+  {"id": "balticconnector", "name": "Balticconnector (gas pipeline)", "buffer_km": 2.0, "line": [[24.06, 59.36], [24.10, 59.70], [24.02, 60.04]]},
+  {"id": "clion1", "name": "C-Lion1 (telecom, Helsinki – Rostock)", "buffer_km": 2.0, "line": [[24.93, 60.14], [24.20, 59.85], [23.20, 59.60], [22.50, 59.42]]}
+ ],
+ "russian_ports": [
+  {"id": "primorsk", "name": "Primorsk", "center": [28.62, 60.33], "radius_km": 12, "match": ["PRIMORSK", "RUPRI"]},
+  {"id": "vysotsk", "name": "Vysotsk", "center": [28.57, 60.62], "radius_km": 8, "match": ["VYSOTSK", "VISOTSK", "RUVYS"]},
+  {"id": "ust-luga", "name": "Ust-Luga", "center": [28.33, 59.70], "radius_km": 15, "match": ["UST-LUGA", "UST LUGA", "USTLUGA", "RUULU"]},
+  {"id": "st-petersburg", "name": "St Petersburg", "center": [30.00, 59.93], "radius_km": 30, "match": ["PETERSBURG", "ST.PETERSBURG", "SPB", "RULED", "KRONSHTADT", "BIG PORT"]}
+ ],
+ "thresholds": {
+  "spoof_speed_kn": 35,
+  "dark_minutes": 90,
+  "ais_gap_hours": 2,
+  "loiter_speed_kn": 3,
+  "laden_draught_increase_m": 1.5,
+  "tanker_age_years": 18,
+  "winter_months": [12, 1, 2, 3, 4],
+  "track_days": 90,
+  "alert_tier_min": 31
+ },
+ "weights": {
+  "sanctioned": 40,
+  "false_flag": 35,
+  "no_ig_pi": 25,
+  "old_tanker": 20,
+  "no_ice_class_winter": 20,
+  "sanctioned_owner_manager": 20,
+  "sanctioned_captain_link": 15,
+  "ais_gaps": 15
+ },
+ "false_flag_mids": {
+  "_note": "MMSI country codes of states without an open ship register. A tanker transmitting one is treated as a likely false flag. Editors can add codes after checking.",
+  "655": "Malawi",
+  "669": "Eswatini"
+ },
+ "watchlist": [
+  {"imo": "9377779", "note": "VOZROZHDENIYE (ex-MONTEREY, MONARCH I): EU, UK and Ukrainian sanctions; AIS gaps near Finland, Åland and Ust-Luga"},
+  {"imo": "9329760", "note": "EAGLE S: detained by Finland after Estlink 2 and telecom cables were damaged on 25 Dec 2024"}
+ ],
+ "sanctions_source": "https://data.opensanctions.org/datasets/latest/maritime/index.json",
+ "telegram_channel": "",
+ "eta_reference": {"name": "Helsinki – Tallinn line", "lon": 24.9}
+}

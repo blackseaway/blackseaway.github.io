@@ -457,6 +457,7 @@ def build():
     hubs = load_hubs(cfg, hub_tr)
     incidents = load_incidents(cfg, hub_tr)
     hub_tr.save()
+    gof_cfg = load_json(CONFIG / "gof.json", {}) or {}
     stats = compute_stats(items, sources)
     ports = compute_ports(items, ports_cfg, weather)
     counters = compute_counters(items)
@@ -517,6 +518,7 @@ def build():
             render("topic.html", f"topics/{h['slug']}.html", lang, hub=h, v=h["versions"][lang],
                    news=[news_view(i, lang) for i in rel[:20]], port=ports_by_id.get(h.get("port")),
                    others=[o for o in hubs if o["slug"] != h["slug"]], **common_ctx)
+        render("gof.html", "gulf-of-finland.html", lang, gof_weights=gof_cfg.get("weights", {}), **common_ctx)
         render("incidents.html", "incidents.html", lang, incidents=incidents,
                news=[news_view(i, lang) for i in items if "attacks" in i["topics"]][:15], hubs=hubs, **common_ctx)
 
@@ -525,7 +527,8 @@ def build():
     write(OUT / "404.html", env.get_template("404.html").render(t=i18n["en"], lang="en", path=""))
     write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/thanks.html\n"
                               f"Sitemap: {cfg['base_url']}/sitemap.xml\nSitemap: {cfg['base_url']}/news-sitemap.xml\n")
-    extra_pages = [("topics/", news.get("updated"), "daily", "0.8"), ("incidents.html", news.get("updated"), "daily", "0.8")]
+    gof_build(cfg, i18n)
+    extra_pages = [("gulf-of-finland.html", news.get("updated"), "hourly", "0.9"), ("topics/", news.get("updated"), "daily", "0.8"), ("incidents.html", news.get("updated"), "daily", "0.8")]
     extra_pages += [(f"topics/{h['slug']}.html", news.get("updated"), "hourly", "0.9") for h in hubs]
     write(OUT / "sitemap.xml", sitemap_xml(cfg, posts, news.get("updated"), extra=extra_pages))
     write(OUT / "news-sitemap.xml", news_sitemap_xml(cfg, posts))
@@ -543,6 +546,34 @@ def build():
                                                    "places": [{"id": p["id"], "count": p["count"]}
                                                               for p in stats["places"]]}, ensure_ascii=False))
     print(f"[build] {len(pages_for_sitemap)} pages, {len(items)} news, {len(posts)} articles → {OUT}")
+
+
+def gof_build(cfg, i18n):
+    """Gulf of Finland monitor: publish the JSON written by fetch_gof.py and an RSS feed of alerts."""
+    pub = ROOT / "gof_cache" / "public"
+    (OUT / "data").mkdir(parents=True, exist_ok=True)
+    for name in ("gof.json", "gof-tracks.json"):
+        src = pub / name
+        if src.exists():
+            shutil.copy2(src, OUT / "data" / name)
+        elif not (OUT / "data" / name).exists():
+            write(OUT / "data" / name, "{}" if "tracks" in name else json.dumps({"vessels": [], "incidents": [], "stats": {}}))
+    arch = (load_json(DATA / "gof_incidents.json", {}) or {}).get("items", [])
+    arch = [i for i in arch if i.get("alert")][-60:][::-1]
+    labels = i18n["en"]["gof"]["types"]
+    page = f"{cfg['base_url']}/en/gulf-of-finland.html"
+    rows = []
+    for i in arch:
+        title = f"{labels.get(i['type'], i['type'])}: {i.get('name') or 'MMSI ' + str(i['mmsi'])}"
+        desc = f"Risk {i.get('score', 0)}/100. {i.get('detail', '')}" + (f" IMO {i['imo']}." if i.get("imo") else "")
+        when = dt.datetime.strptime(i["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        rows.append(f"<item><title>{html.escape(title)}</title><link>{page}#v={i['mmsi']}</link>"
+                    f"<guid isPermaLink=\"false\">{html.escape(i['id'])}</guid><pubDate>{format_datetime(when)}</pubDate>"
+                    f"<description>{html.escape(desc)}</description></item>")
+    write(OUT / "gof-alerts.xml", '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+          f"<title>Gulf of Finland Maritime Risk Monitor – alerts</title><link>{page}</link>"
+          "<description>Shadow fleet and high-risk ship alerts in the Gulf of Finland (Black Sea Way OSINT)</description>"
+          + "".join(rows) + "</channel></rss>")
 
 
 def rss_feed(cfg, posts, items, lang="en") -> str:

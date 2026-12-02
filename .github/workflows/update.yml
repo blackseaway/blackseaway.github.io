@@ -52,6 +52,23 @@ jobs:
         continue-on-error: true
         run: python -u scripts/fetch_weather.py 2>&1 | tee -a data/fetch_log.txt
 
+      - name: Restore Gulf of Finland monitor state
+        uses: actions/cache@v4
+        with:
+          path: gof_cache
+          key: gof-${{ github.run_id }}
+          restore-keys: gof-
+
+      - name: Gulf of Finland monitor
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOF_WEBHOOK_URL: ${{ secrets.GOF_WEBHOOK_URL }}
+        run: |
+          python -m unittest discover -s tests 2>&1 | tail -3 | tee -a data/fetch_log.txt
+          python -u scripts/fetch_gof.py 2>&1 | tee -a data/fetch_log.txt
+
       - name: Choose next social post
         id: prepare
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.post_social)

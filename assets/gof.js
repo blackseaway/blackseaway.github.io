@@ -1,0 +1,306 @@
+/* Gulf of Finland Maritime Risk Monitor — map, dossier, alerts, filters, exports, live AIS (Digitraffic MQTT). */
+(function () {
+  "use strict";
+  const T = JSON.parse(document.getElementById("gof-i18n").textContent);
+  const C = JSON.parse(document.getElementById("gof-cfg").textContent);
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const COLORS = { red: "#c4182b", yellow: "#c98a00", green: "#2e7d46" };
+  const locale = { en: "en-GB", ro: "ro-RO", bg: "bg-BG" }[C.lang] || "en-GB";
+  const fmt = (iso) => (iso ? new Date(typeof iso === "number" ? iso * 1000 : iso).toLocaleString(locale, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "–");
+  const drawer = $("#gof-drawer");
+  document.body.appendChild(drawer); // so the print view can show only the dossier
+
+  let data = { vessels: [], incidents: [], stats: {} };
+  let tracks = null;
+  let filter = "all", query = "", period = "week", openMmsi = null, trackDays = 30;
+  const markers = {};
+  const live = { n: 0 };
+
+  // ---------- map ----------
+  const map = L.map("gof-map", { zoomSnap: 0.5, worldCopyJump: false }).fitBounds([[59.2, 22.6], [60.75, 30.4]]);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 14, attribution: "© OpenStreetMap" }).addTo(map);
+  const sea = L.tileLayer("https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png", { maxZoom: 16, attribution: "© OpenSeaMap" });
+  const groups = { gate: L.layerGroup(), ferry: L.layerGroup(), cables: L.layerGroup(), ports: L.layerGroup(), jam: L.layerGroup(), sea: sea };
+  const shipLayer = L.layerGroup().addTo(map);
+  const trackLayer = L.layerGroup().addTo(map);
+  const ll = (p) => [p[1], p[0]];
+
+  function drawLayers(Ly) {
+    if (!Ly) return;
+    groups.gate.clearLayers(); groups.ferry.clearLayers(); groups.cables.clearLayers(); groups.ports.clearLayers(); groups.jam.clearLayers();
+    L.polyline(Ly.gate.line.map(ll), { color: "#00142f", weight: 2, dashArray: "6 4" }).bindTooltip(esc(Ly.gate.name)).addTo(groups.gate);
+    L.polyline(Ly.ferry.line.map(ll), { color: "#0b4a8a", weight: 14, opacity: 0.18 }).bindTooltip(esc(Ly.ferry.name)).addTo(groups.ferry);
+    Ly.cables.forEach((c) => L.polyline(c.line.map(ll), { color: "#7a3fb7", weight: 3, opacity: 0.85 }).bindTooltip(esc(c.name) + " (≈)").addTo(groups.cables));
+    Ly.ports.forEach((p) => L.circle(ll(p.center), { radius: p.radius_km * 1000, color: "#c4182b", weight: 1, fillOpacity: 0.06 }).bindTooltip(esc(p.name)).addTo(groups.ports));
+    ((Ly.jamming || {}).cells || []).forEach((c) => L.polygon(c.poly, { stroke: false, fillColor: c.share > 0.1 ? "#c4182b" : "#e2a300", fillOpacity: 0.28 })
+      .bindTooltip(`GPSJam ${esc(Ly.jamming.date)}: ${(c.share * 100).toFixed(0)}%`).addTo(groups.jam));
+    $$(".gof-layers input").forEach((cb) => toggleLayer(cb));
+  }
+  function toggleLayer(cb) {
+    const g = groups[cb.dataset.layer];
+    if (!g) return;
+    if (cb.checked) g.addTo(map); else map.removeLayer(g);
+  }
+  $$(".gof-layers input").forEach((cb) => cb.addEventListener("change", () => toggleLayer(cb)));
+
+  function shipIcon(v) {
+    const col = COLORS[v.tier] || COLORS.green;
+    const hd = v.heading != null ? v.heading : v.cog;
+    const rot = hd == null ? 0 : hd;
+    const shape = hd == null || (v.sog || 0) < 0.5
+      ? `<circle cx="11" cy="11" r="6" fill="${col}" stroke="#fff" stroke-width="2"/>`
+      : `<path d="M11 1 L18 20 L11 15 L4 20 Z" fill="${col}" stroke="#fff" stroke-width="1.6" transform="rotate(${rot} 11 11)"/>`;
+    const ring = v.dark ? `<circle cx="11" cy="11" r="10" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="3 2"/>` : "";
+    return L.divIcon({ className: "ship-ico", iconSize: [22, 22], iconAnchor: [11, 11], html: `<svg width="22" height="22" viewBox="0 0 22 22">${ring}${shape}</svg>` });
+  }
+
+  // ---------- filters ----------
+  function matches(v) {
+    if (query) {
+      const hay = [v.name, v.imo, v.mmsi, v.flag, v.callsign, (v.sanction_rec || {}).aliases, (v.facts || {}).note].join(" ").toLowerCase();
+      if (!hay.includes(query)) return false;
+    }
+    switch (filter) {
+      case "red": return v.tier === "red";
+      case "eu": return (v.sanctions || []).includes("EU");
+      case "ru": return !!(v.inferred_destination || {}).russian;
+      case "noice": return ((v.facts || {}).ice_class || "").toLowerCase() === "none" && /ust-luga/i.test((v.inferred_destination || {}).name || "");
+      case "dark": return !!v.dark;
+      default: return true;
+    }
+  }
+
+  function render() {
+    shipLayer.clearLayers();
+    Object.keys(markers).forEach((k) => delete markers[k]);
+    const shown = data.vessels.filter(matches);
+    shown.slice().reverse().forEach((v) => {
+      if (!v.pos) return;
+      const m = L.marker(ll(v.pos), { icon: shipIcon(v), keyboard: true, title: v.name || v.mmsi, zIndexOffset: (v.score || 0) * 10 })
+        .bindTooltip(`<b>${esc(v.name || v.mmsi)}</b> · ${esc(T.tiers[v.tier])} ${v.score}`)
+        .on("click", () => openDossier(v.mmsi));
+      m.addTo(shipLayer);
+      markers[v.mmsi] = m;
+    });
+    $("#gof-rows").innerHTML = shown.length ? shown.map((v) => `<tr data-m="${esc(v.mmsi)}" tabindex="0">
+      <td><span class="dot ${esc(v.tier)}"></span>${esc(v.name || v.mmsi)}${v.dark ? " ⚫" : ""}</td><td>${esc(v.imo || "–")}</td><td>${esc(v.flag || "–")}</td>
+      <td><span class="badge tier-${esc(v.tier)}">${v.score}</span></td><td>${esc((v.inferred_destination || {}).name || "–")}</td>
+      <td>${v.laden ? esc(T.laden) : "–"}</td><td>${fmt(v.ts)}</td></tr>`).join("")
+      : `<tr><td colspan="7">${esc(T.no_vessels)}</td></tr>`;
+    $$("#gof-rows tr[data-m]").forEach((tr) => {
+      tr.addEventListener("click", () => openDossier(tr.dataset.m, true));
+      tr.addEventListener("keydown", (e) => { if (e.key === "Enter") openDossier(tr.dataset.m, true); });
+    });
+  }
+
+  function renderAlerts() {
+    const list = data.incidents.slice().reverse().slice(0, 120);
+    $("#gof-alerts").innerHTML = list.length ? list.map((i) => `<li tabindex="0" data-m="${esc(i.mmsi)}" data-lat="${i.lat}" data-lon="${i.lon}">
+      <time>${fmt(i.t)}</time><span class="ty">${esc(T.types[i.type] || i.type)}</span><br>
+      ${esc(i.name || (i.mmsi === "all" ? "" : "MMSI " + i.mmsi))} ${i.mmsi !== "all" ? `<span class="badge tier-${esc(i.tier)}">${i.score}</span>` : ""}
+      <br><span class="muted">${esc(i.detail)}</span></li>`).join("") : `<li>${esc(T.no_alerts)}</li>`;
+    $$("#gof-alerts li[data-lat]").forEach((li) => {
+      const go = () => {
+        map.setView([+li.dataset.lat, +li.dataset.lon], 10);
+        if (data.vessels.some((v) => v.mmsi === li.dataset.m)) openDossier(li.dataset.m);
+      };
+      li.addEventListener("click", go);
+      li.addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
+    });
+  }
+
+  function renderStats() {
+    const s = (data.stats || {})[period] || {};
+    const tiles = [["entries_risky", T.s_entries_risky], ["entries_red", T.s_entries_red], ["laden_uninsured", T.s_laden], ["dark", T.s_dark], ["cable", T.s_cable]];
+    $("#gof-tiles").innerHTML = tiles.map(([k, label]) => `<div class="gof-tile"><b>${s[k] != null ? s[k] : "–"}</b><span>${esc(label)}${k === "laden_uninsured" && s.laden_uninsured_t ? ` (~${Math.round(s.laden_uninsured_t / 1000)}k ${esc(T.s_laden_t)})` : ""}</span></div>`).join("");
+  }
+
+  function renderStatus() {
+    const f = data.feed || {};
+    const parts = [`${esc(T.updated)}: ${fmt(data.updated)}`];
+    parts.push(f.ok === false ? `<span class="bad">${esc(T.feed_bad)}</span>` : esc(T.feed_ok));
+    if (live.n) parts.push(`<span class="live">● ${esc(T.live)}</span>`);
+    if (data.since) parts.push(`${esc(T.since)} ${fmt(data.since)}`);
+    $("#gof-status").innerHTML = parts.join(" · ");
+  }
+
+  function renderWeights() {
+    const w = C.weights || {};
+    $("#gof-weights").innerHTML = ["sanctioned", "false_flag", "no_ig_pi", "old_tanker", "no_ice_class_winter", "sanctioned_owner_manager", "sanctioned_captain_link", "ais_gaps"].map((k) => `<tr><td>${esc(T.factors[k])}</td><td>+${w[k] || 0} ${esc(T.points)}</td></tr>`).join("");
+  }
+
+  // ---------- dossier ----------
+  async function loadTracks() {
+    if (tracks) return tracks;
+    try { tracks = await (await fetch(C.tracks, { cache: "no-cache" })).json(); } catch (e) { tracks = {}; }
+    return tracks;
+  }
+
+  function drawTrack(v) {
+    trackLayer.clearLayers();
+    const pts = ((tracks || {})[v.mmsi] || []).filter((p) => p[0] >= Date.now() / 1000 - trackDays * 86400);
+    let seg = [], prev = null;
+    const flush = () => { if (seg.length > 1) L.polyline(seg, { color: COLORS[v.tier], weight: 2.5 }).addTo(trackLayer); seg = []; };
+    pts.forEach((p) => {
+      if (p[3]) { L.circleMarker([p[2], p[1]], { radius: 3, color: "#c4182b", weight: 1 }).bindTooltip("spoofing?").addTo(trackLayer); return; }
+      if (prev && p[0] - prev[0] > 2 * 3600) {
+        flush();
+        L.polyline([[prev[2], prev[1]], [p[2], p[1]]], { color: "#c4182b", weight: 2, dashArray: "4 5" }).bindTooltip(`AIS gap ${((p[0] - prev[0]) / 3600).toFixed(1)} h`).addTo(trackLayer);
+      }
+      seg.push([p[2], p[1]]);
+      prev = p;
+    });
+    flush();
+  }
+
+  function row(k, v) { return v == null || v === "" ? "" : `<dt>${esc(k)}</dt><dd>${v}</dd>`; }
+
+  async function openDossier(mmsi, pan) {
+    const v = data.vessels.find((x) => String(x.mmsi) === String(mmsi));
+    if (!v) return;
+    openMmsi = v.mmsi;
+    history.replaceState(null, "", "#v=" + v.mmsi);
+    if (pan && v.pos) map.setView(ll(v.pos), Math.max(map.getZoom(), 9));
+    const fx = v.facts || {}, sr = v.sanction_rec || {}, d = v.inferred_destination || {};
+    const br = (v.breakdown || []).map((b) => `<li class="${b.status === "yes" ? "hit" : b.status === "unknown" ? "unk" : ""}">
+      <span>${esc(T.factors[b.key] || b.key)}${b.detail ? `<small>${esc(b.detail)}</small>` : ""}</span>
+      <span>${b.status === "yes" ? "+" + b.points : esc(T.st[b.status] || b.status)}</span></li>`).join("");
+    const links = [];
+    if (sr.url) links.push(`<li><a href="${esc(sr.url)}" target="_blank" rel="noopener">${esc(T.sanction_rec)}</a> (${esc((v.sanctions || []).join(", ") || sr.risk || "")})</li>`);
+    if (sr.gur) links.push(`<li><a href="https://war-sanctions.gur.gov.ua/en/transport/shadow-fleet" target="_blank" rel="noopener">${esc(T.gur)}</a></li>`);
+    (fx.captain_links || []).forEach((u) => links.push(`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(T.factors.sanctioned_captain_link)}</a></li>`));
+    if (fx.source_url) links.push(`<li><a href="${esc(fx.source_url)}" target="_blank" rel="noopener">${esc(T.facts_src)}</a>${fx.note ? " – " + esc(fx.note) : ""}</li>`);
+    if (v.imo) links.push(`<li><a href="https://www.marinetraffic.com/en/ais/details/ships/imo:${esc(v.imo)}" target="_blank" rel="noopener">MarineTraffic</a> · <a href="https://www.vesselfinder.com/vessels/details/${esc(v.imo)}" target="_blank" rel="noopener">VesselFinder</a></li>`);
+    $("#gof-dossier").innerHTML = `
+      <button type="button" class="linkbtn close" id="gof-close">✕ ${esc(T.close)}</button>
+      <span class="kicker">${esc(T.dossier_for)}</span>
+      <h2 id="gof-d-title">${esc(v.name || "MMSI " + v.mmsi)}</h2>
+      <p><span class="gof-score" style="color:${COLORS[v.tier]}">${v.score}</span>/100 · <b>${esc(T.tiers[v.tier])}</b></p>
+      ${v.dark ? `<div class="gof-warn">⚫ ${esc(T.dark_now)} – ${fmt(v.ts)}</div>` : ""}
+      ${v.false_flag_reason ? `<div class="gof-warn">⚑ ${esc(v.false_flag_reason)}</div>` : ""}
+      ${v.watch ? `<div class="gof-warn">👁 ${esc(T.watch)}: ${esc(v.watch)}</div>` : ""}
+      <h3>${esc(T.identity)}</h3><dl>
+        ${row(T.imo, esc(v.imo || T.unknown))}${row(T.mmsi, esc(v.mmsi))}${row(T.flag, esc(v.flag || T.unknown))}${row(T.callsign, esc(v.callsign))}
+        ${row(T.type, esc(v.ship_type))}${row(T.draught, v.draught != null ? esc(v.draught) + " m" : "")}
+        ${row(T.speed, `${v.sog != null ? esc(v.sog) + " kn" : "–"} / ${v.cog != null ? esc(Math.round(v.cog)) + "°" : "–"}`)}
+        ${row(T.dest_ais, esc(v.destination || "–"))}${row(T.dest_real, `<b>${esc(d.name || "–")}</b> <small class="muted">(${esc(d.how || "")})</small>`)}
+        ${row(T.cargo, v.laden ? `<b>${esc(T.laden)}</b>` : esc(T.ballast))}
+        ${row(T.entered, v.entry ? fmt(v.entry.t) + (v.entry.draught ? `, ${esc(v.entry.draught)} m` : "") : "")}
+        ${row(T.gaps30, esc(v.gaps_30d))}${row(T.th_seen, fmt(v.ts))}
+      </dl>
+      <h3>${esc(T.why)}</h3><ul class="gof-break">${br}</ul>
+      ${links.length ? `<h3>${esc(T.links)}</h3><ul>${links.join("")}</ul>` : ""}
+      <h3>${esc(T.track)}</h3>
+      <div class="gof-period">${[7, 30, 90].map((n) => `<button type="button" class="chip${n === trackDays ? " on" : ""}" data-days="${n}">${n} ${esc(T.days)}</button>`).join("")}</div>
+      <p class="note">${esc(T.gaps_note)}</p>
+      <div class="gof-actions"><button type="button" class="chip" id="gof-csv-one">${esc(T.csv_one)}</button><button type="button" class="chip" id="gof-pdf">${esc(T.pdf_one)}</button></div>
+      <p class="gof-disclaimer">${esc(T.disclaimer)}<br>${esc(T.generated)}: ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC · ${location.origin}${location.pathname}</p>`;
+    drawer.hidden = false;
+    $("#gof-close").addEventListener("click", closeDossier);
+    $$("[data-days]", drawer).forEach((b) => b.addEventListener("click", () => {
+      trackDays = +b.dataset.days;
+      $$("[data-days]", drawer).forEach((x) => x.classList.toggle("on", x === b));
+      drawTrack(v);
+    }));
+    $("#gof-csv-one").addEventListener("click", () => exportOne(v));
+    $("#gof-pdf").addEventListener("click", () => { document.body.classList.add("gof-print"); window.print(); setTimeout(() => document.body.classList.remove("gof-print"), 500); });
+    $("#gof-close").focus();
+    await loadTracks();
+    drawTrack(v);
+  }
+  function closeDossier() {
+    drawer.hidden = true; openMmsi = null; trackLayer.clearLayers();
+    history.replaceState(null, "", location.pathname);
+  }
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !drawer.hidden) closeDossier(); });
+
+  // ---------- exports ----------
+  const csvCell = (x) => { const s = String(x == null ? "" : x); return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  function download(name, rows) {
+    const text = "﻿" + rows.map((r) => r.map(csvCell).join(",")).join("\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" }));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  }
+  const stamp = () => new Date().toISOString().slice(0, 10);
+  $("#gof-csv-all").addEventListener("click", () => download(`gulf-of-finland-vessels-${stamp()}.csv`,
+    [["name", "imo", "mmsi", "flag", "score", "tier", "sanctions", "inferred_destination", "ais_destination", "laden", "draught_m", "lat", "lon", "last_ais_utc", "dark", "ais_gaps_30d"]]
+      .concat(data.vessels.filter(matches).map((v) => [v.name, v.imo, v.mmsi, v.flag, v.score, v.tier, (v.sanctions || []).join(" "), (v.inferred_destination || {}).name,
+        v.destination, v.laden, v.draught, v.pos && v.pos[1], v.pos && v.pos[0], v.ts && new Date(v.ts * 1000).toISOString(), v.dark, v.gaps_30d]))
+      .concat([[], [T.disclaimer], [T.sources]])));
+  $("#gof-csv-inc").addEventListener("click", () => download(`gulf-of-finland-incidents-${stamp()}.csv`,
+    [["time_utc", "type", "name", "imo", "mmsi", "score", "tier", "lat", "lon", "detail"]]
+      .concat(data.incidents.map((i) => [i.t, T.types[i.type] || i.type, i.name, i.imo, i.mmsi, i.score, i.tier, i.lat, i.lon, i.detail]))
+      .concat([[], [T.disclaimer], [T.sources]])));
+  async function exportOne(v) {
+    await loadTracks();
+    const rows = [[T.dossier_for, v.name], ["IMO", v.imo], ["MMSI", v.mmsi], [T.flag, v.flag], [T.risk, v.score + "/100 " + T.tiers[v.tier]],
+      [T.dest_ais, v.destination], [T.dest_real, (v.inferred_destination || {}).name], [T.cargo, v.laden ? T.laden : T.ballast],
+      [T.sanction_rec, (v.sanction_rec || {}).url || ""], [], [T.why, "points", "status", "detail"]]
+      .concat((v.breakdown || []).map((b) => [T.factors[b.key] || b.key, b.points, b.status, b.detail]))
+      .concat([[], ["time_utc", "lat", "lon", "suspected_spoofing"]])
+      .concat(((tracks || {})[v.mmsi] || []).map((p) => [new Date(p[0] * 1000).toISOString(), p[2], p[1], p[3] ? "yes" : ""]))
+      .concat([[], [T.disclaimer], [T.sources], [location.origin + location.pathname + "#v=" + v.mmsi]]);
+    download(`dossier-${(v.name || v.mmsi).replace(/\W+/g, "-")}-${stamp()}.csv`, rows);
+  }
+
+  // ---------- controls ----------
+  $$("[data-filter]").forEach((b) => b.addEventListener("click", () => {
+    filter = b.dataset.filter; $$("[data-filter]").forEach((x) => x.classList.toggle("on", x === b)); render();
+  }));
+  $$("[data-period]").forEach((b) => b.addEventListener("click", () => {
+    period = b.dataset.period; $$("[data-period]").forEach((x) => x.classList.toggle("on", x === b)); renderStats();
+  }));
+  let qt;
+  $("#gof-q").addEventListener("input", (e) => { clearTimeout(qt); qt = setTimeout(() => { query = e.target.value.trim().toLowerCase(); render(); }, 150); });
+
+  // ---------- live positions (Digitraffic MQTT over WebSocket) ----------
+  function startLive() {
+    if (!window.mqtt || !data.vessels.length) return;
+    try {
+      const client = window.mqtt.connect("wss://meri.digitraffic.fi:443/mqtt", { clientId: "bsw_" + Math.random().toString(16).slice(2, 10), reconnectPeriod: 15000, connectTimeout: 10000 });
+      client.on("connect", () => data.vessels.slice(0, 200).forEach((v) => client.subscribe(`vessels-v2/${v.mmsi}/location`)));
+      client.on("message", (topic, payload) => {
+        let m; try { m = JSON.parse(payload.toString()); } catch (e) { return; }
+        const mmsi = topic.split("/")[1];
+        const v = data.vessels.find((x) => String(x.mmsi) === mmsi);
+        if (!v || m.lat == null || m.lon == null) return;
+        // same sanity check as the server: ignore jumps that imply > 35 knots
+        if (v.pos && v.ts && m.time > v.ts) {
+          const dkm = haversine(v.pos, [m.lon, m.lat]), h = (m.time - v.ts) / 3600;
+          if (h > 0 && dkm / 1.852 / h > 35) return;
+        }
+        Object.assign(v, { pos: [m.lon, m.lat], sog: m.sog, cog: m.cog, heading: m.heading === 511 ? null : m.heading, ts: m.time, dark: false });
+        const mk = markers[v.mmsi];
+        if (mk) { mk.setLatLng(ll(v.pos)); mk.setIcon(shipIcon(v)); }
+        if (!live.n++) renderStatus();
+      });
+    } catch (e) { /* live layer is optional */ }
+  }
+  function haversine(a, b) {
+    const r = Math.PI / 180, dLat = (b[1] - a[1]) * r, dLon = (b[0] - a[0]) * r;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLon / 2) ** 2;
+    return 12742 * Math.asin(Math.sqrt(h));
+  }
+
+  // ---------- load ----------
+  async function load() {
+    try { data = Object.assign({ vessels: [], incidents: [], stats: {} }, await (await fetch(C.data, { cache: "no-cache" })).json()); } catch (e) { /* keep empty */ }
+    drawLayers(data.layers);
+    renderStatus(); renderStats(); renderAlerts(); render();
+    if (data.telegram) { const tg = $("#gof-tg"); tg.hidden = false; $("a", tg).href = data.telegram; }
+    const h = location.hash.match(/v=(\d+)/);
+    if (h) openDossier(h[1], true);
+    if (window.mqtt) startLive(); else window.addEventListener("load", startLive);
+  }
+  renderWeights();
+  load();
+  setInterval(async () => { // refresh the hourly snapshot without losing state
+    try {
+      const fresh = await (await fetch(C.data, { cache: "no-cache" })).json();
+      if (fresh.updated && fresh.updated !== data.updated) { data = fresh; tracks = null; renderStatus(); renderStats(); renderAlerts(); render(); if (openMmsi) openDossier(openMmsi); }
+    } catch (e) { /* offline */ }
+  }, 10 * 60 * 1000);
+})();
