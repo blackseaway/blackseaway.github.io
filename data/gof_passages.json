@@ -1,3 +1,22 @@
 {
- "items": []
+ "items": [
+  {
+   "t": "2026-12-02T16:32:38Z",
+   "dir": "in",
+   "mmsi": "563271700",
+   "imo": "9692258",
+   "name": "AQUILA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-02T16:32:33Z",
+   "dir": "in",
+   "mmsi": "636014609",
+   "imo": "9425318",
+   "name": "CLEAN RAIDER",
+   "score": 15,
+   "tier": "green"
+  }
+ ]
 }
