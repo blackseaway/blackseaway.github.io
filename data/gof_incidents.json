@@ -13,6 +13,20 @@
    "lat": 59.8424,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273342810-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T03:51:35Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 40,
+   "tier": "yellow",
+   "lon": 28.4151,
+   "lat": 60.0842,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

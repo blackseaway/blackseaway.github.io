@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:08:17Z",
+ "updated": "2026-12-03T03:46:08Z",
  "items": [
   {
    "id": "db1f230ef264",
@@ -32,7 +32,9 @@
    "lang": "en",
    "title": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce",
    "titles": {
-    "en": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce"
+    "en": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce",
+    "ro": "Războiul maritim din Marea Neagră îngreunează comerțul mondial cu grâu, în contextul în care Rusia respinge armistițiul",
+    "bg": "Военните действия в Черно море затрудняват световната търговия с пшеница, след като Русия отхвърля примирието"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1NjR1hRUUZGelI0M01paFg0RGxxOThZYl8zSkkxRElFLWxyZW91NTU2VFZQc2ZOWk1jX2NnR2dFWEhvaWdMQ2ZiWXpRZTlNdXpfYjFkaWgwSXp3UUVGNHc4ejVRVERtTjVaXzJhbFRGNEFYaERpa0ktdGEtVWVqR01mdFdkbFQ3bkJRZDJLeWFQZUpiMDk2U0RkVFZ2dw?oc=5",
@@ -54,7 +56,9 @@
    "lang": "bg",
    "title": "Черно море изхвърли танк от „Gas Husky“ - Maritime.bg",
    "titles": {
-    "bg": "Черно море изхвърли танк от „Gas Husky“ - Maritime.bg"
+    "bg": "Черно море изхвърли танк от „Gas Husky“ - Maritime.bg",
+    "en": "The Black Sea washed ashore a tank from the ‘Gas Husky’ - Maritime.bg",
+    "ro": "Marea Neagră a scos la țărm un tanc al companiei „Gas Husky“ - Maritime.bg"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TN1N2UEREdjlnOFpxbXR4SVdVRzZabm9EdHJIUUZSVTVvSXVqbG1wbV9vcFh5cWMybDlOWTdCVHZ0RXBnaEE?oc=5",
@@ -68,33 +72,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "bb84026d39b6",
-   "lang": "ro",
-   "title": "„Sîbiha nu a înțeles”. Reacția Moscovei la propunerea Ucrainei pentru un armistițiu în Marea Neagră",
-   "titles": {
-    "ro": "„Sîbiha nu a înțeles”. Reacția Moscovei la propunerea Ucrainei pentru un armistițiu în Marea Neagră",
-    "en": "“Sîbiha didn’t understand”. Moscow’s reaction to Ukraine’s proposal for a ceasefire in the Black Sea",
-    "bg": "„Сибиха не разбра“. Реакцията на Москва на предложението на Украйна за примирие в Черно море"
-   },
-   "summary": "Propunerea Ucrainei pentru o încetare a focului în Marea Neagră este sortită eşecului, după ce Kievul a atacat podul Rusiei către Crimeea, a declarat miercuri purtătoarea de cuvânt a Ministerului de Externe de la Moscova, Maria Zaharova.",
-   "url": "https://www.digi24.ro/stiri/externe/sibiha-nu-a-inteles-reactia-moscovei-la-propunerea-ucrainei-pentru-un-armistitiu-in-marea-neagra-4062253",
-   "source": "Digi24",
-   "published": "2026-12-02T13:23:07Z",
-   "fetched": "2026-12-02T13:24:01Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5NjUzM18zMDk2/NTMzX01DWm9ZWE5vUFdZNU9UUmpZMk5p/WlRrM1pEUTFNVGd6TnpkalpHSmxPREEw/WVRBM09HWmlfdGh1bWJfLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWQ3YmUw/MWZmNjJiZjBmODM4NjYzZmVkNDM2YmZlMjRh.thumb.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -140,30 +117,6 @@
     "prices"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e91c15f43919",
-   "lang": "en",
-   "title": "Russia rules out Black Sea ceasefire after Crimean Bridge attack, rejects Ukraine's proposal",
-   "titles": {
-    "en": "Russia rules out Black Sea ceasefire after Crimean Bridge attack, rejects Ukraine's proposal"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGc4dEVuVUFjWXJFZVh5YkpXZnM5Z2Vhakh5RVZOSTdJZk5Jdlg4WWRxS2k1TTJyekFZVXE1ZXBUZ3lqNjdvSEpUc1JTQWxMRVVBQzFCYmJIaHROb0FmcDhhZVg4QTNjNDE5TzdFLWlLa3ExZUIwQlhMeUNTbmJBeHNxMDlidVJZOERrUU5ZUS1SOXJ2eWJJYTcwN1dfV1FRQkEyM3A2NUtGYnUxXzVSckhnUGJObnZpU19nWlgtenFhMTJIcmVpRkJwVmdVcGstNnZJQ3VZTEF5Y05p?oc=5",
-   "source": "Business Upturn",
-   "published": "2026-12-02T12:10:56Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [
-    "crimea"
-   ],
    "also": [],
    "img_checked": true
   },
@@ -278,41 +231,6 @@
      "url": "https://newsbucuresti.ro/romania-si-bulgaria-pregatesc-un-hub-de-securitate-la-marea-neagra-comisia-europeana-ar-putea-aloca-50-de-milioane-de-euro/"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "5602a1a10caa",
-   "lang": "bg",
-   "title": "Никушор Дан: Румъния и България работят по меморандум за Центъра за морска сигурност в Черно море",
-   "titles": {
-    "bg": "Никушор Дан: Румъния и България работят по меморандум за Центъра за морска сигурност в Черно море",
-    "en": "Nicușor Dan: Romania and Bulgaria are working on a memorandum regarding the Black Sea Maritime Security Centre",
-    "ro": "Nicușor Dan: România și Bulgaria lucrează la un memorandum privind Centrul pentru securitate maritimă din Marea Neagră"
-   },
-   "summary": "Сигурността в Черно море, икономическата свързаност и общите позиции в ЕС бяха във фокуса на разговорите между президента на Румъния Никушор Дан и Илияна Йотова в Констанца, съобщи държавният глава на ...",
-   "url": "https://darik.bg/nikushor-dan-rumania-i-balgaria-rabotat-po-memorandum-za-centara-za-morska-sigurnost-v-cherno-more~554363.html",
-   "source": "darik",
-   "published": "2026-12-02T10:47:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://darik.bg/media/831/thumb-13-.og.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Ho-Sq05ety_heF4FmD7Kag&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "observatornews",
-     "url": "https://observatornews.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-674218.html"
-    },
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/politica/nicusor-dan-securitate-marea-neagra-pozitii-identice-romania-bulgaria-1051062.html"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -941,7 +859,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/english/2026/12/02/president-dan-romania-bulgaria-drafting-memorandum-on-sharing-maritime-security-hub-responsibilities--1618649"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1164,6 +1087,18 @@
     {
      "source": "Дневник",
      "url": "https://www.dnevnik.bg/bulgaria/2026/12/02/4987647_sigurnostta_v_cherno_more_obsudiha_prezidentite_na/?ref=rss"
+    },
+    {
+     "source": "darik",
+     "url": "https://darik.bg/nikushor-dan-rumania-i-balgaria-rabotat-po-memorandum-za-centara-za-morska-sigurnost-v-cherno-more~554363.html"
+    },
+    {
+     "source": "observatornews",
+     "url": "https://observatornews.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-674218.html"
+    },
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/politica/nicusor-dan-securitate-marea-neagra-pozitii-identice-romania-bulgaria-1051062.html"
     }
    ],
    "img_checked": true
@@ -1215,7 +1150,16 @@
    "places": [
     "crimea"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGc4dEVuVUFjWXJFZVh5YkpXZnM5Z2Vhakh5RVZOSTdJZk5Jdlg4WWRxS2k1TTJyekFZVXE1ZXBUZ3lqNjdvSEpUc1JTQWxMRVVBQzFCYmJIaHROb0FmcDhhZVg4QTNjNDE5TzdFLWlLa3ExZUIwQlhMeUNTbmJBeHNxMDlidVJZOERrUU5ZUS1SOXJ2eWJJYTcwN1dfV1FRQkEyM3A2NUtGYnUxXzVSckhnUGJObnZpU19nWlgtenFhMTJIcmVpRkJwVmdVcGstNnZJQ3VZTEF5Y05p?oc=5"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/sibiha-nu-a-inteles-reactia-moscovei-la-propunerea-ucrainei-pentru-un-armistitiu-in-marea-neagra-4062253"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -9654,6 +9598,30 @@
    "also": []
   },
   {
+   "id": "0a1dc096b707",
+   "lang": "en",
+   "title": "India urges global action to protect Black Sea shipping and trade",
+   "titles": {
+    "en": "India urges global action to protect Black Sea shipping and trade"
+   },
+   "summary": "India has demanded an immediate halt to attacks on commercial ships in the Black Sea. At the UN, Ambassador Harish Parvathaneni stressed that protecting trade routes and seafarers is critical for ...",
+   "url": "https://www.msn.com/en-in/news/other/india-urges-global-action-to-protect-black-sea-shipping-and-trade/ar-AA2i4mw1",
+   "source": "Asianet Newsable on MSN",
+   "published": "2026-11-23T17:00:03Z",
+   "fetched": "2026-12-03T03:43:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7959d2f4d781",
    "lang": "en",
    "title": "Russia rules out new Black Sea grain deal at UN meeting",
@@ -11005,6 +10973,59 @@
    ],
    "img_checked": true,
    "img_tried": true
+  },
+  {
+   "id": "1502d9a425d6",
+   "lang": "ro",
+   "title": "Atacurile din Marea Neagră testează limitele NATO",
+   "titles": {
+    "ro": "Atacurile din Marea Neagră testează limitele NATO",
+    "en": "The attacks in the Black Sea are testing NATO’s limits",
+    "bg": "Атаките в Черно море поставят на изпитание границите на НАТО"
+   },
+   "summary": "Analiză a publicației Capital (Grecia), via Rador: Escaladarea atacurilor asupra navelor comerciale din Marea Neagră capătă proporții îngrijorătoare, ...",
+   "url": "https://www.g4media.ro/atacurile-din-marea-neagra-testeaza-limitele-nato.html",
+   "source": "G4Media.ro",
+   "published": "2026-11-22T21:04:00Z",
+   "fetched": "2026-12-03T03:43:17Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/07/mapn-marea-neagra-3.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HlU3l_S8sE943eZUTSrz8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e5c03eb6942e",
+   "lang": "en",
+   "title": "Russian Black Sea Warship Explodes in Libyan Naval Base",
+   "titles": {
+    "en": "Russian Black Sea Warship Explodes in Libyan Naval Base",
+    "ro": "O navă de război rusă din Marea Neagră explodează într-o bază navală libiană",
+    "bg": "Руски военен кораб от Черно море експлодира във военноморска база в Либия"
+   },
+   "summary": "Russian gas carrier Arktik Metagaz was struck by an explosion off the Libyan coast in March that Moscow blamed on Ukraine. Citing Libyan sources, RFI said the attack was carried out by an autonomous ...",
+   "url": "https://www.newsweek.com/russian-black-sea-warship-explodes-in-libyan-naval-base-12753977",
+   "source": "Newsweek",
+   "published": "2026-11-22T17:11:00Z",
+   "fetched": "2026-12-03T03:43:17Z",
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/11/AP26327310059538.jpg?w=1200&crop=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.EiYcb2Ws4-XYdW0yqIQmlQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
   }
  ]
 }
