@@ -391,6 +391,34 @@
    "lat": 59.9133,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273353940-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T06:32:21Z",
+   "mmsi": "273353940",
+   "imo": "",
+   "name": "",
+   "score": 61,
+   "tier": "red",
+   "lon": 28.4434,
+   "lat": 59.772,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "TIER_RED-273353940-20790",
+   "type": "TIER_RED",
+   "t": "2026-12-03T06:32:21Z",
+   "mmsi": "273353940",
+   "imo": "",
+   "name": "",
+   "score": 61,
+   "tier": "red",
+   "lon": 28.4434,
+   "lat": 59.772,
+   "detail": "risk score rose to critical",
+   "alert": true
   }
  ]
 }
