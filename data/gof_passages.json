@@ -126,6 +126,41 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T06:12:03Z",
+   "dir": "out",
+   "mmsi": "461000249",
+   "imo": "9339337",
+   "name": "LAVENDER",
+   "score": 61,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T06:11:56Z",
+   "dir": "out",
+   "mmsi": "273216620",
+   "imo": "9889198",
+   "name": "ALEKSANDR SOKOLOV",
+   "score": 61,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T06:11:56Z",
+   "dir": "in",
+   "mmsi": "246133000",
+   "imo": "9919890",
+   "name": "CORAL NORDIC",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

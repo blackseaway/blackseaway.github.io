@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-03T03:46:08Z",
+ "updated": "2026-12-03T06:13:08Z",
  "items": [
+  {
+   "id": "f4438f9bb021",
+   "lang": "ro",
+   "title": "Escaladarea războiului în Marea Neagră. Rusia plănuiește mai multe atacuri în apele teritoriale ale României",
+   "titles": {
+    "ro": "Escaladarea războiului în Marea Neagră. Rusia plănuiește mai multe atacuri în apele teritoriale ale României",
+    "en": "Escalation of the war in the Black Sea. Russia is planning several attacks in Romania’s territorial waters",
+    "bg": "Ескалация на войната в Черно море. Русия планира редица атаки във водите на Румъния"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJ3WmpKWE5UZGFyUHk4SDBfSF8ySTZHWm9LOUtwODZlbFlLVXlLWFJTZC1YRVBnMFpqeE9UeWdndkhFYkhJbi1jTEctYWtmbHI2LTRXOURjNTUyWEtrR2ZiWVNBWURlaE1JSV9vSnNsdlNrazJaRGVBZ3FheTJXMlJ2WnotTGhDUVBrX3BGSzVaZGsyT1A5VWFILVBxMDNGSmFZcldQaXVDZ3VPcmZmSDY4T1kwdlhaX2wyeUYtcGRyRFI2MHBLRG91QnJlQkZ2cnhscEdBV0k?oc=5",
+   "source": "Newsweek România",
+   "published": "2026-12-03T05:36:00Z",
+   "fetched": "2026-12-03T06:10:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "f131ffba5a80",
+   "lang": "en",
+   "title": "Attacks Hit 13 Ships in Black Sea, Killing 30 People Since October",
+   "titles": {
+    "en": "Attacks Hit 13 Ships in Black Sea, Killing 30 People Since October",
+    "ro": "Atacurile au lovit 13 nave în Marea Neagră, provocând moartea a 30 de persoane începând din octombrie",
+    "bg": "От октомври насам в Черно море са били нанесени удари по 13 кораба, при които са загинали 30 души"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYTZTaG5Id3prQmlfbDFYOENBWmRMU3hRYk1hdzN0d0pZZ0ptWC1QTUhmRmlxaTNwZGo5UHJQREZyVnZtaHlLTXM5NjM4S1EwNlZwbW9FLUgwWDVEdVhHNDBjaXRWQTVtSEpiWklpM2pDdUNlZmgxZkxhYWYzblFEQzFXSzBWSFZySmppQm55endkNzdHU1VnOWl5ZTNra2M?oc=5",
+   "source": "upday News",
+   "published": "2026-12-03T03:20:23Z",
+   "fetched": "2026-12-03T06:10:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "db1f230ef264",
    "lang": "en",
@@ -21,6 +68,31 @@
     "policy",
     "shipping",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9a1188e9921f",
+   "lang": "ro",
+   "title": "Agresiunea Rusiei: Ministrul de Externe Neculăescu susține că NATO și-ar crește prezența la Marea Neagră cu sisteme anti-drone, radare și avioane de patrulare maritimă ...",
+   "titles": {
+    "ro": "Agresiunea Rusiei: Ministrul de Externe Neculăescu susține că NATO și-ar crește prezența la Marea Neagră cu sisteme anti-drone, radare și avioane de patrulare maritimă ...",
+    "en": "Russian aggression: Foreign Minister Neculăescu claims that NATO is set to increase its presence in the Black Sea with anti-drone systems, radars and maritime patrol aircraft ...",
+    "bg": "Агресията на Русия: Външният министър Некулаеску твърди, че НАТО ще засили присъствието си в Черно море с системи за противодействие на дронове, радари и самолети за морско патрулиране ..."
+   },
+   "summary": "Dan Neculăescu, ministrul Afacerilor Externe, a declarat miercuri seară la finalul discuțiilor de la NATO că alianța nord-atlantică ar implementa noi ...",
+   "url": "https://www.g4media.ro/agresiunea-rusiei-ministrul-de-externe-neculaescu-sustine-ca-nato-si-ar-creste-prezenta-la-marea-neagra-cu-sisteme-anti-drone-radare-si-avioane-de-patrulare-maritima-nu-exista-consens-pentru-dobor.html",
+   "source": "G4Media.ro",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-03T06:10:22Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2023/02/326930595_869153120869849_775373244686350266_n-e1675870620750.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7WO5AtljJPOA_e7uinqGKQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -79,7 +151,9 @@
    "lang": "en",
    "title": "Russia says Ukraine’s Black Sea truce offer is a non-starter after Crimean bridge attack",
    "titles": {
-    "en": "Russia says Ukraine’s Black Sea truce offer is a non-starter after Crimean bridge attack"
+    "en": "Russia says Ukraine’s Black Sea truce offer is a non-starter after Crimean bridge attack",
+    "ro": "Rusia afirmă că oferta Ucrainei privind un armistițiu în Marea Neagră nu are nicio șansă de reușită după atacul asupra podului din Crimeea",
+    "bg": "Русия заявява, че предложението на Украйна за примирие в Черно море е обречено на провал след атаката срещу моста в Крим"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1dic3h6X3lTMXZKcjAwMWlaeng5Yzl0TUxET3FKeTB6ektOOXZucW5SSWpCOGNUTUFhcllPVTRVSjlrdHVwZjI4RDBZSThCMEVBNFIxZXVlRzVPdUlfTVZqWkxLVFdIQ0pqQVJjS0FranRZTU9PZlI2WUgzUkx1M05zbUdteGpzYnVudkV4YU9YSDBaMmZCdEZ1bHQ2STlGNE5YNUM3aVJUZXFRd2NYZklHRS0xczg5U2dFNmQ4QUR3OE84X1dmczBGWE13WXpfQkFOLVp30gHbAUFVX3lxTE03VnFaaEdBcnNRMnd4VE43a3g3bEM2dG5Nel9xWUpCdFhFbE5tZDdWS21sdl94cVRSdUdYa0hfLUFab3FmcXJMRjJjcmtSNmdSZk5lWU1nMTI3N2V4QUpjY0FDREllQjVyQTI1TjRUUGZYWmx5S01YU1FQRFhjN29wMDNHTjBMcmxlWFUzWDVybDh4WlJ3QlVZVlk3Wk9xMkVQRmtMR2pkRnVPQWRiVzFSNmhPNEZNendmUjRQTV9PdU04OEROTHF4OEdxNG9aa19pN3FkZ0ZEUXNTbw?oc=5",
@@ -863,6 +937,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/english/2026/12/02/president-dan-romania-bulgaria-drafting-memorandum-on-sharing-maritime-security-hub-responsibilities--1618649"
+    },
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/english/2026/12/02/president-maritime-security-hub-with-centres-in-constanta-and-varna-will-protect-maritime-coastal-in--1618511"
     }
    ],
    "img_tried": true,
@@ -10941,91 +11019,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "c1111f707b79",
-   "lang": "en",
-   "title": "‘Criminal Zelensky…’: Putin’s fiery attack on Kyiv for spreading ‘maritime terror’ beyond Black Sea",
-   "titles": {
-    "en": "‘Criminal Zelensky…’: Putin’s fiery attack on Kyiv for spreading ‘maritime terror’ beyond Black Sea"
-   },
-   "summary": "Russia has accused Ukraine of expanding its maritime attacks into the Mediterranean Sea, warning that strikes on Russian vessels off Libya's coast threaten international shipping and global food ...",
-   "url": "https://www.msn.com/en-in/news/other/criminal-zelensky-putin-s-fiery-attack-on-kyiv-for-spreading-maritime-terror-beyond-black-sea/vi-AA2i5Lhs",
-   "source": "The Times of India on MSN",
-   "published": "2026-11-23T07:31:17Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Splash247",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnZkSkVWSEpxSUNhb0tlSWJRdFRuQXRfLW0yLW9lQ0ZaazdmeWN6RUNoUGJnOVpoVUpXclkxdDF6LWN0Y2MwOGtlZkl4a0hUZ1h4OFdKWTBnVlk4Ml9wZUc5b1BxNjlWS2xtb2FrR3dyTHBEN2JrNTk0QUJFZmd5VFBUWVkwZw?oc=5"
-    },
-    {
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVlRGdDBNbkdiQXFKcWNtN2FBZzdwRXVEYzBtTGV2a3draTZQZkpMd1IzSmtlMnZoRXZDT1FlbUduN0hOR1JQbUlsQWpXNE80WjhNQTkwVU1ybnNjenBhZm9FUzZCVHZJTFlac0dXdUxHa0hTV1BoUTVmZF9qMEE4bVNZaTdTVU8ta3duY25FSUFqaUMxQnRXcTRaM0NxOTQyWUhrV2txMGNnUzJVQTBSOFB0LTUxTEVmUUVVU0VWWkpNVEozR05aRk1jNXJoNmh0b1Z5T1BXR294dzNqOVFmSm9kNGFUTF9rdW1tQkgwUlNsZzY5cGJqYUJTNGNfSS1YYXNB0gGIAkFVX3lxTFAtTXJpeS0yb2RHY1JOZWdwNmFnMTA1ZktTeExRWDFfcHdKbEQ5RTBGMHAzVkl2bkVNSGRpMjkzLUdsNzZlVjFIWTNaTEl2dy1zcUNMTjRPcU53dHJFenhUbmJlVDB3bmFsYTB2cGVHNkZtZ2pFT0hTNks1d24tVnhfS3BEenJuZHRmLXhfbGY1eXZscTU1a0F0Y3B6OHNMVWtxVzRzUGgxMzNMWmFnalpqQmNRbXJqbms5S1hVRXh2cEItVzJuNkRBT0lHT3QyMFJtanZYU0M3NVdTLWtyTWs3cXBDOVBOeFZrZG1CbjFINURFcmgtallLR0xLUHVmNzlQTGxRNjVDSw?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
-   "id": "1502d9a425d6",
-   "lang": "ro",
-   "title": "Atacurile din Marea Neagră testează limitele NATO",
-   "titles": {
-    "ro": "Atacurile din Marea Neagră testează limitele NATO",
-    "en": "The attacks in the Black Sea are testing NATO’s limits",
-    "bg": "Атаките в Черно море поставят на изпитание границите на НАТО"
-   },
-   "summary": "Analiză a publicației Capital (Grecia), via Rador: Escaladarea atacurilor asupra navelor comerciale din Marea Neagră capătă proporții îngrijorătoare, ...",
-   "url": "https://www.g4media.ro/atacurile-din-marea-neagra-testeaza-limitele-nato.html",
-   "source": "G4Media.ro",
-   "published": "2026-11-22T21:04:00Z",
-   "fetched": "2026-12-03T03:43:17Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/07/mapn-marea-neagra-3.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.HlU3l_S8sE943eZUTSrz8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e5c03eb6942e",
-   "lang": "en",
-   "title": "Russian Black Sea Warship Explodes in Libyan Naval Base",
-   "titles": {
-    "en": "Russian Black Sea Warship Explodes in Libyan Naval Base",
-    "ro": "O navă de război rusă din Marea Neagră explodează într-o bază navală libiană",
-    "bg": "Руски военен кораб от Черно море експлодира във военноморска база в Либия"
-   },
-   "summary": "Russian gas carrier Arktik Metagaz was struck by an explosion off the Libyan coast in March that Moscow blamed on Ukraine. Citing Libyan sources, RFI said the attack was carried out by an autonomous ...",
-   "url": "https://www.newsweek.com/russian-black-sea-warship-explodes-in-libyan-naval-base-12753977",
-   "source": "Newsweek",
-   "published": "2026-11-22T17:11:00Z",
-   "fetched": "2026-12-03T03:43:17Z",
-   "image": "https://assets.newsweek.com/wp-content/uploads/2026/11/AP26327310059538.jpg?w=1200&crop=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EiYcb2Ws4-XYdW0yqIQmlQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
