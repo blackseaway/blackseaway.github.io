@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:05:01Z",
+ "updated": "2026-12-03T22:02:36Z",
  "items": [
   {
    "id": "39c79b815c7a",
@@ -103,6 +103,32 @@
    "img_checked": true
   },
   {
+   "id": "6abfc2d72fef",
+   "lang": "ro",
+   "title": "A treia selecție, al treilea eșec. Portul Constanța va avea un director financiar interimar",
+   "titles": {
+    "ro": "A treia selecție, al treilea eșec. Portul Constanța va avea un director financiar interimar",
+    "en": "The third appointment, the third failure. The Port of Constanța is to have an acting finance director",
+    "bg": "Третата селекция, третият провал. Пристанището в Констанца ще има временно изпълняващ длъжността финансов директор"
+   },
+   "summary": "Nici cea de-a treia încercare de desemnare a directorului financiar al Companiei Naționale Administrația Porturilor Maritime (CN APM) SA Constanța nu s-a soldat cu ocuparea acestei funcții. Potrivit i ...",
+   "url": "https://atacdeconstanta.com/a-treia-selectie-al-treilea-esec-portul-constanta-va-avea-un-director-financiar-interimar/",
+   "source": "atacdeconstanta",
+   "published": "2026-12-03T10:42:00Z",
+   "fetched": "2026-12-03T21:59:35Z",
+   "image": "https://atacdeconstanta.com/wp-content/uploads/2023/05/CNAPMC.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "480247a6f7f4",
    "lang": "bg",
    "title": "Заводите във Варна губят 15 млн. евро за ремонт на кораби - Maritime.bg",
@@ -177,29 +203,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f4438f9bb021",
-   "lang": "ro",
-   "title": "Escaladarea războiului în Marea Neagră. Rusia plănuiește mai multe atacuri în apele teritoriale ale României",
-   "titles": {
-    "ro": "Escaladarea războiului în Marea Neagră. Rusia plănuiește mai multe atacuri în apele teritoriale ale României",
-    "en": "Escalation of the war in the Black Sea. Russia is planning several attacks in Romania’s territorial waters",
-    "bg": "Ескалация на войната в Черно море. Русия планира редица атаки във водите на Румъния"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJ3WmpKWE5UZGFyUHk4SDBfSF8ySTZHWm9LOUtwODZlbFlLVXlLWFJTZC1YRVBnMFpqeE9UeWdndkhFYkhJbi1jTEctYWtmbHI2LTRXOURjNTUyWEtrR2ZiWVNBWURlaE1JSV9vSnNsdlNrazJaRGVBZ3FheTJXMlJ2WnotTGhDUVBrX3BGSzVaZGsyT1A5VWFILVBxMDNGSmFZcldQaXVDZ3VPcmZmSDY4T1kwdlhaX2wyeUYtcGRyRFI2MHBLRG91QnJlQkZ2cnhscEdBV0k?oc=5",
-   "source": "Newsweek România",
-   "published": "2026-12-03T05:36:00Z",
-   "fetched": "2026-12-03T06:10:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -1339,6 +1342,36 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8af52b3471d0",
+   "lang": "ro",
+   "title": "România și Bulgaria pregătesc un răspuns comun la amenințările din Marea Neagră. Ce au discutat Nicușor Dan și Iliana Iotova",
+   "titles": {
+    "ro": "România și Bulgaria pregătesc un răspuns comun la amenințările din Marea Neagră. Ce au discutat Nicușor Dan și Iliana Iotova",
+    "en": "Romania and Bulgaria are preparing a joint response to the threats in the Black Sea. What did Nicușor Dan and Iliana Iotova discuss?",
+    "bg": "Румъния и България подготвят съвместен отговор на заплахите в Черно море. За какво са разговаряли Никушор Дан и Илиана Йотова"
+   },
+   "summary": "Securitatea navigației la Marea Neagră, în contextul recentelor atacuri asupra navelor comerciale, a reprezentat una dintre principalele teme ale întâlnirii ...",
+   "url": "https://jurnaluldearges.ro/romania-si-bulgaria-pregatesc-un-raspuns-comun-la-amenintarile-din-marea-neagra-ce-au-discutat-nicusor-dan-si-iliana-iotova-480944/",
+   "source": "Jurnalul de Arges",
+   "published": "2026-12-02T06:07:00Z",
+   "fetched": "2026-12-03T21:59:35Z",
+   "image": "https://jurnaluldearges.ro/wp-content/uploads/2026/02/13/nicusor-dan.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XsfacgkxU7YqaT5sbpT6ig&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "info-sud-est.ro",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTUdDQ2ZfN1Qtcm40cGZNblNiY3l2N3dSUEdWSnJHRW9QckZkZ3NFUXBGVFJTVjlYVkxPTGhvUXNseGRETXVvY2FtNmM4bjh1WGVWekZEWEZ0WDFfNW9RNTdKcFR3YTlRakxlTlVqcnY0VDdVVGg1c25scjhjXzBpNkZXN3VaSzM3aDFEbElPNzRZN3R1eDJOR0pCS2t3SGs1UVNERjdzWTBwZHUyMEZ5UUdWZDBzQVNmVmZ5eW9DcjR0UHo0dWVLQVUxUlNHNHg0LWF6YzdmQld3Q1RpbnM0MUhsaldOM2NMSkRQX0xJZDlWZ0FnOFlCRlE2SDl1cGpLOUtXNlpYSll1cHkwaHhkbk5ESWQ5dGp5NTZGQVFpTElmVFdq?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2967,7 +3000,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Newsweek România",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJ3WmpKWE5UZGFyUHk4SDBfSF8ySTZHWm9LOUtwODZlbFlLVXlLWFJTZC1YRVBnMFpqeE9UeWdndkhFYkhJbi1jTEctYWtmbHI2LTRXOURjNTUyWEtrR2ZiWVNBWURlaE1JSV9vSnNsdlNrazJaRGVBZ3FheTJXMlJ2WnotTGhDUVBrX3BGSzVaZGsyT1A5VWFILVBxMDNGSmFZcldQaXVDZ3VPcmZmSDY4T1kwdlhaX2wyeUYtcGRyRFI2MHBLRG91QnJlQkZ2cnhscEdBV0k?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -2975,7 +3013,9 @@
    "lang": "en",
    "title": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker",
    "titles": {
-    "en": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker"
+    "en": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker",
+    "ro": "Un atac cu drone ucrainene asupra portului rus Tuapse a provocat moartea a două persoane, printre care o adolescentă, și a lovit un petrolier",
+    "bg": "Украинска атака с дрон срещу руското пристанище Туапсе отне живота на двама души, сред които и тийнейджърка, и порази нефтен танкер"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkJuenlMWTdLRFkzQlU0cFJqaEpCRWVnZzJlQTdyRFdXZWM2TEYyRnNjMVAyZzdDSFV3VzNqZGo0cVlWYXNfazNncWFKYmk4WmY3aTJsM1I4dEU0emRUX2ZTdTlSMWlCR3d2Y0hkWVVpdGFISzQybGVRelozaXZJaEVCUEo5cFY2V1k1VnJQV3FMS2VQcmxoTDZYXzU1N2NOWEU1UkFheFU4a3lSZjZtejdnOFBoYkJVUzhWVg?oc=5",
@@ -3000,7 +3040,9 @@
    "lang": "en",
    "title": "Barley Price Black Sea, 1 Dec 2026: EUR 0.127/kg FOB",
    "titles": {
-    "en": "Barley Price Black Sea, 1 Dec 2026: EUR 0.127/kg FOB"
+    "en": "Barley Price Black Sea, 1 Dec 2026: EUR 0.127/kg FOB",
+    "ro": "Prețul orzului în regiunea Mării Negre, 1 decembrie 2026: 0,127 EUR/kg FOB",
+    "bg": "Цена на ечемика в Черно море, 1 декември 2026 г.: 0,127 евро/кг FOB"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGREa05INDB6ZjZJcnBXbEhxRzhzYXJ1QnM2eVRsZDJhSVNvdWVjWmhhRVZNZlRIOVB0SkltaHZQQ21BU09zU2xMWmk1OElzR29ZM3BfaHpfQkVra2FuaTFTWDRKbm5HYkFDcG9VdTZ1Rlhpa25mWTdXOW5fTkVxam0xMHkzWldEZzd2d1ZUd1lZVEE2?oc=5",
@@ -11062,29 +11104,6 @@
    "places": [
     "odesa"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f1899f9723d9",
-   "lang": "ro",
-   "title": "România, tot mai expusă atacurilor Rusiei în Marea Neagră. Avertismentul unui analist britanic în securitate maritimă",
-   "titles": {
-    "ro": "România, tot mai expusă atacurilor Rusiei în Marea Neagră. Avertismentul unui analist britanic în securitate maritimă",
-    "en": "Romania increasingly vulnerable to Russian attacks in the Black Sea. A warning from a British maritime security analyst",
-    "bg": "Румъния е все по-уязвима от руските атаки в Черно море. Предупреждение от британски анализатор по морска сигурност"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkx1WXBCaTBqdVdBQ2VTREtpVmt4RWlUR1p1UVFhSGxKZGJwWHJNR0EyLUZ5WGJPYmpMNnJmRFJTUXJKVjJ3OXFZeHF2c0l1d2RzS0RwQ1pMVFJyQklvVlhWM1hKOUhseURjQ3dzYm9lcDJ2cHJPTlhJNm4tOElzMTVLX1NrNWdHeEJYbG1tT2ZiNXVtT1p5bzhKSVlMZ2o4bThyak1n?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-11-23T13:51:37Z",
-   "fetched": "2026-11-26T20:12:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }
