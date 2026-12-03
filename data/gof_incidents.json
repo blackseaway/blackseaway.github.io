@@ -517,6 +517,20 @@
    "lat": 59.8367,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-461000253-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T15:42:09Z",
+   "mmsi": "461000253",
+   "imo": "9341079",
+   "name": "CAMEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.8641,
+   "lat": 59.462,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

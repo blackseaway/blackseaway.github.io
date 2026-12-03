@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:58:48Z",
+ "updated": "2026-12-03T15:41:20Z",
  "items": [
   {
    "id": "39c79b815c7a",
@@ -121,6 +121,58 @@
     "varna"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e3bcb81e985b",
+   "lang": "ro",
+   "title": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
+   "titles": {
+    "ro": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
+    "en": "Black Sea alert: ARSVOM intervenes on a vessel flying the Hong Kong flag",
+    "bg": "Аларма в Черно море: ARSVOM се намесва при кораб под флага на Хонконг"
+   },
+   "summary": "ARSVOM a fost solicitată pentru o misiune Medevac la bordul navei XIN HAI TONG 56, aflată în apropierea Constanței. Un marinar are nevoie de ajutor medical.",
+   "url": "https://www.realitatea.net/stiri/social/alerta-pe-marea-neagra-arsvom-intervine-la-o-nava-sub-pavilion-hong-kong-umkkws",
+   "source": "Realitatea.NET",
+   "published": "2026-12-03T06:48:00Z",
+   "fetched": "2026-12-03T15:38:21Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/06/nava-pe-marea-neagra-Zvhaku.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LsksrAqc4FamnOUWQEkgyA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "322f296fade1",
+   "lang": "ro",
+   "title": "Portul Constanța, pe locul 12 în UE după volumul mărfurilor transportate. Rotterdam, lider european",
+   "titles": {
+    "ro": "Portul Constanța, pe locul 12 în UE după volumul mărfurilor transportate. Rotterdam, lider european",
+    "en": "The Port of Constanța ranks 12th in the EU in terms of cargo volume. Rotterdam is the European leader",
+    "bg": "Пристанището в Констанца заема 12-то място в ЕС по обем на превозените товари. Ротердам е европейският лидер"
+   },
+   "summary": "Porturile maritime UE au manipulat 3,4 miliarde tone marfă în 2025, în creștere cu 0,4%. Descoperă impactul asupra economiei maritime acum!",
+   "url": "https://romanialibera.ro/la-zi/portul-constanta-pe-locul-12-in-ue-dupa-volumul-marfurilor-transportate-rotterdam-lider-european/",
+   "source": "România Liberă",
+   "published": "2026-12-03T06:33:00Z",
+   "fetched": "2026-12-03T15:38:21Z",
+   "image": "https://www.bing.com/th?id=ONUT.AZq1kr7a9_6GE3ulqFf93A&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AZq1kr7a9_6GE3ulqFf93A&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -308,6 +360,10 @@
     {
      "source": "Sky News",
      "url": "https://news.sky.com/story/ukraine-war-latest-estonia-russia-border-closure-europe-12541713"
+    },
+    {
+     "source": "Sky News",
+     "url": "https://news.sky.com/story/ukraine-war-latest-six-people-killed-in-kharkiv-bus-station-attack-as-russias-starlink-targeted-by-uk-sanctions-12541713"
     }
    ],
    "img_tried": true,
@@ -337,6 +393,30 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3da4a175b486",
+   "lang": "bg",
+   "title": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море",
+   "titles": {
+    "bg": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море",
+    "en": "Romania is set to receive greater support from NATO to strengthen security in the Black Sea",
+    "ro": "România va beneficia de un sprijin mai mare din partea NATO pentru consolidarea securității în Marea Neagră"
+   },
+   "summary": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море, обяви министърът на външните работи Дан Некулаеску в публикация във Facebook.",
+   "url": "https://nova.bg/news/view/2026/12/03/561596/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D1%89%D0%B5-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8-%D0%BF%D0%BE-%D0%B3%D0%BE%D0%BB%D1%8F%D0%BC%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0-%D0%BE%D1%82-%D0%BD%D0%B0%D1%82%D0%BE-%D0%B7%D0%B0-%D1%83%D0%BA%D1%80%D0%B5%D0%BF%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
+   "source": "Нова телевизия",
+   "published": "2026-12-02T18:39:00Z",
+   "fetched": "2026-12-03T15:38:21Z",
+   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1796308659.JPG",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -499,6 +579,10 @@
     {
      "source": "StiriDiaspora",
      "url": "https://www.stiridiaspora.ro/a-mai-cazut-un-mit-rotterdam-ramane-cel-mai-mare-port-din-ue-constanta-abia-pe-locul-12_546117.html"
+    },
+    {
+     "source": "G4Media.ro",
+     "url": "https://www.g4media.ro/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-cu-cel-mai-mare-volum-de-marfa-390-de-milioane-de-tone-constanta-se-afla-pe-locul-12-cu-522-milioane-de-tone.html"
     }
    ],
    "img_tried": true,
@@ -509,7 +593,9 @@
    "lang": "ro",
    "title": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv",
    "titles": {
-    "ro": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv"
+    "ro": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv",
+    "en": "Russia claims to have struck two cargo ships in the Black Sea, near Odessa. Nine people were injured in Kharkiv",
+    "bg": "Русия твърди, че е поразила два товарни кораба в Черно море, в близост до Одеса. Девет души са ранени в Харков"
    },
    "summary": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv ...",
    "url": "https://evz.ro/rusia-sustine-ca-a-lovit-doua-nave-de-marfa-in-marea-neagra-in-apropiere-de-odesa-noua-persoane-au-fost-ranite-la-harkiv.html",
@@ -1346,7 +1432,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "www.businessinsurance.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWRfUmdFbl96cHFtN2pfcHU0djgwN2xxQm05Q3NuNnpDOFFWN1ppaFdtUjlSSFBaYlVoQkJGQXJickg1YnR2cFVLNEdKWENDR3g4aHNmb0hfaGJfdzhjOXBHc2I2RUY4czR6b0N0STRJRFROakxiN05CTVJ2MmdFQ2pTOVp4QncyU2c5d21qcW5KQ0R2OXp2N3Z3?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1374,6 +1465,10 @@
     {
      "source": "Evenimentul Zilei",
      "url": "https://evz.ro/romania-cere-nato-sa-pastreze-marea-neagra-printre-prioritatile-de-securitate-cele-patru-obiective-prezentate-de-dan-neculaescu.html"
+    },
+    {
+     "source": "BURSA",
+     "url": "https://www.bursa.ro/dan-neculaescu-romania-va-beneficia-de-sprijin-aliat-suplimentar-pentru-securitatea-la-marea-neagra-28452166"
     }
    ],
    "img_tried": true,
@@ -1978,7 +2073,12 @@
    "places": [
     "izmail"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/alya-beren-grain-ship-aground-istanbul-grain-ship-alya-beren-aground-istanbul-bo/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10958,90 +11058,6 @@
    ],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "1968762c4f7e",
-   "lang": "en",
-   "title": "Near Bulgaria: Analyst Attributes 21 Black Sea Ship Attacks to Russia",
-   "titles": {
-    "en": "Near Bulgaria: Analyst Attributes 21 Black Sea Ship Attacks to Russia",
-    "ro": "În apropierea Bulgariei: un analist atribuie Rusiei cele 21 de atacuri asupra navelor din Marea Neagră",
-    "bg": "В близост до България: Анализатор приписва на Русия 21 нападения над кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjdybzR0LWtqcDhrNjg2amIzU3B5UmdObzljU3h1YWx0UTdrbXRHUHhxRlVta0pJRGE2YlFiNmk5eFIyMFVFcFR4YnJtcE9OVmJybFJKeFdENWtCYmZ6elk0S2l0REdLYzNJTGd4OUpCcGdDT3RYQjVsVmxTX1ZJSzVHazliLWtZUk9BaTJqcE81ZkczRTdudlpYMmR0REREcW5RXzE2eGc4a1p2bDVwaE1R?oc=5",
-   "source": "Novinite.com",
-   "published": "2026-11-23T13:31:32Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0a08be9b0614",
-   "lang": "bg",
-   "title": "US посланикът в НАТО: Наясно сме, че атаките срещу кораби в Черно море идват от Русия",
-   "titles": {
-    "bg": "US посланикът в НАТО: Наясно сме, че атаките срещу кораби в Черно море идват от Русия",
-    "en": "US Ambassador to NATO: We are aware that the attacks on ships in the Black Sea are coming from Russia",
-    "ro": "Ambasadorul SUA la NATO: Suntem conștienți că atacurile împotriva navelor din Marea Neagră provin din Rusia"
-   },
-   "summary": "\"Обхватът на войната се разширява, стигна и до Черно море\", добави още той Атаките срещу търговски кораби в Черно море са извършени от Русия и Москва трябва да разбере, че подобни действия са недопус ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/23982648",
-   "source": "24 Часа",
-   "published": "2026-11-23T13:06:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://cache2.24chasa.bg/Images/Cache/742/IMAGE_23982742_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.t6ZDdRPzL10IPDeHjvn5vg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Блиц",
-     "url": "https://blitz.bg/politika/amerikanskiyat-poslanik-v-nato-nayasno-sme-che-atakite-sreshtu-korabi-v-cherno-more-idvat-ot-rusiya_news1183862.html"
-    },
-    {
-     "source": "БУДНАЕРА",
-     "url": "https://budnaera.com/2026m/2026-11/26-11-24-98de3.html"
-    }
-   ]
-  },
-  {
-   "id": "8fa3cc162ebd",
-   "lang": "en",
-   "title": "India Urges UN to Protect Black Sea Grain Routes and Seafarers",
-   "titles": {
-    "en": "India Urges UN to Protect Black Sea Grain Routes and Seafarers",
-    "ro": "India îndeamnă ONU să protejeze rutele de transport al cerealelor din Marea Neagră și pe marinari",
-    "bg": "Индия призовава ООН да защити маршрутите за превоз на зърно през Черно море и моряците"
-   },
-   "summary": "India urged the United Nations Security Council on November 23 to protect Black Sea grain routes and end attacks on commercial vessels, warning that disruptions to food, fuel, and fertilizer ...",
-   "url": "https://southasianherald.com/india-urges-un-to-protect-black-sea-grain-routes-and-seafarers/",
-   "source": "southasianherald",
-   "published": "2026-11-23T13:04:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://southasianherald.com/wp-content/uploads/2026/02/New.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7Fa3lTUhFmtSooUh3lnMKQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }

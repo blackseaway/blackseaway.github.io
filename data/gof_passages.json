@@ -227,6 +227,19 @@
    "name": "STAV VIKING",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-03T15:41:17Z",
+   "dir": "out",
+   "mmsi": "667002505",
+   "imo": "9343687",
+   "name": "EKATERINA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
