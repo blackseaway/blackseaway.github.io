@@ -419,6 +419,20 @@
    "lat": 59.772,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273127330-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T07:11:56Z",
+   "mmsi": "273127330",
+   "imo": "9332834",
+   "name": "SPESSARTIN",
+   "score": 31,
+   "tier": "yellow",
+   "lon": 28.4269,
+   "lat": 59.7086,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

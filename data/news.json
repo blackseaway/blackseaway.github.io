@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:31:32Z",
+ "updated": "2026-12-03T07:09:22Z",
  "items": [
   {
    "id": "f4438f9bb021",
@@ -95,6 +95,60 @@
     "attacks"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "764c7352bc83",
+   "lang": "ro",
+   "title": "Nicușor Dan nu prezintă concluziile anchetei privind drona explodată în portul Constanța | AUDIO",
+   "titles": {
+    "ro": "Nicușor Dan nu prezintă concluziile anchetei privind drona explodată în portul Constanța | AUDIO",
+    "en": "Nicușor Dan does not present the findings of the investigation into the drone that exploded in the port of Constanța | AUDIO",
+    "bg": "Никушор Дан не представя заключенията от разследването относно експлодиралата дрона в пристанището на Констанца | АУДИО"
+   },
+   "summary": "La șase luni de la explozia unei drone în portul Constanța, autoritățile nu au prezentat concluziile anchetei. Nicușor Dan spune că originea unor atacuri a fost identificată, dar nu oferă detalii desp ...",
+   "url": "https://www.europafm.ro/nicusor-dan-nu-prezinta-concluziile-anchetei-privind-drona-explodata-in-portul-constanta/",
+   "source": "Europa FM",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-03T07:06:27Z",
+   "image": "https://www.europafm.ro/wp-content/uploads/2026/12/FotoJet-2026-12-03T083054.874.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.JxxWKyuNTx0HhycmFr8RtA&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "df1bce9e9473",
+   "lang": "bg",
+   "title": "Русия удари 2 товарни кораба в Черно море, превозващи оръжие за Украйна",
+   "titles": {
+    "bg": "Русия удари 2 товарни кораба в Черно море, превозващи оръжие за Украйна",
+    "en": "Russia struck two cargo ships in the Black Sea carrying weapons for Ukraine",
+    "ro": "Rusia a lovit două nave de marfă în Marea Neagră, care transportau arme către Ucraina"
+   },
+   "summary": "Руските сили нанесоха през нощта удари по два товарни кораба, превозващи оръжия и военно оборудване за въоръжените сили на Украйна, в Черно море южно и югозападно от Одеса, съобщи руското министерство ...",
+   "url": "https://www.dennews.bg/news/2026/12/3/81609-rusiya-udari-2-tovarni-koraba-v-cherno-more-prevozvashti-orujie-za-ukraina",
+   "source": "dennews",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-03T07:06:27Z",
+   "image": "https://www.dennews.bg/uploads/strana/voenni/VMS/goriasht-tanker-gas-husk-big.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hbQoMtZBpYUfuwl7Z4CpqQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -392,7 +446,9 @@
    "lang": "ro",
    "title": "„Războiul s-a mutat în Marea Neagră”. Avertismentul președintei Bulgariei după atacurile asupra navelor comerciale",
    "titles": {
-    "ro": "„Războiul s-a mutat în Marea Neagră”. Avertismentul președintei Bulgariei după atacurile asupra navelor comerciale"
+    "ro": "„Războiul s-a mutat în Marea Neagră”. Avertismentul președintei Bulgariei după atacurile asupra navelor comerciale",
+    "en": "“The war has moved to the Black Sea.” The Bulgarian President’s warning following the attacks on commercial vessels",
+    "bg": "„Войната се премести в Черно море“. Предупреждението на българската президентка след нападенията срещу търговски кораби"
    },
    "summary": "Președinta Bulgariei, Iliana Iotova, avertizează că războiul din Ucraina a ajuns să afecteze direct securitatea Mării Negre, iar România și Bulgaria nu mai pot trata regiunea ca pe un spațiu aflat în ...",
    "url": "https://tvrinfo.ro/razboiul-s-a-mutat-in-marea-neagra-avertismentul-presedintei-bulgariei-dupa-atacurile-asupra-navelor-comerciale/",
@@ -530,7 +586,9 @@
    "lang": "en",
    "title": "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge",
    "titles": {
-    "en": "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge"
+    "en": "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge",
+    "ro": "Un petrolier rus, purtat de curenți, s-a eșuat în Turcia după ce a zgâriat podul de la Dardanele",
+    "bg": "Отнесеният от вълните руски танкер се засяда в Турция, след като се остъргва за моста над Дарданелите"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzR0VDdXUzdGUFV0REI5bzgwcUY4eUtNb2dzVk1CQzVWWERJcEdrMHN3Q2lXd05sYnE5UnpwWEJ5YmNTM0xxQmVMVG5pWHJkZmpCeTZBVWIzNW9ydmZtWFFMM0xuUGFlWk9fa1dyUWtVQ0s2b2xxMFJpMlh5VmNHcmZzQ0t6VEY2d2JPMzdHYWNqV0hHaUl6MG9UYzZnaFBiWXV0QUFRSmxVcWgyUVNTQkpOUzM3NXIza0xpQ3dJdzdhMXFRUmpVVw?oc=5",
@@ -10979,55 +11037,6 @@
    "fallback_image": "",
    "topics": [
     "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "bbe510c7a046",
-   "lang": "bg",
-   "title": "Руски подводници излязоха в Черно море за първи път от половин година: какво се случи?",
-   "titles": {
-    "bg": "Руски подводници излязоха в Черно море за първи път от половин година: какво се случи?",
-    "en": "Russian submarines have entered the Black Sea for the first time in half a year: what happened?",
-    "ro": "Submarinele ruse au ieșit în Marea Neagră pentru prima dată după jumătate de an: ce s-a întâmplat?"
-   },
-   "summary": "Подводниците са напуснали Новоросийск, за да изстрелят ракети „Калибър“ от подводно положение. При атаката по Украйна са използвани над 20 морски ракети ...",
-   "url": "https://fakti.bg/world/1103895-ruski-podvodnici-izlazoha-v-cherno-more-za-parvi-pat-ot-polovin-godina-kakvo-se-sluchi",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-11-23T08:44:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/e76/ruski-podvodnici-izlazoha-v-cherno-more-za-parvi-pat-ot-polovin-godina-kakvo-se-sluchi-2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.iNjZbEI0WXaMUkI36VdFGw&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "novorossiysk"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "1c1bcaf10e3d",
-   "lang": "en",
-   "title": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts",
-   "titles": {
-    "en": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts",
-    "ro": "India se oferă să contribuie la reluarea exporturilor de cereale din Marea Neagră, în timp ce Modi și Zelenski discută despre eforturile de pace în Ucraina",
-    "bg": "Индия предлага да съдейства за възстановяването на износа на зърно през Черно море, докато Моди и Зеленски обсъждат усилията за мир в Украйна"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWZjSXRoOUhRRGhNdW85dEhDMC1hbHd4U190TnJ3NTZ0bGRlSEVEY29IZVo3cXk3NWJ6R0JJLUw1cG0yYnZHaXJLOWFDeWhucy1VdERSNGppVXBOdGxqUUdNV1ZpSnV2SGRoQ3hkOFI3T05EREs4eGtpXy1OaFQtQl9NenpOaXdidGhxZVo5Uy1BOUdQbTFCdEU5bkZCbk5KbHFlcV9yZUN5SkhkR3FNQW1MY1hkdmMtQmpPT2dDTDFNNVAxQjBF?oc=5",
-   "source": "INDIA New England News",
-   "published": "2026-11-23T08:43:19Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
    ],
    "places": [],
    "also": [],
