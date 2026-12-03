@@ -68,6 +68,7 @@ jobs:
         run: |
           python -m unittest discover -s tests 2>&1 | tail -3 | tee -a data/fetch_log.txt
           python -u scripts/fetch_gof.py 2>&1 | tee -a data/fetch_log.txt
+          python -u scripts/gof_weekly.py 2>&1 | tee -a data/fetch_log.txt
 
       - name: Choose next social post
         id: prepare
@@ -93,7 +94,7 @@ jobs:
         run: |
           git config user.name "Black Sea Way bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data content/posts
           if git diff --cached --quiet; then echo "no data changes"; exit 0; fi
           git commit -m "Update news data $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase -X theirs origin main

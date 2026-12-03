@@ -267,7 +267,7 @@
    "rss": "Alerts feed (RSS) – also works with free RSS-to-email services",
    "telegram": "Telegram channel",
    "how_title": "How the risk score works",
-   "how_text": "Every ship gets 0–100 points from open data. Facts we cannot confirm (for example insurance or ice class) add no points and are shown as “no data”. 0–30 Low, 31–60 Elevated, 61–100 Critical.",
+   "how_text": "Every ship gets 0–100 points from open data. Facts we cannot confirm (for example insurance or ice class) add no points and are shown as “no data”. 0–30 Low, 31–60 Elevated, 61–100 Critical. Every ship under sanctions (EU, US, UK, Ukraine or others) is always shown as Critical.",
    "points": "points",
    "method_title": "What the monitor detects",
    "method": [
@@ -562,7 +562,7 @@
    "rss": "Flux de alerte (RSS) – merge și cu servicii gratuite RSS-pe-email",
    "telegram": "Canal Telegram",
    "how_title": "Cum se calculează scorul de risc",
-   "how_text": "Fiecare navă primește 0–100 de puncte din date deschise. Faptele pe care nu le putem confirma (de exemplu asigurarea sau clasa de gheață) nu adaugă puncte și apar ca „fără date”. 0–30 Scăzut, 31–60 Ridicat, 61–100 Critic.",
+   "how_text": "Fiecare navă primește 0–100 de puncte din date deschise. Faptele pe care nu le putem confirma (de exemplu asigurarea sau clasa de gheață) nu adaugă puncte și apar ca „fără date”. 0–30 Scăzut, 31–60 Ridicat, 61–100 Critic. Orice navă aflată sub sancțiuni (UE, SUA, Marea Britanie, Ucraina sau altele) apare mereu ca Critică.",
    "points": "puncte",
    "method_title": "Ce detectează monitorul",
    "method": [
@@ -857,7 +857,7 @@
    "rss": "Поток със сигнали (RSS) – работи и с безплатни услуги RSS-към-имейл",
    "telegram": "Telegram канал",
    "how_title": "Как се изчислява оценката на риска",
-   "how_text": "Всеки кораб получава 0–100 точки от отворени данни. Факти, които не можем да потвърдим (например застраховка или ледови клас), не добавят точки и са отбелязани „няма данни“. 0–30 Нисък, 31–60 Повишен, 61–100 Критичен.",
+   "how_text": "Всеки кораб получава 0–100 точки от отворени данни. Факти, които не можем да потвърдим (например застраховка или ледови клас), не добавят точки и са отбелязани „няма данни“. 0–30 Нисък, 31–60 Повишен, 61–100 Критичен. Всеки кораб под санкции (ЕС, САЩ, Великобритания, Украйна или други) винаги е отбелязан като Критичен.",
    "points": "точки",
    "method_title": "Какво засича мониторът",
    "method": [

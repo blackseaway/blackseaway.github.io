@@ -102,6 +102,9 @@ def destination_port(dest: str, ports) -> str | None:
     return None
 
 
+SANCTIONED_FLOOR = 61
+
+
 def tier(score: int) -> str:
     return "red" if score >= 61 else "yellow" if score >= 31 else "green"
 
@@ -122,8 +125,11 @@ def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[d
         out.append({"key": key, "points": w[key] if hit else 0, "status": "unknown" if unknown else ("yes" if hit else "no"),
                     "detail": detail})
 
-    sanc = [s for s in v.get("sanctions") or [] if s in ("EU", "US", "UK")]
-    add("sanctioned", bool(sanc), ", ".join(sanc))
+    all_sanc = list(v.get("sanctions") or [])
+    sanc = [s for s in all_sanc if s in ("EU", "US", "UK")]
+    add("sanctioned", bool(sanc), ", ".join(all_sanc))
+    if all_sanc and not sanc:
+        out[-1]["status"] = "yes"  # listed (e.g. Ukraine only): no +40, but still a sanctioned ship
     add("false_flag", bool(v.get("false_flag")), v.get("false_flag_reason", ""))
     ig = v.get("ig_pi")
     add("no_ig_pi", ig is False, "" if ig is not None else "no data", unknown=ig is None)
@@ -141,4 +147,7 @@ def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[d
     gaps = int(v.get("ais_gaps_30d") or 0)
     add("ais_gaps", gaps >= 1, f"{gaps} in 30 days")
     total = min(100, sum(i["points"] for i in out))
+    if all_sanc:
+        # editorial rule: every sanctioned ship (any sanctions programme) is shown as critical
+        total = max(total, SANCTIONED_FLOOR)
     return total, out

@@ -109,6 +109,8 @@ def load_sanctions(now: float) -> dict:
         ds = [d.strip() for d in (r.get("datasets") or "").replace(",", ";").split(";") if d.strip()]
         # programs count only for real sanctions; detention or watchlist mentions are shown but not scored
         progs = sorted({lab for d in ds for pre, lab in PROGRAMS.items() if d.startswith(pre)}) if "sanction" in risk else []
+        if "sanction" in risk and not progs:
+            progs = ["other"]
         rec = {"name": r.get("caption", ""), "risk": risk, "programs": progs, "flag": (r.get("flag") or "").upper(),
                "url": r.get("url", ""), "gur": any(d.startswith("ua_war_sanctions") for d in ds),
                "aliases": (r.get("aliases") or "")[:200]}
@@ -370,6 +372,7 @@ def main():
             vessels.pop(mmsi)
     passages["items"] = [x for x in passages["items"] if x["t"] >= iso(now - 400 * DAY)]
 
+    update_weeks(vessels, seen, now)
     state["updated"] = iso(now)
     save_json(CACHE / "state.json", state)
     archive["items"].sort(key=lambda x: x["t"])
@@ -380,6 +383,30 @@ def main():
         f"{len(new_incidents)} new incidents, feed ok={feed_ok} (median age {med_age:.1f} min)")
     if not first_run:
         notify([i for i in new_incidents if i["alert"]], cfg)
+
+
+def week_id(ts: float) -> str:
+    y, w, _ = dt.datetime.fromtimestamp(ts, dt.timezone.utc).isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def update_weeks(vessels, seen, now):
+    """data/gof_weeks.json: every tracked ship seen in each ISO week (last 12 weeks)."""
+    path = DATA / "gof_weeks.json"
+    weeks = load_json(path, {}) or {}
+    wk = weeks.setdefault(week_id(now), {})
+    for m in seen:
+        v = vessels[m]
+        rec = wk.get(m) or {"first": iso(now)}
+        d = v.get("inferred_destination") or {}
+        rec.update({"name": v.get("name"), "imo": v.get("imo"), "flag": v.get("flag"), "score": v.get("score"),
+                    "tier": v.get("tier"), "sanctions": v.get("sanctions"), "tags": v.get("tags", []),
+                    "dest": d.get("name") if d.get("russian") else rec.get("dest"), "last": iso(now),
+                    "laden": bool(v.get("laden")) or rec.get("laden", False)})
+        wk[m] = rec
+    for k in sorted(weeks)[:-12]:
+        weeks.pop(k)
+    save_json(path, weeks)
 
 
 def coverage_ok(cfg, pos) -> bool:

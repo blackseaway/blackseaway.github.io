@@ -31,11 +31,19 @@ class Scoring(unittest.TestCase):
         self.assertEqual(s, 100)
         self.assertEqual(g.tier(s), "red")
 
-    def test_only_eu_us_uk_sanctions_count(self):
-        s, _ = g.score_vessel({"ship_type": 80, "sanctions": ["UA", "CA"]}, CFG, 6, 2026)
-        self.assertEqual(s, 0)
-        s, _ = g.score_vessel({"ship_type": 80, "sanctions": ["US"]}, CFG, 6, 2026)
-        self.assertEqual(s, 40)
+    def test_every_sanctioned_ship_is_red(self):
+        for progs in (["UA"], ["US"], ["EU", "UK"], ["other"]):
+            s, b = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
+            self.assertEqual(g.tier(s), "red", progs)
+            self.assertGreaterEqual(s, 61)
+        # the +40 points themselves are only for EU / US / UK listings
+        _, b = g.score_vessel({"ship_type": 80, "sanctions": ["UA"]}, CFG, 6, 2026)
+        self.assertEqual(b[0]["points"], 0)
+        _, b = g.score_vessel({"ship_type": 80, "sanctions": ["US"]}, CFG, 6, 2026)
+        self.assertEqual(b[0]["points"], 40)
+        # a high score without sanctions keeps its real value
+        s, _ = g.score_vessel({"ship_type": 80, "false_flag": True}, CFG, 6, 2026)
+        self.assertEqual(s, 35)
 
     def test_ice_class_only_in_winter(self):
         v = {"ship_type": 80, "ice_class": "none"}
