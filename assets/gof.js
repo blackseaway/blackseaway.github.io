@@ -281,9 +281,15 @@
         if (!list.length && val("P373")) list = await inCat("Category:" + val("P373"));
       }
     }
-    // 3) full-text search of Commons file pages for the IMO number
+    // 3) full-text search of Commons file pages; keep only files whose title, description or categories
+    //    literally say "IMO <number>" (a bare 7-digit number can match unrelated photos)
     if (!list.length) {
-      list = pick(await get(`${api}&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=${encodeURIComponent('"' + imo + '"')}${ii}`));
+      const re = new RegExp("IMO[\\s_:#.-]*" + imo + "(?!\\d)", "i");
+      list = pick(await get(`${api}&generator=search&gsrnamespace=6&gsrlimit=10&gsrsearch=${encodeURIComponent('"IMO ' + imo + '"')}${ii}`))
+        .filter((p) => {
+          const md = p.imageinfo[0].extmetadata || {};
+          return re.test([p.title, strip((md.ImageDescription || {}).value), strip((md.ObjectName || {}).value), (md.Categories || {}).value].join(" "));
+        });
     }
     if (!list.length) return null;
     const f = list[0].imageinfo[0], md = f.extmetadata || {};
