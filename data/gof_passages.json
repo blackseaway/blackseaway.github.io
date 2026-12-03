@@ -200,6 +200,24 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T10:11:05Z",
+   "dir": "in",
+   "mmsi": "305940000",
+   "imo": "9547570",
+   "name": "ORIOLE",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-03T10:11:04Z",
+   "dir": "in",
+   "mmsi": "255806303",
+   "imo": "9327059",
+   "name": "ANNETTE ESSBERGER",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
