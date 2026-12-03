@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:41:20Z",
+ "updated": "2026-12-03T18:09:10Z",
  "items": [
   {
    "id": "39c79b815c7a",
@@ -55,7 +55,9 @@
    "lang": "ro",
    "title": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
    "titles": {
-    "ro": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă"
+    "ro": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
+    "en": "Russia has attacked two cargo ships in the Black Sea. Romania and Bulgaria are setting up a maritime security centre",
+    "bg": "Русия нападна два товарни кораба в Черно море. Румъния и България подготвят център за морска сигурност"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5",
@@ -77,7 +79,9 @@
    "lang": "en",
    "title": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
    "titles": {
-    "en": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions"
+    "en": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
+    "ro": "Riscurile legate de securitatea maritimă se intensifică în principalele regiuni de transport maritim, pe fondul escaladării tensiunilor geopolitice și al perturbărilor operaționale",
+    "bg": "Рисковете за морската сигурност се засилват в ключови региони за корабоплаването на фона на ескалация на геополитическото напрежение и оперативни смущения"
    },
    "summary": "Europe & Mediterranean Across Europe and the Mediterranean, the operating environment remains under increasing pressure from the Russia–Ukraine conflict, maritime safety incidents, and evolving sanctions enforcement. Russian strikes against two Greek-managed bulk carriers near Odesa reinforce the…",
    "url": "https://www.hellenicshippingnews.com/maritime-security-risks-intensify-across-key-shipping-regions-amid-geopolitical-escalation-and-operational-disruptions/",
@@ -364,6 +368,10 @@
     {
      "source": "Sky News",
      "url": "https://news.sky.com/story/ukraine-war-latest-six-people-killed-in-kharkiv-bus-station-attack-as-russias-starlink-targeted-by-uk-sanctions-12541713"
+    },
+    {
+     "source": "Sky News",
+     "url": "https://news.sky.com/story/russia-ukraine-war-latest-kremlin-may-take-formal-control-of-wagner-putin-somewhat-weakened-by-armed-rebellion-says-trump-12541713"
     }
    ],
    "img_tried": true,
@@ -394,6 +402,36 @@
     "odesa"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "cec6b37727a0",
+   "lang": "ro",
+   "title": "Video Nava distrusă de drone în Marea Neagră a ajuns aproape de mal. Operaţiunea de recuperare, prea scumpă",
+   "titles": {
+    "ro": "Video Nava distrusă de drone în Marea Neagră a ajuns aproape de mal. Operaţiunea de recuperare, prea scumpă",
+    "en": "Video: The ship destroyed by drones in the Black Sea has drifted close to the shore. The salvage operation is too costly",
+    "bg": "Видео: Корабът, унищожен от дронове в Черно море, се е приближил до брега. Операцията по изваждането му е твърде скъпа"
+   },
+   "summary": "Nava eșuată la Vadu după un atac cu dronă a ajuns lângă plajă. Furtunile din ultimele zile au împins vasul la mai puțin de 30 de metri de țărm. Toate încercările de remorcare au eșuat până ...",
+   "url": "https://observatornews.ro/eveniment/nava-distrusa-de-drone-in-marea-neagra-a-ajuns-aproape-de-mal-operatiunea-de-recuperare-prea-scumpa-674333.html",
+   "source": "Observator News",
+   "published": "2026-12-02T21:40:00Z",
+   "fetched": "2026-12-03T18:06:10Z",
+   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/03/ofNdFBH1ZRC_4O.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pUZH5xzFrXCCkBXFeQG3xg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdk1lbUQ2US16QmN1YnhCSU52Y3o5WFdFTlpVSEF2Nno0cFBOODEtX2w3dWtIOXd4ejdGQlRVdHUzUjZ4ZVU5RWNNdlZVRGRhZHNNcEFPMFN4YnlsYVR6R1ZQMk95Uno4dDZVemR3Q0NuYnpnUWs0OGtYWmlfc2ZXeWRzMnRwa2ZBbjBvNGgtdy1qX0ozYTZUR09iZFhZVlhGb0NxeEp6YTJibm1EbW5tbWJ5TEs4T3kycEZTeURFMVEtbnNJMHdNQjE3TFZrNkpQTmV0cUhIOUJPTFowckhhbg?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -583,38 +621,6 @@
     {
      "source": "G4Media.ro",
      "url": "https://www.g4media.ro/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-cu-cel-mai-mare-volum-de-marfa-390-de-milioane-de-tone-constanta-se-afla-pe-locul-12-cu-522-milioane-de-tone.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "69aa6ba2bba5",
-   "lang": "ro",
-   "title": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv",
-   "titles": {
-    "ro": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv",
-    "en": "Russia claims to have struck two cargo ships in the Black Sea, near Odessa. Nine people were injured in Kharkiv",
-    "bg": "Русия твърди, че е поразила два товарни кораба в Черно море, в близост до Одеса. Девет души са ранени в Харков"
-   },
-   "summary": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv ...",
-   "url": "https://evz.ro/rusia-sustine-ca-a-lovit-doua-nave-de-marfa-in-marea-neagra-in-apropiere-de-odesa-noua-persoane-au-fost-ranite-la-harkiv.html",
-   "source": "Evenimentul Zilei",
-   "published": "2026-12-02T16:29:00Z",
-   "fetched": "2026-12-03T13:56:03Z",
-   "image": "https://www.bing.com/th?id=ONUT.eQeFUzctASKn-iqF_Pbpag&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eQeFUzctASKn-iqF_Pbpag&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGNHb0NiTHQ2RnRsY05IYnE4eGVQSHRfR3UxRnMzLU9mdUpzVG5GbGxjQnZxUkoxNmZUQW1QeXUtcDFOV2NDcHUxckxXQ0p4Q0xHdk9BSmJya2ZoQl9oR0RJcnM1MTd4WkY4VFM4VE1nT3F4bEVTV0xfWFlIaV9yYlRwZE0yR2VxV3YyMXhvT1dNRFJHeURjZnBibjlTcmUxNVdCVTg1RVZDLXRIOWx5M1ZKSTZsS2NuZ3g3VmdxTWVVWkJIaExwYkllbDVXVzcxN0FxMjdiWQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -1031,6 +1037,14 @@
     {
      "source": "dennews",
      "url": "https://www.dennews.bg/news/2026/12/3/81609-rusiya-udari-2-tovarni-koraba-v-cherno-more-prevozvashti-orujie-za-ukraina"
+    },
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://evz.ro/rusia-sustine-ca-a-lovit-doua-nave-de-marfa-in-marea-neagra-in-apropiere-de-odesa-noua-persoane-au-fost-ranite-la-harkiv.html"
+    },
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGNHb0NiTHQ2RnRsY05IYnE4eGVQSHRfR3UxRnMzLU9mdUpzVG5GbGxjQnZxUkoxNmZUQW1QeXUtcDFOV2NDcHUxckxXQ0p4Q0xHdk9BSmJya2ZoQl9oR0RJcnM1MTd4WkY4VFM4VE1nT3F4bEVTV0xfWFlIaV9yYlRwZE0yR2VxV3YyMXhvT1dNRFJHeURjZnBibjlTcmUxNVdCVTg1RVZDLXRIOWx5M1ZKSTZsS2NuZ3g3VmdxTWVVWkJIaExwYkllbDVXVzcxN0FxMjdiWQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -1697,6 +1711,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/english/2026/12/02/president-maritime-security-hub-with-centres-in-constanta-and-varna-will-protect-maritime-coastal-in--1618511"
+    },
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/politica/2026/12/02/x--1618649"
     }
    ],
    "img_tried": true,
@@ -2624,7 +2642,9 @@
    "lang": "en",
    "title": "Black Sea grain stocks set to surge by 48% as storage risks mount",
    "titles": {
-    "en": "Black Sea grain stocks set to surge by 48% as storage risks mount"
+    "en": "Black Sea grain stocks set to surge by 48% as storage risks mount",
+    "ro": "Stocurile de cereale din regiunea Mării Negre urmează să crească cu 48%, pe fondul intensificării riscurilor legate de depozitare",
+    "bg": "Запасите от зърно в Черноморския регион се очаква да нараснат с 48%, тъй като рисковете, свързани със съхранението, се увеличават"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVZBYmtieGZNVW9xTXFIWDg0TGlHalVhVFVmd2x6X0lyQVVRR29Zc0tobGVvb0xCSy16TnVscFNjUS1DQmhDQm1oWnFqVVZJeV8yMmhGS3o0SmVXcmJLdXdEa1pnYWhhRXI2RUhLcXBkYkMtWjFxTXRrZFNFR1R4Qk9jcHFGX0VoTVRrNUNnUWtWSl9jMzBnMDJ5WWdJQkhnOU44?oc=5",
@@ -4354,6 +4374,10 @@
     {
      "source": "CMB News",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzVhUHFHUGNhV092ZTNOcVBkMktwRE5fQkRXY2cwVTF2bjYyU3M3aXZmR1dpSTViSGZqWlpnRHpPaTF3bk9DY2ljSHhXQmlJa096TUVpdzFkbE9FNU50SXlUUGR6bThOUmlseGVRcEYxZ3diV1FZWXpBaFBVTHNUS09obVdXZ043LWFJc2VGOWVJRmMydmc?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSQzk4VGtCQllnRVk3bEhHTm5ZYUVlNGZnVUFacXI3OGl0c3dfRWo3YmhuLTB6UXM5eGhzY1VvekljTkhoMFZJTU40T3hheFYxcW5UMG9MUHFuX3VFal9oZmFVdXFCNF92RDZ4ODFyN1h6RVdNMFE?oc=5"
     }
    ],
    "img_tried": true,

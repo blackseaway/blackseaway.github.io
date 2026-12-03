@@ -531,6 +531,34 @@
    "lat": 59.462,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-461000253-1796321427",
+   "type": "ENTRY_RED",
+   "t": "2026-12-03T18:11:16Z",
+   "mmsi": "461000253",
+   "imo": "9341079",
+   "name": "CAMEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.6749,
+   "lat": 59.6021,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "TIER_RED-273256410-20790",
+   "type": "TIER_RED",
+   "t": "2026-12-03T18:11:16Z",
+   "mmsi": "273256410",
+   "imo": "9621601",
+   "name": "VASILY LANOVOY",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.3812,
+   "lat": 60.1046,
+   "detail": "risk score rose to critical",
+   "alert": true
   }
  ]
 }

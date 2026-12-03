@@ -240,6 +240,41 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T18:10:26Z",
+   "dir": "out",
+   "mmsi": "271046628",
+   "imo": "9226748",
+   "name": "HACI ALI SARI",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T18:10:27Z",
+   "dir": "in",
+   "mmsi": "461000253",
+   "imo": "9341079",
+   "name": "CAMEL",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-03T18:10:32Z",
+   "dir": "out",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
