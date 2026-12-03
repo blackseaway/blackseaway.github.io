@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:10:36Z",
+ "updated": "2026-12-03T10:17:27Z",
  "items": [
   {
    "id": "480247a6f7f4",
@@ -23,29 +23,6 @@
    "places": [
     "varna"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7088d804a7b4",
-   "lang": "ro",
-   "title": "Rusia a lovit două vase la Marea Neagră",
-   "titles": {
-    "ro": "Rusia a lovit două vase la Marea Neagră",
-    "en": "Russia has struck two ships in the Black Sea",
-    "bg": "Русия порази два кораба в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGJVbHdhUVZnSlJtb3dra282WFVUX2xwNmZfbUtUU0hSR1Nhd1M2ZjFlM2V6b09rTmJBdG1pTVpVbmRGNmVPMlo1cnBicEp2dXpjVkZLVWQyem1ReWIzc1lrby0tMjZQS0pJaWNxTXJsdlJXNmhFRUtFWTk1RWY1Z2lYOWtoNzhleUFwaTN2cTJ2WDh2elE?oc=5",
-   "source": "Stirile KANAL D",
-   "published": "2026-12-03T08:14:21Z",
-   "fetched": "2026-12-03T10:07:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -204,6 +181,10 @@
     {
      "source": "BZI.ro",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    },
+    {
+     "source": "Stirile KANAL D",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGJVbHdhUVZnSlJtb3dra282WFVUX2xwNmZfbUtUU0hSR1Nhd1M2ZjFlM2V6b09rTmJBdG1pTVpVbmRGNmVPMlo1cnBicEp2dXpjVkZLVWQyem1ReWIzc1lrby0tMjZQS0pJaWNxTXJsdlJXNmhFRUtFWTk1RWY1Z2lYOWtoNzhleUFwaTN2cTJ2WDh2elE?oc=5"
     }
    ],
    "img_tried": true,
@@ -1113,7 +1094,9 @@
    "lang": "en",
    "title": "EU wheat higher on Chicago bounce and fading Black Sea hopes",
    "titles": {
-    "en": "EU wheat higher on Chicago bounce and fading Black Sea hopes"
+    "en": "EU wheat higher on Chicago bounce and fading Black Sea hopes",
+    "ro": "Prețul grâului din UE a crescut pe fondul revenirii pieței de la Chicago și al speranțelor din ce în ce mai slabe legate de regiunea Mării Negre",
+    "bg": "Цените на пшеницата в ЕС се повишиха на фона на възстановяването на пазара в Чикаго и избледняващите надежди за Черноморието"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjV0bFlzUUhsQmZvYWVVNEd2ZlhSZFlmWDEzbk42RWxCWHN0eXM5LUFpZE1GQllobDNkdTc5X3dpdXZnNnFScVdLT2otNm4xN25iV0UzSzd4OE1ZUEZuVkEyVWppTVVUUVhjQnV3REhXUWVObDR3Mi1MMGFfYUhfaHRDT2R0TWRuSWJwX3FfZUtVR0pOVHVmWTBiX2NUdWs1V1VaNThodHo?oc=5",
@@ -1367,7 +1350,9 @@
    "lang": "en",
    "title": "Black Sea on edge: Two tankers catch fire in Romanian waters, seven sailors missing",
    "titles": {
-    "en": "Black Sea on edge: Two tankers catch fire in Romanian waters, seven sailors missing"
+    "en": "Black Sea on edge: Two tankers catch fire in Romanian waters, seven sailors missing",
+    "ro": "Marea Neagră în stare de alertă: două petroliere au luat foc în apele teritoriale române, șapte marinari sunt dați dispăruți",
+    "bg": "Напрежение в Черно море: Два танкера се възпламениха в румънски води, седем моряци са в неизвестност"
    },
    "summary": "Two tankers caught fire in Romania’s Black Sea waters, leaving seven sailors missing. The incidents come amid rising threats to commercial shipping linked to the Russia-Ukraine war. Two chemical ...",
    "url": "https://www.wionews.com/world/black-sea-on-edge-two-tankers-catch-fire-in-romanian-waters-seven-sailors-missing-1792066125337",
@@ -2102,7 +2087,9 @@
    "lang": "en",
    "title": "Hidden costs of Black Sea conflict and how grain trade is being rewired",
    "titles": {
-    "en": "Hidden costs of Black Sea conflict and how grain trade is being rewired"
+    "en": "Hidden costs of Black Sea conflict and how grain trade is being rewired",
+    "ro": "Costurile ascunse ale conflictului din Marea Neagră și modul în care se reorganizează comerțul cu cereale",
+    "bg": "Скритите разходи на конфликта в Черно море и как се преструктурира търговията със зърно"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm9fSmtmV3VucmpMdFRBX0dMOFNpYUx6MzYyWVl6TVZvNjBXUWVVcmVuWGlOUmFGUllyQ1dkZkJSQnY1Z08tRkJtZkhYOG5ScXpoVUNPeHZBT2tRdDhrWWJOYTQ1cWZhdEYwOXJocDBSdHdKeFpGNzUxYWUtbzZIOHVWZTByaGVWT3pxN0VycVZCVVlkWnBkU1E4NHBaZ195bUFudHNWakJndjJGbG1aeUdMUU1oZ1VWa3U0LTRLWUxVYm1pLUFtTlZ5VG1BWlhTN204MXFlVXdqTFRnY0x0Qkt6UXhyYzlfTHc?oc=5",
@@ -11019,6 +11006,35 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3e78351dff3b",
+   "lang": "en",
+   "title": "Russia Admits Fresh Drone Strikes on Cargo Ship in Black Sea and Port in Ukraine’s Odesa Region",
+   "titles": {
+    "en": "Russia Admits Fresh Drone Strikes on Cargo Ship in Black Sea and Port in Ukraine’s Odesa Region",
+    "ro": "Rusia recunoaște noi atacuri cu drone asupra unei nave de marfă din Marea Neagră și asupra unui port din regiunea Odesa, din Ucraina",
+    "bg": "Русия признава нови удари с дронове по товарен кораб в Черно море и пристанище в област Одеса в Украйна"
+   },
+   "summary": "Russia’s Ministry of Defence has announced drone strikes against a cargo ship in the Black Sea and port infrastructure in Ukraine’s Odesa region. The information was reported on Novembe ...",
+   "url": "https://www.bgnes.com/conflicts/russia-admits-fresh-drone-strikes-on-cargo-ship-in-black-sea-and-port-in-ukraine-s-odesa-region",
+   "source": "bgnes",
+   "published": "2026-11-22T05:02:00Z",
+   "fetched": "2026-12-03T10:15:17Z",
+   "image": "https://www.bgnes.com/static/images/news/2026/11/22/25186/23139.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.lL3yOfXvtWBEJM2lKH70mw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
