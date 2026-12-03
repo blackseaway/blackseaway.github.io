@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:30:55Z",
+ "updated": "2026-12-03T13:58:48Z",
  "items": [
   {
    "id": "39c79b815c7a",
@@ -171,39 +171,6 @@
    "img_checked": true
   },
   {
-   "id": "a66420cb1435",
-   "lang": "ro",
-   "title": "Atacuri cu drone în Marea Neagră: nave comerciale lovite",
-   "titles": {
-    "ro": "Atacuri cu drone în Marea Neagră: nave comerciale lovite",
-    "en": "Drone attacks in the Black Sea: commercial vessels hit",
-    "bg": "Атаки с дронове в Черно море: ударени търговски кораби"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb2VKc3N6TXdGUG5NVjROWkxCQ2ZJblhfa1FxWVRMMzk3OFUydktaUzRHakJzZEZEb1VBSVUwZEhCb0dKZ1NuTVBSUFBXNzBrQnUzSkllX3NuMGlxRXc?oc=5",
-   "source": "Saptamana Financiara",
-   "published": "2026-12-03T04:07:38Z",
-   "fetched": "2026-12-03T08:33:19Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Ziare.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnNPYS1zQXlDSzdyWU5icVFqTm9qSzBPN3A5aTlXTDdsOVEtYmNSV2hXaHNkbnVKOHpXVmJrVE10RG1SNFp3eExuelVLTlZfT2F3cTRJOXlEOXJTelc3MEFmMDloRTI1cDhhTHYzV1ptVW1VVG92X0dqdXc5OWVSUzhUTHBEOFRQUTFlVEpleWtxSVZTblkyU3lMY9IBowFBVV95cUxNN3JQdlRrblVNWHZ4TlhkU1FwVHNOT0c2bjdEaGY3bl9CSDFTMEtjNW94cElGV0RjV0FqZ05yQy1wdXptdzJZN0lGNlpwX3pxdVRWTGd2VGl6NWJOX2JjSHptV3BQMFVTSG51dnhXYUlVY2NSa1hRMDlONkstdnJSV0ZIUUZRbDJid1lSUmdMYzV5cjBnSkJsMFpwVFk1ZnRSUVNF?oc=5"
-    },
-    {
-     "source": "Romania TV",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVBudGxVeTVMOWNSdkdSaHZsQW5aUU93RFM0RFJHZk96aUxRNlE2dDdkaXhDdWZaMXN1cjlzNG4wVkhFcGJsUDJuT0pENG1Gczh0ZVFDeWpVRlNaeHVBczB1OXNjR1hBMlhvQjRrZ1RBaDZzdXVUSDVsRGJJU0ZuRXc5ek9qaDhCUjkyeVlRd0hFRGRGdFhfazNYbDlkajJJS21YMERkbGowTXFyMll4dU1la21QYUxiSmJDRGN1ME1JYURLUzlHaFJOaXFkdE1oU3liR2VPeGZnRjJ2Y2c?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "932efd76a025",
    "lang": "bg",
    "title": "Румъния осъди атаките срещу търговски кораби в Черно море",
@@ -337,6 +304,10 @@
     {
      "source": "Sky News",
      "url": "https://news.sky.com/story/ukraine-war-russia-news-putin-nuclear-live-updates-kyiv-12541713?gsid=43f9bbfa-42f0-4833-acb5-6e16f21bad0e"
+    },
+    {
+     "source": "Sky News",
+     "url": "https://news.sky.com/story/ukraine-war-latest-estonia-russia-border-closure-europe-12541713"
     }
    ],
    "img_tried": true,
@@ -395,7 +366,171 @@
    "places": [
     "constanta"
    ],
+   "also": [
+    {
+     "source": "Saptamana Financiara",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb2VKc3N6TXdGUG5NVjROWkxCQ2ZJblhfa1FxWVRMMzk3OFUydktaUzRHakJzZEZEb1VBSVUwZEhCb0dKZ1NuTVBSUFBXNzBrQnUzSkllX3NuMGlxRXc?oc=5"
+    },
+    {
+     "source": "Ziare.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnNPYS1zQXlDSzdyWU5icVFqTm9qSzBPN3A5aTlXTDdsOVEtYmNSV2hXaHNkbnVKOHpXVmJrVE10RG1SNFp3eExuelVLTlZfT2F3cTRJOXlEOXJTelc3MEFmMDloRTI1cDhhTHYzV1ptVW1VVG92X0dqdXc5OWVSUzhUTHBEOFRQUTFlVEpleWtxSVZTblkyU3lMY9IBowFBVV95cUxNN3JQdlRrblVNWHZ4TlhkU1FwVHNOT0c2bjdEaGY3bl9CSDFTMEtjNW94cElGV0RjV0FqZ05yQy1wdXptdzJZN0lGNlpwX3pxdVRWTGd2VGl6NWJOX2JjSHptV3BQMFVTSG51dnhXYUlVY2NSa1hRMDlONkstdnJSV0ZIUUZRbDJid1lSUmdMYzV5cjBnSkJsMFpwVFk1ZnRSUVNF?oc=5"
+    },
+    {
+     "source": "Romania TV",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVBudGxVeTVMOWNSdkdSaHZsQW5aUU93RFM0RFJHZk96aUxRNlE2dDdkaXhDdWZaMXN1cjlzNG4wVkhFcGJsUDJuT0pENG1Gczh0ZVFDeWpVRlNaeHVBczB1OXNjR1hBMlhvQjRrZ1RBaDZzdXVUSDVsRGJJU0ZuRXc5ek9qaDhCUjkyeVlRd0hFRGRGdFhfazNYbDlkajJJS21YMERkbGowTXFyMll4dU1la21QYUxiSmJDRGN1ME1JYURLUzlHaFJOaXFkdE1oU3liR2VPeGZnRjJ2Y2c?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3290e3ac8d23",
+   "lang": "ro",
+   "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
+   "titles": {
+    "ro": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
+    "en": "Top EU ports. Where did the Port of Constanța rank last year?",
+    "bg": "Класация на най-важните пристанища в ЕС. На кое място се е класирало пристанището в Констанца миналата година"
+   },
+   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
+   "url": "https://www.economica.net/top-cele-mai-importante-porturi-din-ue-pe-ce-loc-s-a-aflat-portul-constanta-anul-trecut_1001491.html",
+   "source": "Economica.net",
+   "published": "2026-12-02T17:28:00Z",
+   "fetched": "2026-12-03T13:56:03Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/port-rotterdam-584934857654839485.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.iBehDZq4QHQxdXZnh2riCA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f51471bb6302",
+   "lang": "ro",
+   "title": "Cum arată topul celor mai importante porturi din UE? Constanța, pe locul 12",
+   "titles": {
+    "ro": "Cum arată topul celor mai importante porturi din UE? Constanța, pe locul 12",
+    "en": "What does the ranking of the EU’s most important ports look like? Constanța is in 12th place",
+    "bg": "Как изглежда класацията на най-важните пристанища в ЕС? Констанца е на 12-то място"
+   },
+   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
+   "url": "https://economedia.ro/cum-arata-topul-celor-mai-importante-porturi-din-ue-constanta-pe-locul-12.html",
+   "source": "Economedia.ro",
+   "published": "2026-12-02T17:19:00Z",
+   "fetched": "2026-12-03T13:56:03Z",
+   "image": "https://www.economedia.ro/wp-content/uploads/2025/08/Portul-Constanta.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.1L7WQ6nfzVuD6R1Ij7_RXQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f5b0773334bc",
+   "lang": "ro",
+   "title": "Eurostar: Portul Constanţa s-a situat pe locul 12 în Uniunea Europeană în 2025, cu 52,2 milioane de tone de marfă",
+   "titles": {
+    "ro": "Eurostar: Portul Constanţa s-a situat pe locul 12 în Uniunea Europeană în 2025, cu 52,2 milioane de tone de marfă",
+    "en": "Eurostar: The Port of Constanța ranked 12th in the European Union in 2025, handling 52.2 million tonnes of freight",
+    "bg": "Eurostar: Пристанището в Констанца се е класирало на 12-то място в Европейския съюз през 2025 г. с 52,2 милиона тона товари"
+   },
+   "summary": "Prin porturile maritime din Uniunea Europeană au trecut anul trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil, cu o creştere de 0,4% comparativ cu anul ...",
+   "url": "https://www.bursa.ro/eurostar-portul-constanta-s-a-situat-pe-locul-12-in-uniunea-europeana-in-2025-cu-52-2-milioane-de-tone-de-marfa-45852167",
+   "source": "BURSA",
+   "published": "2026-12-02T17:08:00Z",
+   "fetched": "2026-12-03T13:56:03Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/612585.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RrdGYwdAVOWcD7x67DT63g&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ad65b1c8150c",
+   "lang": "ro",
+   "title": "Rotterdam a rămas în 2025 cel mai important port maritim din UE, Constanţa se află pe locul 12",
+   "titles": {
+    "ro": "Rotterdam a rămas în 2025 cel mai important port maritim din UE, Constanţa se află pe locul 12",
+    "en": "Rotterdam remained the EU’s most important seaport in 2025, whilst Constanța ranks 12th",
+    "bg": "През 2025 г. Ротердам остава най-важното морско пристанище в ЕС, а Констанца заема 12-то място"
+   },
+   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
+   "url": "https://tvrinfo.ro/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-constanta-se-afla-pe-locul-12/",
+   "source": "TVR Info",
+   "published": "2026-12-02T16:53:00Z",
+   "fetched": "2026-12-03T13:56:03Z",
+   "image": "https://www.bing.com/th?id=ONUT.Pa4axeORJhibahSzABnd8A&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pa4axeORJhibahSzABnd8A&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Observator News",
+     "url": "https://observatornews.ro/economic/rotterdam-se-mentine-cel-mai-important-port-maritim-al-ue-pe-ce-loc-este-constanta-674299.html"
+    },
+    {
+     "source": "StiriDiaspora",
+     "url": "https://www.stiridiaspora.ro/a-mai-cazut-un-mit-rotterdam-ramane-cel-mai-mare-port-din-ue-constanta-abia-pe-locul-12_546117.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "69aa6ba2bba5",
+   "lang": "ro",
+   "title": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv",
+   "titles": {
+    "ro": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv"
+   },
+   "summary": "Rusia susține că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa. Nouă persoane au fost rănite la Harkiv ...",
+   "url": "https://evz.ro/rusia-sustine-ca-a-lovit-doua-nave-de-marfa-in-marea-neagra-in-apropiere-de-odesa-noua-persoane-au-fost-ranite-la-harkiv.html",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-02T16:29:00Z",
+   "fetched": "2026-12-03T13:56:03Z",
+   "image": "https://www.bing.com/th?id=ONUT.eQeFUzctASKn-iqF_Pbpag&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.eQeFUzctASKn-iqF_Pbpag&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGNHb0NiTHQ2RnRsY05IYnE4eGVQSHRfR3UxRnMzLU9mdUpzVG5GbGxjQnZxUkoxNmZUQW1QeXUtcDFOV2NDcHUxckxXQ0p4Q0xHdk9BSmJya2ZoQl9oR0RJcnM1MTd4WkY4VFM4VE1nT3F4bEVTV0xfWFlIaV9yYlRwZE0yR2VxV3YyMXhvT1dNRFJHeURjZnBibjlTcmUxNVdCVTg1RVZDLXRIOWx5M1ZKSTZsS2NuZ3g3VmdxTWVVWkJIaExwYkllbDVXVzcxN0FxMjdiWQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10902,114 +11037,6 @@
     "attacks",
     "shipping",
     "grain"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "a029a8c97d61",
-   "lang": "bg",
-   "title": "САЩ: Наясно сме, че Русия удари корабите в Черно море",
-   "titles": {
-    "bg": "САЩ: Наясно сме, че Русия удари корабите в Черно море",
-    "en": "US: We are aware that Russia struck the ships in the Black Sea",
-    "ro": "SUA: Suntem conștienți că Rusia a atacat navele din Marea Neagră"
-   },
-   "summary": "САЩ обяви от София на властта в България, че няма никакво съмнение, че Русия е ударила търговските кораби в Черно море. Това стана ясно от изявления на постоянният представител на САЩ в НАТО послани ...",
-   "url": "https://www.segabg.com/hot/category-bulgaria/sasht-nayasno-sme-che-rusiya-udari-korabite-cherno-more",
-   "source": "СЕГА",
-   "published": "2026-11-23T12:43:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://www.segabg.com/sites/default/files/_sega/styles/article_sega_bar/public/2026/11/natodimiturstoyanov.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "filternews",
-     "url": "https://filternews.bg/sasth-rusiya-udari-korabite-v-cherno-more/"
-    },
-    {
-     "source": "СЕГА",
-     "url": "https://www.segabg.com/hot/category-bulgaria/sasht-rusiya-udari-korabite-cherno-more"
-    }
-   ]
-  },
-  {
-   "id": "54ca5f934e4d",
-   "lang": "bg",
-   "title": "Екорискове заради войната: Превръща ли се дъното на Черно море в гробище за кораби?",
-   "titles": {
-    "bg": "Екорискове заради войната: Превръща ли се дъното на Черно море в гробище за кораби?",
-    "en": "Environmental risks caused by the war: Is the Black Sea seabed turning into a ship graveyard?",
-    "ro": "Riscuri ecologice cauzate de război: Se transformă fundul Mării Negre într-un cimitir de nave?"
-   },
-   "summary": "Най-големият проблем според учените е, че никой не знае какво е имало на борда на стотиците ударени и потънали кораби ...",
-   "url": "https://btvnovinite.bg/bulgaria/ekoriskove-zaradi-vojnata-prevrashta-li-se-danoto-na-cherno-more-v-grobishte-za-korabi.html",
-   "source": "bTV Новините",
-   "published": "2026-11-23T12:25:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.bing.com/th?id=ONUT.sTFtyqrUPWuS4MVwpOM2OA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.sTFtyqrUPWuS4MVwpOM2OA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "f961cd1cab2b",
-   "lang": "ro",
-   "title": "Luca Niculescu, interviu în Franța: Securitatea la Marea Neagră, viitorul economiei și prezența americană în România",
-   "titles": {
-    "ro": "Luca Niculescu, interviu în Franța: Securitatea la Marea Neagră, viitorul economiei și prezența americană în România",
-    "en": "Luca Niculescu, interview in France: Security in the Black Sea region, the future of the economy and the US presence in Romania",
-    "bg": "Лука Никулеску, интервю във Франция: Сигурността в Черноморския регион, бъдещето на икономиката и американското присъствие в Румъния"
-   },
-   "summary": "Luca Niculescu, prim-ministrul României, subliniază provocările economice și amenințările rusești în interviul acordat L'Express.",
-   "url": "https://www.dcnews.ro/luca-niculescu-interviu-franta-securitatea-marea-neagra_1098294.html",
-   "source": "DCNews",
-   "published": "2026-11-23T12:22:00Z",
-   "fetched": "2026-11-26T09:22:37Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/11/23/luca-niculescu-interviu-franta-securitatea-marea-neagra-5470197.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.isoTgdo5s8wX8B4vqFm5cg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "694329bb42a9",
-   "lang": "ro",
-   "title": "28 Octombrie 2026 - Încă o navă comercială atacată cu drone în apropiere de coasta Bulgariei: incendiu la bord",
-   "titles": {
-    "ro": "28 Octombrie 2026 - Încă o navă comercială atacată cu drone în apropiere de coasta Bulgariei: incendiu la bord",
-    "en": "28 October 2026 – Another commercial vessel attacked by drones off the Bulgarian coast: fire on board",
-    "bg": "28 октомври 2026 г. – Още един търговски кораб е атакуван с дронове в близост до българското крайбрежие: възникна пожар на борда"
-   },
-   "summary": "O navă comercială a fost ținta unui atac cu drone în Marea Neagră, aproape de coasta Bulgariei, miercuri, 28 octombrie, al cincilea atac de acest tip în zonă în ultima lună. Autoritățile ...",
-   "url": "https://ziare.com/cautare/ziua-armatei-in-romania-pag87",
-   "source": "Ziare.com",
-   "published": "2026-11-23T12:16:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "img_tried": true,

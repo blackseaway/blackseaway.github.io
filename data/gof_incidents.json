@@ -503,6 +503,20 @@
    "lat": 59.7574,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273342810-41581",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-03T14:01:22Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9312,
+   "lat": 59.8367,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
