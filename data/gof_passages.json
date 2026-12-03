@@ -161,6 +161,32 @@
    "name": "CORAL NORDIC",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-03T07:53:45Z",
+   "dir": "out",
+   "mmsi": "636025814",
+   "imo": "1025021",
+   "name": "HALKI I",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T07:53:47Z",
+   "dir": "out",
+   "mmsi": "636022387",
+   "imo": "9327097",
+   "name": "OLYMPIC SPIRIT",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-03T07:09:22Z",
+ "updated": "2026-12-03T07:53:33Z",
  "items": [
+  {
+   "id": "21f03ddee33f",
+   "lang": "ro",
+   "title": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
+   "titles": {
+    "ro": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
+    "en": "Russian attack in the Black Sea. Two merchant ships struck south and south-west of Odessa",
+    "bg": "Руска атака в Черно море. Два търговски кораба са били ударени на юг и югозапад от Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkFuSzczZUlfYzRhdU1oamdWT1NFTmRXaFVLblBfMWNsSktkTVFaWnczMUtvZ1B3NjZBaTZYa2JtZDFHNV9tMTBHblYtYVJ3MzZpNkxtdzVQYy03M2lOMHhTdzJkaG9XVGhROE5TNHpBV2kxSU9nOHlzVjlaWXcwMlZNNk5pdWM1NkZhb0w4S1RxazFGZFk0OWJ5cVI2RFAweWNFRlUyMTFNY2RqWlFyek4yRExZZGFlcnZQckdKa2N0UUVMNHQxbWt3?oc=5",
+   "source": "Realitatea.NET",
+   "published": "2026-12-03T07:49:00Z",
+   "fetched": "2026-12-03T07:50:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8e54443b3250",
+   "lang": "ro",
+   "title": "Reuters: Rusia anunţă că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa",
+   "titles": {
+    "ro": "Reuters: Rusia anunţă că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa",
+    "en": "Reuters: Russia announces that it has struck two cargo ships in the Black Sea, near Odessa",
+    "bg": "Ройтерс: Русия съобщава, че е поразила два товарни кораба в Черно море, в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhLZUdVMzhFQzlyZ2xxT1QxU2dEN0JqdXJXSE1kcWo1NU8yeklyXzJ3czczSGpZNlZyVWlOMlQ2Yk5ILTB4Y3k3dFJjcWJ6bWE4eGxsOUdHUFNmYlR3WWpzTEFZQ082ZXV0MndSUDUydWxsUG9ZdjBqcGZ4Y1lHVGtEQ2w0TmFSRjZsS2hjSW1POEJ0WTRUbHpwZUtYTWF2SWhSVkRjdEMyOWtpQnFnQjN6ZG96VWVzVHc?oc=5",
+   "source": "Ziarul Bursa",
+   "published": "2026-12-03T07:37:00Z",
+   "fetched": "2026-12-03T07:50:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f4438f9bb021",
    "lang": "ro",
@@ -127,30 +179,33 @@
    "img_checked": true
   },
   {
-   "id": "df1bce9e9473",
+   "id": "a485a4eb9d16",
    "lang": "bg",
-   "title": "Русия удари 2 товарни кораба в Черно море, превозващи оръжие за Украйна",
+   "title": "Министър Стоянов: Прокуратурата трябва да каже какви са дроновете, атакували кораби в Черно море",
    "titles": {
-    "bg": "Русия удари 2 товарни кораба в Черно море, превозващи оръжие за Украйна",
-    "en": "Russia struck two cargo ships in the Black Sea carrying weapons for Ukraine",
-    "ro": "Rusia a lovit două nave de marfă în Marea Neagră, care transportau arme către Ucraina"
+    "bg": "Министър Стоянов: Прокуратурата трябва да каже какви са дроновете, атакували кораби в Черно море",
+    "en": "Minister Stoyanov: The Public Prosecutor’s Office must state what type of drones attacked ships in the Black Sea",
+    "ro": "Ministrul Stoyanov: Parchetul trebuie să precizeze ce tip de drone au atacat navele din Marea Neagră"
    },
-   "summary": "Руските сили нанесоха през нощта удари по два товарни кораба, превозващи оръжия и военно оборудване за въоръжените сили на Украйна, в Черно море южно и югозападно от Одеса, съобщи руското министерство ...",
-   "url": "https://www.dennews.bg/news/2026/12/3/81609-rusiya-udari-2-tovarni-koraba-v-cherno-more-prevozvashti-orujie-za-ukraina",
-   "source": "dennews",
+   "summary": "\"Още нямаме информация дали дроновете са руски или не руски. Има досъдебно производство, информацията трябва да се търси от Военна прокуратура. Остава хипотезата, че те са руски\". Това обобщи днес ...",
+   "url": "https://www.dnevnik.bg/bulgaria/2026/12/03/4987801_ministur_stoianov_prokuraturata_triabva_da_kaje_kakvi/",
+   "source": "Дневник",
    "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-03T07:06:27Z",
-   "image": "https://www.dennews.bg/uploads/strana/voenni/VMS/goriasht-tanker-gas-husk-big.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hbQoMtZBpYUfuwl7Z4CpqQ&pid=News",
+   "fetched": "2026-12-03T07:50:47Z",
+   "image": "https://img.dnevnik.bg/shimg/zx350c_4973676.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._gNWJvjjGo9nKon5beK4Yw&pid=News",
    "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
-   "places": [
-    "odesa"
+   "places": [],
+   "also": [
+    {
+     "source": "Дневник",
+     "url": "https://www.dnevnik.bg/bulgaria/2026/12/03/4987801_ministur_stoianov_prokuraturata_triabva_da_kaje_kakvi/?ref=rss"
+    }
    ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -328,44 +383,6 @@
    "img_checked": true
   },
   {
-   "id": "a6aa130d0f12",
-   "lang": "ro",
-   "title": "Iliana Iotova, avertisment la Constanța: „Războiul s-a mutat în Marea Neagră”. România și Bulgaria pregătesc un hub de securitate maritimă",
-   "titles": {
-    "ro": "Iliana Iotova, avertisment la Constanța: „Războiul s-a mutat în Marea Neagră”. România și Bulgaria pregătesc un hub de securitate maritimă",
-    "en": "Iliana Iotova issues a warning in Constanța: “The war has moved to the Black Sea”. Romania and Bulgaria are setting up a maritime security hub",
-    "bg": "Илиана Йотова отправи предупреждение в Констанца: „Войната се премести в Черно море“. Румъния и България подготвят център за морска сигурност"
-   },
-   "summary": "Iliana Iotova spune că tot mai puține nave acostează în porturile celor două țări, de teama atacurilor și a costurilor de asigurare.",
-   "url": "https://www.cotidianul.ro/iliana-iotova-avertisment-la-constanta-razboiul-s-a-mutat-in-marea-neagra-romania-si-bulgaria-pregatesc-un-hub-de-securitate-maritima/",
-   "source": "Cotidianul",
-   "published": "2026-12-02T10:52:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5NjA0NV8zMDk2/MDQ1X0lOU1RBTlRfQ09UUk9DRU5JX0lP/VE9WQV9EQU5fMDAzX0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEuanBnJmhhc2g9/MTE3M2Q4OTk3NTRlZTgwZDlhNDEwMzY1NDQ0YTBmNzQ=.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.I0aSmv0il4EbUsV6Rd-yyg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "insurance",
-    "ports",
-    "prices"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/politica/iliana-iotova-presedinta-bulgariei-primita-de-nicusor-dan-la-cotroceni-programul-vizitei-oficiale-include-o-deplasare-la-constanta-4061413"
-    },
-    {
-     "source": "newsbucuresti",
-     "url": "https://newsbucuresti.ro/romania-si-bulgaria-pregatesc-un-hub-de-securitate-la-marea-neagra-comisia-europeana-ar-putea-aloca-50-de-milioane-de-euro/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "d3c60b7c6ff6",
    "lang": "ro",
    "title": "Președintele Nicușor Dan, întrebat despre atacurile de la Marea Neagră: \"Să nu luăm lucrurile într-o cheie catastrofică\"",
@@ -437,7 +454,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "dennews",
+     "url": "https://www.dennews.bg/news/2026/12/3/81609-rusiya-udari-2-tovarni-koraba-v-cherno-more-prevozvashti-orujie-za-ukraina"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -455,7 +477,7 @@
    "source": "TVR Info",
    "published": "2026-12-02T10:13:00Z",
    "fetched": "2026-12-02T19:08:15Z",
-   "image": "",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5NjA0NV8zMDk2/MDQ1X0lOU1RBTlRfQ09UUk9DRU5JX0lP/VE9WQV9EQU5fMDAzX0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEuanBnJmhhc2g9/MTE3M2Q4OTk3NTRlZTgwZDlhNDEwMzY1NDQ0YTBmNzQ=.jpg",
    "fallback_image": "",
    "topics": [
     "policy",
@@ -463,7 +485,20 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/iliana-iotova-avertisment-la-constanta-razboiul-s-a-mutat-in-marea-neagra-romania-si-bulgaria-pregatesc-un-hub-de-securitate-maritima/"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/iliana-iotova-presedinta-bulgariei-primita-de-nicusor-dan-la-cotroceni-programul-vizitei-oficiale-include-o-deplasare-la-constanta-4061413"
+    },
+    {
+     "source": "newsbucuresti",
+     "url": "https://newsbucuresti.ro/romania-si-bulgaria-pregatesc-un-hub-de-securitate-la-marea-neagra-comisia-europeana-ar-putea-aloca-50-de-milioane-de-euro/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -488,6 +523,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d4ec26f83926",
+   "lang": "en",
+   "title": "Russian Strikes Hit Kharkiv And Cargo Ships Near Ukraine’s Odesa",
+   "titles": {
+    "en": "Russian Strikes Hit Kharkiv And Cargo Ships Near Ukraine’s Odesa",
+    "ro": "Atacurile rusești au lovit Harkov și nave de marfă în apropierea orașului Odesa din Ucraina",
+    "bg": "Руски удари по Харков и товарни кораби край украинската Одеса"
+   },
+   "summary": "Nine people sustained minor injuries in Kharkiv as Moscow also reported attacks on two vessels carrying military supplies for Ukraine.",
+   "url": "https://www.arise.tv/russian-strikes-hit-kharkiv-and-cargo-ships-near-ukraines-odesa/",
+   "source": "Arise News",
+   "published": "2026-12-02T10:00:00Z",
+   "fetched": "2026-12-03T07:50:47Z",
+   "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2024/04/Multiple-Blasts-Hit-Ukrainian-Regions-in-Fresh-Wave-of-Russian-Missile-Strikes.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.dAld5bf9W6I6XZZEZlBd5g&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2010,7 +2072,12 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Bgonair",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDJFVjg0dXY3UkxlaThHZHhCc01YNGp2TlJvd3dYNzQzNzFSbWlObUhYSFNFbkYzaWZHWWNjMUo1TTN0SEhxM2QxcFBGcjh5SzlDMm9EWHA4Y0xxcFhVOE91ZVQ2ZmM3OF84cFpfYWFWX1ZKcjIyRzc5UWI5RGtoV0E5Q1dlUUx2bHBhbG9lS0ltMUpSQnN2Q2hiTDRjS0h2TU5QR0dmeEVsNUNiYmd2SHhkclBJN3RwYzRsRElvUFM?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -3841,6 +3908,27 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1c1bcaf10e3d",
+   "lang": "en",
+   "title": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts",
+   "titles": {
+    "en": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWZjSXRoOUhRRGhNdW85dEhDMC1hbHd4U190TnJ3NTZ0bGRlSEVEY29IZVo3cXk3NWJ6R0JJLUw1cG0yYnZHaXJLOWFDeWhucy1VdERSNGppVXBOdGxqUUdNV1ZpSnV2SGRoQ3hkOFI3T05EREs4eGtpXy1OaFQtQl9NenpOaXdidGhxZVo5Uy1BOUdQbTFCdEU5bkZCbk5KbHFlcV9yZUN5SkhkR3FNQW1MY1hkdmMtQmpPT2dDTDFNNVAxQjBF?oc=5",
+   "source": "INDIA New England News",
+   "published": "2026-11-28T19:45:15Z",
+   "fetched": "2026-12-03T07:50:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10945,102 +11033,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONmcwRHRFWGNWSkFDZHJ0bHNIUjVKOVR6c1ZHaTJQNEM5djZLaElLQWRLR0tDaHBvcGRQclJwb3ZhUEJMUWo0NjRCdGV1eEtuS0xBUGtlUV8td1FXaWswT2VKQnpad0U5LVU2MUtLXzI5MzVESjBOU2JzN0JybXVFVHVER2lCaml6cFFtby1MUUc0UW9aZkNHekFZVk1UOW56Nm11SmhDMm9ySUwtZml6V2k5Tm93ajh5dUlIZmpFNFpieDk4eDUtRXVwbXBLTGRhajBzRw?oc=5"
     }
    ]
-  },
-  {
-   "id": "a7adbc4aa545",
-   "lang": "en",
-   "title": "Escalating Black Sea shipping attacks fuel global food insecurity: UN officials",
-   "titles": {
-    "en": "Escalating Black Sea shipping attacks fuel global food insecurity: UN officials",
-    "ro": "Intensificarea atacurilor asupra transportului maritim din Marea Neagră agravează insecuritatea alimentară la nivel mondial: oficiali ai ONU",
-    "bg": "Засилващите се нападения срещу кораби в Черно море подхранват глобалната продоволствена несигурност: представители на ООН"
-   },
-   "summary": "\"Grain silos in Ukraine and Poland are full, while families in Somalia, Sudan, and South Sudan suffer catastrophic hunger,\" says the World Food Program.",
-   "url": "https://www.trtworld.com/article/2ab74ee58592",
-   "source": "TRT World",
-   "published": "2026-11-23T09:33:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/23/6b0478b569b19f8dd5343740/original/2f91a29e-ce97-4edf-91f7-077c7706cb68-1795455157955.JPG?width=1080&format=jpg&quality=80",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Yeni Safak English",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNC1uWkdkRzlGZWZUZjdLdldUckpuRGZldnZ0Rnd1Qi1ubDROc1U1WU5uNTBkcWpGRUpycXJKSUROVF9wV1FDN1NHT0NBWi13aUNIZUxPMlh6OXR1NzRQNzRNdUF0eFRMOVk4N3JXcmpZWmtybDQzWmY4VlBwN0RFVnFNa1lZUzc5eWJyWm5LVlBRLWVVX0dBM3JLbDBjQ3luWVJxR3dKNFEyaVU?oc=5"
-    },
-    {
-     "source": "巴士的報",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnJ5MWVxNmpvMEcyelFQNThZcDBUYlpXdXd6TEIzTnZrUjVCWk9OVWZTMnRYZ29pQnlUR3hpY1VMRzJKTGZRa0Z5ZEEyT3NPNVh2OTBZbWVkWVJUcmFWZjFISGdrNkVwR1dtQWp4LVpqTTg2dFctaHpCc1ZQcHN6NXZIUEU5S2dmV2gzZjVSYW9Qbmh6bkFJY21CRHVDLUdBZTN2STNmX3UybHhTMzNHMlBzNXdHSndZU1ZGSA?oc=5"
-    },
-    {
-     "source": "Bastille Post",
-     "url": "https://www.bastillepost.com/global/article/6393269-un-official-warns-escalating-black-sea-attacks-drive-food-insecurity"
-    },
-    {
-     "source": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcDlHMlhwblNDUDZGc2ZsWTA1eVVmUU1SMUp1aGRZdXFfNjNFYUNtVWl5YzZYdTB2b3NEd3paampIZ3JnZkdHMzBoZHJUZWs2NlhYVjBiZ1V4UUdTYUJQd1J6Wl93al9mSTZqOU5jUEo5V2dPM1NrVXc3Y2JxZ2xqN1JiVDNUVUpOd0Y1TWdzU0JMTDkwTHpLNTQ1V00zOEVsMTZuQWlaaUZxMi1EQUk1UFk4alhQMjFuZ2lwSUdnTGpqcmJ1?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "72061c3edc5d",
-   "lang": "bg",
-   "title": "Заплахите за сигурността по източния фланг на Европа и атаките в Черно море бяха обсъдени в ...",
-   "titles": {
-    "bg": "Заплахите за сигурността по източния фланг на Европа и атаките в Черно море бяха обсъдени в ...",
-    "en": "Security threats on Europe’s eastern flank and the attacks in the Black Sea were discussed at ...",
-    "ro": "Amenințările la adresa securității pe flancul estic al Europei și atacurile din Marea Neagră au fost discutate în ..."
-   },
-   "summary": "Заплахите за сигурността по източния фланг на Европа и атаките в Черно море бяха в дебатите в Европейския парламент. От Страсбург българските представители призоваха за по-голяма подкрепа и ...",
-   "url": "https://darik.bg/zaplahite-za-sigurnostta-po-iztochnia-flang-na-evropa-i-atakite-v-cherno-more-baha-obsadeni-v-evropeiskia-parlament~553306.html",
-   "source": "darik",
-   "published": "2026-11-23T09:23:14Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://darik.bg/media/830/gettyimages-501731976-2-~1.og.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.jt5ZrQ6znhV7iPQhIL5nXg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "BurgasMedia",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGtqWWJaTU0wTzlMQTNWUFJ5eS1xM2s1a1dhRDVCeXB5dE9KV0gxWVN4MThsb0dOcWNRaUVKVDJoRWFWYU93RHY1YkNMQ19IN1ZDSzh0eFZ4MWQzVnRwM0V2MjdPNVBvdHZycDZpZm5iMzNSU2lHM2hDMGRrSV9VMjdBVU02LXVHQjhBbDhDTW8wOUM2LXZUdVd4cVZWU0d5RWFYRV9JR0szWjFHMzlpX2NxNGFKRTlXMjNhN9IBwgFBVV95cUxPenpPYVRleHAtN3VkZEJOYVlfdFRXVUQ2ZDEzYlhCWWwxT1JMcC03OVh3WXg5N0NkcTRVZDJqclVLTk1hSW5lNlFwQl9XbFhYS2F6UzJTWDMyMWdUWWVmVXhXalVaWGVSNFNaNmhsaWNXZDRWeDJBb1hDbl90dW5kbVpsQmIzeVBUaklFVWpFWl9ZZHFrelJFQ3NYb0NZdXNha3NCamJrVW92Nm1ZaE5zZlVhME1yTFpJVWJqLTE4SWFldw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cb72cb420fcc",
-   "lang": "bg",
-   "title": "Министър Стоянов и посланикът на САЩ в НАТО Матю Уитакър обсъдиха ситуацията в Черно море - Maritime.bg",
-   "titles": {
-    "bg": "Министър Стоянов и посланикът на САЩ в НАТО Матю Уитакър обсъдиха ситуацията в Черно море - Maritime.bg",
-    "en": "Minister Stoyanov and the US Ambassador to NATO, Matthew Whitaker, discussed the situation in the Black Sea - Maritime.bg",
-    "ro": "Ministrul Stoyanov și ambasadorul SUA la NATO, Matthew Whitaker, au discutat despre situația din Marea Neagră - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LMHNVRU5HWFB3VGkxOUs3Q2pJUjFlOFFtOTZYVm9PVThmYUJabmphZ2IyWE1hdE1wVWstY3dpWmdOMHh4LWc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-11-23T09:13:59Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
   }
  ]
 }
