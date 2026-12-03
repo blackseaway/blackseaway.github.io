@@ -41,7 +41,7 @@
       <details class="gof-layers" open><summary>{{ g.layers }}</summary>
         {% for k in ['gate','ferry','cables','ports','jam','sea'] %}<label><input type="checkbox" data-layer="{{ k }}" {% if k not in ['jam','sea'] %}checked{% endif %}> {{ g['l_' ~ k] }}</label>{% endfor %}
       </details>
-      <div class="gof-legend"><span class="dot red"></span>{{ g.tiers.red }} 61–100 <span class="dot yellow"></span>{{ g.tiers.yellow }} 31–60 <span class="dot green"></span>{{ g.tiers.green }} 0–30</div>
+      <div class="gof-legend"><span class="dot red"></span>{{ g.tiers.red }} 60–100 <span class="dot yellow"></span>{{ g.tiers.yellow }} 30–59 <span class="dot green"></span>{{ g.tiers.green }} 0–29</div>
     </div>
     <aside class="gof-feed" aria-label="{{ g.alerts }}">
       <h2>{{ g.alerts }}</h2>
@@ -70,8 +70,8 @@
     <p>{{ g.how_text }}</p>
     <details class="gof-weights" open><summary>{{ g.weights_title }}</summary>
       <table class="data"><tbody id="gof-weights"></tbody></table>
-      <p><span class="badge tier-red">61+</span> {{ g.floor_red }}</p>
-      <p><span class="badge tier-yellow">31+</span> {{ g.floor_yellow }}</p>
+      <p><span class="badge tier-red">60+</span> {{ g.floor_red }}</p>
+      <p><span class="badge tier-yellow">30+</span> {{ g.floor_yellow }}</p>
     </details>
     <h3>{{ g.method_title }}</h3>
     <ul>{% for m in g.method %}<li>{{ m }}</li>{% endfor %}</ul>

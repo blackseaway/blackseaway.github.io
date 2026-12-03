@@ -461,7 +461,7 @@ def write_public(cfg, state, archive, passages, jamming, now):
         outs = [p for p in passages["items"] if p["t"] >= lo and p["dir"] == "out"]
         laden_unins = [p for p in outs if p.get("laden") and p.get("ig_pi") is not True]
         red_ships = sum(1 for v in vessels.values() if v.get("tier") == "red" and (v.get("last_seen") or "") >= lo)
-        return {"red_ships": red_ships, "laden": sum(1 for p in outs if p.get("laden")), "entries": len(ins), "entries_risky": sum(1 for p in ins if p["score"] >= 31),
+        return {"red_ships": red_ships, "laden": sum(1 for p in outs if p.get("laden")), "entries": len(ins), "entries_risky": sum(1 for p in ins if p["score"] >= 30),
                 "entries_red": sum(1 for p in ins if p["tier"] == "red"),
                 "laden_uninsured": len(laden_unins),
                 "laden_uninsured_t": sum(int(p["dwt"] * 0.9) for p in laden_unins if p.get("dwt")),
@@ -475,7 +475,7 @@ def write_public(cfg, state, archive, passages, jamming, now):
            "telegram": cfg.get("telegram_channel", "")}
     tracks = {}
     for v in vessels.values():
-        if (v.get("score") or 0) >= 31 or (v.get("ts") and now - v["ts"] < 12 * 3600):
+        if (v.get("score") or 0) >= 30 or (v.get("ts") and now - v["ts"] < 12 * 3600):
             tracks[v["mmsi"]] = [[p[0], p[1], p[2], p[5]] for p in v["track"]]
     out = CACHE / "public"
     out.mkdir(parents=True, exist_ok=True)

@@ -267,7 +267,7 @@
    "rss": "Alerts feed (RSS) – also works with free RSS-to-email services",
    "telegram": "Telegram channel",
    "how_title": "How the risk score works",
-   "how_text": "Every ship gets 0–100 points from open data. Facts we cannot confirm (for example insurance or ice class) add no points and are shown as “no data”. 0–30 Low, 31–60 Elevated, 61–100 Critical.",
+   "how_text": "Every ship gets 0–100 points from open data. Facts we cannot confirm (for example insurance or ice class) add no points and are shown as “no data”. 0–29 Low, 30–59 Elevated, 60–100 Critical.",
    "points": "points",
    "method_title": "What the monitor detects",
    "method": [
@@ -300,8 +300,8 @@
     "other": "Other sanctions list"
    },
    "weights_title": "Exact scoring table",
-   "floor_red": "A ship under EU, US or UK sanctions is always Critical (at least 61), because these sanctions have direct legal effect in the region.",
-   "floor_yellow": "A ship listed only in the Ukrainian register or on other lists is at least Elevated (31); it becomes Critical only together with other risk factors.",
+   "floor_red": "A ship under EU, US or UK sanctions is always Critical (at least 60), because these sanctions have direct legal effect in the region.",
+   "floor_yellow": "A ship listed only in the Ukrainian register or on other lists is at least Elevated (30); it becomes Critical only together with other risk factors.",
    "live_on": "Live AIS (Fintraffic)",
    "live_off": "Hourly snapshot",
    "copy_link": "Copy link to this ship",
@@ -581,7 +581,7 @@
    "rss": "Flux de alerte (RSS) – merge și cu servicii gratuite RSS-pe-email",
    "telegram": "Canal Telegram",
    "how_title": "Cum se calculează scorul de risc",
-   "how_text": "Fiecare navă primește 0–100 de puncte din date deschise. Faptele pe care nu le putem confirma (de exemplu asigurarea sau clasa de gheață) nu adaugă puncte și apar ca „fără date”. 0–30 Scăzut, 31–60 Ridicat, 61–100 Critic.",
+   "how_text": "Fiecare navă primește 0–100 de puncte din date deschise. Faptele pe care nu le putem confirma (de exemplu asigurarea sau clasa de gheață) nu adaugă puncte și apar ca „fără date”. 0–29 Scăzut, 30–59 Ridicat, 60–100 Critic.",
    "points": "puncte",
    "method_title": "Ce detectează monitorul",
    "method": [
@@ -614,8 +614,8 @@
     "other": "Altă listă de sancțiuni"
    },
    "weights_title": "Tabelul exact al punctajului",
-   "floor_red": "O navă sub sancțiuni UE, SUA sau britanice este mereu Critică (cel puțin 61), deoarece aceste sancțiuni au efect juridic direct în regiune.",
-   "floor_yellow": "O navă aflată doar în registrul ucrainean sau pe alte liste este cel puțin Ridicată (31); devine Critică doar împreună cu alți factori de risc.",
+   "floor_red": "O navă sub sancțiuni UE, SUA sau britanice este mereu Critică (cel puțin 60), deoarece aceste sancțiuni au efect juridic direct în regiune.",
+   "floor_yellow": "O navă aflată doar în registrul ucrainean sau pe alte liste este cel puțin Ridicată (30); devine Critică doar împreună cu alți factori de risc.",
    "live_on": "AIS live (Fintraffic)",
    "live_off": "Instantaneu orar",
    "copy_link": "Copiază linkul navei",
@@ -895,7 +895,7 @@
    "rss": "Поток със сигнали (RSS) – работи и с безплатни услуги RSS-към-имейл",
    "telegram": "Telegram канал",
    "how_title": "Как се изчислява оценката на риска",
-   "how_text": "Всеки кораб получава 0–100 точки от отворени данни. Факти, които не можем да потвърдим (например застраховка или ледови клас), не добавят точки и са отбелязани „няма данни“. 0–30 Нисък, 31–60 Повишен, 61–100 Критичен.",
+   "how_text": "Всеки кораб получава 0–100 точки от отворени данни. Факти, които не можем да потвърдим (например застраховка или ледови клас), не добавят точки и са отбелязани „няма данни“. 0–29 Нисък, 30–59 Повишен, 60–100 Критичен.",
    "points": "точки",
    "method_title": "Какво засича мониторът",
    "method": [
@@ -928,8 +928,8 @@
     "other": "Друг санкционен списък"
    },
    "weights_title": "Точна таблица с точките",
-   "floor_red": "Кораб под санкции на ЕС, САЩ или Великобритания винаги е Критичен (поне 61), защото тези санкции имат пряко правно действие в региона.",
-   "floor_yellow": "Кораб само в украинския регистър или в други списъци е поне Повишен (31); става Критичен само заедно с други рискови фактори.",
+   "floor_red": "Кораб под санкции на ЕС, САЩ или Великобритания винаги е Критичен (поне 60), защото тези санкции имат пряко правно действие в региона.",
+   "floor_yellow": "Кораб само в украинския регистър или в други списъци е поне Повишен (30); става Критичен само заедно с други рискови фактори.",
    "live_on": "AIS на живо (Fintraffic)",
    "live_off": "Почасова снимка",
    "copy_link": "Копирай връзката към кораба",
@@ -1076,7 +1076,7 @@
    "rss": "Hälytyssyöte (RSS) – toimii myös ilmaisten RSS-sähköpostipalvelujen kanssa",
    "telegram": "Telegram-kanava",
    "how_title": "Miten riskipisteet lasketaan",
-   "how_text": "Jokainen alus saa 0–100 pistettä avoimista tiedoista. Tietoja, joita emme voi vahvistaa (esimerkiksi vakuutus tai jääluokka), ei pisteytetä, ja ne näytetään merkinnällä ”ei tarkistettu”. 0–30 Matala, 31–60 Kohonnut, 61–100 Kriittinen.",
+   "how_text": "Jokainen alus saa 0–100 pistettä avoimista tiedoista. Tietoja, joita emme voi vahvistaa (esimerkiksi vakuutus tai jääluokka), ei pisteytetä, ja ne näytetään merkinnällä ”ei tarkistettu”. 0–29 Matala, 30–59 Kohonnut, 60–100 Kriittinen.",
    "points": "pistettä",
    "method_title": "Mitä monitori havaitsee",
    "method": [
@@ -1107,8 +1107,8 @@
     "other": "Muu pakotelista"
    },
    "weights_title": "Tarkka pisteytystaulukko",
-   "floor_red": "EU:n, USA:n tai Ison-Britannian pakotteiden alainen alus on aina Kriittinen (vähintään 61), koska näillä pakotteilla on suora oikeusvaikutus alueella.",
-   "floor_yellow": "Vain Ukrainan rekisterissä tai muilla listoilla oleva alus on vähintään Kohonnut (31); Kriittiseksi se nousee vain muiden riskitekijöiden kanssa.",
+   "floor_red": "EU:n, USA:n tai Ison-Britannian pakotteiden alainen alus on aina Kriittinen (vähintään 60), koska näillä pakotteilla on suora oikeusvaikutus alueella.",
+   "floor_yellow": "Vain Ukrainan rekisterissä tai muilla listoilla oleva alus on vähintään Kohonnut (30); Kriittiseksi se nousee vain muiden riskitekijöiden kanssa.",
    "live_on": "Live AIS (Fintraffic)",
    "live_off": "Tuntikohtainen tilannekuva",
    "copy_link": "Kopioi linkki alukseen",
@@ -1252,7 +1252,7 @@
    "rss": "Hoiatuste voog (RSS) – töötab ka tasuta RSS-e-posti teenustega",
    "telegram": "Telegrami kanal",
    "how_title": "Kuidas riskiskoor arvutatakse",
-   "how_text": "Iga laev saab avatud andmete põhjal 0–100 punkti. Fakte, mida me ei saa kinnitada (näiteks kindlustus või jääklass), ei punktita ja need on märgitud „kontrollimata“. 0–30 Madal, 31–60 Kõrgenenud, 61–100 Kriitiline.",
+   "how_text": "Iga laev saab avatud andmete põhjal 0–100 punkti. Fakte, mida me ei saa kinnitada (näiteks kindlustus või jääklass), ei punktita ja need on märgitud „kontrollimata“. 0–29 Madal, 30–59 Kõrgenenud, 60–100 Kriitiline.",
    "points": "punkti",
    "method_title": "Mida monitor tuvastab",
    "method": [
@@ -1283,8 +1283,8 @@
     "other": "Muu sanktsiooninimekiri"
    },
    "weights_title": "Täpne punktitabel",
-   "floor_red": "ELi, USA või Ühendkuningriigi sanktsioonide all olev laev on alati Kriitiline (vähemalt 61), sest neil sanktsioonidel on piirkonnas otsene õiguslik mõju.",
-   "floor_yellow": "Ainult Ukraina registris või muudes nimekirjades olev laev on vähemalt Kõrgenenud (31); Kriitiliseks tõuseb see ainult koos teiste riskiteguritega.",
+   "floor_red": "ELi, USA või Ühendkuningriigi sanktsioonide all olev laev on alati Kriitiline (vähemalt 60), sest neil sanktsioonidel on piirkonnas otsene õiguslik mõju.",
+   "floor_yellow": "Ainult Ukraina registris või muudes nimekirjades olev laev on vähemalt Kõrgenenud (30); Kriitiliseks tõuseb see ainult koos teiste riskiteguritega.",
    "live_on": "Live AIS (Fintraffic)",
    "live_off": "Tunnine hetktõmmis",
    "copy_link": "Kopeeri laeva link",

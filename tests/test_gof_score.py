@@ -68,10 +68,10 @@ class Scoring(unittest.TestCase):
         self.assertEqual(g.score_vessel({"ship_type": 70, "build_year": 1990}, CFG, 6, 2026)[0], 0)
 
     def test_tiers(self):
-        self.assertEqual(g.tier(30), "green")
-        self.assertEqual(g.tier(31), "yellow")
-        self.assertEqual(g.tier(60), "yellow")
-        self.assertEqual(g.tier(61), "red")
+        self.assertEqual(g.tier(29), "green")
+        self.assertEqual(g.tier(30), "yellow")
+        self.assertEqual(g.tier(59), "yellow")
+        self.assertEqual(g.tier(60), "red")
 
 
 class Geometry(unittest.TestCase):

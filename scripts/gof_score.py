@@ -102,12 +102,12 @@ def destination_port(dest: str, ports) -> str | None:
     return None
 
 
-SANCTIONED_FLOOR = 61
-LISTED_FLOOR = 31
+SANCTIONED_FLOOR = 60
+LISTED_FLOOR = 30
 
 
 def tier(score: int) -> str:
-    return "red" if score >= 61 else "yellow" if score >= 31 else "green"
+    return "red" if score >= 60 else "yellow" if score >= 30 else "green"
 
 
 def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[dict]]:
