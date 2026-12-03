@@ -1,23 +1,23 @@
-[fetch]  21/ 29 kept  Google News en
+[fetch]  21/ 31 kept  Google News en
 [fetch]  11/ 24 kept  Google News en
 [fetch]   9/ 18 kept  Google News en
-[fetch]   4/ 26 kept  Google News en
+[fetch]   4/ 27 kept  Google News en
 [fetch]  20/ 30 kept  Google News en
 [fetch]   1/  8 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20tanker%20drone%20when%3A7d&hl=en-: HTTP Error 429: Too Many Requests
-[fetch]  13/ 27 kept  Google News ro
-[fetch]   3/  4 kept  Google News ro
-[fetch] FAIL https://news.google.com/rss/search?q=%22Marea%20Neagr%C4%83%22%20min%C4%83%20nav%C4%83%20w: HTTP Error 429: Too Many Requests
+[fetch]  11/ 52 kept  Google News en
+[fetch]  18/ 49 kept  Google News ro
+[fetch]   3/  6 kept  Google News ro
+[fetch]   4/ 19 kept  Google News ro
 [fetch]   5/  6 kept  Google News ro
-[fetch]  15/ 57 kept  Google News bg
-[fetch]   8/ 18 kept  Google News bg
+[fetch]   9/ 27 kept  Google News bg
+[fetch]   9/ 19 kept  Google News bg
 [fetch]   1/  4 kept  Google News bg
 [fetch]   1/  6 kept  Google News en
 [fetch]   2/  4 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch]   0/  9 kept  Google News en
+[fetch]   0/  8 kept  Google News en
 [fetch]   0/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
@@ -30,58 +30,59 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   1/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   4/275 kept  Digi24
+[fetch]   4/276 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
 [fetch]   1/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
-[fetch]  12/ 12 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
-[fetch]   2/ 12 kept  Bing News en
+[fetch]   3/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
 [fetch]   5/ 12 kept  Bing News ro
-[fetch]  10/ 12 kept  Bing News ro
-[fetch]  10/ 12 kept  Bing News bg
-[fetch]   6/ 11 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   5/ 10 kept  Bing News en
+[fetch]   0/  0 kept  Bing News ro
+[fetch]   0/  0 kept  Bing News bg
+[fetch]   0/  0 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
+[fetch]   4/  9 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]   3/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   9/ 11 kept  Bing News bg
-[fetch]   7/ 11 kept  Bing News bg
-[fetch]   5/  6 kept  Bing News bg
-[fetch]   7/ 11 kept  Bing News en
+[fetch]   0/  0 kept  Bing News ro
+[fetch]   0/  0 kept  Bing News bg
+[fetch]   0/  0 kept  Bing News bg
+[fetch]   0/  0 kept  Bing News bg
+[fetch]   0/  0 kept  Bing News en
 [fetch]   2/  7 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   4/ 12 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
+[fetch]   5/ 12 kept  Bing News en
+[fetch]   7/ 11 kept  Bing News en
+[fetch]   0/  0 kept  Bing News ro
 [fetch]   5/ 12 kept  Bing News ro
-[fetch]   4/ 12 kept  Bing News ro
-[fetch]   5/ 10 kept  Bing News bg
-[fetch]   7/ 11 kept  Bing News bg
+[fetch]   6/ 11 kept  Bing News bg
+[fetch]   0/  0 kept  Bing News bg
 [fetch]   3/ 10 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   1/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  9 kept  Bing News en
+[fetch]   0/ 10 kept  Bing News en
+[fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[images] Sky News: HTTP Error 403: Forbidden
-[images] 0/1 pictures found
-[images] verified 2: 1 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 193060 chars
-[news] +15 new, 400 total, 28 from the last 24 h, newest 2026-12-03T09:04:30Z
-[weather] 8/8 ports updated
+[images] 0/0 pictures found
+[images] verified 2: 0 usable on the site
+[deepl] translated 8 headlines, used this month ≈ 193564 chars
+[news] +7 new, 400 total, 29 from the last 24 h, newest 2026-12-03T09:04:30Z
+[weather] odesa: <urlopen error _ssl.c:994: The handshake operation timed out>
+[weather] danube: <urlopen error _ssl.c:994: The handshake operation timed out>
+[weather] 6/8 ports updated
 Ran 13 tests in 0.001s
 
 OK
-[gof] digitraffic: 980 positions, 881 vessel records
-[gof] tracked 88 vessels in the Gulf now (5 red), 0 new incidents, feed ok=True (median age 1.7 min)
+[gof] digitraffic: 983 positions, 882 vessel records
+[gof] tracked 89 vessels in the Gulf now (5 red), 1 new incidents, feed ok=True (median age 2.1 min)

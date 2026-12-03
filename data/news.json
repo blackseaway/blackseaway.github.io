@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:39:53Z",
+ "updated": "2026-12-03T09:46:28Z",
  "items": [
   {
    "id": "4088d398ce92",
@@ -28,19 +28,19 @@
    "img_checked": true
   },
   {
-   "id": "fd9160dbf72f",
+   "id": "da745b8eeb6a",
    "lang": "ro",
-   "title": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa",
+   "title": "Două nave de marfă, lovite de forțele ruse în apropiere de Odesa",
    "titles": {
-    "ro": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa",
-    "en": "New attacks in the Black Sea! Russia announces it has struck two cargo ships near Odessa",
-    "bg": "Нови атаки в Черно море! Русия съобщава, че е поразила два товарни кораба в близост до Одеса"
+    "ro": "Două nave de marfă, lovite de forțele ruse în apropiere de Odesa",
+    "en": "Two cargo ships struck by Russian forces near Odessa",
+    "bg": "Два товарни кораба, ударени от руските сили в близост до Одеса"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5",
-   "source": "Constanta TV",
-   "published": "2026-12-03T07:54:06Z",
-   "fetched": "2026-12-03T08:33:19Z",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5",
+   "source": "ZiarulNational",
+   "published": "2026-12-03T08:34:00Z",
+   "fetched": "2026-12-03T09:43:38Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -50,12 +50,7 @@
    "places": [
     "odesa"
    ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    }
-   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -85,6 +80,14 @@
     {
      "source": "Stirile KANAL D",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5"
+    },
+    {
+     "source": "Constanta TV",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5"
+    },
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
     }
    ],
    "img_checked": true
@@ -141,7 +144,9 @@
    "lang": "ro",
    "title": "Atacuri cu drone în Marea Neagră: nave comerciale lovite",
    "titles": {
-    "ro": "Atacuri cu drone în Marea Neagră: nave comerciale lovite"
+    "ro": "Atacuri cu drone în Marea Neagră: nave comerciale lovite",
+    "en": "Drone attacks in the Black Sea: commercial vessels hit",
+    "bg": "Атаки с дронове в Черно море: ударени търговски кораби"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb2VKc3N6TXdGUG5NVjROWkxCQ2ZJblhfa1FxWVRMMzk3OFUydktaUzRHakJzZEZEb1VBSVUwZEhCb0dKZ1NuTVBSUFBXNzBrQnUzSkllX3NuMGlxRXc?oc=5",
@@ -152,6 +157,30 @@
    "fallback_image": "",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "932efd76a025",
+   "lang": "bg",
+   "title": "Румъния осъди атаките срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "Румъния осъди атаките срещу търговски кораби в Черно море",
+    "en": "Romania has condemned the attacks on merchant ships in the Black Sea",
+    "ro": "România a condamnat atacurile împotriva navelor comerciale din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDM2U1drc1JfclJMa0RNU2c1ZkVFcExiV05UM3RxTG5ybmxlOTUtWXdxVFdmYzhWVFVzM2poRDR1di01NnJZR1ZjS2xPRHkwaFN0S0ZmdmxSWFlGLWdTdmdZR0JXNWJVYmdncUlVX01ndGsyTkhQVEZYaWVFdFdKd2N6dTZGOGR3S1RHYnItRDU4UEJadl9odWRsY3c?oc=5",
+   "source": "БТА",
+   "published": "2026-12-03T03:28:40Z",
+   "fetched": "2026-12-03T09:43:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
     "shipping"
    ],
    "places": [],
@@ -900,7 +929,9 @@
    "lang": "en",
    "title": "Russia says it struck vessel with cargo for Ukrainian military in Black Sea",
    "titles": {
-    "en": "Russia says it struck vessel with cargo for Ukrainian military in Black Sea"
+    "en": "Russia says it struck vessel with cargo for Ukrainian military in Black Sea",
+    "ro": "Rusia afirmă că a lovit o navă care transporta încărcătură destinată armatei ucrainene în Marea Neagră",
+    "bg": "Русия твърди, че е нанесла удар по кораб с товар за украинската армия в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5tdHRRVHoxTUtMRUtpUzhGWWRiYVQ2bzlKR0d0Wi1OeEg4c1JEeVdpbzRxbG9mdE1CU01GRk11ejgyczA1SDI4SHVMYlB6TVBjZ3NFUXR2aTJhSVpMcEFvYURjdDhWXzllYldQeTRiS3RuU2RMNVM2aS04M0h3bTd6UnFMa1ZyRTRDekZzaVpZTTVGSnJBeVlMcGJyYjRnUlZZMmx3S1d0NUd5SHhaczlORW1oUdIBVkFVX3lxTE9vWjZWaGhoWE5CRGR5ekJiUUc0ZW9GZjJ2Z0NWUE8yazhyaEVFdVROYXRmU0l4SHJzcUNhaWlla0hzRllzZ3B0SFJ2Wk5mV053bWhGTVRB?oc=5",
@@ -10942,29 +10973,6 @@
    ],
    "places": [],
    "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a03f3f2d691c",
-   "lang": "bg",
-   "title": "Възраждане: Кризата в Черно море застрашава хиляди работни места в корабния бранш - Maritime.bg",
-   "titles": {
-    "bg": "Възраждане: Кризата в Черно море застрашава хиляди работни места в корабния бранш - Maritime.bg",
-    "en": "Vazrazhdane: The crisis in the Black Sea threatens thousands of jobs in the shipping industry - Maritime.bg",
-    "ro": "Vazrazhdane: Criza din Marea Neagră pune în pericol mii de locuri de muncă în sectorul naval - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rUTVNVmdwOUVkb3ROQXBVYWdwcTVkWmhVUDNBT1RRNW8wU2NkWjJLRmc2UWxBSWdsLWlQWVlWc0pFTm1zeHc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-11-23T12:05:57Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }

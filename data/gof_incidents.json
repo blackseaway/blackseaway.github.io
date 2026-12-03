@@ -433,6 +433,20 @@
    "lat": 59.7086,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273357610-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T09:52:01Z",
+   "mmsi": "273357610",
+   "imo": "8915548",
+   "name": "RYAZAN",
+   "score": 30,
+   "tier": "yellow",
+   "lon": 28.5084,
+   "lat": 59.8972,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
