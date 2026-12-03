@@ -255,20 +255,39 @@
   const strip = (h) => { const d = document.createElement("div"); d.innerHTML = h || ""; return d.textContent.trim(); };
   async function commonsPhoto(imo) {
     const api = "https://commons.wikimedia.org/w/api.php?format=json&origin=*&action=query";
-    const files = async (cat) => {
-      const r = await (await fetch(`${api}&generator=categorymembers&gcmtitle=${encodeURIComponent(cat)}&gcmtype=file&gcmlimit=10` +
-        `&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=640`)).json();
-      return Object.values((r.query || {}).pages || {}).filter((p) => p.imageinfo && /\.(jpe?g|png|webp)$/i.test(p.title));
-    };
+    const ii = "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=640";
+    const pick = (r) => Object.values(((r || {}).query || {}).pages || {})
+      .filter((p) => p.imageinfo && /\.(jpe?g|png|webp)$/i.test(p.title))
+      .sort((a, b) => (a.index || 0) - (b.index || 0));
+    const get = async (u) => { try { return await (await fetch(u)).json(); } catch (e) { return null; } };
+    const inCat = async (cat) => pick(await get(`${api}&generator=categorymembers&gcmtitle=${encodeURIComponent(cat)}&gcmtype=file&gcmlimit=10${ii}`));
+    let list = [];
+    // 1) Commons category "IMO nnnnnnn" and its sub-categories (usually named after the ship)
     const cat = `Category:IMO ${imo}`;
-    let list = await files(cat);
-    if (!list.length) { // photos are often in a sub-category named after the ship
-      const r = await (await fetch(`${api}&list=categorymembers&cmtitle=${encodeURIComponent(cat)}&cmtype=subcat&cmlimit=3`)).json();
-      for (const c of ((r.query || {}).categorymembers || [])) { list = await files(c.title); if (list.length) break; }
+    list = await inCat(cat);
+    if (!list.length) {
+      const r = await get(`${api}&list=categorymembers&cmtitle=${encodeURIComponent(cat)}&cmtype=subcat&cmlimit=5`);
+      for (const c of (((r || {}).query || {}).categorymembers || [])) { list = await inCat(c.title); if (list.length) break; }
+    }
+    // 2) Wikidata item with this IMO number (property P458) and its image (P18) or Commons category (P373)
+    if (!list.length) {
+      const q = await get(`https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent("haswbstatement:P458=" + imo)}&format=json&origin=*`);
+      const qid = ((((q || {}).query || {}).search || [])[0] || {}).title;
+      if (qid) {
+        const e = await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${qid}&format=json&origin=*`);
+        const cl = (e || {}).claims || {};
+        const val = (p) => ((((cl[p] || [])[0] || {}).mainsnak || {}).datavalue || {}).value;
+        if (val("P18")) list = pick(await get(`${api}&titles=${encodeURIComponent("File:" + val("P18"))}${ii}`));
+        if (!list.length && val("P373")) list = await inCat("Category:" + val("P373"));
+      }
+    }
+    // 3) full-text search of Commons file pages for the IMO number
+    if (!list.length) {
+      list = pick(await get(`${api}&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=${encodeURIComponent('"' + imo + '"')}${ii}`));
     }
     if (!list.length) return null;
-    const ii = list[list.length - 1].imageinfo[0], md = ii.extmetadata || {};
-    return { src: ii.thumburl || ii.url, link: ii.descriptionurl,
+    const f = list[0].imageinfo[0], md = f.extmetadata || {};
+    return { src: f.thumburl || f.url, link: f.descriptionurl,
       credit: [strip((md.Artist || {}).value), (md.LicenseShortName || {}).value, "Wikimedia Commons"].filter(Boolean).join(" · ") };
   }
   async function loadPhoto(v) {
