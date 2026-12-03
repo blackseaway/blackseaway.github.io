@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-03T07:53:33Z",
+ "updated": "2026-12-03T08:35:58Z",
  "items": [
+  {
+   "id": "7088d804a7b4",
+   "lang": "ro",
+   "title": "Rusia a lovit două vase la Marea Neagră",
+   "titles": {
+    "ro": "Rusia a lovit două vase la Marea Neagră",
+    "en": "Russia has struck two ships in the Black Sea",
+    "bg": "Русия порази два кораба в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5",
+   "source": "Stirile KANAL D",
+   "published": "2026-12-03T08:14:21Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "fd9160dbf72f",
+   "lang": "ro",
+   "title": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5",
+   "source": "Constanta TV",
+   "published": "2026-12-03T07:54:06Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
   {
    "id": "21f03ddee33f",
    "lang": "ro",
@@ -28,28 +80,24 @@
    "img_checked": true
   },
   {
-   "id": "8e54443b3250",
+   "id": "29d67bca220e",
    "lang": "ro",
-   "title": "Reuters: Rusia anunţă că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa",
+   "title": "Rusia a lovit încă două nave comerciale pe Marea Neagră. Moscova susține că transportau arme pentru...",
    "titles": {
-    "ro": "Reuters: Rusia anunţă că a lovit două nave de marfă în Marea Neagră, în apropiere de Odesa",
-    "en": "Reuters: Russia announces that it has struck two cargo ships in the Black Sea, near Odessa",
-    "bg": "Ройтерс: Русия съобщава, че е поразила два товарни кораба в Черно море, в близост до Одеса"
+    "ro": "Rusia a lovit încă două nave comerciale pe Marea Neagră. Moscova susține că transportau arme pentru..."
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhLZUdVMzhFQzlyZ2xxT1QxU2dEN0JqdXJXSE1kcWo1NU8yeklyXzJ3czczSGpZNlZyVWlOMlQ2Yk5ILTB4Y3k3dFJjcWJ6bWE4eGxsOUdHUFNmYlR3WWpzTEFZQ082ZXV0MndSUDUydWxsUG9ZdjBqcGZ4Y1lHVGtEQ2w0TmFSRjZsS2hjSW1POEJ0WTRUbHpwZUtYTWF2SWhSVkRjdEMyOWtpQnFnQjN6ZG96VWVzVHc?oc=5",
-   "source": "Ziarul Bursa",
-   "published": "2026-12-03T07:37:00Z",
-   "fetched": "2026-12-03T07:50:47Z",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnNPYS1zQXlDSzdyWU5icVFqTm9qSzBPN3A5aTlXTDdsOVEtYmNSV2hXaHNkbnVKOHpXVmJrVE10RG1SNFp3eExuelVLTlZfT2F3cTRJOXlEOXJTelc3MEFmMDloRTI1cDhhTHYzV1ptVW1VVG92X0dqdXc5OWVSUzhUTHBEOFRQUTFlVEpleWtxSVZTblkyU3lMY9IBowFBVV95cUxNN3JQdlRrblVNWHZ4TlhkU1FwVHNOT0c2bjdEaGY3bl9CSDFTMEtjNW94cElGV0RjV0FqZ05yQy1wdXptdzJZN0lGNlpwX3pxdVRWTGd2VGl6NWJOX2JjSHptV3BQMFVTSG51dnhXYUlVY2NSa1hRMDlONkstdnJSV0ZIUUZRbDJid1lSUmdMYzV5cjBnSkJsMFpwVFk1ZnRSUVNF?oc=5",
+   "source": "Ziare.com",
+   "published": "2026-12-03T07:43:06Z",
+   "fetched": "2026-12-03T08:33:19Z",
    "image": "",
    "fallback_image": "",
    "topics": [
     "attacks",
     "shipping"
    ],
-   "places": [
-    "odesa"
-   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -77,6 +125,28 @@
    "img_checked": true
   },
   {
+   "id": "a66420cb1435",
+   "lang": "ro",
+   "title": "Atacuri cu drone în Marea Neagră: nave comerciale lovite",
+   "titles": {
+    "ro": "Atacuri cu drone în Marea Neagră: nave comerciale lovite"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb2VKc3N6TXdGUG5NVjROWkxCQ2ZJblhfa1FxWVRMMzk3OFUydktaUzRHakJzZEZEb1VBSVUwZEhCb0dKZ1NuTVBSUFBXNzBrQnUzSkllX3NuMGlxRXc?oc=5",
+   "source": "Saptamana Financiara",
+   "published": "2026-12-03T04:07:38Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "f131ffba5a80",
    "lang": "en",
    "title": "Attacks Hit 13 Ships in Black Sea, Killing 30 People Since October",
@@ -98,6 +168,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "939f339fedcc",
+   "lang": "en",
+   "title": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+   "titles": {
+    "en": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+    "ro": "Ucraina lansează sute de drone asupra Rusiei, în timp ce Moscova atacă nave din Marea Neagră",
+    "bg": "Украйна изстрелва стотици дронове срещу Русия, докато Москва нанася удари по кораби в Черно море"
+   },
+   "summary": "Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to Odesa.",
+   "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+   "source": "France 24",
+   "published": "2026-12-03T00:01:00Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "https://s.france24.com/media/display/e4d5046c-eee3-11f1-997b-7347ce762d59/w:1280/p:16x9/2026-12-02T192212Z-1533694947-RC2QZOADLAGP-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QyQNVmaVHlQe1JTnN63CgA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -306,6 +404,33 @@
    "img_checked": true
   },
   {
+   "id": "bc3580d2c1a0",
+   "lang": "ro",
+   "title": "Alt raport, altă amânare. Nicușor Dan promitea explicații în 10 zile pentru drona din Portul Constanța. Au trecut șase luni",
+   "titles": {
+    "ro": "Alt raport, altă amânare. Nicușor Dan promitea explicații în 10 zile pentru drona din Portul Constanța. Au trecut șase luni",
+    "en": "Another report, another delay. Nicușor Dan had promised to provide an explanation within 10 days regarding the drone in the Port of Constanța. Six months have now passed",
+    "bg": "Още един доклад, още едно отлагане. Никушор Дан обещаваше обяснения в рамките на 10 дни за дрона в пристанището на Констанца. Изминаха шест месеца"
+   },
+   "summary": "Un an și jumătate de promisiuni în cazul raportului privind anularea alegerilor prezidențiale, urmate de schimbarea obiectului documentului. Alte șase luni de așteptare în cazul raportului privind ...",
+   "url": "https://www.b1tv.ro/eveniment/nicusor-dan-raport-drona-portul-constanta-amanare-sase-luni-1757817.html",
+   "source": "b1tv",
+   "published": "2026-12-02T11:53:00Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "https://www.bing.com/th?id=ONUT.la4md4bmO2caeXR-Q2itFw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.la4md4bmO2caeXR-Q2itFw&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ac0cc6e03040",
    "lang": "en",
    "title": "Russia attacks eight regions overnight, hitting railways, port and civilian infrastructure – Koretskyi",
@@ -378,6 +503,32 @@
     "policy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8120da9b3647",
+   "lang": "ro",
+   "title": "Compania Națională Administrația Porturilor Maritime S.A. Constanța organizează concurs pentru diverse posturi vacante",
+   "titles": {
+    "ro": "Compania Națională Administrația Porturilor Maritime S.A. Constanța organizează concurs pentru diverse posturi vacante",
+    "en": "The National Maritime Ports Administration S.A., Constanța, is organising a recruitment process for various vacant posts",
+    "bg": "Националната компания „Администрация на морските пристанища“ АД, Констанца, организира конкурс за различни свободни длъжности"
+   },
+   "summary": "Compania Nationala Administratia Porturilor Maritime S.A. Constanta organizeaza procedura de recrutare si selectie din sursa externa pentru ocuparea a unui post vacant de lacatus mecanic ...",
+   "url": "https://www.ziuaconstanta.ro/informatii/anunturi-speciale/compania-nationala-administratia-porturilor-maritime-s-a-constanta-organizeaza-concurs-pentru-diverse-posturi-vacante-962619.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-02T11:00:00Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/03/giselle/cnapmc-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ydD8N5DaM3Iz0bwfOact1Q&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -548,7 +699,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziarul Bursa",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhLZUdVMzhFQzlyZ2xxT1QxU2dEN0JqdXJXSE1kcWo1NU8yeklyXzJ3czczSGpZNlZyVWlOMlQ2Yk5ILTB4Y3k3dFJjcWJ6bWE4eGxsOUdHUFNmYlR3WWpzTEFZQ082ZXV0MndSUDUydWxsUG9ZdjBqcGZ4Y1lHVGtEQ2w0TmFSRjZsS2hjSW1POEJ0WTRUbHpwZUtYTWF2SWhSVkRjdEMyOWtpQnFnQjN6ZG96VWVzVHc?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -612,6 +768,10 @@
     {
      "source": "Ziarul de Iași",
      "url": "https://www.ziaruldeiasi.ro/stiri/romania-si-bulgaria-in-aceeasi-pozitie-privind-securitatea-la-marea-neagra-nicutor-dan-a-discutat-cu-presedinta-republicii-bulgaria-iliana-iotova-despre-masuri-si-planuri--1915884.html"
+    },
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/politica/2026/12/02/x--1618607"
     }
    ],
    "img_tried": true,
@@ -2108,6 +2268,10 @@
     {
      "source": "ФАКТИ.БГ",
      "url": "https://fakti.bg/world/1107206-rusia-saobshti-za-udareni-dva-tovarni-koraba-krai-odesa"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzB4c3VnZWZkeTFQMUU3UEpreVhnV3NldV90SXZFWmZadFFDYl9WMkhvMUdrb1pWejlCM05wQy1GUDlPelhLTnVGYkJpZUs0VUZWYk9RSlpXTmlHaXFqdzJ5QmdTQ1J6NVpLd1FHQ3piUFZZQTZ4R1R3Xzhham93S2NpeGVtYi1ibE5hejRsRl9QM2Fl?oc=5"
     }
    ],
    "img_tried": true,
@@ -3295,6 +3459,30 @@
    "places": [
     "odesa",
     "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "110ff66b202d",
+   "lang": "bg",
+   "title": "Русия изгуби корабите, нужни за десант на Одеса, доставките за Крим се влошават",
+   "titles": {
+    "bg": "Русия изгуби корабите, нужни за десант на Одеса, доставките за Крим се влошават"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2NrbUhjd3had2E0MWpyQWszYmc2UlY1SmE2QjVSSTVkMnZUbFFwT1VSQS12c0JBOExGZ19ZZFRlR0FyWXhhQlJSQ01ZNVRiWURkY1NWalhaQjRHUGVTNDhvZkhRcm90YlpCamZ0STNOOGE5Rk8wRkEzY01mZnFmUTdGYm5YT2x3X1dSdjBJcVFVQjh1a29QcWx5TnpMTkhqZXp5UnJxZUJiejNuR1dVZmE2NzV4R3NTdmUyVnRSQW04dVA4dm5TWUZzcEswWDJIRzFR?oc=5",
+   "source": "Investor.bg",
+   "published": "2026-11-30T05:43:00Z",
+   "fetched": "2026-12-03T08:33:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa",
+    "crimea"
    ],
    "also": [],
    "img_checked": true
@@ -10756,283 +10944,6 @@
    ],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "492c96aa60b3",
-   "lang": "ro",
-   "title": "Forțele Navale Române iau măsuri pentru creșterea siguranței navigației pe Dunăre și în Marea Neagră",
-   "titles": {
-    "ro": "Forțele Navale Române iau măsuri pentru creșterea siguranței navigației pe Dunăre și în Marea Neagră",
-    "en": "The Romanian Navy is taking measures to improve the safety of navigation on the Danube and in the Black Sea",
-    "bg": "Румънските военноморски сили предприемат мерки за повишаване на безопасността на корабоплаването по река Дунав и в Черно море"
-   },
-   "summary": "Forțele Navale Române, în cooperare cu Garda de coastă și aliați din NATO, execută permanent activități și misiuni de monitorizare și supraveghere a zonelor de responsabilitate fluvială și maritimă, p ...",
-   "url": "https://www.ctnews.ro/fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra/",
-   "source": "ctnews",
-   "published": "2026-11-23T11:00:00Z",
-   "fetched": "2026-11-26T15:05:51Z",
-   "image": "https://s2.ziareromania.ro/?mmid=eb02e56b3c6185a67d",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IAL-5WQss8G5sUUdL002tg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/mapn-fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra/"
-    },
-    {
-     "source": "Ziare.com",
-     "url": "https://ziare.com/fortele-navale-romane/mapn-mobilizeaza-nave-militare-marea-neagra-dunare-2049494"
-    },
-    {
-     "source": "Ziarul Bursa",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbV9WRU5VbFQ3XzZVRDJRVWdualRjWEZmc01hSVZHaV9NUXcyQXd2endyMHFoRWVFdm53MU1KVENWMi1qVGxjYXZVS3VDSWVfd2J4ODgyRTdkLXF0ZVJSd2FwemQ4N2g4UklxNnRzSGtxLXRfeTdBOHZyZ0pnZ0oyMlp6MDhLVFZPSkx6RUVRbWxtTGptVnJXLUFZWno1YUxTcnhNejZWS0l0UEFFMDc5Mm5menI0RXNfajZ2WFZFZ1NJWWVCOXFMcHAzVDk3dzlQdDBtRUxqUFV0bDQ?oc=5"
-    },
-    {
-     "source": "Newsweek România",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQTJDWC1HczZrS2JtUTZ1RFBJV2xTNm1ENFRyOVZldHEwR1ktbndSeGxJTDA1Z0RMWURVWVkyQmx0dTVOSGg4TWUzX3NlSlJuMk40NmhZQkkyU3NhNFhLeHpnTmVVTmE0SC1YajlQVWdlaEtvOXRkenNDVlBSRlhRaTU4YmNwN0FKdFRDVFdjVkVZVHdadDBwdkZKekJ2VFFJOVRyS3BB?oc=5"
-    },
-    {
-     "source": "CAPITAL",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUklmTVFLVFB5YUpNVDBUZkZFbEt2cHZGVTZsM1p4eUYwckE3MFFLTEFYcUQ5NXpybmRObkFOQkNuc1RqQVpDd2pOSEJoNEVhNjhZd2lzeXlTblN2VXN6STAzdHdlVnFLTUYwMWktWW5tMEhJTmd5d20tVnZ1ZTdubTFnV2VfU3JnaTF5UjUzY2VkdzRfeDZUN2l4MVNlaHNrSXJRbmJHcjFfNkxvYWoyOW80MUFqMzV4Wk5hWDE1aUtEZVROdWU3ZVJCMldNT0hlYk4zQS1ORQ?oc=5"
-    },
-    {
-     "source": "Agenția de presă Rador",
-     "url": "https://www.rador.ro/2026/11/23/fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra/"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/eveniment/ministerul-apararii-fortele-navale-romane-iau-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra-misiunile-programate-in-aceasta-saptamana-1922401423212026111923006438"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "416163993693",
-   "lang": "bg",
-   "title": "Абровски: Сигурността в Черно море да е във визията до 2040 г",
-   "titles": {
-    "bg": "Абровски: Сигурността в Черно море да е във визията до 2040 г",
-    "en": "Abrovski: Security in the Black Sea should be part of the vision for 2040",
-    "ro": "Abrovski: Securitatea în Marea Neagră să fie inclusă în viziunea până în 2040"
-   },
-   "summary": "Българският министър поиска регионалните рискове да бъдат отчетени в дългосрочната политика на ЕС за рибарството и в правилата за риболов през 2027 г ...",
-   "url": "https://fakti.bg/bulgaria/1103950-abrovski-sigurnostta-v-cherno-more-da-e-vav-viziata-do-2040-g",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-11-23T10:51:00Z",
-   "fetched": "2026-11-25T19:01:54Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/eb9/abrovski-sigurnostta-v-cherno-more-da-e-vav-viziata-do-2040-g-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vEJ4J-35HYmwK0MrmD04yA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Утро",
-     "url": "https://utroruse.com/article/1341677/"
-    },
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9haE9WWlRhQ0ZMQ1RidGtWdmlZa3BpbVB0QV9mMENSMHBKeVExeXpXbEVBd0xOME1JaklKNGRuT016MlVrWGc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8222cacd8190",
-   "lang": "en",
-   "title": "Ukraine’s Benghazi Strike: How Ukraine is Threatening Russia’s Naval Logistics Beyond The Black Sea",
-   "titles": {
-    "en": "Ukraine’s Benghazi Strike: How Ukraine is Threatening Russia’s Naval Logistics Beyond The Black Sea",
-    "ro": "Atacul Ucrainei asupra Benghazi: Cum amenință Ucraina logistica navală a Rusiei dincolo de Marea Neagră",
-    "bg": "Украинската атака в Бенгази: Как Украйна заплашва военноморската логистика на Русия отвъд Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDU2NVpWeXRUR29iRmUxRDBYelFXQU0zbnhLdDkxYVFkaE1CR0pGSHJpcmJ2WW00NHlub3VTdk9veV96VjNFbU0zTnpwcTl1QXdGRVJwNkphdTVzLV9Va0Z3R1NZSlpFaF9JZlgzdDVYdVFwUmpYaUdSRzNHVjNLUjhvQmZzZ3NhUnZfSEl1aERVVkdidDZwNW9xMUo5NHdIa3VpdVRDeU9nRk5IYWpObVZCRE1NTjRVRGxzLWZpcW1BM2wtVlHSAcYBQVVfeXFMTzQ1NjVaVnl0VEdvYkZlMUQwWHpRV0FNM254S3Q5MWFRZGhNQkdKRkhyaXJidlltNDR5bm91U3ZPb3lfelYzRW1NM056cHE5dUF3RkVScDZKYXU1cy1fVWtGd0dTWUpaRWhfSWZYM3Q1WHVRcFJqWGlHUkczR1YzS1I4b0Jmc2dzYVJ2X0hJdWhEVVZHYnQ2cDVvcTFKOTR3SGt1aXVUQ3lPZ0ZOSGFqTm1WQkRNTU40VURscy1maXFtQTNsLVZR?oc=5",
-   "source": "EurAsian Times",
-   "published": "2026-11-23T10:36:38Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2491c96e7643",
-   "lang": "bg",
-   "title": "Бургаски водолази се спуснаха до потъналия кораб „Родина“ край Созопол, за да помогнат в ...",
-   "titles": {
-    "bg": "Бургаски водолази се спуснаха до потъналия кораб „Родина“ край Созопол, за да помогнат в ...",
-    "en": "Divers from Burgas descended to the wreck of the ‘Rodina’ off Sozopol to help with ...",
-    "ro": "Scafandrii din Burgas s-au scufundat până la nava scufundată „Rodina”, în largul orașului Sozopol, pentru a ajuta la..."
-   },
-   "summary": "На близо 40 метра дълбочина екипът на „Приятели на морето“ подмени батериите на акустично устройство, което регистрира звуците на морските бозайници ...",
-   "url": "https://www.flagman.bg/article/394778",
-   "source": "Флагман.Бг",
-   "published": "2026-11-23T10:29:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.bing.com/th?id=ONUT.O_aVPm6aWyOlVdkPfmGGGA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.O_aVPm6aWyOlVdkPfmGGGA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "burgas"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByd04wSTluWjg2RS1RR3E0bWJwa2YzMGNkWWtrRzB3dlBFV0RJeFk1MnVIRGFLVWF1cXA3cVRXNUVYT04tbmhGdWtXZ01NNURyOFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "899decedad44",
-   "lang": "ro",
-   "title": "România, punct-cheie pe piața cerealelor! Exporturile prin Portul Constanța au crescut cu 17%. Ce se întâmplă cu prețul grâului?",
-   "titles": {
-    "ro": "România, punct-cheie pe piața cerealelor! Exporturile prin Portul Constanța au crescut cu 17%. Ce se întâmplă cu prețul grâului?",
-    "en": "Romania, a key player in the cereals market! Exports via the Port of Constanța have risen by 17 per cent. What is happening to the price of wheat?",
-    "bg": "Румъния – ключов играч на пазара на зърнени култури! Износът през пристанището в Констанца е нараснал с 17%. Какво се случва с цената на пшеницата?"
-   },
-   "summary": "România își consolidează poziția pe piața internațională a cerealelor: exporturile prin Portul Constanța au crescut cu 17% în primele zece luni ale anului ...",
-   "url": "https://revista-ferma.ro/romania-punct-cheie-pe-piata-cerealelor-exporturile-prin-portul-constanta-au-crescut-cu-17-ce-se-intampla-cu-pretul-graului/",
-   "source": "Revista Ferma",
-   "published": "2026-11-23T10:22:18Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://i0.wp.com/revista-ferma.ro/wp-content/uploads/2026/11/pretul-graului-export-cereale-port-constanta.webp",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "ports",
-    "prices"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Agrobiznes.ro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVzlSQUFSc3NsRllqbmtOOTRxYkloRUk3VlVWdzBocUpkMzFtSDVIY2dKRzBxVEYydHFnNUV1bGotS2x1TDdaLWItLW94X2k3SHJnRjZ2UE5QZTZrSU9UTG50UzUtdXptcE9ETERGemotQ0x5aXVmcm1rNXBkbGJyMFZhcEVycFUtS2g2Z09FblB3V0Q2R2VVWGJYZnA?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "49f768526369",
-   "lang": "bg",
-   "title": "Президентът Йотова обсъди сигурността в Черно море с постоянния представител на САЩ в НАТО Матю ...",
-   "titles": {
-    "bg": "Президентът Йотова обсъди сигурността в Черно море с постоянния представител на САЩ в НАТО Матю ...",
-    "en": "President Yotova discussed security in the Black Sea with the US Permanent Representative to NATO, Matthew ...",
-    "ro": "Președinta Yotova a discutat despre securitatea în Marea Neagră cu reprezentantul permanent al SUA la NATO, Matthew ..."
-   },
-   "summary": "Войната в Украйна вече е в Черно море, създава рискове и заплахи за националната сигурност, за гражданите, за икономиката на България и на страните в региона, както и за продоволствената сигурност изв ...",
-   "url": "https://novini.bg/article/2026112316043050451",
-   "source": "Новини.бг",
-   "published": "2026-11-23T10:04:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://sportal365images.com/process/smp-images-production/novini.bg/23112026/1fe82265-624a-48cd-80ad-6b5e6081f215.png?operations=autocrop(1280:720)",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vCPjYJE08G3hEonBq1ZYcg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Actualno.com",
-     "url": "https://www.actualno.com/society/na-sreshta-s-postojannija-predstavitel-na-sasht-v-nato-radev-obsydi-sigurnostta-v-cherno-more-i-modernizacijata-na-armijata-ni-news_2666194.html"
-    },
-    {
-     "source": "Утро",
-     "url": "https://utroruse.com/article/1341674/"
-    },
-    {
-     "source": "БГНЕС",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1hLYTQwcWdRNW5GakZYUUNJMzdYdW9CLVlpaElyNml5OXNGaUFZNkpCSkZLd3BPVERtZDQxckhOMjIySUZhYTh6ZDh6RGZfR1AybVNYRk5HNl9MVjNKYUU3RVgxOUI0YkRPa2ZqREVwZFlCMmFoN1BMYktVeVdvNHNFNGhsSGV3UDlxT1Nic3pVWEY3NXliWWFuTGJQWmdxSEE2LWhidGNaZ1R0dE5Udg?oc=5"
-    },
-    {
-     "source": "Нова телевизия",
-     "url": "https://nova.bg/news/view/2026/11/23/560283/%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%8A%D1%82-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5-%D1%81-%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB-%D0%BD%D0%B0-%D1%81%D0%B0%D1%89-%D0%B2-%D0%BD%D0%B0%D1%82%D0%BE-%D0%BC%D0%B0%D1%82%D1%8E-%D1%83%D0%B8%D1%82%D0%B0%D0%BA%D1%8A%D1%80/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "191544eaf5a8",
-   "lang": "ro",
-   "title": "Forțele Navale Române și NATO întăresc paza pe Dunăre și în Marea Neagră: nave de luptă, elicoptere și o aeronavă militară franceză",
-   "titles": {
-    "ro": "Forțele Navale Române și NATO întăresc paza pe Dunăre și în Marea Neagră: nave de luptă, elicoptere și o aeronavă militară franceză",
-    "en": "The Romanian Navy and NATO are stepping up security on the Danube and in the Black Sea: warships, helicopters and a French military aircraft",
-    "bg": "Румънските военноморски сили и НАТО засилват охраната по река Дунав и в Черно море: бойни кораби, хеликоптери и френски военен самолет"
-   },
-   "summary": "Forțele Navale Române au anunţat, luni, că alături de Garda de coastă și aliați din NATO, întăresc paza pe Dunăre şi în Marea Neagră. \"În această săptămână, securitatea liniilor de ...",
-   "url": "https://www.antena3.ro/actualitate/fortele-navale-romane-si-nato-intaresc-paza-pe-dunare-si-in-marea-neagra-nave-de-lupta-elicoptere-si-o-aeronava-militara-franceza-812299.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-11-23T09:49:00Z",
-   "fetched": "2026-11-25T15:04:00Z",
-   "image": "https://www.antena3.ro/thumbs/amp/2026/11/23/fortele-navale-romane-si-nato-intaresc-paza-pe-dunare-si-in-marea-neagra-nave-de-lupta-elicoptere-si-o-aeronava-militara-franceza-1121674.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XQ6FRYaLrLUUcouLGm1nVg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Știrile PRO TV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/fortele-navale-romane-in-alerta-sporita-pe-marea-neagra-si-dunare-fregate-corvete-si-elicoptere-mobilizate-zilnic.html"
-    },
-    {
-     "source": "Ziua de Constanța",
-     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/oficial-de-la-mapn-securitate-intarita-in-marea-neagra-ce-nave-si-aeronave-militare-romanesti-si-aliate-sunt-in-misiune-saptamana-aceasta-961560.html"
-    },
-    {
-     "source": "TVR Info",
-     "url": "https://tvrinfo.ro/fortele-navale-romane-masuri-pentru-cresterea-sigurantei-navigatiei-pe-dunare-si-in-marea-neagra/"
-    },
-    {
-     "source": "ZIUA de Constanta",
-     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObHJLeWdBRjJOblpVZ3JfZGRNaEk3a3V5UlJhSmliVU5naGNlemlYMWxYS2xlT0VUQTNqYmprYlhCOVZrZTJHRmktNlV4QjNLckxoRFdwZFg0X0NaWnBtN3ZKSm81ZW5UTzFrTGhxZ2ZhVEZGUy1hNzRWbXpfTDhVbkFrRVE1enE5c3FWWkh3Smkzd2U4Z0Nkb3FqbE1hRnMxX3ZrbWU0VGhnRlRhT2h4VkVpY211WEkyaUZLekE2U3NvVFR0dEFhYWdOZGpCa2JhdU83dGhReHFsMEg2SHk1dThQN1lWczNUZTNTMDAzMTVqcVhkZ041Y3p4M1Nzal85Vno0Uy14RmgwcFNTTm85OHhRaE1rM3lpYlVCbUtrdG5ISDI1WVpUVlRKanI1Tkk?oc=5"
-    },
-    {
-     "source": "Stiripesurse",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdmt0bzV3MHdkQ1NUZjRUeGJIRWNFQ1hfeklHQ0dfR3BINlViOGJibzZTc09UdmVXaXZFYXA4T1NWdkdGNFVEeVczNzRhVm9vTnlBR0Vra1NjVkZHdWRxazFKWVpXNERLdjM2eHRmdkpqdF8zRThCVElRdUVuLXNFMWxscmJnWGFCdElSUmFsMkV4OWR1eE43dE9WdGV4UUs0X2ctUXZEak5fSldqUmRaaUhFenc3aDg1ZkxnZHpqUFY5OWFtTG1YbXJLWTg1U29MTFB3SV9UNjhLQ2I4MFI5c3FrdWtuenoyRjZXQlkwOWpTSGUzTXQ5NXZkV2g?oc=5"
-    },
-    {
-     "source": "Newsweek Romania",
-     "url": "https://newsweek.ro/international/fortele-navale-romane-misiuni-siguranta-navigatie-dunare-marea-neagra"
-    },
-    {
-     "source": "ZIUA de Constanta",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVjlyY2N5NDFMbjNDRFo0QU4yTEg0U0NCSW5aT2tDVjc5MXNxZ21YcXJ2YVYtQTRDcGJ6RENNUnJ3aTFCYmRiaklqU0JNakN3SHRfd2JHcVE3UEFTc1RvVkNqbW12bFBoR3owRVJCNnROa1RIXzRxSW9Pd2xGMHRqWS00MHhmSjhtaEI1QVhWZUQwV3NVRWZRU2ZYR2VSSTNibTI1ZmRPdG82WjZneDByVVBIWlFidExjLXVXVGRsLXRhVVpUby1rSlJ4M3NyRVJ1Wm9sclRKaDhDS2Zjd2RoeTBsSURXcFlTellMS012U3FZcl9MWmxDcW9ObGVmSm5rcjAzcXBNVnQ2ejR5NWI1RHR5RVBIbjFYZk1JODlCaVVjQQ?oc=5"
-    },
-    {
-     "source": "Constanța 100%",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONmcwRHRFWGNWSkFDZHJ0bHNIUjVKOVR6c1ZHaTJQNEM5djZLaElLQWRLR0tDaHBvcGRQclJwb3ZhUEJMUWo0NjRCdGV1eEtuS0xBUGtlUV8td1FXaWswT2VKQnpad0U5LVU2MUtLXzI5MzVESjBOU2JzN0JybXVFVHVER2lCaml6cFFtby1MUUc0UW9aZkNHekFZVk1UOW56Nm11SmhDMm9ySUwtZml6V2k5Tm93ajh5dUlIZmpFNFpieDk4eDUtRXVwbXBLTGRhajBzRw?oc=5"
-    }
-   ]
   }
  ]
 }
