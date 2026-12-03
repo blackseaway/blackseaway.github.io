@@ -319,6 +319,63 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T23:55:54Z",
+   "dir": "out",
+   "mmsi": "230707000",
+   "imo": "9818278",
+   "name": "HALTI",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T23:55:52Z",
+   "dir": "out",
+   "mmsi": "273395150",
+   "imo": "9279434",
+   "name": "KAPITAN SAKHAROV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-03T23:55:51Z",
+   "dir": "in",
+   "mmsi": "538009008",
+   "imo": "9209128",
+   "name": "GOLDEN DAY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-03T23:55:54Z",
+   "dir": "in",
+   "mmsi": "577165000",
+   "imo": "9199787",
+   "name": "DUYGU",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-03T23:55:52Z",
+   "dir": "out",
+   "mmsi": "246878000",
+   "imo": "9617698",
+   "name": "CORAL ENERGY",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
