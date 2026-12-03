@@ -187,6 +187,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T09:40:19Z",
+   "dir": "out",
+   "mmsi": "273129320",
+   "imo": "9323986",
+   "name": "GELIOTROP",
+   "score": 30,
+   "tier": "yellow",
+   "laden": false,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

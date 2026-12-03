@@ -1,26 +1,29 @@
 {
- "updated": "2026-12-03T08:35:58Z",
+ "updated": "2026-12-03T09:39:53Z",
  "items": [
   {
-   "id": "7088d804a7b4",
+   "id": "4088d398ce92",
    "lang": "ro",
-   "title": "Rusia a lovit două vase la Marea Neagră",
+   "title": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
    "titles": {
-    "ro": "Rusia a lovit două vase la Marea Neagră",
-    "en": "Russia has struck two ships in the Black Sea",
-    "bg": "Русия порази два кораба в Черно море"
+    "ro": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
+    "en": "Russia has attacked two ships in the Black Sea, near Odessa. Romania and Bulgaria are preparing joint security measures",
+    "bg": "Русия нападна два кораба в Черно море, в близост до Одеса. Румъния и България подготвят съвместни мерки за сигурност"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5",
-   "source": "Stirile KANAL D",
-   "published": "2026-12-03T08:14:21Z",
-   "fetched": "2026-12-03T08:33:19Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5",
+   "source": "BZI.ro",
+   "published": "2026-12-03T09:04:30Z",
+   "fetched": "2026-12-03T09:37:04Z",
    "image": "",
    "fallback_image": "",
    "topics": [
-    "attacks"
+    "attacks",
+    "shipping"
    ],
-   "places": [],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -29,7 +32,9 @@
    "lang": "ro",
    "title": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Noi atacuri în Marea Neagră! Rusia anunță că a lovit două nave de marfă în apropiere de Odesa",
+    "en": "New attacks in the Black Sea! Russia announces it has struck two cargo ships near Odessa",
+    "bg": "Нови атаки в Черно море! Русия съобщава, че е поразила два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5",
@@ -76,7 +81,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Stirile KANAL D",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -84,7 +94,9 @@
    "lang": "ro",
    "title": "Rusia a lovit încă două nave comerciale pe Marea Neagră. Moscova susține că transportau arme pentru...",
    "titles": {
-    "ro": "Rusia a lovit încă două nave comerciale pe Marea Neagră. Moscova susține că transportau arme pentru..."
+    "ro": "Rusia a lovit încă două nave comerciale pe Marea Neagră. Moscova susține că transportau arme pentru...",
+    "en": "Russia has struck two more commercial vessels in the Black Sea. Moscow claims they were carrying weapons for...",
+    "bg": "Русия е поразила още два търговски кораба в Черно море. Москва твърди, че те са пренасяли оръжие за..."
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnNPYS1zQXlDSzdyWU5icVFqTm9qSzBPN3A5aTlXTDdsOVEtYmNSV2hXaHNkbnVKOHpXVmJrVE10RG1SNFp3eExuelVLTlZfT2F3cTRJOXlEOXJTelc3MEFmMDloRTI1cDhhTHYzV1ptVW1VVG92X0dqdXc5OWVSUzhUTHBEOFRQUTFlVEpleWtxSVZTblkyU3lMY9IBowFBVV95cUxNN3JQdlRrblVNWHZ4TlhkU1FwVHNOT0c2bjdEaGY3bl9CSDFTMEtjNW94cElGV0RjV0FqZ05yQy1wdXptdzJZN0lGNlpwX3pxdVRWTGd2VGl6NWJOX2JjSHptV3BQMFVTSG51dnhXYUlVY2NSa1hRMDlONkstdnJSV0ZIUUZRbDJid1lSUmdMYzV5cjBnSkJsMFpwVFk1ZnRSUVNF?oc=5",
@@ -168,6 +180,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7f4fdf68d75b",
+   "lang": "en",
+   "title": "Ukraine war latest: At least 24 killed in Russian attacks across the country - as Moscow hits two vessels in Black Sea",
+   "titles": {
+    "en": "Ukraine war latest: At least 24 killed in Russian attacks across the country - as Moscow hits two vessels in Black Sea",
+    "ro": "Ultimele știri despre războiul din Ucraina: Cel puțin 24 de morți în urma atacurilor rusești din întreaga țară – în timp ce Moscova lovește două nave în Marea Neagră",
+    "bg": "Последни новини за войната в Украйна: Най-малко 24 души са загинали при руски атаки в цялата страна – Москва удари два кораба в Черно море"
+   },
+   "summary": "At least eight people have died and dozens more have been injured after Russia launched a drone attack on the Ukrainian capital today. It comes as NATO nations debate whether or not to intervene ...",
+   "url": "https://news.sky.com/story/ukraine-war-trump-putin-zelenskyy-rubio-russia-moscow-kyiv-latest-12541713?gsid=118af569-0076-48d4-acb4-36cd2bf0c557",
+   "source": "Sky News",
+   "published": "2026-12-03T00:21:00Z",
+   "fetched": "2026-12-03T09:37:04Z",
+   "image": "https://www.bing.com/th?id=ONUT._QjHO6KHiJjj7xuNkY7Nlw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._QjHO6KHiJjj7xuNkY7Nlw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -703,6 +741,10 @@
     {
      "source": "Ziarul Bursa",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhLZUdVMzhFQzlyZ2xxT1QxU2dEN0JqdXJXSE1kcWo1NU8yeklyXzJ3czczSGpZNlZyVWlOMlQ2Yk5ILTB4Y3k3dFJjcWJ6bWE4eGxsOUdHUFNmYlR3WWpzTEFZQ082ZXV0MndSUDUydWxsUG9ZdjBqcGZ4Y1lHVGtEQ2w0TmFSRjZsS2hjSW1POEJ0WTRUbHpwZUtYTWF2SWhSVkRjdEMyOWtpQnFnQjN6ZG96VWVzVHc?oc=5"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmI3bm1BdFRJMDM4MXphWXhmaFBQSmFVSTJyMGtTb1Q1RmNCLU5BdU1uOWNOWmpneTJ4V1N1ZzlNRHoyTGdBWS0tclNqT1hhNEk0ZzlHVklpTHZndlFiMGVLVVFEUVVyR0VvcFpKVG5yNndkRW5PM0ZSUWh1LVkyUFkwb1lIWFdMWGtqRmdlX3o?oc=5"
     }
    ],
    "img_tried": true,
@@ -1913,6 +1955,10 @@
     {
      "source": "CMB News",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVzBBYVBpWE5MdzZnOW01a2VEMmhCc1ZrcU1FNnhOLXFuZGUwQ3dZMTFTbWxOQ0Q4WDloLThLdFp1T29RcWNCdUNuSE1kaldPQUtjcnE0clE5enlXTnVCVERUUmVxVmd4eDJkdERhV0ViUFBXQmc2SzlPajlKODloOGJQb3FydzZoQS12a2RyMHVKamctMk5Wcg?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0wzSm1zeFYzUHl2c25BRDRIRE9VeU5GMlQ3N0Q0dmt4SmFMUlljaldrS1V4WHRSNG9oZjR5NWFPLUxIaWpLZHk1WHhBTUxYcjR4OHpOd1RoXzl4NEcxZnhrM1k5aG9fdUcyQjM2SERzZkJHQkhBNDJYQ0czQkNabHExN0RyUC1uZkN2YjhpQnE?oc=5"
     }
    ],
    "img_checked": true
@@ -2236,6 +2282,10 @@
     {
      "source": "Bgonair",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDJFVjg0dXY3UkxlaThHZHhCc01YNGp2TlJvd3dYNzQzNzFSbWlObUhYSFNFbkYzaWZHWWNjMUo1TTN0SEhxM2QxcFBGcjh5SzlDMm9EWHA4Y0xxcFhVOE91ZVQ2ZmM3OF84cFpfYWFWX1ZKcjIyRzc5UWI5RGtoV0E5Q1dlUUx2bHBhbG9lS0ltMUpSQnN2Q2hiTDRjS0h2TU5QR0dmeEVsNUNiYmd2SHhkclBJN3RwYzRsRElvUFM?oc=5"
+    },
+    {
+     "source": "Bulgaria ON AIR",
+     "url": "https://www.bgonair.bg/a/4-world/438457-rusiya-udari-dva-tovarni-koraba-v-cherno-more-ukrayna-atakuva-strategicheski-zavodi"
     }
    ],
    "img_tried": true,
@@ -10915,33 +10965,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "df854e8e63ab",
-   "lang": "en",
-   "title": "Russia-Ukraine war latest : Moscow strikes Odesa port and Black Sea cargo ship",
-   "titles": {
-    "en": "Russia-Ukraine war latest : Moscow strikes Odesa port and Black Sea cargo ship",
-    "ro": "Ultimele știri despre războiul dintre Rusia și Ucraina: Moscova lovește portul din Odesa și o navă de marfă din Marea Neagră",
-    "bg": "Последни новини за войната между Русия и Украйна: Москва нанася удари по пристанището в Одеса и товарния кораб в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjlMNXlLQVdhLTZ2ZmtkODJoMjVvZ0FTZV9wOHNJUXdRM01NaF9CQVJieldrZG1KOXNaU080Nlh0T0dnQWpzWEttTnRaUUtLV05TZV93amI0WFREUjZELWtxaTBYQ2U5aDBZeGUtQ0JoNEt6c0FqMFFzTDltQk5KZVRibGFwZ0dOeDVVOTMyNmtFUjFMVTJaX0Y5NHJydw?oc=5",
-   "source": "Latest news from Azerbaijan",
-   "published": "2026-11-23T11:58:52Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
    "also": [],
    "img_checked": true
   }
