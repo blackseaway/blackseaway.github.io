@@ -447,6 +447,62 @@
    "lat": 59.8972,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-354290000-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T12:31:42Z",
+   "mmsi": "354290000",
+   "imo": "9296195",
+   "name": "PAROS",
+   "score": 30,
+   "tier": "yellow",
+   "lon": 28.6972,
+   "lat": 60.3271,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002270-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T12:31:42Z",
+   "mmsi": "667002270",
+   "imo": "9247883",
+   "name": "SAPNA",
+   "score": 30,
+   "tier": "yellow",
+   "lon": 28.4165,
+   "lat": 59.8195,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273331620-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T12:31:42Z",
+   "mmsi": "273331620",
+   "imo": "8724779",
+   "name": "VANINO",
+   "score": 30,
+   "tier": "yellow",
+   "lon": 28.4436,
+   "lat": 59.7719,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273250410-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T12:31:42Z",
+   "mmsi": "273250410",
+   "imo": "",
+   "name": "",
+   "score": 30,
+   "tier": "yellow",
+   "lon": 28.3999,
+   "lat": 59.7574,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
