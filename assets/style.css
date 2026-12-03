@@ -315,3 +315,9 @@ td.nowrap { white-space: nowrap; }
 .sbadge.legal { background: #c4182b; color: #fff; } .sbadge.listed { background: #fff3d6; color: #6b4a00; border: 1px solid #e2c27a; }
 .gof-weights summary { cursor: pointer; font-weight: 700; margin-bottom: 6px; }
 @media print { body.gof-print .gof-drawer [data-days], body.gof-print .gof-drawer .note { display: none; } body.gof-print .gof-drawer { font-size: 12px; } }
+
+.gof-photo { margin: 8px 0 10px; }
+.gof-photo img { display: block; width: 100%; max-height: 240px; object-fit: cover; background: #eef2f5; }
+.gof-photo figcaption { font-size: 11px; color: var(--ink-2); margin-top: 3px; }
+.gof-photo[aria-busy="true"] { height: 150px; background: linear-gradient(90deg, #eef2f5, #f7f9fa, #eef2f5); }
+.gof-photo.empty { font-size: 13px; color: var(--ink-2); background: var(--soft); padding: 8px 10px; }

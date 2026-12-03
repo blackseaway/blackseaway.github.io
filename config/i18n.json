@@ -313,7 +313,9 @@
    "sub_reader": "In a news reader",
    "sub_copy": "Copy the RSS feed address",
    "sub_copied": "Address copied – paste it into any RSS reader",
-   "sub_raw": "The feed is meant for readers and apps; opened directly in a browser it shows code."
+   "sub_raw": "The feed is meant for readers and apps; opened directly in a browser it shows code.",
+   "photo": "Photo",
+   "no_photo": "No free photo yet, find one on"
   },
   "nav_gof": "Gulf of Finland",
   "seo_gof_title": "Gulf of Finland shadow fleet tracker – live risk map",
@@ -633,7 +635,9 @@
    "sub_reader": "Într-un cititor de știri",
    "sub_copy": "Copiază adresa fluxului RSS",
    "sub_copied": "Adresă copiată – lipește-o în orice cititor RSS",
-   "sub_raw": "Fluxul este pentru cititoare și aplicații; deschis direct în browser arată cod."
+   "sub_raw": "Fluxul este pentru cititoare și aplicații; deschis direct în browser arată cod.",
+   "photo": "Foto",
+   "no_photo": "Încă nu există o fotografie liberă, caută pe"
   },
   "nav_gof": "Golful Finic",
   "seo_gof_title": "Monitor flota din umbră în Golful Finic – hartă live a riscurilor",
@@ -953,7 +957,9 @@
    "sub_reader": "В четец на новини",
    "sub_copy": "Копирай адреса на RSS потока",
    "sub_copied": "Адресът е копиран – поставете го в който и да е RSS четец",
-   "sub_raw": "Потокът е за четци и приложения; отворен директно в браузъра показва код."
+   "sub_raw": "Потокът е за четци и приложения; отворен директно в браузъра показва код.",
+   "photo": "Снимка",
+   "no_photo": "Все още няма свободна снимка, потърсете в"
   },
   "nav_gof": "Финският залив",
   "seo_gof_title": "Сенчестият флот във Финския залив – карта на рисковете на живо",
@@ -1138,7 +1144,9 @@
    "sub_reader": "Uutislukijaan",
    "sub_copy": "Kopioi RSS-syötteen osoite",
    "sub_copied": "Osoite kopioitu – liitä se mihin tahansa RSS-lukijaan",
-   "sub_raw": "Syöte on tarkoitettu lukijoille ja sovelluksille; suoraan selaimessa avattuna se näyttää koodia."
+   "sub_raw": "Syöte on tarkoitettu lukijoille ja sovelluksille; suoraan selaimessa avattuna se näyttää koodia.",
+   "photo": "Kuva",
+   "no_photo": "Vapaata kuvaa ei vielä ole, etsi palvelusta"
   }
  },
  "et": {
@@ -1320,7 +1328,9 @@
    "sub_reader": "Uudistelugejas",
    "sub_copy": "Kopeeri RSS-voo aadress",
    "sub_copied": "Aadress kopeeritud – kleebi see mis tahes RSS-lugejasse",
-   "sub_raw": "Voog on mõeldud lugejatele ja rakendustele; otse brauseris avatuna näitab see koodi."
+   "sub_raw": "Voog on mõeldud lugejatele ja rakendustele; otse brauseris avatuna näitab see koodi.",
+   "photo": "Foto",
+   "no_photo": "Vaba fotot veel pole, otsi saidilt"
   }
  }
 }

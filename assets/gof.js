@@ -205,6 +205,7 @@
     $("#gof-dossier").innerHTML = `
       <button type="button" class="linkbtn close" id="gof-close">✕ ${esc(T.close)}</button>
       <span class="kicker">${esc(T.dossier_for)}</span>
+      <figure class="gof-photo" id="gof-photo" aria-busy="true"></figure>
       <h2 id="gof-d-title">${esc(v.name || "MMSI " + v.mmsi)}</h2>
       <p><span class="gof-score" style="color:${COLORS[v.tier]}">${v.score}</span>/100 · <b>${esc(T.tiers[v.tier])}</b></p>
       ${v.dark ? `<div class="gof-warn">⚫ ${esc(T.dark_now)} – ${fmt(v.ts)}</div>` : ""}
@@ -244,8 +245,55 @@
     });
     $("#gof-pdf").addEventListener("click", () => { document.body.classList.add("gof-print"); window.print(); setTimeout(() => document.body.classList.remove("gof-print"), 500); });
     $("#gof-close").focus();
+    loadPhoto(v);
     await loadTracks();
     drawTrack(v);
+  }
+
+  // ---------- ship photo: editor's photo, else Wikimedia Commons (category "IMO nnnnnnn"), else search links ----------
+  const photoCache = {};
+  const strip = (h) => { const d = document.createElement("div"); d.innerHTML = h || ""; return d.textContent.trim(); };
+  async function commonsPhoto(imo) {
+    const api = "https://commons.wikimedia.org/w/api.php?format=json&origin=*&action=query";
+    const files = async (cat) => {
+      const r = await (await fetch(`${api}&generator=categorymembers&gcmtitle=${encodeURIComponent(cat)}&gcmtype=file&gcmlimit=10` +
+        `&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=640`)).json();
+      return Object.values((r.query || {}).pages || {}).filter((p) => p.imageinfo && /\.(jpe?g|png|webp)$/i.test(p.title));
+    };
+    const cat = `Category:IMO ${imo}`;
+    let list = await files(cat);
+    if (!list.length) { // photos are often in a sub-category named after the ship
+      const r = await (await fetch(`${api}&list=categorymembers&cmtitle=${encodeURIComponent(cat)}&cmtype=subcat&cmlimit=3`)).json();
+      for (const c of ((r.query || {}).categorymembers || [])) { list = await files(c.title); if (list.length) break; }
+    }
+    if (!list.length) return null;
+    const ii = list[list.length - 1].imageinfo[0], md = ii.extmetadata || {};
+    return { src: ii.thumburl || ii.url, link: ii.descriptionurl,
+      credit: [strip((md.Artist || {}).value), (md.LicenseShortName || {}).value, "Wikimedia Commons"].filter(Boolean).join(" · ") };
+  }
+  async function loadPhoto(v) {
+    const box = $("#gof-photo");
+    if (!box) return;
+    const fx = v.facts || {};
+    let ph = null;
+    if (fx.photo_url) ph = { src: fx.photo_url, credit: fx.photo_credit || "", link: fx.photo_url };
+    else if (v.imo) {
+      if (!(v.imo in photoCache)) { try { photoCache[v.imo] = await commonsPhoto(v.imo); } catch (e) { photoCache[v.imo] = null; } }
+      ph = photoCache[v.imo];
+    }
+    if (String(openMmsi) !== String(v.mmsi) || !$("#gof-photo")) return; // another ship was opened meanwhile
+    box.removeAttribute("aria-busy");
+    if (ph) {
+      box.innerHTML = `<a href="${esc(ph.link)}" target="_blank" rel="noopener"><img src="${esc(ph.src)}" alt="${esc(v.name || "")}" loading="lazy" referrerpolicy="no-referrer"></a>` +
+        `<figcaption>${esc(T.photo)}: ${esc(ph.credit)}</figcaption>`;
+      $("img", box).addEventListener("error", () => noPhoto(box, v));
+    } else noPhoto(box, v);
+  }
+  function noPhoto(box, v) {
+    box.classList.add("empty");
+    box.innerHTML = v.imo ? `<span>📷 ${esc(T.no_photo)}:</span> <a href="https://www.shipspotting.com/photos/gallery?imo=${esc(v.imo)}" target="_blank" rel="noopener">ShipSpotting</a> · ` +
+      `<a href="https://www.balticshipping.com/vessel/imo/${esc(v.imo)}" target="_blank" rel="noopener">BalticShipping</a> · ` +
+      `<a href="https://commons.wikimedia.org/wiki/Category:IMO_${esc(v.imo)}" target="_blank" rel="noopener">Wikimedia</a>` : `📷 ${esc(T.no_photo)}`;
   }
   function closeDossier() {
     drawer.hidden = true; openMmsi = null; trackLayer.clearLayers();

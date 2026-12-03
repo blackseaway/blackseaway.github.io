@@ -79,6 +79,8 @@ def load_facts() -> dict:
                 "captain_links": [u for u in (r.get("captain_registry_url") or "").split() if u.startswith("http")],
                 "source_url": (r.get("source_url") or "").strip(),
                 "note": (r.get("note") or "").strip(),
+                "photo_url": (r.get("photo_url") or "").strip(),
+                "photo_credit": (r.get("photo_credit") or "").strip(),
             }
     return out
 
