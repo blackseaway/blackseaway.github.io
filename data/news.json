@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-02T23:01:15Z",
+ "updated": "2026-12-03T01:08:17Z",
  "items": [
+  {
+   "id": "db1f230ef264",
+   "lang": "en",
+   "title": "EU wheat eases after rally on Black Sea risks and export demand",
+   "titles": {
+    "en": "EU wheat eases after rally on Black Sea risks and export demand",
+    "ro": "Prețul grâului din UE scade după o creștere determinată de riscurile din regiunea Mării Negre și de cererea de export",
+    "bg": "Цените на пшеницата в ЕС отбелязват понижение след ръста, предизвикан от рисковете в Черноморския регион и търсенето за износ"
+   },
+   "summary": "Euronext got fresh impetus from Chicago wheat, which climbed more than 2 percent before paring gains. With Russia rejecting a Ukrainian proposal for a Black Sea shipping truce, market attention was ...",
+   "url": "https://www.brecorder.com/news/40451832/eu-wheat-eases-after-rally-on-black-sea-risks-and-export-demand",
+   "source": "Business Recorder",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-03T01:05:32Z",
+   "image": "https://i.brecorder.com/large/2025/10/68e2d1a5b6da4.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "73e618712dfa",
    "lang": "en",
@@ -836,6 +862,10 @@
     {
      "source": "WTOP News",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1lnVVJLSEI3dUhZcndkelNPZ05ueXltamdvbE1zS1d6OEp2c3VTV1ozQ2JKaXZjYXY0ejN6SnRrY1VIQjB2bFlqckNIeFgwb0U5dnNHTUk4cTgtSlBVTnlxSUpsUTFWTzFFdVduZ1luZmJENExMcnI1MHRyMU5pVVJ4VlotM2xHSUxKamVaRlliZmVZcTBMTHFPRGpoc191T3FsZ0lMZkl2SUdMOE1nVzlyRTFmOVI0S2J1XzFIVQ?oc=5"
+    },
+    {
+     "source": "UA.NEWS",
+     "url": "https://ua.news/en/dovkolo-svitu/rumuniia-i-bolgariia-obgovorili-bezpeku-chornogo-moria-abc-news"
     }
    ],
    "img_checked": true
@@ -1020,6 +1050,10 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/actualitate/social/nicusor-dan-despre-explozia-din-marea-neagra-si-ancheta-care-intarzie-de-sase-luni-nu-putem-sa-spunem-ca-nu-s-a-intamplat-nimic-4062653"
+    },
+    {
+     "source": "Wall-Street.ro",
+     "url": "https://www.wall-street.ro/articol/politica/nicusor-dan-despre-atacurile-cu-drone-de-la-marea-neagra-zeci-atribuite.html"
     }
    ],
    "img_checked": true
@@ -1108,7 +1142,9 @@
    "lang": "bg",
    "title": "България и Румъния изграждат общ център за сигурност в Черно море във Варна и Констанца",
    "titles": {
-    "bg": "България и Румъния изграждат общ център за сигурност в Черно море във Варна и Констанца"
+    "bg": "България и Румъния изграждат общ център за сигурност в Черно море във Варна и Констанца",
+    "en": "Bulgaria and Romania are establishing a joint Black Sea security centre in Varna and Constanța",
+    "ro": "Bulgaria și România construiesc un centru comun de securitate în Marea Neagră, la Varna și Constanța"
    },
    "summary": "България и Румъния ще изградят заедно Център за сигурност в Черно море във Варна и Констанца с подкрепата на Европейския съюз. Това заяви ...",
    "url": "https://dariknews.bg/novini/bylgariia/bylgariia-i-rumyniia-izgrazhdat-obsht-centyr-za-sigurnost-v-cherno-more-vyv-varna-i-konstanca-2473622",
@@ -1137,7 +1173,9 @@
    "lang": "ro",
    "title": "Ambasadorul Dan Neculăescu, discuții la NATO. Comandantul suprem al aliaților confirmă trimiterea de echipamente la Marea Neagră",
    "titles": {
-    "ro": "Ambasadorul Dan Neculăescu, discuții la NATO. Comandantul suprem al aliaților confirmă trimiterea de echipamente la Marea Neagră"
+    "ro": "Ambasadorul Dan Neculăescu, discuții la NATO. Comandantul suprem al aliaților confirmă trimiterea de echipamente la Marea Neagră",
+    "en": "Ambassador Dan Neculăescu holds talks at NATO. The Supreme Allied Commander confirms that equipment is being sent to the Black Sea",
+    "bg": "Посланикът Дан Некулаеску проведе разговори в НАТО. Върховният главнокомандващ на съюзниците потвърди изпращането на оборудване към Черно море"
    },
    "summary": "​Discuțiile dintre oficialul român și conducerea militară a Alianței Nord-Atlantice au vizat postura NATO de descurajare și apărare pe flancul estic, cu un accent deosebit pe securitatea Mării Negre.",
    "url": "https://www.euronews.ro/articole/ambasadorul-dan-neculaescu-discutii-la-nato-comandantul-suprem-al-aliatilor-confi",
@@ -1159,7 +1197,9 @@
    "lang": "ro",
    "title": "Moscova refuză armistițiul în Marea Neagră după atacul asupra podului din Crimeea. Propunerea Kievului, „sortită eșecului”",
    "titles": {
-    "ro": "Moscova refuză armistițiul în Marea Neagră după atacul asupra podului din Crimeea. Propunerea Kievului, „sortită eșecului”"
+    "ro": "Moscova refuză armistițiul în Marea Neagră după atacul asupra podului din Crimeea. Propunerea Kievului, „sortită eșecului”",
+    "en": "Moscow rejects a ceasefire in the Black Sea following the attack on the Crimean bridge. Kyiv’s proposal is “doomed to failure”",
+    "bg": "Москва отхвърля примирието в Черно море след атаката срещу моста в Крим. Предложението на Киев е „обречено на провал“"
    },
    "summary": "Rusia a respins propunerea Ucrainei privind o încetare a focului în Marea Neagră, inițiativă prin care Kievul urmărește să faciliteze exporturile de produse alimentare. Moscova invocă atacurile ucrain ...",
    "url": "https://ziare.com/armistitiu-rusia-ucraina/marea-neagra-maria-zaharova-2051243",
@@ -2573,6 +2613,28 @@
    "img_checked": true
   },
   {
+   "id": "af2de25807af",
+   "lang": "ro",
+   "title": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră",
+   "titles": {
+    "ro": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0dRcmJpNGxHcmxDeFJKTS1tckY2TF9mVm5FQUdUUWlQc3EwWnVBRUk2R3d4TE5EWTZTR0J4OHhNV21MN2VJWGs1ZEhIbTZrY2lsQ0xqc0l3ZEZod0ZfU2cyS09ZSk45dDZFT1UtSVNBVmFDZ0l0V0pfWjVSWE1wVHlRM3E5cWc4UllnVGxzcWNpZmRD?oc=5",
+   "source": "ipn.md",
+   "published": "2026-11-30T15:30:53Z",
+   "fetched": "2026-12-03T01:05:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "d67d665c9db9",
    "lang": "bg",
    "title": "Илюстративна снимка: Плавателни съдове на финландската брегова охрана гасят пожар, възникнал ...",
@@ -2953,6 +3015,28 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a29245539505",
+   "lang": "en",
+   "title": "Multiple crewmembers killed as grain ship hit in Black Sea",
+   "titles": {
+    "en": "Multiple crewmembers killed as grain ship hit in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVpqTXpneFVJWEF6MGJpQkRWSGNBR3A5NzUxZFVOdmU2aFlRNFhDbHBGVDBVNmtUS2xnTnJRTjBUNmhHNmZlWG8wcGJLTnJsZ2h5VVFPR3BfSDhPcHdNT3NvcE9Na1JRRTBaVG5ZclR5amRvOTR4R3h4c3dFTU1kb3ZiRGR5REpLU0twWjhpSHpnZ1Nvc0VWbzRZcWl2bGRYTFlKRlI4X2tNZw?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-11-30T08:00:00Z",
+   "fetched": "2026-12-03T01:05:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -10921,85 +11005,6 @@
    ],
    "img_checked": true,
    "img_tried": true
-  },
-  {
-   "id": "1fe9a68de16d",
-   "lang": "bg",
-   "title": "Международният форум за договаряне удължи рисковите зони за корабоплаването в Черно море",
-   "titles": {
-    "bg": "Международният форум за договаряне удължи рисковите зони за корабоплаването в Черно море",
-    "en": "The International Maritime Organisation has extended the high-risk areas for shipping in the Black Sea",
-    "ro": "Forumul internațional de negociere a prelungit zonele de risc pentru navigația pe Marea Neagră"
-   },
-   "summary": "Международният форум за колективно договаряне (IBF) удължи до 3 декември 2026 г. действието на списъка с определените рискови зони за корабоплаването. Сред тях е и Черно море. Решението е взето на 18 ...",
-   "url": "https://www.24chasa.bg/biznes/article/23979233",
-   "source": "24 Часа",
-   "published": "2026-11-23T07:14:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://cache2.24chasa.bg/Images/Cache/268/IMAGE_23979268_1200_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.b50zAjYROldC5dPTomEfnQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "8482d54d70af",
-   "lang": "en",
-   "title": "Russian oil shipments hit by storms and Ukrainian drone attacks",
-   "titles": {
-    "en": "Russian oil shipments hit by storms and Ukrainian drone attacks"
-   },
-   "summary": "Russian oil exports from Baltic and Black Sea terminals face significant delays due to adverse weather conditions and ongoing Ukrainian drone strikes.",
-   "url": "https://www.newsbytesapp.com/news/business/russian-oil-shipments-hit-by-storms-and-ukrainian-drone-attacks/tldr",
-   "source": "NewsBytes",
-   "published": "2026-11-23T07:08:00Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "54f05b724d6e",
-   "lang": "en",
-   "title": "Two Ships Sunk, No Shots Fired: Why Bulgaria Can't Do What Romania Did in the Black Sea",
-   "titles": {
-    "en": "Two Ships Sunk, No Shots Fired: Why Bulgaria Can't Do What Romania Did in the Black Sea",
-    "ro": "Două nave scufundate, fără focuri de armă: De ce Bulgaria nu poate face ceea ce a făcut România în Marea Neagră",
-    "bg": "Два кораба потънаха, без да бъдат произведени изстрели: защо България не може да направи това, което Румъния направи в Черно море"
-   },
-   "summary": "Within 24 hours last week, two merchant ships sank off Bulgaria's northern Black Sea coast. Bulgaria's armed forces took part in both rescues but in neither defense.",
-   "url": "https://www.novinite.com/articles/241743/Two+Ships+Sunk%2C+No+Shots+Fired%3A+Why+Bulgaria+Can%27t+Do+What+Romania+Did+in+the+Black+Sea",
-   "source": "Novinite",
-   "published": "2026-11-23T06:46:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://www.novinite.com/media/images/2026-11/photo_verybig_241743.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Kaldata.com",
-     "url": "https://www.kaldata.com/it-%d0%bd%d0%be%d0%b2%d0%b8%d0%bd%d0%b8/%d0%b4%d0%b2%d0%b0-%d0%bf%d0%be%d1%82%d0%be%d0%bf%d0%b5%d0%bd%d0%b8-%d0%ba%d0%be%d1%80%d0%b0%d0%b1%d0%b0-%d0%b1%d0%b5%d0%b7-%d0%bd%d0%b8%d1%82%d0%be-%d0%bf%d1%80%d0%be%d0%b8%d0%b7%d0%b2%d0%b5%d0%b4-731033.html"
-    }
-   ]
   }
  ]
 }
