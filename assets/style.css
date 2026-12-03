@@ -303,3 +303,12 @@ td.nowrap { white-space: nowrap; }
   body.gof-print .gof-drawer { position: static; box-shadow: none; width: auto; }
   body.gof-print .gof-actions, body.gof-print .close { display: none; }
 }
+
+.gof-live { position: absolute; top: 10px; left: 54px; z-index: 500; background: #fff; border: 1px solid var(--line); padding: 4px 10px; font: 600 13px var(--sans); }
+.sortbtn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.sortbtn span::after { content: " ↕"; color: #999; font-weight: 400; }
+.sortbtn.asc span::after { content: " ↑"; color: var(--ink); } .sortbtn.desc span::after { content: " ↓"; color: var(--ink); }
+.sbadge { display: inline-block; font: 700 11px/18px var(--sans); padding: 0 6px; border-radius: 3px; margin: 0 3px 2px 0; white-space: nowrap; }
+.sbadge.legal { background: #c4182b; color: #fff; } .sbadge.listed { background: #fff3d6; color: #6b4a00; border: 1px solid #e2c27a; }
+.gof-weights summary { cursor: pointer; font-weight: 700; margin-bottom: 6px; }
+@media print { body.gof-print .gof-drawer [data-days], body.gof-print .gof-drawer .note { display: none; } body.gof-print .gof-drawer { font-size: 12px; } }

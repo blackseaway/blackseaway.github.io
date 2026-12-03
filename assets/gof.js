@@ -75,7 +75,7 @@
   function render() {
     shipLayer.clearLayers();
     Object.keys(markers).forEach((k) => delete markers[k]);
-    const shown = data.vessels.filter(matches);
+    const shown = sortRows(data.vessels.filter(matches));
     shown.slice().reverse().forEach((v) => {
       if (!v.pos) return;
       const m = L.marker(ll(v.pos), { icon: shipIcon(v), keyboard: true, title: v.name || v.mmsi, zIndexOffset: (v.score || 0) * 10 })
@@ -85,7 +85,7 @@
       markers[v.mmsi] = m;
     });
     $("#gof-rows").innerHTML = shown.length ? shown.map((v) => `<tr data-m="${esc(v.mmsi)}" tabindex="0">
-      <td><span class="dot ${esc(v.tier)}"></span>${esc(v.name || v.mmsi)}${v.dark ? " ⚫" : ""}</td><td>${esc(v.imo || "–")}</td><td>${esc(v.flag || "–")}</td>
+      <td><span class="dot ${esc(v.tier)}"></span>${esc(v.name || v.mmsi)}${v.dark ? " ⚫" : ""}<br>${badges(v)}</td><td>${esc(v.imo || "–")}</td><td>${esc(v.flag || "–")}</td>
       <td><span class="badge tier-${esc(v.tier)}">${v.score}</span></td><td>${esc((v.inferred_destination || {}).name || "–")}</td>
       <td>${v.laden ? esc(T.laden) : "–"}</td><td>${fmt(v.ts)}</td></tr>`).join("")
       : `<tr><td colspan="7">${esc(T.no_vessels)}</td></tr>`;
@@ -94,6 +94,24 @@
       tr.addEventListener("keydown", (e) => { if (e.key === "Enter") openDossier(tr.dataset.m, true); });
     });
   }
+
+  let sortKey = "score", sortDir = -1;
+  const sortVal = {
+    name: (v) => (v.name || "").toLowerCase(), imo: (v) => v.imo || "", flag: (v) => v.flag || "", score: (v) => v.score || 0,
+    dest: (v) => ((v.inferred_destination || {}).name || "").toLowerCase(), status: (v) => (v.laden ? 1 : 0), ts: (v) => v.ts || 0,
+  };
+  function sortRows(list) {
+    const f = sortVal[sortKey];
+    return list.slice().sort((a, b) => { const x = f(a), y = f(b); return (x > y ? 1 : x < y ? -1 : 0) * sortDir || (b.score || 0) - (a.score || 0); });
+  }
+  $$(".sortbtn").forEach((b) => b.addEventListener("click", () => {
+    const k = b.dataset.sort;
+    sortDir = k === sortKey ? -sortDir : (k === "score" || k === "ts" ? -1 : 1);
+    sortKey = k;
+    $$(".sortbtn").forEach((x) => x.classList.remove("asc", "desc"));
+    b.classList.add(sortDir > 0 ? "asc" : "desc");
+    render();
+  }));
 
   function renderAlerts() {
     const list = data.incidents.slice().reverse().slice(0, 120);
@@ -113,7 +131,7 @@
 
   function renderStats() {
     const s = (data.stats || {})[period] || {};
-    const tiles = [["entries_risky", T.s_entries_risky], ["entries_red", T.s_entries_red], ["laden_uninsured", T.s_laden], ["dark", T.s_dark], ["cable", T.s_cable]];
+    const tiles = [["red_ships", T.s_red_ships], ["dark", T.s_dark], ["laden", T.s_laden_all], ["laden_uninsured", T.s_laden], ["cable", T.s_cable], ["entries_risky", T.s_entries_risky]];
     $("#gof-tiles").innerHTML = tiles.map(([k, label]) => `<div class="gof-tile"><b>${s[k] != null ? s[k] : "–"}</b><span>${esc(label)}${k === "laden_uninsured" && s.laden_uninsured_t ? ` (~${Math.round(s.laden_uninsured_t / 1000)}k ${esc(T.s_laden_t)})` : ""}</span></div>`).join("");
   }
 
@@ -122,6 +140,8 @@
     const parts = [`${esc(T.updated)}: ${fmt(data.updated)}`];
     parts.push(f.ok === false ? `<span class="bad">${esc(T.feed_bad)}</span>` : esc(T.feed_ok));
     if (live.n) parts.push(`<span class="live">● ${esc(T.live)}</span>`);
+    const snap = data.updated ? new Date(data.updated).toISOString().slice(11, 16) + " UTC" : "–";
+    $("#gof-live").innerHTML = live.n ? `🟢 ${esc(T.live_on)}` : `🟡 ${esc(T.live_off)} (${snap})`;
     if (data.since) parts.push(`${esc(T.since)} ${fmt(data.since)}`);
     $("#gof-status").innerHTML = parts.join(" · ");
   }
@@ -155,13 +175,22 @@
     flush();
   }
 
+  const LEGAL = ["EU", "US", "UK"];
+  function badges(v) {
+    return (v.sanctions || []).slice().sort((a, b) => LEGAL.includes(b) - LEGAL.includes(a))
+      .map((p) => `<span class="sbadge ${LEGAL.includes(p) ? "legal" : "listed"}">${esc((T.badges || {})[p] || p)}</span>`).join("");
+  }
+  function shipUrl(v) {
+    return location.origin + location.pathname + (v.imo ? "?imo=" + v.imo : "?mmsi=" + v.mmsi);
+  }
+
   function row(k, v) { return v == null || v === "" ? "" : `<dt>${esc(k)}</dt><dd>${v}</dd>`; }
 
   async function openDossier(mmsi, pan) {
     const v = data.vessels.find((x) => String(x.mmsi) === String(mmsi));
     if (!v) return;
     openMmsi = v.mmsi;
-    history.replaceState(null, "", "#v=" + v.mmsi);
+    history.replaceState(null, "", v.imo ? "?imo=" + v.imo : "?mmsi=" + v.mmsi);
     if (pan && v.pos) map.setView(ll(v.pos), Math.max(map.getZoom(), 9));
     const fx = v.facts || {}, sr = v.sanction_rec || {}, d = v.inferred_destination || {};
     const br = (v.breakdown || []).map((b) => `<li class="${b.status === "yes" ? "hit" : b.status === "unknown" ? "unk" : ""}">
@@ -180,6 +209,7 @@
       <p><span class="gof-score" style="color:${COLORS[v.tier]}">${v.score}</span>/100 · <b>${esc(T.tiers[v.tier])}</b></p>
       ${v.dark ? `<div class="gof-warn">⚫ ${esc(T.dark_now)} – ${fmt(v.ts)}</div>` : ""}
       ${v.false_flag_reason ? `<div class="gof-warn">⚑ ${esc(v.false_flag_reason)}</div>` : ""}
+      ${(v.sanctions || []).length ? `<p>${badges(v)}</p>` : ""}
       ${v.flag_warning ? `<div class="gof-warn">⚑ ${esc(T.flag_change)}: ${esc(v.flag_warning)}</div>` : ""}
       ${(v.tags || []).length ? `<p>${v.tags.map((t) => `<span class="badge tier-red">${esc(T.tags[t] || t)}</span>`).join(" ")}</p>` : ""}
       ${v.watch ? `<div class="gof-warn">👁 ${esc(T.watch)}: ${esc(v.watch)}</div>` : ""}
@@ -197,8 +227,8 @@
       <h3>${esc(T.track)}</h3>
       <div class="gof-period">${[7, 30, 90].map((n) => `<button type="button" class="chip${n === trackDays ? " on" : ""}" data-days="${n}">${n} ${esc(T.days)}</button>`).join("")}</div>
       <p class="note">${esc(T.gaps_note)}</p>
-      <div class="gof-actions"><button type="button" class="chip" id="gof-csv-one">${esc(T.csv_one)}</button><button type="button" class="chip" id="gof-pdf">${esc(T.pdf_one)}</button></div>
-      <p class="gof-disclaimer">${esc(T.disclaimer)}<br>${esc(T.generated)}: ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC · ${location.origin}${location.pathname}</p>`;
+      <div class="gof-actions"><button type="button" class="chip" id="gof-csv-one">${esc(T.csv_one)}</button><button type="button" class="chip" id="gof-pdf">${esc(T.pdf_one)}</button><button type="button" class="chip" id="gof-link">🔗 ${esc(T.copy_link)}</button></div>
+      <p class="gof-disclaimer">${esc(T.disclaimer)}<br>${esc(T.generated)}: ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC · ${esc(shipUrl(v))}</p>`;
     drawer.hidden = false;
     $("#gof-close").addEventListener("click", closeDossier);
     $$("[data-days]", drawer).forEach((b) => b.addEventListener("click", () => {
@@ -207,6 +237,11 @@
       drawTrack(v);
     }));
     $("#gof-csv-one").addEventListener("click", () => exportOne(v));
+    $("#gof-link").addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      try { await navigator.clipboard.writeText(shipUrl(v)); } catch (err) { prompt(T.copy_link, shipUrl(v)); return; }
+      btn.textContent = "✓ " + T.copied;
+    });
     $("#gof-pdf").addEventListener("click", () => { document.body.classList.add("gof-print"); window.print(); setTimeout(() => document.body.classList.remove("gof-print"), 500); });
     $("#gof-close").focus();
     await loadTracks();
@@ -244,7 +279,7 @@
       .concat((v.breakdown || []).map((b) => [T.factors[b.key] || b.key, b.points, b.status, b.detail]))
       .concat([[], ["time_utc", "lat", "lon", "suspected_spoofing"]])
       .concat(((tracks || {})[v.mmsi] || []).map((p) => [new Date(p[0] * 1000).toISOString(), p[2], p[1], p[3] ? "yes" : ""]))
-      .concat([[], [T.disclaimer], [T.sources], [location.origin + location.pathname + "#v=" + v.mmsi]]);
+      .concat([[], [T.disclaimer], [T.sources], [shipUrl(v)]]);
     download(`dossier-${(v.name || v.mmsi).replace(/\W+/g, "-")}-${stamp()}.csv`, rows);
   }
 
@@ -293,8 +328,12 @@
     drawLayers(data.layers);
     renderStatus(); renderStats(); renderAlerts(); render();
     if (data.telegram) { const tg = $("#gof-tg"); tg.hidden = false; $("a", tg).href = data.telegram; }
-    const h = location.hash.match(/v=(\d+)/);
-    if (h) openDossier(h[1], true);
+    const qs = new URLSearchParams(location.search);
+    const imo = qs.get("imo") || (location.hash.match(/imo=(\d+)/) || [])[1];
+    const mmsi = qs.get("mmsi") || (location.hash.match(/(?:v|mmsi)=(\d+)/) || [])[1];
+    const hit = data.vessels.find((x) => (imo && String(x.imo) === String(imo)) || (mmsi && String(x.mmsi) === String(mmsi)));
+    if (hit) openDossier(hit.mmsi, true);
+    else if (imo || mmsi) $("#gof-status").insertAdjacentHTML("beforeend", ` · <b>${esc(T.not_here)}</b> (${esc(imo ? "IMO " + imo : "MMSI " + mmsi)})`);
     if (window.mqtt) startLive(); else window.addEventListener("load", startLive);
   }
   renderWeights();

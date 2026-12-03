@@ -36,6 +36,7 @@
 
   <div class="gof-main">
     <div class="gof-mapwrap">
+      <div class="gof-live" id="gof-live" aria-live="polite"></div>
       <div id="gof-map" class="gof-map" role="application" aria-label="{{ g.title }}"></div>
       <details class="gof-layers" open><summary>{{ g.layers }}</summary>
         {% for k in ['gate','ferry','cables','ports','jam','sea'] %}<label><input type="checkbox" data-layer="{{ k }}" {% if k not in ['jam','sea'] %}checked{% endif %}> {{ g['l_' ~ k] }}</label>{% endfor %}
@@ -52,7 +53,7 @@
   <section class="section">
     <h2 class="section-title">{{ g.vessels }}</h2>
     <div class="table-scroll"><table class="data gof-table">
-      <thead><tr><th>{{ g.th_name }}</th><th>IMO</th><th>{{ g.th_flag }}</th><th>{{ g.th_score }}</th><th>{{ g.th_dest }}</th><th>{{ g.th_status }}</th><th>{{ g.th_seen }}</th></tr></thead>
+      <thead><tr>{% for k, lab in [('name', g.th_name), ('imo', 'IMO'), ('flag', g.th_flag), ('score', g.th_score), ('dest', g.th_dest), ('status', g.th_status), ('ts', g.th_seen)] %}<th><button type="button" class="sortbtn" data-sort="{{ k }}" title="{{ g.sort_hint }}">{{ lab }}<span aria-hidden="true"></span></button></th>{% endfor %}</tr></thead>
       <tbody id="gof-rows"></tbody>
     </table></div>
     <p><button type="button" class="linkbtn" id="gof-csv-all">{{ g.csv_all }}</button></p>
@@ -67,7 +68,11 @@
   <section class="section">
     <h2 class="section-title">{{ g.how_title }}</h2>
     <p>{{ g.how_text }}</p>
-    <table class="data"><tbody id="gof-weights"></tbody></table>
+    <details class="gof-weights" open><summary>{{ g.weights_title }}</summary>
+      <table class="data"><tbody id="gof-weights"></tbody></table>
+      <p><span class="badge tier-red">61+</span> {{ g.floor_red }}</p>
+      <p><span class="badge tier-yellow">31+</span> {{ g.floor_yellow }}</p>
+    </details>
     <h3>{{ g.method_title }}</h3>
     <ul>{% for m in g.method %}<li>{{ m }}</li>{% endfor %}</ul>
     <p class="note">{{ g.limits }}</p>

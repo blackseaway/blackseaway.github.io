@@ -460,7 +460,8 @@ def write_public(cfg, state, archive, passages, jamming, now):
         ins = [p for p in passages["items"] if p["t"] >= lo and p["dir"] == "in"]
         outs = [p for p in passages["items"] if p["t"] >= lo and p["dir"] == "out"]
         laden_unins = [p for p in outs if p.get("laden") and p.get("ig_pi") is not True]
-        return {"entries": len(ins), "entries_risky": sum(1 for p in ins if p["score"] >= 31),
+        red_ships = sum(1 for v in vessels.values() if v.get("tier") == "red" and (v.get("last_seen") or "") >= lo)
+        return {"red_ships": red_ships, "laden": sum(1 for p in outs if p.get("laden")), "entries": len(ins), "entries_risky": sum(1 for p in ins if p["score"] >= 31),
                 "entries_red": sum(1 for p in ins if p["tier"] == "red"),
                 "laden_uninsured": len(laden_unins),
                 "laden_uninsured_t": sum(int(p["dwt"] * 0.9) for p in laden_unins if p.get("dwt")),
@@ -497,7 +498,7 @@ def notify(items, cfg):
         for i in items[:10]:
             text = (f"<b>{LABEL.get(i['type'], i['type'])}</b>\n{i['name'] or 'MMSI ' + str(i['mmsi'])}"
                     f"{' · IMO ' + i['imo'] if i['imo'] else ''}\nRisk {i['score']}/100 ({i['tier']})\n{i['detail']}\n"
-                    f"<a href=\"{page}#v={i['mmsi']}\">Map and dossier</a>")
+                    f"<a href=\"{page}?{'imo=' + i['imo'] if i['imo'] else 'mmsi=' + str(i['mmsi'])}\">Map and dossier</a>")
             try:
                 data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
                                                "disable_web_page_preview": "true"}).encode()

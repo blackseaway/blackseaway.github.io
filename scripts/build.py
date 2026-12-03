@@ -436,6 +436,10 @@ def localize_images(items: list[dict]) -> None:
 def build():
     cfg = site_config()
     i18n = load_json(CONFIG / "i18n.json")
+    # Finnish and Estonian exist only for the Gulf of Finland monitor: everything else falls back to English
+    gof_only = [l for l in ("fi", "et") if l in i18n]
+    for l in gof_only:
+        i18n[l] = {**i18n["en"], **i18n[l], "gof": {**i18n["en"]["gof"], **i18n[l].get("gof", {})}}
     sources = load_json(CONFIG / "sources.json")
     news = load_json(DATA / "news.json", {"updated": None, "items": []})
     indicators = [i for i in (load_json(DATA / "indicators.json", {}) or {}).get("indicators", [])
@@ -518,7 +522,8 @@ def build():
             render("topic.html", f"topics/{h['slug']}.html", lang, hub=h, v=h["versions"][lang],
                    news=[news_view(i, lang) for i in rel[:20]], port=ports_by_id.get(h.get("port")),
                    others=[o for o in hubs if o["slug"] != h["slug"]], **common_ctx)
-        render("gof.html", "gulf-of-finland.html", lang, gof_weights=gof_cfg.get("weights", {}), **common_ctx)
+        render("gof.html", "gulf-of-finland.html", lang, gof_weights=gof_cfg.get("weights", {}),
+               langs=cfg["languages"] + gof_only, **common_ctx)
         render("incidents.html", "incidents.html", lang, incidents=incidents,
                news=[news_view(i, lang) for i in items if "attacks" in i["topics"]][:15], hubs=hubs, **common_ctx)
 
@@ -527,6 +532,9 @@ def build():
     write(OUT / "404.html", env.get_template("404.html").render(t=i18n["en"], lang="en", path=""))
     write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/thanks.html\n"
                               f"Sitemap: {cfg['base_url']}/sitemap.xml\nSitemap: {cfg['base_url']}/news-sitemap.xml\n")
+    for l in gof_only:
+        render("gof.html", "gulf-of-finland.html", l, gof_weights=gof_cfg.get("weights", {}),
+               langs=cfg["languages"] + gof_only, nav_lang="en", news_updated=news.get("updated"))
     gof_build(cfg, i18n)
     extra_pages = [("gulf-of-finland.html", news.get("updated"), "hourly", "0.9"), ("topics/", news.get("updated"), "daily", "0.8"), ("incidents.html", news.get("updated"), "daily", "0.8")]
     extra_pages += [(f"topics/{h['slug']}.html", news.get("updated"), "hourly", "0.9") for h in hubs]
@@ -567,7 +575,7 @@ def gof_build(cfg, i18n):
         title = f"{labels.get(i['type'], i['type'])}: {i.get('name') or 'MMSI ' + str(i['mmsi'])}"
         desc = f"Risk {i.get('score', 0)}/100. {i.get('detail', '')}" + (f" IMO {i['imo']}." if i.get("imo") else "")
         when = dt.datetime.strptime(i["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
-        rows.append(f"<item><title>{html.escape(title)}</title><link>{page}#v={i['mmsi']}</link>"
+        rows.append(f"<item><title>{html.escape(title)}</title><link>{page}?{('imo=' + i['imo']) if i.get('imo') else ('mmsi=' + str(i['mmsi']))}</link>"
                     f"<guid isPermaLink=\"false\">{html.escape(i['id'])}</guid><pubDate>{format_datetime(when)}</pubDate>"
                     f"<description>{html.escape(desc)}</description></item>")
     write(OUT / "gof-alerts.xml", '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'

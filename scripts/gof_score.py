@@ -103,6 +103,7 @@ def destination_port(dest: str, ports) -> str | None:
 
 
 SANCTIONED_FLOOR = 61
+LISTED_FLOOR = 31
 
 
 def tier(score: int) -> str:
@@ -132,22 +133,27 @@ def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[d
         out[-1]["status"] = "yes"  # listed (e.g. Ukraine only): no +40, but still a sanctioned ship
     add("false_flag", bool(v.get("false_flag")), v.get("false_flag_reason", ""))
     ig = v.get("ig_pi")
-    add("no_ig_pi", ig is False, "" if ig is not None else "no data", unknown=ig is None)
+    # False = checked and not entered in any of the 12 International Group P&I clubs; None = not checked yet
+    add("no_ig_pi", ig is False, "checked: not in IG P&I" if ig is False else ("IG P&I member" if ig else ""),
+        unknown=ig is None)
     by = v.get("build_year")
     is_tanker = 80 <= int(v.get("ship_type") or 0) <= 89
     age = (year - int(by)) if by else None
     add("old_tanker", bool(age is not None and is_tanker and age > th["tanker_age_years"]),
-        f"{age} years" if age is not None else "no data", unknown=age is None)
+        f"{age} years" if age is not None else "", unknown=age is None)
     ice = (v.get("ice_class") or "").strip()
     winter = month in th["winter_months"]
     add("no_ice_class_winter", winter and ice.lower() == "none",
-        ("winter" if winter else "not winter") + ("" if ice else ", no data"), unknown=not ice)
+        ice if ice else "", unknown=not ice)
     add("sanctioned_owner_manager", bool(v.get("owner_manager_sanctioned")))
     add("sanctioned_captain_link", bool(v.get("captain_links")))
     gaps = int(v.get("ais_gaps_30d") or 0)
     add("ais_gaps", gaps >= 1, f"{gaps} in 30 days")
     total = min(100, sum(i["points"] for i in out))
-    if all_sanc:
-        # editorial rule: every sanctioned ship (any sanctions programme) is shown as critical
+    if sanc:
+        # EU / US / UK sanctions have direct legal effect in the region: always critical
         total = max(total, SANCTIONED_FLOOR)
+    elif all_sanc:
+        # Ukrainian register or other lists only: at least elevated; critical only with other risk factors
+        total = max(total, LISTED_FLOOR)
     return total, out

@@ -31,19 +31,31 @@ class Scoring(unittest.TestCase):
         self.assertEqual(s, 100)
         self.assertEqual(g.tier(s), "red")
 
-    def test_every_sanctioned_ship_is_red(self):
-        for progs in (["UA"], ["US"], ["EU", "UK"], ["other"]):
-            s, b = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
+    def test_sanctions_tiers(self):
+        # EU / US / UK: always critical
+        for progs in (["US"], ["EU", "UK"], ["EU", "UA"]):
+            s, _ = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
             self.assertEqual(g.tier(s), "red", progs)
-            self.assertGreaterEqual(s, 61)
-        # the +40 points themselves are only for EU / US / UK listings
-        _, b = g.score_vessel({"ship_type": 80, "sanctions": ["UA"]}, CFG, 6, 2026)
-        self.assertEqual(b[0]["points"], 0)
+        # Ukrainian register or other lists only: elevated, not critical by itself
+        for progs in (["UA"], ["CA"], ["other"]):
+            s, b = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
+            self.assertEqual(g.tier(s), "yellow", progs)
+            self.assertEqual(b[0]["points"], 0)
+        # ...but critical together with other factors
+        s, _ = g.score_vessel({"ship_type": 80, "sanctions": ["UA"], "false_flag": True, "ig_pi": False, "ais_gaps_30d": 2}, CFG, 6, 2026)
+        self.assertEqual(g.tier(s), "red")
         _, b = g.score_vessel({"ship_type": 80, "sanctions": ["US"]}, CFG, 6, 2026)
         self.assertEqual(b[0]["points"], 40)
-        # a high score without sanctions keeps its real value
         s, _ = g.score_vessel({"ship_type": 80, "false_flag": True}, CFG, 6, 2026)
         self.assertEqual(s, 35)
+
+    def test_ig_pi_states(self):
+        b = dict((i["key"], i) for i in g.score_vessel({"ship_type": 80, "ig_pi": False}, CFG, 6, 2026)[1])
+        self.assertEqual(b["no_ig_pi"]["points"], 25)
+        b = dict((i["key"], i) for i in g.score_vessel({"ship_type": 80, "ig_pi": None}, CFG, 6, 2026)[1])
+        self.assertEqual((b["no_ig_pi"]["points"], b["no_ig_pi"]["status"]), (0, "unknown"))
+        b = dict((i["key"], i) for i in g.score_vessel({"ship_type": 80, "ig_pi": True}, CFG, 6, 2026)[1])
+        self.assertEqual(b["no_ig_pi"]["points"], 0)
 
     def test_ice_class_only_in_winter(self):
         v = {"ship_type": 80, "ice_class": "none"}
