@@ -275,6 +275,37 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-03T20:04:58Z",
+   "dir": "in",
+   "mmsi": "273279660",
+   "imo": "9297371",
+   "name": "VULKAN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-03T20:05:01Z",
+   "dir": "in",
+   "mmsi": "257969000",
+   "imo": "8805597",
+   "name": "LINK SUN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-03T20:05:02Z",
+   "dir": "out",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -559,6 +559,20 @@
    "lat": 60.1046,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273317640-20790",
+   "type": "COURSE_RU",
+   "t": "2026-12-03T20:05:48Z",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.6886,
+   "lat": 60.179,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
