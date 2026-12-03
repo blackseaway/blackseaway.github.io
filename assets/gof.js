@@ -336,6 +336,11 @@
     else if (imo || mmsi) $("#gof-status").insertAdjacentHTML("beforeend", ` · <b>${esc(T.not_here)}</b> (${esc(imo ? "IMO " + imo : "MMSI " + mmsi)})`);
     if (window.mqtt) startLive(); else window.addEventListener("load", startLive);
   }
+  const cf = $("#gof-copy-feed");
+  if (cf) cf.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(cf.dataset.feed); cf.textContent = "✓ " + cf.dataset.done; }
+    catch (e) { prompt("RSS", cf.dataset.feed); }
+  });
   renderWeights();
   load();
   setInterval(async () => { // refresh the hourly snapshot without losing state

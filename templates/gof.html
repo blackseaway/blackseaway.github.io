@@ -61,7 +61,15 @@
 
   <section class="section gof-sub">
     <h2 class="section-title">{{ g.subscribe }}</h2>
-    <p>📡 <a href="{{ url('gof-alerts.xml') }}">{{ g.rss }}</a></p>
+    {% set feed = cfg.base_url ~ '/gof-alerts.xml' %}
+    <p>{{ g.sub_intro }}</p>
+    <div class="gof-actions">
+      <a class="chip" href="https://blogtrottr.com/?subscribe={{ feed|urlencode }}" target="_blank" rel="noopener">✉️ {{ g.sub_email }}</a>
+      <a class="chip" href="https://feedly.com/i/subscription/feed/{{ feed|urlencode }}" target="_blank" rel="noopener">📰 {{ g.sub_reader }}: Feedly</a>
+      <a class="chip" href="https://www.inoreader.com/?add_feed={{ feed|urlencode }}" target="_blank" rel="noopener">📰 Inoreader</a>
+      <button type="button" class="chip" id="gof-copy-feed" data-feed="{{ feed }}" data-done="{{ g.sub_copied }}">📋 {{ g.sub_copy }}</button>
+    </div>
+    <p class="note">{{ g.rss }}: <code>{{ feed }}</code> – {{ g.sub_raw }}</p>
     <p id="gof-tg" hidden>✈️ <a href="#" rel="noopener">{{ g.telegram }}</a></p>
   </section>
 

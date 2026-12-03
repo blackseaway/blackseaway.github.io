@@ -264,7 +264,7 @@
     "red": "Critical"
    },
    "subscribe": "Get alerts",
-   "rss": "Alerts feed (RSS) – also works with free RSS-to-email services",
+   "rss": "RSS feed",
    "telegram": "Telegram channel",
    "how_title": "How the risk score works",
    "how_text": "Every ship gets 0–100 points from open data. Facts we cannot confirm (for example insurance or ice class) add no points and are shown as “no data”. 0–29 Low, 30–59 Elevated, 60–100 Critical.",
@@ -307,7 +307,13 @@
    "copy_link": "Copy link to this ship",
    "copied": "Link copied",
    "not_here": "This ship is not in the Gulf of Finland right now.",
-   "sort_hint": "Click a column header to sort"
+   "sort_hint": "Click a column header to sort",
+   "sub_intro": "Get every new alert automatically. Choose one way:",
+   "sub_email": "By email (free, via Blogtrottr)",
+   "sub_reader": "In a news reader",
+   "sub_copy": "Copy the RSS feed address",
+   "sub_copied": "Address copied – paste it into any RSS reader",
+   "sub_raw": "The feed is meant for readers and apps; opened directly in a browser it shows code."
   },
   "nav_gof": "Gulf of Finland",
   "seo_gof_title": "Gulf of Finland shadow fleet tracker – live risk map",
@@ -578,7 +584,7 @@
     "red": "Critic"
    },
    "subscribe": "Primește alerte",
-   "rss": "Flux de alerte (RSS) – merge și cu servicii gratuite RSS-pe-email",
+   "rss": "Flux RSS",
    "telegram": "Canal Telegram",
    "how_title": "Cum se calculează scorul de risc",
    "how_text": "Fiecare navă primește 0–100 de puncte din date deschise. Faptele pe care nu le putem confirma (de exemplu asigurarea sau clasa de gheață) nu adaugă puncte și apar ca „fără date”. 0–29 Scăzut, 30–59 Ridicat, 60–100 Critic.",
@@ -621,7 +627,13 @@
    "copy_link": "Copiază linkul navei",
    "copied": "Link copiat",
    "not_here": "Această navă nu se află acum în Golful Finic.",
-   "sort_hint": "Apasă pe antetul coloanei pentru sortare"
+   "sort_hint": "Apasă pe antetul coloanei pentru sortare",
+   "sub_intro": "Primește automat fiecare alertă nouă. Alege o variantă:",
+   "sub_email": "Pe e-mail (gratuit, prin Blogtrottr)",
+   "sub_reader": "Într-un cititor de știri",
+   "sub_copy": "Copiază adresa fluxului RSS",
+   "sub_copied": "Adresă copiată – lipește-o în orice cititor RSS",
+   "sub_raw": "Fluxul este pentru cititoare și aplicații; deschis direct în browser arată cod."
   },
   "nav_gof": "Golful Finic",
   "seo_gof_title": "Monitor flota din umbră în Golful Finic – hartă live a riscurilor",
@@ -892,7 +904,7 @@
     "red": "Критичен"
    },
    "subscribe": "Получавай сигнали",
-   "rss": "Поток със сигнали (RSS) – работи и с безплатни услуги RSS-към-имейл",
+   "rss": "RSS поток",
    "telegram": "Telegram канал",
    "how_title": "Как се изчислява оценката на риска",
    "how_text": "Всеки кораб получава 0–100 точки от отворени данни. Факти, които не можем да потвърдим (например застраховка или ледови клас), не добавят точки и са отбелязани „няма данни“. 0–29 Нисък, 30–59 Повишен, 60–100 Критичен.",
@@ -935,7 +947,13 @@
    "copy_link": "Копирай връзката към кораба",
    "copied": "Връзката е копирана",
    "not_here": "Този кораб в момента не е във Финския залив.",
-   "sort_hint": "Кликнете заглавие на колона за сортиране"
+   "sort_hint": "Кликнете заглавие на колона за сортиране",
+   "sub_intro": "Получавайте автоматично всеки нов сигнал. Изберете начин:",
+   "sub_email": "По имейл (безплатно, чрез Blogtrottr)",
+   "sub_reader": "В четец на новини",
+   "sub_copy": "Копирай адреса на RSS потока",
+   "sub_copied": "Адресът е копиран – поставете го в който и да е RSS четец",
+   "sub_raw": "Потокът е за четци и приложения; отворен директно в браузъра показва код."
   },
   "nav_gof": "Финският залив",
   "seo_gof_title": "Сенчестият флот във Финския залив – карта на рисковете на живо",
@@ -1073,7 +1091,7 @@
     "red": "Kriittinen"
    },
    "subscribe": "Tilaa hälytykset",
-   "rss": "Hälytyssyöte (RSS) – toimii myös ilmaisten RSS-sähköpostipalvelujen kanssa",
+   "rss": "RSS-syöte",
    "telegram": "Telegram-kanava",
    "how_title": "Miten riskipisteet lasketaan",
    "how_text": "Jokainen alus saa 0–100 pistettä avoimista tiedoista. Tietoja, joita emme voi vahvistaa (esimerkiksi vakuutus tai jääluokka), ei pisteytetä, ja ne näytetään merkinnällä ”ei tarkistettu”. 0–29 Matala, 30–59 Kohonnut, 60–100 Kriittinen.",
@@ -1114,7 +1132,13 @@
    "copy_link": "Kopioi linkki alukseen",
    "copied": "Linkki kopioitu",
    "not_here": "Tämä alus ei ole nyt Suomenlahdella.",
-   "sort_hint": "Lajittele napsauttamalla otsikkoa"
+   "sort_hint": "Lajittele napsauttamalla otsikkoa",
+   "sub_intro": "Saat jokaisen uuden hälytyksen automaattisesti. Valitse tapa:",
+   "sub_email": "Sähköpostiin (ilmainen, Blogtrottrin kautta)",
+   "sub_reader": "Uutislukijaan",
+   "sub_copy": "Kopioi RSS-syötteen osoite",
+   "sub_copied": "Osoite kopioitu – liitä se mihin tahansa RSS-lukijaan",
+   "sub_raw": "Syöte on tarkoitettu lukijoille ja sovelluksille; suoraan selaimessa avattuna se näyttää koodia."
   }
  },
  "et": {
@@ -1249,7 +1273,7 @@
     "red": "Kriitiline"
    },
    "subscribe": "Telli hoiatused",
-   "rss": "Hoiatuste voog (RSS) – töötab ka tasuta RSS-e-posti teenustega",
+   "rss": "RSS-voog",
    "telegram": "Telegrami kanal",
    "how_title": "Kuidas riskiskoor arvutatakse",
    "how_text": "Iga laev saab avatud andmete põhjal 0–100 punkti. Fakte, mida me ei saa kinnitada (näiteks kindlustus või jääklass), ei punktita ja need on märgitud „kontrollimata“. 0–29 Madal, 30–59 Kõrgenenud, 60–100 Kriitiline.",
@@ -1290,7 +1314,13 @@
    "copy_link": "Kopeeri laeva link",
    "copied": "Link kopeeritud",
    "not_here": "Seda laeva praegu Soome lahel ei ole.",
-   "sort_hint": "Sorteerimiseks klõpsa pealkirjal"
+   "sort_hint": "Sorteerimiseks klõpsa pealkirjal",
+   "sub_intro": "Saa iga uus hoiatus automaatselt. Vali viis:",
+   "sub_email": "E-postiga (tasuta, Blogtrottri kaudu)",
+   "sub_reader": "Uudistelugejas",
+   "sub_copy": "Kopeeri RSS-voo aadress",
+   "sub_copied": "Aadress kopeeritud – kleebi see mis tahes RSS-lugejasse",
+   "sub_raw": "Voog on mõeldud lugejatele ja rakendustele; otse brauseris avatuna näitab see koodi."
   }
  }
 }
