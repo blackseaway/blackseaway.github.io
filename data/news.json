@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:25:23Z",
+ "updated": "2026-12-04T07:34:09Z",
  "items": [
   {
    "id": "5c71760ff8b8",
@@ -28,22 +28,23 @@
    "img_checked": true
   },
   {
-   "id": "c6c405fdeb2a",
+   "id": "44929d58b1d8",
    "lang": "en",
-   "title": "India Flags 20 Seafarer Deaths In West Asia, Black Sea Attacks This Year At UN: ‘Paid A Heavy Price’",
+   "title": "India flags 20 seafarer deaths in West Asia, Black Sea attacks this year at UN: 'Paid a heavy price'",
    "titles": {
-    "en": "India Flags 20 Seafarer Deaths In West Asia, Black Sea Attacks This Year At UN: ‘Paid A Heavy Price’",
-    "ro": "India a semnalat la ONU 20 de decese ale marinarilor în Asia de Vest și atacuri în Marea Neagră în acest an: „Am plătit un preț greu”",
-    "bg": "Индия съобщи пред ООН за 20 смъртни случая на моряци в Западна Азия и при нападения в Черно море през тази година: „Платихме висока цена“"
+    "en": "India flags 20 seafarer deaths in West Asia, Black Sea attacks this year at UN: 'Paid a heavy price'",
+    "ro": "India semnalează la ONU moartea a 20 de marinari în urma atacurilor din Asia de Vest și de la Marea Neagră din acest an: „Am plătit un preț greu”",
+    "bg": "Индия съобщи пред ООН за 20 загинали моряци при нападения в Западна Азия и Черно море през тази година: „Платихме тежка цена“"
    },
-   "summary": "India says 20 seafarers have been killed in West Asia and Black Sea attacks this year, urging the UN to protect commercial shipping routes.",
-   "url": "https://news.abplive.com/news/india-flags-20-seafarer-deaths-in-west-asia-black-sea-attacks-this-year-at-un-paid-heavy-price-harish-parvathaneni-1878760",
-   "source": "ABP News",
-   "published": "2026-12-03T22:30:00Z",
-   "fetched": "2026-12-04T07:22:34Z",
+   "summary": "India has said it has paid a \"heavy price\" amid escalating maritime conflicts, revealing that 20 Indian seafarers have been killed in attacks on commercial vessels in West Asia and the Black Sea this ...",
+   "url": "https://www.msn.com/en-in/news/other/india-flags-20-seafarer-deaths-in-west-asia-black-sea-attacks-this-year-at-un-paid-a-heavy-price/ar-AA2iQmPI",
+   "source": "ABP News on MSN",
+   "published": "2026-12-03T22:26:45Z",
+   "fetched": "2026-12-04T07:31:25Z",
    "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/05/21/e1826b0321963f86665dcc91e3ebca611779330717656240_original.png?impolicy=abp_cdn&imwidth=1200",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.W5EnjxN1rvUmF1gaJ7EX6Q&pid=News",
+   "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
     "shipping",
     "prices"
@@ -51,11 +52,14 @@
    "places": [],
    "also": [
     {
+     "source": "ABP News",
+     "url": "https://news.abplive.com/news/india-flags-20-seafarer-deaths-in-west-asia-black-sea-attacks-this-year-at-un-paid-heavy-price-harish-parvathaneni-1878760"
+    },
+    {
      "source": "The New Indian Express",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemk5ZDZjVjJOLWxLRkNaM0FOX2l0RU1lb0twb1J0N1loTm5rNFplVU9remdZMXdIOWJfU1Z0Wml6aEhuRFlGTlpxNU5kUTNtdE5TakNTNDd0UjFhNV82RC1YTl9PV29vNWxyTW5Qa3FXa3k0YnFQWkNtOU9mdC12Qm1zUGtST3JzS0h0TWFPQW50dnlBT2xUNXVZaVFTbUxKa3JKMDRja2JxWFhsUEZ6bE83UlE0Y1BxNjZUb1pPNHZMd0UtMFFFNGdGOFNiRjNielhEMzJB0gHjAUFVX3lxTE5sdmVyRmtSZjQyY19aM0I3aDBiMkxFQUF3X1ozSlVmNTFYSHBIelVGLTZrcy1PT1VsVWpHQWFvTXIwRXF1LWZsVElUc2NXM1ZkSXdTVmxPTkZRZjZ4NXUtRlJuZWxnVjZoMUlpM2ZJbURoVGZkTU56YlJ0aVhzVU9oMzNldDdvUmJNQmhWYWlkZy1XUzZicVJhaklhaVBTUVBqbnBZcTVMdl9MT2JjREwzMnUxWE5xdFFiSzlJLXJwLXNPclVRUFhMQXFtU3p3VDFvN1Nod2ZtQ1ZBUGszS2JPMGZn?oc=5"
     }
    ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -80,7 +84,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "The New Indian Express",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/04/paid-a-heavy-price-india-tells-unsc-20-seafarers-killed-in-west-asia-black-sea-conflicts"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -433,66 +442,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "21f03ddee33f",
-   "lang": "ro",
-   "title": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
-   "titles": {
-    "ro": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
-    "en": "Russian attack in the Black Sea. Two merchant ships struck south and south-west of Odessa",
-    "bg": "Руска атака в Черно море. Два търговски кораба са били ударени на юг и югозапад от Одеса"
-   },
-   "summary": "Forțele ruse au atacat două nave comerciale în Marea Neagră. Moscova susține că acestea transportau arme și echipamente militare pentru Ucraina.",
-   "url": "https://www.realitatea.net/stiri/extern/atac-rusesc-in-marea-neagra-doua-nave-comerciale-lovite-la-sud-si-sud-vest-de-odesa-7ao1mo",
-   "source": "Realitatea.NET",
-   "published": "2026-12-03T01:49:00Z",
-   "fetched": "2026-12-03T09:58:25Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/10/nave-hepta-X83OiU.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gxthpXNNjSITPDu6JIW8XA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFVQbV9Gc29ORnBVcDZBMVBWeWtUR2FzRWtaa0lCaVI1YkxjUkZqMFB3Z0ZUQ1l6a3VGNkFPaGxhQi1VajItcHk0SHpGdDlfSWEyTk56SlBqZ1RYTERKREU3NkV1Z2RzanZ4eml4UDdwSDZDbGlKXzJ0Nkw1MDFremEyOTVkUGdWQ1BETmJ3SXotY1VzQmJSMkhFdUtuVDJVTnhFNF9FQUdMUk56WlptRA?oc=5"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkFuSzczZUlfYzRhdU1oamdWT1NFTmRXaFVLblBfMWNsSktkTVFaWnczMUtvZ1B3NjZBaTZYa2JtZDFHNV9tMTBHblYtYVJ3MzZpNkxtdzVQYy03M2lOMHhTdzJkaG9XVGhROE5TNHpBV2kxSU9nOHlzVjlaWXcwMlZNNk5pdWM1NkZhb0w4S1RxazFGZFk0OWJ5cVI2RFAweWNFRlUyMTFNY2RqWlFyek4yRExZZGFlcnZQckdKa2N0UUVMNHQxbWt3?oc=5"
-    },
-    {
-     "source": "Stirile KANAL D",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5"
-    },
-    {
-     "source": "Constanta TV",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5"
-    },
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "ZiarulNational",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    },
-    {
-     "source": "Stirile KANAL D",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGJVbHdhUVZnSlJtb3dra282WFVUX2xwNmZfbUtUU0hSR1Nhd1M2ZjFlM2V6b09rTmJBdG1pTVpVbmRGNmVPMlo1cnBicEp2dXpjVkZLVWQyem1ReWIzc1lrby0tMjZQS0pJaWNxTXJsdlJXNmhFRUtFWTk1RWY1Z2lYOWtoNzhleUFwaTN2cTJ2WDh2elE?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -896,6 +845,66 @@
    "img_checked": true
   },
   {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
+   },
+   "summary": "Forţele ruse au lovit în timpul nopţii două nave de marfă în Marea Neagră, la sud şi sud-vest de Odesa, Ministerul rus al Apărării susţinând că transportau ...",
+   "url": "https://trumedia.ro/international/rusia-a-lovit-doua-nave-de-marfa-in-apropiere-de-odesa/",
+   "source": "trumedia.ro",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-04T07:31:25Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/10/nave-hepta-X83OiU.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.sB7jl-ZPjVPHhxvP0i8F6w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Realitatea.NET",
+     "url": "https://www.realitatea.net/stiri/extern/atac-rusesc-in-marea-neagra-doua-nave-comerciale-lovite-la-sud-si-sud-vest-de-odesa-7ao1mo"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFVQbV9Gc29ORnBVcDZBMVBWeWtUR2FzRWtaa0lCaVI1YkxjUkZqMFB3Z0ZUQ1l6a3VGNkFPaGxhQi1VajItcHk0SHpGdDlfSWEyTk56SlBqZ1RYTERKREU3NkV1Z2RzanZ4eml4UDdwSDZDbGlKXzJ0Nkw1MDFremEyOTVkUGdWQ1BETmJ3SXotY1VzQmJSMkhFdUtuVDJVTnhFNF9FQUdMUk56WlptRA?oc=5"
+    },
+    {
+     "source": "Realitatea.NET",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkFuSzczZUlfYzRhdU1oamdWT1NFTmRXaFVLblBfMWNsSktkTVFaWnczMUtvZ1B3NjZBaTZYa2JtZDFHNV9tMTBHblYtYVJ3MzZpNkxtdzVQYy03M2lOMHhTdzJkaG9XVGhROE5TNHpBV2kxSU9nOHlzVjlaWXcwMlZNNk5pdWM1NkZhb0w4S1RxazFGZFk0OWJ5cVI2RFAweWNFRlUyMTFNY2RqWlFyek4yRExZZGFlcnZQckdKa2N0UUVMNHQxbWt3?oc=5"
+    },
+    {
+     "source": "Stirile KANAL D",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGkxLUdSMDVKaXpxQ3BJSDNiam15X0pLSloxUGZkbzViXzNnV1lnQTR0bUFQa0J1bzhkM0lMS1ZvRUpKVHN0eFVXbnRUclhNUVNua2g5MGxqN1h2bW1yLUFEMkpRQUIzWWNwX1psTjllUV9uMFlYTldUYlg5MHI3RWlHRQ?oc=5"
+    },
+    {
+     "source": "Constanta TV",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rTnZ0TmVkUFZoUjI5cFZMUGpZd1doaU40X1diNDlsLThLVVRDMThwck5EUkJlWk9CdmFvOFQ1bVNFMURXeGZzWEtrck9EU3lkSGs4Um05endpLXpNbDFEZzhJWHNaTGVFS25IaExLRkwtV0lC?oc=5"
+    },
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "73e618712dfa",
    "lang": "en",
    "title": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce",
@@ -964,7 +973,12 @@
    "places": [
     "crimea"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Baird Maritime",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXBwU0tyZl9fdkYxUkZoVFFPTm1YLURJcE1ySkgzTnY4RVlmUkxjWnhMazZ4WHpCekJFaU5SUGhyOG1SS1hHTUIwdHZicl9JV0VPWllBODV2YUVrNlc5RzhVbkJMdFhtTGdLbU83U192d3hnZll3MF91MjVmZ3R2aW81cmtnTklXbVpsMmY2cHZjeVFDRV9ieTVPNHgtXzZHSEtZS292WVpkU1BqVC1IQVYxONIBwAFBVV95cUxNTHpiM200Mk50QU55R0RXekZuMTlrdE8teUQyR1Qzb1N2T2NVRDhid05aTk5CVmY3WXZUSUdwNkJOTksyLXNLdktNalRKZ05iTjViZjdZSDFpVmU0Tk5BSVI5dUxSbDJPNldHWU12Z1d3NUhWMzZRYmZJeFpHRFRCRmFkZHExY1dLRFZKUDRpaEFxQ20xQmpXNmRHRVlUTTJxUlFSYzBsNWVWWnRkT1NSc185S0FrYkZfWGlfY0JQQTg?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1552,6 +1566,29 @@
     "attacks",
     "shipping",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b6563778c352",
+   "lang": "en",
+   "title": "indian died in Black Sea attacks",
+   "titles": {
+    "en": "indian died in Black Sea attacks",
+    "ro": "Un indian a murit în atacurile de la Marea Neagră",
+    "bg": "Индиец загина при атаките в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMUM3bEx6ek1NakFYcm4wLXJTMHlqXzN2N20wOW5xNmR4Q0lDa0hHVzhMblpya2VSeFhqTlpVSjFrVnBubmk4UUlVYUxMOFNsZEptUlhZcUtuZGtXbzFfX25jcEZKSmhVd2tvaWhpUU83aUE?oc=5",
+   "source": "The Statesman",
+   "published": "2026-12-02T05:34:20Z",
+   "fetched": "2026-12-04T07:31:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -4833,7 +4870,9 @@
    "lang": "en",
    "title": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts",
    "titles": {
-    "en": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts"
+    "en": "India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts",
+    "ro": "India se oferă să contribuie la reluarea exporturilor de cereale din Marea Neagră, în timp ce Modi și Zelenski discută despre eforturile de pace în Ucraina",
+    "bg": "Индия предлага да съдейства за възстановяването на износа на зърно през Черно море, докато Моди и Зеленски обсъждат усилията за мир в Украйна"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWZjSXRoOUhRRGhNdW85dEhDMC1hbHd4U190TnJ3NTZ0bGRlSEVEY29IZVo3cXk3NWJ6R0JJLUw1cG0yYnZHaXJLOWFDeWhucy1VdERSNGppVXBOdGxqUUdNV1ZpSnV2SGRoQ3hkOFI3T05EREs4eGtpXy1OaFQtQl9NenpOaXdidGhxZVo5Uy1BOUdQbTFCdEU5bkZCbk5KbHFlcV9yZUN5SkhkR3FNQW1MY1hkdmMtQmpPT2dDTDFNNVAxQjBF?oc=5",
@@ -11068,45 +11107,6 @@
     }
    ],
    "img_checked": true
-  },
-  {
-   "id": "9403dc8a864b",
-   "lang": "en",
-   "title": "19 Filipinos from drone-hit tanker to return home Thursday",
-   "titles": {
-    "en": "19 Filipinos from drone-hit tanker to return home Thursday",
-    "ro": "19 filipinezi de pe petrolierul lovit de o dronă se vor întoarce acasă joi",
-    "bg": "19 филипинци от танкера, ударен от дрон, ще се завърнат у дома в четвъртък"
-   },
-   "summary": "NINETEEN Filipino crewmen from a tanker that was sunk during a drone attack in the Black Sea are expected to return home to the Philippines on Thursday, said the Department of Migrant Workers (DMW).",
-   "url": "https://www.msn.com/en-ph/news/other/19-filipinos-from-drone-hit-tanker-to-return-home-thursday/ar-AA2i3swY",
-   "source": "The Manila Times on MSN",
-   "published": "2026-11-23T16:00:00Z",
-   "fetched": "2026-11-26T06:09:03Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "The Manila Times",
-     "url": "https://www.manilatimes.net/2026/11/25/business/maritime/filipino-seafarers-of-sunken-tanker-in-black-sea-set-to-return-home/2476933"
-    },
-    {
-     "source": "LinkedIn",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHNCT3V1OWFGdmhVdHdIeWlYQmFUWDBIcXZsa2VFZkxlMHY1Tkx1dm0ydmhPcG1ydERFM3QyeUkybDhmem83cjZRdnZYTTB0SGFnaWtlc3IyMGRjMG5PaGZGZFpMdjZUcU5xQl85S21TcXZ1TV9Ua0FjQzRXb1AzTS1BNzNsWFAyWHk5WjdiMHpYeGl5aXFfUTdtZTdFOGM0clBVcnRLWkdpaERfTkx0WkgyN3VPN29kN0FpQllmSVlhdVlq?oc=5"
-    },
-    {
-     "source": "Newswav",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDNIT2UzSzR4TWtzeFRtTzQxRDQ5UTFmd3Q2b3ZtY0hkbXJxZlVqUGlmaDRCeGVvUkdsaTNVVEswazZwTFd0eUxXYVd5WWtfV1ZwSGVaU2JNbVdLZlNUX0lkRnJHa0ticXV6SHpvZWhINWZ6ZlMzVU05NkdvS0VZbTRZSUh2T2dmeEtTd1dvT2Zmb3Q0Rks1ZkduTnJOZXVnNlNMb2FyaDVJTE0z?oc=5"
-    }
-   ]
   }
  ]
 }
