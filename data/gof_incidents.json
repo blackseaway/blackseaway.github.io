@@ -587,6 +587,20 @@
    "lat": 59.8423,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273353580-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T07:29:42Z",
+   "mmsi": "273353580",
+   "imo": "9537109",
+   "name": "ORENBURG",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.3527,
+   "lat": 60.0855,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

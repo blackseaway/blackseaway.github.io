@@ -420,6 +420,55 @@
    "name": "CORAL ENERGICE",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-04T07:28:54Z",
+   "dir": "out",
+   "mmsi": "636018543",
+   "imo": "9831191",
+   "name": "ELANDRA MAPLE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-04T07:28:51Z",
+   "dir": "in",
+   "mmsi": "255917318",
+   "imo": "9480992",
+   "name": "URSULA ESSBERGER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-04T07:28:59Z",
+   "dir": "in",
+   "mmsi": "273251360",
+   "imo": "9244207",
+   "name": "ALISA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-04T07:28:55Z",
+   "dir": "in",
+   "mmsi": "631010115",
+   "imo": "9236016",
+   "name": "ZEVEN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-04T07:28:56Z",
+   "dir": "in",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
