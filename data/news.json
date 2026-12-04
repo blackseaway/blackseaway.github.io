@@ -1,30 +1,56 @@
 {
- "updated": "2026-12-04T02:27:39Z",
+ "updated": "2026-12-04T04:28:26Z",
  "items": [
   {
-   "id": "7f3a07b6d0ad",
+   "id": "5c71760ff8b8",
    "lang": "ro",
-   "title": "LIVE TEXT - Război în Ucraina: Forțele ruse au lovit şi două nave de marfă în Marea Neagră, aproape de Odesa",
+   "title": "Portul Constanța pierde teren în Europa. Pe ce loc a ajuns în clasamentul UE",
    "titles": {
-    "ro": "LIVE TEXT - Război în Ucraina: Forțele ruse au lovit şi două nave de marfă în Marea Neagră, aproape de Odesa",
-    "en": "LIVE TEXT - War in Ukraine: Russian forces have also struck two cargo ships in the Black Sea, near Odessa",
-    "bg": "ТЕКСТ НА ЖИВО – Война в Украйна: Руските сили удариха и два товарни кораба в Черно море, близо до Одеса"
+    "ro": "Portul Constanța pierde teren în Europa. Pe ce loc a ajuns în clasamentul UE",
+    "en": "The Port of Constanța is losing ground in Europe. Where does it now stand in the EU rankings?",
+    "bg": "Пристанището в Констанца губи позиции в Европа. На кое място се е класирало в класацията на ЕС"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU1MeXhnWm1mUkdWUUFQMWdETURXNVFwaExabEVJNXNDT2gtU0c1d2Nid0M0cXB0REtYTHIzTmNxbXl2dUxQNnVPT3pOMDBrTTVtTmRlc1ZlWHBpaVpBV2FSU1ZoV2FzN3ZZQmM4cEUxRVRqNXJPZGFVbVp0bXpZZS1MY28ySHAtNzd0a05BYy04NXRuUE9Rdk5YNno5M3Nod2hKMHRGNDJhMktIUVZGOXB3?oc=5",
-   "source": "Stiripesurse",
-   "published": "2026-12-04T00:43:14Z",
-   "fetched": "2026-12-04T02:24:58Z",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzdnbEJ5QzBCaWxCOThWRm1HQW5DQXYzVm1VTkRHY3pTVGV3bTczMVJuMEtxaWJLTHp5M19SWk1WS1E2dEh4SUotdmU0QnpPY3FrcTFhQlYxdEF0b0I4am00M1p3UmhHaF9ZVEZNaVZILUNNc0hJd1AxQmI1dlZ5ci1ZYnE2Y3JJd3VpYlNabFJOY3pGVW9JRW1oR0J6TGJkR05B?oc=5",
+   "source": "afaceri.news",
+   "published": "2026-12-03T23:05:57Z",
+   "fetched": "2026-12-04T04:25:41Z",
    "image": "",
    "fallback_image": "",
    "topics": [
-    "attacks",
-    "shipping"
+    "policy",
+    "ports"
    ],
    "places": [
-    "odesa"
+    "constanta"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "edf9bc12f839",
+   "lang": "ro",
+   "title": "Portul Constanța, în centrul unui proces pe tema bugetului companiei care-l administrează! Anunțul Curții de Apel",
+   "titles": {
+    "ro": "Portul Constanța, în centrul unui proces pe tema bugetului companiei care-l administrează! Anunțul Curții de Apel",
+    "en": "The Port of Constanța at the centre of a legal case concerning the budget of the company that manages it! Announcement by the Court of Appeal",
+    "bg": "Пристанището в Констанца – в центъра на съдебен процес, свързан с бюджета на компанията, която го управлява! Съобщение на Апелативния съд"
+   },
+   "summary": "Magistrații de la Curtea de Apel Constanța au făcut un anunț de ultim moment într-unul dintre procesele care vizează Portul Constanța.",
+   "url": "https://ziarulamprenta.ro/justitie/portul-constanta-in-centrul-unui-proces-pe-tema-bugetului-companiei-care-l-administreaza-anuntul-curtii-de-apel/608596/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-03T16:00:00Z",
+   "fetched": "2026-12-04T04:25:41Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/12/portul-constanta-acvatoriul-portului-constanta-seara-ZA.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.3KeeB_V-nmEc11SIdpDd8g&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -227,6 +253,31 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "cb9c5df00a11",
+   "lang": "en",
+   "title": "Russia bombards Kyiv with 40+ missiles as Ukraine strikes Russian shadow fleet in Black Sea",
+   "titles": {
+    "en": "Russia bombards Kyiv with 40+ missiles as Ukraine strikes Russian shadow fleet in Black Sea",
+    "ro": "Rusia bombardează Kievul cu peste 40 de rachete, în timp ce Ucraina lovește flota „fantomă” rusă din Marea Neagră",
+    "bg": "Русия обстрелва Киев с над 40 ракети, докато Украйна нанася удари по руския „сенчест флот“ в Черно море"
+   },
+   "summary": "Russia launched one of its largest overnight attacks on Kyiv, firing over 40 missiles and 120 drones. At least one person was killed as Ukraine intensified strikes inside Russia. Russia launched one ...",
+   "url": "https://www.wionews.com/world/russia-massive-overnight-missile-drone-attack-kyiv-zelensky-july-2026-1784456449176",
+   "source": "wionews",
+   "published": "2026-12-03T06:10:00Z",
+   "fetched": "2026-12-04T04:25:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -3933,7 +3984,9 @@
    "lang": "en",
    "title": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage",
    "titles": {
-    "en": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage"
+    "en": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage",
+    "ro": "Ucraina susține că a atacat 12 nave rusești și acuză Rusia de distrugerea portului din Odesa",
+    "bg": "Украйна твърди, че е нанесла удар по 12 руски кораба, и обвинява Русия за нанесените щети на пристанището в Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2RRWFExSG94YWZnWXFPMkUyMVpOdzZWZ1FRamp0a0M3QXFRQmZpRUh1OUlUOGlKdWFLdUhkckt0SGdIU0NfTUZuX3NsU0l0WXQyQ3VRYnpZOWRSemlRWGNuUDRGLW1lcWRJU2NBdC1rXzJhQ19YY2dCSlRjRTBzb2YwU2NieWRQN1dFTTRGcGF4eGlidTFuZGRyVy00MV83bEFKZDk1Ynd1T1hXSlk5NU01SFptSE5wMHpqbzdwTkpraTA?oc=5",
@@ -11076,57 +11129,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81LWdnVXlHM1hnRjc2eVduMmhwbGQwNGx0b3l0akxFQXRtWThTY2Y2WVlZdThySVotVW1vZ1FDS0JrV2ljbGxsOGdxR0dQRWJFVXRjU0hYSVE?oc=5"
     }
    ]
-  },
-  {
-   "id": "3ead16f96a9e",
-   "lang": "ro",
-   "title": "Portul Constanța riscă să piardă clienți, iar românii să plătească mai mult. Efectele războiului din Marea Neagră",
-   "titles": {
-    "ro": "Portul Constanța riscă să piardă clienți, iar românii să plătească mai mult. Efectele războiului din Marea Neagră",
-    "en": "The Port of Constanța risks losing customers, and Romanians could end up paying more. The effects of the war in the Black Sea",
-    "bg": "Пристанището в Констанца рискува да загуби клиенти, а румънците – да плащат повече. Последиците от войната в Черно море"
-   },
-   "summary": "Portul Constanța riscă să piardă clienți, iar românii să plătească mai mult. Efectele războiului din Marea Neagră ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/portul-constanta-risca-sa-piarda-clienti-iar-romanii-sa-plateasca-mai-mult-efectele-razboiului-din-marea-neagra.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-11-23T14:23:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://stirileprotv.ro/img/2026/11/23/174702/trafic-marea-neagra.jpg?fm=jpg&q=80&fit=crop&crop=827%2C466%2C15%2C0&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Tf6L-NxfuQfLpPSTom6v6g&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "64c4eb634d7d",
-   "lang": "en",
-   "title": "Russian intelligence agent sentenced to 15 years in prison for spying near Odesa port",
-   "titles": {
-    "en": "Russian intelligence agent sentenced to 15 years in prison for spying near Odesa port",
-    "ro": "Un agent al serviciilor secrete ruse a fost condamnat la 15 ani de închisoare pentru spionaj în apropierea portului din Odesa",
-    "bg": "Руски разузнавателен агент беше осъден на 15 години затвор за шпионаж в близост до пристанището в Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHdyQ1gyYmtfU3F0Umt0LXBCUmhvZWM3bmtobEJEWTFxVWdJMmM5OE1oRmtIbHF2UFhVTWtxWXhiVExnWUxxSkdPZ1VPRXBQdjdOc2xsVTJ5TUEteDlDbUd4T2RQX2YzTjE2d1IwU0NCY2pwTGNDdmxnbzJuSmN2THdyNkhfLU9TTVg4Y1l3?oc=5",
-   "source": "Mezha.net",
-   "published": "2026-11-23T14:05:39Z",
-   "fetched": "2026-11-29T05:13:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
   }
  ]
 }

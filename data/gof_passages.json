@@ -376,6 +376,50 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-04T04:27:43Z",
+   "dir": "out",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-04T04:27:43Z",
+   "dir": "out",
+   "mmsi": "258858000",
+   "imo": "9391000",
+   "name": "RYSTRAUM",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-04T04:27:49Z",
+   "dir": "in",
+   "mmsi": "210665000",
+   "imo": "9468449",
+   "name": "TITAN VISION",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-04T04:27:47Z",
+   "dir": "in",
+   "mmsi": "244090097",
+   "imo": "9783124",
+   "name": "CORAL ENERGICE",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
