@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:36:34Z",
+ "updated": "2026-12-04T08:44:08Z",
  "items": [
   {
    "id": "7b718b0bd4d2",
@@ -373,49 +373,6 @@
    "img_checked": true
   },
   {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия удари два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-04T08:33:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "ZiarulNational",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    },
-    {
-     "source": "Newsweek România",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "e3bcb81e985b",
    "lang": "ro",
    "title": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
@@ -663,6 +620,29 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6191b6f86a55",
+   "lang": "en",
+   "title": "23 Indian nationals have died in West Asia conflict, five during Black Sea attacks: MEA",
+   "titles": {
+    "en": "23 Indian nationals have died in West Asia conflict, five during Black Sea attacks: MEA",
+    "ro": "23 de cetățeni indieni și-au pierdut viața în conflictul din Asia de Vest, dintre care cinci în timpul atacurilor din Marea Neagră: Ministerul Afacerilor Externe",
+    "bg": "23 индийски граждани са загинали в конфликта в Западна Азия, пет от тях – при атаките в Черно море: Министерството на външните работи"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVpKYVJ2a2RCQkU5a0JYeERMaWVpWnlNR0JnUXp5amJpVVY4TTNhX1NpR0NZVkhuNUpVeG5QQS1fSWpDUUxCVk5OOWR2SWFBblRCY1lZdVVkQkIyQzY5Ym9XcGRLN2x5OE50M2ExOFJlZzc4ejE0c0NhemdSQklwMWNidXdOVVdaekV1MENIT1BHYklHU0kySUZnU3NnVTgtTldzeEw2elBzMWJfRUxjdA?oc=5",
+   "source": "DD News",
+   "published": "2026-12-02T19:00:30Z",
+   "fetched": "2026-12-04T08:42:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11016,7 +10996,9 @@
    "lang": "en",
    "title": "India urges global action to protect Black Sea shipping and trade",
    "titles": {
-    "en": "India urges global action to protect Black Sea shipping and trade"
+    "en": "India urges global action to protect Black Sea shipping and trade",
+    "ro": "India solicită luarea de măsuri la nivel mondial pentru protejarea transportului maritim și a comerțului din Marea Neagră",
+    "bg": "Индия призовава за глобални мерки за защита на корабоплаването и търговията в Черно море"
    },
    "summary": "India has demanded an immediate halt to attacks on commercial ships in the Black Sea. At the UN, Ambassador Harish Parvathaneni stressed that protecting trade routes and seafarers is critical for ...",
    "url": "https://www.msn.com/en-in/news/other/india-urges-global-action-to-protect-black-sea-shipping-and-trade/ar-AA2i4mw1",
