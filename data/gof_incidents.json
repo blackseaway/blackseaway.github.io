@@ -1063,6 +1063,20 @@
    "lat": 59.8188,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273318240-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T08:31:50Z",
+   "mmsi": "273318240",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.7233,
+   "lat": 59.9803,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

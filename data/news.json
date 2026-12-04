@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-04T08:15:52Z",
+ "updated": "2026-12-04T08:31:36Z",
  "items": [
+  {
+   "id": "7b718b0bd4d2",
+   "lang": "en",
+   "title": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
+   "titles": {
+    "en": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
+    "ro": "Un port rus folosit pentru aprovizionarea Crimeei ocupate a fost atacat în regiunea Krasnodar – presă",
+    "bg": "Руско пристанище, използвано за снабдяване на окупирания Крим, е било атакувано в Краснодарския край – съобщават медиите"
+   },
+   "summary": "The Temryuk seaport in Russia's Krasnodar region, which Russian forces use to supply goods to temporarily occupied Crimea, was attacked overnight on December 4.",
+   "url": "https://www.ukrinform.net/rubric-ato/4191605-russian-port-used-to-supply-occupied-crimea-attacked-in-krasnodar-region-media.html",
+   "source": "Ukrinform",
+   "published": "2026-12-04T08:26:00Z",
+   "fetched": "2026-12-04T08:28:40Z",
+   "image": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782560364-359.png",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "crimea"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "5c71760ff8b8",
    "lang": "ro",
@@ -196,30 +222,6 @@
    "img_checked": true
   },
   {
-   "id": "e68c6990eb33",
-   "lang": "ro",
-   "title": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
-   "titles": {
-    "ro": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
-    "en": "Russia has attacked two cargo ships in the Black Sea. Romania and Bulgaria are setting up a maritime security centre",
-    "bg": "Русия нападна два товарни кораба в Черно море. Румъния и България подготвят център за морска сигурност"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5",
-   "source": "Newsweek România",
-   "published": "2026-12-03T11:50:00Z",
-   "fetched": "2026-12-03T12:28:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "9717768ccee5",
    "lang": "en",
    "title": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
@@ -296,6 +298,37 @@
     "varna"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4088d398ce92",
+   "lang": "ro",
+   "title": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
+   "titles": {
+    "ro": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
+    "en": "Russia has attacked two ships in the Black Sea, near Odessa. Romania and Bulgaria are preparing joint security measures",
+    "bg": "Русия нападна два кораба в Черно море, в близост до Одеса. Румъния и България подготвят съвместни мерки за сигурност"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5",
+   "source": "BZI.ro",
+   "published": "2026-12-03T09:28:48Z",
+   "fetched": "2026-12-04T08:28:40Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Newsweek România",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -6454,7 +6487,9 @@
    "lang": "en",
    "title": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model",
    "titles": {
-    "en": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model"
+    "en": "Russia rejects Türkiye’s Black Sea moratorium push under the grain deal model",
+    "ro": "Rusia respinge inițiativa Turciei privind un moratoriu în Marea Neagră, pe modelul acordului privind cerealele",
+    "bg": "Русия отхвърля инициативата на Турция за мораториум в Черно море по модела на споразумението за зърното"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1Q2R0wtRmNnSG45c0xJY0lOUTdSUjRoeHlzQVhSMWlhcnpObU9CRnVMcmZ5V2YwRi0zOGU5X1FDZXIyOUx1dEU0Rmk4WDJlSEo4Ty04aXdGNkdvWHFHS0lXdlJndmxya3lOdDJfdWhQd1JDbDhhZmZYVUdMS2duUG1wQ2lPS0tRS1luYllJU0VoYncwc0NmZ1M0MWpqM2djb2cyYjhYdmFzclNZRkJGdG4zcU5VQ3NTVFhVbVVFNzY4Zw?oc=5",
@@ -8684,7 +8719,9 @@
    "lang": "en",
    "title": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
    "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news"
+    "en": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
+    "ro": "Transporturile de cereale din Marea Neagră: mai multe țări iau în considerare posibilitatea de a-și asuma rolul de garanți | Știri din domeniul transportului maritim",
+    "bg": "Зърнени превози от Черно море: няколко държави обмислят да поемат ролята на гаранти | Новини от корабоплаването"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
@@ -11056,48 +11093,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "d4ebe19359aa",
-   "lang": "en",
-   "title": "Türkiye is developing a mechanism to ensure the safe navigation of commercial vessels in the Black Sea: UN envoy",
-   "titles": {
-    "en": "Türkiye is developing a mechanism to ensure the safe navigation of commercial vessels in the Black Sea: UN envoy",
-    "ro": "Turcia dezvoltă un mecanism menit să asigure navigația în condiții de siguranță a navelor comerciale în Marea Neagră: trimisul ONU",
-    "bg": "Турция разработва механизъм за осигуряване на безопасното плаване на търговски кораби в Черно море: пратеник на ООН"
-   },
-   "summary": "Ahmet Yildiz warns that drone strikes on merchant ships threaten global food security while highlighting regional demining efforts | Anadolu ...",
-   "url": "https://www.aa.com.tr/en/turkiye/turkiye-is-developing-a-mechanism-to-ensure-the-safe-navigation-of-commercial-vessels-in-the-black-sea-un-envoy/4135196",
-   "source": "Anadolu Agency",
-   "published": "2026-11-23T16:00:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/24/thumbs_b_c_fb98a88a288d357be985ee4cb296483e.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SgQtISOYkkvEd0-npQNN3g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Daily Sabah",
-     "url": "https://www.dailysabah.com/politics/turkiye-eyes-new-mechanism-for-safe-black-sea-navigation/news"
-    },
-    {
-     "source": "en.yenisafak",
-     "url": "https://en.yenisafak.com/world/turkiye-working-on-safe-black-sea-navigation-mechanism-for-commercial-vessels-3725935"
-    },
-    {
-     "source": "logos-pres",
-     "url": "https://logos-pres.md/en/news/turkey-is-developing-a-mechanism-for-safe-shipping-in-the-black-sea/"
-    },
-    {
-     "source": "Yeni Safak English",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGd1QVZ6RjBveUJmTDFBYi1Id3ZPcDctTmdTR0RhTUxCWlByLWJEYzFCLVNETW1iM0hfbXM3bWJHVlZFTWhJb09vYjB2cXh4MFVQckN3SnhFanI2WjdzOHExRGJ2bXNubk5zMERfV0FER3NfTjY2Vmc3NGtTbUNQeVRUMXNRUG5LczZlTGZYWlFRcXp1NlBhMFlhcnpPZkZnQVhtYjJ3RTVEZWtxTVVTQUxTNEJ1MXc?oc=5"
-    }
-   ]
   }
  ]
 }
