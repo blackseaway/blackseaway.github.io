@@ -249,11 +249,16 @@ def update_sanction_history(sanctions: dict, dates: dict, now: float) -> dict:
                 e["since"] = d["since"]
             e["until"] = d.get("until")
             e.pop("delisted", None)
+        # lists that name the ship by IMO in their own export, even if the merged CSV row lacks the IMO
+        for p, d in dd.items():
+            if p not in rec["programs"]:
+                h["programs"].setdefault(p, {"since": d.get("since"), "until": d.get("until"), "noted": today})
     if fresh:
         for key, h in ships.items():
             if (current.get(key) or {}).get("_dates_only"):
                 continue
-            cur = set((current.get(key) or {}).get("programs", []))
+            dd = (dates.get("imo", {}).get(key) if not key.startswith("mmsi:") else dates.get("mmsi", {}).get(key[5:])) or {}
+            cur = set((current.get(key) or {}).get("programs", [])) | {p for p, d in dd.items() if not d.get("until")}
             for p, e in h["programs"].items():
                 if p not in cur and not e.get("until") and not e.get("delisted"):
                     e["delisted"] = today
