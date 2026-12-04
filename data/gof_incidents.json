@@ -1287,6 +1287,34 @@
    "lat": 59.5567,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273415140-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T23:06:32Z",
+   "mmsi": "273415140",
+   "imo": "9164512",
+   "name": "AVIOR",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.1712,
+   "lat": 60.4207,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-630001207-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T23:06:32Z",
+   "mmsi": "630001207",
+   "imo": "9194995",
+   "name": "VALIDE",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.6608,
+   "lat": 59.4402,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }
