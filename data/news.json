@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-03T23:56:27Z",
+ "updated": "2026-12-04T02:27:39Z",
  "items": [
+  {
+   "id": "7f3a07b6d0ad",
+   "lang": "ro",
+   "title": "LIVE TEXT - Război în Ucraina: Forțele ruse au lovit şi două nave de marfă în Marea Neagră, aproape de Odesa",
+   "titles": {
+    "ro": "LIVE TEXT - Război în Ucraina: Forțele ruse au lovit şi două nave de marfă în Marea Neagră, aproape de Odesa",
+    "en": "LIVE TEXT - War in Ukraine: Russian forces have also struck two cargo ships in the Black Sea, near Odessa",
+    "bg": "ТЕКСТ НА ЖИВО – Война в Украйна: Руските сили удариха и два товарни кораба в Черно море, близо до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU1MeXhnWm1mUkdWUUFQMWdETURXNVFwaExabEVJNXNDT2gtU0c1d2Nid0M0cXB0REtYTHIzTmNxbXl2dUxQNnVPT3pOMDBrTTVtTmRlc1ZlWHBpaVpBV2FSU1ZoV2FzN3ZZQmM4cEUxRVRqNXJPZGFVbVp0bXpZZS1MY28ySHAtNzd0a05BYy04NXRuUE9Rdk5YNno5M3Nod2hKMHRGNDJhMktIUVZGOXB3?oc=5",
+   "source": "Stiripesurse",
+   "published": "2026-12-04T00:43:14Z",
+   "fetched": "2026-12-04T02:24:58Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "39c79b815c7a",
    "lang": "en",
@@ -3309,30 +3335,6 @@
    "img_checked": true
   },
   {
-   "id": "32484cb4083d",
-   "lang": "bg",
-   "title": "Русия удари още един товарен кораб в Черно море",
-   "titles": {
-    "bg": "Русия удари още един товарен кораб в Черно море",
-    "en": "Russia has struck yet another cargo ship in the Black Sea",
-    "ro": "Rusia a lovit încă o navă de marfă în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEdLTlFPc29aUC1QRFVkN3h5TTJPLTlvWEdyRFRteUJWaWV0Vm9kdDJ0bDZaM3RZQThzMEdqaGFTeG5BdkxPekZkWldPM1JpczRLQTY3OG8xRU15M1BzZmlnNW1VWF9rb3BzQWgtM21NRW9EaXd5Rmw5VGhKMWhPa3V1YS1KVmcwVExLaG5uZw?oc=5",
-   "source": "Vesti.bg",
-   "published": "2026-11-30T21:01:00Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "6aced5e489e4",
    "lang": "ro",
    "title": "Analiză Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere",
@@ -3505,7 +3507,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Vesti.bg",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEdLTlFPc29aUC1QRFVkN3h5TTJPLTlvWEdyRFRteUJWaWV0Vm9kdDJ0bDZaM3RZQThzMEdqaGFTeG5BdkxPekZkWldPM1JpczRLQTY3OG8xRU15M1BzZmlnNW1VWF9rb3BzQWgtM21NRW9EaXd5Rmw5VGhKMWhPa3V1YS1KVmcwVExLaG5uZw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -3539,7 +3546,9 @@
    "lang": "ro",
    "title": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră",
    "titles": {
-    "ro": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră"
+    "ro": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră",
+    "en": "The container ship attacked by maritime drones has sunk in the Black Sea",
+    "bg": "Контейнеровозът, атакуван с морски дронове, потъна в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0dRcmJpNGxHcmxDeFJKTS1tckY2TF9mVm5FQUdUUWlQc3EwWnVBRUk2R3d4TE5EWTZTR0J4OHhNV21MN2VJWGs1ZEhIbTZrY2lsQ0xqc0l3ZEZod0ZfU2cyS09ZSk45dDZFT1UtSVNBVmFDZ0l0V0pfWjVSWE1wVHlRM3E5cWc4UllnVGxzcWNpZmRD?oc=5",
@@ -3611,7 +3620,9 @@
    "lang": "en",
    "title": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel",
    "titles": {
-    "en": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel"
+    "en": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel",
+    "ro": "Rusia lansează în timpul nopții atacuri cu drone asupra instalațiilor energetice și a obiectivelor militare ucrainene, precum și asupra unei nave din Marea Neagră",
+    "bg": "Русия нанесе нощни удари с дронове срещу украински енергийни съоръжения, военни обекти и кораб в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVkcHRXNk5pZ1FGR1RDSDZWNWdvbldMZktndENNM2Z0ejl4UTdUYUFnZ25UQjdkdlAwbXpteEVqQUtwQTU0QUhEbHctdlBqR04xUXZldW05dW5hZ3hGdkFDOEVJS28wb3F6UG84TDZoam5maGRadUdhaXlPR0w3aE9LaF9yOTU0Tmo0bUVEejVUNDhSWGdRX01WTGJvUGE2WHFVandHRC13WG1admxPejdFaFdVVW9oUmVsaEZMejJ2eEFN?oc=5",
@@ -3898,7 +3909,9 @@
    "lang": "en",
    "title": "Chicago wheat gains as Black Sea shipping is hit and Pakistan boosts tender",
    "titles": {
-    "en": "Chicago wheat gains as Black Sea shipping is hit and Pakistan boosts tender"
+    "en": "Chicago wheat gains as Black Sea shipping is hit and Pakistan boosts tender",
+    "ro": "Prețul grâului din Chicago crește pe fondul perturbărilor transporturilor maritime din Marea Neagră și al majorării ofertei din Pakistan",
+    "bg": "Цената на пшеницата в Чикаго се повишава, тъй като корабоплаването в Черно море е затруднено, а Пакистан увеличава обема на търга"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlI3R0lockl0bE90clBwdE9EcFJwM2pGZDVFVmxFT01uV3JnV2hham1iOG1kNTZ3cl9mNWdzVkJEaXhQYU5zaXBLdDNjaHRhdlpvUm5zYnVWNFloR1FMck5HdHFGS2hROVZxTnk2SHpXMVhiTUFyN2ROekZvZnhtVnJrV0o5a0R0a01sWFNIS1JSTHVTN0lvS3BKUzgtNFhXM0kyUlZfbFRMUQ?oc=5",
