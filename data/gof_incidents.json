@@ -1245,6 +1245,20 @@
    "lat": 60.0184,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273398780-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T20:23:06Z",
+   "mmsi": "273398780",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.4302,
+   "lat": 59.9501,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

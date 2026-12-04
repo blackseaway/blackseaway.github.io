@@ -548,6 +548,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-04T20:21:26Z",
+   "dir": "in",
+   "mmsi": "314001177",
+   "imo": "9293507",
+   "name": "TIORA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04T19:19:32Z",
+ "updated": "2026-12-04T20:22:17Z",
  "items": [
+  {
+   "id": "994d613d2cf1",
+   "lang": "en",
+   "title": "The Black Sea moves to the centre of Europe’s security agenda",
+   "titles": {
+    "en": "The Black Sea moves to the centre of Europe’s security agenda"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlZ2VnoyVE10TGhWUFBaSUhFZVN6dlBpQXRpZDMweWM4cDFZLVlRQnV4LTBQTzc3ei1YRnhRVTNhY1ZXSXJGSHQ1NG1seWlfeFJBcWtJUFFsM2FWZGJRSWRQb0NzZTY2OVZUeGlhT1RYSDAxRmx0S2hCT0hoeVFFZEZYeXJKT1dITS1MY1l1MTJQU3NxeWc?oc=5",
+   "source": "BGNES",
+   "published": "2026-12-04T17:27:17Z",
+   "fetched": "2026-12-04T20:18:03Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "a70a0883d3b6",
    "lang": "ro",
@@ -44,7 +65,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -487,6 +513,28 @@
    "fetched": "2026-12-04T12:13:16Z",
    "image": "https://www.bing.com/th?id=ONUT.Nx5T2zPgY6le1DM7oEislg&pid=News",
    "fallback_image": "http://www.bing.com/th?id=ONUT.Nx5T2zPgY6le1DM7oEislg&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bb8770191dbb",
+   "lang": "en",
+   "title": "'Ridiculous nonsense': Ed Miliband slams fake call claims as UK and France target Russia's shadow fleet",
+   "titles": {
+    "en": "'Ridiculous nonsense': Ed Miliband slams fake call claims as UK and France target Russia's shadow fleet"
+   },
+   "summary": "Ed Miliband dismissed Russian allegations of a secret plot involving Britain and France as 'ridiculous nonsense' on Friday, December 4, as the two countries hosted a conference in Paris on tackling ...",
+   "url": "https://www.msn.com/en-gb/news/other/ridiculous-nonsense-ed-miliband-slams-fake-call-claims-as-uk-and-france-target-russia-s-shadow-fleet/ar-AA2iQui9",
+   "source": "International Business Times UK on MSN",
+   "published": "2026-12-04T02:19:07Z",
+   "fetched": "2026-12-04T20:18:03Z",
+   "image": "",
+   "fallback_image": "",
    "topics": [
     "energy"
    ],
@@ -943,7 +991,9 @@
    "lang": "en",
    "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
    "titles": {
-    "en": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding"
+    "en": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+    "ro": "Petrolierul din „Flota din Umbră” confiscat de Marea Britanie este încă încărcat cu petrol rusesc la cinci luni de la abordare",
+    "bg": "Конфискуван от Великобритания танкер от „Сянковата флота“ все още е натоварен с руски петрол пет месеца след качването на борда"
    },
    "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
    "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
@@ -2631,7 +2681,9 @@
    "lang": "en",
    "title": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
    "titles": {
-    "en": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet"
+    "en": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
+    "ro": "Forța navală a UE a abordat o navă în Oceanul Indian, „strângând lațul” în jurul flotei-fantomă rusești",
+    "bg": "Военноморските сили на ЕС извършват проверка на кораб в Индийския океан, като „затягат мрежата“ около руския „сенчест флот“"
    },
    "summary": "BRUSSELS (AP) — Spanish naval commandos on a European Union mission in the Indian Ocean boarded a vessel suspected of being part of Russia’s shadow fleet that attempts to thwart sanctions enacted in ...",
    "url": "https://www.bostonherald.com/2026/12/02/eu-naval-forces-board-russia-shadow-fleet/",
@@ -2658,6 +2710,10 @@
     {
      "source": "Arise News",
      "url": "https://www.arise.tv/eu-naval-force-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/"
+    },
+    {
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/videos/suspected-russian-shadow-fleet-tanker-boarded-by-eu-forces-in-arabian-sea"
     }
    ],
    "img_checked": true
@@ -2890,7 +2946,9 @@
    "lang": "en",
    "title": "Why Russia Is Pouring Billions Into Ports, Ships, and the Northern Sea Route",
    "titles": {
-    "en": "Why Russia Is Pouring Billions Into Ports, Ships, and the Northern Sea Route"
+    "en": "Why Russia Is Pouring Billions Into Ports, Ships, and the Northern Sea Route",
+    "ro": "De ce Rusia investește miliarde în porturi, nave și Ruta Maritimă Nordică",
+    "bg": "Защо Русия инвестира милиарди в пристанища, кораби и Северния морски път"
    },
    "summary": "Russia’s maritime development begins with its ports. Throughout history, the nation has been reliant on a number of vital maritime gateways, such as St. Petersburg and Ust-Luga in the Baltic, ...",
    "url": "https://frontierindia.com/why-russia-is-pouring-billions-into-ports-ships-and-the-northern-sea-route/",
@@ -4756,7 +4814,9 @@
    "lang": "ro",
    "title": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene",
    "titles": {
-    "ro": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene"
+    "ro": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene",
+    "en": "Ukraine is considering transporting grain via Belarus to the Baltic ports. The initiative is said to have been proposed and funded by a country outside the European Union",
+    "bg": "Украйна обмисля превоза на зърнени култури през Беларус към балтийските пристанища. Инициативата е била предложена и финансирана от държава извън Европейския съюз"
    },
    "summary": "Ucraina analizează posibilitatea de a transporta cereale pe calea ferată, prin Belarus, către porturile de la Marea Baltică, în contextul deficitului de capacități de export provocat de blocarea portu ...",
    "url": "https://adevarul.ro/stiri-externe/europa/ucraina-ia-in-calcul-transportul-cerealelor-prin-2575714.html",
@@ -11112,67 +11172,6 @@
    "image": "",
    "fallback_image": "",
    "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1cfdbaf9e03c",
-   "lang": "bg",
-   "title": "Нови атаки срещу търговски кораби в Черно море",
-   "titles": {
-    "bg": "Нови атаки срещу търговски кораби в Черно море",
-    "en": "New attacks on merchant ships in the Black Sea",
-    "ro": "Noi atacuri împotriva navelor comerciale în Marea Neagră"
-   },
-   "summary": "Два чуждестранни товарни кораба, превозващи общо над 100 000 тона зърно, са били атакувани от руските сили през изминалата нощ в Черно море край украинското пристанище Одеса. Това съобщи украинският ...",
-   "url": "https://nova.bg/news/view/2026/11/26/560730/%D0%BD%D0%BE%D0%B2%D0%B8-%D0%B0%D1%82%D0%B0%D0%BA%D0%B8-%D1%81%D1%80%D0%B5%D1%89%D1%83-%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B8-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
-   "source": "Нова телевизия",
-   "published": "2026-11-24T13:28:03Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1795268437.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Ly2vesMx7XKr3X9RfQ9mdQ&pid=News",
-   "topics": [
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nMXE5TFZaTWpELW9BcldnQUhOTVFUUDBiYlQ5OU1CWTZZRW0tSlk4djNRUzQ5LUtVTjRlNHBzdUxqYXh3T1E?oc=5"
-    },
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQLUktS3lqR0V0bTc0QXI1dzYzLWtMRVJDcUtIN05zQTJZcjcwd0hETGxqUHZvY2pSS1ZfWEQzN2h1cWJxQlpEOWtOWE05X1paRXVfeE5XWFg3UlBwNjRYZ1pkSlIxYXR2M2F5Y21lTFB2QTdHcFkzZ29ZNjI4RUV2d2F3ejJoMV9ia0Y5NW5zY1BCRi16X1FQRncyb24yd3dJdjhGTXBDM2FEQmZFWFlEbmlHSzBuc0pRTUFZQnJIbnI5NmZiaERwMzl5b1gxdl95S28zeEhiOXdoUnU1LTNDeEJ4TnVnWEI4YlJ2bndkc3dlNnk2QlUzNnZPV0tGM0NtSVlKZjB6cEswakdYSFB0eVJrcGRvN25MTWxZdTVmY2ZhWUF5QU91dGVqdXo3TkZJMTM3WGpBbFJBUU1zcWxMNkw0czZQYzg?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
-   "id": "5db900391309",
-   "lang": "ro",
-   "title": "Mobilizare în Marea Neagră, după ce mai multe nave au fost lovite de drone!",
-   "titles": {
-    "ro": "Mobilizare în Marea Neagră, după ce mai multe nave au fost lovite de drone!",
-    "en": "Mobilisation in the Black Sea after several ships were struck by drones!",
-    "bg": "Мобилизация в Черно море, след като няколко кораба бяха ударени от дронове!"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDhHOTVMNmI5MmV6MVU4a0FvUmticnFYNUM0bzI0ODAxemJBSWhQUGxxT1JWMmw5RHFVcHBjVVJDVkZrcXA0d3JYekpFTE03azFUT01aNTY0UlE1TWJzMTF6aTZJY3dnS242TzRfdm1SbU5BTWI5MDlXMVBSYVI3cWxHREtOeTJwaDBBN25TNGJlUUEyRmxsaVJoVjBnUUhOY2FMcXpUZXFicW9XdHRwOC13U3c4ODZtWUE?oc=5",
-   "source": "CugetLiber.ro",
-   "published": "2026-11-24T13:14:47Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
