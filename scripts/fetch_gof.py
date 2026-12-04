@@ -143,6 +143,133 @@ def load_sanctions(now: float) -> dict:
     return out
 
 
+
+DATE_DATASETS = ["eu_journal_sanctions", "gb_fcdo_sanctions", "us_ofac_sdn", "ca_dfatd_sema_sanctions", "ch_seco_sanctions",
+                 "au_dfat_sanctions", "nz_russia_sanctions", "jp_mof_sanctions", "ua_war_sanctions"]
+
+
+def _imo(x: str) -> str:
+    d = "".join(ch for ch in str(x) if ch.isdigit())
+    return d if len(d) == 7 else ""
+
+
+def load_sanction_dates(now: float) -> dict:
+    """{'imo': {imo: {program: {'since', 'until'}}}, 'mmsi': {...}}: listing dates from each list's OpenSanctions
+    export (targets.nested.json), refreshed once a day. 'until' is set only when the list itself gives an end date."""
+    path = CACHE / "sanction_dates.json"
+    cached = load_json(path, {}) or {}
+    if cached.get("fetched", 0) > now - DAY and cached.get("imo"):
+        return cached
+    cfg = load_json(CONFIG / "gof.json")
+    base = cfg["sanctions_source"].split("/maritime/")[0]
+    by_imo, by_mmsi, ok = {}, {}, 0
+
+    def put(store, key, prog, since, until):
+        cur = store.setdefault(key, {}).get(prog)
+        if not cur:
+            store[key][prog] = {"since": since, "until": until}
+            return
+        if since and (not cur["since"] or since < cur["since"]):
+            cur["since"] = since
+        # still listed by any record -> no end date
+        cur["until"] = None if (cur["until"] is None or until is None) else max(cur["until"], until)
+
+    for ds in cfg.get("sanction_date_datasets", DATE_DATASETS):
+        prog = next((lab for pre, lab in PROGRAMS.items() if ds.startswith(pre)), "other")
+        try:
+            idx = json.loads(get(f"{base}/{ds}/index.json"))
+            url = next(r["url"] for r in idx.get("resources", []) if r.get("name") == "targets.nested.json")
+            raw = get(url, timeout=300)
+        except Exception as e:  # noqa: BLE001
+            log(f"sanction dates: {ds} unavailable: {e}")
+            continue
+        ok += 1
+        for line in raw.splitlines():
+            if b'"Vessel"' not in line:
+                continue
+            try:
+                e = json.loads(line)
+            except ValueError:
+                continue
+            if e.get("schema") != "Vessel":
+                continue
+            pr = e.get("properties", {})
+            dates, ends = [], []
+            for sn in pr.get("sanctions", []) or []:
+                sp = sn.get("properties", {}) if isinstance(sn, dict) else {}
+                dates += [d[:10] for d in (sp.get("startDate", []) + sp.get("listingDate", [])) if d]
+                ends += [d[:10] for d in sp.get("endDate", []) if d]
+            since = min(dates) if dates else (e.get("first_seen") or "")[:10] or None
+            until = max(ends) if ends and len(ends) >= len(pr.get("sanctions", []) or []) else None
+            for x in pr.get("imoNumber", []) or []:
+                if _imo(x):
+                    put(by_imo, _imo(x), prog, since, until)
+            for m in pr.get("mmsi", []) or []:
+                if str(m).isdigit():
+                    put(by_mmsi, str(m), prog, since, until)
+    if not ok:
+        return cached or {"imo": {}, "mmsi": {}}
+    log(f"sanction dates: {ok} lists, {len(by_imo)} vessels with IMO")
+    out = {"fetched": now, "imo": by_imo, "mmsi": by_mmsi}
+    save_json(path, out)
+    return out
+
+
+def update_sanction_history(sanctions: dict, dates: dict, now: float) -> dict:
+    """data/gof_sanction_history.json keeps every ship ever seen on a sanctions list, so a ship that was delisted
+    (or dropped from an export) is still marked. Keyed by IMO, or 'mmsi:<n>' when there is no IMO."""
+    path = DATA / "gof_sanction_history.json"
+    hist = load_json(path, {}) or {}
+    ships = hist.setdefault("ships", {})
+    today = iso(now)[:10]
+    fresh = sanctions.get("fetched", 0) > now - 3600  # the lists were downloaded in this run
+    current = {}
+    for kind, src in (("imo", sanctions.get("imo", {})), ("mmsi", sanctions.get("mmsi", {}))):
+        for k, rec in src.items():
+            if rec.get("programs"):
+                key = k if kind == "imo" else f"mmsi:{k}"
+                current[key] = rec
+    # lists that publish ended listings: those ships were sanctioned too
+    for kind, src in (("imo", dates.get("imo", {})), ("mmsi", dates.get("mmsi", {}))):
+        for k, progs in src.items():
+            key = k if kind == "imo" else f"mmsi:{k}"
+            if key not in current and key not in ships:
+                current[key] = {"name": "", "programs": [], "_dates_only": True}
+    for key, rec in current.items():
+        h = ships.setdefault(key, {"name": rec.get("name", ""), "programs": {}})
+        dd = (dates.get("imo", {}).get(key) if not key.startswith("mmsi:") else dates.get("mmsi", {}).get(key[5:])) or {}
+        if rec.get("_dates_only"):
+            for p, d in dd.items():
+                h["programs"].setdefault(p, {"since": d.get("since"), "until": d.get("until"), "noted": today})
+            continue
+        for p in rec["programs"]:
+            e = h["programs"].setdefault(p, {"since": None, "until": None, "noted": today})
+            d = dd.get(p) or {}
+            if d.get("since") and (not e["since"] or d["since"] < e["since"]):
+                e["since"] = d["since"]
+            e["until"] = d.get("until")
+            e.pop("delisted", None)
+    if fresh:
+        for key, h in ships.items():
+            if (current.get(key) or {}).get("_dates_only"):
+                continue
+            cur = set((current.get(key) or {}).get("programs", []))
+            for p, e in h["programs"].items():
+                if p not in cur and not e.get("until") and not e.get("delisted"):
+                    e["delisted"] = today
+    hist.update({"updated": today, "note": "Every vessel ever seen on a sanctions list (OpenSanctions). "
+                 "since = listing date given by the list; until = end date given by the list; "
+                 "delisted = date the ship disappeared from the list in our daily check."})
+    save_json(path, hist)
+    return ships
+
+
+def sanction_history_for(ships: dict, imo: str, mmsi: str) -> list[dict]:
+    h = ships.get(imo) if imo else None
+    h = h or ships.get(f"mmsi:{mmsi}") or {}
+    out = [{"p": p, "since": e.get("since"), "until": e.get("until") or e.get("delisted")} for p, e in h.get("programs", {}).items()]
+    return sorted(out, key=lambda x: (x["since"] or "9999", x["p"]))
+
 def load_jamming(now: float, bbox: dict) -> dict:
     """GPSJam.org daily hexes (H3 res 4) inside the bbox with >2% of aircraft reporting bad navigation."""
     path = CACHE / "jamming.json"
@@ -198,6 +325,8 @@ def main():
 
     facts = load_facts()
     sanctions = load_sanctions(now)
+    sanc_dates = load_sanction_dates(now)
+    sanc_hist = update_sanction_history(sanctions, sanc_dates, now)
     watch = {}
     for w in cfg.get("watchlist", []):
         for k in ("imo", "mmsi"):
@@ -249,7 +378,8 @@ def main():
         stype = int(m.get("shipType") or 0)
         sanc = sanctions.get("imo", {}).get(imo) or sanctions.get("mmsi", {}).get(mmsi)
         on_watch = imo in watch or mmsi in watch
-        if not (80 <= stype <= 89 or on_watch or sanc or mmsi in vessels):
+        ever = bool(imo and imo in sanc_hist) or f"mmsi:{mmsi}" in sanc_hist
+        if not (80 <= stype <= 89 or on_watch or sanc or ever or mmsi in vessels):
             continue
         seen.add(mmsi)
         v = vessels.setdefault(mmsi, {"mmsi": mmsi, "first_seen": iso(ts), "track": [], "gaps": [], "open": {}})
@@ -261,6 +391,8 @@ def main():
                   "sog": p.get("sog"), "cog": p.get("cog"), "heading": p.get("heading") if p.get("heading") not in (None, 511) else None,
                   "nav_stat": p.get("navStat"), "last_seen": iso(ts)})
         v["sanctions"] = (sanc or {}).get("programs", [])
+        v["sanction_history"] = sanction_history_for(sanc_hist, imo, mmsi)
+        v["sanctions_ever"] = sorted(set(v["sanctions"]) | {h["p"] for h in v["sanction_history"]})
         v["sanction_rec"] = {k: sanc.get(k) for k in ("name", "risk", "url", "flag", "gur", "aliases")} if sanc else None
         fx = facts.get(imo, {})
         v["facts"] = fx
@@ -350,7 +482,9 @@ def main():
         if risky and not v["open"].get("course_ru") and v["inferred_destination"].get("russian"):
             v["open"]["course_ru"] = int(ts)
             incident("COURSE_RU", v, f"heading for {v['inferred_destination']['name']}", key=int(ts // DAY))
-        if risky and prev_tier and prev_tier != "red" and v["tier"] == "red":
+        # a ship that turns red only because an old listing was found (data fix, history) is not news
+        old_listing = any(h["since"] and h["since"] < iso(now - 7 * DAY)[:10] for h in v.get("sanction_history", []))
+        if risky and prev_tier and prev_tier != "red" and v["tier"] == "red" and not old_listing:
             incident("TIER_RED", v, "risk score rose to critical", key=int(ts // DAY))
 
         sog = p.get("sog") or 0
@@ -416,7 +550,7 @@ def update_weeks(vessels, seen, now):
         rec = wk.get(m) or {"first": iso(now)}
         d = v.get("inferred_destination") or {}
         rec.update({"name": v.get("name"), "imo": v.get("imo"), "flag": v.get("flag"), "score": v.get("score"),
-                    "tier": v.get("tier"), "sanctions": v.get("sanctions"), "tags": v.get("tags", []),
+                    "tier": v.get("tier"), "sanctions": v.get("sanctions"), "sanctions_ever": v.get("sanctions_ever"), "tags": v.get("tags", []),
                     "dest": d.get("name") if d.get("russian") else rec.get("dest"), "last": iso(now),
                     "laden": bool(v.get("laden")) or rec.get("laden", False)})
         wk[m] = rec
@@ -463,7 +597,7 @@ def write_public(cfg, state, archive, passages, jamming, now):
             continue
         fx = v.get("facts") or {}
         cur.append({k: v.get(k) for k in ("mmsi", "imo", "name", "callsign", "ship_type", "flag", "destination", "draught",
-                                           "sog", "cog", "heading", "pos", "ts", "score", "tier", "breakdown", "sanctions",
+                                           "sog", "cog", "heading", "pos", "ts", "score", "tier", "breakdown", "sanctions", "sanctions_ever", "sanction_history",
                                            "sanction_rec", "false_flag_reason", "flag_warning", "tags", "watch", "laden", "visited_port",
                                            "inferred_destination", "first_seen")}
                    | {"dark": bool(v.get("open", {}).get("dark")), "facts": fx,

@@ -312,7 +312,7 @@ td.nowrap { white-space: nowrap; }
 .sortbtn span::after { content: " ↕"; color: #999; font-weight: 400; }
 .sortbtn.asc span::after { content: " ↑"; color: var(--ink); } .sortbtn.desc span::after { content: " ↓"; color: var(--ink); }
 .sbadge { display: inline-block; font: 700 11px/18px var(--sans); padding: 0 6px; border-radius: 3px; margin: 0 3px 2px 0; white-space: nowrap; }
-.sbadge.legal { background: #c4182b; color: #fff; } .sbadge.listed { background: #fff3d6; color: #6b4a00; border: 1px solid #e2c27a; }
+.sbadge.legal { background: #c4182b; color: #fff; } .sbadge.past { background: #f6e3e5; color: #8a1220; border: 1px dashed #c4182b; } .sbadge.listed { background: #fff3d6; color: #6b4a00; border: 1px solid #e2c27a; }
 .gof-weights summary { cursor: pointer; font-weight: 700; margin-bottom: 6px; }
 @media print { body.gof-print .gof-drawer [data-days], body.gof-print .gof-drawer .note { display: none; } body.gof-print .gof-drawer { font-size: 12px; } }
 
@@ -321,3 +321,6 @@ td.nowrap { white-space: nowrap; }
 .gof-photo figcaption { font-size: 11px; color: var(--ink-2); margin-top: 3px; }
 .gof-photo[aria-busy="true"] { height: 150px; background: linear-gradient(90deg, #eef2f5, #f7f9fa, #eef2f5); }
 .gof-photo.empty { font-size: 13px; color: var(--ink-2); background: var(--soft); padding: 8px 10px; }
+
+.gof-sanc { margin: 6px 0 10px; padding: 8px 10px; border-left: 3px solid #c4182b; background: #fbf3f4; font-size: 13px; }
+.gof-sanc ul { margin: 4px 0 0; padding-left: 18px; }

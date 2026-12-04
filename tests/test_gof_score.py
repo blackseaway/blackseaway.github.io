@@ -32,20 +32,18 @@ class Scoring(unittest.TestCase):
         self.assertEqual(g.tier(s), "red")
 
     def test_sanctions_tiers(self):
-        # EU / US / UK: always critical
-        for progs in (["US"], ["EU", "UK"], ["EU", "UA"]):
-            s, _ = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
-            self.assertEqual(g.tier(s), "red", progs)
-        # Ukrainian register or other lists only: elevated, not critical by itself
-        for progs in (["UA"], ["CA"], ["other"]):
+        # any sanctions list, now or in the past: always critical, +40
+        for progs in (["US"], ["EU", "UK"], ["UA"], ["CA"], ["other"]):
             s, b = g.score_vessel({"ship_type": 80, "sanctions": progs}, CFG, 6, 2026)
-            self.assertEqual(g.tier(s), "yellow", progs)
-            self.assertEqual(b[0]["points"], 0)
-        # ...but critical together with other factors
-        s, _ = g.score_vessel({"ship_type": 80, "sanctions": ["UA"], "false_flag": True, "ig_pi": False, "ais_gaps_30d": 2}, CFG, 6, 2026)
+            self.assertEqual(g.tier(s), "red", progs)
+            self.assertEqual(b[0]["points"], 40)
+        # delisted ship: no current listing, but history keeps it red
+        v = {"ship_type": 80, "sanctions": [], "sanctions_ever": ["UK"],
+             "sanction_history": [{"p": "UK", "since": "2025-02-24", "until": "2026-03-01"}]}
+        s, b = g.score_vessel(v, CFG, 6, 2026)
         self.assertEqual(g.tier(s), "red")
-        _, b = g.score_vessel({"ship_type": 80, "sanctions": ["US"]}, CFG, 6, 2026)
-        self.assertEqual(b[0]["points"], 40)
+        self.assertIn("since 2025-02-24", b[0]["detail"])
+        self.assertIn("ended 2026-03-01", b[0]["detail"])
         s, _ = g.score_vessel({"ship_type": 80, "false_flag": True}, CFG, 6, 2026)
         self.assertEqual(s, 35)
 

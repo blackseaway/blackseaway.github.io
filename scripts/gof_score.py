@@ -113,7 +113,7 @@ def tier(score: int) -> str:
 def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[dict]]:
     """Risk score 0-100 and the itemised breakdown.
 
-    v keys used: sanctions (list of program labels), false_flag (bool), ig_pi (True/False/None),
+    v keys used: sanctions / sanctions_ever (program labels), sanction_history, false_flag (bool), ig_pi (True/False/None),
     build_year, ice_class (str or ''/None = unknown, 'none' = confirmed none), owner_manager_sanctioned (bool),
     captain_links (list), ais_gaps_30d (int), ship_type (int).
     Unknown facts never add points; they are listed with points 0 and status 'unknown'.
@@ -126,11 +126,15 @@ def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[d
         out.append({"key": key, "points": w[key] if hit else 0, "status": "unknown" if unknown else ("yes" if hit else "no"),
                     "detail": detail})
 
-    all_sanc = list(v.get("sanctions") or [])
-    sanc = [s for s in all_sanc if s in ("EU", "US", "UK")]
-    add("sanctioned", bool(sanc), ", ".join(all_sanc))
-    if all_sanc and not sanc:
-        out[-1]["status"] = "yes"  # listed (e.g. Ukraine only): no +40, but still a sanctioned ship
+    # any sanctions list, now or in the past: a ship once listed stays marked
+    all_sanc = sorted(set(v.get("sanctions_ever") or []) | set(v.get("sanctions") or []))
+    hist = {h["p"]: h for h in (v.get("sanction_history") or [])}
+
+    def label(p):
+        h = hist.get(p) or {}
+        out_ = p + (f" since {h['since']}" if h.get("since") else "")
+        return out_ + (f" (ended {h['until']})" if h.get("until") else "")
+    add("sanctioned", bool(all_sanc), "; ".join(label(p) for p in all_sanc))
     add("false_flag", bool(v.get("false_flag")), v.get("false_flag_reason", ""))
     ig = v.get("ig_pi")
     # False = checked and not entered in any of the 12 International Group P&I clubs; None = not checked yet
@@ -150,10 +154,7 @@ def score_vessel(v: dict, cfg: dict, month: int, year: int) -> tuple[int, list[d
     gaps = int(v.get("ais_gaps_30d") or 0)
     add("ais_gaps", gaps >= 1, f"{gaps} in 30 days")
     total = min(100, sum(i["points"] for i in out))
-    if sanc:
-        # EU / US / UK sanctions have direct legal effect in the region: always critical
+    if all_sanc:
+        # on any sanctions list now or before: always critical
         total = max(total, SANCTIONED_FLOOR)
-    elif all_sanc:
-        # Ukrainian register or other lists only: at least elevated; critical only with other risk factors
-        total = max(total, LISTED_FLOOR)
     return total, out

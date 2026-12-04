@@ -176,9 +176,18 @@
   }
 
   const LEGAL = ["EU", "US", "UK"];
+  // every list the ship is or ever was on; a list it has left is shown as "former"
   function badges(v) {
-    return (v.sanctions || []).slice().sort((a, b) => LEGAL.includes(b) - LEGAL.includes(a))
-      .map((p) => `<span class="sbadge ${LEGAL.includes(p) ? "legal" : "listed"}">${esc((T.badges || {})[p] || p)}</span>`).join("");
+    const now = new Set(v.sanctions || []);
+    return [...new Set([...(v.sanctions_ever || []), ...now])].sort((a, b) => (now.has(b) - now.has(a)) || (LEGAL.includes(b) - LEGAL.includes(a)))
+      .map((p) => `<span class="sbadge ${now.has(p) ? (LEGAL.includes(p) ? "legal" : "listed") : "past"}">${esc((T.badges || {})[p] || p)}${now.has(p) ? "" : " · " + esc(T.sanc_past || "former")}</span>`).join("");
+  }
+  const day = (d) => (d ? new Date(d + "T00:00:00Z").toLocaleDateString(locale, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "");
+  function sanctionNote(v) {
+    const h = v.sanction_history || [];
+    if (!h.length) return "";
+    return `<div class="gof-sanc"><b>${esc(T.sanc_hist)}</b><ul>${h.map((x) => `<li>${esc((T.badges || {})[x.p] || x.p)}: ${
+      x.since ? esc(T.sanc_since) + " " + esc(day(x.since)) : esc(T.sanc_nodate)}${x.until ? ` · ${esc(T.sanc_ended)} ${esc(day(x.until))}` : ""}</li>`).join("")}</ul></div>`;
   }
   function shipUrl(v) {
     return location.origin + location.pathname + (v.imo ? "?imo=" + v.imo : "?mmsi=" + v.mmsi);
@@ -210,7 +219,7 @@
       <p><span class="gof-score" style="color:${COLORS[v.tier]}">${v.score}</span>/100 · <b>${esc(T.tiers[v.tier])}</b></p>
       ${v.dark ? `<div class="gof-warn">⚫ ${esc(T.dark_now)} – ${fmt(v.ts)}</div>` : ""}
       ${v.false_flag_reason ? `<div class="gof-warn">⚑ ${esc(v.false_flag_reason)}</div>` : ""}
-      ${(v.sanctions || []).length ? `<p>${badges(v)}</p>` : ""}
+      ${(v.sanctions_ever || v.sanctions || []).length ? `<p>${badges(v)}</p>${sanctionNote(v)}` : ""}
       ${v.flag_warning ? `<div class="gof-warn">⚑ ${esc(T.flag_change)}: ${esc(v.flag_warning)}</div>` : ""}
       ${(v.tags || []).length ? `<p>${v.tags.map((t) => `<span class="badge tier-red">${esc(T.tags[t] || t)}</span>`).join(" ")}</p>` : ""}
       ${v.watch ? `<div class="gof-warn">👁 ${esc(T.watch)}: ${esc(v.watch)}</div>` : ""}
@@ -337,7 +346,7 @@
   const stamp = () => new Date().toISOString().slice(0, 10);
   $("#gof-csv-all").addEventListener("click", () => download(`gulf-of-finland-vessels-${stamp()}.csv`,
     [["name", "imo", "mmsi", "flag", "score", "tier", "sanctions", "inferred_destination", "ais_destination", "laden", "draught_m", "lat", "lon", "last_ais_utc", "dark", "ais_gaps_30d"]]
-      .concat(data.vessels.filter(matches).map((v) => [v.name, v.imo, v.mmsi, v.flag, v.score, v.tier, (v.sanctions || []).join(" "), (v.inferred_destination || {}).name,
+      .concat(data.vessels.filter(matches).map((v) => [v.name, v.imo, v.mmsi, v.flag, v.score, v.tier, (v.sanctions_ever || v.sanctions || []).join(" "), (v.inferred_destination || {}).name,
         v.destination, v.laden, v.draught, v.pos && v.pos[1], v.pos && v.pos[0], v.ts && new Date(v.ts * 1000).toISOString(), v.dark, v.gaps_30d]))
       .concat([[], [T.disclaimer], [T.sources]])));
   $("#gof-csv-inc").addEventListener("click", () => download(`gulf-of-finland-incidents-${stamp()}.csv`,
