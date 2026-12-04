@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:17:38Z",
+ "updated": "2026-12-04T18:12:57Z",
  "items": [
   {
    "id": "a70a0883d3b6",
@@ -191,6 +191,33 @@
    "img_checked": true
   },
   {
+   "id": "ecb39766a969",
+   "lang": "bg",
+   "title": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна (видео)",
+   "titles": {
+    "bg": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна (видео)",
+    "en": "Two cargo ships collided on the Danube near Tulcea; one of them sprang a leak (video)",
+    "ro": "Două nave de marfă s-au ciocnit pe Dunăre, în apropiere de Tulcea; una dintre ele a suferit o spărtură (video)"
+   },
+   "summary": "Два търговски кораба, превозващи съответно царевица и слънчогледово олио, се сблъскаха днес в река Дунав в района на румънския окръг Тулча, съобщава новинарският сайт Зиаре. Единият от плавателните ...",
+   "url": "https://dnes.dir.bg/intsidenti/dva-tovarni-koraba-se-sblaskaha-v-dunav-kray-tulcha-ediniyat-poluchi-proboyna-video",
+   "source": "Dnes.dir.bg",
+   "published": "2026-12-04T09:26:00Z",
+   "fetched": "2026-12-04T18:08:35Z",
+   "image": "https://static.dir.bg/uploads/images/2026/12/04/3054713/800x480.jpg?_=1796397539",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uIoxC2ogGGscMP0qC1tMaw&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "627fd43812fa",
    "lang": "en",
    "title": "Black Sea Drone Attacks Cost Varna Shipyards €15 Million in Canceled Contracts",
@@ -368,6 +395,31 @@
    "img_checked": true
   },
   {
+   "id": "ab5b60bdbca2",
+   "lang": "en",
+   "title": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+   "titles": {
+    "en": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+    "ro": "Marina turcă efectuează exerciții de tragere de calificare SIPER-1D de pe nava TCG İstanbul",
+    "bg": "Турският военноморски флот провежда квалификационни стрелби по програмата „SIPER-1D“ от кораба „TCG İstanbul“"
+   },
+   "summary": "The Turkish Navy has conducted a test and qualification firing of the SIPER-1D long-range surface-to-air missile from TCG İstanbul ...",
+   "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+   "source": "Naval News",
+   "published": "2026-12-04T06:02:00Z",
+   "fetched": "2026-12-04T18:08:35Z",
+   "image": "https://www.navalnews.com/wp-content/uploads/2026/12/Turkish-Navy-Conducts-SIPER-1D-Qualification-Firing-from-TCG-Istanbul.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "60dad97b8c41",
    "lang": "en",
    "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria",
@@ -387,33 +439,6 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ff71227e1c0c",
-   "lang": "bg",
-   "title": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна",
-   "titles": {
-    "bg": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна",
-    "en": "Two cargo ships collided on the Danube near Tulcea; one of them sustained a hole",
-    "ro": "Două nave de marfă s-au ciocnit pe Dunăre, în apropiere de Tulcea; una dintre ele a suferit o spărtură"
-   },
-   "summary": "Два търговски кораба, превозващи съответно царевица и слънчогледово олио, се сблъскаха днес в река Дунав в района на румънския окръг Тулча, съобщава новинарският сайт Зиаре. Единият от плавателните ...",
-   "url": "https://www.topnovini.com/story/3702813697",
-   "source": "topnovini",
-   "published": "2026-12-04T04:23:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "https://www.topnovini.com/api/v1/images/3702813697?v=b88a310b&w=920&h=576",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "danube"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -616,6 +641,35 @@
    "img_checked": true
   },
   {
+   "id": "77ed8d879109",
+   "lang": "bg",
+   "title": "ЕС работи с България и Румъния по център за сигурност в Черно море",
+   "titles": {
+    "bg": "ЕС работи с България и Румъния по център за сигурност в Черно море",
+    "en": "The EU is working with Bulgaria and Romania on a Black Sea security centre",
+    "ro": "UE colaborează cu Bulgaria și România în vederea înființării unui centru de securitate în Marea Neagră"
+   },
+   "summary": "Фон дер Лайен и Зеленски обсъдиха заплахите за корабоплаването в Черно море. ЕС работи с България и Румъния по център за морска сигурност.",
+   "url": "https://paragraf.bg/es-raboti-s-balgariya-i-rumaniya-po-tsentar-za-sigurnost-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-03T21:45:00Z",
+   "fetched": "2026-12-04T18:08:35Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796406345173752.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.WzpE-DaZt_MSj8AIXUV-Vg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "FROGNEWS",
+     "url": "https://frognews.bg/novini/fon-der-laien-zelenski-obsadiha-sigurnostta-cherno-more-roliata-balgariia-rumaniia.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4c50d1b00f01",
    "lang": "en",
    "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
@@ -644,6 +698,36 @@
     {
      "source": "Yahoo",
      "url": "https://www.yahoo.com/news/world/articles/france-uk-lead-talks-squeeze-135732185.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ce1424cf5b8b",
+   "lang": "ro",
+   "title": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ...",
+   "titles": {
+    "ro": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ...",
+    "en": "Ursula von der Leyen discussed Russia’s attacks in the Black Sea with Zelensky. Ukraine is to receive a further 1.8 billion euros, whilst Romania and Bulgaria are preparing measures ...",
+    "bg": "Урсула фон дер Лайен обсъди с Зеленски руските атаки в Черно море. Украйна ще получи още 1,8 милиарда евро, Румъния и България подготвят мерки..."
+   },
+   "summary": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro ...",
+   "url": "https://alephnews.ro/guvern/ursula-von-der-leyen-a-discutat-cu-zelenski-despre-atacurile-rusiei-din-marea-neagra-ucraina-va-primi-inca-18-miliarde-de-euro-romania-si-bulgaria-pregatesc-masuri/",
+   "source": "Aleph News",
+   "published": "2026-12-03T21:13:00Z",
+   "fetched": "2026-12-04T18:08:35Z",
+   "image": "https://media.alephnews.ro/2026/12/eyJrZXkiOiJzdGF0aWMvbWVkaWEvaW1hZ2VzL0dldHR5SW1hZ2VzLTIyMDg1OTEwMDQgQ1JPUC5qcGcifQ.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2CgqvOhuQPVJpxCR9KYRNA&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Ukrainska Pravda on MSN",
+     "url": "https://www.msn.com/en-us/news/other/von-der-leyen-assures-zelenskyy-of-support-for-ukrainian-grain-exports/ar-AA2iSVFH"
     }
    ],
    "img_tried": true,
@@ -680,6 +764,31 @@
      "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "59f528bf2741",
+   "lang": "en",
+   "title": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
+   "titles": {
+    "en": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger"
+   },
+   "summary": "The EU is bolstering Black Sea security and supporting alternative routes for Ukrainian grain amid ongoing Russian threats to shipping, von der Leyen stated.",
+   "url": "https://united24media.com/world/von-der-leyen-warns-russian-black-sea-attacks-could-have-dire-consequences-for-world-hunger-24962",
+   "source": "UNITED24 Media",
+   "published": "2026-12-03T21:11:00Z",
+   "fetched": "2026-12-04T18:08:35Z",
+   "image": "https://storage.united24media.com/og/5/32/6f9f80d56ede08262d0fdc7646120325.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4nkwBBzJjfCdBHrpIPoDGQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -744,30 +853,6 @@
    "img_checked": true
   },
   {
-   "id": "7d25b4cf655f",
-   "lang": "bg",
-   "title": "ЕС подготвя морски център в Черно море с България и Румъния",
-   "titles": {
-    "bg": "ЕС подготвя морски център в Черно море с България и Румъния",
-    "en": "The EU is setting up a maritime centre in the Black Sea in partnership with Bulgaria and Romania",
-    "ro": "UE pregătește un centru maritim în Marea Neagră împreună cu Bulgaria și România"
-   },
-   "summary": "Урсула фон дер Лайен обяви и нов транш от 1,79 млрд. евро за украински дронове, боеприпаси и противовъздушна отбрана ...",
-   "url": "https://fakti.bg/world/1107784-es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-03T20:00:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/5ef/es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eeMVfSayWZWrWdSQ__BfrA&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "273420bdb032",
    "lang": "ro",
    "title": "Gerul lovește în ambițiile Rusiei de a domina piața grâului: România ar putea profita de problemele rivalului de la Marea Neagră",
@@ -809,7 +894,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Vesti.bg",
+     "url": "https://www.vesti.bg/sviat/ursula-fon-der-lajen-i-zelenski-obsydiha-sigurnostta-v-cherno-more-6278283"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -878,6 +968,10 @@
     {
      "source": "Military.com",
      "url": "https://www.military.com/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet"
+    },
+    {
+     "source": "New York Daily News",
+     "url": "https://www.nydailynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/"
     }
    ],
    "img_tried": true,
@@ -1419,7 +1513,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1107784-es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -2353,6 +2452,10 @@
     {
      "source": "Нова телевизия",
      "url": "https://nova.bg/news/view/2026/12/04/561741/%D0%B4%D0%B2%D0%B0-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D1%81%D0%B5-%D1%81%D0%B1%D0%BB%D1%8A%D1%81%D0%BA%D0%B0%D1%85%D0%B0-%D0%B2-%D1%80%D0%B5%D0%BA%D0%B0-%D0%B4%D1%83%D0%BD%D0%B0%D0%B2-%D0%BA%D1%80%D0%B0%D0%B9-%D1%82%D1%83%D0%BB%D1%87%D0%B0/"
+    },
+    {
+     "source": "topnovini",
+     "url": "https://www.topnovini.com/story/3702813697"
     }
    ],
    "img_tried": true,
@@ -3098,6 +3201,10 @@
     {
      "source": "UA.NEWS",
      "url": "https://ua.news/en/dovkolo-svitu/rumuniia-i-bolgariia-obgovorili-bezpeku-chornogo-moria-abc-news"
+    },
+    {
+     "source": "bgnes",
+     "url": "http://www.bgnes.com/politics/von-der-leyen-discusses-black-sea-security-and-cooperation-with-bulgaria-and-romania-with-zelensky"
     }
    ],
    "img_checked": true
@@ -11052,88 +11159,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "573ededab378",
-   "lang": "ro",
-   "title": "VIDEO Figurine cu Moş Crăciun în mărime naturală, găsite într-un container găsit în Marea Neagră / Ar proveni de pe o navă grecească lovită de drone luna trecută",
-   "titles": {
-    "ro": "VIDEO Figurine cu Moş Crăciun în mărime naturală, găsite într-un container găsit în Marea Neagră / Ar proveni de pe o navă grecească lovită de drone luna trecută",
-    "en": "VIDEO: Life-size Santa Claus figurines found in a container recovered from the Black Sea / They are believed to have come from a Greek ship struck by drones last month",
-    "bg": "ВИДЕО: Фигури на Дядо Коледа в естествена големина, открити в контейнер, изваден от Черно море / Предполага се, че са от гръцки кораб, ударен от дронове миналия месец"
-   },
-   "summary": "Autorităţile bulgare au descoperit marţi figurine de Moş Crăciun în mărime naturală, o statuie reprezentând un urs polar şi decoraţiuni festive, după ce au deschis un container maritim eşuat pe ţărm, ...",
-   "url": "https://www.g4media.ro/video-figurine-cu-mos-craciun-in-marime-naturala-gasite-intr-un-container-gasit-in-marea-neagra-ar-proveni-de-pe-o-nava-greceasca-lovita-de-drone-luna-trecuta.html",
-   "source": "G4Media.ro",
-   "published": "2026-11-24T11:52:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/11/container-mos-craciun-marea-neagra.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ni-bHzUZ_aeShfPEL7wHKg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/video-figurine-de-mos-craciun-in-marime-naturala-gasite-intr-un-container-gasit-in-marea-neagra-ar-proveni-de-pe-o-nava-greceasca-lovita-de-drone-luna-trecuta.html"
-    },
-    {
-     "source": "G4Media",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX3pCY3pTNWtTTktYSlVkS3lKdGVxVk1qRVZyWnR1d1hCUFAyVkZCdTFJQjdOcVBJVGRueDVldTNxdWxkY0lnNnBodWg4QXh0LVRNeldoTTZTRS1xSmlXdWxlQ2k4aERPT1EtaVhFVGRrYU5hVDNfWVJBVjBLS0VfWVp6ZmlLTFhQTG1pXzVZUUlPZFZvNjN0STFkUFRseDczM0J2WjlvZ2RVVTJqS0xsYlowcTFtUDNPZk5OVTRCOGpqdmhPdERvVVNvVkdYX3lzVTJrVUpFSHZYT1N5OFJCdG5yZ2NyQUp6dGNhbkE5UFhuTWVaYVRablJoVENiX3BKR21ZVW5ZQUtiUzhXUkJqOWxoejc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "fbeb9a8bff03",
-   "lang": "ro",
-   "title": "ATENȚIE ȘOFERI: 15 transporturi agabaritice străbat județul Constanța în această noapte, cu plecare din Portul Agigea",
-   "titles": {
-    "ro": "ATENȚIE ȘOFERI: 15 transporturi agabaritice străbat județul Constanța în această noapte, cu plecare din Portul Agigea",
-    "en": "ATTENTION DRIVERS: 15 oversized loads are travelling through Constanța County tonight, departing from the Port of Agigea",
-    "bg": "ВНИМАНИЕ, ШОФЬОРИ: Тази нощ през окръг Констанца ще преминат 15 превоза с извънгабаритни товари, които тръгват от пристанището в Агигеа"
-   },
-   "summary": "Centrul INFOTRAFIC din Inspectoratul General al Poliției Române informează că astăzi, 24 noiembrie, se deplasează 18 transporturi agabaritice pe următoarele ...",
-   "url": "https://focuspress.ro/atentie-soferi-15-transporturi-agabaritice-strabat-judetul-constanta-in-aceasta-noapte-cu-plecare-din-portul-agigea-66c346517/",
-   "source": "FocusPress",
-   "published": "2026-11-24T11:32:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://focuspress.ro/wp-content/uploads/2025/06/transport-agabaritic.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hSAVSbvVZYedMbR7X0DWpg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6f7754ac1e77",
-   "lang": "ro",
-   "title": "Nicușor Dan, despre sprijinul aliaților pentru securitatea României la Marea Neagră: „Este un proces în curs”",
-   "titles": {
-    "ro": "Nicușor Dan, despre sprijinul aliaților pentru securitatea României la Marea Neagră: „Este un proces în curs”",
-    "en": "Nicușor Dan, on allies’ support for Romania’s security in the Black Sea: “It is an ongoing process”",
-    "bg": "Никушор Дан за подкрепата на съюзниците за сигурността на Румъния в Черно море: „Това е процес, който все още е в ход“"
-   },
-   "summary": "Președintele Nicușor Dan a declarat marți, la Palatul Cotroceni, că se prefigurează un sprijin din partea aliaților României în zona Mării Negre, concretizat deocamdată prin implicarea Franței. Șeful statului a subliniat și importanța economică a restabilirii securității în regiune, în condițiile…",
-   "url": "https://www.digi24.ro/stiri/actualitate/nicusor-dan-despre-sprijinul-aliatilor-pentru-securitatea-romaniei-la-marea-neagra-este-un-proces-in-curs-4050621",
-   "source": "Digi24",
-   "published": "2026-11-24T11:28:48Z",
-   "fetched": "2026-11-25T13:36:17Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI0JTJGMzA4NDY0M18zMDg0/NjQzX25pY3Vzb3ItZGFuLXByZXNpZGVu/Y3kuanBnJmhhc2g9NThmMDA5OTA2ZWI0MWQzN2RmNDRkMGNiODFmNjYxMzQ=.jpg",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_checked": true,
-   "also": []
   }
  ]
 }
