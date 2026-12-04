@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04T20:22:17Z",
+ "updated": "2026-12-04T22:02:47Z",
  "items": [
+  {
+   "id": "1f59c93ea758",
+   "lang": "en",
+   "title": "The EU plans to launch a Maritime Security Center in the Black Sea",
+   "titles": {
+    "en": "The EU plans to launch a Maritime Security Center in the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHpJQnlMODdyWmE2bTlZb2tTbnBFTV9vNWxqYUVWVjd0em40bkZjcTdvSnV0SnNpVndiYWRpNGlpdWtrYUdlX2RzUDBVY00yTEJQZk9XdFFFNWh5UjhoSHJTRDlESDFQTnBIOUppYkdWdVBRU3dJRlF4cHhjOEI1MzYzSU15N2hRYm84QWwyQnJWcmUzb3hRdzBfSXJpT0EyR3RwTnM3azbSAa4BQVVfeXFMT2pBYmc2U05YOXFkQklJbDM3NHhkTzZtOEpGZ3VRSFVDQVIzZnVDYm1lNW9SYklHcTdtVmhkUzUtS1RmaC1MQk90RldmVms2QmNRMFVYR0hxZTAyMU0xbmV4T1BXSFVaX0czd0ZscGJwVERGSjgxNV9EeVZ0Rm9XNk53MzF0d3QtZ1FyUm9SbmhDcnN3MC1YbWdYTkRlMmVTdlZnQnBVNDg5bVpvSkJB?oc=5",
+   "source": "LIGA.net",
+   "published": "2026-12-04T20:40:00Z",
+   "fetched": "2026-12-04T21:58:24Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "994d613d2cf1",
    "lang": "en",
@@ -981,6 +1002,10 @@
     {
      "source": "24 Часа",
      "url": "https://www.24chasa.bg/mezhdunarodni/article/24055296"
+    },
+    {
+     "source": "Дневник",
+     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/04/4988695_fon_der_laien_i_zelenski_obsudili_zaplahata_ot_ruski/?ref=rss"
     }
    ],
    "img_tried": true,
@@ -1061,6 +1086,10 @@
     {
      "source": "Мениджър",
      "url": "https://manager.bg/%D0%B5%D1%81/v-pariz-podgotvat-novi-sankcii-srestu-ruskia-senchest-flot-"
+    },
+    {
+     "source": "The Mercury News",
+     "url": "https://www.mercurynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/"
     }
    ],
    "img_tried": true,
@@ -4810,34 +4839,6 @@
    "img_checked": true
   },
   {
-   "id": "92c8c675a0c6",
-   "lang": "ro",
-   "title": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene",
-   "titles": {
-    "ro": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene",
-    "en": "Ukraine is considering transporting grain via Belarus to the Baltic ports. The initiative is said to have been proposed and funded by a country outside the European Union",
-    "bg": "Украйна обмисля превоза на зърнени култури през Беларус към балтийските пристанища. Инициативата е била предложена и финансирана от държава извън Европейския съюз"
-   },
-   "summary": "Ucraina analizează posibilitatea de a transporta cereale pe calea ferată, prin Belarus, către porturile de la Marea Baltică, în contextul deficitului de capacități de export provocat de blocarea portu ...",
-   "url": "https://adevarul.ro/stiri-externe/europa/ucraina-ia-in-calcul-transportul-cerealelor-prin-2575714.html",
-   "source": "Adevărul",
-   "published": "2026-12-01T03:23:00Z",
-   "fetched": "2026-12-04T11:07:56Z",
-   "image": "https://cdn.adh.reperio.news/image-3/3be135c9-6e55-4e50-8fcd-5684d28eee85/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.WIfatcihZaAogo_hWgmgxw&pid=News",
-   "topics": [
-    "policy",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "6f699c358426",
    "lang": "bg",
    "title": "Кая Калас бие тревога за кризата в Черно море",
@@ -4930,7 +4931,9 @@
    "lang": "en",
    "title": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
    "titles": {
-    "en": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet"
+    "en": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
+    "ro": "Aliații occidentali vor lua în considerare efectuarea unui număr mai mare de abordări ale navelor pentru a perturba flota „din umbră” a Rusiei",
+    "bg": "Западните съюзници ще обмислят повече проверки на кораби, за да попречат на дейността на „сенчестия флот“ на Русия"
    },
    "summary": "Western allies are considering increased sea inspections to disrupt Russia’s shadow fleet of oil tankers. This move, discussed at a meeting co-chaired by France and Britain, seeks to apply more ...",
    "url": "https://www.arabnews.com/world/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-3014783",
@@ -5500,7 +5503,12 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Adevărul",
+     "url": "https://adevarul.ro/stiri-externe/europa/ucraina-ia-in-calcul-transportul-cerealelor-prin-2575714.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -6332,7 +6340,9 @@
    "lang": "en",
    "title": "Stopping Russia's tankers in the Danish straits could start World War III",
    "titles": {
-    "en": "Stopping Russia's tankers in the Danish straits could start World War III"
+    "en": "Stopping Russia's tankers in the Danish straits could start World War III",
+    "ro": "Oprirea petrolierelor rusești în strâmtorile daneze ar putea declanșa cel de-al Treilea Război Mondial",
+    "bg": "Спирането на руските танкери в датските проливи може да предизвика Трета световна война"
    },
    "summary": "Ukraine has moved its strikes from Russia's Baltic oil terminals to ships at sea, with the Sparta II set on fire in the Gulf of Finland on1. Russia has escorted ...",
    "url": "https://www.yahoo.com/news/world/articles/stopping-russias-tankers-danish-straits-110618581.html",
@@ -10998,7 +11008,9 @@
    "lang": "en",
    "title": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
    "titles": {
-    "en": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps"
+    "en": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
+    "ro": "Navele ancorate în largul portului rus Ust-Luga apar pe hărțile de urmărire la sute de kilometri în interiorul țării",
+    "bg": "Корабите, закотвени край руското пристанище Уст-Луга, се появяват на картите за проследяване на стотици километри навътре в сушата"
    },
    "summary": "On 18 October, 18 commercial ships near Russia’s Ust-Luga port appeared 120–360 kilometres inland in a suspected case of GPS spoofing.",
    "url": "https://estonianworld.com/security/ships-anchored-off-russias-ust-luga-port-appear-hundreds-of-kilometres-inland-on-tracking-maps/",
@@ -11134,7 +11146,9 @@
    "lang": "ro",
    "title": "Zelenski spune că avea dreptul de a ataca nava rusească în Golful Finlandei. Avertismentul Norvegiei",
    "titles": {
-    "ro": "Zelenski spune că avea dreptul de a ataca nava rusească în Golful Finlandei. Avertismentul Norvegiei"
+    "ro": "Zelenski spune că avea dreptul de a ataca nava rusească în Golful Finlandei. Avertismentul Norvegiei",
+    "en": "Zelensky says he had the right to attack the Russian vessel in the Gulf of Finland. Norway’s warning",
+    "bg": "Зеленски твърди, че е имал право да атакува руския кораб във Финския залив. Предупреждението на Норвегия"
    },
    "summary": "Președintele ucrainean Volodimir Zelenski a confirmat că Ucraina a lansat atacul cu drone asupra navei cargo rusești Sparta II, în Golful Finlandei, susținând că vasul reprezenta o țintă militară legi ...",
    "url": "https://adevarul.ro/stiri-externe/europa/zelenski-spune-ca-avea-dreptul-de-a-ataca-nava-2574192.html",

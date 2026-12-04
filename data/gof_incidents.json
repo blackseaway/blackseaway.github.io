@@ -1259,6 +1259,34 @@
    "lat": 59.9501,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273125430-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T22:03:36Z",
+   "mmsi": "273125430",
+   "imo": "9346720",
+   "name": "KHRIZOLIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1967,
+   "lat": 59.9313,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273250830-1796421746",
+   "type": "ENTRY_RED",
+   "t": "2026-12-04T22:03:36Z",
+   "mmsi": "273250830",
+   "imo": "9312884",
+   "name": "KEMEROVO",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3921,
+   "lat": 59.5567,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
