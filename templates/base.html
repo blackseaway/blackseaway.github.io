@@ -91,5 +91,6 @@
 {% block scripts %}{% endblock %}
 <script src="{{ url('assets/app.js') }}" defer></script>
 {% if cfg.goatcounter %}<script data-goatcounter="https://{{ cfg.goatcounter }}.goatcounter.com/count" async src="{{ url('assets/gc-count.js') if gc_local else '//gc.zgo.at/count.js' }}"></script>{% endif %}
+{% if cfg.cloudflare_analytics %}<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cfg.cloudflare_analytics }}"}'></script><!-- End Cloudflare Web Analytics -->{% endif %}
 </body>
 </html>
