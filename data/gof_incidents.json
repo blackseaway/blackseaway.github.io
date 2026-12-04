@@ -1091,6 +1091,48 @@
    "lat": 59.5574,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273125530-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T10:04:07Z",
+   "mmsi": "273125530",
+   "imo": "9402471",
+   "name": "NEFRIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.4725,
+   "lat": 59.9493,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273127930-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T10:04:07Z",
+   "mmsi": "273127930",
+   "imo": "9251456",
+   "name": "BOLTARIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.1443,
+   "lat": 60.0371,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273315300-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T10:04:07Z",
+   "mmsi": "273315300",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.7082,
+   "lat": 59.9799,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

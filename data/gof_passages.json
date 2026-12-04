@@ -491,6 +491,41 @@
    "name": "IZUMRUD",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-04T10:02:02Z",
+   "dir": "out",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-04T10:03:17Z",
+   "dir": "out",
+   "mmsi": "667001716",
+   "imo": "9113850",
+   "name": "NANA LEEN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-04T10:03:23Z",
+   "dir": "in",
+   "mmsi": "230689000",
+   "imo": "9797814",
+   "name": "UIKKU",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
