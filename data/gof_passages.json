@@ -482,6 +482,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-04T09:22:44Z",
+   "dir": "in",
+   "mmsi": "273126730",
+   "imo": "9319870",
+   "name": "IZUMRUD",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
