@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04T15:21:31Z",
+ "updated": "2026-12-04T17:17:38Z",
  "items": [
+  {
+   "id": "a70a0883d3b6",
+   "lang": "ro",
+   "title": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
+   "titles": {
+    "ro": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVN1S0lWOFItc2lCVkFWTVlQYUc5ejJYb3ZwVmtZR1QzODYxNERIdEtVUF9kczI3N3c0RDdfcElZcERVS0tzMjF3ajQ1bG8yZzlWWmtTaVhENjZOZHAyMmctMHB5Vmw3eG5Hb1JRZDhybU1XMlhpWTFLdnVCcUxueVdBT3BVTnVUek55N2hRMWw1STJnM3NXaUdRaXYwaVU?oc=5",
+   "source": "Cotidianul RO",
+   "published": "2026-12-04T16:03:51Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0241c6ff9189",
    "lang": "en",
@@ -248,6 +269,28 @@
    "img_checked": true
   },
   {
+   "id": "0f874098991d",
+   "lang": "en",
+   "title": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara",
+   "titles": {
+    "en": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara"
+   },
+   "summary": "Turkey’s Chief of General Staff met with Bulgarian and Romanian military chiefs and NATO’s Naples commander to discuss ...",
+   "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-hosts-black-sea-security-meeting-with-bulgaria-romania-and-nato-commander-in-ankara--32009",
+   "source": "ssbulten",
+   "published": "2026-12-04T08:25:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "bdba7a3952d2",
    "lang": "en",
    "title": "Wheat Price Black Sea, 4 Dec 2026: Risk from Grounded Ship",
@@ -275,6 +318,31 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "cba77e6a3e8b",
+   "lang": "en",
+   "title": "IMO tallies 'human cost' of attacks on ships in Middle East and Black Sea in speech at UN",
+   "titles": {
+    "en": "IMO tallies 'human cost' of attacks on ships in Middle East and Black Sea in speech at UN",
+    "ro": "În cadrul unui discurs ținut la ONU, Organizația Maritimă Internațională (OMI) a prezentat bilanțul „costului uman” al atacurilor asupra navelor din Orientul Mijlociu și din Marea Neagră",
+    "bg": "В реч пред ООН IMO изчислява „човешките жертви“ от нападенията срещу кораби в Близкия Изток и Черно море"
+   },
+   "summary": "At least 26 seafarers have been killed in Iran war-related attacks since February, with 53 dead and 23 unaccounted for in attacks around the Black Sea since July ...",
+   "url": "https://www.rivieramm.com/news-content-hub/imo-tallies-human-cost-of-attacks-on-ships-in-middle-east-and-black-sea-in-speech-at-un-90787",
+   "source": "Riviera Maritime Media",
+   "published": "2026-12-04T07:01:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://dvzpv6x5302g1.cloudfront.net/AcuCustom/Sitename/DAM/158/United_Nations_Security_Council_meets_to_draft_declaration_o_Thumb.png",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -319,6 +387,33 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ff71227e1c0c",
+   "lang": "bg",
+   "title": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна",
+   "titles": {
+    "bg": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна",
+    "en": "Two cargo ships collided on the Danube near Tulcea; one of them sustained a hole",
+    "ro": "Două nave de marfă s-au ciocnit pe Dunăre, în apropiere de Tulcea; una dintre ele a suferit o spărtură"
+   },
+   "summary": "Два търговски кораба, превозващи съответно царевица и слънчогледово олио, се сблъскаха днес в река Дунав в района на румънския окръг Тулча, съобщава новинарският сайт Зиаре. Единият от плавателните ...",
+   "url": "https://www.topnovini.com/story/3702813697",
+   "source": "topnovini",
+   "published": "2026-12-04T04:23:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://www.topnovini.com/api/v1/images/3702813697?v=b88a310b&w=920&h=576",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "danube"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -545,6 +640,10 @@
     {
      "source": "Agence France-Presse on MSN",
      "url": "https://www.msn.com/en-us/news/world/france-uk-lead-talks-to-squeeze-russias-shadow-fleet/ar-AA2iROjZ"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/france-uk-lead-talks-squeeze-135732185.html"
     }
    ],
    "img_tried": true,
@@ -575,8 +674,37 @@
     {
      "source": "Yahoo News UK",
      "url": "https://uk.news.yahoo.com/britain-urges-allies-crack-down-090058217.html"
+    },
+    {
+     "source": "rapporteur.com",
+     "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d9a1c51fcd06",
+   "lang": "en",
+   "title": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
+   "titles": {
+    "en": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
+    "ro": "Președintele Comisiei Europene discută cu Zelenskyy despre securitatea maritimă în Marea Neagră",
+    "bg": "Председателят на Европейската комисия обсъди с Зеленски въпросите на морската сигурност в Черно море"
+   },
+   "summary": "European Commission President Ursula von der Leyen discussed Black Sea maritime security with Ukrainian President Volodymyr Zelenskyy, warning that Russian attacks continue to threaten a vital route ...",
+   "url": "https://www.anews.com.tr/world/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy",
+   "source": "anews",
+   "published": "2026-12-03T21:09:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://ia.tmgrup.com.tr/9834e5/806/378/0/0/703/329?u=https://i.tmgrup.com.tr/anews/v1/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy-1796400496588.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tMCv32YjGqD5FZ4pvdADpg&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -616,6 +744,30 @@
    "img_checked": true
   },
   {
+   "id": "7d25b4cf655f",
+   "lang": "bg",
+   "title": "ЕС подготвя морски център в Черно море с България и Румъния",
+   "titles": {
+    "bg": "ЕС подготвя морски център в Черно море с България и Румъния",
+    "en": "The EU is setting up a maritime centre in the Black Sea in partnership with Bulgaria and Romania",
+    "ro": "UE pregătește un centru maritim în Marea Neagră împreună cu Bulgaria și România"
+   },
+   "summary": "Урсула фон дер Лайен обяви и нов транш от 1,79 млрд. евро за украински дронове, боеприпаси и противовъздушна отбрана ...",
+   "url": "https://fakti.bg/world/1107784-es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-03T20:00:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/5ef/es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.eeMVfSayWZWrWdSQ__BfrA&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "273420bdb032",
    "lang": "ro",
    "title": "Gerul lovește în ambițiile Rusiei de a domina piața grâului: România ar putea profita de problemele rivalului de la Marea Neagră",
@@ -639,28 +791,48 @@
    "img_checked": true
   },
   {
-   "id": "de6e300db2ae",
+   "id": "8acd0dd70b98",
    "lang": "bg",
-   "title": "Два товарни кораба се сблъскаха в река Дунав край Тулча",
+   "title": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море",
    "titles": {
-    "bg": "Два товарни кораба се сблъскаха в река Дунав край Тулча",
-    "en": "Two cargo ships collided on the River Danube near Tulcea",
-    "ro": "Două nave de marfă s-au ciocnit pe Dunăre, în apropiere de Tulcea"
+    "bg": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море"
    },
-   "summary": "Два търговски кораба, превозващи царевица и слънчогледово олио, се сблъскаха днес в река Дунав в района на румънския окръг Тулча. Екипажът на единия от плавателните съдове съобщил за пробив, през ...",
-   "url": "https://nova.bg/news/view/2026/12/04/561741/%D0%B4%D0%B2%D0%B0-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D1%81%D0%B5-%D1%81%D0%B1%D0%BB%D1%8A%D1%81%D0%BA%D0%B0%D1%85%D0%B0-%D0%B2-%D1%80%D0%B5%D0%BA%D0%B0-%D0%B4%D1%83%D0%BD%D0%B0%D0%B2-%D0%BA%D1%80%D0%B0%D0%B9-%D1%82%D1%83%D0%BB%D1%87%D0%B0/",
+   "summary": "Председателят на Европейската комисия Урсула фон дер Лайен е разговаряла с украинския президент Володимир Зеленски за сигурността на корабоплаването в Черно море и заплахите за морския транспорт ...",
+   "url": "https://nova.bg/news/view/2026/12/04/561756/%D1%83%D1%80%D1%81%D1%83%D0%BB%D0%B0-%D1%84%D0%BE%D0%BD-%D0%B4%D0%B5%D1%80-%D0%BB%D0%B0%D0%B9%D0%B5%D0%BD-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8-%D1%81%D1%8A%D1%81-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5%D1%82%D0%BE-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
    "source": "Нова телевизия",
-   "published": "2026-12-03T17:41:00Z",
-   "fetched": "2026-12-04T15:17:54Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1698147488.jpg",
+   "published": "2026-12-03T19:39:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1793566590.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-SPAb1P0N63QU4h8ioHVPw&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "359bbdce00a2",
+   "lang": "en",
+   "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+   "titles": {
+    "en": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding"
+   },
+   "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
+   "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+   "source": "gCaptain",
+   "published": "2026-12-03T17:25:15Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "shipping",
-    "grain"
+    "energy"
    ],
-   "places": [
-    "danube"
-   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -698,6 +870,14 @@
     {
      "source": "U.S. News & World Report",
      "url": "https://www.usnews.com/news/world/articles/2026-12-04/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet"
+    },
+    {
+     "source": "Мениджър",
+     "url": "https://manager.bg/ес/v-pariz-podgotvat-novi-sankcii-srestu-ruskia-senchest-flot-"
+    },
+    {
+     "source": "Military.com",
+     "url": "https://www.military.com/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet"
     }
    ],
    "img_tried": true,
@@ -800,7 +980,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Fakti.bg",
+     "url": "https://fakti.bg/en/world/1107784-eu-preparing-black-sea-maritime-hub-with-bulgaria-and-romania"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -2164,6 +2349,10 @@
     {
      "source": "News.bg",
      "url": "https://news.bg/disasters/dva-tovarni-koraba-se-sblaskaha-v-cherno-more-kray-bregovete-na-rumaniya.html"
+    },
+    {
+     "source": "Нова телевизия",
+     "url": "https://nova.bg/news/view/2026/12/04/561741/%D0%B4%D0%B2%D0%B0-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D1%81%D0%B5-%D1%81%D0%B1%D0%BB%D1%8A%D1%81%D0%BA%D0%B0%D1%85%D0%B0-%D0%B2-%D1%80%D0%B5%D0%BA%D0%B0-%D0%B4%D1%83%D0%BD%D0%B0%D0%B2-%D0%BA%D1%80%D0%B0%D0%B9-%D1%82%D1%83%D0%BB%D1%87%D0%B0/"
     }
    ],
    "img_tried": true,
@@ -2547,6 +2736,31 @@
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTUdDQ2ZfN1Qtcm40cGZNblNiY3l2N3dSUEdWSnJHRW9QckZkZ3NFUXBGVFJTVjlYVkxPTGhvUXNseGRETXVvY2FtNmM4bjh1WGVWekZEWEZ0WDFfNW9RNTdKcFR3YTlRakxlTlVqcnY0VDdVVGg1c25scjhjXzBpNkZXN3VaSzM3aDFEbElPNzRZN3R1eDJOR0pCS2t3SGs1UVNERjdzWTBwZHUyMEZ5UUdWZDBzQVNmVmZ5eW9DcjR0UHo0dWVLQVUxUlNHNHg0LWF6YzdmQld3Q1RpbnM0MUhsaldOM2NMSkRQX0xJZDlWZ0FnOFlCRlE2SDl1cGpLOUtXNlpYSll1cHkwaHhkbk5ESWQ5dGp5NTZGQVFpTElmVFdq?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b2d38d85242f",
+   "lang": "en",
+   "title": "Why Russia Is Pouring Billions Into Ports, Ships, and the Northern Sea Route",
+   "titles": {
+    "en": "Why Russia Is Pouring Billions Into Ports, Ships, and the Northern Sea Route"
+   },
+   "summary": "Russia’s maritime development begins with its ports. Throughout history, the nation has been reliant on a number of vital maritime gateways, such as St. Petersburg and Ust-Luga in the Baltic, ...",
+   "url": "https://frontierindia.com/why-russia-is-pouring-billions-into-ports-ships-and-the-northern-sea-route/",
+   "source": "Frontier India",
+   "published": "2026-12-02T05:48:00Z",
+   "fetched": "2026-12-04T17:13:07Z",
+   "image": "https://frontierindia.com/wp-content/uploads/2025/12/Russian-Arc7-ice-class-LNG-vessel-Alexey-Kosygin.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10920,212 +11134,6 @@
    "places": [],
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "8baabe68689e",
-   "lang": "en",
-   "title": "Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops",
-   "titles": {
-    "en": "Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops",
-    "ro": "Atacurile din Marea Neagră amenință exporturile de cereale ale Ucrainei și recoltele din 2027",
-    "bg": "Атаките в Черно море заплашват износа на зърно от Украйна и реколтите през 2027 г."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5",
-   "source": "DTN Progressive Farmer",
-   "published": "2026-11-24T10:15:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "5a57be4f929d",
-   "lang": "en",
-   "title": "Türkiye plans new Black Sea security mechanism to protect shipping and grain exports",
-   "titles": {
-    "en": "Türkiye plans new Black Sea security mechanism to protect shipping and grain exports",
-    "ro": "Turcia intenționează să instituie un nou mecanism de securitate în Marea Neagră pentru a proteja transportul maritim și exporturile de cereale",
-    "bg": "Турция планира нов механизъм за сигурност в Черно море с цел защита на корабоплаването и износа на зърно"
-   },
-   "summary": "Türkiye is developing a new mechanism to safeguard commercial shipping and agricultural exports through the Black Sea, its UN ambassador said on Monday.",
-   "url": "https://anewz.tv/region/central-asia/27177/ankara-floats-black-sea-security-scheme/news",
-   "source": "anewz",
-   "published": "2026-11-24T09:33:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://anewz.tv/data/images/2026-11-24/39967_2022-08-02t192818z-778684436-rc2iov9u6sxr-rtrmadp-3-ukraine-crisis-grain-turkey-sighting_gd.JPG?t=1795533091",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.yeBiqgrIm6VuvHpPJANCYA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "operativmm",
-     "url": "https://operativmm.az/en/post/turkiye-plans-new-mechanism-to-protect-black-sea-shipping/88435"
-    },
-    {
-     "source": "Operativ Məlumat Mərkəzi",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSno0WmFRZGRHaFJReS1WU01KbnlyZW16eUE3OXVqWUNDOU5uQnlNVDBTQU5aSm80bGIyQVIweUJVWHJQTlkwZjhvN1EtNUd1blFqZTZLSWI1cmZENVRsSDAwZ1RVRFhxTUI1NkxRVHI1Y0NhNWVYUEsyM3Jnd0tNOXhRdFZxR1ZYZEN6TUlmWklQNUIwRVU2cg?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "752ee6f3ddd8",
-   "lang": "en",
-   "title": "WFP warns 10 million tonnes of Black Sea wheat may not reach global markets",
-   "titles": {
-    "en": "WFP warns 10 million tonnes of Black Sea wheat may not reach global markets",
-    "ro": "PAM avertizează că 10 milioane de tone de grâu din Marea Neagră ar putea să nu ajungă pe piețele mondiale",
-    "bg": "Програмата за прехрана на ООН (WFP) предупреждава, че 10 милиона тона пшеница от Черно море може да не достигнат световните пазари"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnpuN1FuMEVSSHVfRGdyOWZLc2FHRDU2ZkFjZlBUUUJlZC1sU2JYUXRyUWdwRkpJT0lQc3h4NkxVVWJEQ3pLbG95TFJxbVBkcm52dmhjRmxUUFl0QkdJS01CRnNfRnRaT3NLUGZ6SU03SnM0VWlNWGttaE9yLVRyTHNndjNUakVWZlN6OUxQMnFjQUNRV21mcXg5NTd6cUY3TDNFYU5JWllRMmdGVnhJbE1n?oc=5",
-   "source": "Miller Magazine",
-   "published": "2026-11-24T09:28:17Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9d93a8e0e731",
-   "lang": "ro",
-   "title": "Criza Neptun Deep. România, la un pas de o confruntare cu Rusia în Marea Neagră",
-   "titles": {
-    "ro": "Criza Neptun Deep. România, la un pas de o confruntare cu Rusia în Marea Neagră",
-    "en": "The Neptun Deep crisis. Romania on the brink of a confrontation with Russia in the Black Sea",
-    "bg": "Кризата „Нептун Дийп“. Румъния – на крачка от конфликт с Русия в Черно море"
-   },
-   "summary": "Situația creată în jurul platformei a fost una extrem de tensionată. Neptun Deep se află la 160 de kilometri de Portul Constanța, efectiv în mijlocul Mării Negre. O navă de salvare avea nevoie de ...",
-   "url": "https://psnews.ro/criza-neptun-deep-romania-la-un-pas-de-o-confruntare-cu-rusia-in-marea-neagra/",
-   "source": "PS News",
-   "published": "2026-11-24T08:38:00Z",
-   "fetched": "2026-11-26T08:08:14Z",
-   "image": "https://psnews.ro/wp-content/uploads/2026/07/platforma-proiectului-neptun-deep-a-fost-instalata-in-marea-neagra-neptun-alpha-cantareste-16-500-de-tone-cat-doua-turnuri-eiffel-1086213.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.61izxBEwFqRT9s-9WtA31g&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f3d01d8e55bf",
-   "lang": "en",
-   "title": "Black Sea drone strikes put Egypt's vital wheat lifeline at risk",
-   "titles": {
-    "en": "Black Sea drone strikes put Egypt's vital wheat lifeline at risk",
-    "ro": "Atacurile cu drone din Marea Neagră pun în pericol aprovizionarea vitală cu grâu a Egiptului",
-    "bg": "Ударите с дронове в Черно море поставят под заплаха жизненоважния източник на пшеница за Египет"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1BJZ25QZFJKb3kzVXk4bVY1VTdjRC12Ylp5RmxyQzM0YktjZzlvYjRjTDdiTVdsNnRYeU91OXJ6eDNnMkxldXJ1WGxqRTV2NjI1ajNKb3o5NVNtcnVCNXZ2V1c4VFB3eXZyTVZERzg2bDM1Rmk2VWtwS2xJVmkzUTEzTk1wYnNUcE1obmhQcW1vS1NyM19qbNIBmAFBVV95cUxON1BJZ25QZFJKb3kzVXk4bVY1VTdjRC12Ylp5RmxyQzM0YktjZzlvYjRjTDdiTVdsNnRYeU91OXJ6eDNnMkxldXJ1WGxqRTV2NjI1ajNKb3o5NVNtcnVCNXZ2V1c4VFB3eXZyTVZERzg2bDM1Rmk2VWtwS2xJVmkzUTEzTk1wYnNUcE1obmhQcW1vS1NyM19qbA?oc=5",
-   "source": "The New Arab",
-   "published": "2026-11-24T08:29:08Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "bb706641c8f5",
-   "lang": "bg",
-   "title": "Емил Радев: България спешно се нуждае от системи за защита срещу дронове в Черно море",
-   "titles": {
-    "bg": "Емил Радев: България спешно се нуждае от системи за защита срещу дронове в Черно море",
-    "en": "Emil Radev: Bulgaria urgently needs systems to protect against drones in the Black Sea",
-    "ro": "Emil Radev: Bulgaria are nevoie urgentă de sisteme de apărare împotriva dronelor în Marea Neagră"
-   },
-   "summary": "Евродепутатът от ГЕРБ предупреди, че застраховките на търговските кораби са поскъпнали над шест пъти, а тези на танкерите - над 12 пъти ...",
-   "url": "https://taralej.bg/politika/emil-radev-balgariq-speshno-se-nujdae-ot-sistemi-za-zashtita-sreshtu-dronove-v-cherno-more",
-   "source": "taralej",
-   "published": "2026-11-24T08:12:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://taralej.bg/static/images/articles/2026/11/24/66724/1280-720-27c69e2a-61e6-4a73-9007-ad0d8866f2ad.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.JjW88snbANf9WQyNHwKomQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "insurance",
-    "energy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "9cb4abdbf9d4",
-   "lang": "en",
-   "title": "Egypt warns ships against entering the Black Sea over risks to crews",
-   "titles": {
-    "en": "Egypt warns ships against entering the Black Sea over risks to crews",
-    "ro": "Egiptul avertizează navele să nu intre în Marea Neagră din cauza riscurilor la care ar fi expuse echipajele",
-    "bg": "Египет предупреждава корабите да не влизат в Черно море поради рискове за екипажите"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTh3LXc1QnV3WUgtMXN4RGlwUGxvUjRadmxwQlhRcExKR2YtamVZUmlyM2NGVWdrcEp6cmpwalNkX0Jpc0pQdmFUdGY0S0JfYWNiUGhFM2RubDkzMWRONHZxU0laZmxKSWZpdmJpaGdwcXd5NmZiUzM5YXJCaTVhMzA1cVZCaWloN1ZKc3pRVUl2UlBNN0dXbjRJZjhxZEZsZnRzT25BWng0c3JLSHM4WmNKMEl3MTl1WUHSAcIBQVVfeXFMTlVXaVR4bTI2a2dMYXRnZ0RQb0Zoem9KM2s1bmZ1LWwzYkJEcUEtaTVBZWtrZnpzSUFvbU5kdmVBbTU1V2NrSTExUFVrOUVISkx4c181dnhEUDlNMTliVkNzR0pxMlNjVTFPaFVoZVd0LXRTSkpWeHNlU0tQbm9CWHFvcjZYelBmd2VnX0dXMFNaOS1yYS1ZZ2xyekdGODZhTndBZUtIWjBFdVhJQi15V2Q1QUl2cWVrdWFNWkpDYjZycHc?oc=5",
-   "source": "Latifundist.com",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-11-26T19:06:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "cb4856a3690e",
-   "lang": "en",
-   "title": "UN warns Black Sea drone attacks threaten food exports as Russia-Ukraine war widens",
-   "titles": {
-    "en": "UN warns Black Sea drone attacks threaten food exports as Russia-Ukraine war widens",
-    "ro": "ONU avertizează că atacurile cu drone din Marea Neagră pun în pericol exporturile de alimente, pe fondul extinderii războiului dintre Rusia și Ucraina",
-    "bg": "ООН предупреждава, че атаките с дронове в Черно море застрашават износа на храни, докато конфликтът между Русия и Украйна се разраства"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1ByVk1XblNib25DSVNJYjEyTDF6M0JZdVJpdDNhTXl0TFFranhOWVdxM1cxR3Z0SDllN2ltQW5YdEhTVUpUYUowNXNaUVNTZThXWGp2TjRaaEFOaVB3QnZnaXRtZW1nWU9fWmlfTTQ4d1ItdnBOR0p3UTZsZ2pycWY0WHpjX00xdEtPOWJ6VTdHR05idUJOb3VJUC10YVczc25Tbl9MTjc5czdNUU96NTNmX0c5bFpjZll3RG1BVEpMV2djUlBPalo0VWs?oc=5",
-   "source": "The National",
-   "published": "2026-11-24T07:24:57Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
   }
  ]
 }

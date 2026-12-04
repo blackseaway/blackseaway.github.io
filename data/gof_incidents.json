@@ -1217,6 +1217,34 @@
    "lat": 59.9875,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-538012737-1796404594",
+   "type": "ENTRY_RED",
+   "t": "2026-12-04T17:18:27Z",
+   "mmsi": "538012737",
+   "imo": "9396763",
+   "name": "SEA PHOENIX I",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8292,
+   "lat": 59.6237,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273258520-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T17:18:27Z",
+   "mmsi": "273258520",
+   "imo": "9621596",
+   "name": "STANISLAV GOVORUKHIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.3818,
+   "lat": 60.0184,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
