@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:31:36Z",
+ "updated": "2026-12-04T08:36:34Z",
  "items": [
   {
    "id": "7b718b0bd4d2",
@@ -24,6 +24,31 @@
    "places": [
     "crimea"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "bdba7a3952d2",
+   "lang": "en",
+   "title": "Wheat Price Black Sea, 4 Dec 2026: Risk from Grounded Ship",
+   "titles": {
+    "en": "Wheat Price Black Sea, 4 Dec 2026: Risk from Grounded Ship",
+    "ro": "Prețul grâului în regiunea Mării Negre, 4 decembrie 2026: Risc generat de o navă eșuată",
+    "bg": "Цена на пшеницата в Черно море, 4 декември 2026 г.: Риск от заседнал кораб"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWk1uVHNQMGpoVEROYk5tNFh1bHZUbl9qcDNKOFJLamJDekdfbHdnc01Sd2dDZlVlUU4wTV9nRE5GWFFHNkZ3di1oRE1GcTdkRjJtV0FndGJrY3J4QUNlLWI3RWEzRjZaOGJreDQ0STRldkF6ZG9VTHZFWkJ3NWtXSGJXeGNiaTc3aVJVSG83eXRhczY5NFRPWlFHbl93Zw?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-04T08:23:03Z",
+   "fetched": "2026-12-04T08:33:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain",
+    "prices"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -301,37 +326,6 @@
    "img_checked": true
   },
   {
-   "id": "4088d398ce92",
-   "lang": "ro",
-   "title": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
-   "titles": {
-    "ro": "Rusia a atacat două nave în Marea Neagră, în apropiere de Odesa. România și Bulgaria pregătesc măsuri comune de securitate",
-    "en": "Russia has attacked two ships in the Black Sea, near Odessa. Romania and Bulgaria are preparing joint security measures",
-    "bg": "Русия нападна два кораба в Черно море, в близост до Одеса. Румъния и България подготвят съвместни мерки за сигурност"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5",
-   "source": "BZI.ro",
-   "published": "2026-12-03T09:28:48Z",
-   "fetched": "2026-12-04T08:28:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Newsweek România",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "09c868a7359f",
    "lang": "en",
    "title": "Barley Price EU & Black Sea, 3 Dec 2026: EUR 0.12/kg CPT",
@@ -353,6 +347,72 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7088d804a7b4",
+   "lang": "ro",
+   "title": "Rusia a lovit două vase la Marea Neagră",
+   "titles": {
+    "ro": "Rusia a lovit două vase la Marea Neagră",
+    "en": "Russia has struck two ships in the Black Sea",
+    "bg": "Русия порази два кораба в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGJVbHdhUVZnSlJtb3dra282WFVUX2xwNmZfbUtUU0hSR1Nhd1M2ZjFlM2V6b09rTmJBdG1pTVpVbmRGNmVPMlo1cnBicEp2dXpjVkZLVWQyem1ReWIzc1lrby0tMjZQS0pJaWNxTXJsdlJXNmhFRUtFWTk1RWY1Z2lYOWtoNzhleUFwaTN2cTJ2WDh2elE?oc=5",
+   "source": "Stirile KANAL D",
+   "published": "2026-12-03T08:14:21Z",
+   "fetched": "2026-12-04T08:33:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-04T08:33:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    },
+    {
+     "source": "Newsweek România",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVrd2NMX21fODJwV2RjT0wwTTBxdjBZU1YwVC1nUjdibTlvYm9jZTVhQnBnWEJJTldqYTB0a0dYcUxuaTdlUll2S29zbXdNMHM2aEhsLURfanVtY2RocGdzdDBQMXlQMnQxVl9rVEZBOXB4bHVkV2tzbnpJT0dIMHRvVnZyTGNITEh5bUU2SDhjZ25UNmxaek1fbVpLVDZzWEZjNGU2bG5xMFRXYUN3Z2VKSU1zTWZiWWF1ZE1jSVhHa0JBT3FEYXhYZzJWbDA1djZHa0ZjY2w?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10421,7 +10481,9 @@
    "lang": "en",
    "title": "‘Criminal Zelensky…’: Putin’s fiery attack on Kyiv for spreading ‘maritime terror’ beyond Black Sea",
    "titles": {
-    "en": "‘Criminal Zelensky…’: Putin’s fiery attack on Kyiv for spreading ‘maritime terror’ beyond Black Sea"
+    "en": "‘Criminal Zelensky…’: Putin’s fiery attack on Kyiv for spreading ‘maritime terror’ beyond Black Sea",
+    "ro": "„Criminalul Zelenski…”: Atacul virulent al lui Putin la adresa Kievului pentru răspândirea „terorii maritime” dincolo de Marea Neagră",
+    "bg": "„Престъпникът Зеленски…“: Острата атака на Путин срещу Киев за разпространяването на „морски терор“ извън Черно море"
    },
    "summary": "Russia has accused Ukraine of expanding its maritime attacks into the Mediterranean Sea, warning that strikes on Russian vessels off Libya's coast threaten international shipping and global food ...",
    "url": "https://www.msn.com/en-in/news/other/criminal-zelensky-putin-s-fiery-attack-on-kyiv-for-spreading-maritime-terror-beyond-black-sea/vi-AA2i5Lhs",
@@ -11038,61 +11100,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "a0a9f02dc6de",
-   "lang": "en",
-   "title": "23 Indians Killed in West Asia Conflict, Five Dead in Black Sea Shipping Attacks",
-   "titles": {
-    "en": "23 Indians Killed in West Asia Conflict, Five Dead in Black Sea Shipping Attacks",
-    "ro": "23 de indieni au fost uciși în conflictul din Asia de Vest, iar cinci persoane au murit în atacurile asupra navelor din Marea Neagră",
-    "bg": "23 индийци загинаха при конфликта в Западна Азия, пет души загинаха при нападения срещу кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2tKUWdGZHpTaTdJWEcxaXhJVFRPLXR1cjJybjZvUk5XOHZNa0xzVDZ5MTBHdG5KYkVqZDBIVzlHVzF2T3pUTUJ6Qk1zY1BLb2tETFVrY1gxRmtlaVVBNGluUEM4ZlRjSVZQa3VHQ093NmlzMFNKRTRPUU1CVDBJMUNvYV81U0RqYzZsdmFzNW5CcHpqT3ZuLUNGUlhMNUFOUlBtRHRrU0VLSjN2?oc=5",
-   "source": "INDIA New England News",
-   "published": "2026-11-23T16:28:48Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVpKYVJ2a2RCQkU5a0JYeERMaWVpWnlNR0JnUXp5amJpVVY4TTNhX1NpR0NZVkhuNUpVeG5QQS1fSWpDUUxCVk5OOWR2SWFBblRCY1lZdVVkQkIyQzY5Ym9XcGRLN2x5OE50M2ExOFJlZzc4ejE0c0NhemdSQklwMWNidXdOVVdaekV1MENIT1BHYklHU0kySUZnU3NnVTgtTldzeEw2elBzMWJfRUxjdA?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "17de408e3dae",
-   "lang": "bg",
-   "title": "Врата към света. Пристанище Варна на 120 години",
-   "titles": {
-    "bg": "Врата към света. Пристанище Варна на 120 години",
-    "en": "A gateway to the world. Varna Port celebrates its 120th anniversary",
-    "ro": "O poartă către lume. Portul Varna împlinește 120 de ani"
-   },
-   "summary": "През 2026 Варна празнува 120 години от официалното откриване на морското пристанище. Документалният филм \"Врата към света. Пристанище Варна на ...",
-   "url": "https://bnt.bg/news/vrata-kam-sveta-pristanishte-varna-na-120-godini-352523news.html",
-   "source": "BNT World",
-   "published": "2026-11-23T16:00:00Z",
-   "fetched": "2026-11-25T13:53:52Z",
-   "image": "https://bnt.bg/f/news/b/352/7019ae2a25c7e710f44d7f6a78b89db2.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "varna"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
