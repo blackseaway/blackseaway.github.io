@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:05:52Z",
+ "updated": "2026-12-04T13:35:00Z",
  "items": [
   {
    "id": "17f96ce275b8",
@@ -472,36 +472,6 @@
    "img_checked": true
   },
   {
-   "id": "7b1b85e67b66",
-   "lang": "en",
-   "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
-   "titles": {
-    "en": "European leaders meet in Paris to take aim at Russia's shadow fleet",
-    "ro": "Liderii europeni se reunesc la Paris pentru a lua măsuri împotriva flotei fantomă a Rusiei",
-    "bg": "Европейските лидери се срещат в Париж, за да се насочат срещу „сенчестия флот“ на Русия"
-   },
-   "summary": "PARIS — Top diplomats from across Europe are meeting in Paris to step up action against Russia’s shadow fleet, which attempts to thwart sanctions enacted in the wake of Moscow’s full-scale invasion of ...",
-   "url": "https://www.newsday.com/news/nation/paris-shadow-fleet-f06004",
-   "source": "Newsday",
-   "published": "2026-12-03T21:37:00Z",
-   "fetched": "2026-12-04T11:07:56Z",
-   "image": "https://cdn.newsday.com/ace/c:ZDExYWIwNTAtMGRmOC00:YmExMTViYzMtMWQ3MS00/landscape/1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TA2Iiy7xOAt3Kjwdm4JR1Q&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Associated Press News",
-     "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ce5b08bee51c",
    "lang": "en",
    "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
@@ -610,33 +580,16 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "962931dbebc6",
-   "lang": "bg",
-   "title": "Два товарни кораба се сблъскаха в Черно море край бреговете на Румъния",
-   "titles": {
-    "bg": "Два товарни кораба се сблъскаха в Черно море край бреговете на Румъния",
-    "en": "Two cargo ships collided in the Black Sea off the coast of Romania",
-    "ro": "Două nave de marfă s-au ciocnit în Marea Neagră, în largul coastelor României"
-   },
-   "summary": "Товарен кораб, превозващ царевица, се сблъска с танкер, натоварен със слънчогледово олио, на около 45 морски мили (83 километра) от румънското крайбрежие на Черно море, съобщава Ройтерс, позовавайки с ...",
-   "url": "https://news.bg/disasters/dva-tovarni-koraba-se-sblaskaha-v-cherno-more-kray-bregovete-na-rumaniya.html",
-   "source": "News.bg",
-   "published": "2026-12-03T16:03:00Z",
-   "fetched": "2026-12-04T13:01:36Z",
-   "image": "https://webnews.bg/uploads/images/61/6161/736161/1200x675.jpg?_=1760297478",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uBk8Pz3rApYaB2FaQvzhtQ&pid=News",
-   "topics": [
-    "shipping",
-    "grain",
-    "energy"
+   "also": [
+    {
+     "source": "Newsday",
+     "url": "https://www.newsday.com/news/nation/paris-shadow-fleet-f06004"
+    },
+    {
+     "source": "Associated Press News",
+     "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
+    }
    ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -1401,7 +1354,9 @@
    "lang": "en",
    "title": "German police chief made secret trip to Moscow to discuss Russia's shadow fleet and actions in Baltic",
    "titles": {
-    "en": "German police chief made secret trip to Moscow to discuss Russia's shadow fleet and actions in Baltic"
+    "en": "German police chief made secret trip to Moscow to discuss Russia's shadow fleet and actions in Baltic",
+    "ro": "Șeful poliției germane a efectuat o vizită secretă la Moscova pentru a discuta despre flota secretă a Rusiei și acțiunile acesteia în Marea Baltică",
+    "bg": "Главата на германската полиция е направил тайна визита в Москва, за да обсъди „сенчестия флот“ на Русия и действията ѝ в Балтийско море"
    },
    "summary": "Der Spiegel has reported that Federal Police head Dieter Romann made a secret trip to Moscow in March 2025 to meet an FSB general over Baltic shadow fleet tensions, amid German caution against ...",
    "url": "https://www.yahoo.com/news/world/articles/german-police-chief-made-secret-054300736.html",
@@ -1831,7 +1786,9 @@
    "lang": "en",
    "title": "EU naval force intercepts ships in Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
    "titles": {
-    "en": "EU naval force intercepts ships in Indian Ocean, ‘tightening the net’ around Russian shadow fleet"
+    "en": "EU naval force intercepts ships in Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
+    "ro": "Forța navală a UE interceptează nave în Oceanul Indian, „strângând lațul” în jurul flotei-fantomă rusești",
+    "bg": "Военноморските сили на ЕС залавят кораби в Индийския океан, „стягайки мрежата“ около руския „сенчест флот“"
    },
    "summary": "Spanish naval commandos, part of a European Union mission in the Indian Ocean, boarded the oil tanker Soufia 1, suspected of being linked to Russia’s shadow fleet, which aims to circumvent sanctions ...",
    "url": "https://www.europeaninterest.eu/eu-naval-force-intercepts-ships-in-indian-ocean-tightening-the-net-around-russian-shadow-fleet/",
@@ -2128,6 +2085,10 @@
     {
      "source": "Evenimentul Zilei",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGNHb0NiTHQ2RnRsY05IYnE4eGVQSHRfR3UxRnMzLU9mdUpzVG5GbGxjQnZxUkoxNmZUQW1QeXUtcDFOV2NDcHUxckxXQ0p4Q0xHdk9BSmJya2ZoQl9oR0RJcnM1MTd4WkY4VFM4VE1nT3F4bEVTV0xfWFlIaV9yYlRwZE0yR2VxV3YyMXhvT1dNRFJHeURjZnBibjlTcmUxNVdCVTg1RVZDLXRIOWx5M1ZKSTZsS2NuZ3g3VmdxTWVVWkJIaExwYkllbDVXVzcxN0FxMjdiWQ?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.bg/disasters/dva-tovarni-koraba-se-sblaskaha-v-cherno-more-kray-bregovete-na-rumaniya.html"
     }
    ],
    "img_tried": true,
@@ -2587,7 +2548,9 @@
    "lang": "en",
    "title": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time",
    "titles": {
-    "en": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time"
+    "en": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time",
+    "ro": "UE reține pentru prima dată un petrolier din flota „umbra” rusă suspectată în Marea Arabiei",
+    "bg": "ЕС за първи път извършва проверка на танкер от предполагаемия руски „сенчест флот“ в Арабско море"
    },
    "summary": "A suspected Russian shadow fleet tanker was stopped and boarded by European Union naval forces in the Arabian Sea on December 1, 2026, for the very first time. The boarding was carried out under the ...",
    "url": "https://www.marineinsight.com/eu-boards-russian-shadow-fleet-tanker-arabian-sea/",
@@ -2901,7 +2864,9 @@
    "lang": "bg",
    "title": "ЕС за първи път спря танкер от руския „сенчест флот“ в Арабско море",
    "titles": {
-    "bg": "ЕС за първи път спря танкер от руския „сенчест флот“ в Арабско море"
+    "bg": "ЕС за първи път спря танкер от руския „сенчест флот“ в Арабско море",
+    "en": "The EU has, for the first time, intercepted a tanker from Russia’s ‘shadow fleet’ in the Arabian Sea",
+    "ro": "UE a oprit pentru prima dată un petrolier aparținând „flotei fantomă” ruse în Marea Arabiei"
    },
    "summary": "Операция ATALANTA е установила, че плавателният съд е бил без флаг. Кая Калас обяви проверката като част от засиления натиск върху руските танкери ...",
    "url": "https://fakti.bg/world/1106819-es-za-parvi-pat-spra-tanker-ot-ruskia-senchest-flot-v-arabsko-more",
@@ -10664,6 +10629,32 @@
    "also": []
   },
   {
+   "id": "c19e25517d82",
+   "lang": "ro",
+   "title": "Zelenski spune că avea dreptul de a ataca nava rusească în Golful Finlandei. Avertismentul Norvegiei",
+   "titles": {
+    "ro": "Zelenski spune că avea dreptul de a ataca nava rusească în Golful Finlandei. Avertismentul Norvegiei"
+   },
+   "summary": "Președintele ucrainean Volodimir Zelenski a confirmat că Ucraina a lansat atacul cu drone asupra navei cargo rusești Sparta II, în Golful Finlandei, susținând că vasul reprezenta o țintă militară legi ...",
+   "url": "https://adevarul.ro/stiri-externe/europa/zelenski-spune-ca-avea-dreptul-de-a-ataca-nava-2574192.html",
+   "source": "Adevărul",
+   "published": "2026-11-24T14:12:00Z",
+   "fetched": "2026-12-04T13:30:43Z",
+   "image": "https://cdn.adh.reperio.news/image-9/938dc804-696f-4686-85d4-5e5be8836d77/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.84JytubybDbwyh1_KliXeg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "13aa13a26b01",
    "lang": "ro",
    "title": "Un dispozitiv militar important, desfășurat în Marea Neagră. Ce urmăresc navele românești",
@@ -11114,6 +11105,30 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3RKcWFmMl8zby1WVGw3SHFTRWdvWktfdVVvME00UHB3VElYZFFMRGtYbzNmMDJNM2pHc0RDS1NoMEx3X214RjFQZnQzakwxWXJzdzlFaTNvaWYxSEk3em9ZWlo1cncyd2VoM3VGREpWbmZHY25SLWJ5VkJqMndzMW55ZWh6N1h4NXhfS19KWXlheFgt?oc=5"
     }
    ]
+  },
+  {
+   "id": "45cadd6f43fd",
+   "lang": "en",
+   "title": "300 Ship Attacks Make Black Sea The Deadliest Maritime Route Of 2026 As Grain Shipments Plunge 63%",
+   "titles": {
+    "en": "300 Ship Attacks Make Black Sea The Deadliest Maritime Route Of 2026 As Grain Shipments Plunge 63%"
+   },
+   "summary": "About one-third of global grain exports moved through the Black Sea before Russia launched its full-scale invasion of Ukraine in 2022. A grain corridor deal brokered by the UN and Türkiye in July 2022 ...",
+   "url": "https://www.marineinsight.com/black-sea-shipping-attacks-deadliest-route-hunger/",
+   "source": "Marine Insight",
+   "published": "2026-11-24T04:46:00Z",
+   "fetched": "2026-12-04T13:30:43Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/11/Ship-Attack-on-Black-Sea-1.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yw3bAIq_f-JBuUd-agwPtA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
   }
  ]
 }
