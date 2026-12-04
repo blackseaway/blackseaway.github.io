@@ -535,6 +535,19 @@
    "name": "SEA PHOENIX I",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-04T19:19:04Z",
+   "dir": "out",
+   "mmsi": "538012552",
+   "imo": "9412725",
+   "name": "QD AUTUMN",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

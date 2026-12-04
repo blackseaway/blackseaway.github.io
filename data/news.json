@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:12:57Z",
+ "updated": "2026-12-04T19:19:32Z",
  "items": [
   {
    "id": "a70a0883d3b6",
@@ -188,33 +188,6 @@
     "baltic"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ecb39766a969",
-   "lang": "bg",
-   "title": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна (видео)",
-   "titles": {
-    "bg": "Два товарни кораба се сблъскаха в Дунав край Тулча, единият получи пробойна (видео)",
-    "en": "Two cargo ships collided on the Danube near Tulcea; one of them sprang a leak (video)",
-    "ro": "Două nave de marfă s-au ciocnit pe Dunăre, în apropiere de Tulcea; una dintre ele a suferit o spărtură (video)"
-   },
-   "summary": "Два търговски кораба, превозващи съответно царевица и слънчогледово олио, се сблъскаха днес в река Дунав в района на румънския окръг Тулча, съобщава новинарският сайт Зиаре. Единият от плавателните ...",
-   "url": "https://dnes.dir.bg/intsidenti/dva-tovarni-koraba-se-sblaskaha-v-dunav-kray-tulcha-ediniyat-poluchi-proboyna-video",
-   "source": "Dnes.dir.bg",
-   "published": "2026-12-04T09:26:00Z",
-   "fetched": "2026-12-04T18:08:35Z",
-   "image": "https://static.dir.bg/uploads/images/2026/12/04/3054713/800x480.jpg?_=1796397539",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uIoxC2ogGGscMP0qC1tMaw&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -616,6 +589,31 @@
    "img_checked": true
   },
   {
+   "id": "ab84fd051ad5",
+   "lang": "en",
+   "title": "France, UK spearhead intl initiative to tighten sanctions on Russia's 'shadow fleet'",
+   "titles": {
+    "en": "France, UK spearhead intl initiative to tighten sanctions on Russia's 'shadow fleet'",
+    "ro": "Franța și Marea Britanie conduc o inițiativă internațională menită să înăsprească sancțiunile împotriva „flotei fantomă” a Rusiei",
+    "bg": "Франция и Великобритания са начело на международна инициатива за затягане на санкциите срещу руския „сенчест флот“"
+   },
+   "summary": "Ukraine's allies, led by France and the United Kingdom, have agreed to intensify sanctions pressure on Russia's \"shadow fleet,\" which Moscow uses to circumvent oil export restrictions.",
+   "url": "https://en.interfax.com.ua/news/general/1247478.html",
+   "source": "Interfax-Ukraine",
+   "published": "2026-12-03T22:21:00Z",
+   "fetched": "2026-12-04T19:16:01Z",
+   "image": "https://media.interfax.com.ua/media/social_img/1247478_182102_0412.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.d145gEzaDxuL0rdeauSRRw&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "748d0641ae8b",
    "lang": "en",
    "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
@@ -698,6 +696,10 @@
     {
      "source": "Yahoo",
      "url": "https://www.yahoo.com/news/world/articles/france-uk-lead-talks-squeeze-135732185.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261204-france-uk-lead-talks-to-squeeze-russia-s-shadow-fleet"
     }
    ],
    "img_tried": true,
@@ -772,7 +774,9 @@
    "lang": "en",
    "title": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
    "titles": {
-    "en": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger"
+    "en": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
+    "ro": "Von der Leyen avertizează că atacurile rusești din Marea Neagră ar putea avea consecințe „grave” asupra foametei la nivel mondial",
+    "bg": "Фон дер Лайен предупреждава, че руските атаки в Черно море могат да имат „катастрофални“ последствия за глада в света"
    },
    "summary": "The EU is bolstering Black Sea security and supporting alternative routes for Ukrainian grain amid ongoing Russian threats to shipping, von der Leyen stated.",
    "url": "https://united24media.com/world/von-der-leyen-warns-russian-black-sea-attacks-could-have-dire-consequences-for-world-hunger-24962",
@@ -811,6 +815,31 @@
    "topics": [
     "policy",
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3824b865665e",
+   "lang": "en",
+   "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+   "titles": {
+    "en": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+    "ro": "Ucraina: Conferința de la Paris va intensifica presiunea asupra „flotei fantomă” a Rusiei",
+    "bg": "Украйна: Конференция в Париж за засилване на натиска върху „сенчестия флот“ на Русия"
+   },
+   "summary": "Western allies are meeting in Paris to tighten the noose on Russia's war economy. The European Commission has disbursed nearly €1.8 billion to Ukraine. Follow DW.",
+   "url": "https://uk.news.yahoo.com/ukraine-paris-conference-raise-pressure-122100995.html",
+   "source": "Yahoo News UK",
+   "published": "2026-12-03T20:21:00Z",
+   "fetched": "2026-12-04T19:16:01Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/43f7f2d18751ba96ef33cf63efe84b5a9625ad1b8914b8a1713159d4b38f6926/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeutsche_welle_articles_124%2F0485309e47abe2def6fc586fb2509245.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -880,7 +909,9 @@
    "lang": "bg",
    "title": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море",
    "titles": {
-    "bg": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море"
+    "bg": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море",
+    "en": "Ursula von der Leyen discussed the security of shipping in the Black Sea with Zelenskyy",
+    "ro": "Ursula von der Leyen a discutat cu Zelenski despre siguranța navigației în Marea Neagră"
    },
    "summary": "Председателят на Европейската комисия Урсула фон дер Лайен е разговаряла с украинския президент Володимир Зеленски за сигурността на корабоплаването в Черно море и заплахите за морския транспорт ...",
    "url": "https://nova.bg/news/view/2026/12/04/561756/%D1%83%D1%80%D1%81%D1%83%D0%BB%D0%B0-%D1%84%D0%BE%D0%BD-%D0%B4%D0%B5%D1%80-%D0%BB%D0%B0%D0%B9%D0%B5%D0%BD-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8-%D1%81%D1%8A%D1%81-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5%D1%82%D0%BE-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
@@ -898,6 +929,10 @@
     {
      "source": "Vesti.bg",
      "url": "https://www.vesti.bg/sviat/ursula-fon-der-lajen-i-zelenski-obsydiha-sigurnostta-v-cherno-more-6278283"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24055296"
     }
    ],
    "img_tried": true,
@@ -972,6 +1007,10 @@
     {
      "source": "New York Daily News",
      "url": "https://www.nydailynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/"
+    },
+    {
+     "source": "Мениджър",
+     "url": "https://manager.bg/%D0%B5%D1%81/v-pariz-podgotvat-novi-sankcii-srestu-ruskia-senchest-flot-"
     }
    ],
    "img_tried": true,
@@ -2456,6 +2495,10 @@
     {
      "source": "topnovini",
      "url": "https://www.topnovini.com/story/3702813697"
+    },
+    {
+     "source": "Dnes.dir.bg",
+     "url": "https://dnes.dir.bg/intsidenti/dva-tovarni-koraba-se-sblaskaha-v-dunav-kray-tulcha-ediniyat-poluchi-proboyna-video"
     }
    ],
    "img_tried": true,
@@ -11134,30 +11177,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b1e7818bbcaa",
-   "lang": "bg",
-   "title": "Бойко Ноев: В Черно море не е необходимо да влизат кораби на чужди държави",
-   "titles": {
-    "bg": "Бойко Ноев: В Черно море не е необходимо да влизат кораби на чужди държави",
-    "en": "Boyko Noev: There is no need for foreign ships to enter the Black Sea",
-    "ro": "Boiko Noev: Nu este necesar ca nave ale unor țări străine să intre în Marea Neagră"
-   },
-   "summary": "Бившите министри на отбраната на България и Румъния Бойко Ноев и Йоан Мирча Пашку призоваха Европейския съюз да създаде специализирана военноморска мисия за защита на сигурността и свободата на корабо ...",
-   "url": "https://novini.bg/article/2026112418212202383",
-   "source": "Новини.бг",
-   "published": "2026-11-24T12:21:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "https://sportal365images.com/process/smp-images-production/novini.bg/01062026/feb0e85d-f8bb-4f39-a412-fad4c90f2f1f.png?operations=autocrop(1280:720)",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
