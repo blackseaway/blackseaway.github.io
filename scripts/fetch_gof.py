@@ -88,11 +88,25 @@ def load_facts() -> dict:
 PROGRAMS = {"eu_": "EU", "gb_": "UK", "us_": "US", "ua_": "UA", "ca_": "CA", "ch_": "CH", "au_": "AU", "nz_": "NZ", "jp_": "JP"}
 
 
+def merge_rec(old: dict | None, new: dict) -> dict:
+    """The export can hold several rows for one IMO/MMSI (e.g. a sanctions entry and a plain registry entry).
+    Keep everything: union of programs and risk topics, and the sanctioned row's name, URL and flag."""
+    if not old:
+        return new
+    main, other = (old, new) if (old["programs"] or not new["programs"]) else (new, old)
+    risk = ";".join(sorted({t for x in (old["risk"], new["risk"]) for t in x.split(";") if t}))
+    progs = sorted(set(old["programs"]) | set(new["programs"]))
+    if len(progs) > 1 and "other" in progs:
+        progs.remove("other")
+    return dict(main, risk=risk, programs=progs, gur=old["gur"] or new["gur"], flag=main["flag"] or other["flag"],
+                aliases=(main["aliases"] or other["aliases"])[:200])
+
+
 def load_sanctions(now: float) -> dict:
     """{'imo': {...}, 'mmsi': {...}} from the OpenSanctions maritime export, refreshed once a day."""
     path = CACHE / "sanctions.json"
     cached = load_json(path, {}) or {}
-    if cached.get("fetched", 0) > now - DAY and cached.get("imo"):
+    if cached.get("fetched", 0) > now - DAY and cached.get("imo") and cached.get("v") == 2:
         return cached
     cfg = load_json(CONFIG / "gof.json")
     try:
@@ -118,13 +132,13 @@ def load_sanctions(now: float) -> dict:
                "aliases": (r.get("aliases") or "")[:200]}
         imo = "".join(ch for ch in (r.get("imo") or "") if ch.isdigit())
         if len(imo) == 7:
-            by_imo[imo] = rec
+            by_imo[imo] = merge_rec(by_imo.get(imo), rec)
         for m in (r.get("mmsi") or "").replace(",", ";").split(";"):
             m = m.strip()
             if m.isdigit():
-                by_mmsi[m] = rec
+                by_mmsi[m] = merge_rec(by_mmsi.get(m), rec)
     log(f"sanctions: {len(by_imo)} vessels with IMO, {len(by_mmsi)} with MMSI; risk values {risks}")
-    out = {"fetched": now, "source": url, "imo": by_imo, "mmsi": by_mmsi}
+    out = {"v": 2, "fetched": now, "source": url, "imo": by_imo, "mmsi": by_mmsi}
     save_json(path, out)
     return out
 
