@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:16:53Z",
+ "updated": "2026-12-04T13:05:52Z",
  "items": [
   {
    "id": "17f96ce275b8",
@@ -223,7 +223,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -249,6 +254,54 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9e4382ed2004",
+   "lang": "bg",
+   "title": "Русия обяви удари по енергийни обекти в Киев и Днепропетровск и по кораб в Черно море",
+   "titles": {
+    "bg": "Русия обяви удари по енергийни обекти в Киев и Днепропетровск и по кораб в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR25tTzZ2V2ZSdlBBUXlzUEV4ZW5wYUFoNW1GMjE5aUd1UVRkX1B0cWhsVjlvdUF4RF9IRVdnTDRwTWJJTUJ4QVhHOXMtc3FzYmM3dC02SXozd2RiMkRka1owbTVwLUNsNnpLb2M2OXhmZGRKbUlOV1pXRkdSLWZjRTVxREFmMWR5NWVsazExSm43b1hRQmVXWDViRTVvN3VfS3BuOGhaZnFUSGZlMnFpc3pUSXFLdEo0Y2Vv?oc=5",
+   "source": "Евроком",
+   "published": "2026-12-04T06:26:00Z",
+   "fetched": "2026-12-04T13:01:36Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ad8b720bc684",
+   "lang": "en",
+   "title": "Ship holed after hitting tanker anchored in Black Sea",
+   "titles": {
+    "en": "Ship holed after hitting tanker anchored in Black Sea",
+    "ro": "O navă a suferit o breșă în urma coliziunii cu un petrolier ancorat în Marea Neagră",
+    "bg": "Кораб е пробит след сблъсък с танкер, закотвен в Черно море"
+   },
+   "summary": "When you click on “Accept all”, you consent to ads on this site being customized to a personal profile we or our advertising partners may have about you. Choose “Customize or Reject all” if you want ...",
+   "url": "https://www.tradewindsnews.com/casualties/ship-holed-after-hitting-tanker-anchored-in-black-sea/2-1-2084356",
+   "source": "TradeWinds",
+   "published": "2026-12-04T04:22:00Z",
+   "fetched": "2026-12-04T13:01:36Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/313ca929943276a3654e4787bf27d60a?crop=1920%2C960%2Cx0%2Cy240%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cLCErZRZi_p33Tg28l6XOQ&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -394,6 +447,31 @@
    "img_checked": true
   },
   {
+   "id": "4c50d1b00f01",
+   "lang": "en",
+   "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
+   "titles": {
+    "en": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
+    "ro": "Franța și Marea Britanie conduc negocierile menite să pună sub presiune „flota fantomă” a Rusiei",
+    "bg": "Франция и Великобритания ръководят преговорите за ограничаване на „сенчестия флот“ на Русия"
+   },
+   "summary": "France and Britain today were co-hosting talks in Paris to step up sanctions and close remaining loopholes over Russia’s use of a so-called “shadow fleet” ...",
+   "url": "https://www.malaymail.com/news/world/2026/12/04/france-uk-lead-talks-to-squeeze-russias-shadow-fleet/245984",
+   "source": "Malay Mail",
+   "published": "2026-12-03T21:41:00Z",
+   "fetched": "2026-12-04T13:01:36Z",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/04/378005.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.iDOWCvPsedIBVQaJSBkA7A&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7b1b85e67b66",
    "lang": "en",
    "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
@@ -509,6 +587,57 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1306f390dab0",
+   "lang": "bg",
+   "title": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот",
+   "titles": {
+    "bg": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот",
+    "en": "European leaders meet in Paris to discuss tougher measures against Russia’s shadow fleet",
+    "ro": "Liderii europeni s-au reunit la Paris pentru a discuta despre măsuri mai stricte împotriva flotei rusești clandestine"
+   },
+   "summary": "Министри и високопоставени дипломати се събраха днес в Париж, за да обсъдят приемането на по-строги санкции срещу руския сенчест флот, предаде БТА по информация на ДПА и Асошиейтед прес. Москва използ ...",
+   "url": "https://www.24chasa.bg/mezhdunarodni/article/24052094",
+   "source": "24 Часа",
+   "published": "2026-12-03T16:05:00Z",
+   "fetched": "2026-12-04T13:01:36Z",
+   "image": "https://cache2.24chasa.bg/Images/Cache/150/IMAGE_24052150_1200_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OQn3QOkp6gBtg3EOe5yWHA&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "962931dbebc6",
+   "lang": "bg",
+   "title": "Два товарни кораба се сблъскаха в Черно море край бреговете на Румъния",
+   "titles": {
+    "bg": "Два товарни кораба се сблъскаха в Черно море край бреговете на Румъния",
+    "en": "Two cargo ships collided in the Black Sea off the coast of Romania",
+    "ro": "Două nave de marfă s-au ciocnit în Marea Neagră, în largul coastelor României"
+   },
+   "summary": "Товарен кораб, превозващ царевица, се сблъска с танкер, натоварен със слънчогледово олио, на около 45 морски мили (83 километра) от румънското крайбрежие на Черно море, съобщава Ройтерс, позовавайки с ...",
+   "url": "https://news.bg/disasters/dva-tovarni-koraba-se-sblaskaha-v-cherno-more-kray-bregovete-na-rumaniya.html",
+   "source": "News.bg",
+   "published": "2026-12-03T16:03:00Z",
+   "fetched": "2026-12-04T13:01:36Z",
+   "image": "https://webnews.bg/uploads/images/61/6161/736161/1200x675.jpg?_=1760297478",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uBk8Pz3rApYaB2FaQvzhtQ&pid=News",
+   "topics": [
+    "shipping",
+    "grain",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10985,147 +11114,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3RKcWFmMl8zby1WVGw3SHFTRWdvWktfdVVvME00UHB3VElYZFFMRGtYbzNmMDJNM2pHc0RDS1NoMEx3X214RjFQZnQzakwxWXJzdzlFaTNvaWYxSEk3em9ZWlo1cncyd2VoM3VGREpWbmZHY25SLWJ5VkJqMndzMW55ZWh6N1h4NXhfS19KWXlheFgt?oc=5"
     }
    ]
-  },
-  {
-   "id": "e66fa62c2675",
-   "lang": "ro",
-   "title": "Carburanți de la Petromidia pentru Portul Constanța",
-   "titles": {
-    "ro": "Carburanți de la Petromidia pentru Portul Constanța",
-    "en": "Fuel from Petromidia for the Port of Constanța",
-    "bg": "Горива от „Петромидия“ за пристанището в Констанца"
-   },
-   "summary": "Rompetrol Downstream, compania de distribuție a carburanților din cadrul Grupului KMG International, va asigura alimentarea celor 116 autovehicule ale Companiei Naționale Administrația Porturilor Mari ...",
-   "url": "https://atacdeconstanta.com/carburanti-de-la-petromidia-pentru-portul-constanta/",
-   "source": "atacdeconstanta",
-   "published": "2026-11-24T06:18:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://atacdeconstanta.com/wp-content/uploads/2026/03/Petromidia-Navodari.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8YtAz_F7u53dHWlHGE0bYg&pid=News",
-   "topics": [
-    "insurance",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "2c634c1c8fef",
-   "lang": "bg",
-   "title": "Български евродепутати настояха за общ европейски отговор на заплахите в Черно море",
-   "titles": {
-    "bg": "Български евродепутати настояха за общ европейски отговор на заплахите в Черно море",
-    "en": "Bulgarian MEPs called for a common European response to the threats in the Black Sea",
-    "ro": "Europarlamentarii bulgari au insistat asupra unui răspuns european comun la amenințările din Marea Neagră"
-   },
-   "summary": "Български евродепутати настояха за общ европейски отговор на заплахите за сигурността в Черно море, включително засилена защита на корабоплаването и критичната инфраструктура, финансова подкрепа за за ...",
-   "url": "https://petel.bg/Balgarski-evrodeputati-nastoyaha-za-obshh-evropeyski-otgovor-na-zaplahite-v-CHerno-more__679651",
-   "source": "Petel.bg",
-   "published": "2026-11-24T05:44:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/cb3/balgarski-evrodeputati-poiskaha-obsht-otgovor-za-sigurnostta-v-cherno-more-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.u6mLTHP4iz360TFMEEUZ9A&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1104315-balgarski-evrodeputati-poiskaha-obsht-otgovor-za-sigurnostta-v-cherno-more"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/world/1104315-bulgarian-meps-call-for-a-joint-response-to-security-threats-in-the-black-sea"
-    },
-    {
-     "source": "Novinite",
-     "url": "https://www.novinite.com/articles/241782/MEPs+Warn+of+Mounting+Economic+Threats+to+Bulgaria+From+Black+Sea+Attacks"
-    },
-    {
-     "source": "Novinite.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDVTQmNoWjhJTmtzUjA5UWd4MGcySFpaY0p2RHZ0c0RQMnhEQVFEN1RSVzJyNnlHX1JmTnFKNkdiYzY0aHFlTzVCcWRXcGd6cVNxQVo1Umotd2x1a3VZNGNscVpQTXBuazBaRjBDY0tVMUxSN0pmWlBNaEZqVWRlcmlCRXYxS25NZ0NCeVAyQVdZYUpnd1BMSGc2RVdlbHQySWlreGszRmRQQ19UX0k3djVfM04?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "07b05b8bcbb3",
-   "lang": "en",
-   "title": "Türkiye tells UN about new Black Sea shipping mechanism to protect trade",
-   "titles": {
-    "en": "Türkiye tells UN about new Black Sea shipping mechanism to protect trade",
-    "ro": "Turcia informează ONU cu privire la un nou mecanism de transport maritim în Marea Neagră, menit să protejeze comerțul",
-    "bg": "Турция информира ООН за нов механизъм за корабоплаване в Черно море с цел защита на търговията"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEMzSnZTdFhUYjk0ZDhNRmpJTHZ5c25uQ1N0T01IMWFGd09iVDVWVmtJQlVZa0U4NVFYakRQVXVDWjAtRFFpYUxqVk1aeTlYR1FoY05qUXdwSGhsOHIzSkl0dktrTmVUR2pIajBRc0hDTDFhTE5Sck1VaE5ud0dkeU9UMWdmV2d3X1ZmRXpma2t6SFZvVUhIZmhZdmVGd241aHRzdWR5Y1NCbWU5RVozVEtSNEtCdFE?oc=5",
-   "source": "Türkiye Today",
-   "published": "2026-11-24T05:37:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "dcf8636f669e",
-   "lang": "en",
-   "title": "Drones and Sea Power: A Revolution in Naval Warfare?",
-   "titles": {
-    "en": "Drones and Sea Power: A Revolution in Naval Warfare?",
-    "ro": "Dronele și puterea maritimă: o revoluție în războiul naval?",
-    "bg": "Дронове и морска мощ: революция във военноморското дело?"
-   },
-   "summary": "Will drones revolutionize naval warfare? The Black Sea, Red Sea, and Hormuz show navies absorbing naval drones, while merchant shipping stays exposed.",
-   "url": "https://www.geopoliticalmonitor.com/drones-and-sea-power-a-revolution-in-naval-warfare/",
-   "source": "Geopolitical Monitor",
-   "published": "2026-11-24T05:20:00Z",
-   "fetched": "2026-11-30T13:30:23Z",
-   "image": "https://www.geopoliticalmonitor.com/wp-content/uploads/2026/11/usv-ranger-mariner-js-kumano-ibp-23-2-970x466-1.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TIW-ESs-JhMXmeUNaL6CSw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6a0cce8e90a7",
-   "lang": "en",
-   "title": "Russian attacks on the ports of Odessa and off the coasts of Romania and Bulgaria. It is “the deadliest route”",
-   "titles": {
-    "en": "Russian attacks on the ports of Odessa and off the coasts of Romania and Bulgaria. It is “the deadliest route”",
-    "ro": "Atacurile rusești asupra porturilor din Odesa și în largul coastelor României și Bulgariei. Este „cea mai periculoasă rută”",
-    "bg": "Руски атаки срещу пристанищата в Одеса и край бреговете на Румъния и България. Това е „най-смъртоносният маршрут“"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3p2dmFIeHpSNUxDdTBGLTd4d3dwQUpMNl8xUlliNEhmRjRKMzdQU2xLeHpMMmt5STlIUElHQjJDeDBISkdTeW9pTDJqYjJCMmhlZEhDa05sekczUDNzSHhiVHFVQnJhVHNDVmhKbnNINzlPaTFhQV9lQVJkLVdUZEtyQTBaRGFSeUYtcUR0aFI1MTRLSml3enRrcnVtU2dRVW1KRzdfT2lkLUpHVWEzRV9mdmF4NE5pTUN0MGowTzA1U1NKTnNWVjJqQ3gwRk1sLXV3ZF9jNWR0b2FZOVNHN0phUWZMNTUzV2VkOHVmVHZjckF1M1dB?oc=5",
-   "source": "Il Foglio",
-   "published": "2026-11-24T05:00:00Z",
-   "fetched": "2026-12-01T04:08:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
   }
  ]
 }

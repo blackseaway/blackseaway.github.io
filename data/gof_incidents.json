@@ -1161,6 +1161,34 @@
    "lat": 59.8767,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273126730-41583",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-04T13:06:43Z",
+   "mmsi": "273126730",
+   "imo": "9319870",
+   "name": "IZUMRUD",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8233,
+   "lat": 59.7676,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273257120-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T13:06:43Z",
+   "mmsi": "273257120",
+   "imo": "8920581",
+   "name": "MELITO CARRIER",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.2329,
+   "lat": 59.914,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
