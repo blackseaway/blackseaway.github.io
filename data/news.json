@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:47:17Z",
+ "updated": "2026-12-04T10:53:35Z",
  "items": [
   {
    "id": "dd50ebc078ba",
@@ -172,6 +172,30 @@
    "topics": [
     "policy",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ba4a840f7052",
+   "lang": "en",
+   "title": "India urges global cooperation for maritime security amid rising attacks on seafarers",
+   "titles": {
+    "en": "India urges global cooperation for maritime security amid rising attacks on seafarers",
+    "ro": "India face apel la cooperare la nivel mondial în domeniul securității maritime, pe fondul creșterii numărului de atacuri asupra marinarilor",
+    "bg": "Индия призовава за глобално сътрудничество в областта на морската сигурност на фона на нарастващия брой нападения срещу моряци"
+   },
+   "summary": "Call for Action on Maritime Security Photo: IANS United Nations, Dec 4: In light of the tragic loss of twenty Indian seafarers due to conflicts in West Asia and the Black Sea, New Delhi has emphasized ...",
+   "url": "https://www.msn.com/en-in/news/other/india-urges-global-cooperation-for-maritime-security-amid-rising-attacks-on-seafarers/ar-AA2iQDqI",
+   "source": "Newspoint on MSN",
+   "published": "2026-12-04T00:30:34Z",
+   "fetched": "2026-12-04T10:49:23Z",
+   "image": "https://www.bing.com/th?id=ONUT.LFD8qpQFtQUUXTrKxHoiUg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LFD8qpQFtQUUXTrKxHoiUg&pid=News",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -411,11 +435,40 @@
    "img_checked": true
   },
   {
+   "id": "b97fdee3f6b1",
+   "lang": "bg",
+   "title": "Руските сили удариха подстанции в Киевска област и Днепропетровск и кораб в Черно море",
+   "titles": {
+    "bg": "Руските сили удариха подстанции в Киевска област и Днепропетровск и кораб в Черно море",
+    "en": "Russian forces struck power stations in the Kyiv region and Dnipropetrovsk, and a ship in the Black Sea",
+    "ro": "Forțele ruse au lovit substații electrice din regiunea Kiev și din Dnipropetrovsk, precum și o navă în Marea Neagră"
+   },
+   "summary": "Новинарски сайт за всичко случващо се във Варна и цяла България. Политика, световни новини, наука, спорт, хороскопи, криминални.",
+   "url": "https://dnesplus.bg/es-i-svyat/ruskite-sili-udariha-podstantsii-v-kievska-oblast-i-dnepropetrovsk-i-korab-v-cherno-more_1241688",
+   "source": "dnesplus",
+   "published": "2026-12-03T16:00:00Z",
+   "fetched": "2026-12-04T10:49:23Z",
+   "image": "https://dnesplus.bg/uploads/news/images/1241688/l-2.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.YOyUX2F1I-6lAQ9B8NgX1Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b8a65da82108",
    "lang": "en",
    "title": "Estonia finds 10 new shipwrecks in the Juminda minefield area",
    "titles": {
-    "en": "Estonia finds 10 new shipwrecks in the Juminda minefield area"
+    "en": "Estonia finds 10 new shipwrecks in the Juminda minefield area",
+    "ro": "Estonia a descoperit 10 noi epave în zona câmpului de mine de la Juminda",
+    "bg": "Естония открива 10 нови корабокрушения в района на минното поле „Юминда“"
    },
    "summary": "Hydrographers from the Estonian Transport Administration discovered 10 previously unknown shipwrecks during survey work this year. All 10 wrecks are located in the Gulf of Finland.",
    "url": "https://news.err.ee/1610213995/estonia-finds-10-new-shipwrecks-in-the-juminda-minefield-area",
@@ -643,7 +696,9 @@
    "lang": "en",
    "title": "Britain and EU agree naval action against shadow fleet — UK Defence Journal",
    "titles": {
-    "en": "Britain and EU agree naval action against shadow fleet — UK Defence Journal"
+    "en": "Britain and EU agree naval action against shadow fleet — UK Defence Journal",
+    "ro": "Marea Britanie și UE convin asupra unei acțiuni navale împotriva flotei fantomă — UK Defence Journal",
+    "bg": "Великобритания и ЕС се споразумяха за военноморска операция срещу „сенчестия флот“ — UK Defence Journal"
    },
    "summary": "Britain and the EU agreed on joint naval activity, information sharing and coordinated enforcement to counter Russia's shadow fleet.",
    "url": "https://ua.news/en/dovkolo-svitu/britaniia-i-es-uzgodili-morski-diyi-proti-tinovogo-flotu-uk-defence-journal",
@@ -2264,6 +2319,10 @@
     {
      "source": "Hellenic Shipping News",
      "url": "https://www.hellenicshippingnews.com/eu-force-boards-suspected-russian-shadow-fleet-ship-in-arabian-sea/"
+    },
+    {
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/videos/suspected-russian-shadow-fleet-tanker-boarded-by-eu-forces-in-arabian-sea"
     }
    ],
    "img_checked": true
@@ -5179,6 +5238,27 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6ef5d56e1822",
+   "lang": "en",
+   "title": "Russian shadow fleet tanker runs aground after storms and malfunction",
+   "titles": {
+    "en": "Russian shadow fleet tanker runs aground after storms and malfunction"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjh0UDlfM1AtNllsYUtJUUZGVUJOUjNCZFpIVlQ4SFZ3STV2dFFJUnhZbXl0RDZjUGJFcWlXNUVRQmVtcEI3aG9qUjhBYWItZzNmOGNpYjZRaDZHbWhzY1JoV1hzd1ZZVjFiTDdiYk42aXBaVjN4RUx6bmFJX0REVVNn?oc=5",
+   "source": "AOL.com",
+   "published": "2026-11-29T17:54:47Z",
+   "fetched": "2026-12-04T10:49:23Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11042,82 +11122,6 @@
    "topics": [
     "policy",
     "prices"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "d872160e98f5",
-   "lang": "bg",
-   "title": "Ударите в Черно море няма да спрат, България има мъртва точка в наблюдението",
-   "titles": {
-    "bg": "Ударите в Черно море няма да спрат, България има мъртва точка в наблюдението",
-    "en": "The attacks in the Black Sea will not stop; Bulgaria has a blind spot in its surveillance",
-    "ro": "Atacurile din Marea Neagră nu se vor opri, iar Bulgaria se află într-un punct mort în ceea ce privește supravegherea"
-   },
-   "summary": "„Румъния е много по-активна във вземането на мерки, а България, която е една от основните черноморски държави, няма представа какво се случва на повече от 12 морски мили от брега. Съществува огромна ...",
-   "url": "https://www.bloombergtv.bg/a/16-biznes-start/167328-udarite-v-cherno-more-nyama-da-sprat-balgariya-ima-martva-tochka-v-nablyudenieto",
-   "source": "Bloomberg TV Bulgaria",
-   "published": "2026-11-24T03:32:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.bing.com/th?id=ONUT.KssARSueR__K86KfPCYRSw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.KssARSueR__K86KfPCYRSw&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "chornomorsk"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "5245bb87b883",
-   "lang": "en",
-   "title": "WFP calls for humanitarian grain shipping mechanism in the Black Sea",
-   "titles": {
-    "en": "WFP calls for humanitarian grain shipping mechanism in the Black Sea",
-    "ro": "WFP solicită instituirea unui mecanism umanitar de transport al cerealelor în Marea Neagră",
-    "bg": "Програмата за прехрана на ООН (WFP) призовава за създаване на механизъм за хуманитарни доставки на зърно в Черно море"
-   },
-   "summary": "The World Food Programme (WFP) has called for renewed efforts to facilitate humanitarian grain shipments amid escalating Black Sea security risks.",
-   "url": "https://safety4sea.com/wfp-calls-for-humanitarian-grain-shipping-mechanism-in-the-black-sea/",
-   "source": "SAFETY4SEA",
-   "published": "2026-11-24T03:13:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://safety4sea.com/wp-content/uploads/2026/04/shutterstock_2692557675-e1775471581436.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "9b3299d49290",
-   "lang": "bg",
-   "title": "Украйна пренася войната далеч отвъд Черно море, Либия поиска обяснения от Киев",
-   "titles": {
-    "bg": "Украйна пренася войната далеч отвъд Черно море, Либия поиска обяснения от Киев",
-    "en": "Ukraine is taking the war far beyond the Black Sea; Libya has demanded an explanation from Kyiv",
-    "ro": "Ucraina extinde războiul mult dincolo de Marea Neagră, Libia a cerut explicații de la Kiev"
-   },
-   "summary": "Ударите по руски кораби край Бенгази предизвикаха дипломатически реакции, а западни медии ги определят като безпрецедентно разширяване на конфликта към Средиземноморието ...",
-   "url": "https://clubz.bg/182243",
-   "source": "Клуб 'Z'",
-   "published": "2026-11-24T02:44:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://clubz.bg/media/148/merkurii-libia-ap-bta.og.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.t10-Q6eq6B4gWNL382UNhA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "img_tried": true,
