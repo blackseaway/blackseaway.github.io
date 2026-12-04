@@ -397,6 +397,8 @@ def main():
                   "nav_stat": p.get("navStat"), "last_seen": iso(ts)})
         v["sanctions"] = (sanc or {}).get("programs", [])
         v["sanction_history"] = sanction_history_for(sanc_hist, imo, mmsi)
+        # current = in the merged list now, or named by a list's own export with no end date
+        v["sanctions"] = sorted(set(v["sanctions"]) | {h["p"] for h in v["sanction_history"] if not h["until"]})
         v["sanctions_ever"] = sorted(set(v["sanctions"]) | {h["p"] for h in v["sanction_history"]})
         v["sanction_rec"] = {k: sanc.get(k) for k in ("name", "risk", "url", "flag", "gur", "aliases")} if sanc else None
         fx = facts.get(imo, {})
