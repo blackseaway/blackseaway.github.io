@@ -1,5 +1,5 @@
 {
-  "_comment": "Джерела новин. google_news: пошукові запити до Google News RSS (за останні 7 днів). feeds: звичайні RSS-стрічки морських медіа; з них беруться тільки матеріали, де згадано Чорне море або порт регіону. Ключові слова шукаються з початку слова; символ $ у кінці означає «тільки ціле слово». gdelt: запити до відкритого сервісу GDELT (повертає пряме посилання на статтю і її фото). bing: пошук Bing News (RSS з прямими посиланнями на статті). Google News вимкнено (google_news_disabled), бо він не дає прямих посилань і фото; щоб увімкнути, перенесіть запити назад у google_news. maritime: новина береться, лише якщо в ній є хоч одне морське слово з цього списку. blocked_*: російські та проросійські ресурси, новини з них не беруться. priority_sites: обов'язкові сайти, по яких окремо шукаються новини про Чорне море (site:).",
+  "_comment": "Джерела новин. google_news: пошукові запити до Google News RSS (за останні 7 днів). feeds: звичайні RSS-стрічки морських медіа; з них беруться тільки матеріали, де згадано Чорне море або порт регіону. Ключові слова шукаються з початку слова; символ $ у кінці означає «тільки ціле слово». gdelt: запити до відкритого сервісу GDELT (повертає пряме посилання на статтю і її фото). bing: пошук Bing News (RSS з прямими посиланнями на статті). Google News вимкнено (google_news_disabled), бо він не дає прямих посилань і фото; щоб увімкнути, перенесіть запити назад у google_news. maritime: новина береться, лише якщо в ній є хоч одне морське слово з цього списку. blocked_*: російські та проросійські ресурси, новини з них не беруться. priority_sites: обов'язкові сайти, по яких окремо шукаються новини про Чорне море (site:). З 04.12.2026 також Фінська затока й Балтійське море (тіньовий флот, порти Приморськ і Усть-Луга, підводні кабелі): ключові слова в anchors, місця в places, запити в bing і gdelt, стрічки Yle, ERR, Helsinki Times.",
   "feeds": [
     {
       "name": "gCaptain",
@@ -65,6 +65,21 @@
       "name": "USNI News",
       "url": "https://news.usni.org/feed",
       "lang": "en"
+    },
+    {
+      "name": "Yle News",
+      "url": "https://yle.fi/rss/uutiset.rss?osasto=news",
+      "lang": "en"
+    },
+    {
+      "name": "ERR News",
+      "url": "https://news.err.ee/rss",
+      "lang": "en"
+    },
+    {
+      "name": "Helsinki Times",
+      "url": "https://www.helsinkitimes.fi/?format=feed&type=rss",
+      "lang": "en"
     }
   ],
   "anchors": [
@@ -97,7 +112,32 @@
     "dunare",
     "дунав",
     "sulina",
-    "сулина"
+    "сулина",
+    "gulf of finland",
+    "golful finlandei",
+    "финския залив",
+    "финският залив",
+    "suomenlahti",
+    "baltic sea",
+    "marea baltica",
+    "балтийско море",
+    "балтийск",
+    "baltic shipping",
+    "shadow fleet",
+    "flota din umbra",
+    "сенчест флот",
+    "ust-luga",
+    "ust luga",
+    "усть-луга",
+    "primorsk",
+    "приморск",
+    "kotka",
+    "hamina",
+    "porkkala",
+    "kilpilahti",
+    "eagle s$",
+    "estlink",
+    "balticconnector"
   ],
   "exclude": [
     "black sea cucumber",
@@ -609,12 +649,78 @@
         "кримския",
         "кримски"
       ]
+    },
+    {
+      "id": "gulf-of-finland",
+      "lat": 59.9,
+      "lon": 26.0,
+      "names": {
+        "en": "Gulf of Finland",
+        "ro": "Golful Finlandei",
+        "bg": "Финският залив"
+      },
+      "match": [
+        "gulf of finland",
+        "golful finlandei",
+        "финския залив",
+        "финският залив",
+        "suomenlahti"
+      ]
+    },
+    {
+      "id": "primorsk",
+      "lat": 60.35,
+      "lon": 28.62,
+      "names": {
+        "en": "Primorsk",
+        "ro": "Primorsk",
+        "bg": "Приморск"
+      },
+      "match": [
+        "primorsk",
+        "приморск"
+      ]
+    },
+    {
+      "id": "ust-luga",
+      "lat": 59.68,
+      "lon": 28.4,
+      "names": {
+        "en": "Ust-Luga",
+        "ro": "Ust-Luga",
+        "bg": "Уст-Луга"
+      },
+      "match": [
+        "ust-luga",
+        "ust luga",
+        "усть-луга",
+        "уст-луга"
+      ]
+    },
+    {
+      "id": "baltic",
+      "lat": 58.5,
+      "lon": 20.0,
+      "names": {
+        "en": "Baltic Sea",
+        "ro": "Marea Baltică",
+        "bg": "Балтийско море"
+      },
+      "match": [
+        "baltic sea",
+        "marea baltica",
+        "балтийско море"
+      ]
     }
   ],
   "gdelt": [
     {
       "lang": "en",
       "q": "\"black sea\" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port)"
+    },
+    {
+      "lang": "en",
+      "q": "(\"gulf of finland\" OR \"baltic sea\") (tanker OR \"shadow fleet\" OR \"undersea cable\" OR vessel)"
     }
   ],
   "bing": [
@@ -807,6 +913,56 @@
       "lang": "en",
       "mkt": "en-US",
       "q": "site:documents.un.org \"Black Sea\""
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "\"Gulf of Finland\" tanker"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "\"Gulf of Finland\" shadow fleet"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "\"Baltic Sea\" shadow fleet tanker"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "\"Baltic Sea\" undersea cable damage ship"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "Primorsk port oil tanker"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "Ust-Luga port tanker"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "Finland coast guard tanker"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "q": "Estonia navy tanker shadow fleet"
+    },
+    {
+      "lang": "ro",
+      "mkt": "ro-RO",
+      "q": "\"flota din umbră\" Marea Baltică"
+    },
+    {
+      "lang": "bg",
+      "mkt": "bg-BG",
+      "q": "\"сенчестия флот\" Балтийско море"
     }
   ],
   "google_news": [
@@ -968,7 +1124,14 @@
     "коридор",
     "протока",
     "waterway",
-    "shadow fleet"
+    "shadow fleet",
+    "undersea cable",
+    "subsea cable",
+    "seabed cable",
+    "flota din umbra",
+    "cablu submarin",
+    "сенчест флот",
+    "подводен кабел"
   ],
   "blocked_domains": [
     "trud.bg",
@@ -1083,6 +1246,19 @@
     "украйна",
     "украински",
     "румъния",
-    "турция"
+    "турция",
+    "finland",
+    "finnish",
+    "estonia",
+    "estonian",
+    "baltic",
+    "latvia",
+    "lithuania",
+    "helsinki",
+    "tallinn",
+    "finlanda",
+    "финландия",
+    "естония",
+    "балтийск"
   ]
 }
