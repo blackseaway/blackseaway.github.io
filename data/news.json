@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-04T10:53:35Z",
+ "updated": "2026-12-04T11:12:15Z",
  "items": [
+  {
+   "id": "eeb8547ecdb1",
+   "lang": "en",
+   "title": "Russia’s Temryuk port hit, Ukraine says—the second Sea of Azov port this week",
+   "titles": {
+    "en": "Russia’s Temryuk port hit, Ukraine says—the second Sea of Azov port this week",
+    "ro": "Portul rus Temryuk a fost lovit, afirmă Ucraina — este al doilea port din Marea Azov atacat în această săptămână",
+    "bg": "Украйна съобщава, че руското пристанище Темрюк е било ударено — това е второто пристанище в Азовско море тази седмица"
+   },
+   "summary": "An oil-loading terminal and a fuel depot were hit, Ukraine's General Staff says, at a port whose role in supplying Russian troops in Crimea grew after the Kerch Bridge's road span fell",
+   "url": "https://euromaidanpress.com/2026/12/04/russias-temryuk-port-hit-ukraine-says-the-second-sea-of-azov-port-this-week/",
+   "source": "Euromaidan Press",
+   "published": "2026-12-04T10:56:58Z",
+   "fetched": "2026-12-04T11:07:56Z",
+   "image": "https://euromaidanpress.com/wp-content/uploads/2026/12/HYpidJcb0AAeNp3.jpg",
+   "fallback_image": "",
+   "topics": [
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "kerch",
+    "crimea"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "dd50ebc078ba",
    "lang": "ro",
@@ -156,29 +183,6 @@
    "img_checked": true
   },
   {
-   "id": "aaadbc17fe3a",
-   "lang": "en",
-   "title": "European leaders meet in Paris to take aim at Russia’s shadow fleet",
-   "titles": {
-    "en": "European leaders meet in Paris to take aim at Russia’s shadow fleet"
-   },
-   "summary": "Jones, Britain’s parliamentary Under-Secretary of State for the Armed Forces, Britain’s Foreign Secretary Ed Miliband, France’s Defense Minister Catherine Vautrin, and France’s Foreign Affairs ...",
-   "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52",
-   "source": "Associated Press News",
-   "published": "2026-12-04T02:37:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ba4a840f7052",
    "lang": "en",
    "title": "India urges global cooperation for maritime security amid rising attacks on seafarers",
@@ -293,6 +297,36 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7b1b85e67b66",
+   "lang": "en",
+   "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
+   "titles": {
+    "en": "European leaders meet in Paris to take aim at Russia's shadow fleet",
+    "ro": "Liderii europeni se reunesc la Paris pentru a lua măsuri împotriva flotei fantomă a Rusiei",
+    "bg": "Европейските лидери се срещат в Париж, за да се насочат срещу „сенчестия флот“ на Русия"
+   },
+   "summary": "PARIS — Top diplomats from across Europe are meeting in Paris to step up action against Russia’s shadow fleet, which attempts to thwart sanctions enacted in the wake of Moscow’s full-scale invasion of ...",
+   "url": "https://www.newsday.com/news/nation/paris-shadow-fleet-f06004",
+   "source": "Newsday",
+   "published": "2026-12-03T21:37:00Z",
+   "fetched": "2026-12-04T11:07:56Z",
+   "image": "https://cdn.newsday.com/ace/c:ZDExYWIwNTAtMGRmOC00:YmExMTViYzMtMWQ3MS00/landscape/1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TA2Iiy7xOAt3Kjwdm4JR1Q&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Associated Press News",
+     "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -462,6 +496,30 @@
    "img_checked": true
   },
   {
+   "id": "cc5579e49e4c",
+   "lang": "ro",
+   "title": "Acasă • Defense • România și Norvegia își consolidează parteneriatul în domeniul apărării / Hubul de securitate maritimă la Marea Neagră, pe agenda discuțiilor ...",
+   "titles": {
+    "ro": "Acasă • Defense • România și Norvegia își consolidează parteneriatul în domeniul apărării / Hubul de securitate maritimă la Marea Neagră, pe agenda discuțiilor ...",
+    "en": "Home • Defence • Romania and Norway strengthen their defence partnership / The Black Sea maritime security hub on the agenda for discussions ...",
+    "bg": "Начало • Отбрана • Румъния и Норвегия укрепват партньорството си в областта на отбраната / Центърът за морска сигурност в Черно море е сред темите на обсъждане ..."
+   },
+   "summary": "Ministrul Apărării Naționale a discutat cu ambasadoarea Norvegiei în România despre dezvoltarea cooperării bilaterale la Marea Neagră.",
+   "url": "https://economedia.ro/romania-si-norvegia-isi-consolideaza-parteneriatul-in-domeniul-apararii-hubul-de-securitate-maritima-la-marea-neagra-pe-agenda-discutiilor-de-la-mapn.html",
+   "source": "Economedia.ro",
+   "published": "2026-12-03T14:51:00Z",
+   "fetched": "2026-12-04T11:07:56Z",
+   "image": "https://www.economedia.ro/wp-content/uploads/2025/07/Marea-Neagra-e1782393610826.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ruZbsbEy_faWtC7RLQWcVQ&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b8a65da82108",
    "lang": "en",
    "title": "Estonia finds 10 new shipwrecks in the Juminda minefield area",
@@ -484,6 +542,33 @@
     "gulf-of-finland"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c362a37feb04",
+   "lang": "ro",
+   "title": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
+   "titles": {
+    "ro": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
+    "en": "Rotterdam remains the leading European port. Romania drops two places in the rankings",
+    "bg": "Ротердам остава кралят на европейските пристанища. Румъния губи две места в класацията"
+   },
+   "summary": "În noul clasament al celor mai importante porturi europene, Constanța a ieșit din top 10 al porturilor maritime din Uniunea Europeană. România ocupă acum locul 12 în timp ce Rotterdam rămâne lider det ...",
+   "url": "https://www.money.ro/stiri/rotterdam-ramane-regele-porturilor-europene-romania-pierde-doua-pozitii-in-clasa-mx8tngcc",
+   "source": "Money.ro",
+   "published": "2026-12-03T14:31:00Z",
+   "fetched": "2026-12-04T11:07:56Z",
+   "image": "https://money-ro-cdn.sorin-freciu.workers.dev/storage/v1/object/public/media/articles/1796378748409-xiuo24vvrh.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZBYBYEIn8lq8B0B2vCQJDg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -4032,6 +4117,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "92c8c675a0c6",
+   "lang": "ro",
+   "title": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene",
+   "titles": {
+    "ro": "Ucraina ia în calcul transportul cerealelor prin Belarus către porturile baltice. Inițiativa ar fi fost propusă și finanțată de o țară din afara Uniunii Europene"
+   },
+   "summary": "Ucraina analizează posibilitatea de a transporta cereale pe calea ferată, prin Belarus, către porturile de la Marea Baltică, în contextul deficitului de capacități de export provocat de blocarea portu ...",
+   "url": "https://adevarul.ro/stiri-externe/europa/ucraina-ia-in-calcul-transportul-cerealelor-prin-2575714.html",
+   "source": "Adevărul",
+   "published": "2026-12-01T03:23:00Z",
+   "fetched": "2026-12-04T11:07:56Z",
+   "image": "https://cdn.adh.reperio.news/image-3/3be135c9-6e55-4e50-8fcd-5684d28eee85/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.WIfatcihZaAogo_hWgmgxw&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11021,112 +11132,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "4866bf4712e7",
-   "lang": "en",
-   "title": "Russia, Ukraine Trade Accusations at UN Over Black Sea Shipping, Energy Attacks",
-   "titles": {
-    "en": "Russia, Ukraine Trade Accusations at UN Over Black Sea Shipping, Energy Attacks",
-    "ro": "Rusia și Ucraina își aduc reciproc acuzații la ONU cu privire la transportul maritim pe Marea Neagră și atacurile asupra infrastructurii energetice",
-    "bg": "Русия и Украйна си разменят обвинения в ООН по повод корабоплаването в Черно море и енергийните атаки"
-   },
-   "summary": "Russia and Ukraine trade accusations at the UN over attacks on Black Sea shipping, energy infrastructure and civilian vessels.",
-   "url": "https://en.tempo.co/read/2124287/russia-ukraine-trade-accusations-at-un-over-black-sea-shipping-energy-attacks",
-   "source": "Tempo.co English",
-   "published": "2026-11-24T04:05:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.ejFer7i29MHfvERyQQ-aIw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ejFer7i29MHfvERyQQ-aIw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "thechronicle.com.ph",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjdJS1h5eHgwSXp5SC04YUt5QTl0VmduREpiZGRBTWVuc0pqdEpObkU3SkV2TjROdlo5cjhCMXVsdG1vY3hBREtfUWVyckhhRVZ1QjhkYWNjdGUtUEtaS0lKeUV1S2dtTkt6a280X3AtNDhnV1I3aE9vZ3VCd05NS3NqTEFJaHJIT1dGSnRYdHJKSG9DRlFEZ3NfVWlPLUxYcE8xcXlzLVlJWnUtaDFF?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "cdf9c3b7c4bb",
-   "lang": "ro",
-   "title": "Marea Neagră, sub ameninţarea dronelor şi minelor. Armata a emis 181 de avertismente în acest an",
-   "titles": {
-    "ro": "Marea Neagră, sub ameninţarea dronelor şi minelor. Armata a emis 181 de avertismente în acest an",
-    "en": "The Black Sea, under threat from drones and mines. The army has issued 181 warnings this year",
-    "bg": "Черно море под заплахата от дронове и мини. Армията е издала 181 предупреждения през тази година"
-   },
-   "summary": "Direcţia Hidrografică Maritimă, instituţie responsabilă de analizarea securităţii navigaţiei şi de căile de comunicaţii navale, care aparţine Ministerului Apărării Naţionale, prin Forţele Navale, arat ...",
-   "url": "https://observatornews.ro/eveniment/marea-neagra-sub-amenintarea-dronelor-si-minelor-armata-a-emis-181-de-avertismente-in-acest-an-673305.html",
-   "source": "Observator News",
-   "published": "2026-11-24T04:05:00Z",
-   "fetched": "2026-11-25T22:04:37Z",
-   "image": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F24%2F673305%2Ffotojet-24-0471b943.jpg&w=1200&h=630&c=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.PqQYRkPO0oGnMHJ58GWFKg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "69df95e8f579",
-   "lang": "ro",
-   "title": "Direcţia Hidrografică Maritimă, 181 de avertismente radio pentru navigatorii din Marea Neagră în acest an: Situaţia de securitate s-a deteriorat, pe fondul continuării ...",
-   "titles": {
-    "ro": "Direcţia Hidrografică Maritimă, 181 de avertismente radio pentru navigatorii din Marea Neagră în acest an: Situaţia de securitate s-a deteriorat, pe fondul continuării ...",
-    "en": "The Maritime Hydrographic Directorate has issued 181 radio warnings to Black Sea mariners this year: The security situation has deteriorated, against the backdrop of the continuing ...",
-    "bg": "Морската хидрографска служба, 181 радиопредупреждения за мореплавателите в Черно море през тази година: Ситуацията с безопасността се е влошила на фона на продължаващото..."
-   },
-   "summary": "Direcţia Hidrografică Maritimă, instituţie responsabilă de analizarea securităţii navigaţiei şi de căile de comunicaţii navale, care aparţine Ministerului Apărării Naţionale, prin Forţele Navale, arat ...",
-   "url": "https://www.news.ro/social/directia-hidrografica-maritima-181-avertismente-radio-navigatorii-marea-neagra-acest-an-situatia-securitate-s-deteriorat-fondul-continuarii-conflictului-ucraina-extinderii-riscurilor-militare-1922405024372026111123007514",
-   "source": "News.ro",
-   "published": "2026-11-24T03:49:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://i0.1616.ro/media/2/2701/33586/23007514/1/gas-husky-nov.jpg?width=640",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "465380763b74",
-   "lang": "ro",
-   "title": "Planul Guvernului pentru facturi mai mici la gaze în 2027. Cum ar putea ajuta producția din Marea Neagră la reducerea costurilor",
-   "titles": {
-    "ro": "Planul Guvernului pentru facturi mai mici la gaze în 2027. Cum ar putea ajuta producția din Marea Neagră la reducerea costurilor",
-    "en": "The Government’s plan for lower gas bills in 2027. How production in the Black Sea could help reduce costs",
-    "bg": "Планът на правителството за по-ниски сметки за газ през 2027 г. Как добивът от Черно море би могъл да допринесе за намаляване на разходите"
-   },
-   "summary": "Ministrul Energiei, Dumitru Chisăliță, a anunțat că intenționează să prelungească plafonarea prețului la gazele vândute de producători furnizorilor pentru consumul populației până la finalul anului 20 ...",
-   "url": "https://adevarul.ro/economie/planul-guvernului-pentru-facturi-mai-mici-la-gaze-2573540.html",
-   "source": "Adevărul",
-   "published": "2026-11-24T03:41:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://cdn.adh.reperio.news/image-f/f799ed03-258d-4f3e-bc39-984e600dc19c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rZ13yuXL8PYC1iVeRIkdEw&pid=News",
-   "topics": [
-    "policy",
-    "prices"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
