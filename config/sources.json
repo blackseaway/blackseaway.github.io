@@ -68,7 +68,7 @@
     },
     {
       "name": "Yle News",
-      "url": "https://yle.fi/rss/uutiset.rss?osasto=news",
+      "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS",
       "lang": "en"
     },
     {
