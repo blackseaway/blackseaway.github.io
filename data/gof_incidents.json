@@ -1203,6 +1203,20 @@
    "lat": 59.8769,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-631010115-20791",
+   "type": "COURSE_RU",
+   "t": "2026-12-04T15:22:21Z",
+   "mmsi": "631010115",
+   "imo": "9236016",
+   "name": "ZEVEN",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.6321,
+   "lat": 59.9875,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
