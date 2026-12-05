@@ -799,6 +799,54 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T17:58:15Z",
+   "dir": "in",
+   "mmsi": "219034373",
+   "imo": "9988994",
+   "name": "TERN LAND",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-05T17:58:08Z",
+   "dir": "out",
+   "mmsi": "354290000",
+   "imo": "9296195",
+   "name": "PAROS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T17:58:15Z",
+   "dir": "out",
+   "mmsi": "636024995",
+   "imo": "9352688",
+   "name": "SHAN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T17:58:09Z",
+   "dir": "out",
+   "mmsi": "210665000",
+   "imo": "9468449",
+   "name": "TITAN VISION",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:01:46Z",
+ "updated": "2026-12-05T17:59:10Z",
  "items": [
   {
    "id": "d11518fb7e3e",
@@ -232,6 +232,34 @@
    "img_checked": true
   },
   {
+   "id": "ffdf193ae034",
+   "lang": "en",
+   "title": "Romania has proposed establishing a transport corridor to Odesa",
+   "titles": {
+    "en": "Romania has proposed establishing a transport corridor to Odesa",
+    "ro": "România a propus crearea unui coridor de transport către Odesa",
+    "bg": "Румъния предложи създаването на транспортен коридор до Одеса"
+   },
+   "summary": "Romania is considering the possibility of establishing a Constanta–Tulcea–Odessa transport corridor, which is intended to strengthen logistical links between Black Sea ports.",
+   "url": "https://intent.press/en/news/world/2026/romania-has-proposed-establishing-a-transport-corridor-to-odesa/",
+   "source": "Intent",
+   "published": "2026-12-04T23:27:00Z",
+   "fetched": "2026-12-05T17:55:11Z",
+   "image": "https://cdn.intent.press/cache/a4/6a/a46ad66894e47c86c001eee4877ba16e.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.93TU3ESMRWXIaRzgmBAWVg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa",
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "2c8196d166b3",
    "lang": "en",
    "title": "Black Sea Attacks Curb Ukraine Grain Exports and Raise Recession Risk",
@@ -309,6 +337,55 @@
    "img_checked": true
   },
   {
+   "id": "44e95d60e58c",
+   "lang": "en",
+   "title": "Velislava Petrova: Maritime trade security begins with crews",
+   "titles": {
+    "en": "Velislava Petrova: Maritime trade security begins with crews",
+    "ro": "Velislava Petrova: Securitatea comerțului maritim începe cu echipajele",
+    "bg": "Велислава Петрова: Сигурността на морската търговия започва от екипажите"
+   },
+   "summary": "In Doha, Bulgaria’s foreign minister presented the initiative for a Black Sea Maritime Security Centre and the planned connectivity summit ...",
+   "url": "https://fakti.bg/en/bulgaria/1108145-velislava-petrova-maritime-trade-security-begins-with-crews",
+   "source": "Fakti.bg",
+   "published": "2026-12-04T20:56:00Z",
+   "fetched": "2026-12-05T17:55:11Z",
+   "image": "https://www.bing.com/th?id=ONUT.BNWYctv5icPSs9sw6OaCVg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BNWYctv5icPSs9sw6OaCVg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7e94883de61a",
+   "lang": "bg",
+   "title": "Борисов: Черно море е като \"Карибски пирати\", правителството на казва кои са пиратите",
+   "titles": {
+    "bg": "Борисов: Черно море е като \"Карибски пирати\", правителството на казва кои са пиратите",
+    "en": "Borisov: The Black Sea is like *Pirates of the Caribbean*; the government won’t say who the pirates are",
+    "ro": "Borisov: Marea Neagră este ca în filmul „Pirații din Caraibe”, iar guvernul nu spune cine sunt pirații"
+   },
+   "summary": "„Ние сме тук в морето на пиратите. Потапят се кораби, ограбват се кораби и не се знае кой. Това е нещо страховито ...",
+   "url": "https://www.mediapool.bg/bulgaria/borisov-cherno-more-e-kato-karibski-pirati-pravitelstvoto-na-kazva-koi-sa-piratite/",
+   "source": "Mediapool.bg",
+   "published": "2026-12-04T20:43:00Z",
+   "fetched": "2026-12-05T17:55:11Z",
+   "image": "https://www.bing.com/th?id=ONUT.UZdG8dwcOOJMgCM-0Yantw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UZdG8dwcOOJMgCM-0Yantw&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b8a7e5359103",
    "lang": "bg",
    "title": "Велислава Петрова: Търговските кораби не бива да стават жертви на военната ескалация",
@@ -359,36 +436,13 @@
    "img_checked": true
   },
   {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ae52dbbff09a",
    "lang": "ro",
    "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
    "titles": {
-    "ro": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru"
+    "ro": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
+    "en": "Stories from Dobrogea | From investigations in the Port of Constanța to crime novels and children’s books: the journey of Constanța-based writer Florin Alexandru",
+    "bg": "Истории от Добруджа | От разследванията в пристанището на Констанца до криминални романи и детски книги: творческият път на писателя от Констанца Флорин Александру"
    },
    "summary": "De la investigațiile din Portul Constanța la literatura polițistă și pentru copii: parcursul scriitorului constănțean Florin Alexandru, cel care în preajma Crăciunului va lansa o nouă carte! Despre ac ...",
    "url": "https://www.radioconstanta.ro/2026/12/05/povesti-din-dobrogea-de-la-investigatiile-din-portul-constanta-la-romane-politiste-si-carti-pentru-copii-parcursul-scriitorului-constantean-florin-alexandru/",
@@ -440,6 +494,14 @@
     {
      "source": "Petel.bg",
      "url": "https://petel.bg/Borisov--Ako-az-byah-premier--nyamashe-da-ima-nito-edin-potopen-korab--SHHyah-da-se-razbera-s-Putin__681219"
+    },
+    {
+     "source": "DNES.BG",
+     "url": "https://www.dnes.bg/a/598-novini/744848-borisov-ako-byah-premier-nyamashe-da-ima-potopeni-korabi-v-cherno-more"
+    },
+    {
+     "source": "Флагман.Бг",
+     "url": "https://www.flagman.bg/article/395648"
     }
    ],
    "img_tried": true,
@@ -1237,6 +1299,10 @@
     {
      "source": "Splash247",
      "url": "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/"
+    },
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
     }
    ],
    "img_checked": true
@@ -11201,54 +11267,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "9b719e3216ff",
-   "lang": "ro",
-   "title": "Acasă • Explainer • Marea Neagră, miză pentru securitatea energetică a Europei. Ce bani poate obține România din viitorul buget UE. Siegfried Mureșan: „Securitatea ...",
-   "titles": {
-    "ro": "Acasă • Explainer • Marea Neagră, miză pentru securitatea energetică a Europei. Ce bani poate obține România din viitorul buget UE. Siegfried Mureșan: „Securitatea ...",
-    "en": "Home • Explainer • The Black Sea: a key factor for Europe’s energy security. How much funding could Romania secure from the future EU budget? Siegfried Mureșan: “Security ...",
-    "bg": "Начало • Обяснителни статии • Черно море – ключ към енергийната сигурност на Европа. Какви средства може да получи Румъния от бъдещия бюджет на ЕС. Зигфрид Мурешан: „Сигурността ..."
-   },
-   "summary": "Exploatarea gazelor din Neptun Deep poate consolida rolul României pe piața energetică europeană. Securitatea infrastructurii din Marea Neagră devine însă o miză strategică.",
-   "url": "https://economedia.ro/marea-neagra-miza-pentru-securitatea-energetica-a-europei-ce-bani-poate-obtine-romania-din-viitorul-buget-ue-siegfried-muresan-securitatea-ei-trebuie-finantata-ca-prioritate-europeana.html",
-   "source": "Economedia.ro",
-   "published": "2026-11-25T08:00:00Z",
-   "fetched": "2026-11-26T04:12:01Z",
-   "image": "https://www.economedia.ro/wp-content/uploads/2021/03/investitii-mare-offshore-e1617096560710.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zqPVleVU4b_bQf4YGfvtCg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "1466ca757676",
-   "lang": "en",
-   "title": "European Parliament calls for EU naval mission in Black Sea",
-   "titles": {
-    "en": "European Parliament calls for EU naval mission in Black Sea",
-    "ro": "Parlamentul European solicită o misiune navală a UE în Marea Neagră",
-    "bg": "Европейският парламент призовава за военноморска мисия на ЕС в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1c1eVRHOFpCT1djc0JGZXIyejJ2SkhlVURmeS1CUFA1Ym4yYjJnTFNXTW1hYzQ5SERDOTlSYnpOSjRXWmY2Tjcwc1F2aHJFQW9POEM0QUN1M3YwV3p2ZTRmV1NvcTNZZjg4bkgxY1hZRkZNaDdVU0NNdnZfV3dzSmdLV2cwM1RQQmpma0d0SEhTRWI3bVpPamd5OGNmRUp0MmUwZUpfOA?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-11-25T08:00:00Z",
-   "fetched": "2026-11-30T06:00:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
   }
  ]
 }
