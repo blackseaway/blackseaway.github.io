@@ -579,6 +579,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T01:36:28Z",
+   "dir": "in",
+   "mmsi": "630001207",
+   "imo": "9194995",
+   "name": "VALIDE",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-05T01:36:30Z",
+   "dir": "out",
+   "mmsi": "256550000",
+   "imo": "9693056",
+   "name": "AGIOS GERASIMOS",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

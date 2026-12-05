@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:03:53Z",
+ "updated": "2026-12-05T01:37:09Z",
  "items": [
   {
    "id": "0b9322c1e884",
@@ -148,29 +148,6 @@
    "img_checked": true
   },
   {
-   "id": "a70a0883d3b6",
-   "lang": "ro",
-   "title": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
-   "titles": {
-    "ro": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
-    "en": "Attacks in the Black Sea are jeopardising global food supplies",
-    "bg": "Атаките в Черно море застрашават световните запаси от храна"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVN1S0lWOFItc2lCVkFWTVlQYUc5ejJYb3ZwVmtZR1QzODYxNERIdEtVUF9kczI3N3c0RDdfcElZcERVS0tzMjF3ajQ1bG8yZzlWWmtTaVhENjZOZHAyMmctMHB5Vmw3eG5Hb1JRZDhybU1XMlhpWTFLdnVCcUxueVdBT3BVTnVUek55N2hRMWw1STJnM3NXaUdRaXYwaVU?oc=5",
-   "source": "Cotidianul RO",
-   "published": "2026-12-04T16:03:51Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "0241c6ff9189",
    "lang": "en",
    "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
@@ -224,11 +201,39 @@
    "img_checked": true
   },
   {
+   "id": "3cb59a8056bb",
+   "lang": "en",
+   "title": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
+   "titles": {
+    "en": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
+    "ro": "Epavele descoperite în Golful Finlandei ar putea fi un convoi mortal din cel de-al Doilea Război Mondial",
+    "bg": "Откритите в Финския залив корабни останки може да са от фатален конвой от Втората световна война"
+   },
+   "summary": "Marine archaeologists in Estonia will be seeking to establish whether 10 shipwrecks discovered in the Gulf of Finland by hydrographers could have ...",
+   "url": "https://maritime-executive.com/article/shipwrecks-discovered-in-the-gulf-of-finland-could-be-deadly-wwii-convoy",
+   "source": "The Maritime Executive",
+   "published": "2026-12-04T11:47:00Z",
+   "fetched": "2026-12-05T01:33:28Z",
+   "image": "https://maritime-executive.com/media/images/article/Photos/Historical/Talinn-1941.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.mMi3BuoWkPJnlq-YP4gFLw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "17f96ce275b8",
    "lang": "en",
    "title": "Black Sea Shipping Crisis Imperils Global Food Security Amidst Harvests",
    "titles": {
-    "en": "Black Sea Shipping Crisis Imperils Global Food Security Amidst Harvests"
+    "en": "Black Sea Shipping Crisis Imperils Global Food Security Amidst Harvests",
+    "ro": "Criza transportului maritim din Marea Neagră pune în pericol securitatea alimentară globală în plină perioadă a recoltelor",
+    "bg": "Кризата в корабоплаването по Черно море застрашава глобалната продоволствена сигурност в разгара на жътвата"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHo1SFhENmlKbnIwSWhhU3l1WTB6VUdMQ2prVzBMTENLaFNpSVVCY0JYd2RhdWlZaXlIMUd0UUFOZmFuNm1DbFA0UUxYUEY2cnVQV2RvSjhRY0tkTVVHTl9Uem9xYmVsdTNzeUJJTFVHYXd4c2RXVDNza0RoTF80NFNBRzZvT3RoY1JGY2xqWFltWklYRUg4c2FzMEx5Tjhfa2l5eFVyTjNsWGQ3S1BV?oc=5",
@@ -275,7 +280,9 @@
    "lang": "en",
    "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
    "titles": {
-    "en": "Attacks on Black Sea Shipping Threaten Global Food Supplies"
+    "en": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+    "ro": "Atacurile asupra transportului maritim din Marea Neagră pun în pericol aprovizionarea globală cu alimente",
+    "bg": "Атаките срещу корабоплаването в Черно море застрашават световните доставки на храни"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
@@ -289,7 +296,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Cotidianul RO",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVN1S0lWOFItc2lCVkFWTVlQYUc5ejJYb3ZwVmtZR1QzODYxNERIdEtVUF9kczI3N3c0RDdfcElZcERVS0tzMjF3ajQ1bG8yZzlWWmtTaVhENjZOZHAyMmctMHB5Vmw3eG5Hb1JRZDhybU1XMlhpWTFLdnVCcUxueVdBT3BVTnVUek55N2hRMWw1STJnM3NXaUdRaXYwaVU?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -428,7 +440,9 @@
    "lang": "en",
    "title": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara",
    "titles": {
-    "en": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara"
+    "en": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara",
+    "ro": "Turcia găzduiește la Ankara o reuniune privind securitatea în regiunea Mării Negre, la care participă Bulgaria, România și comandantul NATO",
+    "bg": "Турция е домакин на среща по въпросите на сигурността в Черно море с участието на България, Румъния и командващия на НАТО в Анкара"
    },
    "summary": "Turkey’s Chief of General Staff met with Bulgarian and Romanian military chiefs and NATO’s Naples commander to discuss ...",
    "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-hosts-black-sea-security-meeting-with-bulgaria-romania-and-nato-commander-in-ankara--32009",

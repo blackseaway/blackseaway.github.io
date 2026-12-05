@@ -1329,6 +1329,62 @@
    "lat": 59.9515,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273250830-41584",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-05T01:37:25Z",
+   "mmsi": "273250830",
+   "imo": "9312884",
+   "name": "KEMEROVO",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8266,
+   "lat": 59.7631,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-630001207-1796434588",
+   "type": "ENTRY_RED",
+   "t": "2026-12-05T01:37:25Z",
+   "mmsi": "630001207",
+   "imo": "9194995",
+   "name": "VALIDE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.579,
+   "lat": 59.59,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-630001207-20792",
+   "type": "COURSE_RU",
+   "t": "2026-12-05T01:37:25Z",
+   "mmsi": "630001207",
+   "imo": "9194995",
+   "name": "VALIDE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.579,
+   "lat": 59.59,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-538012737-1796410804",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-05T01:37:25Z",
+   "mmsi": "538012737",
+   "imo": "9396763",
+   "name": "SEA PHOENIX I",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.5161,
+   "lat": 59.7305,
+   "detail": "no AIS for 397 min",
+   "alert": true
   }
  ]
 }
