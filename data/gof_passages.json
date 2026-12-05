@@ -860,6 +860,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T20:04:48Z",
+   "dir": "out",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T20:04:45Z",
+   "dir": "in",
+   "mmsi": "538007403",
+   "imo": "9755646",
+   "name": "ECO ICE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
