@@ -1441,6 +1441,20 @@
    "lat": 60.339,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-273393560-83169",
+   "type": "SPOOFING",
+   "t": "2026-12-05T09:13:05Z",
+   "mmsi": "273393560",
+   "imo": "9838199",
+   "name": "TAMARA",
+   "score": 0,
+   "tier": "green",
+   "lon": 27.8752,
+   "lat": 60.4467,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
