@@ -706,6 +706,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T11:06:52Z",
+   "dir": "in",
+   "mmsi": "255915978",
+   "imo": "9460241",
+   "name": "STEN FJELL",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

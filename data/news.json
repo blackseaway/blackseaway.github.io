@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:06:13Z",
+ "updated": "2026-12-05T11:06:11Z",
  "items": [
   {
    "id": "35ae74329d42",
@@ -52,50 +52,27 @@
    "img_checked": true
   },
   {
-   "id": "f3f2215db630",
+   "id": "4522c8babfed",
    "lang": "bg",
-   "title": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
    "titles": {
-    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
-    "en": "Tensions in the Black Sea: Russia strikes a ship carrying supplies for the Ukrainian army",
-    "ro": "Tensiuni în Marea Neagră: Rusia a lovit o navă care transporta provizii pentru armata ucraineană"
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5",
-   "source": "News.bg",
-   "published": "2026-12-05T08:06:00Z",
-   "fetched": "2026-12-05T09:00:09Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWdhOVF0d2JJNXBfdGttUlFfYWpUaWhoajd6dkJHejZ3N3dobC03SWR5dmZIM09kNnBlTXFoQUpZR3VoMllsdU13dG8tMy0zbXY2NHlDTFlnajhPRXNoSnVySXQzeVhicnJKaktfRHhVbk5qWEpaVTNqN2l5LUVpZkR1bGtaOGl3S2NmOHIzY0NNU3VGMU9yaXI3ekpoYzVaTEUtaHVhZzhxcVlQM1ZzaWlJY2R6eUNqSnB1b1E0c0VHUDZWUHc?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-05T11:01:57Z",
    "image": "",
    "fallback_image": "",
    "topics": [
-    "attacks",
     "shipping"
    ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0a6c736bc72a",
-   "lang": "bg",
-   "title": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
-   "titles": {
-    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
-    "en": "Russia: We struck a ship in the Black Sea carrying military supplies for Ukraine",
-    "ro": "Rusia: Am lovit o navă în Marea Neagră care transporta încărcături militare destinate Ucrainei"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nOXMxdm5Gb3N1cHB4WGJBeEs1RkNOUkV0Znc4OU9PYXNiOF9Rb1FkQ0NmMUl2OEhqNFR6ckozR0s5OEFxQjI1VWlrLW8tZ2RxcnZKYlFyTVFIZGVhWWVtRF9MOA?oc=5",
-   "source": "www.24chasa.bg",
-   "published": "2026-12-05T07:43:00Z",
-   "fetched": "2026-12-05T09:00:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
+   "places": [
+    "odesa"
    ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -357,6 +334,14 @@
     {
      "source": "Марица",
      "url": "https://www.marica.bg/svqt/rusiq-udari-korab-v-cherno-more-bil-s-tovar-za-ukrainskata-armiq"
+    },
+    {
+     "source": "www.24chasa.bg",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nOXMxdm5Gb3N1cHB4WGJBeEs1RkNOUkV0Znc4OU9PYXNiOF9Rb1FkQ0NmMUl2OEhqNFR6ckozR0s5OEFxQjI1VWlrLW8tZ2RxcnZKYlFyTVFIZGVhWWVtRF9MOA?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -1936,7 +1921,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -11208,6 +11195,33 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "14513b28d761",
+   "lang": "en",
+   "title": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
+   "titles": {
+    "en": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
+    "ro": "Navele ancorate în largul portului rus Ust-Luga apar pe hărțile de urmărire la sute de kilometri în interiorul țării",
+    "bg": "Корабите, закотвени край руското пристанище Уст-Луга, се появяват на картите за проследяване на стотици километри навътре в сушата"
+   },
+   "summary": "On 18 October, 18 commercial ships near Russia’s Ust-Luga port appeared 120–360 kilometres inland in a suspected case of GPS spoofing.",
+   "url": "https://estonianworld.com/security/ships-anchored-off-russias-ust-luga-port-appear-hundreds-of-kilometres-inland-on-tracking-maps/",
+   "source": "Estonian World",
+   "published": "2026-11-24T15:44:00Z",
+   "fetched": "2026-12-05T11:01:57Z",
+   "image": "https://estonianworld.com/wp-content/uploads/2026/11/russian-corvette.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.sSdLo1UTa0RSTqMnQay6ZA&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
