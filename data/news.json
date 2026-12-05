@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:12:15Z",
+ "updated": "2026-12-05T10:06:13Z",
  "items": [
   {
    "id": "35ae74329d42",
@@ -30,7 +30,9 @@
    "lang": "en",
    "title": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy",
    "titles": {
-    "en": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy"
+    "en": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy",
+    "ro": "Rusia afirmă că a lovit o altă navă de marfă în largul Odesei, în timp ce atacurile zguduie Kievul și Cerkasy",
+    "bg": "Русия твърди, че е поразила още един товарен кораб край Одеса, докато удари разтърсват Киев и Черкаси"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkhld3k5akdQdy1oNDQ4VDlNcmhYcmRiemtJYUF5TGpMcVh5QXFYZ3FIYVE4QWJnSGd2cElyMkpDaWpYaDVlaW5VbHdsR3U2SU1EeTgzcjQwUzdhR1RNZUoxQ3k2TDBhQlRpak9paFZTSkVuV1J5MHZ3S3NPakRTaUk4NFJjTndnOUhFdzgtNHlUR1k?oc=5",
@@ -54,7 +56,9 @@
    "lang": "bg",
    "title": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
    "titles": {
-    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия"
+    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
+    "en": "Tensions in the Black Sea: Russia strikes a ship carrying supplies for the Ukrainian army",
+    "ro": "Tensiuni în Marea Neagră: Rusia a lovit o navă care transporta provizii pentru armata ucraineană"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5",
@@ -76,7 +80,9 @@
    "lang": "bg",
    "title": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
    "titles": {
-    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна"
+    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
+    "en": "Russia: We struck a ship in the Black Sea carrying military supplies for Ukraine",
+    "ro": "Rusia: Am lovit o navă în Marea Neagră care transporta încărcături militare destinate Ucrainei"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nOXMxdm5Gb3N1cHB4WGJBeEs1RkNOUkV0Znc4OU9PYXNiOF9Rb1FkQ0NmMUl2OEhqNFR6ckozR0s5OEFxQjI1VWlrLW8tZ2RxcnZKYlFyTVFIZGVhWWVtRF9MOA?oc=5",
@@ -322,31 +328,6 @@
    "img_checked": true
   },
   {
-   "id": "eae1e4803e16",
-   "lang": "bg",
-   "title": "Руската армия удари нов кораб в Черно море",
-   "titles": {
-    "bg": "Руската армия удари нов кораб в Черно море",
-    "en": "The Russian army has struck a new ship in the Black Sea",
-    "ro": "Armata rusă a lovit o nouă navă în Marea Neagră"
-   },
-   "summary": "Москва твърди, че плавателният съд е превозвал военна техника за украинската армия, няма информация за съдбата на екипажа ...",
-   "url": "https://www.flagman.bg/article/395610",
-   "source": "Флагман.Бг",
-   "published": "2026-12-04T11:54:00Z",
-   "fetched": "2026-12-05T09:00:09Z",
-   "image": "https://www.flagman.bg/news/2026/12/05/179645728629707.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZT5W4YinWn3iQQTS264u6g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ae03269814a4",
    "lang": "bg",
    "title": "Русия е поразила кораб в Черно море с товар за украинската армия",
@@ -368,7 +349,16 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Флагман.Бг",
+     "url": "https://www.flagman.bg/article/395610"
+    },
+    {
+     "source": "Марица",
+     "url": "https://www.marica.bg/svqt/rusiq-udari-korab-v-cherno-more-bil-s-tovar-za-ukrainskata-armiq"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -2237,6 +2227,31 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b6a5aeb4967b",
+   "lang": "en",
+   "title": "Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and security in the Black Sea",
+   "titles": {
+    "en": "Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and security in the Black Sea",
+    "ro": "Sybiga și Kallas au discutat despre aderarea Ucrainei la UE, asistența militară și securitatea în Marea Neagră",
+    "bg": "Сибига и Калас обсъдиха присъединяването на Украйна към ЕС, военната помощ и сигурността в Черно море"
+   },
+   "summary": "Politics ✎ Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and defense cooperation. The security of shipping was also discussed.",
+   "url": "https://unn.ua/en/news/sybiga-and-kallas-discussed-ukraines-accession-to-the-eu-military-assistance-and-security-in-the-black-sea",
+   "source": "Ukrainian National News",
+   "published": "2026-12-02T23:50:00Z",
+   "fetched": "2026-12-05T10:01:53Z",
+   "image": "https://unn.ua/img/2026/12/03/1796313086-2498-large.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6Vvn-bO2uD_XiedhlYxiDQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
