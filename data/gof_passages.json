@@ -786,6 +786,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": 105009
+  },
+  {
+   "t": "2026-12-05T17:01:42Z",
+   "dir": "out",
+   "mmsi": "255806303",
+   "imo": "9327059",
+   "name": "ANNETTE ESSBERGER",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

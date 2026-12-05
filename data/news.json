@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:58:09Z",
+ "updated": "2026-12-05T17:01:46Z",
  "items": [
   {
    "id": "d11518fb7e3e",
@@ -184,6 +184,31 @@
    "img_checked": true
   },
   {
+   "id": "c2bf9833c0f8",
+   "lang": "en",
+   "title": "PH: Protect seafarers amid Black Sea attacks",
+   "titles": {
+    "en": "PH: Protect seafarers amid Black Sea attacks",
+    "ro": "PH: Protejarea marinarilor în contextul atacurilor din Marea Neagră",
+    "bg": "PH: Защита на моряците в условията на нападенията в Черно море"
+   },
+   "summary": "THE Philippines has called on the international community to take stronger action to protect civilian seafarers, safeguard commercial shipping, and keep global food supply chains open amid persistent ...",
+   "url": "https://www.manilatimes.net/2026/12/06/news/national/ph-protect-seafarers-amid-black-sea-attacks/2484308",
+   "source": "The Manila Times",
+   "published": "2026-12-05T01:59:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337907.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0b9322c1e884",
    "lang": "en",
    "title": "Ukraine farm exports at half the needed level amid Black Sea attacks",
@@ -284,6 +309,105 @@
    "img_checked": true
   },
   {
+   "id": "b8a7e5359103",
+   "lang": "bg",
+   "title": "Велислава Петрова: Търговските кораби не бива да стават жертви на военната ескалация",
+   "titles": {
+    "bg": "Велислава Петрова: Търговските кораби не бива да стават жертви на военната ескалация",
+    "en": "Velislava Petrova: Merchant ships must not fall victim to military escalation",
+    "ro": "Velislava Petrova: Navele comerciale nu trebuie să devină victime ale escaladării conflictului militar"
+   },
+   "summary": "Търговските кораби и техните екипажи не трябва да се превръщат в жертви на военната ескалация. Черно море е неразделна част от европейската и международната сигурност. Това заяви външният министър Вел ...",
+   "url": "https://news.bg/politics/velislava-petrova-targovskite-korabi-ne-biva-da-stavat-zhertvi-na-voennata-eskalatsiya.html",
+   "source": "News.bg",
+   "published": "2026-12-04T20:23:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "https://webnews.bg/uploads/images/19/9319/789319/1200x675.jpg?_=1796487985",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.0Q_veSVHs_CXSzMPNzXvMg&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "fefdf27d633f",
+   "lang": "bg",
+   "title": "Външният министър с ключови послания в Катар за корабите в Черно море",
+   "titles": {
+    "bg": "Външният министър с ключови послания в Катар за корабите в Черно море",
+    "en": "Foreign Minister delivers key messages in Qatar regarding the ships in the Black Sea",
+    "ro": "Ministrul de externe a transmis mesaje importante în Qatar cu privire la navele din Marea Neagră"
+   },
+   "summary": "Сигурността на морската търговия започва със защитата на цивилните екипажи и свободата на корабоплаването, каза Велислава Петрова ...",
+   "url": "https://www.standartnews.com/balgariya-politika/vanshniyat-ministar-s-klyuchovi-poslaniya-v-katar-za-korabite-v-cherno-more-655455.html",
+   "source": "Стандарт Нюз",
+   "published": "2026-12-04T20:20:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "https://cdn.standartnews.com/media/496631/conversions/katar2-og.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ae52dbbff09a",
+   "lang": "ro",
+   "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
+   "titles": {
+    "ro": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru"
+   },
+   "summary": "De la investigațiile din Portul Constanța la literatura polițistă și pentru copii: parcursul scriitorului constănțean Florin Alexandru, cel care în preajma Crăciunului va lansa o nouă carte! Despre ac ...",
+   "url": "https://www.radioconstanta.ro/2026/12/05/povesti-din-dobrogea-de-la-investigatiile-din-portul-constanta-la-romane-politiste-si-carti-pentru-copii-parcursul-scriitorului-constantean-florin-alexandru/",
+   "source": "radioconstanta",
+   "published": "2026-12-04T20:04:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-18.23.54.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.5JdSyObmUxsEr65NQ6gFIw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "359d4770d718",
    "lang": "bg",
    "title": "Борисов: Ако бях премиер, нямаше да има потопени кораби в Черно море, щях да се разбера с Путин ...",
@@ -304,7 +428,20 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Vesti.bg",
+     "url": "https://www.vesti.bg/bulgaria/bojko-borisov-ako-biah-premier-shtiah-da-se-razbera-s-putin-i-niamashe-da-ima-potopeni-korabi-v-cherno-more-6278337"
+    },
+    {
+     "source": "Марица",
+     "url": "https://www.marica.bg/balgariq/vlast/boyko-borisov-pri-men-nqmashe-da-ima-potopeni-korabi-v-cherno-more-video"
+    },
+    {
+     "source": "Petel.bg",
+     "url": "https://petel.bg/Borisov--Ako-az-byah-premier--nyamashe-da-ima-nito-edin-potopen-korab--SHHyah-da-se-razbera-s-Putin__681219"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -785,6 +922,31 @@
    ],
    "places": [
     "baltic"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "de5bf4b6cbe8",
+   "lang": "ro",
+   "title": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
+   "titles": {
+    "ro": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEpjWkhkM0l6Y0J2NDhjbFNsS09SUlIySmQ3ekNCbHN0eU40RkphUXFCY0hXRG1GZWx1TXkycTdnWER2bUFXRkhhRUpkVXg3cEREaFFLY19JeUM3UjFCTjlZOHVBYWFNMnNMV0tpaHRJcWNFZWFUQlN2WXY0Nk1keHNrdkg3Q0llU1llWnBVazk2aDZmeGhucHQ2YzZzRUtpZE5qUmRwRlNaUUpTcVhkNTVOR3ZfZ9IBuwFBVV95cUxPMUJCdHh0X1Q0ci0zNHRXd09oWlRtZWN1a2F0UjlRZjVpaElLb3FYb20wOFhwODR4WW1Yckt5VFQ3d3hoektpbkN3RkFWbUM4TGY2TjR6UGd4cEdPNFF3amIzR1hYYktJNUdrWkZncnRTcVpzSzFkRm03bUNoQXJodFNKbHc0cWdQR1dYdGJCQ3dYY1J2QXQwZV9sT0R5akx1RWNEbVd6RUxpaGpZQ29ESU02UDUyam9NaE1B?oc=5",
+   "source": "Kanal D Romania",
+   "published": "2026-12-04T09:17:18Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
    ],
    "also": [],
    "img_checked": true
@@ -2127,6 +2289,43 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-05T16:57:27Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11050,197 +11249,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "3c9f4e9e2538",
-   "lang": "en",
-   "title": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
-   "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
-    "ro": "Transporturile de cereale din Marea Neagră: mai multe țări iau în considerare posibilitatea de a-și asuma rolul de garanți | Știri din domeniul transportului maritim",
-    "bg": "Зърнени превози от Черно море: няколко държави обмислят да поемат ролята на гаранти | Новини от корабоплаването"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-11-25T08:00:00Z",
-   "fetched": "2026-12-01T23:52:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2367d8432d1d",
-   "lang": "bg",
-   "title": "Путин призна: Русия нанася ответни удари по кораби в Черно море",
-   "titles": {
-    "bg": "Путин призна: Русия нанася ответни удари по кораби в Черно море",
-    "en": "Putin admits: Russia is carrying out retaliatory strikes against ships in the Black Sea",
-    "ro": "Putin a recunoscut: Rusia lansează atacuri de ripostă asupra navelor din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmNYQllnNUpCbUp6R1B3andzVmtGWHBVYnpOc3NyQWJfa1U4MUtobF8xLUdXZzdzMVdEblRVbUp5TVY5XzN1QWxjeE5MaDFfck1vOTBpbUEyWVpFQmRPd0k5N1ZtZTF4eW9XU3BTbDFxa3htRkVaQTgwekxoQklSLW4wal9aSEZ0Rk9rQ2pTQl9PbmpOelg4bFFpajJrZlJ2SDRpdVBfUS0?oc=5",
-   "source": "skandal.bg",
-   "published": "2026-11-25T06:37:54Z",
-   "fetched": "2026-11-26T22:02:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "779a714685f6",
-   "lang": "en",
-   "title": "UN calls for opening a grain corridor in the Black Sea",
-   "titles": {
-    "en": "UN calls for opening a grain corridor in the Black Sea",
-    "ro": "ONU solicită deschiderea unui coridor pentru transportul cerealelor în Marea Neagră",
-    "bg": "ООН призовава за откриването на зърнен коридор в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjh0bF9XbV9vMVprRDNqM2N2ZGVMRVVUbWRRdmxacG9lSk16b3JqYldiOGdtLTNweWgwZHpsb0VRWFZFenduQmJOQUxGRUJEOTFwOWZMNzRDa2tHYnJZbkQxdDgwVVFRUlZLWWN6d1BlRVFzSU1Ub2g0TDY1SXFHeFQtTjZsVnhZLVhkeXVDOHg0ck1W?oc=5",
-   "source": "УкрАгроКонсалт",
-   "published": "2026-11-25T06:06:08Z",
-   "fetched": "2026-11-26T09:31:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "eec06c2d2fcc",
-   "lang": "en",
-   "title": "Christmas decorations found in washed up container from ship hit by drones off Bulgaria’s Black Sea coast",
-   "titles": {
-    "en": "Christmas decorations found in washed up container from ship hit by drones off Bulgaria’s Black Sea coast",
-    "ro": "Decorațiuni de Crăciun găsite într-un container eșuat, provenind de la o navă lovită de drone în largul coastei bulgare a Mării Negre",
-    "bg": "Коледни украшения, открити в изхвърлен на брега контейнер от кораб, ударен от дронове край българското Черноморие"
-   },
-   "summary": "More than 80 boxes containing Christmas ornaments and decorations were found, with an estimated value of €50,000. View on euronews ...",
-   "url": "https://www.msn.com/en-ie/news/other/christmas-decorations-found-in-washed-up-container-from-ship-hit-by-drones-off-bulgaria-s-black-sea-coast/ar-AA2icOTJ",
-   "source": "Euronews on MSN",
-   "published": "2026-11-25T05:43:22Z",
-   "fetched": "2026-11-25T15:04:00Z",
-   "image": "https://images.euronews.com/articles/stories/10/00/75/35/1200x675_cmsv2_8f4f1294-0cdb-5ae5-b3db-ff14c13702ed-10007535.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "euronews.com",
-     "url": "https://www.euronews.com/2026/11/25/christmas-decorations-found-in-washed-up-container-from-ship-hit-by-drones-off-bulgarias-b"
-    },
-    {
-     "source": "Associated Press News",
-     "url": "https://apnews.com/video/container-from-ship-sunk-in-black-sea-drone-attack-found-full-of-christmas-decorations-cfcc01b6a0b94a74b2d07e52950e17f2"
-    },
-    {
-     "source": "Shoreline Media Group",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNWQ2NWFPa3J1SXNzdkI1djNmc1ptRVNTaDZucWlnc1BocHpubEN3c296bGhQeFBldVVyY2xnUjFoenl0M1lNWXdScVVLdGFFMEdrcGQwUVZMelZCN2xsYXFaRnd3d3JmZmxpQi1BdjdYQlhNQUthcXhNX2ZFVkpNOERha2kyakFUSFlUVUlGTW1WeHRISzZtLXJabkppRFp4UmJTMEY0MDFycENPSFZCS1dVcEs3bWV2T3JEZ0hpdmhKclJrbWJhS2ZCRFZjMVh4eUdUU3U5SWJQVVdDTGRpMzh0el9rSFV1LVJ6QlpkekpKdWdpTS1JRjZMcVpHbkY1WmRQMWYwTWREY004a2hvdUp5U3U2bk9lWWRWM3Nn?oc=5"
-    },
-    {
-     "source": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNmJnMFNaU0hxRl9mRjdxUEFtdEZSTGhkb2pKSkhFeWtuTHl0Qk1KMi1jb2c5dmNCS25tb3pLdERwLUZobnY0bXc2S21ZRGJRbHNtY2dSem1lcENDMGl0WmNvS0hkY1NkM2pLdWQ5clg2ZDdCTzBYZ0I3cDVnZ1BEb05rY2NBTmYtcXd5VGIybDRiWWJVUUhtUnJOV19IYUZPM3V2OHlHNS1zWkNJdzREcUFqd2tyS2NLTi04YlU2TDdGUzU0NERpcVVHb0FqRXM2WlNScUZPbzVhS0kt?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "092938e90df1",
-   "lang": "en",
-   "title": "Russia and Ukraine released different videos of the same naval drone attack",
-   "titles": {
-    "en": "Russia and Ukraine released different videos of the same naval drone attack",
-    "ro": "Rusia și Ucraina au publicat înregistrări video diferite ale aceluiași atac cu drone navale",
-    "bg": "Русия и Украйна публикуваха различни видеозаписи от една и съща атака с морски дрон"
-   },
-   "summary": "Footage released by Russia appeared to show the intelligence ship Ivan Khurs successfully defending itself against Ukrainian naval drones in the Black Sea. Ukrainian footage offered a different ...",
-   "url": "https://www.msn.com/en-us/news/other/russia-and-ukraine-released-different-videos-of-the-same-naval-drone-attack/vi-AA2ickah",
-   "source": "Dark Footage Official on MSN",
-   "published": "2026-11-25T05:15:43Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.6YsPdLrS9Jfm7ot11_AvxA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6YsPdLrS9Jfm7ot11_AvxA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "9abd69bc3cc4",
-   "lang": "ro",
-   "title": "CFR modernizează 27 de kilometri de cale ferată în Portul Constanța. Investiția depășește 776 de milioane de lei",
-   "titles": {
-    "ro": "CFR modernizează 27 de kilometri de cale ferată în Portul Constanța. Investiția depășește 776 de milioane de lei",
-    "en": "CFR is modernising 27 kilometres of railway track in the Port of Constanța. The investment exceeds 776 million lei",
-    "bg": "CFR модернизира 27 километра железопътна линия в пристанището на Констанца. Инвестицията надхвърля 776 милиона леи"
-   },
-   "summary": "Ministerul Transporturilor si Infrastructurii MTI , in calitate de Autoritate de Management pentru Programul Transport AM PT 2021 2027, anunta semnarea contractului de finantare nr. 171 2026 cu ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/cfr-modernizeaza-27-de-kilometri-de-cale-ferata-in-portul-constanta-investitia-depaseste-776-de-milioane-de-lei-961772.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-25T04:41:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/19/tren-ziua.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.A9day8NVv6OBY-EjqfYsjQ&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "c9184e909d96",
-   "lang": "en",
-   "title": "Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone",
-   "titles": {
-    "en": "Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone",
-    "ro": "Rusia a emis o interdicție de zbor înaintea atacului avioanelor F-16 românești asupra unei drone din Marea Neagră",
-    "bg": "Русия наложи забрана за полети преди румънската атака с F-16 срещу дрон над Черно море"
-   },
-   "summary": "Romanian F-16s carried out a mission against an explosive-laden sea drone near the Neptun Deep gas project despite a Russian flight ban.",
-   "url": "https://www.aerotime.aero/articles/romanian-f16-sea-drone-russian-flight-ban-black-sea",
-   "source": "AeroTime",
-   "published": "2026-11-25T04:07:00Z",
-   "fetched": "2026-11-25T13:50:37Z",
-   "image": "https://www.aerotime.aero/images/2026/11/Two-Romanian-Air-Force-F-16-Fighting-Falcon-fighter-jets-fly-in-formation.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tOZbpV2BxZnuLJRLmdfjeQ&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
