@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:49:40Z",
+ "updated": "2026-12-05T14:21:31Z",
  "items": [
   {
    "id": "adce12d41e85",
@@ -103,6 +103,35 @@
    "img_checked": true
   },
   {
+   "id": "3d16f7139dd3",
+   "lang": "en",
+   "title": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat",
+   "titles": {
+    "en": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat",
+    "ro": "Explozii zguduie portul Temryuk din Rusia, în timp ce Ucraina anunță un atac asupra unui terminal petrolier și a unei nave de patrulare",
+    "bg": "Експлозии разтърсват руското пристанище Темрюк, докато Украйна съобщава за удари по нефтен терминал и патрулен катер"
+   },
+   "summary": "Temryuk is a major cargo port in southern Russia, on the Taman Peninsula by the Sea of Azov and close to the Kerch Strait. Its terminals handle coal, coke, iron ore concentrate, metallurgical products ...",
+   "url": "https://www.marineinsight.com/temryuk-port-explosions-ukraine-strike-temryuk-port-oil-terminal-patrol-boat-hit/",
+   "source": "Marine Insight",
+   "published": "2026-12-05T04:30:00Z",
+   "fetched": "2026-12-05T14:17:17Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Explosions-heard-near-Temryuk-port.png",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "kerch"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0b9322c1e884",
    "lang": "en",
    "title": "Ukraine farm exports at half the needed level amid Black Sea attacks",
@@ -200,6 +229,31 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZmxhR1NKbm5nUkt1aHJsZklDd2xSSWtBWWJZdTdqZjUwdlRsYy1LSEpMLUxVZkhXMjRZTHFiSFE0VjluczFBMHpvR0t5azlESnZVeXNGTHFRbEo5T1Q2ODZxSHNYNkVp?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-05T14:17:17Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2012,6 +2066,45 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-05T14:17:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11150,84 +11243,6 @@
    "places": [
     "baltic"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b6d215abe5ff",
-   "lang": "en",
-   "title": "Russia hides full shipping blockade between Azov and Black seas – expert",
-   "titles": {
-    "en": "Russia hides full shipping blockade between Azov and Black seas – expert",
-    "ro": "Rusia ascunde blocada totală a transporturilor maritime între Marea Azov și Marea Neagră – spune un expert",
-    "bg": "Русия прикрива пълната морска блокада между Азовско и Черно море – експерт"
-   },
-   "summary": "\"No one (in Russia — ed.) is saying that, besides the destroyed (Crimean — ed.) bridge itself, shipping between the Azov and Black seas is fully blocked,\" Andriushchenko said on Radio NV. \"Russian ...",
-   "url": "https://www.msn.com/en-us/money/general/russia-hides-full-shipping-blockade-between-azov-and-black-seas-expert/ar-AA2ickWr",
-   "source": "The New Voice of Ukraine on MSN",
-   "published": "2026-11-25T02:00:00Z",
-   "fetched": "2026-11-26T06:48:47Z",
-   "image": "https://www.bing.com/th?id=ONUT.5E6nkIvD8aaSEhJnE219YQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5E6nkIvD8aaSEhJnE219YQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "b6e54f2b244b",
-   "lang": "en",
-   "title": "Hull insurance in Romania rises by more than 50% — Romania Insider",
-   "titles": {
-    "en": "Hull insurance in Romania rises by more than 50% — Romania Insider",
-    "ro": "Asigurările de corp de navă din România cresc cu peste 50% — Romania Insider",
-    "bg": "Застраховките на корпуса в Румъния се увеличават с над 50% — Romania Insider"
-   },
-   "summary": "The cost of hull insurance for vessels operating on the Danube and in the Black Sea waters near Romania has risen by more than 50%, Romania Insider reports.",
-   "url": "https://ua.news/en/dovkolo-svitu/u-rumuniyi-strakhuvannia-korpusiv-suden-podorozhchalo-bilsh-iak-na-50-romania-insider",
-   "source": "UA.NEWS",
-   "published": "2026-11-25T01:52:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://cdn-cabinet.ua.news/uploads/images/romania_black_sea_ship_insurance_costs_r_1795593116041.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kqI8T1jTKR973CLjGEIFjA&pid=News",
-   "topics": [
-    "shipping",
-    "insurance"
-   ],
-   "places": [
-    "danube"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "da9dad1a35a6",
-   "lang": "en",
-   "title": "Chinese envoy calls for protecting Black Sea shipping",
-   "titles": {
-    "en": "Chinese envoy calls for protecting Black Sea shipping",
-    "ro": "Ambasadorul chinez face apel la protejarea transportului maritim pe Marea Neagră",
-    "bg": "Китайският посланик призовава за защита на корабоплаването в Черно море"
-   },
-   "summary": "VLADYSLAV MUSIIENKO/AFP] China called for the protection of civilian infrastructure and commercial shipping on Monday amid escalating hostilities in the Ukraine conflict, warning that disruptions to ...",
-   "url": "https://www.chinadaily.com.cn/a/202611/25/WS6b063a83e4b03ebf8519e866.html",
-   "source": "China Daily",
-   "published": "2026-11-25T01:31:00Z",
-   "fetched": "2026-12-05T13:45:31Z",
-   "image": "https://img2.chinadaily.com.cn/images/202611/25/6b063a83e4b03ebf74645d8e.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.MEXHzjAjLWeme7hije-FGQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true

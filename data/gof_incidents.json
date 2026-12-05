@@ -1483,6 +1483,20 @@
    "lat": 59.8459,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273272260-1796480488",
+   "type": "ENTRY_RED",
+   "t": "2026-12-05T14:22:21Z",
+   "mmsi": "273272260",
+   "imo": "9436006",
+   "name": "GUSTAV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.262,
+   "lat": 59.5433,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
