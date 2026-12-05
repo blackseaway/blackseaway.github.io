@@ -1455,6 +1455,34 @@
    "lat": 60.4467,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-273128330-1796472191",
+   "type": "ENTRY_RED",
+   "t": "2026-12-05T12:03:50Z",
+   "mmsi": "273128330",
+   "imo": "9337418",
+   "name": "TSIRKON",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5389,
+   "lat": 59.5899,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-354290000-41585",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-05T12:03:50Z",
+   "mmsi": "354290000",
+   "imo": "9296195",
+   "name": "PAROS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9109,
+   "lat": 59.8459,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

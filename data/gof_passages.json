@@ -715,6 +715,37 @@
    "name": "STEN FJELL",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-05T12:03:11Z",
+   "dir": "in",
+   "mmsi": "273128330",
+   "imo": "9337418",
+   "name": "TSIRKON",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-05T12:03:03Z",
+   "dir": "in",
+   "mmsi": "538003905",
+   "imo": "9441312",
+   "name": "GREBE BULKER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-05T12:03:08Z",
+   "dir": "out",
+   "mmsi": "244090097",
+   "imo": "9783124",
+   "name": "CORAL ENERGICE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

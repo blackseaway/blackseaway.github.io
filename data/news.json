@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:06:11Z",
+ "updated": "2026-12-05T12:03:01Z",
  "items": [
   {
    "id": "35ae74329d42",
@@ -52,28 +52,62 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
+   "id": "f3f2215db630",
    "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "title": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
    "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
+    "en": "Tensions in the Black Sea: Russia strikes a ship carrying supplies for the Ukrainian army",
+    "ro": "Tensiuni în Marea Neagră: Rusia a lovit o navă care transporta provizii pentru armata ucraineană"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWdhOVF0d2JJNXBfdGttUlFfYWpUaWhoajd6dkJHejZ3N3dobC03SWR5dmZIM09kNnBlTXFoQUpZR3VoMllsdU13dG8tMy0zbXY2NHlDTFlnajhPRXNoSnVySXQzeVhicnJKaktfRHhVbk5qWEpaVTNqN2l5LUVpZkR1bGtaOGl3S2NmOHIzY0NNU3VGMU9yaXI3ekpoYzVaTEUtaHVhZzhxcVlQM1ZzaWlJY2R6eUNqSnB1b1E0c0VHUDZWUHc?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-05T11:01:57Z",
-   "image": "",
-   "fallback_image": "",
+   "summary": "Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, превозващ стоки за украинската армия, като това е станала югозападно от украинския пристанищен ...",
+   "url": "https://news.bg/konflikti/naprezhenie-v-cherno-more-rusiya-udari-korab-s-pratka-za-ukrainskata-armiya.html",
+   "source": "News.bg",
+   "published": "2026-12-05T02:06:00Z",
+   "fetched": "2026-12-05T11:58:33Z",
+   "image": "https://webnews.bg/uploads/images/59/8359/788359/1200x675.jpg?_=1795775957",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pSKuFn3YkZd7KkioBBdv_g&pid=News",
    "topics": [
-    "shipping"
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "marica.bg",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MNIBmwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MA?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0a6c736bc72a",
+   "lang": "bg",
+   "title": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
+   "titles": {
+    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
+    "en": "Russia: We struck a ship in the Black Sea carrying military supplies for Ukraine",
+    "ro": "Rusia: Am lovit o navă în Marea Neagră care transporta încărcături militare destinate Ucrainei"
+   },
+   "summary": "Руски военни са нанесли удар по кораб, превозващ военна техника и стоки с двойно предназначение за украинската армия. Това е станало в Черно море, югозападно от пристанищния град Одеса, съобщи руското ...",
+   "url": "https://www.24chasa.bg/mezhdunarodni/article/24056364",
+   "source": "24 Часа",
+   "published": "2026-12-05T01:44:00Z",
+   "fetched": "2026-12-05T11:58:33Z",
+   "image": "https://cache2.24chasa.bg/Images/Cache/376/IMAGE_24056376_0_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zbP5t8D_NE2SRS5wZxNkig&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
    ],
    "places": [
     "odesa"
    ],
    "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -197,6 +231,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ceb66a8ca872",
+   "lang": "bg",
+   "title": "Москва съобщи за нов удар по кораб в Черно море. Какъв е рискът за Бургас и региона",
+   "titles": {
+    "bg": "Москва съобщи за нов удар по кораб в Черно море. Какъв е рискът за Бургас и региона",
+    "en": "Moscow has reported a new attack on a ship in the Black Sea. What is the risk to Burgas and the region?",
+    "ro": "Moscova a anunțat un nou atac asupra unei nave în Marea Neagră. Care este riscul pentru Burgas și regiune?"
+   },
+   "summary": "За България значението на случая идва от натрупването на подобни инциденти в западната част на Черно море.Още през октомври обаче българските власти организираха спасителни операции след атаки срещу ...",
+   "url": "https://www.faragency.bg/news/17964671202926/moskva-saobshti-za-nov-udar-po-korab-v-cherno-more-kakav-e-riskat-za-burgas-i-regiona",
+   "source": "faragency",
+   "published": "2026-12-04T16:00:00Z",
+   "fetched": "2026-12-05T11:58:33Z",
+   "image": "https://www.faragency.bg/pic/posts/2026-12/17964671202926/gals/b13232.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.78kbDNznq_ndGxLPjttTog&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "burgas"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -342,6 +403,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWdhOVF0d2JJNXBfdGttUlFfYWpUaWhoajd6dkJHejZ3N3dobC03SWR5dmZIM09kNnBlTXFoQUpZR3VoMllsdU13dG8tMy0zbXY2NHlDTFlnajhPRXNoSnVySXQzeVhicnJKaktfRHhVbk5qWEpaVTNqN2l5LUVpZkR1bGtaOGl3S2NmOHIzY0NNU3VGMU9yaXI3ekpoYzVaTEUtaHVhZzhxcVlQM1ZzaWlJY2R6eUNqSnB1b1E0c0VHUDZWUHc?oc=5"
     }
    ],
    "img_tried": true,
@@ -1914,45 +1979,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия удари два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-05T09:07:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "ZiarulNational",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -6702,6 +6728,30 @@
    "img_checked": true
   },
   {
+   "id": "a7d2520fe296",
+   "lang": "en",
+   "title": "Black Sea Synergy - European Commission",
+   "titles": {
+    "en": "Black Sea Synergy - European Commission",
+    "ro": "Sinergia Mării Negre – Comisia Europeană",
+    "bg": "„Синергия на Черно море“ – Европейска комисия"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0NmSENoRUl2cEs4dzhqcW1fYTYwc2h0a0V2RXpKaXprM2NERDZDQ1pTMGhxUWdmZ21mT0wxcjN3alU4LXN0dFAzQjczazE1LWMwd2FuWkhNUXNTMnpwZlhQSktmMHNhaGo4NmZEbVFRRGxvWlNtT2tyRkxtTVVqOWg4WkVfZFMxLWE1UENPMzZ3TjV5RVdKWmt4UlR0VE1meVlkOGVLRzZKMW81a296YTQzWQ?oc=5",
+   "source": "European Commission",
+   "published": "2026-11-29T12:08:43Z",
+   "fetched": "2026-12-05T11:58:33Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "87762684a1af",
    "lang": "en",
    "title": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
@@ -11173,58 +11223,6 @@
    "img_tried": true,
    "img_checked": true,
    "also": []
-  },
-  {
-   "id": "cac568f6c64b",
-   "lang": "ro",
-   "title": "Un container plin cu dulciuri și figurine de Crăciun a eșuat pe o plajă de la Marea Neagră, după ce nava care îl transporta s-a scufundat în urma unui atac cu drone ...",
-   "titles": {
-    "ro": "Un container plin cu dulciuri și figurine de Crăciun a eșuat pe o plajă de la Marea Neagră, după ce nava care îl transporta s-a scufundat în urma unui atac cu drone ...",
-    "en": "A container full of sweets and Christmas figurines washed up on a Black Sea beach after the ship carrying it sank following a drone attack ...",
-    "bg": "Контейнер, пълен със сладкиши и коледни фигурки, се изхвърли на един плаж на Черно море, след като корабът, който го превозваше, потъна вследствие на атака с дронове..."
-   },
-   "summary": "Un container plin cu decorațiuni de Crăciun a fost adus de valuri pe o plajă din apropierea orașului bulgar Țarevo. Autoritățile cred că acesta provine de pe nava grecească Contship Jet, scufundată în ...",
-   "url": "https://ziare.com/razboi-ucraina/container-dulciuri-figurine-craciun-esuat-plaja-neagra-2049787",
-   "source": "Ziare.com",
-   "published": "2026-11-25T00:18:00Z",
-   "fetched": "2026-12-05T09:07:51Z",
-   "image": "https://s1.ziareromania.ro/?mmid=118d256b3cbb8f08ce",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vctUUtTupS6yxW4YbvyyEQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "14513b28d761",
-   "lang": "en",
-   "title": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
-   "titles": {
-    "en": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
-    "ro": "Navele ancorate în largul portului rus Ust-Luga apar pe hărțile de urmărire la sute de kilometri în interiorul țării",
-    "bg": "Корабите, закотвени край руското пристанище Уст-Луга, се появяват на картите за проследяване на стотици километри навътре в сушата"
-   },
-   "summary": "On 18 October, 18 commercial ships near Russia’s Ust-Luga port appeared 120–360 kilometres inland in a suspected case of GPS spoofing.",
-   "url": "https://estonianworld.com/security/ships-anchored-off-russias-ust-luga-port-appear-hundreds-of-kilometres-inland-on-tracking-maps/",
-   "source": "Estonian World",
-   "published": "2026-11-24T15:44:00Z",
-   "fetched": "2026-12-05T11:01:57Z",
-   "image": "https://estonianworld.com/wp-content/uploads/2026/11/russian-corvette.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.sSdLo1UTa0RSTqMnQay6ZA&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "ust-luga"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
