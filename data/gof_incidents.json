@@ -1427,6 +1427,20 @@
    "lat": 59.9255,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-461000219-20792",
+   "type": "COURSE_RU",
+   "t": "2026-12-05T09:05:15Z",
+   "mmsi": "461000219",
+   "imo": "9292204",
+   "name": "AMAZON",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.6742,
+   "lat": 60.339,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }

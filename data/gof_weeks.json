@@ -27,7 +27,7 @@
     "detained"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -56,7 +56,7 @@
     "detained"
    ],
    "dest": "St Petersburg",
-   "last": "2026-12-05T01:37:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -72,7 +72,7 @@
     "detained"
    ],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -90,7 +90,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "UA"
@@ -120,7 +120,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -129,13 +129,31 @@
    "name": "AMAZON",
    "imo": "9292204",
    "flag": "",
-   "score": 0,
-   "tier": "green",
-   "sanctions": [],
-   "tags": [],
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
    "dest": "Primorsk",
-   "last": "2026-12-04T06:13:37Z",
-   "laden": false
+   "last": "2026-12-05T09:05:15Z",
+   "laden": true,
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ]
   },
   "246133000": {
    "first": "2026-12-03T06:13:23Z",
@@ -147,7 +165,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -206,7 +224,7 @@
     "detained"
    ],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -220,7 +238,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-04T22:03:36Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -248,7 +266,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -286,7 +304,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -329,7 +347,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -394,7 +412,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -408,7 +426,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -435,7 +453,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -453,7 +471,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "UA"
@@ -529,7 +547,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": []
   },
@@ -596,7 +614,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": [
     "CA",
@@ -615,7 +633,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T03:12:53Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -637,7 +655,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -656,7 +674,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-04T15:22:21Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -670,7 +688,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -679,13 +697,22 @@
    "name": "SEA PARROT",
    "imo": "9274525",
    "flag": "BB",
-   "score": 15,
-   "tier": "green",
-   "sanctions": [],
-   "tags": [],
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
    "dest": "Primorsk",
-   "last": "2026-12-04T06:13:37Z",
-   "laden": false
+   "last": "2026-12-05T09:05:15Z",
+   "laden": false,
+   "sanctions_ever": [
+    "UA"
+   ]
   },
   "314001078": {
    "first": "2026-12-03T06:13:23Z",
@@ -742,7 +769,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-04T22:03:36Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -762,7 +789,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -845,7 +872,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -861,7 +888,7 @@
     "detained"
    ],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -874,8 +901,8 @@
    "tier": "green",
    "sanctions": [],
    "tags": [],
-   "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "dest": "Ust-Luga",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -889,7 +916,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -903,7 +930,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -926,7 +953,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -960,7 +987,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Primorsk",
-   "last": "2026-12-04T22:03:36Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -974,7 +1001,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1041,7 +1068,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -1062,7 +1089,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1107,7 +1134,7 @@
     "detained"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-04T13:35:50Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1129,7 +1156,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -1178,7 +1205,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -1200,7 +1227,7 @@
     "detained"
    ],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": []
   },
@@ -1214,7 +1241,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1230,7 +1257,7 @@
     "detained"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1254,7 +1281,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -1289,7 +1316,7 @@
     "detained"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1411,7 +1438,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "UA"
@@ -1520,7 +1547,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": [
     "AU",
@@ -1550,7 +1577,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T03:12:53Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -1584,7 +1611,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1607,7 +1634,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T03:12:53Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -1643,7 +1670,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1659,7 +1686,7 @@
     "detained"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-04T15:22:21Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1673,7 +1700,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1708,7 +1735,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -1776,7 +1803,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": [
     "UA"
@@ -1870,7 +1897,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T06:15:28Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": [
     "AU",
@@ -1913,7 +1940,7 @@
     "detained"
    ],
    "dest": "St Petersburg",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -1953,8 +1980,8 @@
    "tier": "green",
    "sanctions": [],
    "tags": [],
-   "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "dest": "Vysotsk",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2009,7 +2036,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -2032,7 +2059,7 @@
     "detained"
    ],
    "dest": "St Petersburg",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2046,7 +2073,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T05:18:18Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2060,7 +2087,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": []
   },
@@ -2077,7 +2104,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2100,7 +2127,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -2145,7 +2172,7 @@
     "watchlist"
    ],
    "dest": "St Petersburg",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2245,7 +2272,7 @@
     "detained"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-04T17:18:27Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2275,7 +2302,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2297,7 +2324,7 @@
     "watchlist"
    ],
    "dest": "Vysotsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -2316,7 +2343,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2354,7 +2381,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -2381,7 +2408,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T06:15:28Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "CA",
@@ -2416,7 +2443,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": []
   },
@@ -2439,7 +2466,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T00:04:41Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -2531,7 +2558,7 @@
    "sanctions": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": []
   },
@@ -2554,7 +2581,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false,
    "sanctions_ever": [
     "AU",
@@ -2610,7 +2637,7 @@
    "sanctions": [],
    "tags": [],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": true,
    "sanctions_ever": []
   },
@@ -2857,7 +2884,7 @@
    "sanctions_ever": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "273398780": {
@@ -2937,7 +2964,7 @@
     "watchlist"
    ],
    "dest": "Ust-Luga",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "630001207": {
@@ -2959,7 +2986,7 @@
     "watchlist"
    ],
    "dest": "Primorsk",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "273273250": {
@@ -3001,7 +3028,7 @@
    "sanctions_ever": [],
    "tags": [],
    "dest": "St Petersburg",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "273129920": {
@@ -3030,7 +3057,7 @@
     "watchlist"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "273424720": {
@@ -3060,7 +3087,7 @@
     "detained"
    ],
    "dest": "St Petersburg",
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "273337240": {
@@ -3090,7 +3117,7 @@
     "detained"
    ],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   },
   "255915978": {
@@ -3104,7 +3131,21 @@
    "sanctions_ever": [],
    "tags": [],
    "dest": null,
-   "last": "2026-12-05T07:26:25Z",
+   "last": "2026-12-05T09:05:15Z",
+   "laden": false
+  },
+  "511102003": {
+   "first": "2026-12-05T09:05:15Z",
+   "name": "GANT",
+   "imo": "9140841",
+   "flag": "PW",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-05T09:05:15Z",
    "laden": false
   }
  }

@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-05T07:25:35Z",
+ "updated": "2026-12-05T09:04:25Z",
  "items": [
+  {
+   "id": "35ae74329d42",
+   "lang": "bg",
+   "title": "Руски дронове поразиха пореден кораб в Черно море",
+   "titles": {
+    "bg": "Руски дронове поразиха пореден кораб в Черно море",
+    "en": "Russian drones have struck yet another ship in the Black Sea",
+    "ro": "Dronele rusești au lovit încă o navă în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2FHcU5uNy1fVmhnZUVQVk5kbzJIc051V0xKM3UtQlhNM2lWeklNUnpDZ3VHem02ZTMwdEd0TlJEcnBEV3g4ckVSM0EyUzVlVlBpb2lFTGR2UlI5QW10Q0taSnVMOFJoYzhUTWlENldIZzBTWlpoVUtOS2Fkanl3WGwwZ0NIeHVuaWtxV3VVaXo?oc=5",
+   "source": "Lupa BG",
+   "published": "2026-12-05T08:43:39Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1e4d811dc9a0",
+   "lang": "en",
+   "title": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy",
+   "titles": {
+    "en": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkhld3k5akdQdy1oNDQ4VDlNcmhYcmRiemtJYUF5TGpMcVh5QXFYZ3FIYVE4QWJnSGd2cElyMkpDaWpYaDVlaW5VbHdsR3U2SU1EeTgzcjQwUzdhR1RNZUoxQ3k2TDBhQlRpak9paFZTSkVuV1J5MHZ3S3NPakRTaUk4NFJjTndnOUhFdzgtNHlUR1k?oc=5",
+   "source": "The Eastern Herald",
+   "published": "2026-12-05T08:22:12Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "f3f2215db630",
+   "lang": "bg",
+   "title": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
+   "titles": {
+    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5",
+   "source": "News.bg",
+   "published": "2026-12-05T08:06:00Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0a6c736bc72a",
+   "lang": "bg",
+   "title": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
+   "titles": {
+    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nOXMxdm5Gb3N1cHB4WGJBeEs1RkNOUkV0Znc4OU9PYXNiOF9Rb1FkQ0NmMUl2OEhqNFR6ckozR0s5OEFxQjI1VWlrLW8tZ2RxcnZKYlFyTVFIZGVhWWVtRF9MOA?oc=5",
+   "source": "www.24chasa.bg",
+   "published": "2026-12-05T07:43:00Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0b9322c1e884",
    "lang": "en",
@@ -205,6 +297,31 @@
    "img_checked": true
   },
   {
+   "id": "eae1e4803e16",
+   "lang": "bg",
+   "title": "Руската армия удари нов кораб в Черно море",
+   "titles": {
+    "bg": "Руската армия удари нов кораб в Черно море",
+    "en": "The Russian army has struck a new ship in the Black Sea",
+    "ro": "Armata rusă a lovit o nouă navă în Marea Neagră"
+   },
+   "summary": "Москва твърди, че плавателният съд е превозвал военна техника за украинската армия, няма информация за съдбата на екипажа ...",
+   "url": "https://www.flagman.bg/article/395610",
+   "source": "Флагман.Бг",
+   "published": "2026-12-04T11:54:00Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "https://www.flagman.bg/news/2026/12/05/179645728629707.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZT5W4YinWn3iQQTS264u6g&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3cb59a8056bb",
    "lang": "en",
    "title": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
@@ -261,6 +378,31 @@
      "url": "https://news.liga.net/en/politics/news/the-eu-plans-to-launch-a-maritime-security-center-in-the-black-sea"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8fb3c252c1a7",
+   "lang": "bg",
+   "title": "Нов удар в Черно море: Русия порази товарен кораб",
+   "titles": {
+    "bg": "Нов удар в Черно море: Русия порази товарен кораб",
+    "en": "Another strike in the Black Sea: Russia has hit a cargo ship",
+    "ro": "O nouă lovitură în Marea Neagră: Rusia a lovit o navă de marfă"
+   },
+   "summary": "Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, превозващ стоки за украинската армия ...",
+   "url": "https://darik.bg/nov-udar-v-cherno-more-rusia-porazi-tovaren-korab~554722.html",
+   "source": "darik",
+   "published": "2026-12-04T11:44:00Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "https://darik.bg/media/832/gettyimages-2220080850~3.og.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ABFsBwmbLzVVYUI3GHPaiA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -1746,45 +1888,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-05T07:21:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "ZiarulNational",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -10384,6 +10487,34 @@
    ]
   },
   {
+   "id": "0d7c9ef96af1",
+   "lang": "en",
+   "title": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+   "titles": {
+    "en": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+    "ro": "Costurile asigurărilor maritime pentru Marea Neagră și Dunăre cresc vertiginos, pe măsură ce reasigurătorii restricționează acoperirea",
+    "bg": "Цените на морското застраховане в Черно море и по река Дунав скочиха, тъй като презастрахователите ограничават покритието"
+   },
+   "summary": "Marine insurance premiums on the Danube and Black Sea have surged as insurers and reinsurers restrict war-risk coverage, threatening commercial shipping ...",
+   "url": "https://beinsure.com/news/black-sea-and-danube-marine-insurance-costs-surge/",
+   "source": "beinsure",
+   "published": "2026-11-25T11:57:00Z",
+   "fetched": "2026-12-05T09:00:09Z",
+   "image": "https://beinsure.com/wp-content/uploads/2026/11/4-75.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AgXzBB420Gmfq2xsmJcFYA&pid=News",
+   "topics": [
+    "shipping",
+    "insurance",
+    "prices"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a5c439331813",
    "lang": "bg",
    "title": "МТС обяви конкурс за член на борда на „Пристанище Варна“ - Maritime.bg",
@@ -11052,185 +11183,6 @@
    "topics": [
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "33e97e8d24ab",
-   "lang": "ro",
-   "title": "Cronologia dronelor care au lovit în Marea Neagră. Cum a ajuns războiul din Ucraina până în Portul Constanța",
-   "titles": {
-    "ro": "Cronologia dronelor care au lovit în Marea Neagră. Cum a ajuns războiul din Ucraina până în Portul Constanța",
-    "en": "A timeline of the drones that struck in the Black Sea. How the war in Ukraine reached the Port of Constanța",
-    "bg": "Хронология на дроновете, които нанесоха удари в Черно море. Как войната в Украйна стигна до пристанището в Констанца"
-   },
-   "summary": "Atacurile cu drone maritime si aeriene au schimbat radical situatia de securitate din bazinul Marii Negre, iar incidentele nu mai sunt limitate la zonele de conflict din apropierea Crimeei sau a ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/cronologia-dronelor-care-au-lovit-in-marea-neagra-cum-a-ajuns-razboiul-din-ucraina-pana-in-portul-constanta-961800.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-24T19:00:00Z",
-   "fetched": "2026-11-25T16:18:55Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/25/xplozie-drona.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.r-MTaN4jfiPIL49LyV4shA&pid=News",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "cb761b36bdbe",
-   "lang": "ro",
-   "title": "Cristela Georgescu, dată în judecată. De ce îi cere lichidatorul unei firme din Portul Constanța să returneze 40.000 de lei",
-   "titles": {
-    "ro": "Cristela Georgescu, dată în judecată. De ce îi cere lichidatorul unei firme din Portul Constanța să returneze 40.000 de lei",
-    "en": "Cristela Georgescu is being sued. Why is the liquidator of a company in the Port of Constanța demanding that she return 40,000 lei?",
-    "bg": "Кристела Георгеску е съдена. Защо ликвидаторът на фирма от пристанището в Констанца ѝ иска да върне 40 000 леи"
-   },
-   "summary": "Lichidatorul judiciar al unei societăți comerciale din Portul Constanța a deschis un proces împotriva Cristelei Georgescu, pentru recuperarea unei sume de 40.000 de lei. Banii au fost încasați de PFA- ...",
-   "url": "https://adevarul.ro/stiri-interne/evenimente/cristela-georgescu-data-in-judecata-de-ce-ii-2574390.html",
-   "source": "Adevărul",
-   "published": "2026-11-24T18:24:00Z",
-   "fetched": "2026-11-25T14:58:21Z",
-   "image": "https://cdn.adh.reperio.news/image-3/393c5b06-d8e5-400e-9b65-7ac5ecdc383f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UKHFRe5ItYL-HM0mIH1ihw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "Cotidianul",
-     "url": "https://www.cotidianul.ro/cristela-georgescu-chemata-in-judecata-lichidatorul-unei-firme-din-portul-constanta-doreste-recuperarea-a-40-000-de-lei/"
-    }
-   ]
-  },
-  {
-   "id": "20e4560f2ea2",
-   "lang": "ro",
-   "title": "VIDEO Moș Crăciuni și urși polari, eșuați din drumul spre România pe o plajă din Bulgaria după un atac cu drone. Figurinele au căzut dintr-o navă scufundată",
-   "titles": {
-    "ro": "VIDEO Moș Crăciuni și urși polari, eșuați din drumul spre România pe o plajă din Bulgaria după un atac cu drone. Figurinele au căzut dintr-o navă scufundată",
-    "en": "VIDEO: Father Christmases and polar bears, stranded on a beach in Bulgaria whilst en route to Romania following a drone attack. The figurines fell from a sunken ship",
-    "bg": "ВИДЕО: Дядо Коледа и полярни мечки, които са се озовали на плаж в България по пътя си към Румъния след атака с дронове. Фигурките са паднали от потънал кораб"
-   },
-   "summary": "Decorațiuni cu Moș Crăciun și urși polari au ieșit dintr-un container eșuat pe o plajă din Bulgaria. Decorațiunile aparțin unei firme din România și provin de pe o navă scufundată în Marea Neagră după ...",
-   "url": "https://www.profit.ro/stiri/life/video-mos-craciuni-si-ursi-polari-esuati-din-drumul-spre-romania-pe-o-plaja-din-bulgaria-dupa-un-atac-cu-drone-figurinele-au-cazut-dintr-o-nava-scufundata-23008883",
-   "source": "PROFIT.ro",
-   "published": "2026-11-24T17:46:00Z",
-   "fetched": "2026-11-26T08:08:14Z",
-   "image": "https://www.bing.com/th?id=ONUT.Uz617fgwU3LNz5s_YUl6Qw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uz617fgwU3LNz5s_YUl6Qw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQVmxHdGs1bEF3VHBkQW02Y3RfeEtNTEg3OHlUcHNfY2VZUFJ4Z3VvV2ZWd3BhTWFGb2NUQjZ2aHBCc0NkZzA4ZnoyMWxVY2htTmF2SnVOaWdNcGxpeFNlY1NuSEFPbFJIdEtocmIwNDVPMjFYa1lQbGFSbG1RaTlFZEJaVlNmc1d3NEZDekNkeElxRmJIWUhWTzc1M2JUME9jYk9KbFZHMWFqT2ZOb2xNU28tSHJqbFJ2YWhaZ2xfTFZNTXlyRGlZVGdOSDFsUFFkUVdGenQ4RnBnNGR4bTI5b1BucTBscGk2dmpkeHBRbkV0eEdWdWJXNVBLbnd5R3NaX3ROdVZtdnVHYlpJb2FBUlNMdV9fS1ByV0VBb2tGem83ajlXWlY0MF9rcU9kZ2ppcThHck1SeEV5RWloaExySUVoUmVBYlYta1E?oc=5"
-    },
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVdFLWdHVWQ2UEJXdVVaN0VDUDZ5cEtqbGpXZzBPN0Q1ZjNySTVZa1V4MFg0UzFoZHVpNnNRSkZOYnJlbTNPbC1FSkl0SWVNaUpSeU5DVUpUeWR2aUlOM0N5OFFJSUUtM1ZlMGJIcXN5M2RYOGU1dGhaay1aNkcwSW5MZkJUcDc5NjlWbzdHYmFwWXNpMExFckRaM3JDaEs4?oc=5"
-    },
-    {
-     "source": "Ziare.com",
-     "url": "https://ziare.com/razboi-ucraina/container-dulciuri-figurine-craciun-esuat-plaja-neagra-2049787"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://www.realitatea.net/stiri/extern/container-cu-decoratiuni-de-craciun-esuat-pe-o-plaja-la-marea-neagra-ar-proveni-de-pe-o-nava-atacata-cu-drone-3llyhv"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVnJEdHRseEVGVFV4c25sbWpuaENKX0toT2JYZHlNY191ZFMxLW1qcEhfQ2d6TkFNbU5QaWFySDEtcGVMNllHRVhfQ3gzVURLSG5CSUtVRmdTTTNTZWl2TVc1Z2p2WUplZ083cUc1MlpjdUFoWk5VRnZabDVsak02WjJDZXVCVW44OFFlZk5LRndIRmtNOXl4d3dZY2wzYXBzVXBPMlplRFVXc2dfOEJESm0zUHlOdlZFSlFFLTdmaldpSWtYNF9uU2MxZTNYRjZ3Znp6NU9pQW9JV0RfbUIzbVlPUXVXQlF2NjR5Rw?oc=5"
-    },
-    {
-     "source": "Ziare.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMC1SNTN6ZVRqdnhQeGlqNzh3ODMxT19WdkRSY1FBdEluVllYd0xRM21VSjBoZThPLTB2OTFVcHlVdVMxUXo2OHMxOEQyeEw1enRIejdiNDZXY1E5WVgyZmNaZVFuMGpoRnlfaHdJQnFVQ0NnWi13aWJLdDVkSnpSanFXT2xlTXk2X2ozUlVvZnZTSUlGYTI5ZnhVUdIBowFBVV95cUxNZGxzRmptNG5FamwwWm1wNXNheHZEZTdjTDZNRkY0c0JrQXlTN09Zbk5ZUkdMbFJIZkZYSzJUcWpMUXZQSEtLUFpKckVDN3RtXzlWS0ZIZmNQVV9pamRjZ01JazJDMXNkN0FUcXhZbDZUeThnOWxXWVpvTXd4WG1LdDlSdVJZLW9VS2pLcDg5blBfSlFlcFpzU1FUS1F1M3NXVGpv?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f93043e2678c",
-   "lang": "bg",
-   "title": "Румъния е била на крачка от военна конфронтация с Русия в Черно море",
-   "titles": {
-    "bg": "Румъния е била на крачка от военна конфронтация с Русия в Черно море",
-    "en": "Romania was on the brink of a military confrontation with Russia in the Black Sea",
-    "ro": "România a fost la un pas de o confruntare militară cu Rusia în Marea Neagră"
-   },
-   "summary": "Румъния е била на крачка от пряка военна конфронтация с Русия през август тази година, след като руски морски дрон, натоварен с експлозиви ...",
-   "url": "https://news.bg/konflikti/rumaniya-e-bila-na-krachka-ot-voenna-konfrontatsiya-s-rusiya-v-cherno-more.html",
-   "source": "News",
-   "published": "2026-11-24T17:42:00Z",
-   "fetched": "2026-11-25T14:08:21Z",
-   "image": "https://webnews.bg/uploads/images/32/6232/766232/1200x675.jpg?_=1781180554",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vFQpTV9JtOK3W1A3A6SvuA&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "d5c29f84252c",
-   "lang": "en",
-   "title": "Turkey is developing a mechanism for safe shipping in the Black Sea - logos-pres.md",
-   "titles": {
-    "en": "Turkey is developing a mechanism for safe shipping in the Black Sea - logos-pres.md",
-    "ro": "Turcia dezvoltă un mecanism pentru siguranța navigației în Marea Neagră - logos-pres.md",
-    "bg": "Турция разработва механизъм за безопасно корабоплаване в Черно море - logos-pres.md"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM09yM2Q0Q1Nrc2JxYWczZ1d2YUkwdk1UZGpVWG9KN1lHamZmX2FucnhWVmZUY1JzaWNXbXF6NUpPQlNMaWR0VHY4Yk5EemxadWkxYVo2R19zcnVsN1otUWVnN2dZUWhaZnhGakp0OVZreElvNGVheVVNaGtUeDBHTFJSZGVMWnJqLUZEUl90d2dNUGhYNG5vRmFqRkMwTFU?oc=5",
-   "source": "logos-pres.md",
-   "published": "2026-11-24T16:26:42Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "bde8a9386b39",
-   "lang": "en",
-   "title": "“Grain silos are full in Ukraine and Poland while people go hungry elsewhere”: UN calls for a Black Sea grain corridor to open",
-   "titles": {
-    "en": "“Grain silos are full in Ukraine and Poland while people go hungry elsewhere”: UN calls for a Black Sea grain corridor to open",
-    "ro": "„Silo-urile de cereale sunt pline în Ucraina și Polonia, în timp ce în alte părți oamenii suferă de foame”: ONU solicită deschiderea unui coridor pentru transportul cerealelor din Marea Neagră",
-    "bg": "„Зърнените силози в Украйна и Полша са пълни, докато на други места хората гладуват“: ООН призовава за откриването на зърнен коридор през Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbWtfdGR5a21EdXlMcFFHMkN2TVlGTDJKV2IwdWNRZFpnSnU0Y0hMT3dzalFrVlRVNlllMFlXSGVsTXBuQ2d2LU5IYVpvUUNGR3JxTVl3U3d1NkpBMUNlV25wX253NTNLQ29xY1NRWkh4Rk55UVJ0TGF3TF9aMi1HWjBmRWV1VEZrSUxoRTJzYlhycmVkZEhTUEMwUHFEOXlXSHhyZk1DeVlHelhDd05yWHF2YlJBM09yWHMtWi1TaGRRNUlMdnE3RnFyVVhTZWFNb05LTEk1ejA5WWo4NVNFcWVnTDNoaTRsN1FEaW1NSlVyQ2sxWUFhOGl1R05FdHJKTElBS3pwVUtHcm8zR3VkR1NHS3LSAZwCQVVfeXFMTUFfaWIxV200M0xPaUZQM0VmYllTdUhQY1lDQjVsS2NXYUhkZ1NHUlZJOFhXMEZHZXAyNUF3ME5SUjNGWHRNdG5rV3hHd2VKc1F1ajRWSmZIbk5xbW1aWTdBaUkzb0hsUUUxNGxzMXZlck1VcjNEMnd6NWZaWDVBdmhiS2prNnBLSjJfX2pINW1FYUQ5VEdOMTJZSFVDUGFBT2NZYmh5Yy1mUUo2cVJ5dkY0MXlKTlFXR05Bc3pSU2tCVkxwbmhPbzZfQ1B1MGZYZWFGR1AwN1RVYlRZV0RlWmZMTmI5UXB4QVBsNmlFRWNSTmlWMlF3N2V4TUJ3NTFvdzloT3c5dkZ3cXNmbDJyM3dDeTllSV83YWg5azg?oc=5",
-   "source": "Latifundist.com",
-   "published": "2026-11-24T16:00:06Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
    ],
    "places": [],
    "also": [],

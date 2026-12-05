@@ -693,6 +693,19 @@
    "name": "GOLDEN SUCCESSFUL 82",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-05T09:05:03Z",
+   "dir": "out",
+   "mmsi": "273127330",
+   "imo": "9332834",
+   "name": "SPESSARTIN",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
