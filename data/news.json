@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:57:12Z",
+ "updated": "2026-12-05T23:54:41Z",
  "items": [
   {
    "id": "06dc72483622",
@@ -149,36 +149,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMm5JLUFHM0phTDl0RFZ1OWUyS2o2Uy1HcFlQOWY4QjFrSHo1YlhockFmMkVybTc4cjMya1lzaV9NeUxRRzF0UkszamZzeXB6TGJNUktLOTlPeC1kM1dlREdwWDNhSlFPUDV3UHRYcE5mYmdQcG1UY0ZxTlVjLW1NY1VsTmNGZlRfYlhlYnkzQk10LVpyYm96b2Z3eVZ3dGYwSDRsaVo0NEc2LWYxY1huN0lhUlJZYk9TZ3Q0T1ljaGgxUXpPbWVJZmNocmVsR09Za0hVLXE3TmxzWkVKTVZzOW9MTGRRVlhYejZleWI3SjdDV1pob3BhbVZHOFVDOC1WaGlnalUxUG9idnlFUWpYNzlsN2tEdUg3XzZfRjBXZ1cxQUJXaTUwYXVyRVY2cGFsdy1FT0k4WWhuQzhmLW5QazVpMEtDOWVwOUZr?oc=5",
-   "source": "Делник БГ",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-05T22:52:49Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -514,31 +484,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-05T22:52:49Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -1263,6 +1208,10 @@
     {
      "source": "ssbulten",
      "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-romania-bulgaria-chiefs-of-staff-meet-in-ankara-on-black-sea-security-and-mine-clearance-cooperation--32159"
+    },
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3423384/"
     }
    ],
    "img_tried": true,
@@ -2507,37 +2456,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-05T22:52:49Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -4305,6 +4223,30 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e7e34ccb3ce9",
+   "lang": "en",
+   "title": "No longer Hormuz, now the 'Black Sea' the most dangerous sea route! Attacks on ships add to the anxiety",
+   "titles": {
+    "en": "No longer Hormuz, now the 'Black Sea' the most dangerous sea route! Attacks on ships add to the anxiety",
+    "ro": "Nu mai este Hormuz, ci „Marea Neagră” este acum cea mai periculoasă rută maritimă! Atacurile asupra navelor sporesc îngrijorarea",
+    "bg": "Вече не е Хормуз, а „Черно море“ е най-опасният морски маршрут! Атаките срещу кораби засилват тревогата"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTWwyMGNmNkNXdGY2NE1rSENOdUtWR0FzTGtST0tGYmFoWTZZT1BPYVVwejVhYVpWcnh0TF9ibzRTejk3S2JSUEhTUVJxMDhNNm4yOS1WQjZpbDRBTUR3RkVBQmpsOFhRMlRqN3NYSy1ZWS1ZRlNNS21ZME5NNjY5Q050XzJEbWRvNmFsYjRWZVdIYTVoWVpLNDJVVDAzc3l6UHc3SGExUlo4d1JJaGc3bko4SmNENWJWazhBRHJBdFktUmc1?oc=5",
+   "source": "Speaks Media",
+   "published": "2026-12-02T02:30:33Z",
+   "fetched": "2026-12-05T23:51:16Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11279,6 +11221,56 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.1Wd0xak_Pzq9XHjp1MOVaA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d92f5fa8fdf6",
+   "lang": "en",
+   "title": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
+   "titles": {
+    "en": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
+    "ro": "Blocada porturilor de la Marea Neagră ar putea costa Ucraina 9,8 miliarde de dolari în 2027, potrivit unui studiu",
+    "bg": "Според проучване блокадата на пристанищата на Черно море може да струва на Украйна 9,8 милиарда долара през 2027 г."
+   },
+   "summary": "A year-long blockade of Ukraine's three major Black Sea ports could reduce the country's gross domestic product (GDP) by 4.1%, according to an economic assessment by the Center for Transport ...",
+   "url": "https://finance.yahoo.com/economy/articles/black-sea-port-blockade-could-170750098.html",
+   "source": "Yahoo Finance",
+   "published": "2026-11-25T09:07:00Z",
+   "fetched": "2026-12-05T23:51:16Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6cb0e0f731604f5a559a87b5baf7792f5560ec20c28730f004c71d8a97cdda8a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkyiv_independent_articles_496%2Fc77cd822cdd8b7bc766abdc4ff4891f6.jpg_up.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "eec06c2d2fcc",
+   "lang": "en",
+   "title": "Christmas decorations found in washed up container from ship hit by drones off Bulgaria’s Black Sea coast",
+   "titles": {
+    "en": "Christmas decorations found in washed up container from ship hit by drones off Bulgaria’s Black Sea coast",
+    "ro": "Decorațiuni de Crăciun găsite într-un container eșuat pe țărm, provenind de la o navă lovită de drone în largul coastei bulgare a Mării Negre",
+    "bg": "Коледни украшения, открити в изхвърлен на брега контейнер от кораб, ударен от дронове край българското Черноморие"
+   },
+   "summary": "More than 80 boxes containing Christmas ornaments and decorations were found, with an estimated value of €50,000. #EuropeNews ...",
+   "url": "https://www.euronews.com/2026/11/25/christmas-decorations-found-in-washed-up-container-from-ship-hit-by-drones-off-bulgarias-b",
+   "source": "Euronews",
+   "published": "2026-11-25T06:43:00Z",
+   "fetched": "2026-12-05T23:51:16Z",
+   "image": "https://images.euronews.com/articles/stories/10/00/75/35/1200x675_cmsv2_8f4f1294-0cdb-5ae5-b3db-ff14c13702ed-10007535.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
     "shipping"
    ],
    "places": [],
