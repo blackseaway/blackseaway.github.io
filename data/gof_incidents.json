@@ -1385,6 +1385,20 @@
    "lat": 59.7305,
    "detail": "no AIS for 397 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273129920-1796440361",
+   "type": "ENTRY_RED",
+   "t": "2026-12-05T03:12:53Z",
+   "mmsi": "273129920",
+   "imo": "9368235",
+   "name": "RAUKHTOPAZ",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.7495,
+   "lat": 59.6247,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }

@@ -601,6 +601,50 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T03:12:44Z",
+   "dir": "in",
+   "mmsi": "355170000",
+   "imo": "9270907",
+   "name": "NAB BULKER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-05T03:12:41Z",
+   "dir": "in",
+   "mmsi": "273129920",
+   "imo": "9368235",
+   "name": "RAUKHTOPAZ",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-05T03:12:40Z",
+   "dir": "out",
+   "mmsi": "219222000",
+   "imo": "9432866",
+   "name": "KATTEGAT",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T03:12:43Z",
+   "dir": "out",
+   "mmsi": "613467601",
+   "imo": "9332028",
+   "name": "GRIF",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
