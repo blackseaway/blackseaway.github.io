@@ -684,6 +684,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T06:14:01Z",
+   "dir": "in",
+   "mmsi": "636017109",
+   "imo": "9174634",
+   "name": "GOLDEN SUCCESSFUL 82",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
