@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-05T12:03:01Z",
+ "updated": "2026-12-05T13:16:20Z",
  "items": [
+  {
+   "id": "c0b8f9eedc15",
+   "lang": "bg",
+   "title": "Москва съобщи за нападение над кораб в Черно море",
+   "titles": {
+    "bg": "Москва съобщи за нападение над кораб в Черно море",
+    "en": "Moscow has reported an attack on a ship in the Black Sea",
+    "ro": "Moscova a anunțat un atac asupra unei nave în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkRDYy1aaUtraWpDZFhyZ2JzVzBNNUVFVFlpa08xdmxmM2tzWEVOYjhkLXNuYnRKUjFfSjFwaG8yNXV5aEtNSm8yeGxVWnNRSF9XSTJUZVNvanBRMHM3SC1lVXo2TWpPNElPNnF4ejNTTndWZGNheXhiSWVzZG1lM2ctVjFHNWpKMU9WbEQ1anRGeE45d3Vn?oc=5",
+   "source": "Ruse news",
+   "published": "2026-12-05T12:41:02Z",
+   "fetched": "2026-12-05T13:12:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "adce12d41e85",
+   "lang": "en",
+   "title": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov",
+   "titles": {
+    "en": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov",
+    "ro": "O mare pustie. Cum a reușit Ucraina să blocheze transportul maritim rus în Marea Neagră și în Marea Azov",
+    "bg": "Празно море. Как Украйна спря руското корабоплаване в Черно море и Азовско море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZUVjWmpDVFl4bXhRWDhrV3hvT2UtaWhhZnFhUTg2UEgzZGJFRFc1b2NVMERHVkF1U01RWUZlV2hweVNHdUhESmVGcVZsWEx4Ni1pdkwzMERULW12NTNJ?oc=5",
+   "source": "Texty.org.ua",
+   "published": "2026-12-05T10:17:00Z",
+   "fetched": "2026-12-05T13:12:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "35ae74329d42",
    "lang": "bg",
@@ -49,65 +95,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f3f2215db630",
-   "lang": "bg",
-   "title": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
-   "titles": {
-    "bg": "Напрежение в Черно море: Русия удари кораб с пратка за украинската армия",
-    "en": "Tensions in the Black Sea: Russia strikes a ship carrying supplies for the Ukrainian army",
-    "ro": "Tensiuni în Marea Neagră: Rusia a lovit o navă care transporta provizii pentru armata ucraineană"
-   },
-   "summary": "Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, превозващ стоки за украинската армия, като това е станала югозападно от украинския пристанищен ...",
-   "url": "https://news.bg/konflikti/naprezhenie-v-cherno-more-rusiya-udari-korab-s-pratka-za-ukrainskata-armiya.html",
-   "source": "News.bg",
-   "published": "2026-12-05T02:06:00Z",
-   "fetched": "2026-12-05T11:58:33Z",
-   "image": "https://webnews.bg/uploads/images/59/8359/788359/1200x675.jpg?_=1795775957",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.pSKuFn3YkZd7KkioBBdv_g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "marica.bg",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MNIBmwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MA?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0a6c736bc72a",
-   "lang": "bg",
-   "title": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
-   "titles": {
-    "bg": "Русия: Ударихме кораб в Черно море с военни товари за Украйна",
-    "en": "Russia: We struck a ship in the Black Sea carrying military supplies for Ukraine",
-    "ro": "Rusia: Am lovit o navă în Marea Neagră care transporta încărcături militare destinate Ucrainei"
-   },
-   "summary": "Руски военни са нанесли удар по кораб, превозващ военна техника и стоки с двойно предназначение за украинската армия. Това е станало в Черно море, югозападно от пристанищния град Одеса, съобщи руското ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24056364",
-   "source": "24 Часа",
-   "published": "2026-12-05T01:44:00Z",
-   "fetched": "2026-12-05T11:58:33Z",
-   "image": "https://cache2.24chasa.bg/Images/Cache/376/IMAGE_24056376_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zbP5t8D_NE2SRS5wZxNkig&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -208,6 +195,31 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZmxhR1NKbm5nUkt1aHJsZklDd2xSSWtBWWJZdTdqZjUwdlRsYy1LSEpMLUxVZkhXMjRZTHFiSFE0VjluczFBMHpvR0t5azlESnZVeXNGTHFRbEo5T1Q2ODZxSHNYNkVp?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-05T13:12:00Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -407,6 +419,18 @@
     {
      "source": "БТА",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWdhOVF0d2JJNXBfdGttUlFfYWpUaWhoajd6dkJHejZ3N3dobC03SWR5dmZIM09kNnBlTXFoQUpZR3VoMllsdU13dG8tMy0zbXY2NHlDTFlnajhPRXNoSnVySXQzeVhicnJKaktfRHhVbk5qWEpaVTNqN2l5LUVpZkR1bGtaOGl3S2NmOHIzY0NNU3VGMU9yaXI3ekpoYzVaTEUtaHVhZzhxcVlQM1ZzaWlJY2R6eUNqSnB1b1E0c0VHUDZWUHc?oc=5"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24056364"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.bg/konflikti/naprezhenie-v-cherno-more-rusiya-udari-korab-s-pratka-za-ukrainskata-armiya.html"
+    },
+    {
+     "source": "marica.bg",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MNIBmwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MA?oc=5"
     }
    ],
    "img_tried": true,
@@ -1979,6 +2003,45 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия порази два товарни кораба в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-05T13:12:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11171,55 +11234,6 @@
    "places": [
     "danube"
    ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "ce4e7c104d30",
-   "lang": "en",
-   "title": "Maritime drones threaten global trade: from the Mediterranean to the Black Sea, the threat to commercial vessels is growing",
-   "titles": {
-    "en": "Maritime drones threaten global trade: from the Mediterranean to the Black Sea, the threat to commercial vessels is growing",
-    "ro": "Dronele maritime pun în pericol comerțul mondial: de la Marea Mediterană până la Marea Neagră, amenințarea la adresa navelor comerciale este din ce în ce mai mare",
-    "bg": "Морските дронове заплашват световната търговия: от Средиземно море до Черно море заплахата за търговските кораби нараства"
-   },
-   "summary": "Dronët detarë pa pilot po shndërrohen në një kërcënim gjithnjë e më serioz për sigurinë detare dhe ekonominë botërore. Nga Mesdheu në Detin e Zi dhe deri në Gjirin e Finlandës, këto mjete po përdoren ...",
-   "url": "https://albeu.com/english/maritime-drones-threaten-global-trade-from-the-mediterranean-to-the-black-sea-the-threat-to-commercial-vessels-is-growing/1115116/",
-   "source": "Albeu.com",
-   "published": "2026-11-25T01:39:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://i0.wp.com/albeu.com/wp-content/uploads/2026/11/repost-1795594792221-jgtiv.webp?fit=1435%2C808&ssl=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.t1Iqu-9XSvOAvSISWjx5Qw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "da9dad1a35a6",
-   "lang": "en",
-   "title": "Chinese envoy calls for protecting Black Sea shipping",
-   "titles": {
-    "en": "Chinese envoy calls for protecting Black Sea shipping",
-    "ro": "Ambasadorul chinez face apel la protejarea transportului maritim pe Marea Neagră",
-    "bg": "Китайският посланик призовава за защита на корабоплаването в Черно море"
-   },
-   "summary": "VLADYSLAV MUSIIENKO/AFP] China called for the protection of civilian infrastructure and commercial shipping on Monday amid escalating hostilities in the Ukraine conflict, warning that disruptions to ...",
-   "url": "https://www.chinadaily.com.cn/a/202611/25/WS6b063a83e4b03ebf8519e866.html",
-   "source": "China Daily",
-   "published": "2026-11-25T01:31:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://img2.chinadaily.com.cn/images/202611/25/6b063a83e4b03ebf74645d8e.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XtHU1MqzXskCy8gmaGmb6A&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
    "img_tried": true,
    "img_checked": true,
    "also": []
