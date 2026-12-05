@@ -1413,6 +1413,20 @@
    "lat": 59.8341,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273250830-20792",
+   "type": "COURSE_RU",
+   "t": "2026-12-05T05:18:18Z",
+   "mmsi": "273250830",
+   "imo": "9312884",
+   "name": "KEMEROVO",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1984,
+   "lat": 59.9255,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

@@ -645,6 +645,45 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T05:17:39Z",
+   "dir": "out",
+   "mmsi": "273335920",
+   "imo": "9503304",
+   "name": "GENERAL SKOBELEV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T05:17:39Z",
+   "dir": "out",
+   "mmsi": "636018830",
+   "imo": "9826897",
+   "name": "AREIOS",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-05T05:17:40Z",
+   "dir": "out",
+   "mmsi": "257550000",
+   "imo": "9854466",
+   "name": "SALTSTRAUM",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

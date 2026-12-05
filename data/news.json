@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:17:28Z",
+ "updated": "2026-12-05T05:17:30Z",
  "items": [
   {
    "id": "0b9322c1e884",
@@ -341,42 +341,6 @@
    "img_checked": true
   },
   {
-   "id": "a70a0883d3b6",
-   "lang": "ro",
-   "title": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
-   "titles": {
-    "ro": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
-    "en": "Attacks in the Black Sea are jeopardising global food supplies",
-    "bg": "Атаките в Черно море застрашават световните запаси от храна"
-   },
-   "summary": "Peste 600 de atacuri asupra navelor și porturilor din Marea Neagră blochează exporturile de cereale și amenință securitatea alimentară.",
-   "url": "https://www.cotidianul.ro/atacurile-din-marea-neagra-pun-in-pericol-rezervele-globale-de-alimente/",
-   "source": "Cotidianul",
-   "published": "2026-12-04T10:02:00Z",
-   "fetched": "2026-12-05T03:07:40Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/atac-nave-marea-neagra.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zazUwjVen-bmOUnhx1FH4g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5"
-    },
-    {
-     "source": "Cotidianul RO",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVN1S0lWOFItc2lCVkFWTVlQYUc5ejJYb3ZwVmtZR1QzODYxNERIdEtVUF9kczI3N3c0RDdfcElZcERVS0tzMjF3ajQ1bG8yZzlWWmtTaVhENjZOZHAyMmctMHB5Vmw3eG5Hb1JRZDhybU1XMlhpWTFLdnVCcUxueVdBT3BVTnVUek55N2hRMWw1STJnM3NXaUdRaXYwaVU?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "dd50ebc078ba",
    "lang": "ro",
    "title": "Confiscarea navei Eventin și o întâlnire: Der Spiegel dezvăluie că șeful Poliției germane a mers într-o vizită secretă la Moscova",
@@ -683,6 +647,43 @@
     {
      "source": "Splash247",
      "url": "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "4d34887f7ec9",
+   "lang": "en",
+   "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+   "titles": {
+    "en": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+    "ro": "Atacurile asupra transportului maritim din Marea Neagră pun în pericol aprovizionarea globală cu alimente",
+    "bg": "Атаките срещу корабоплаването в Черно море застрашават световните доставки на храни"
+   },
+   "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+   "source": "The New York Times",
+   "published": "2026-12-04T03:20:00Z",
+   "fetched": "2026-12-05T05:14:02Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/atac-nave-marea-neagra.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.py8VQf-9a9edfx6lvR7cFA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/atacurile-din-marea-neagra-pun-in-pericol-rezervele-globale-de-alimente/"
+    },
+    {
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5"
+    },
+    {
+     "source": "Cotidianul RO",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVN1S0lWOFItc2lCVkFWTVlQYUc5ejJYb3ZwVmtZR1QzODYxNERIdEtVUF9kczI3N3c0RDdfcElZcERVS0tzMjF3ajQ1bG8yZzlWWmtTaVhENjZOZHAyMmctMHB5Vmw3eG5Hb1JRZDhybU1XMlhpWTFLdnVCcUxueVdBT3BVTnVUek55N2hRMWw1STJnM3NXaUdRaXYwaVU?oc=5"
     }
    ],
    "img_checked": true
@@ -1463,7 +1464,9 @@
    "lang": "bg",
    "title": "site.btaГермания предприема мерки срещу „сенчестия флот“ на Русия, заяви вътрешният министър ...",
    "titles": {
-    "bg": "site.btaГермания предприема мерки срещу „сенчестия флот“ на Русия, заяви вътрешният министър ..."
+    "bg": "site.btaГермания предприема мерки срещу „сенчестия флот“ на Русия, заяви вътрешният министър ...",
+    "en": "site.btaGermany is taking measures against Russia’s ‘shadow fleet’, the interior minister said ...",
+    "ro": "site.bta Germania ia măsuri împotriva „flotei fantomă” a Rusiei, a declarat ministrul de interne ..."
    },
    "summary": "Германия предприема мерки срещу корабите от „сенчестия флот“ на Русия в Балтийско море, доколкото това е позволено от закона, заяви днес германският министър на вътрешните работи Александер Добринт, ц ...",
    "url": "https://www.bta.bg/bg/news/world/1260625-germaniya-predpriema-merki-sreshtu-senchestiya-flot-na-rusiya-zayavi-vatreshn",
@@ -1694,7 +1697,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия е поразила два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -1998,7 +2003,9 @@
    "lang": "en",
    "title": "Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says",
    "titles": {
-    "en": "Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says"
+    "en": "Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says",
+    "ro": "Condițiile meteorologice de iarnă ar putea reduce cu un sfert exporturile rusești de cereale prin porturile baltice, afirmă Sovecon",
+    "bg": "Зимните метеорологични условия могат да намалят руския износ на зърно през балтийските пристанища с една четвърт, сочи Sovecon"
    },
    "summary": "Grain shipments through ​Russia's northwestern ports could fall by between 20% and 25% over the winter months as ice ‌disrupts navigation in the Baltic Sea, according to analysts at Sovecon.",
    "url": "https://www.reuters.com/business/energy/winter-weather-may-cut-russian-grain-exports-via-baltic-ports-by-quarter-sovecon-2026-12-03/",
