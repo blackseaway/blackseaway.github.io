@@ -847,6 +847,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-05T19:03:20Z",
+   "dir": "out",
+   "mmsi": "511102003",
+   "imo": "9140841",
+   "name": "GANT",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:59:10Z",
+ "updated": "2026-12-05T19:03:41Z",
  "items": [
   {
    "id": "d11518fb7e3e",
@@ -204,6 +204,32 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "02eb74c301ed",
+   "lang": "bg",
+   "title": "Борисов с обрат за ОИК-Варна и критики към властта: \"Черно море се е превърна в пиратско\"",
+   "titles": {
+    "bg": "Борисов с обрат за ОИК-Варна и критики към властта: \"Черно море се е превърна в пиратско\"",
+    "en": "Borisov makes a U-turn on the Varna Electoral Commission and criticises the authorities: “The Black Sea has turned into a pirate’s den”",
+    "ro": "Borisov revine cu o declarație privind Comisia Electorală Interregională din Varna și critică autoritățile: „Marea Neagră s-a transformat într-o zonă de piraterie”"
+   },
+   "summary": "Лидерът на ГЕРБ заяви, че избирателната комисия е изпълнила закона при отстраняването на Благомир Коцев, и разкритикува управляващите за действията им по отношение на морската сигурност.",
+   "url": "https://dnes.dir.bg/politika/borisov-nyama-da-iska-ostavki-v-oik-varna-kato-premier-ne-bih-dopusnal-potapyane-na-korabi",
+   "source": "Dnes.dir.bg",
+   "published": "2026-12-05T01:47:00Z",
+   "fetched": "2026-12-05T18:59:56Z",
+   "image": "https://static.dir.bg/uploads/images/2026/12/05/3054908/800x480.jpg?_=1796495666",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hIn5xhPPrF_KEOmzLf5-mA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "varna"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -428,6 +454,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-05T18:59:56Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -993,7 +1044,9 @@
    "lang": "ro",
    "title": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
    "titles": {
-    "ro": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța"
+    "ro": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
+    "en": "Another ship attacked by drones in the Black Sea! The vessel was heading for the port of Constanța",
+    "bg": "Още един кораб, атакуван с дронове, в Черно море! Корабът се е насочвал към пристанището в Констанца"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEpjWkhkM0l6Y0J2NDhjbFNsS09SUlIySmQ3ekNCbHN0eU40RkphUXFCY0hXRG1GZWx1TXkycTdnWER2bUFXRkhhRUpkVXg3cEREaFFLY19JeUM3UjFCTjlZOHVBYWFNMnNMV0tpaHRJcWNFZWFUQlN2WXY0Nk1keHNrdkg3Q0llU1llWnBVazk2aDZmeGhucHQ2YzZzRUtpZE5qUmRwRlNaUUpTcVhkNTVOR3ZfZ9IBuwFBVV95cUxPMUJCdHh0X1Q0ci0zNHRXd09oWlRtZWN1a2F0UjlRZjVpaElLb3FYb20wOFhwODR4WW1Yckt5VFQ3d3hoektpbkN3RkFWbUM4TGY2TjR6UGd4cEdPNFF3amIzR1hYYktJNUdrWkZncnRTcVpzSzFkRm03bUNoQXJodFNKbHc0cWdQR1dYdGJCQ3dYY1J2QXQwZV9sT0R5akx1RWNEbVd6RUxpaGpZQ29ESU02UDUyam9NaE1B?oc=5",
@@ -2362,7 +2415,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -11216,57 +11271,6 @@
      "url": "https://ua.news/en/world/bolgariia-rozpochala-masshtabni-navchannia-aviatsiyi-ta-flotu-na-tli-rosiiskikh-atak"
     }
    ]
-  },
-  {
-   "id": "9461620ad31a",
-   "lang": "en",
-   "title": "Russia’s Grip On Crimea Much Weaker After Key Waterways Blocked",
-   "titles": {
-    "en": "Russia’s Grip On Crimea Much Weaker After Key Waterways Blocked",
-    "ro": "Controlul Rusiei asupra Crimeei s-a slăbit considerabil după blocarea principalelor căi navigabile",
-    "bg": "Влиянието на Русия върху Крим значително отслабна след блокирането на ключови водни пътища"
-   },
-   "summary": "Ukraine’s major attack on the Kerch Bridge, combined with a less-reported October strike on a bridge over the Don River, has effectively cut off the Sea of Azov. This makes it much harder for Russia to resupply Crimea. 8 years ago, on the 25th November 2018, Russia blocked the waterway under the…",
-   "url": "https://www.navalnews.com/naval-news/2026/11/kerch-bridge-attack-sea-of-azov-crimea/",
-   "source": "Naval News",
-   "published": "2026-11-25T09:29:00Z",
-   "fetched": "2026-11-26T10:18:45Z",
-   "image": "https://www.navalnews.com/wp-content/uploads/2026/11/Crimea-Isolated.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "kerch",
-    "crimea"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d92f5fa8fdf6",
-   "lang": "en",
-   "title": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
-   "titles": {
-    "en": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
-    "ro": "Blocada porturilor de la Marea Neagră ar putea costa Ucraina 9,8 miliarde de dolari în 2027, potrivit unui studiu",
-    "bg": "Според проучване блокадата на черноморските пристанища може да струва на Украйна 9,8 милиарда долара през 2027 г."
-   },
-   "summary": "A year-long blockade of Ukraine's three major Black Sea ports could reduce the country's gross domestic product (GDP) by 4.1%, or $9.8 billion, in 2027, according to an economic assessment by the ...",
-   "url": "https://www.msn.com/en-us/money/economy/black-sea-port-blockade-could-cost-ukraine-9-8-billion-in-2027-study-says/ar-AA2idRGo",
-   "source": "The Kyiv Independent on MSN",
-   "published": "2026-11-25T09:07:50Z",
-   "fetched": "2026-11-25T19:01:54Z",
-   "image": "https://www.bing.com/th?id=ONUT.X1RvnMWP--oO-utN0FhNgg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.X1RvnMWP--oO-utN0FhNgg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
   }
  ]
 }
