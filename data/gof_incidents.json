@@ -1315,6 +1315,20 @@
    "lat": 59.4402,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273273370-20792",
+   "type": "COURSE_RU",
+   "t": "2026-12-05T00:04:41Z",
+   "mmsi": "273273370",
+   "imo": "9418482",
+   "name": "MERIDIAN",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3681,
+   "lat": 59.9515,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
