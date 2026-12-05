@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:14:38Z",
+ "updated": "2026-12-05T07:25:35Z",
  "items": [
   {
    "id": "0b9322c1e884",
@@ -338,6 +338,57 @@
     "crimea"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "940232ffbca5",
+   "lang": "ro",
+   "title": "Planul aprobat de Luca Niculescu pentru Marea Neagră: Cum vrea statul să modernizeze Portul Constanța",
+   "titles": {
+    "ro": "Planul aprobat de Luca Niculescu pentru Marea Neagră: Cum vrea statul să modernizeze Portul Constanța",
+    "en": "Luca Niculescu’s approved plan for the Black Sea: How the government intends to modernise the Port of Constanța",
+    "bg": "Одобреният от Лука Никулеску план за Черно море: Как държавата възнамерява да модернизира пристанището в Констанца"
+   },
+   "summary": "Premierul Luca Niculescu a semnat decizia prin care Cancelaria preia coordonarea marilor proiecte din portul Constanța pentru atragerea de fonduri ...",
+   "url": "https://www.dcnews.ro/planul-aprobat-luca-niculescu-marea-neagra-portul-constanta_1100709.html",
+   "source": "DCNews",
+   "published": "2026-12-04T10:31:00Z",
+   "fetched": "2026-12-05T07:21:22Z",
+   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/05/planul-aprobat-luca-niculescu-marea-neagra-portul-constanta-5473947.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uczWrM6vvMYY-DycEIBTsg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "557685f091ed",
+   "lang": "bg",
+   "title": "Отлив на туристи преди сезона: Десетки резервации падат заради атаките в Черно море",
+   "titles": {
+    "bg": "Отлив на туристи преди сезона: Десетки резервации падат заради атаките в Черно море",
+    "en": "Pre-season drop in tourist numbers: Dozens of bookings cancelled due to the attacks in the Black Sea",
+    "ro": "Exodul turiștilor înainte de începerea sezonului: Zeci de rezervări sunt anulate din cauza atacurilor din Marea Neagră"
+   },
+   "summary": "Ранните записвания за лятна почивка на море започват още през зимата с по-изгодни цени. Тази година обаче хотелиерите отчитат сериозен отлив на резервации заради новините за атаките в Черно море. В ...",
+   "url": "https://btvnovinite.bg/predavania/tazi-sabota-i-nedelia/otliv-na-turisti-predi-sezona-desetki-rezervacii-padat-zaradi-atakite-v-cherno-more.html",
+   "source": "bTV Новините",
+   "published": "2026-12-04T09:49:00Z",
+   "fetched": "2026-12-05T07:21:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1067,7 +1118,12 @@
     "grain"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3422013/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1690,6 +1746,45 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия порази два товарни кораба в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-05T07:21:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWJoMGxjdzJQekhvUERHd1FsOVNhcmd2WWFzWEV1ZlZpTnZOSWFUdEdOdWlYcHVSc1FESl9yTGt0bTVlM1hpOTYwRk9jUmNWMmtJN1k1aUdjRjJ1ZlY0OW52Ym5xdzVSY1pZdFBZNnBzQUJxV1p4SWRWemNkX1dRRlFOdGdfZ2NSdEpBaFVRaE50UFBDZlFHMGxB?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -5495,6 +5590,29 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "565a178c9aec",
+   "lang": "bg",
+   "title": "Русия е поразила плавателен съд в Черно море, превозващ стоки за украинската армия",
+   "titles": {
+    "bg": "Русия е поразила плавателен съд в Черно море, превозващ стоки за украинската армия",
+    "en": "Russia has struck a vessel in the Black Sea carrying supplies for the Ukrainian army",
+    "ro": "Rusia a lovit o navă în Marea Neagră, care transporta mărfuri pentru armata ucraineană"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXNqaXJIb3pEdkVVakNfSTgyc0xfa3JXaUg5N2RkVTJZUzh5d0VWUzZyVG1WOHk5NVp6S1JBTW5Ea0NSZmNRMi1qQm9OM2hCdWZHQnJRSlFEZ0lGYk1Oc3RhZEhjZ010RFVIeHVwVzBoSWF0LVZ6b3RsQ3FiSkg1Q2FIX2tCM3RnODRMQm16NEhwTm1MUGxMMGQ4ejlKMWZVTGdBUDhPYTR5bjNNQlBQbFNhMEx3ZUtNV3hscldlRjcwOGtybFNydUJGM3YtY2J6?oc=5",
+   "source": "bTV Новините",
+   "published": "2026-11-30T15:15:00Z",
+   "fetched": "2026-12-05T07:21:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11116,119 +11234,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b9aa04423000",
-   "lang": "en",
-   "title": "Insurance costs for Black Sea merchant ships surge",
-   "titles": {
-    "en": "Insurance costs for Black Sea merchant ships surge",
-    "ro": "Costurile asigurărilor pentru navele comerciale din Marea Neagră cresc vertiginos",
-    "bg": "Разходите за застраховка на търговските кораби в Черно море се увеличават значително"
-   },
-   "summary": "The cost of hull insurance for ships – excluding third-party liability and war-risk cover – has increased by more than 50% for vessels operating on the Danube and in the Black Sea waters where ...",
-   "url": "https://www.romania-insider.com/business/insurance-costs-black-sea-merchant-ships-surge",
-   "source": "Romania Insider",
-   "published": "2026-11-24T15:59:00Z",
-   "fetched": "2026-11-25T13:57:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.2ITGqTYSuPixqkP7EsomSQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2ITGqTYSuPixqkP7EsomSQ&pid=News",
-   "topics": [
-    "shipping",
-    "insurance",
-    "prices"
-   ],
-   "places": [
-    "danube"
-   ],
-   "img_tried": true,
-   "img_checked": true,
-   "also": [
-    {
-     "source": "beinsure",
-     "url": "https://beinsure.com/news/black-sea-and-danube-marine-insurance-costs-surge/"
-    },
-    {
-     "source": "Beinsure",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3QwdndlX1IwTEQwNFp1dWNhdjh4OXR4T0VJUnhmRWFWVUoxUHZuTXdQTkdMcXdkMmV3cTc4Z28xY3ZyTEprdWdTeEZxc2JUZzdNallELWtzdE53MXdSTzMtNERTN3hKTUJDOVA0YVlrckVOX0wyV1hub3hJekNBc3BB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "236882b91610",
-   "lang": "en",
-   "title": "All 12 Crew Members Rescued After Cargo Ship Sinks in the Black Sea Near Bulgaria",
-   "titles": {
-    "en": "All 12 Crew Members Rescued After Cargo Ship Sinks in the Black Sea Near Bulgaria",
-    "ro": "Toți cei 12 membri ai echipajului au fost salvați după ce o navă de marfă s-a scufundat în Marea Neagră, în apropierea Bulgariei",
-    "bg": "Всички 12 члена на екипажа бяха спасени след потъването на товарен кораб в Черно море край България"
-   },
-   "summary": "All 12 crew members of the cargo ship BETUL 8, which sank in Bulgaria's exclusive economic zone in the Black Sea, have been rescued, the Bulgarian National Radio (BNR) reported, citing the conclusion ...",
-   "url": "https://www.novinite.com/articles/241624/All+12+Crew+Members+Rescued+After+Cargo+Ship+Sinks+in+the+Black+Sea+Near+Bulgaria",
-   "source": "Novinite",
-   "published": "2026-11-24T15:59:00Z",
-   "fetched": "2026-11-26T06:42:36Z",
-   "image": "https://www.novinite.com/media/images/2026-11/photo_verybig_241624.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "img_tried": true,
-   "img_checked": true,
-   "also": []
-  },
-  {
-   "id": "3219a9dcb886",
-   "lang": "en",
-   "title": "Filipino seafarers of sunken tanker in Black Sea set to return home",
-   "titles": {
-    "en": "Filipino seafarers of sunken tanker in Black Sea set to return home",
-    "ro": "Marinarii filipinezi de pe petrolierul scufundat în Marea Neagră se pregătesc să se întoarcă acasă",
-    "bg": "Филипинските моряци от потъналия танкер в Черно море се готвят да се приберат у дома"
-   },
-   "summary": "NINETEEN Filipino seafarers of the struck and sunken MT Gas Husky in the Black Sea are set to return to the Philippines on Nov. 26, following the arrangement of their travel documents.",
-   "url": "https://www.manilatimes.net/2026/11/25/business/maritime/filipino-seafarers-of-sunken-tanker-in-black-sea-set-to-return-home/2476933",
-   "source": "The Manila Times",
-   "published": "2026-11-24T15:59:00Z",
-   "fetched": "2026-12-04T08:13:06Z",
-   "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SwOGYNMyw1Hc86fBkLijOg&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "14513b28d761",
-   "lang": "en",
-   "title": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
-   "titles": {
-    "en": "Ships anchored off Russia’s Ust-Luga port appear hundreds of kilometres inland on tracking maps",
-    "ro": "Navele ancorate în largul portului rus Ust-Luga apar pe hărțile de urmărire la sute de kilometri în interiorul țării",
-    "bg": "Корабите, закотвени край руското пристанище Уст-Луга, се появяват на картите за проследяване на стотици километри навътре в сушата"
-   },
-   "summary": "On 18 October, 18 commercial ships near Russia’s Ust-Luga port appeared 120–360 kilometres inland in a suspected case of GPS spoofing.",
-   "url": "https://estonianworld.com/security/ships-anchored-off-russias-ust-luga-port-appear-hundreds-of-kilometres-inland-on-tracking-maps/",
-   "source": "Estonian World",
-   "published": "2026-11-24T15:44:00Z",
-   "fetched": "2026-12-05T06:10:25Z",
-   "image": "https://estonianworld.com/wp-content/uploads/2026/11/russian-corvette.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.sSdLo1UTa0RSTqMnQay6ZA&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "ust-luga"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
