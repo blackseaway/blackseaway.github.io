@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:02:30Z",
+ "updated": "2026-12-06T13:10:29Z",
  "items": [
   {
    "id": "3dc8bed40cbf",
@@ -210,7 +210,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "ziarulamprenta",
+     "url": "https://ziarulamprenta.ro/stirile-zilei/foto-arsvom-misiune-de-urgenta-in-portul-constanta-iata-ce-s-a-intamplat/609329/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -555,6 +560,31 @@
    "fallback_image": "",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-06T13:06:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
     "shipping"
    ],
    "places": [
@@ -1377,25 +1407,31 @@
   {
    "id": "17f96ce275b8",
    "lang": "en",
-   "title": "Black Sea Shipping Crisis Imperils Global Food Security Amidst Harvests",
+   "title": "Black Sea Shipping Crisis Threatens Global Food Supplies",
    "titles": {
-    "en": "Black Sea Shipping Crisis Imperils Global Food Security Amidst Harvests",
-    "ro": "Criza transportului maritim din Marea Neagră pune în pericol securitatea alimentară globală în plină perioadă a recoltelor",
-    "bg": "Кризата в корабоплаването по Черно море застрашава глобалната продоволствена сигурност в разгара на жътвата"
+    "en": "Black Sea Shipping Crisis Threatens Global Food Supplies",
+    "ro": "Criza transporturilor maritime din Marea Neagră amenință aprovizionarea globală cu alimente",
+    "bg": "Кризата в корабоплаването по Черно море заплашва световните доставки на храни"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHo1SFhENmlKbnIwSWhhU3l1WTB6VUdMQ2prVzBMTENLaFNpSVVCY0JYd2RhdWlZaXlIMUd0UUFOZmFuNm1DbFA0UUxYUEY2cnVQV2RvSjhRY0tkTVVHTl9Uem9xYmVsdTNzeUJJTFVHYXd4c2RXVDNza0RoTF80NFNBRzZvT3RoY1JGY2xqWFltWklYRUg4c2FzMEx5Tjhfa2l5eFVyTjNsWGQ3S1BV?oc=5",
-   "source": "The Chenab Times",
+   "summary": "Commercial shipping has largely ceased in the Black Sea, now considered the world’s most perilous waterway, despite favorable harvests in both Russia and ...",
+   "url": "https://www.europesays.com/3424953/",
+   "source": "europesays",
    "published": "2026-12-04T11:30:52Z",
    "fetched": "2026-12-04T12:13:16Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796554524.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.47lT8CDqdKm-p4HK9HuOVQ&pid=News",
    "topics": [
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
+   "also": [
+    {
+     "source": "The Chenab Times",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHo1SFhENmlKbnIwSWhhU3l1WTB6VUdMQ2prVzBMTENLaFNpSVVCY0JYd2RhdWlZaXlIMUd0UUFOZmFuNm1DbFA0UUxYUEY2cnVQV2RvSjhRY0tkTVVHTl9Uem9xYmVsdTNzeUJJTFVHYXd4c2RXVDNza0RoTF80NFNBRzZvT3RoY1JGY2xqWFltWklYRUg4c2FzMEx5Tjhfa2l5eFVyTjNsWGQ3S1BV?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "e91d5a5455d7",
@@ -2909,41 +2945,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-06T09:59:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    },
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -11299,23 +11300,24 @@
    "img_checked": true
   },
   {
-   "id": "d92f5fa8fdf6",
+   "id": "3d244fdc36b9",
    "lang": "en",
-   "title": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
+   "title": "Bulgaria Launches Large-Scale Naval and Air Force Exercises Amid Threats to Black Sea Shipping",
    "titles": {
-    "en": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
-    "ro": "Blocada porturilor de la Marea Neagră ar putea costa Ucraina 9,8 miliarde de dolari în 2027, potrivit unui studiu",
-    "bg": "Според проучване блокадата на пристанищата на Черно море може да струва на Украйна 9,8 милиарда долара през 2027 г."
+    "en": "Bulgaria Launches Large-Scale Naval and Air Force Exercises Amid Threats to Black Sea Shipping",
+    "ro": "Bulgaria lansează exerciții navale și aeriene de amploare pe fondul amenințărilor la adresa transportului maritim din Marea Neagră",
+    "bg": "България започва мащабни учения на военноморските и военновъздушните си сили на фона на заплахите за корабоплаването в Черно море"
    },
-   "summary": "A year-long blockade of Ukraine's three major Black Sea ports could reduce the country's gross domestic product (GDP) by 4.1%, according to an economic assessment by the Center for Transport ...",
-   "url": "https://finance.yahoo.com/economy/articles/black-sea-port-blockade-could-170750098.html",
-   "source": "Yahoo Finance",
-   "published": "2026-11-25T09:07:00Z",
-   "fetched": "2026-12-06T11:58:29Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6cb0e0f731604f5a559a87b5baf7792f5560ec20c28730f004c71d8a97cdda8a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkyiv_independent_articles_496%2Fc77cd822cdd8b7bc766abdc4ff4891f6.jpg_up.jpg",
-   "fallback_image": "",
+   "summary": "Bulgaria is conducting large-scale joint exercises involving its Navy and Air Force in the Black Sea amid numerous drone attacks on merchant vessels.",
+   "url": "https://militarnyi.com/en/news/bulgaria-launches-large-scale-naval-and-air-force-exercises-amid-threats-to-black-sea-shipping/",
+   "source": "militarnyi",
+   "published": "2026-11-25T09:52:00Z",
+   "fetched": "2026-12-06T13:06:56Z",
+   "image": "https://militarnyi.com/wp-content/uploads/2026/11/The-area-of-Bulgarian-territorial-waters-closed-to-shipping.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Cpg9kNyKM56LK8Xnd_Rjgw&pid=News",
    "topics": [
-    "ports"
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],

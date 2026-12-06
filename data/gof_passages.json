@@ -1032,6 +1032,41 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T13:10:35Z",
+   "dir": "out",
+   "mmsi": "257969000",
+   "imo": "8805597",
+   "name": "LINK SUN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T13:10:19Z",
+   "dir": "out",
+   "mmsi": "667002270",
+   "imo": "9247883",
+   "name": "SAPNA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T13:10:29Z",
+   "dir": "in",
+   "mmsi": "538012984",
+   "imo": "9292979",
+   "name": "AGAPY",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
