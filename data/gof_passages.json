@@ -1190,6 +1190,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T20:03:54Z",
+   "dir": "in",
+   "mmsi": "256220000",
+   "imo": "9952610",
+   "name": "MARINA M",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

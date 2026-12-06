@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:04:01Z",
+ "updated": "2026-12-06T20:03:55Z",
  "items": [
   {
    "id": "e6f9c2683ade",
@@ -46,6 +46,59 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8632d623cfb6",
+   "lang": "en",
+   "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+   "titles": {
+    "en": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+    "ro": "Dronele ieftine, navele de război costisitoare: cum dronele maritime rescriu regulile războiului naval",
+    "bg": "Евтини дронове, скъпи военни кораби: как морските дронове пренаписват правилата на военноморската война"
+   },
+   "summary": "From the Black Sea to the Strait of Hormuz, uncrewed and autonomous boats and subs are changing how navies operate.",
+   "url": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
+   "source": "The Conversation",
+   "published": "2026-12-06T11:10:00Z",
+   "fetched": "2026-12-06T20:00:11Z",
+   "image": "https://images.theconversation.com/files/775514/original/file-20261202-62-zsrptp.jpg?ixlib=rb-4.1.1&rect=0%2C270%2C4896%2C2448&q=45&auto=format&w=1356&h=668&fit=crop",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hihEF1hwFlc3x8w854rcEg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "32e55d4512c4",
+   "lang": "ro",
+   "title": "Rotterdam a rămas în 2025 cel mai important port maritim din UE. Pe ce loc se află Constanța",
+   "titles": {
+    "ro": "Rotterdam a rămas în 2025 cel mai important port maritim din UE. Pe ce loc se află Constanța",
+    "en": "Rotterdam remained the EU’s most important seaport in 2025. Where does Constanța rank?",
+    "bg": "През 2025 г. Ротердам остана най-важното морско пристанище в ЕС. На кое място се намира Констанца?"
+   },
+   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creștere de doar 0,4%) comparativ cu si ...",
+   "url": "https://www.radioconstanta.ro/2026/12/06/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-pe-ce-loc-se-afla-constanta/",
+   "source": "radioconstanta",
+   "published": "2026-12-06T09:29:00Z",
+   "fetched": "2026-12-06T20:00:11Z",
+   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/04/portul-constanta.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.R8nyu-C_KHAtblaxOjqffA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -325,6 +378,10 @@
     {
      "source": "radioconstanta",
      "url": "https://www.radioconstanta.ro/2026/12/06/misiune-medevac-pe-marea-neagra-nava-sar-artemis-a-plecat-in-larg-pentru-a-prelua-un-pacient-de-pe-o-nava-ancorata-in-portul-constanta/"
+    },
+    {
+     "source": "FocusPress",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzJVWHJZWk85VURyV1U3ZlJkSUlIUGRyZ1lZLUxNNUNEbWMtRUJpWlFUXzNlaW5sM2NUSUJIMzg2dF9WZVRPc1VCQ09fWGZQMTRRTks3QmVySE9Ib3U3MUFJeTF5ZW9tdmVIWk13dkZBODNXTXE5cEREeFpTNVBPQmVMRnBMaGxfSFZicjRPUmZVdjZkbnY5OElVb1Z5SjJTaEFtU3NOa3BIS2J2X3lIMm1KQXBoT01UZ1B0al90WXBKcDQ0amRuU3ZEdnZHVzZCSUJqeGRudGhGSWctOUtF?oc=5"
     }
    ],
    "img_tried": true,
@@ -665,31 +722,6 @@
    "fallback_image": "",
    "topics": [
     "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-06T18:59:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
     "shipping"
    ],
    "places": [
@@ -1059,6 +1091,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-06T20:00:11Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -3029,6 +3086,41 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия порази два товарни кораба в близост до Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-06T20:00:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11237,98 +11329,6 @@
      "url": "https://www.news.ro/eveniment/mii-parfumuri-susceptibile-contrafacute-valoare-peste-2-5-milioane-lei-gasite-intr-container-sosit-portul-constanta-marfa-provenea-india-era-destinata-unei-firme-republica-moldova-1922404526122026111423012375"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4d09ded7153f",
-   "lang": "bg",
-   "title": "Русия атакува два чуждестранни кораба с над 100 000 тона зърно в Черно море",
-   "titles": {
-    "bg": "Русия атакува два чуждестранни кораба с над 100 000 тона зърно в Черно море",
-    "en": "Russia has attacked two foreign ships carrying over 100,000 tonnes of grain in the Black Sea",
-    "ro": "Rusia a atacat două nave străine care transportau peste 100 000 de tone de cereale în Marea Neagră"
-   },
-   "summary": "Два чуждестранни товарни кораба, превозващи общо над 100 000 тона зърно, са били атакувани от руските сили през изминалата нощ в Черно море край украинскот... Прочетете цялата новина тук на Vesti.bg ...",
-   "url": "https://www.vesti.bg/sviat/rusiia-atakuva-dva-chuzhdestranni-koraba-s-nad-100-000-tona-zyrno-v-cherno-more-6277422",
-   "source": "Vesti.bg",
-   "published": "2026-11-25T18:59:00Z",
-   "fetched": "2026-11-26T16:13:24Z",
-   "image": "https://m3.netinfo.bg/media/images/51395/51395348/1920-1080-tyrgovski-korab-cherno-more.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9ub-VTrPsVJt7rUrYiB1zQ&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Blitz.bg",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWFxcjNfdHBFMHhyVGNpZUJMSEp2V0Vpb0ZUODFqR256aXN2ZE9kUnlPalJsNTM5S3ZaQ2pqT3p4NlFzUjRFZW1OZXZ0MGpXenpjSlBTUkdmU3N1LXpEbVpxdEd3cVZsQ2JJczQ5SWNtaFM0Mko5bnRKOTQtcERCUEd0QWI5SnN6bkRSRWhXT3E1RkhSbkpCamtwemI?oc=5"
-    },
-    {
-     "source": "Блиц",
-     "url": "https://blitz.bg/voinite/rusiya-atakuva-dva-chuzhdestranni-koraba-v-cherno-more_news1184348.html"
-    },
-    {
-     "source": "NewsPoint.bg",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzFxS09EVXczTHB3SUZKV1RObjFCVDBzdUJRTXByRG9pR0lTWHhnUV9RSDNqcVZnTDlzX3JiSFM4MF9BaVpaalQ0TlRnWURyNXpkS1lOWGY2UktuU2RxZzY1VlZHVXYtblVrd29yelpRbktHSEpqSWRHQ3lzN0FRT0g2a3FRdl9kVEFFRFhHMmVGRmtjQXNiVWVrSlpNdw?oc=5"
-    },
-    {
-     "source": "flashnews",
-     "url": "https://www.flashnews.bg/rusiya-atakuva-dva-chuzhdestranni-koraba-v-cherno-more/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "36bc12b7d601",
-   "lang": "en",
-   "title": "Germany calls on Russia to show peace talks readiness through Black Sea ceasefire",
-   "titles": {
-    "en": "Germany calls on Russia to show peace talks readiness through Black Sea ceasefire",
-    "ro": "Germania solicită Rusiei să-și demonstreze disponibilitatea pentru negocierile de pace prin instaurarea unui armistițiu în Marea Neagră",
-    "bg": "Германия призовава Русия да покаже готовност за мирни преговори чрез прекратяване на огъня в Черно море"
-   },
-   "summary": "Foreign minister says Moscow must take concrete steps to demonstrate willingness to negotiate, warns attacks on merchant vessels threaten global food security | Anadolu ...",
-   "url": "https://www.aa.com.tr/en/russia-ukraine-war/germany-calls-on-russia-to-show-peace-talks-readiness-through-black-sea-ceasefire/4138794",
-   "source": "Anadolu Agency",
-   "published": "2026-11-25T18:13:00Z",
-   "fetched": "2026-11-26T14:50:44Z",
-   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/26/thumbs_b_c_71754fe92144cf1335b6a3b5212316aa.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "66563c5cbee2",
-   "lang": "ro",
-   "title": "România are gazul, dar îl poate proteja? Avertisment privind riscurile care amenință comoara din Marea Neagră",
-   "titles": {
-    "ro": "România are gazul, dar îl poate proteja? Avertisment privind riscurile care amenință comoara din Marea Neagră",
-    "en": "Romania has the gas, but can it protect it? A warning about the risks threatening the Black Sea’s treasure",
-    "bg": "Румъния разполага с газ, но може ли да го защити? Предупреждение за рисковете, които заплашват съкровището от Черно море"
-   },
-   "summary": "Exploatarea gazelor din Marea Neagră ar putea transforma România într-un actor energetic important în Europa, însă războiul din Ucraina și riscurile de securitate din regiune ridică o problemă majoră: ...",
-   "url": "https://www.money.ro/stiri/romania-are-gazul-dar-il-poate-proteja-avertisment-privind-riscurile-care-amenin-mwxmiwxz",
-   "source": "Money.ro",
-   "published": "2026-11-25T18:04:00Z",
-   "fetched": "2026-11-26T14:42:31Z",
-   "image": "https://money-ro-cdn.sorin-freciu.workers.dev/storage/v1/object/public/media/articles/1795701803997-kqf56i9soxm.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.km8_AIhSNrRC7hEwkAdsVw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
