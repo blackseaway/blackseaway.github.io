@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T17:57:32Z",
+ "updated": "2026-12-06T19:04:01Z",
  "items": [
+  {
+   "id": "e6f9c2683ade",
+   "lang": "bg",
+   "title": "Риболовният бранш алармира: Войната е в Черно море, натъкваме се на части от дронове, а корабите ни са като черупки",
+   "titles": {
+    "bg": "Риболовният бранш алармира: Войната е в Черно море, натъкваме се на части от дронове, а корабите ни са като черупки",
+    "en": "The fishing industry sounds the alarm: There is a war in the Black Sea, we are coming across drone parts, and our ships are like empty shells",
+    "ro": "Sectorul pescuitului trage un semnal de alarmă: În Marea Neagră se duce un război, dăm peste resturi de drone, iar navele noastre sunt ca niște coji goale"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOU1JRNFl1dEIyR0FDYmJUQlNMMWU4bXY1X3BHczVjMjBoMGVBemxJRld6RHJQYVJ2ZTFTT1ZoeTZxMlFLVzlUVGR1X0tkdmZqTkluVGNXaWpyakY4RTAtdnRKUFR3bXdkNVVra0ZCUzc5bkZFX0Z3NHU0enZWUnF3SU04TGFLbTBFS0VBVkRLLTFYZWdfdlg1NmpJNmFoVnZ2N3NXMTdpZjNHRUd0SkltOUEtYU51N2RZajJIMm9Yclh2dTNfV1RoWkpCcTB1c2djek53U2hQa3NicTFZWVZjNHlfTlpUMmQwY0VPcG1rR2xuQmRCZnlmbExzVDRMZXBX?oc=5",
+   "source": "Blitz.bg",
+   "published": "2026-12-06T18:51:00Z",
+   "fetched": "2026-12-06T18:59:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "eb6e218e5218",
    "lang": "ro",
@@ -19,29 +43,6 @@
    "fallback_image": "",
    "topics": [
     "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3dc8bed40cbf",
-   "lang": "bg",
-   "title": "ДСБ настоява България да се присъедини към декларацията срещу руския сенчест флот",
-   "titles": {
-    "bg": "ДСБ настоява България да се присъедини към декларацията срещу руския сенчест флот",
-    "en": "The DSB is calling for Bulgaria to sign the declaration against Russia’s shadow fleet",
-    "ro": "DSB insistă ca Bulgaria să adere la declarația împotriva flotei rusești clandestine"
-   },
-   "summary": "ДСБ иска отговор защо кабинетът \"Радев\" не се присъедини към декларацията срещу руския сенчест флот. Тя беше подписана в Париж от повече от 20 държави. Партията припомня случая с танкера \"Кайрос\", който заседна край българския бряг....",
-   "url": "https://www.dnevnik.bg/burzi-novini/2026/12/06/4988899_dsb_nastoiava_bulgariia_da_se_prisuedini_kum/?ref=rss",
-   "source": "Дневник",
-   "published": "2026-12-06T10:35:00Z",
-   "fetched": "2026-12-06T10:59:07Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4988900.jpg",
-   "fallback_image": "",
-   "topics": [
-    "energy"
    ],
    "places": [],
    "also": [],
@@ -95,6 +96,35 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "42f42f92f187",
+   "lang": "bg",
+   "title": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
+   "titles": {
+    "bg": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
+    "en": "The Democratic Forces for Bulgaria (DSB) asks the Radev government why Bulgaria did not sign a declaration against Russia’s shadow fleet",
+    "ro": "Partidul DSB întreabă guvernul „Radev” de ce Bulgaria nu a semnat declarația împotriva flotei rusești clandestine"
+   },
+   "summary": "Румъния и Хърватия подкрепиха документа в Париж, а българското правителство трябва да обясни отсъствието на страната ни, настояват от партията ...",
+   "url": "https://bgvoice.com/dsb-pita-kabineta-radev-zashto-bulgariia-ne-podpisa-deklaraciia-sreshtu-ruskiia-senchest-flot",
+   "source": "bgvoice",
+   "published": "2026-12-06T05:01:00Z",
+   "fetched": "2026-12-06T18:59:39Z",
+   "image": "https://img.dnevnik.bg/shimg/zx350c_4988900.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.h8dDRayxkK2cXcUX0mMbyQ&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Дневник",
+     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/06/4988899_dsb_nastoiava_bulgariia_da_se_prisuedini_kum/?ref=rss"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -644,6 +674,31 @@
    "img_checked": true
   },
   {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-06T18:59:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -1004,31 +1059,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-06T17:53:33Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -2999,41 +3029,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-06T17:53:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -10914,6 +10909,33 @@
    "img_checked": true
   },
   {
+   "id": "efc9bb99558a",
+   "lang": "en",
+   "title": "Maritime disruption ‘devastating’ for food insecure countries",
+   "titles": {
+    "en": "Maritime disruption ‘devastating’ for food insecure countries",
+    "ro": "Perturbările din sectorul maritim au consecințe „devastatoare” pentru țările afectate de insecuritate alimentară",
+    "bg": "Смущенията в морския транспорт са „опустошителни“ за страните с несигурност по отношение на продоволствената сигурност"
+   },
+   "summary": "Grain shipments from the Black Sea have fallen by more than 50% and it is those already struggling most that will pay the highest price for supply shortages ...",
+   "url": "https://www.lloydslist.com/LL1159349/Maritime-disruption-devastating-for-food-insecure-countries",
+   "source": "Lloyd's List",
+   "published": "2026-11-26T07:54:00Z",
+   "fetched": "2026-12-06T18:59:39Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/dry-bulk/2026-new-pictures/bags-of-rice-port-of-aden.png?rev=acb2c86d15ec426a8bb2030b201bdcef",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.q63_dJWfHdDLcaC263IClg&pid=News",
+   "topics": [
+    "shipping",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "f7d4edc1927d",
    "lang": "ro",
    "title": "Rusia anunță că forțele sale au lovit facilităţi militar-industriale din Kiev și o navă în Marea Neagră (Interfax)",
@@ -11304,32 +11326,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.km8_AIhSNrRC7hEwkAdsVw&pid=News",
    "topics": [
     "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2ff2da9b0aff",
-   "lang": "en",
-   "title": "A Dramatic Change in the Black Sea: What Has Turned the Tide?",
-   "titles": {
-    "en": "A Dramatic Change in the Black Sea: What Has Turned the Tide?",
-    "ro": "O schimbare dramatică în Marea Neagră: Ce a determinat această schimbare?",
-    "bg": "Драматична промяна в Черно море: какво обърна хода на събитията?"
-   },
-   "summary": "Alexey Chadayev explains how Russian strikes on cargo ships heading to Ukrainian ports have sharply reduced Ukrainian naval drone attacks on Russia’s coast.",
-   "url": "https://voennoedelo.com/en/posts/id22713-black-sea-drone-attacks-how-russia-changed-the-situation",
-   "source": "Voennoe Delo",
-   "published": "2026-11-25T18:01:00Z",
-   "fetched": "2026-11-26T13:28:33Z",
-   "image": "https://voennoedelo.com/uploads/en_materials/big/YnJSoVsNutzYPHmWDa2S.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SDRm0TLbdcV6ztbHnzCNzg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
    ],
    "places": [],
    "also": [],
