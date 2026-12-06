@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T20:59:50Z",
+ "updated": "2026-12-06T21:59:35Z",
  "items": [
+  {
+   "id": "970fe14a4f08",
+   "lang": "en",
+   "title": "Shadow fleet crackdown turns to Russian oil imports",
+   "titles": {
+    "en": "Shadow fleet crackdown turns to Russian oil imports",
+    "ro": "Măsurile de combatere a „flotei fantomă” vizează acum importurile de petrol din Rusia",
+    "bg": "Мерките срещу „сенчестия флот“ се насочват към вноса на руски петрол"
+   },
+   "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declaration issued following…",
+   "url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
+   "source": "Splash247",
+   "published": "2026-12-06T21:00:00Z",
+   "fetched": "2026-12-06T21:56:11Z",
+   "image": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "e6f9c2683ade",
    "lang": "bg",
@@ -97,6 +121,32 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3c90a704989b",
+   "lang": "ro",
+   "title": "Senatorul Silviu Coșa, mesaj despre securitatea la Marea Neagră „Pacea la Marea Neagră nu se cere la Moscova. Se apără de la Constanța”",
+   "titles": {
+    "ro": "Senatorul Silviu Coșa, mesaj despre securitatea la Marea Neagră „Pacea la Marea Neagră nu se cere la Moscova. Se apără de la Constanța”",
+    "en": "Senator Silviu Coșa, message on security in the Black Sea: “Peace in the Black Sea is not sought in Moscow. It is defended from Constanța”",
+    "bg": "Сенатор Силвиу Коша, послание относно сигурността в Черноморския регион: „Мирът в Черноморския регион не се иска от Москва. Той се отстоява от Констанца“"
+   },
+   "summary": "Senatorul PNL de Constanta, Silviu Cosa a transmis un mesaj public privind securitatea la Marea Neagra si riscurile pe care le-ar putea reprezenta actiunile Rusiei pentru statele europene. Intr-o ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/senatorul-silviu-cosa-mesaj-despre-securitatea-la-marea-neagra-pacea-la-marea-neagra-nu-se-cere-la-moscova-se-apara-de-la-constanta-963041.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-06T10:31:00Z",
+   "fetched": "2026-12-06T21:56:11Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2025/06/03/untitled.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.om-hASGZioTgd3s2MTFfrQ&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -763,31 +813,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-06T20:56:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -1156,6 +1181,31 @@
    "img_checked": true
   },
   {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-06T21:56:11Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ae52dbbff09a",
    "lang": "ro",
    "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
@@ -1403,6 +1453,31 @@
     "grain"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "474f4f51c99d",
+   "lang": "bg",
+   "title": "Два търговски кораба се сблъскаха в река Дунав край Тулча",
+   "titles": {
+    "bg": "Два търговски кораба се сблъскаха в река Дунав край Тулча",
+    "en": "Two merchant ships collided on the River Danube near Tulcea",
+    "ro": "Două nave comerciale s-au ciocnit pe Dunăre, în apropiere de Tulcea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0kzTGVyWnRaa3VTUFJVenBLQkNFXzBtUkdoZUhXUXFIR2xTa3FqVWNSSjVKa3AxLV9YMkRfT05VMkRjWGtUZDJxcVRGSFk2aElDLUU2bVJIb0FDeXRqSWJZSGRtY2FLWEozV3c1X0hxLUdHekFfclNMV1JrTGlGYTd5aVhzQjEzVktnMGRPTURDdkt1UVhIcw?oc=5",
+   "source": "Vesti.bg",
+   "published": "2026-12-04T14:08:00Z",
+   "fetched": "2026-12-06T21:56:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -3118,6 +3193,39 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-06T21:56:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11184,148 +11292,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "70a89e4c478b",
-   "lang": "en",
-   "title": "Insurers Hike Black Sea Shipping Premiums Over War Risk",
-   "titles": {
-    "en": "Insurers Hike Black Sea Shipping Premiums Over War Risk",
-    "ro": "Asigurătorii majorează primele pentru transportul maritim pe Marea Neagră din cauza riscurilor legate de război",
-    "bg": "Застрахователите увеличават премиите за корабоплаването в Черно море поради риска от война"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1YzVUZzNWRMZnpZdVoyN1hJYWFYNFFxQWU4MXRRblNhVVJRNld3NnZpcnh4c3VnYk9pbXlyRUFWaUxUWTIyXzhoUEtYNEo2RXVSakhIUW5fcS1ISVRPQVgtTjFwaVhxejNYS0NHZHk2em5fbHIzTWY0Y09fcC1FdUM1REVhTWdBLUE?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-26T00:23:18Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "insurance"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ccdbb6f02870",
-   "lang": "en",
-   "title": "Ukraine says Russia hits two grain ships near Odesa ports",
-   "titles": {
-    "en": "Ukraine says Russia hits two grain ships near Odesa ports",
-    "ro": "Ucraina afirmă că Rusia a lovit două nave de transport cereale în apropierea porturilor din Odesa",
-    "bg": "Украйна твърди, че Русия е ударила два кораба с зърно в близост до пристанищата в Одеса"
-   },
-   "summary": "Russia attacked two foreign cargo ships carrying more than 100,000 metric tons of grain overnight near Ukraine's Black Sea port of Odesa, ​Ukrainian Prime Minister Sergiy Koretskyi said on Thursday.",
-   "url": "https://wsau.com/2026/11/26/ukraine-says-russia-hits-two-grain-ships-near-odesa-ports/",
-   "source": "WSAU",
-   "published": "2026-11-25T20:50:00Z",
-   "fetched": "2026-11-26T17:17:24Z",
-   "image": "https://www.kiprinform.com/wp-content/uploads/2026/11/cyinform-war-ukraine.webp",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "kiprinform",
-     "url": "https://www.kiprinform.com/en/news/russia-attacks-two-foreign-grain-ships-near-odesa-ukrainian-prime-minister-says/"
-    },
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemFCUWFHZWE2MHpqdTZrNTdKMU5jZ1NKNWJTZE1OVEphVEpIbEk5VFBLS1ladER4QlNxZFVVdUpaME1XY2F3MFQxU3hjZ01mYWl2N2NNZkJ2ZW1QVUZBcGVyYldzd2tXeTlHVXg5T1ppZl9vazlvYnlKbXhyNW1wSVNEZlIzcXE4a29aTG1TLUt0MEplUXJYeFdQSQ?oc=5"
-    },
-    {
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcW5pZ1JMcF9iWERBdkJ6Wmp6Y1lFcE0yZnY0bFdwUmdfSmFGN040T05SZmE5c1RRNHNoWmtoVzZIMmFoU1ZWV19CZ2lXVF9YdGtDcjgzYzNETlZqVUkwNWFlSGVRSTl1ZVV2WUVkSjd2X0pOSWpyRGRxclZRUmdMYk51SWxUbEpIakVZMXR0eDZfZDl0UTdwZ3owaHdyRk1naTJ2c1FfbXY4YTllWU9LaF9CUy1WZ28wR3VmdGRWMUl0c3JrUm4wbTYwNDduOVBZN3lMd2JPY9IB3AFBVV95cUxPVjhqVTVELWJaTnp2UXlQb21fdDBobUc0MUdQQnZpQmxWRTNZbFoyMzlpT1Fzam1oLWlISnU1QlJyZWt0Q09aRTlSOUhxOGdGam1BaXVCeFliRzBoUFdwTEZ2ZU5SakN6VjRUajJaZnVaaGE3WXhhSzVWaElrTDhURmd5RHZIWXA2eWZGV1FCVEhMSHJUY095YXJUdXQ1VDNXa2h2ZlFJUEdFVExVQXpzLVQ4M05ranVBQnJpUlZvbEZ1VGliQVNZeDhRTElsTW12WFNVVHRQX1hhd0dp?oc=5"
-    },
-    {
-     "source": "askfuzz.ai",
-     "url": "https://askfuzz.ai/discover/news/commodities/russia-attacks-two-grain-ships-near-odesa-exports-drop-35"
-    },
-    {
-     "source": "Newspoint on MSN",
-     "url": "https://www.msn.com/en-in/news/other/russia-hits-two-grain-ships-carrying-100-000-tonnes-near-odesa/ar-AA2ikDHa"
-    },
-    {
-     "source": "Newspoint on MSN",
-     "url": "https://www.msn.com/en-in/money/investment/russia-hits-two-grain-ships-carrying-100-000-tonnes-near-odesa/ar-AA2ikDHa"
-    },
-    {
-     "source": "Newspoint on MSN",
-     "url": "https://www.msn.com/en-in/news/other/russia-hits-two-grain-ships-carrying-100000-tonnes-near-odesa/ar-AA2ikDHa"
-    },
-    {
-     "source": "Lloyd's List",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmR3dEFiYWY1Zm1la0JSbHdqX09vNklXME90NzN1akVKTEUtYjJmeHlVam0tSFh3SDc0dnhOSngwcmhuUjZIeV85YmVNME5YLXRHR1dkV3JrRWIyaDI4TUpnZlFzQVBOVDhkZG1CaHVsdHRWRENFbnB6WVFicHJSdm0xeF82eWlXSHJhZDdQbWhjNFFhUE41Rw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "3b5551f03f77",
-   "lang": "en",
-   "title": "Black Sea shipwreck: investigators examine drone attack",
-   "titles": {
-    "en": "Black Sea shipwreck: investigators examine drone attack",
-    "ro": "Naufragiu în Marea Neagră: anchetatorii examinează atacul cu drona",
-    "bg": "Корабокрушение в Черно море: разследващите проучват атаката с дрон"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWpYTFpNYklGLTVpeTBGWEFBZ0dycHZFR3ZzU1l4Tk1xbHdLNDNybnRjdUVGcVZERUx1Q05jUFo3Y0NQaW5Ib2ZiYUxvVGM4b19xN0V1endZTEVEVWJaai14cklUeHhRa1B1dzBNb3hPb3BOQjQyOUhWbDNSX2pwcm5jMjNCYzNTYm5McnFqY0dtci1lalFsOUYtaWdJaEtkUUgyQXMzUlo2Zw?oc=5",
-   "source": "Hispanatolia",
-   "published": "2026-11-25T20:07:12Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a290a2e1929f",
-   "lang": "ro",
-   "title": "FOTO&VIDEO Mii de parfumuri contrafăcute, găsite în container în Portul Constanța. Veneau din India, pentru Republica Moldova",
-   "titles": {
-    "ro": "FOTO&VIDEO Mii de parfumuri contrafăcute, găsite în container în Portul Constanța. Veneau din India, pentru Republica Moldova",
-    "en": "PHOTOS & VIDEO: Thousands of counterfeit perfumes found in a container at the Port of Constanța. They were coming from India, bound for the Republic of Moldova",
-    "bg": "ФОТО И ВИДЕО: Хиляди фалшиви парфюми, открити в контейнер в пристанището на Констанца. Те са били предназначени за Република Молдова и са дошли от Индия"
-   },
-   "summary": "Mii de parfumuri susceptibile a fi contrafăcute, în valoare de peste 2,5 milioane de lei, găsite într-un container sosit în Portul Constanța.",
-   "url": "https://www.profit.ro/stiri/social/foto-video-mii-de-parfumuri-contrafacute-gasite-in-container-in-portul-constanta-veneau-din-india-pentru-republica-moldova-23012610",
-   "source": "PROFIT.ro",
-   "published": "2026-11-25T19:42:00Z",
-   "fetched": "2026-11-26T16:13:24Z",
-   "image": "https://www.bing.com/th?id=ONUT.Q7_CJaRmQv5iSLddrYcDeg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Q7_CJaRmQv5iSLddrYcDeg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/eveniment/mii-parfumuri-susceptibile-contrafacute-valoare-peste-2-5-milioane-lei-gasite-intr-container-sosit-portul-constanta-marfa-provenea-india-era-destinata-unei-firme-republica-moldova-1922404526122026111423012375"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
