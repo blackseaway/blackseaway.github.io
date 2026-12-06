@@ -1735,6 +1735,20 @@
    "lat": 59.5502,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273148510-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T15:59:48Z",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0651,
+   "lat": 59.9093,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
