@@ -1707,6 +1707,20 @@
    "lat": 59.8541,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273125420-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T12:03:18Z",
+   "mmsi": "273125420",
+   "imo": "9378620",
+   "name": "REGLAMENT",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.4236,
+   "lat": 59.8262,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
