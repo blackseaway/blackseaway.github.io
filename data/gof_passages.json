@@ -918,6 +918,28 @@
    "name": "TARNBRIS",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-06T01:23:10Z",
+   "dir": "in",
+   "mmsi": "477251200",
+   "imo": "9603520",
+   "name": "RC MOON",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-06T01:23:16Z",
+   "dir": "out",
+   "mmsi": "311002348",
+   "imo": "9316672",
+   "name": "JC NATURE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

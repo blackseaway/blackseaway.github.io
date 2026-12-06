@@ -1511,6 +1511,48 @@
    "lat": 59.7537,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273614220-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T01:25:05Z",
+   "mmsi": "273614220",
+   "imo": "",
+   "name": "ALARA",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.2139,
+   "lat": 59.8713,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273392360-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T01:25:05Z",
+   "mmsi": "273392360",
+   "imo": "9572020",
+   "name": "BALT. ISSLEDOVATEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.2179,
+   "lat": 59.8681,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273272930-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T01:25:05Z",
+   "mmsi": "273272930",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.2337,
+   "lat": 59.9121,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
