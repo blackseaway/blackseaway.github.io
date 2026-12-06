@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-06T21:59:35Z",
+ "updated": "2026-12-06T22:58:32Z",
  "items": [
+  {
+   "id": "e52615e302de",
+   "lang": "en",
+   "title": "Korean Shipbuilders Diverge On Shareholder Returns",
+   "titles": {
+    "en": "Korean Shipbuilders Diverge On Shareholder Returns",
+    "ro": "Constructorii navali coreeni au opinii divergente cu privire la randamentul pentru acționari",
+    "bg": "Корейските корабостроители имат различни виждания относно възвръщаемостта за акционерите"
+   },
+   "summary": "Korea’s three major shipbuilders are taking different approaches to shareholder returns. Samsung Heavy Industries, unable to pay dividends because of accumulated losses from a past industry downturn, has instead decided to cancel all of its treasury shares. HD Hyundai Heavy Industries, by contrast,…",
+   "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-diverge-on-shareholder-returns/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-06T22:00:44Z",
+   "fetched": "2026-12-06T22:54:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "samsun"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "970fe14a4f08",
    "lang": "en",
@@ -813,6 +839,31 @@
    "img_checked": true
   },
   {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-06T22:54:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -1173,31 +1224,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-06T21:56:11Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -3200,7 +3226,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия удари два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -9763,6 +9791,34 @@
    "img_checked": true
   },
   {
+   "id": "3039410d003c",
+   "lang": "en",
+   "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+   "titles": {
+    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+    "ro": "Două nave de transport marfă ale grupului Restis au fost confirmate ca fiind lovite în apropiere de Odesa, pe fondul continuării atacurilor din Marea Neagră",
+    "bg": "Два балкера от групата „Рестис“ са потвърдени като ударени в близост до Одеса, докато ударите в Черно море продължават"
+   },
+   "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
+   "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
+   "source": "Lloyd's List",
+   "published": "2026-11-27T08:22:00Z",
+   "fetched": "2026-12-06T22:54:37Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/ukraine-russia-conflict/2026-new-pictures/ukraine-prime-minister-sergii-koretskyi.png?rev=5a9928b09b644a939280d71ce4dedf83",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a04ccffedec5",
    "lang": "ro",
    "title": "Reportaj CBS News realizat în România: Războiul ruso-ucrainean din Marea Neagră suprasolicită Forțele Navale Române și riscă să tragă NATO în conflict",
@@ -11237,60 +11293,6 @@
    "places": [
     "constanta"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bca5e826e35e",
-   "lang": "en",
-   "title": "“The situation in the Black Sea near Sulina is becoming critical,” says Yugekotop co-founder Kozyr",
-   "titles": {
-    "en": "“The situation in the Black Sea near Sulina is becoming critical,” says Yugekotop co-founder Kozyr",
-    "ro": "„Situația din Marea Neagră, în apropierea localității Sulina, devine critică”, afirmă Kozyr, cofondatorul Yugekotop",
-    "bg": "„Ситуацията в Черно море край Сулина става критична“, казва Козир, съосновател на Yugekotop"
-   },
-   "summary": "The risks for civilian cargo ships in the Black Sea near the Sulina Canal are steadily increasing, and Ukrainian agricultural exports could lose yet another key corridor, said Borys Kozyr, co-founder ...",
-   "url": "https://nikvesti.com/en/news/business/326987-the-situation-in-the-black-sea-near-sulina-is-becoming-critical-says",
-   "source": "NikVesti",
-   "published": "2026-11-26T02:00:00Z",
-   "fetched": "2026-11-26T13:28:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5b18769508cf",
-   "lang": "en",
-   "title": "Bulgaria closes part of the Black Sea for military exercises",
-   "titles": {
-    "en": "Bulgaria closes part of the Black Sea for military exercises",
-    "ro": "Bulgaria închide o parte din Marea Neagră pentru exerciții militare",
-    "bg": "България затваря част от Черно море за военни учения"
-   },
-   "summary": "Bulgaria's defense ministry will not disclose the nature of the exercises that closed part of the Black Sea. At least seven ships were recently hit by drones.",
-   "url": "https://aroundprague.cz/en/news/world/bulgaria-temporarily-closes-part-of-the-black-sea-for-military-exercises",
-   "source": "Around Prague",
-   "published": "2026-11-26T01:25:00Z",
-   "fetched": "2026-11-26T23:04:40Z",
-   "image": "https://www.bing.com/th?id=ONUT.NAhDQUUBZIjnDDDJl7qDag&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NAhDQUUBZIjnDDDJl7qDag&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
