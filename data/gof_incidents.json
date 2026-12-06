@@ -1651,6 +1651,34 @@
    "lat": 59.8189,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273148510-1796547809",
+   "type": "ENTRY_RED",
+   "t": "2026-12-06T09:04:18Z",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5239,
+   "lat": 59.5694,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273272850-1796541821",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-06T09:04:18Z",
+   "mmsi": "273272850",
+   "imo": "9319882",
+   "name": "GEFEST",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.025,
+   "lat": 59.5912,
+   "detail": "no AIS for 101 min",
+   "alert": true
   }
  ]
 }
