@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:03:55Z",
+ "updated": "2026-12-06T20:59:50Z",
  "items": [
   {
    "id": "e6f9c2683ade",
@@ -46,6 +46,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "687643278966",
+   "lang": "ro",
+   "title": "#drona explozie portul constanta",
+   "titles": {
+    "ro": "#drona explozie portul constanta",
+    "en": "#drone explosion at the Port of Constanța",
+    "bg": "#експлозия на дрон в пристанището на Констанца"
+   },
+   "summary": "Un fost comandant militar canadian consideră că perspectivele unei păci durabile în Ucraina rămân reduse atât timp cât președintele rus Vladimir Putin se află la conducerea Rusiei.",
+   "url": "https://ziare.com/cautare/autocertificare-rezidenta-fiscala-societati-australia-noua-zeelanda-pag244",
+   "source": "Ziare.com",
+   "published": "2026-12-06T12:57:00Z",
+   "fetched": "2026-12-06T20:56:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -382,6 +410,10 @@
     {
      "source": "FocusPress",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzJVWHJZWk85VURyV1U3ZlJkSUlIUGRyZ1lZLUxNNUNEbWMtRUJpWlFUXzNlaW5sM2NUSUJIMzg2dF9WZVRPc1VCQ09fWGZQMTRRTks3QmVySE9Ib3U3MUFJeTF5ZW9tdmVIWk13dkZBODNXTXE5cEREeFpTNVBPQmVMRnBMaGxfSFZicjRPUmZVdjZkbnY5OElVb1Z5SjJTaEFtU3NOa3BIS2J2X3lIMm1KQXBoT01UZ1B0al90WXBKcDQ0amRuU3ZEdnZHVzZCSUJqeGRudGhGSWctOUtF?oc=5"
+    },
+    {
+     "source": "Radio Constanța",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcGxsMGxjZFJYQ2lsRUFWNW8xRzJTemhEc0tBaEl3dktFWHp1M3FfSENlS01sREFEMkE2NFpqbGdwYUFQOVAzeUpfa2FzUEtXMHRDSm44Wm15dUwyb2RSR3F2M1VuUkRVV2xVQ3VQYUljVzJhU0ZmUjltOXQ5WjBzQ0lfc2UxRDBTNHV3ajhkVXNkQ3lDV2NKQnJUaFVzNE1hRERDXzFsM1RpUFc5NnhzMXA5cFZiYTFFOFZQaFRxN0tUUk5UUG9RZFF3a1Z2cnRjbDRQeEhDbnVJSHgtdWk5VnVRWXdtemhZbjVEamlrQlU0dnlUdFppZGNVX3ppVDRfRUdkSFc0WQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -722,6 +754,31 @@
    "fallback_image": "",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-06T20:56:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
     "shipping"
    ],
    "places": [
@@ -1091,31 +1148,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-06T20:00:11Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -3086,41 +3118,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-06T20:00:11Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {

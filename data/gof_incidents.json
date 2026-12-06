@@ -1777,6 +1777,20 @@
    "lat": 60.0527,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-538012984-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T21:00:40Z",
+   "mmsi": "538012984",
+   "imo": "9292979",
+   "name": "AGAPY",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2663,
+   "lat": 59.9385,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
