@@ -1595,6 +1595,62 @@
    "lat": 59.8407,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273345030-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T07:24:33Z",
+   "mmsi": "273345030",
+   "imo": "8010427",
+   "name": "OPHELIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7415,
+   "lat": 60.3051,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-352978181-41586",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-06T07:24:33Z",
+   "mmsi": "352978181",
+   "imo": "9229350",
+   "name": "MARINE PEARL",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8362,
+   "lat": 59.7684,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273350170-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T07:24:33Z",
+   "mmsi": "273350170",
+   "imo": "8821761",
+   "name": "NIMBUS SPB",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.3887,
+   "lat": 59.7056,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-314001078-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T07:24:33Z",
+   "mmsi": "314001078",
+   "imo": "9289518",
+   "name": "PASIPHAE",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.4026,
+   "lat": 59.8189,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
