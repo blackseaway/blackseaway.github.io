@@ -1763,6 +1763,20 @@
    "lat": 59.7739,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273121640-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T17:58:20Z",
+   "mmsi": "273121640",
+   "imo": "9382712",
+   "name": "MALVA",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.5373,
+   "lat": 60.0527,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }

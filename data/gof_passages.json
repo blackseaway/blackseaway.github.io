@@ -1146,6 +1146,50 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T17:57:55Z",
+   "dir": "out",
+   "mmsi": "255917318",
+   "imo": "9480992",
+   "name": "URSULA ESSBERGER",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T17:57:57Z",
+   "dir": "in",
+   "mmsi": "636016487",
+   "imo": "9323637",
+   "name": "HORIZON",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-06T17:57:55Z",
+   "dir": "in",
+   "mmsi": "255915979",
+   "imo": "9407988",
+   "name": "STEN BERGEN",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-06T17:57:53Z",
+   "dir": "out",
+   "mmsi": "574005510",
+   "imo": "9374868",
+   "name": "NERO",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
