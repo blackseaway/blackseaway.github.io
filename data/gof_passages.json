@@ -1120,6 +1120,32 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T17:00:30Z",
+   "dir": "out",
+   "mmsi": "538003241",
+   "imo": "9546112",
+   "name": "JIADA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T17:00:32Z",
+   "dir": "out",
+   "mmsi": "470689000",
+   "imo": "9439345",
+   "name": "GULF PETROLEUM 4",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
