@@ -1067,6 +1067,37 @@
    "name": "AGAPY",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-06T14:15:00Z",
+   "dir": "in",
+   "mmsi": "477149500",
+   "imo": "9827944",
+   "name": "SEA LION",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-06T14:14:59Z",
+   "dir": "in",
+   "mmsi": "636015291",
+   "imo": "9568225",
+   "name": "RONGHE",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-06T14:14:59Z",
+   "dir": "out",
+   "mmsi": "352003756",
+   "imo": "9278052",
+   "name": "OCEAN THALIA",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
