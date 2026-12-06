@@ -1679,6 +1679,34 @@
    "lat": 59.5912,
    "detail": "no AIS for 101 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273337270-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T11:04:26Z",
+   "mmsi": "273337270",
+   "imo": "9299173",
+   "name": "VELES",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.0896,
+   "lat": 60.028,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273352750-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T11:04:26Z",
+   "mmsi": "273352750",
+   "imo": "",
+   "name": "BIRTHE THERESI",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.4579,
+   "lat": 59.8541,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

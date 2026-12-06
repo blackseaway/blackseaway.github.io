@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-06T10:04:01Z",
+ "updated": "2026-12-06T11:03:36Z",
  "items": [
+  {
+   "id": "3dc8bed40cbf",
+   "lang": "bg",
+   "title": "ДСБ настоява България да се присъедини към декларацията срещу руския сенчест флот",
+   "titles": {
+    "bg": "ДСБ настоява България да се присъедини към декларацията срещу руския сенчест флот",
+    "en": "The DSB is calling for Bulgaria to sign the declaration against Russia’s shadow fleet",
+    "ro": "DSB insistă ca Bulgaria să adere la declarația împotriva flotei rusești clandestine"
+   },
+   "summary": "ДСБ иска отговор защо кабинетът \"Радев\" не се присъедини към декларацията срещу руския сенчест флот. Тя беше подписана в Париж от повече от 20 държави. Партията припомня случая с танкера \"Кайрос\", който заседна край българския бряг....",
+   "url": "https://www.dnevnik.bg/burzi-novini/2026/12/06/4988899_dsb_nastoiava_bulgariia_da_se_prisuedini_kum/?ref=rss",
+   "source": "Дневник",
+   "published": "2026-12-06T10:35:00Z",
+   "fetched": "2026-12-06T10:59:07Z",
+   "image": "https://img.dnevnik.bg/shimg/zx350c_4988900.jpg",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "14fec195f0f1",
    "lang": "en",
@@ -82,33 +105,12 @@
     {
      "source": "Fakti.bg",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnhHdWQwT3g4eUZhTFY1ZGptU1JxalhsT1dVb1hmVmYyWkZrZjJMVzUtV2gtdUliLVVuNFpmRENJZlV0a3djamlqQUJTSmJUdjQtaVVZUjk2OXJCQm1CemdnLUpjTE1sZDB3MWxPMWg5elZvSFZYeS1JRGszYms1NTdhaldkbzNHTWV3bnA3NXUwQW14eU5GMHZEY1FrT19tRzc0c2JkbTR2dDdqZU1SSDNR?oc=5"
+    },
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/bulgaria/1108276-rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "60deb1e8856d",
-   "lang": "bg",
-   "title": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
-   "titles": {
-    "bg": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
-    "en": "Local fishermen are limiting their trips due to drones and mines in the Black Sea",
-    "ro": "Pescarii locali își reduc ieșirile pe mare din cauza dronelor și a minelor din Marea Neagră"
-   },
-   "summary": "Български рибари ограничават плаванията си в Черно море заради опасения от дронове, мини и отломки от безпилотни апарати. Част от корабите вече работят само на 2-3 мили от брега, въпреки че обичайно ...",
-   "url": "https://fakti.bg/bulgaria/1108276-rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-05T23:37:00Z",
-   "fetched": "2026-12-06T09:59:43Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/b5a/rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.MclSsLhdITmWQhCSzHg2GA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -213,6 +215,64 @@
    "img_checked": true
   },
   {
+   "id": "3ede578bfa89",
+   "lang": "ro",
+   "title": "Misiune de evacuare medicală în rada Portului Constanța. Nava SAR ARTEMIS intervine pentru preluarea unui pacient de la bordul unei nave",
+   "titles": {
+    "ro": "Misiune de evacuare medicală în rada Portului Constanța. Nava SAR ARTEMIS intervine pentru preluarea unui pacient de la bordul unei nave",
+    "en": "Medical evacuation mission in the harbour of Constanța. The SAR ARTEMIS vessel is responding to pick up a patient from aboard a ship",
+    "bg": "Медицинска евакуационна мисия в акваторията на пристанището в Констанца. Корабът SAR ARTEMIS се намесва, за да поеме пациент от борда на друг кораб"
+   },
+   "summary": "Agenția Română de Salvare a Vieții Omenești pe Mare (ARSVOM) desfășoară, duminică dimineață, 6 decembrie, o misiune de evacuare medicală (Medevac) pentru preluarea unui pacient aflat la bordul navei K ...",
+   "url": "https://www.ctnews.ro/misiune-de-evacuare-medicala-in-rada-portului-constanta-nava-sar-artemis-intervine-pentru-preluarea-unui-pacient-de-la-bordul-unei-nave/",
+   "source": "ctnews",
+   "published": "2026-12-05T16:01:00Z",
+   "fetched": "2026-12-06T10:59:07Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2026/12/SAR-Artemis.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "radioconstanta",
+     "url": "https://www.radioconstanta.ro/2026/12/06/misiune-medevac-pe-marea-neagra-nava-sar-artemis-a-plecat-in-larg-pentru-a-prelua-un-pacient-de-pe-o-nava-ancorata-in-portul-constanta/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a759019970c7",
+   "lang": "ro",
+   "title": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
+   "titles": {
+    "ro": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
+    "en": "15 November 2026 – Security threat in the Black Sea. Luca Niculescu: “International law has been breached”",
+    "bg": "15 ноември 2026 г. – Заплаха за сигурността в Черно море. Лука Никулеску: „Беше нарушено международното право“"
+   },
+   "summary": "Premierul Luca Niculescu afirmă că securitatea maritimă în Marea Neagră a fost pusă în pericol încă o dată, după ce trei nave comerciale au fost lovite de drone, în largul localității ...",
+   "url": "https://ziare.com/cautare/discutie-cu-dania-2026-pag302",
+   "source": "Ziare.com",
+   "published": "2026-12-05T15:50:00Z",
+   "fetched": "2026-12-06T10:59:07Z",
+   "image": "https://www.bing.com/th?id=ONUT.XqKxMYLcvackvVOLUgMflA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XqKxMYLcvackvVOLUgMflA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "d11518fb7e3e",
    "lang": "en",
    "title": "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million",
@@ -239,23 +299,22 @@
    "img_checked": true
   },
   {
-   "id": "f04fa9d677d4",
+   "id": "e27e26112ec0",
    "lang": "bg",
-   "title": "Запрянов очаква кабинетът да назове източника на заплахата в Черно море",
+   "title": "Атанас Запрянов: До началото на тази война никой не е мислил за морски дронове, борба с морски ...",
    "titles": {
-    "bg": "Запрянов очаква кабинетът да назове източника на заплахата в Черно море",
-    "en": "Zapryanov expects the cabinet to identify the source of the threat in the Black Sea",
-    "ro": "Zapryanov se așteaptă ca guvernul să identifice sursa amenințării din Marea Neagră"
+    "bg": "Атанас Запрянов: До началото на тази война никой не е мислил за морски дронове, борба с морски ...",
+    "en": "Atanas Zapryanov: Before this war began, nobody had given any thought to maritime drones or combating maritime...",
+    "ro": "Atanas Zapryanov: Până la începutul acestui război, nimeni nu se gândea la drone maritime, la lupta împotriva amenințărilor maritime..."
    },
-   "summary": "Бившият министър на отбраната Атанас Запрянов коментира позицията на правителството за дроновете в Черно море и системите за защита по SAFE.",
-   "url": "https://paragraf.bg/zapryanov-ochakva-kabinetat-da-nazove-iztochnika-na-zaplahata-v-cherno-more/",
-   "source": "paragraf",
-   "published": "2026-12-05T13:26:00Z",
-   "fetched": "2026-12-06T09:59:43Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796549237175190.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rJnkEz5xYH7w1el7V_greQ&pid=News",
+   "summary": "/КРОСС/ България и останалите държави от НАТО не са били подготвени за превръщането на Черно море във военноморски театър на бойни действия след ...",
+   "url": "https://www.cross.bg/dronove-zapryanov-ministur-1812102.html",
+   "source": "КРОСС",
+   "published": "2026-12-05T14:01:00Z",
+   "fetched": "2026-12-06T10:59:07Z",
+   "image": "https://www.cross.bg/photo_new_gallery/2026/06/12/aba03c19952c05435665895958b0a67e.jpg",
+   "fallback_image": "",
    "topics": [
-    "policy",
     "attacks"
    ],
    "places": [],
@@ -320,6 +379,10 @@
     {
      "source": "Блиц",
      "url": "https://blitz.bg/obshtestvo/atanas-zapryanov-ochakvah-ot-pravitelstvoto-poveche-smelost-za-dronovete-v-cherno-more_news1185975.html"
+    },
+    {
+     "source": "paragraf",
+     "url": "https://paragraf.bg/zapryanov-ochakva-kabinetat-da-nazove-iztochnika-na-zaplahata-v-cherno-more/"
     }
    ],
    "img_tried": true,
@@ -697,7 +760,12 @@
     "odesa",
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3424844/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -11238,61 +11306,6 @@
    "places": [],
    "trusted": true,
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b8a47752c77c",
-   "lang": "ro",
-   "title": "BREAKING NEWS O navă cargo plecată din România s-a scufundat în Marea Neagră! La bord erau 12 marinari",
-   "titles": {
-    "ro": "BREAKING NEWS O navă cargo plecată din România s-a scufundat în Marea Neagră! La bord erau 12 marinari",
-    "en": "BREAKING NEWS: A cargo ship that had set sail from Romania has sunk in the Black Sea! There were 12 sailors on board",
-    "bg": "ПОСЛЕДНИ НОВИНИ: Търговски кораб, отплавал от Румъния, потъна в Черно море! На борда му имаше 12 моряци"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXVObUlsczluUmVMdXZ3cGZkbFNrNTZEX3BUWWg2NW1uR2IyaFZGdGZ1N3U4ODFCeFBOWFhxUmI1a194Sm1ESXlVOTVCWHVsVmNGZWxqazZwLXluaFFoMlYtRmhvU3ltV1ZkWmJhTlIxUVhnVlZfUnhZeWd5MWNhSUJTNTlCSTIybEU4cDhhZEoyUzBaLUgzaG5qMndydkhaMy1rZmVlT0MzUzVTVVVhUl80QkV1VnozVldwbzBQeVlybjY1bjRrZzVtOXDSAdIBQVVfeXFMTklBLUpGSnl0bFZVc04yWS1BZm5oa01CNjNqSWxUWmdaLTNyMGwyUXNTN1B6ejBtU0h5dFRpOVp1YnRLQmtHbmNZeFVCY2wzZHR2ckdQM1R3TzlSWWVFenQ1YjFrUGlYd09ETDVtamFuUWdxZ1FuVUxaMWJiNkxjUjExUkliLWplSGJCRXRUWmhrOFNtWW1ONzZLNFlYODlRZ1BfbVpKcGFpUFpTSjBfTDlvLXBBMS00a0NnbUVKUldBWWpNbk1zR3VaMlM4VnBpdld3?oc=5",
-   "source": "Kanal D Romania",
-   "published": "2026-11-25T17:29:32Z",
-   "fetched": "2026-11-26T07:55:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ca9993b0fa97",
-   "lang": "ro",
-   "title": "FOTO Peste 18.000 de parfumuri suspectate că sunt contrafăcute, descoperite în Portul Constanța. Marfa valorează peste 2,5 milioane de lei",
-   "titles": {
-    "ro": "FOTO Peste 18.000 de parfumuri suspectate că sunt contrafăcute, descoperite în Portul Constanța. Marfa valorează peste 2,5 milioane de lei",
-    "en": "PHOTO: Over 18,000 bottles of perfume suspected of being counterfeit have been discovered at the Port of Constanța. The goods are worth over 2.5 million lei",
-    "bg": "СНИМКА: В пристанището на Констанца са открити над 18 000 парфюма, за които се подозира, че са фалшиви. Стоката е на стойност над 2,5 милиона леи"
-   },
-   "summary": "O captura importanta a fost facuta in Portul Constanta, unde politistii de frontiera si inspectorii vamali au descoperit peste 18.000 de parfumuri susceptibile sa incalce drepturile de proprietate ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-peste-18-000-de-parfumuri-suspectate-ca-sunt-contrafacute-descoperite-in-portul-constanta-marfa-valoreaza-peste-2-5-milioane-de-lei-961927.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-25T15:09:00Z",
-   "fetched": "2026-11-26T12:08:45Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/26/ANA/1795690444130-untitled185-s4.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.L2VEQGYhgdrPAUD-wKIrNA&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Știrile PRO TV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/captura-de-2-5-milioane-de-lei-intr-un-container-sosit-din-india-in-portul-constan-a-ce-au-descoperit-poli-istii-foto.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

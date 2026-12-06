@@ -993,6 +993,45 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T11:02:40Z",
+   "dir": "out",
+   "mmsi": "305067300",
+   "imo": "9253595",
+   "name": "ARA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T11:02:37Z",
+   "dir": "out",
+   "mmsi": "461000219",
+   "imo": "9292204",
+   "name": "AMAZON",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-06T11:02:38Z",
+   "dir": "out",
+   "mmsi": "636024686",
+   "imo": "9401922",
+   "name": "SOZON",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
