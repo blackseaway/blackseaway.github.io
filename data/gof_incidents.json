@@ -1567,6 +1567,34 @@
    "lat": 59.8864,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-352978181-1796530058",
+   "type": "ENTRY_RED",
+   "t": "2026-12-06T04:08:48Z",
+   "mmsi": "352978181",
+   "imo": "9229350",
+   "name": "MARINE PEARL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5735,
+   "lat": 59.5822,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273129920-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T04:08:48Z",
+   "mmsi": "273129920",
+   "imo": "9368235",
+   "name": "RAUKHTOPAZ",
+   "score": 60,
+   "tier": "red",
+   "lon": 25.702,
+   "lat": 59.8407,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

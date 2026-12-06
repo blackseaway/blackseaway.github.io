@@ -940,6 +940,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T04:07:38Z",
+   "dir": "in",
+   "mmsi": "352978181",
+   "imo": "9229350",
+   "name": "MARINE PEARL",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
