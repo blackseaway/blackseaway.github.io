@@ -1553,6 +1553,20 @@
    "lat": 59.9121,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273459650-20793",
+   "type": "COURSE_RU",
+   "t": "2026-12-06T03:02:57Z",
+   "mmsi": "273459650",
+   "imo": "",
+   "name": "VOLGO-BALT 106",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.2101,
+   "lat": 59.8864,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
