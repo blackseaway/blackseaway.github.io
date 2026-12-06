@@ -1098,6 +1098,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-06T15:00:03Z",
+   "dir": "in",
+   "mmsi": "273120440",
+   "imo": "9016882",
+   "name": "PHAETHON",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

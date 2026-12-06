@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:15:12Z",
+ "updated": "2026-12-06T15:01:10Z",
  "items": [
   {
    "id": "3dc8bed40cbf",
@@ -46,6 +46,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "100f90ea68f2",
+   "lang": "en",
+   "title": "Sea baby drones hit tankers Virat and Kaos — oil flow risk, Artur Rehi reacts",
+   "titles": {
+    "en": "Sea baby drones hit tankers Virat and Kaos — oil flow risk, Artur Rehi reacts",
+    "ro": "Dronele „Sea Baby” au lovit petrolierele „Virat” și „Kaos” — risc de scurgere de petrol; Artur Rehi reacționează",
+    "bg": "Дроновете „Sea Baby“ удариха танкерите „Virat“ и „Kaos“ — съществува риск от изтичане на нефт, Артур Рехи коментира"
+   },
+   "summary": "Artur Rehi shows footage of Ukrainian Sea Baby maritime drones striking two Russian shadow fleet tankers, Virat and Kaos, in the Black Sea. He discusses how the strikes immobilized the ships and the ...",
+   "url": "https://www.msn.com/en-us/news/other/sea-baby-drones-hit-tankers-virat-and-kaos-oil-flow-risk-artur-rehi-reacts/vi-AA2iXU3l",
+   "source": "Artur Rehi on MSN",
+   "published": "2026-12-06T05:48:54Z",
+   "fetched": "2026-12-06T14:57:26Z",
+   "image": "https://www.bing.com/th?id=ONUT.rTgMF_-NbXSnyPqAJ7RWcg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rTgMF_-NbXSnyPqAJ7RWcg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -569,6 +595,31 @@
    "img_checked": true
   },
   {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-06T14:57:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -929,31 +980,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-06T14:11:16Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -2924,41 +2950,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия порази два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-06T14:11:16Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -11289,6 +11280,34 @@
    "img_checked": true
   },
   {
+   "id": "0d7c9ef96af1",
+   "lang": "en",
+   "title": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+   "titles": {
+    "en": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+    "ro": "Costurile asigurărilor maritime pentru Marea Neagră și Dunăre cresc vertiginos, pe măsură ce reasigurătorii restricționează acoperirea",
+    "bg": "Цените на морското застраховане в Черно море и по река Дунав скочиха, тъй като презастрахователите ограничават покритието"
+   },
+   "summary": "Marine insurance premiums on the Danube and Black Sea have surged as insurers and reinsurers restrict war-risk coverage, threatening commercial shipping ...",
+   "url": "https://beinsure.com/news/black-sea-and-danube-marine-insurance-costs-surge/",
+   "source": "beinsure",
+   "published": "2026-11-25T11:57:00Z",
+   "fetched": "2026-12-06T14:57:26Z",
+   "image": "https://beinsure.com/wp-content/uploads/2026/11/4-75.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AgXzBB420Gmfq2xsmJcFYA&pid=News",
+   "topics": [
+    "shipping",
+    "insurance",
+    "prices"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "16d44874e57d",
    "lang": "en",
    "title": "EU Sets Prerequisites for Russia Talks: Energy Truce and Black Sea Access",
@@ -11306,31 +11325,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.-NW9hEsaITdTeCNLAZhOsQ&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3d244fdc36b9",
-   "lang": "en",
-   "title": "Bulgaria Launches Large-Scale Naval and Air Force Exercises Amid Threats to Black Sea Shipping",
-   "titles": {
-    "en": "Bulgaria Launches Large-Scale Naval and Air Force Exercises Amid Threats to Black Sea Shipping",
-    "ro": "Bulgaria lansează exerciții navale și aeriene de amploare pe fondul amenințărilor la adresa transportului maritim din Marea Neagră",
-    "bg": "България започва мащабни учения на военноморските и военновъздушните си сили на фона на заплахите за корабоплаването в Черно море"
-   },
-   "summary": "Bulgaria is conducting large-scale joint exercises involving its Navy and Air Force in the Black Sea amid numerous drone attacks on merchant vessels.",
-   "url": "https://militarnyi.com/en/news/bulgaria-launches-large-scale-naval-and-air-force-exercises-amid-threats-to-black-sea-shipping/",
-   "source": "militarnyi",
-   "published": "2026-11-25T09:52:00Z",
-   "fetched": "2026-12-06T13:06:56Z",
-   "image": "https://militarnyi.com/wp-content/uploads/2026/11/The-area-of-Bulgarian-territorial-waters-closed-to-shipping.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Cpg9kNyKM56LK8Xnd_Rjgw&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
