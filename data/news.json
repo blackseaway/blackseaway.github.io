@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:03:31Z",
+ "updated": "2026-12-06T10:04:01Z",
  "items": [
   {
    "id": "14fec195f0f1",
@@ -23,6 +23,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8089b55d569c",
+   "lang": "en",
+   "title": "Russia’s shadow fleet, sabotage and cable attacks expose Baltic Sea vulnerabilities",
+   "titles": {
+    "en": "Russia’s shadow fleet, sabotage and cable attacks expose Baltic Sea vulnerabilities",
+    "ro": "Flota ascunsă a Rusiei, actele de sabotaj și atacurile asupra cablurilor scot la iveală vulnerabilitățile Mării Baltice",
+    "bg": "Скритият флот на Русия, саботажите и атаките срещу кабелите разкриват уязвимите места в Балтийско море"
+   },
+   "summary": "The Baltic Sea is becoming one of the key areas for the energy security of Poland and the entire region. Undersea pipelines and power cables, fuel terminals, ports, and raw material transport routes ...",
+   "url": "https://defence24.com/geopolitics/russias-shadow-fleet-sabotage-and-cable-attacks-expose-baltic-sea-vulnerabilities",
+   "source": "Defence24.com",
+   "published": "2026-12-06T01:00:00Z",
+   "fetched": "2026-12-06T09:59:43Z",
+   "image": "https://cdn.defence24.pl/2026/10/02/1920x1080px/Ghw79lOndtAU8ejrkezGS73q9ECasx9cHUlHS4Yp.ctwd.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VelYUGZKNpxopzzt9o_trQ&pid=News",
+   "topics": [
+    "attacks",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -56,6 +84,31 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnhHdWQwT3g4eUZhTFY1ZGptU1JxalhsT1dVb1hmVmYyWkZrZjJMVzUtV2gtdUliLVVuNFpmRENJZlV0a3djamlqQUJTSmJUdjQtaVVZUjk2OXJCQm1CemdnLUpjTE1sZDB3MWxPMWg5elZvSFZYeS1JRGszYms1NTdhaldkbzNHTWV3bnA3NXUwQW14eU5GMHZEY1FrT19tRzc0c2JkbTR2dDdqZU1SSDNR?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "60deb1e8856d",
+   "lang": "bg",
+   "title": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
+   "titles": {
+    "bg": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
+    "en": "Local fishermen are limiting their trips due to drones and mines in the Black Sea",
+    "ro": "Pescarii locali își reduc ieșirile pe mare din cauza dronelor și a minelor din Marea Neagră"
+   },
+   "summary": "Български рибари ограничават плаванията си в Черно море заради опасения от дронове, мини и отломки от безпилотни апарати. Част от корабите вече работят само на 2-3 мили от брега, въпреки че обичайно ...",
+   "url": "https://fakti.bg/bulgaria/1108276-rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-05T23:37:00Z",
+   "fetched": "2026-12-06T09:59:43Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/b5a/rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MclSsLhdITmWQhCSzHg2GA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -186,6 +239,31 @@
    "img_checked": true
   },
   {
+   "id": "f04fa9d677d4",
+   "lang": "bg",
+   "title": "Запрянов очаква кабинетът да назове източника на заплахата в Черно море",
+   "titles": {
+    "bg": "Запрянов очаква кабинетът да назове източника на заплахата в Черно море",
+    "en": "Zapryanov expects the cabinet to identify the source of the threat in the Black Sea",
+    "ro": "Zapryanov se așteaptă ca guvernul să identifice sursa amenințării din Marea Neagră"
+   },
+   "summary": "Бившият министър на отбраната Атанас Запрянов коментира позицията на правителството за дроновете в Черно море и системите за защита по SAFE.",
+   "url": "https://paragraf.bg/zapryanov-ochakva-kabinetat-da-nazove-iztochnika-na-zaplahata-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-05T13:26:00Z",
+   "fetched": "2026-12-06T09:59:43Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796549237175190.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rJnkEz5xYH7w1el7V_greQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b95c603be5d2",
    "lang": "ro",
    "title": "Intervenție Medevac în Portul Constanța. Un pacient de pe o navă sub pavilion Panama, preluat de echipajul ARSVOM",
@@ -222,7 +300,9 @@
    "lang": "bg",
    "title": "Запрянов: Очаквах повече смелост от правителството за заплахите в Черно море",
    "titles": {
-    "bg": "Запрянов: Очаквах повече смелост от правителството за заплахите в Черно море"
+    "bg": "Запрянов: Очаквах повече смелост от правителството за заплахите в Черно море",
+    "en": "Zapryanov: I expected the government to show more courage in the face of the threats in the Black Sea",
+    "ro": "Zapryanov: Mă așteptam la mai mult curaj din partea guvernului în ceea ce privește amenințările din Marea Neagră"
    },
    "summary": "“Идеята на Европейския съюз за стена срещу дронове беше идея за създаване на такава стационарна, фиксирана система за защита на територията“, обясни Запрянов и подчерта, че изграждането на подобен щит ...",
    "url": "https://www.dnes.bg/a/1-bulgaria/744878-zapryanov-ochakvah-poveche-smelost-ot-pravitelstvoto-za-zaplahite-v-cherno-more",
@@ -236,7 +316,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Блиц",
+     "url": "https://blitz.bg/obshtestvo/atanas-zapryanov-ochakvah-ot-pravitelstvoto-poveche-smelost-za-dronovete-v-cherno-more_news1185975.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -790,6 +875,29 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-06T09:59:43Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -2775,6 +2883,35 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-06T09:59:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11156,134 +11293,6 @@
      "url": "https://stirileprotv.ro/stiri/actualitate/captura-de-2-5-milioane-de-lei-intr-un-container-sosit-din-india-in-portul-constan-a-ce-au-descoperit-poli-istii-foto.html"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a759019970c7",
-   "lang": "ro",
-   "title": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
-   "titles": {
-    "ro": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
-    "en": "15 November 2026 – Security threat in the Black Sea. Luca Niculescu: “International law has been breached”",
-    "bg": "15 ноември 2026 г. – Заплаха за сигурността в Черно море. Лука Никулеску: „Беше нарушено международното право“"
-   },
-   "summary": "Premierul Luca Niculescu afirmă că securitatea maritimă în Marea Neagră a fost pusă în pericol încă o dată, după ce trei nave comerciale au fost lovite de drone, în largul localității ...",
-   "url": "https://ziare.com/cautare/raul-domos-romania-pag39",
-   "source": "Ziare.com",
-   "published": "2026-11-25T14:41:00Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a970edc11918",
-   "lang": "bg",
-   "title": "Средният коридор – илюзия без споделена сигурност в Черно море",
-   "titles": {
-    "bg": "Средният коридор – илюзия без споделена сигурност в Черно море",
-    "en": "The Central Corridor – an illusion without shared security in the Black Sea",
-    "ro": "Coridorul central – o iluzie fără securitate comună în Marea Neagră"
-   },
-   "summary": "Нашата конференция* от ноември 2022 година открои нуждата от диалог за единна позиция в защитата на националните интереси и сигурността на държавата в рамките на ЕС и НАТО. Днес такава позиция е двойн ...",
-   "url": "https://duma.bg/sredniyat-koridor-–-ilyuziya-bez-spodelena-sigurnost-v-cherno-more-n330190",
-   "source": "ДУМА",
-   "published": "2026-11-25T14:37:00Z",
-   "fetched": "2026-11-26T12:08:45Z",
-   "image": "https://www.bing.com/th?id=ONUT.i0l4XjS75IGIX5fcypDKcg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.i0l4XjS75IGIX5fcypDKcg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "45da90625f87",
-   "lang": "ro",
-   "title": "Generalul Gabriel Oprea: ”190 de atacuri lângă granița României. Nu cerem război, cerem un scut la Marea Neagră”",
-   "titles": {
-    "ro": "Generalul Gabriel Oprea: ”190 de atacuri lângă granița României. Nu cerem război, cerem un scut la Marea Neagră”",
-    "en": "General Gabriel Oprea: “190 attacks near Romania’s border. We are not calling for war; we are calling for a defence shield in the Black Sea”",
-    "bg": "Генерал Габриел Опреа: „190 нападения в близост до границата на Румъния. Не искаме война, искаме защитен щит в Черно море“"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS3NGVDJkZVJPYnVwZkEtUEI2MkpnSG91ZUxhYVlRTU5wUTBBTmNYRGVDc0NWanpOZC1KeWRfU0xmc2tVM2pDR3VzMFRWSENmVTdPWXlhVEdDcy1jZm9UeWJGMWxnbzB6WHlkdVpINnZ4UTFGS1hlNHpBODBSUzBiS2pzak04Tk9wTGRPZHhlSHNqUEx5b0p5ZEp2anY3UnVSdlRBVFg5cGw4TXBwTEdMZUR3d2ZrZklvbWgzSl8wQWtsQk82N2tJMmExTWZmUlBqZG9yWU9RNEJHc25vR3RNSjZXVjczbVhXLVh6OA?oc=5",
-   "source": "Realitatea.NET",
-   "published": "2026-11-25T14:26:00Z",
-   "fetched": "2026-11-26T07:55:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c2b83f3ae4b2",
-   "lang": "bg",
-   "title": "Фон дер Лайен иска примирие за зърното в Черно море - Maritime.bg",
-   "titles": {
-    "bg": "Фон дер Лайен иска примирие за зърното в Черно море - Maritime.bg",
-    "en": "Von der Leyen calls for a truce over grain in the Black Sea - Maritime.bg",
-    "ro": "Von der Leyen dorește un armistițiu privind cerealele din Marea Neagră - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LajlMRXZEWVZrZ1V2SEhocFh1d2FmOVhvNkpjSEctU0ZsaktUTkJGc1JfcDdzU0xudWppa0NPQXlxVE9MMHc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-11-25T14:20:53Z",
-   "fetched": "2026-11-26T07:20:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE16bDcyR0FBMnM5dlRWcS1NTFRwMUg4QXBQd3hQMXJNek1xUXQ1RmRzMWVhdnFhUmJ5UUhYYzJ1LU4wRGFIUlE?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "2989e38c0091",
-   "lang": "en",
-   "title": "Libyan naval officers die after Ukrainian drone strike as ship comes under fire in Novorossiysk",
-   "titles": {
-    "en": "Libyan naval officers die after Ukrainian drone strike as ship comes under fire in Novorossiysk",
-    "ro": "Ofițeri ai marinei libiene își pierd viața în urma unui atac cu drone ucrainene, în timp ce nava era ținta unui atac armat la Novorossiysk",
-    "bg": "Либийски военноморски офицери загинаха след удар с украински дрон, докато корабът им беше подложен на обстрел в Новоросийск"
-   },
-   "summary": "When you click on “Accept all”, you consent to ads on this site being customized to a personal profile we or our advertising partners may have about you. Choose “Customize or Reject all” if you want ...",
-   "url": "https://www.tradewindsnews.com/casualties/libyan-naval-officers-die-after-ukrainian-drone-strike-as-ship-comes-under-fire-in-novorossiysk/2-1-2079752",
-   "source": "TradeWinds",
-   "published": "2026-11-25T14:16:00Z",
-   "fetched": "2026-11-26T09:22:37Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/777e9244754fd4711025fac38c6c25ab?crop=1245%2C623%2Cx0%2Cy0%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6-Pzzd2eTSHM0whZfluSWg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "novorossiysk"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }

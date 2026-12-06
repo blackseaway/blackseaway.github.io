@@ -980,6 +980,19 @@
    "name": "RZK CONSTANTA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-06T10:04:34Z",
+   "dir": "out",
+   "mmsi": "636024998",
+   "imo": "9379210",
+   "name": "CORE AXIS",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
