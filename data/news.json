@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:14:47Z",
+ "updated": "2026-12-07T21:10:10Z",
  "items": [
   {
    "id": "a8740c4dcca3",
@@ -258,6 +258,10 @@
     {
      "source": "Agerpres",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWV6TkZWUVhMdjc1U2YtQ2VjTkJGZ0ViazJqbTFKWWtoOTZwMzc0SGFjbU0wdUY3eVluSEZwZnU0MWRpUEE4Y0pocGJmRVJKWWRfSzhBMTh5dXBoNV9WVmRVRUhma1R3TnBJN3ZJTzNScTBZWUlDS2pDMk4tQUNJWkd1Zm5kUmh4WWRBVjluSkQ3SFMwOGhTRXVGUzlyT3ZhcUUwYWlpR2g4REh0VzcwVWNxdVA1bTdWMFc2eEJSU09TbkdjbjAyUG5hRGRLWFpySHJqdlhPYmVYUExDSm9xRUFn?oc=5"
+    },
+    {
+     "source": "Agerpres",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEZaNFozdGlhMC15ekhTZi1EUk5XaXRVeVNITmZoOHlzWXpZTVYzbV9XaFFvNWowdENoTWtiYnlCWDdCbHRtNUF4c19GdjJIdGc2Rk5kSUxOT3A1SHNrVDRNVGFjbllQQktEMTdsWmNUa2JFTkh1SktGWGVhem9rX2JDZzZtNE1iSW1BdkhXMTJCYmN1Vm1OSkdSejFvM2p1UzZHdjI1bzByRjJ4S2FDZk1kVnJ1YjRMX2xOR0dFRWRRQlhINm9mVEFBVHFVdw?oc=5"
     }
    ],
    "img_tried": true,
@@ -357,6 +361,10 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/externe/ue/sefa-diplomatiei-bulgare-considera-ca-marea-neagra-a-devenit-un-teatru-de-activitate-militara-acest-lucru-este-inacceptabil-4069189"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews"
     }
    ],
    "img_tried": true,
@@ -413,6 +421,64 @@
    "img_checked": true
   },
   {
+   "id": "ce79d481c0c9",
+   "lang": "en",
+   "title": "Petar Vitanov: Russia is probably behind the attacks in the Black Sea",
+   "titles": {
+    "en": "Petar Vitanov: Russia is probably behind the attacks in the Black Sea",
+    "ro": "Petar Vitanov: Probabil că Rusia se află în spatele atacurilor din Marea Neagră",
+    "bg": "Петър Витанов: Вероятно Русия стои зад атаките в Черно море"
+   },
+   "summary": "The Foreign Affairs Committee chairman expects the results of the investigation, which also involves partner agencies, soon ...",
+   "url": "https://fakti.bg/en/bulgaria/1108849-petar-vitanov-russia-is-probably-behind-the-attacks-in-the-black-sea",
+   "source": "Fakti.bg",
+   "published": "2026-12-07T00:51:00Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "https://www.bing.com/th?id=ONUT.r7dG-vTRPzK09SEPk4ZKxQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.r7dG-vTRPzK09SEPk4ZKxQ&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f2bc754910e9",
+   "lang": "bg",
+   "title": "Витанов: Не ни е страх да кажем, че най-вероятно Русия стои зад атаките в Черно море",
+   "titles": {
+    "bg": "Витанов: Не ни е страх да кажем, че най-вероятно Русия стои зад атаките в Черно море",
+    "en": "Vitanov: We are not afraid to say that Russia is most likely behind the attacks in the Black Sea",
+    "ro": "Vitanov: Nu ne este teamă să afirmăm că, cel mai probabil, Rusia se află în spatele atacurilor din Marea Neagră"
+   },
+   "summary": "Не ни е срам и не ни е страх да кажем, че най-вероятно Русия стои зад атаките срещу кораби в Черно море или че става дума за дронове руско производство.",
+   "url": "https://news.bg/politics/vitanov-ne-ni-e-strah-da-kazhem-che-nay-veroyatno-rusiya-stoi-zad-atakite-v-cherno-more.html",
+   "source": "News.bg",
+   "published": "2026-12-07T00:41:00Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "https://webnews.bg/uploads/images/71/2271/782271/1200x675.jpg?_=1791880962",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.WERhzP1UoaioQNJn9-ogDA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Petel.bg",
+     "url": "https://petel.bg/Vitanov--Ne-ni-e-sram-i-ne-ni-e-strah-da-kazhem--che-nay-veroyatno-Rusiya-stoi-zad-atakite-sreshhu-korabi-v-CHerno-more__681482"
+    },
+    {
+     "source": "DUNAVMOST",
+     "url": "https://www.dunavmost.com/novini/petar-vitanov-veroyatno-rusiya-stoi-zad-atakite-v-cherno-more"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0536a47f35e5",
    "lang": "ro",
    "title": "Ministrul Neculăescu, la RRA: NATO va continua să consolideze securitatea României la Marea Neagră",
@@ -428,6 +494,30 @@
    "fetched": "2026-12-07T08:52:51Z",
    "image": "https://www.radioromania.ro/img.php?u=https%3A%2F%2Fwww.radioromania.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F7%2F246830%2Fc177-b4c47ddd-179663077978cbae30.jpg&w=960&h=540&c=1",
    "fallback_image": "http://www.bing.com/th?id=ONUT.L2TKEQBA3TgT508Ybg9KaA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a5e48be7bdb1",
+   "lang": "bg",
+   "title": "Петрова-Чамова настоява за мораториум върху атаките в Черно море",
+   "titles": {
+    "bg": "Петрова-Чамова настоява за мораториум върху атаките в Черно море",
+    "en": "Petrova-Chamova calls for a moratorium on attacks in the Black Sea",
+    "ro": "Petrova-Chamova solicită un moratoriu asupra atacurilor din Marea Neagră"
+   },
+   "summary": "Външният министър Велислава Петрова-Чамова предупреди, че атаките в Черно море застрашават българската сигурност, и настоя за мораториум.",
+   "url": "https://paragraf.bg/petrova-chamova-nastoyava-za-moratorium-varhu-atakite-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-06T23:48:00Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796673004176789.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.qNDLh72OyFsV_QjnWjWQuA&pid=News",
    "topics": [
     "policy"
    ],
@@ -1823,7 +1913,9 @@
    "lang": "bg",
    "title": "Русия е поразила в Черно море товарен кораб",
    "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб"
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
    },
    "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
    "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
@@ -2609,6 +2701,30 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "eb938a7e9907",
+   "lang": "en",
+   "title": "Near the Danube Delta, drones attacked three commercial vessels",
+   "titles": {
+    "en": "Near the Danube Delta, drones attacked three commercial vessels"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZk5QVERadHhNbmdtMGVWNlczUXNidGFHc2J6bVp5Z3doZFdyU0dOTjB6UUcybXJ6VFZGSFhFV0MtWmxEX3FnN09Kd05VZVA1VDFLdm5ucUZYVkpkeXNxZi03aFMyc1pSd0JzUGxtM0VxOW1HUDhJZDdSNHZtTDExWDF3aC00Y1JOWTFXOWtCbnZsMjVubXVwWkk4OHZvME1FLWprMjBESWkwWUo1NVRz?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-04T08:00:00Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -5864,6 +5980,29 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "124bd93dbbae",
+   "lang": "en",
+   "title": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting.",
+   "titles": {
+    "en": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3hJZU1UZWdsSURGcnVzalN2UUdpbjU0Z2Y0b2h0d3NiQXNhTExqQ1B4YWRQLUh1LTRxcWVSczZUenc0eFJnMm9nWjdOS2hKY3BwenRkY29lc0pjUHhLQ0VIbHVCTkQyMFdidkMzcUNGMjg1X2VZZ2ZBRHZYcGRVVS1nd2FDc0pwX2R6ODZmbkExODBNUHg2Q21Wc9IBowFBVV95cUxNalZJQUpNQm5Sc2ZOMG1NbWdqaV85RWVIVThJQjQ4QU92ek1HVkExZUw3dXBUQmQwNF9hblBQVHJ6SXA0QlVKbkxoajlwSmFua2V3UDU2YjRXaDBnQ0FtNHk1S25OQzA1RUczSFFIcHVMOW85ZTRCN29scWY1SUxuZG9vR3F1YnVVTTU5QVdYcHVYaDFZbnVScWt3OTEyNHlqZkw0?oc=5",
+   "source": "Ukraine Business News",
+   "published": "2026-12-01T23:19:21Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [
+    "crimea"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10430,6 +10569,29 @@
    "img_checked": true
   },
   {
+   "id": "51e51aab98d6",
+   "lang": "en",
+   "title": "The Black Sea Has Become the World's Most Dangerous Maritime Route — UN",
+   "titles": {
+    "en": "The Black Sea Has Become the World's Most Dangerous Maritime Route — UN"
+   },
+   "summary": "In 2026, more than 300 attacks were recorded in the Black Sea, resulting in the deaths of at least 40 people. Threats to shipping are hampering Ukrainian food exports, which also affects global food ...",
+   "url": "https://ua.news/en/war-vs-rf/chorne-more-stalo-nainebezpechnishim-morskim-marshrutom-u-sviti-oon",
+   "source": "UA.NEWS",
+   "published": "2026-11-27T09:50:00Z",
+   "fetched": "2026-12-07T21:05:47Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/680288a77a105/630_360_1795787375_620.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ec3d82147422",
    "lang": "en",
    "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
@@ -10481,32 +10643,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3039410d003c",
-   "lang": "en",
-   "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
-   "titles": {
-    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue"
-   },
-   "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
-   "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
-   "source": "Lloyd's List",
-   "published": "2026-11-27T08:22:00Z",
-   "fetched": "2026-12-07T18:10:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11136,150 +11272,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3759b5d34525",
-   "lang": "ro",
-   "title": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
-   "titles": {
-    "ro": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
-    "en": "Romania calls on NATO to monitor Neptun Deep. Dan Neculăescu: “Russia is trying to lay claim to the Black Sea”",
-    "bg": "Румъния призовава НАТО да наблюдава „Нептун Дийп“. Дан Некулаеску: „Русия се опитва да претендира за Черно море“"
-   },
-   "summary": "România cere NATO să monitorizeze instalațiile Neptun Deep din Marea Neagră, unde incidentele de securitate sunt tot mai frecvente.",
-   "url": "https://www.mediafax.ro/aparare/romania-cere-nato-sa-monitorizeze-neptun-deep-dan-neculaescu-rusia-incearca-sa-isi-revendice-marea-neagra-23850909",
-   "source": "Mediafax",
-   "published": "2026-11-26T22:05:00Z",
-   "fetched": "2026-11-27T19:05:28Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/neptun-deep.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IZD-YomswgZVjj4Jv6aTwg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Adevărul",
-     "url": "https://adevarul.ro/politica/ministrul-de-externe-avertisment-despre-planurile-2575103.html"
-    },
-    {
-     "source": "newsweek",
-     "url": "https://newsweek.ro/international/romania-cerere-nato-monitorizezare-neptun-deep-dan-neculaescu-rusia-revendicare-marea-neagra"
-    },
-    {
-     "source": "Aleph News",
-     "url": "https://alephnews.ro/guvern/neculaescu-sustinem-monitorizarea-instalatiilor-neptun-deep-de-catre-nato-rusia-incearca-sa-isi-revendice-marea-neagra/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2bb2c4f8fe6b",
-   "lang": "en",
-   "title": "Tanker Shipping Market Overview & Outlook: Disruptions still dominate tanker market outlook",
-   "titles": {
-    "en": "Tanker Shipping Market Overview & Outlook: Disruptions still dominate tanker market outlook",
-    "ro": "Prezentare generală și perspective privind piața transportului maritim cu nave-cisternă: Perturbările continuă să domine perspectivele pieței navelor-cisternă",
-    "bg": "Общ преглед и перспективи на пазара на танкерните превози: Сътресенията продължават да определят перспективите на пазара на танкерните превози"
-   },
-   "summary": "“This year, tanker markets have been affected by disruption to transits through the Strait of Hormuz, the Houthi blockade of Saudi Arabian Red Sea exports, and attacks on Russian refineries and on ships in the Black Sea. As a result, year to date, crude oil and dirty-product cargo volumes are down…",
-   "url": "https://www.hellenicshippingnews.com/tanker-shipping-market-overview-outlook-disruptions-still-dominate-tanker-market-outlook/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-26T22:00:57Z",
-   "fetched": "2026-11-26T22:02:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1947cf09a9aa",
-   "lang": "bg",
-   "title": "Черно море е слабото място в европейската сигурност, предупреди Румъния",
-   "titles": {
-    "bg": "Черно море е слабото място в европейската сигурност, предупреди Румъния",
-    "en": "The Black Sea is the weak spot in European security, Romania has warned",
-    "ro": "Marea Neagră reprezintă un punct vulnerabil pentru securitatea europeană, a avertizat România"
-   },
-   "summary": "Румъния иска НАТО да предприеме съвместни действия срещу хибридните атаки в отговор на заплахите от Русия. Това заяви румънският външен министър Дан Никулеску, цитиран от ДПА. Хибридните атаки могат д ...",
-   "url": "https://news.bg/int-politics/cherno-more-e-slaboto-myasto-v-evropeyskata-sigurnost-predupredi-rumaniya.html",
-   "source": "News.bg",
-   "published": "2026-11-26T21:27:00Z",
-   "fetched": "2026-11-27T18:03:58Z",
-   "image": "https://webnews.bg/uploads/images/43/4143/784143/1200x675.jpg?_=1792933610",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BwJHOY3MEOI5H6aUO8eKlw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "01b0d2f559ef",
-   "lang": "bg",
-   "title": "Украйна предложи примирие в Черно море и чака отговор от Русия",
-   "titles": {
-    "bg": "Украйна предложи примирие в Черно море и чака отговор от Русия",
-    "en": "Ukraine has proposed a ceasefire in the Black Sea and is awaiting a response from Russia",
-    "ro": "Ucraina a propus un armistițiu în Marea Neagră și așteaptă un răspuns din partea Rusiei"
-   },
-   "summary": "Киев обвързва евентуалното спиране на атаките с безопасността на корабоплаването и износа на селскостопанска продукция ...",
-   "url": "https://fakti.bg/world/1105258-ukraina-predloji-primirie-v-cherno-more-i-chaka-otgovor-ot-rusia",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-11-26T20:33:00Z",
-   "fetched": "2026-11-27T17:16:38Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/8a8/ukraina-predloji-primirie-v-cherno-more-i-chaka-otgovor-ot-rusia-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kG2SS-IqLDClGXJinEQgCg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "news.laodong",
-     "url": "https://news.laodong.vn/the-gioi/ukraina-de-xuat-ngung-ban-o-bien-den-cho-phan-hoi-tu-nga-1807956.ldo"
-    },
-    {
-     "source": "Tempo.co English",
-     "url": "https://en.tempo.co/read/2124597/ukraine-awaits-russias-response-to-black-sea-ceasefire-proposal"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "700fe2148a92",
-   "lang": "ro",
-   "title": "Gabriel Oprea cere un scut de securitate la Marea Neagră. NATO a înregistrat până la 500 de incidente în 2026",
-   "titles": {
-    "ro": "Gabriel Oprea cere un scut de securitate la Marea Neagră. NATO a înregistrat până la 500 de incidente în 2026",
-    "en": "Gabriel Oprea calls for a security shield in the Black Sea. NATO recorded up to 500 incidents in 2026",
-    "bg": "Габриел Опреа призовава за създаването на защитен щит в Черно море. НАТО е регистрирало до 500 инцидента през 2026 г."
-   },
-   "summary": "Gabriel Oprea cere un scut de securitate la Marea Neagră, după ce numărul incidentelor ar fi ajuns la 500 în 2026. UMPMV propune șapte măsuri pentru apărarea României.",
-   "url": "https://www.realitatea.net/stiri/politica/gabriel-oprea-cere-un-scut-de-securitate-la-marea-neagra-nato-a-inregistrat-pana-la-500-de-incidente-in-2026-e4xx60",
-   "source": "Realitatea.NET",
-   "published": "2026-11-26T20:13:00Z",
-   "fetched": "2026-11-27T17:16:38Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/09/gabriel-oprea-rJnyem.webp",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

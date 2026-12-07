@@ -1415,6 +1415,28 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-07T21:09:39Z",
+   "dir": "out",
+   "mmsi": "636025938",
+   "imo": "9426855",
+   "name": "CANAKKALE S",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-07T21:09:36Z",
+   "dir": "in",
+   "mmsi": "215994000",
+   "imo": "9340908",
+   "name": "PLEVNE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

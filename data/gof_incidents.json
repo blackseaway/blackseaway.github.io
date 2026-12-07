@@ -1931,6 +1931,62 @@
    "lat": 59.7681,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002357-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T21:11:00Z",
+   "mmsi": "667002357",
+   "imo": "9260275",
+   "name": "KATRAN",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.4005,
+   "lat": 60.0393,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352978181-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T21:11:00Z",
+   "mmsi": "352978181",
+   "imo": "9229350",
+   "name": "MARINE PEARL",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0938,
+   "lat": 59.8357,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-631010151-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T21:11:00Z",
+   "mmsi": "631010151",
+   "imo": "9282493",
+   "name": "ASTERI",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4862,
+   "lat": 59.969,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-667001997-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T21:11:00Z",
+   "mmsi": "667001997",
+   "imo": "9308857",
+   "name": "RYMO",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.6051,
+   "lat": 59.9814,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
