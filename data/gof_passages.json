@@ -1384,6 +1384,24 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-07T15:19:07Z",
+   "dir": "in",
+   "mmsi": "372972000",
+   "imo": "9263332",
+   "name": "MSC BANU III",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T15:19:15Z",
+   "dir": "in",
+   "mmsi": "268256004",
+   "imo": "9618501",
+   "name": "MIA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
