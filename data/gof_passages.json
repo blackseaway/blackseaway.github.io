@@ -1402,6 +1402,19 @@
    "name": "MIA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-07T18:14:20Z",
+   "dir": "out",
+   "mmsi": "636026361",
+   "imo": "9332157",
+   "name": "MINERVA GEORGIA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
