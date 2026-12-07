@@ -1318,6 +1318,37 @@
    "name": "FLANDRIA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-07T10:32:08Z",
+   "dir": "out",
+   "mmsi": "636016436",
+   "imo": "9227314",
+   "name": "MSC ZLATA R",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-07T10:32:05Z",
+   "dir": "in",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T10:32:06Z",
+   "dir": "in",
+   "mmsi": "631010151",
+   "imo": "9282493",
+   "name": "ASTERI",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-07T08:56:59Z",
+ "updated": "2026-12-07T10:32:40Z",
  "items": [
+  {
+   "id": "7c75f1f30345",
+   "lang": "ro",
+   "title": "Oficiul pentru Concurenţă din Germania analizează preluarea Şantierului Naval Mangalia de către Rheinmetall şi MSC",
+   "titles": {
+    "ro": "Oficiul pentru Concurenţă din Germania analizează preluarea Şantierului Naval Mangalia de către Rheinmetall şi MSC",
+    "en": "The German Competition Authority is investigating the takeover of Mangalia Shipyard by Rheinmetall and MSC",
+    "bg": "Германската служба за защита на конкуренцията разглежда придобиването на корабостроителницата „Мангалия“ от Rheinmetall и MSC"
+   },
+   "summary": "Oficiul Federal pentru Concurenţă (echivalentul Consiliului Concurenţei din România) din Germania analizează preluarea Şantierului Naval Damen Mangalia de către Rheinmetall şi MSC. Nu este o simplă formalitate, au existat şi tranzacţii importante care nu au mai fost finalizate în urma deciziilor…",
+   "url": "https://www.digi24.ro/stiri/economie/companii/oficiul-pentru-concurenta-din-germania-analizeaza-preluarea-santierului-naval-mangalia-de-catre-rheinmetall-si-msc-4068385",
+   "source": "Digi24",
+   "published": "2026-12-07T09:31:21Z",
+   "fetched": "2026-12-07T10:28:03Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjA3JTJGMjk0OTAxOF8yOTQ5/MDE4X05EQW1hR0Z6YUQwNU5qY3paVE16/WVdKbU16ZzFPV00xTVdObE5UUXlOMkps/TW1WbFpqQTJaUV90aHVtYl8uanBnJmhh/c2g9MDFhOGI3ZmJiNTRlNGY4MDkwNTdjZTM1Yjg2Yjg5Mzc=.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "mangalia"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "c43ec09e1b8b",
    "lang": "bg",
@@ -70,6 +95,31 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6f0e8aaa791e",
+   "lang": "en",
+   "title": "Athens-based Ukrainian owner moves into product tankers with Odfjell and Hafnia buys",
+   "titles": {
+    "en": "Athens-based Ukrainian owner moves into product tankers with Odfjell and Hafnia buys",
+    "ro": "Un proprietar ucrainean cu sediul în Atena intră pe piața navelor-cisternă pentru produse petroliere prin achiziții de la Odfjell și Hafnia",
+    "bg": "Украински собственик със седалище в Атина навлиза в сектора на танкерите за превоз на продукти чрез сделки с Odfjell и Hafnia"
+   },
+   "summary": "TradeWinds depends on being able to display ads on our services in order to finance our journalism. Sergey Nazarenko-led Oris Maritime spends more than $100m to break into the MR2 carrier market ...",
+   "url": "https://www.tradewindsnews.com/tankers/athens-based-ukrainian-owner-moves-into-product-tankers-with-odfjell-and-hafnia-buys/2-1-2084850",
+   "source": "TradeWinds",
+   "published": "2026-12-07T02:02:00Z",
+   "fetched": "2026-12-07T10:28:03Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/82f47c8508e05fefcee803d7c270ae3c?crop=1800%2C900%2Cx0%2Cy447%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.N45xUD_x-f664F3G7MWK2A&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -168,6 +218,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "70a24433377f",
+   "lang": "bg",
+   "title": "Бурята в Черно море изхвърли 115-метров кораб на брега край Истанбул, спасяват 15 моряци ВИДЕО",
+   "titles": {
+    "bg": "Бурята в Черно море изхвърли 115-метров кораб на брега край Истанбул, спасяват 15 моряци ВИДЕО",
+    "en": "A storm in the Black Sea has washed a 115-metre-long ship ashore near Istanbul; 15 sailors are being rescued VIDEO",
+    "ro": "Furtuna din Marea Neagră a aruncat pe țărm, lângă Istanbul, o navă de 115 metri; 15 marinari sunt salvați VIDEO"
+   },
+   "summary": "Товарен кораб, превозващ 6200 тона зърно, заседна край истанбулския квартал Кильос заради лошото време. Спасителните екипи започнаха извеждането на 15-членния ...",
+   "url": "https://www.marica.bg/svqt/burqta-v-cherno-more-izhvarli-115-metrov-korab-na-brega-kray-istanbul-spasqvat-15-morqci-video",
+   "source": "Марица",
+   "published": "2026-12-06T17:40:00Z",
+   "fetched": "2026-12-07T10:28:03Z",
+   "image": "https://www.bing.com/th?id=ONUT.rXEooVIXoRv8ws3wyRVp0w&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rXEooVIXoRv8ws3wyRVp0w&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1322,31 +1397,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-07T08:52:51Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -10416,6 +10466,41 @@
    "img_checked": true
   },
   {
+   "id": "6dcf52840fbf",
+   "lang": "ro",
+   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+   "titles": {
+    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
+    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
+   },
+   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
+   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
+   "source": "monitorulapararii",
+   "published": "2026-11-27T01:08:00Z",
+   "fetched": "2026-12-07T10:28:03Z",
+   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "44c2138c1351",
    "lang": "en",
    "title": "Russia Wants Oil Included in Black Sea Ceasefire",
@@ -11190,79 +11275,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "02e364a5e9a2",
-   "lang": "ro",
-   "title": "Rusia respinge armistițiul energetic şi maritim în Ucraina, cerut de Ursula Von der Leyen: Trebuie să apărăm interesele naționale",
-   "titles": {
-    "ro": "Rusia respinge armistițiul energetic şi maritim în Ucraina, cerut de Ursula Von der Leyen: Trebuie să apărăm interesele naționale",
-    "en": "Russia rejects the energy and maritime ceasefire in Ukraine called for by Ursula von der Leyen: ‘We must defend our national interests’",
-    "bg": "Русия отхвърля предложеното от Урсула фон дер Лайен енергийно и морско примирие в Украйна: Трябва да защитим националните интереси"
-   },
-   "summary": "Kremlinul a respins joi armistiţiul de iarnă, atât în ce priveşte atacurile asupra infrastructurilor energice, cât şi cele care ţintesc exporturile de cereale prin Marea Neagră, cerut în ziua precedentă de preşedinta Comisiei Europene, Ursula von der Leyen, solicitare descrisă de preşedinţia rusă…",
-   "url": "https://www.digi24.ro/stiri/externe/rusia-respinge-armistitiul-energetic-si-maritim-in-ucraina-cerut-de-ursula-von-der-leyen-trebuie-sa-aparam-interesele-nationale-4053795",
-   "source": "Digi24",
-   "published": "2026-11-26T10:43:04Z",
-   "fetched": "2026-11-26T12:08:45Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4NzIyOV8zMDg3/MjI5X3Byb2ZpbWVkaWEtMTE0MDExNzY5/MC5qcGcmaGFzaD0zNDJhMjVhZDNkMGM3NjkyNzY0YTZmZTExYjU2OGVlNg==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6bd722ad7080",
-   "lang": "en",
-   "title": "Black Sea Drone Attacks: How Russia Changed the Situation",
-   "titles": {
-    "en": "Black Sea Drone Attacks: How Russia Changed the Situation",
-    "ro": "Atacurile cu drone din Marea Neagră: Cum a schimbat Rusia situația",
-    "bg": "Атаки с дронове в Черно море: Как Русия промени ситуацията"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3VvUjdLWXJleHBCM2tvMTNITWMyZGFiMXktRWNaYlVqV0VQNGxWdzgzQ18zTm1Yelk2dHFWcGNIczV0eUl2UjVONTUzSjJHT09oMWgyT0VjTTJ0WnBWUjlHWHdBQVdUSkdhYWx5cTJCNi1yak56b0xGNjhEMWY1eDRkZy1LakVDVHFjMU9wd3hXS09GSVJiNjZCSjNhUQ?oc=5",
-   "source": "Военное дело",
-   "published": "2026-11-26T10:01:03Z",
-   "fetched": "2026-12-01T01:53:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e08db0ac0b0f",
-   "lang": "en",
-   "title": "Insurers increasingly refuse to cover shipping risks in the Black Sea and on the Danube",
-   "titles": {
-    "en": "Insurers increasingly refuse to cover shipping risks in the Black Sea and on the Danube",
-    "ro": "Asigurătorii refuză din ce în ce mai des să acopere riscurile legate de transportul maritim în Marea Neagră și pe Dunăre",
-    "bg": "Застрахователите все по-често отказват да покриват рисковете, свързани с превоза по Черно море и по река Дунав"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOU9hMkxtTzBWMS1nWVFHWlRRTi14dU9MSzNJTWZXNFF2Ulp2bXI3OHlMRGYyV1BjWklRSnBabHIwbFEydGs2V1VWYXpKeFR1SlhrMmxNTDhGcFVRdGpfTFBEMUxrZ3pFUHFTQlNzYUc2M0F5WVo3ZEhLNXJEQXB4V1pTVXA5YWVTcGdlQTRYUkNyUTRzTDJCSkdTX1duY3preFNYSjFyLVJlN082QmR2QXNTMEVKT3BGdEJxYTJTRWc?oc=5",
-   "source": "УкрАгроКонсалт",
-   "published": "2026-11-26T09:48:11Z",
-   "fetched": "2026-11-26T10:18:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]
