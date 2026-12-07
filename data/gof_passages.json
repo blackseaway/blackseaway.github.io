@@ -1208,6 +1208,24 @@
    "name": "SAANA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-07T01:27:53Z",
+   "dir": "in",
+   "mmsi": "241406000",
+   "imo": "9370850",
+   "name": "SYROS WARRIOR",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T01:27:57Z",
+   "dir": "in",
+   "mmsi": "422031200",
+   "imo": "9349588",
+   "name": "SHABDIS",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

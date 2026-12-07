@@ -1791,6 +1791,20 @@
    "lat": 59.9385,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-422031200-1796606877",
+   "type": "ENTRY_RED",
+   "t": "2026-12-07T01:28:34Z",
+   "mmsi": "422031200",
+   "imo": "9349588",
+   "name": "SHABDIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3562,
+   "lat": 59.5587,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }

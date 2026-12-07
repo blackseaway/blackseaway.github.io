@@ -3774,5 +3774,1782 @@
    "last": "2026-12-06T23:58:02Z",
    "laden": false
   }
+ },
+ "2026-W50": {
+  "477149500": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SEA LION",
+   "imo": "9827944",
+   "flag": "HK",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "205553000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "EXEMPLAR",
+   "imo": "9444649",
+   "flag": "BE",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636025354": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ETERNAL",
+   "imo": "9273351",
+   "flag": "LR",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273127930": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BOLTARIS",
+   "imo": "9251456",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636016487": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "HORIZON",
+   "imo": "9323637",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538012984": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "AGAPY",
+   "imo": "9292979",
+   "flag": "MH",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273124520": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GELIOS",
+   "imo": "9308950",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "511101642": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SAMANYOLU",
+   "imo": "9359569",
+   "flag": "PW",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273121920": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "DOZOR",
+   "imo": "9290335",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "538009008": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GOLDEN DAY",
+   "imo": "9209128",
+   "flag": "MH",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273123540": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GESSONIT",
+   "imo": "9472634",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "257600000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SYDSTRAUM",
+   "imo": "9854478",
+   "flag": "NO",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538012112": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NYXORA",
+   "imo": "9313486",
+   "flag": "MH",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "311002404": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "CATHY OCEAN",
+   "imo": "9438042",
+   "flag": "BS",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "St Petersburg",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "314001177": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "TIORA",
+   "imo": "9293507",
+   "flag": "BB",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "354536000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "STAR ENERGY",
+   "imo": "9773935",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "273126730": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "IZUMRUD",
+   "imo": "9319870",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538010578": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "HENDA",
+   "imo": "9281578",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Vysotsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "255806303": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ANNETTE ESSBERGER",
+   "imo": "9327059",
+   "flag": "PT",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273121640": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MALVA",
+   "imo": "9382712",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "276306000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "IKLA",
+   "imo": "8929109",
+   "flag": "EE",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "219034373": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "TERN LAND",
+   "imo": "9988994",
+   "flag": "DK",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "352004884": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BEBEK",
+   "imo": "9787340",
+   "flag": "PA",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273120440": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "PHAETHON",
+   "imo": "9016882",
+   "flag": "RU",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "667002072": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "OSANA",
+   "imo": "9394935",
+   "flag": "SL",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "314175000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "PACIFIC MOON",
+   "imo": "9253820",
+   "flag": "BB",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538003905": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GREBE BULKER",
+   "imo": "9441312",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "461000253": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "CAMEL",
+   "imo": "9341079",
+   "flag": "",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "355170000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NAB BULKER",
+   "imo": "9270907",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "St Petersburg",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636016436": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MSC ZLATA R",
+   "imo": "9227314",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "210056000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ZIRCONE",
+   "imo": "9010929",
+   "flag": "CY",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "276538000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "LOTOS",
+   "imo": "8846711",
+   "flag": "EE",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "461000234": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BOBCAT",
+   "imo": "9422457",
+   "flag": "",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Vysotsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "352005847": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BYZANTIUM",
+   "imo": "9388728",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "631010115": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ZEVEN",
+   "imo": "9236016",
+   "flag": "GQ",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "314001078": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "PASIPHAE",
+   "imo": "9289518",
+   "flag": "BB",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538012668": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SUN SKY",
+   "imo": "9455650",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "538005194": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SFERA",
+   "imo": "9304576",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "256220000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MARINA M",
+   "imo": "9952610",
+   "flag": "MT",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273353940": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "KORSAKOV",
+   "imo": "",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273148510": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "RZK CONSTANTA",
+   "imo": "8711289",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA",
+    "US"
+   ],
+   "sanctions_ever": [
+    "UA",
+    "US"
+   ],
+   "tags": [
+    "watchlist"
+   ],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "241406000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SYROS WARRIOR",
+   "imo": "9370850",
+   "flag": "GR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273217120": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "CRYSTAL VLADIVOSTOK",
+   "imo": "9251509",
+   "flag": "RU",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636017109": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GOLDEN SUCCESSFUL 82",
+   "imo": "9174634",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "246133000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "CORAL NORDIC",
+   "imo": "9919890",
+   "flag": "NL",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "371628000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "VENUS H",
+   "imo": "9316945",
+   "flag": "PA",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Vysotsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "273250830": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "KEMEROVO",
+   "imo": "9312884",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "309832000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MILOU",
+   "imo": "9335123",
+   "flag": "BS",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "256371000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NOUNOU",
+   "imo": "9960980",
+   "flag": "MT",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273128330": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "TSIRKON",
+   "imo": "9337418",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "422031200": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SHABDIS",
+   "imo": "9349588",
+   "flag": "IR",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "US"
+   ],
+   "sanctions_ever": [
+    "US"
+   ],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "511101845": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "EVREN",
+   "imo": "9430313",
+   "flag": "PW",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Vysotsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273272260": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "GUSTAV",
+   "imo": "9436006",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "St Petersburg",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636026289": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "PUFFIN S",
+   "imo": "9636943",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "St Petersburg",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "352978181": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MARINE PEARL",
+   "imo": "9229350",
+   "flag": "PA",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636025571": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "JAXSON",
+   "imo": "9399868",
+   "flag": "LR",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636018917": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "EUROINTEGRITY",
+   "imo": "9410648",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "577165000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "DUYGU",
+   "imo": "9199787",
+   "flag": "VU",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained",
+    "watchlist"
+   ],
+   "dest": "St Petersburg",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636019884": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ARRHENIUS",
+   "imo": "9471032",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "273279660": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "VULKAN",
+   "imo": "9297371",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "305940000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ORIOLE",
+   "imo": "9547570",
+   "flag": "AG",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "219249000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "TORM NEW ZEALAND",
+   "imo": "9443152",
+   "flag": "DK",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273125530": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NEFRIT",
+   "imo": "9402471",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "631010129": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ANGELUS LUCIS",
+   "imo": "9321172",
+   "flag": "GQ",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "667001451": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BERRA",
+   "imo": "9308821",
+   "flag": "SL",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "311002519": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "LE HANG",
+   "imo": "9290294",
+   "flag": "BS",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273253130": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ANATOLY KOLODKIN",
+   "imo": "9610808",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "311002013": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "QUOTA",
+   "imo": "9241683",
+   "flag": "BS",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "314362000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SEA PARROT",
+   "imo": "9274525",
+   "flag": "BB",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "636015291": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "RONGHE",
+   "imo": "9568225",
+   "flag": "LR",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "372453000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "HONG XIANG",
+   "imo": "9164615",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "357321000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "IKARIA ANGEL",
+   "imo": "9194397",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "230706000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SAANA",
+   "imo": "9739836",
+   "flag": "FI",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "230689000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "UIKKU",
+   "imo": "9797814",
+   "flag": "FI",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "630001299": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "HDX HONGYUAN",
+   "imo": "9131254",
+   "flag": "GW",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "219015298": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "TARNBRIS",
+   "imo": "9372652",
+   "flag": "DK",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636014609": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "CLEAN RAIDER",
+   "imo": "9425318",
+   "flag": "LR",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538007403": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ECO ICE",
+   "imo": "9755646",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "370734000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "ATA-M",
+   "imo": "9197662",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "370092000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "BETELGEUSE",
+   "imo": "9241504",
+   "flag": "PA",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [
+    "detained"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273277750": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "SAGA",
+   "imo": "9318553",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK",
+    "US"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "276260000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NAFTA",
+   "imo": "8853946",
+   "flag": "EE",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "667002357": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "KATRAN",
+   "imo": "9260275",
+   "flag": "SL",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "255915978": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "STEN FJELL",
+   "imo": "9460241",
+   "flag": "PT",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "636026361": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "MINERVA GEORGIA",
+   "imo": "9332157",
+   "flag": "LR",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": true
+  },
+  "255915979": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "STEN BERGEN",
+   "imo": "9407988",
+   "flag": "PT",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273129920": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "RAUKHTOPAZ",
+   "imo": "9368235",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "538012078": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "NYSEA",
+   "imo": "9297321",
+   "flag": "MH",
+   "score": 0,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "667001997": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "RYMO",
+   "imo": "9308857",
+   "flag": "SL",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "255946000": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "STEN NEPTUN",
+   "imo": "9322712",
+   "flag": "PT",
+   "score": 15,
+   "tier": "green",
+   "sanctions": [],
+   "sanctions_ever": [],
+   "tags": [],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "630001207": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "VALIDE",
+   "imo": "9194995",
+   "flag": "GW",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "UA"
+   ],
+   "sanctions_ever": [
+    "UA"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "detained",
+    "watchlist"
+   ],
+   "dest": "Primorsk",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "273415140": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "AVIOR",
+   "imo": "9164512",
+   "flag": "RU",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "CA",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": null,
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  },
+  "667001242": {
+   "first": "2026-12-07T01:28:34Z",
+   "name": "LEBRE",
+   "imo": "9255672",
+   "flag": "SL",
+   "score": 60,
+   "tier": "red",
+   "sanctions": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "sanctions_ever": [
+    "AU",
+    "CA",
+    "CH",
+    "EU",
+    "UA",
+    "UK"
+   ],
+   "tags": [
+    "shadow_fleet",
+    "watchlist"
+   ],
+   "dest": "Ust-Luga",
+   "last": "2026-12-07T01:28:34Z",
+   "laden": false
+  }
  }
 }
