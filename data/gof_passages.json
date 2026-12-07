@@ -1226,6 +1226,45 @@
    "name": "SHABDIS",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-07T03:11:18Z",
+   "dir": "out",
+   "mmsi": "305940000",
+   "imo": "9547570",
+   "name": "ORIOLE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-07T03:11:18Z",
+   "dir": "out",
+   "mmsi": "630001299",
+   "imo": "9131254",
+   "name": "HDX HONGYUAN",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-07T03:11:20Z",
+   "dir": "out",
+   "mmsi": "538012668",
+   "imo": "9455650",
+   "name": "SUN SKY",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
