@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:10:10Z",
+ "updated": "2026-12-07T22:14:39Z",
  "items": [
   {
    "id": "a8740c4dcca3",
@@ -125,6 +125,33 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5df36b1f4903",
+   "lang": "ro",
+   "title": "Misiuni de mare risc la Marea Neagră. Forțele Aeriene Turce, în România cu 5 avioane F 16 și 85 militari",
+   "titles": {
+    "ro": "Misiuni de mare risc la Marea Neagră. Forțele Aeriene Turce, în România cu 5 avioane F 16 și 85 militari",
+    "en": "High-risk missions in the Black Sea. The Turkish Air Force is in Romania with five F-16s and 85 military personnel",
+    "bg": "Мисии с висока степен на риск в Черно море. Турските въздушни сили са в Румъния с 5 самолета F-16 и 85 военнослужещи"
+   },
+   "summary": "Pe fondul tensiunilor din regiunea Mării Negre generate de atacurile Rusiei asupra porturilor dunărene și de la Marea Neagră și a provocărilor în apele teritoriale ale României și Bulgariei, un detașa ...",
+   "url": "https://newsweek.ro/international/misiuni-de-mare-risc-la-marea-neagra-fortele-aeriene-turce-in-romania-cu-5-avioane-f-16-si-85-militari",
+   "source": "Newsweek Romania",
+   "published": "2026-12-07T10:31:00Z",
+   "fetched": "2026-12-07T22:10:22Z",
+   "image": "https://newsweek.ro/resize/2jHY3DWDy2-G0lEPUuY7CrlOd22DItHFrUy7ML6cd0w/rs:fill:1200:630:1/g:ce/aHR0cHM6Ly9uZXdzd2Vlay5yby9zdG9yYWdlL211bHRpbWVkaWEvMjAyNi8xMi9yYk9ramlka3dsN1pJWUdFNlRjeFNva3drUmFUbEtISTlzY2JIT1J4LmpwZw.webp",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -416,6 +443,31 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a58658e576bc",
+   "lang": "ro",
+   "title": "Ministrul de externe Dan Neculăescu a dat asigurări că Marea Neagră și regiunea noastră vor rămâne pe agenda NATO",
+   "titles": {
+    "ro": "Ministrul de externe Dan Neculăescu a dat asigurări că Marea Neagră și regiunea noastră vor rămâne pe agenda NATO",
+    "en": "Foreign Minister Dan Neculăescu gave assurances that the Black Sea and our region would remain on NATO’s agenda",
+    "bg": "Външният министър Дан Некулаеску даде уверения, че Черно море и нашият регион ще останат в дневния ред на НАТО"
+   },
+   "summary": "„În lipsa unui acord scris cu RADOR, puteţi prelua maxim 500 de caractere dintr-un text, fără a depăşi jumătate din articolul sau ştirea respectivă. În acest caz, obligatoriu, trebuie citată sursa ...",
+   "url": "https://www.rador.ro/2026/12/07/ministrul-de-externe-dan-neculaescu-a-dat-asigurari-ca-marea-neagra-si-regiunea-noastra-vor-ramane-pe-agenda-nato/",
+   "source": "Agenția de presă Rador",
+   "published": "2026-12-07T01:25:00Z",
+   "fetched": "2026-12-07T22:10:22Z",
+   "image": "https://www.rador.ro/wp-content/uploads/2026/11/Dan-Neculaescu_foto-MAE.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Lw1GckGDFM06DtIXdO6-iw&pid=News",
+   "topics": [
+    "policy",
+    "insurance"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -1901,31 +1953,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-07T18:10:42Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -10496,6 +10523,30 @@
    "img_checked": true
   },
   {
+   "id": "3759b5d34525",
+   "lang": "ro",
+   "title": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
+   "titles": {
+    "ro": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
+    "en": "Romania calls on NATO to monitor Neptun Deep. Dan Neculăescu: “Russia is trying to lay claim to the Black Sea”",
+    "bg": "Румъния призовава НАТО да наблюдава „Нептун Дийп“. Дан Некулаеску: „Русия се опитва да предяви претенции към Черно море“"
+   },
+   "summary": "România cere NATO să monitorizeze instalațiile Neptun Deep din Marea Neagră, unde incidentele de securitate sunt tot mai frecvente.",
+   "url": "https://www.mediafax.ro/aparare/romania-cere-nato-sa-monitorizeze-neptun-deep-dan-neculaescu-rusia-incearca-sa-isi-revendice-marea-neagra-23850909",
+   "source": "Mediafax",
+   "published": "2026-11-27T12:05:00Z",
+   "fetched": "2026-12-07T22:10:22Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/neptun-deep.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Phymt-N_xknqOnU0zJf9mA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3b36f904a0a0",
    "lang": "en",
    "title": "The closure of Black Sea ports has changed the export logistics of oil and meal not only for Ukraine, but also for Kazakhstan",
@@ -10573,7 +10624,9 @@
    "lang": "en",
    "title": "The Black Sea Has Become the World's Most Dangerous Maritime Route — UN",
    "titles": {
-    "en": "The Black Sea Has Become the World's Most Dangerous Maritime Route — UN"
+    "en": "The Black Sea Has Become the World's Most Dangerous Maritime Route — UN",
+    "ro": "Marea Neagră a devenit cea mai periculoasă rută maritimă din lume — ONU",
+    "bg": "Черно море се превърна в най-опасния морски маршрут в света — ООН"
    },
    "summary": "In 2026, more than 300 attacks were recorded in the Black Sea, resulting in the deaths of at least 40 people. Threats to shipping are hampering Ukrainian food exports, which also affects global food ...",
    "url": "https://ua.news/en/war-vs-rf/chorne-more-stalo-nainebezpechnishim-morskim-marshrutom-u-sviti-oon",
@@ -10643,6 +10696,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "3039410d003c",
+   "lang": "en",
+   "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+   "titles": {
+    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue"
+   },
+   "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
+   "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
+   "source": "Lloyd's List",
+   "published": "2026-11-27T08:22:00Z",
+   "fetched": "2026-12-07T22:10:22Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/ukraine-russia-conflict/2026-new-pictures/ukraine-prime-minister-sergii-koretskyi.png?rev=5a9928b09b644a939280d71ce4dedf83",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11051,6 +11130,30 @@
    "img_checked": true
   },
   {
+   "id": "da4a5723458b",
+   "lang": "ro",
+   "title": "CBS News: România, în prima linie a tensiunilor din Marea Neagră, riscuri tot mai mari pentru NATO şi SUA",
+   "titles": {
+    "ro": "CBS News: România, în prima linie a tensiunilor din Marea Neagră, riscuri tot mai mari pentru NATO şi SUA"
+   },
+   "summary": "Incidentele maritime din Marea Neagră s-au înmulţit semnificativ de la începutul anului, iar riscurile generate de drone, mine şi nave comerciale afectate de războiul dintre Rusia şi Ucraina se extind ...",
+   "url": "https://www.bursa.ro/cbs-news-romania-in-prima-linie-a-tensiunilor-din-marea-neagra-riscuri-tot-mai-mari-pentru-nato-si-sua-22791166",
+   "source": "BURSA",
+   "published": "2026-11-27T01:46:00Z",
+   "fetched": "2026-12-07T22:10:22Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/611972.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9IS4f7yZeB-MT2budsBUfw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c34eef557db9",
    "lang": "en",
    "title": "Zelenskyy Warns Black Sea Export Disruptions Threaten Food Supplies for 'Hundreds of Millions'",
@@ -11156,122 +11259,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "44c2138c1351",
-   "lang": "en",
-   "title": "Russia Wants Oil Included in Black Sea Ceasefire",
-   "titles": {
-    "en": "Russia Wants Oil Included in Black Sea Ceasefire",
-    "ro": "Rusia dorește ca petrolul să fie inclus în acordul de încetare a focului din Marea Neagră",
-    "bg": "Русия иска петролът да бъде включен в примирието в Черно море"
-   },
-   "summary": "Ukraine insists that the arrangements be limited to the safety of shipping and the export of agricultural products ...",
-   "url": "https://fakti.bg/en/world/1105269-russia-wants-oil-included-in-black-sea-ceasefire",
-   "source": "Fakti.bg",
-   "published": "2026-11-27T00:05:00Z",
-   "fetched": "2026-11-27T21:04:02Z",
-   "image": "https://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "fakti.bg",
-     "url": "https://fakti.bg/world/1105269-rusia-iska-da-vkluchi-petrola-v-primirieto-v-cherno-more"
-    },
-    {
-     "source": "Newsquawk",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVFllY0JuQVJtRnlPSldzck1SVVlnMk42MnpqbXpQeHRRVU83Q0hWRnVEcVJXRi01OWF0dXRYSlNsSlFBYk9iWDN6RWE2NENtTjY5Njl0b2hHZWxMdGpDRnlRZkZ2eHBDWjVsUVBla0lucF9RT3N5amtaYnctbVZTS21yQWNJa1VBdlgxbkd3XzZEaGwtYXNyUG0teG4taFB0Zl83OU9VMG0xZ2hhaUhlZE5OR3VvZkNZUnNCRzd4QUhHX1NXTENucmVHLVZDb1FSYnFyVU1QQ2FrTHVpTG5ZSkxFV0dvMk91NThvVjFuc0JFMUpvR1VsSDZJUTlEMjUyYS1LSWVLcXlubHNXSVpLdU5lbnhibVNIclQ3V19tTk50U3pSX3RwWUhDazFyZU5WS0ZxTllLYnZnX0E?oc=5"
-    },
-    {
-     "source": "LIGA.net",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRmVUelhGTGpiMEFHbWVtcThIaVBPMmZTX2ZiYkNBM3VNOHAyVmd0T28yeS1YZjBmVTVHeG1ETzZpMTFOUlFxSUJmb2tqS0RKdHlSVkhLSk9YYXhlUURfZHlGZXJUNFFsd1NzQlBtYUVod3NLWl9IM1A5RlI0MlM2Q0tMQkU0QW1FZzhGUUF3TWthQ0ZzT1BIYlFKcmdoN2FxbDRpWGxqNDB6aHZ3SDhtZy1qbDljNHZmRERPbDUyLUtIX3l1TjdRbGoxMThaaVVTcmtYSUpRV0dDZ9IB3wFBVV95cUxQMlRISUxoT1YzYlJHVXhpWndvVXJnR2ZEaDFPUC1TT0hYTXZaZ3VrdmdFY3FrYnBfcDBxSmlndkpxNUxoeWNpcWdYczY3VUtxalRwZ2Q2Y2JteXB0S1dQVVJJak9DejJQRlJZWldqRlR4ZjN3TXQwajFyNmpKd0ttdDBtQ1M4dXo3UmRmRDdFVXVwOU9SbmE0S1p1TFJRQ0dpbkdVSHRkQlk0aF92ZGl4Z2dwdGtLZ2FQYm80UE1KSmZpTmc0c3FzQVV0SUNndk12bFNCVFNPVXFBSGx5WjZJ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b9169c50d5c3",
-   "lang": "ro",
-   "title": "Ucraina a propus un armistițiu în Marea Neagră pentru deblocarea exporturilor de cereale. Ce condiții a impus Moscova",
-   "titles": {
-    "ro": "Ucraina a propus un armistițiu în Marea Neagră pentru deblocarea exporturilor de cereale. Ce condiții a impus Moscova",
-    "en": "Ukraine has proposed a ceasefire in the Black Sea to unblock grain exports. What conditions has Moscow set?",
-    "bg": "Украйна предложи примирие в Черно море, за да се възстановят износите на зърно. Какви условия постави Москва"
-   },
-   "summary": "Ucraina a prezentat o propunere pentru un posibil armistițiu la Marea Neagră, în contextul în care Kievul încearcă să-și protejeze exporturile de cereale.",
-   "url": "https://www.gandul.ro/international/armistitiu-marea-neagra-ucraina-cereale-21076210",
-   "source": "Gândul",
-   "published": "2026-11-26T23:12:00Z",
-   "fetched": "2026-11-27T20:06:13Z",
-   "image": "https://www.gandul.ro/wp-content/uploads/2026/11/ucraina-marea-neagra-1-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XKePqNNOdY3zfssvJgIMVA&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7b80f6d30a88",
-   "lang": "en",
-   "title": "Romania Calls on NATO to Jointly Counter Russian Hybrid Attacks in the Black Sea",
-   "titles": {
-    "en": "Romania Calls on NATO to Jointly Counter Russian Hybrid Attacks in the Black Sea",
-    "ro": "România solicită NATO să combată împreună atacurile hibride rusești din Marea Neagră",
-    "bg": "Румъния призовава НАТО да се противопостави съвместно на руските хибридни атаки в Черно море"
-   },
-   "summary": "Romania urges NATO to unite against Russian hybrid attacks, citing cyber threats and disinformation campaigns in the Black Sea region.",
-   "url": "https://united24media.com/world/romania-calls-on-nato-to-jointly-counter-russian-hybrid-attacks-in-the-black-sea-24788",
-   "source": "UNITED24 Media",
-   "published": "2026-11-26T22:46:00Z",
-   "fetched": "2026-11-27T19:05:28Z",
-   "image": "https://storage.united24media.com/og/3/ce/05f88be0bd4dca8be32e182ad38b0ce3.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.K8xyUK_AqnWZyldbToACcA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3405229/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ae1ac655e231",
-   "lang": "en",
-   "title": "NATO Faces Disputes Over Article 4 and Black Sea Security",
-   "titles": {
-    "en": "NATO Faces Disputes Over Article 4 and Black Sea Security",
-    "ro": "NATO se confruntă cu dispute privind articolul 4 și securitatea din Marea Neagră",
-    "bg": "НАТО е изправена пред спорове относно член 4 и сигурността в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0UzVXJCc2NQS0NlZVNVaFV0NXZNdVpzT1lhUnJ2MDNQRVFadEltSllIQ0hWNFRqdVFpNEJENjZyNXVfZkp3MGtra1pwYllHaWRwZ3Y4aGJIVm9YVUp6NHBaU3NxQm1HS3J6S1Z1ODFlX2pnTTVlSkdkQ3NuRWJNSnEtaUdvVXU0c3QteW5pUndtalVuNjRMUHJxUm9Qb28?oc=5",
-   "source": "Военное дело",
-   "published": "2026-11-26T22:39:02Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

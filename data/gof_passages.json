@@ -1437,6 +1437,33 @@
    "name": "PLEVNE",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-07T22:14:18Z",
+   "dir": "in",
+   "mmsi": "538012387",
+   "imo": "9446374",
+   "name": "DIM",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T22:14:20Z",
+   "dir": "in",
+   "mmsi": "230687000",
+   "imo": "9892432",
+   "name": "JAARLI",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T22:14:18Z",
+   "dir": "in",
+   "mmsi": "352003954",
+   "imo": "9248899",
+   "name": "HON FA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
