@@ -1,27 +1,30 @@
 {
- "updated": "2026-12-07T15:19:45Z",
+ "updated": "2026-12-07T16:27:03Z",
  "items": [
   {
-   "id": "524a9b2128fd",
+   "id": "4569da75c1f6",
    "lang": "ro",
-   "title": "Șefa diplomației bulgare consideră că Marea Neagră a devenit „un teatru de activitate militară”: „Acest lucru este inacceptabil”",
+   "title": "Președintele finlandez se opune atacurilor ucrainene asupra navelor rusești din Marea Baltică",
    "titles": {
-    "ro": "Șefa diplomației bulgare consideră că Marea Neagră a devenit „un teatru de activitate militară”: „Acest lucru este inacceptabil”",
-    "en": "The Bulgarian foreign minister believes that the Black Sea has become “a theatre of military activity”: “This is unacceptable”",
-    "bg": "Ръководителката на българската дипломация счита, че Черно море се е превърнало в „арена на военни действия“: „Това е недопустимо“"
+    "ro": "Președintele finlandez se opune atacurilor ucrainene asupra navelor rusești din Marea Baltică",
+    "en": "The Finnish President opposes Ukrainian attacks on Russian ships in the Baltic Sea",
+    "bg": "Финландският президент се противопоставя на украинските атаки срещу руски кораби в Балтийско море"
    },
-   "summary": "Bulgaria colaborează cu aliații și partenerii săi din afara Europei pentru a pune capăt atacurilor din Marea Neagră, a declarat ministrul de Externe Velislava Petrova-Chamova pentru Euronews, avertizând că numărul victimelor din sectorul transportului maritim comercial este acum mai mare decât cel…",
-   "url": "https://www.digi24.ro/stiri/externe/ue/sefa-diplomatiei-bulgare-considera-ca-marea-neagra-a-devenit-un-teatru-de-activitate-militara-acest-lucru-este-inacceptabil-4069189",
-   "source": "Digi24",
-   "published": "2026-12-07T14:51:42Z",
-   "fetched": "2026-12-07T15:16:11Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIzJTJGMzA4Mzk0Ml8zMDgz/OTQyX3Byb2ZpbWVkaWEtMTE1Mzk0NTI4/Mi5qcGcmaGFzaD1iZTk0OWMzMTI4MjYxYWQ1NzA3ZDc0YWQ0NTZkZDMwYQ==.jpg",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWV6TkZWUVhMdjc1U2YtQ2VjTkJGZ0ViazJqbTFKWWtoOTZwMzc0SGFjbU0wdUY3eVluSEZwZnU0MWRpUEE4Y0pocGJmRVJKWWRfSzhBMTh5dXBoNV9WVmRVRUhma1R3TnBJN3ZJTzNScTBZWUlDS2pDMk4tQUNJWkd1Zm5kUmh4WWRBVjluSkQ3SFMwOGhTRXVGUzlyT3ZhcUUwYWlpR2g4REh0VzcwVWNxdVA1bTdWMFc2eEJSU09TbkdjbjAyUG5hRGRLWFpySHJqdlhPYmVYUExDSm9xRUFn?oc=5",
+   "source": "Agerpres",
+   "published": "2026-12-07T16:13:08Z",
+   "fetched": "2026-12-07T16:24:05Z",
+   "image": "",
    "fallback_image": "",
    "topics": [
     "policy",
-    "attacks"
+    "attacks",
+    "shipping"
    ],
-   "places": [],
+   "places": [
+    "baltic"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -30,7 +33,9 @@
    "lang": "en",
    "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
    "titles": {
-    "en": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port"
+    "en": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+    "ro": "Rusia susține că a efectuat un atac cu drone asupra unei nave de marfă care transporta încărcătură militară în portul Odesa din Ucraina",
+    "bg": "Русия твърди, че е нанесла удар с дрон по товарен кораб, превозващ военен товар, в пристанището на Одеса в Украйна"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5",
@@ -240,7 +245,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/ue/sefa-diplomatiei-bulgare-considera-ca-marea-neagra-a-devenit-un-teatru-de-activitate-militara-acest-lucru-este-inacceptabil-4069189"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1701,31 +1711,6 @@
    "img_checked": true
   },
   {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-07T15:16:11Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ae52dbbff09a",
    "lang": "ro",
    "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
@@ -1883,6 +1868,10 @@
     {
      "source": "Ruse news",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkRDYy1aaUtraWpDZFhyZ2JzVzBNNUVFVFlpa08xdmxmM2tzWEVOYjhkLXNuYnRKUjFfSjFwaG8yNXV5aEtNSm8yeGxVWnNRSF9XSTJUZVNvanBRMHM3SC1lVXo2TWpPNElPNnF4ejNTTndWZGNheXhiSWVzZG1lM2ctVjFHNWpKMU9WbEQ1anRGeE45d3Vn?oc=5"
+    },
+    {
+     "source": "Черноморски фар - новини от Бургас и региона",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdWRvaDRZMFo3QUJOb1FDX2VtVGRQVHJZTGUtWVNXXzh5OGpWeFhvbGlHa3VyMUtzaDhFRkVmQ1NaaDd0SEFWQWVqWUkzaFh2TkJlVExIaGttNzEzR3doVDBGX2ZCaFIzU0RkeDRmUHlfc1p3UDZNMkF4N05Ub1ZQV2FMSW16bzNQUE1MWmlDQmEtZGFWOEhyU08xVkkzZENzTUhBQUFKWWlVMVY0UU9KRjIwNlBUd2Q2cDEzUHZ0RmNVM29VWU9TMXZR?oc=5"
     }
    ],
    "img_tried": true,
@@ -9340,6 +9329,30 @@
    "img_checked": true
   },
   {
+   "id": "98a68c44ab40",
+   "lang": "ro",
+   "title": "CBS: Marea Neagră riscă să atragă SUA într-un război cu Rusia. Incidentele maritime au crescut de zece ori",
+   "titles": {
+    "ro": "CBS: Marea Neagră riscă să atragă SUA într-un război cu Rusia. Incidentele maritime au crescut de zece ori",
+    "en": "CBS: The Black Sea risks dragging the US into a war with Russia. Maritime incidents have increased tenfold",
+    "bg": "CBS: Черно море рискува да въвлече САЩ във война с Русия. Морските инциденти са се увеличили десетократно"
+   },
+   "summary": "NATO a înregistrat între 400 și 500 de incidente în Marea Neagră în 2026, față de mai puțin de 50 în anul precedent. Cel puțin 40 de marinari au murit ...",
+   "url": "https://alephnews.ro/guvern/cbs-marea-neagra-risca-sa-atraga-sua-intr-un-razboi-cu-rusia-incidentele-maritime-au-crescut-de-zece-ori/",
+   "source": "Aleph News",
+   "published": "2026-11-28T05:06:00Z",
+   "fetched": "2026-12-07T16:24:05Z",
+   "image": "https://media.alephnews.ro/2026/11/nava-lovita-5.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cHAbTMg_SVqbHnA4_Vj0Tw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6c4861586621",
    "lang": "ro",
    "title": "Insuring vessels on the Danube–Black Sea routes is becoming increasingly problematic",
@@ -10620,6 +10633,33 @@
    "img_checked": true
   },
   {
+   "id": "43128b45e951",
+   "lang": "en",
+   "title": "Rocking the boat: Russia’s expanding campaign against Black Sea shipping",
+   "titles": {
+    "en": "Rocking the boat: Russia’s expanding campaign against Black Sea shipping",
+    "ro": "Agitarea apelor: campania tot mai amplă a Rusiei împotriva transportului maritim din Marea Neagră",
+    "bg": "Разбунва вълните: Разширяващата се кампания на Русия срещу корабоплаването в Черно море"
+   },
+   "summary": "Between 13 and 15 November, Russia launched its first large-scale attacks on vessels bound for Ukrainian ports within the territorial waters of Romania, a NATO member state. This marked a further ...",
+   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea",
+   "source": "OSW Centre for Eastern Studies",
+   "published": "2026-11-27T04:01:00Z",
+   "fetched": "2026-12-07T16:24:05Z",
+   "image": "https://www.osw.waw.pl/sites/default/files/styles/max_1300x1300/public/okladki/Fot.-USS-Ross_800x500.png?itok=jgkxKCCO",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.X15iH-GwETw811WjEKRGDg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ee04a52d5512",
    "lang": "ro",
    "title": "Ministrul Transporturilor: Echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct de la mal, au ajuns în Portul Constanţa/ Investiţie ...",
@@ -11230,36 +11270,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "860c1883a757",
-   "lang": "bg",
-   "title": "Руски атаки поразиха два чуждестранни товарни кораба край Одеса (видео)",
-   "titles": {
-    "bg": "Руски атаки поразиха два чуждестранни товарни кораба край Одеса (видео)",
-    "en": "Russian attacks struck two foreign cargo ships off the coast of Odessa (video)",
-    "ro": "Atacurile rusești au lovit două nave de marfă străine în largul Odessei (video)"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFlNcEs4T2hWc0MzQjVPVnotTnl3MG8wMEQ4N240cVRWcExMQzVyeGpkSGhkWnQySGtveXp1bHphUktuMWhWejEtSEtfX05FaGU2Uk40ZUFaazhKYTZNVTNYVjhGRnQzYmRXcVNTak1fNjVwSkJPZ3I2MWJGTnZwblRaekZHOUQ2blhsbk5QTzl1dw?oc=5",
-   "source": "Филтър",
-   "published": "2026-11-26T17:00:28Z",
-   "fetched": "2026-11-26T20:12:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Baird Maritime",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUVJ1bkpXa0V3blFlbUNNOHdpajF4OTJNQ3Y0MUVJdVVCeXlqYkZpdmk3MWJtYjhpNjVjY2hrUzRseVJhVHNEa0w3dVlwQzRneUUtd2MzRkxhX0h5akY4SmdiTlRBR3AzLXk4X3pDcjg5OUR1RFdyZm1OSzBXZ05kUWM0elBUZEtxOTNlZzk1TGVYZEtGLWxvd0RQQVhxLVZMWjR2akIzTHBJcWd2NHZFT3E2S3dKbnN5NHk5d3ZZNNIBzAFBVV95cUxNcWw4NzYteW1MZHl3NDZ1ZmNOb1lZVzM0RkdGM2ZZd0J4YmNBb1FXTHI1X0JCS0JscGNtdnhjREdIZEprNTRyLTg2Z3FBV2lndk45OUw4bjdBdEtLeDBZaGJ6N20wSmxqYVZ5MVM2UjJ4dUZDcTRXWExKTG1ZcE1YODF4ZjVUU1g2QkMtYnFMN04xYkNrTW5VXzdZM0h5RFk4T2FybGgyTVYxSUlqSThDUVhRc08xang4UndzRVFEdm1sdXpUOXgtMnNnSG0?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]
