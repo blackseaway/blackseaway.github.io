@@ -1987,6 +1987,20 @@
    "lat": 59.9814,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273128540-1796685503",
+   "type": "ENTRY_RED",
+   "t": "2026-12-07T23:20:11Z",
+   "mmsi": "273128540",
+   "imo": "9298595",
+   "name": "DORRY",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4343,
+   "lat": 59.5544,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }

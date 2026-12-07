@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:14:39Z",
+ "updated": "2026-12-07T23:19:23Z",
  "items": [
   {
    "id": "a8740c4dcca3",
@@ -24,6 +24,27 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "85e4a8725f7d",
+   "lang": "ro",
+   "title": "FOTO: Intervenție de urgență a ARSVOM pe Marea Neagră la o navă sub pavilion Turcia",
+   "titles": {
+    "ro": "FOTO: Intervenție de urgență a ARSVOM pe Marea Neagră la o navă sub pavilion Turcia"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcUtQdGJ3MnA2QlZRc3A5eTZSSXByWjgwSTFra2Q4amdoRmhfOEZyX0k1UnNMR0pIYVJtcm9pYzNSeURMd0RmSzRjNEdmSG5QUTlYem4yQzVDQWhCYWxGUmFMdHJVRWJabF91QzhTOUxNVS12NTl2dTFLRWpEN0w2RWFrVXFWYzJPZFRDbmtHZTlPYkNqcXVpeVF0V0RwUlBtaVBnVmhWWG9tUEN2WkJxU3Q3OS1NaGx1M3gwd2c2eVlUSVpyS2hwQ291SjIxY0Nzd3ZYenpvU2g?oc=5",
+   "source": "ZIUA de Constanta",
+   "published": "2026-12-07T16:46:00Z",
+   "fetched": "2026-12-07T23:15:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -101,6 +122,31 @@
    "places": [
     "baltic"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "38b63aba84ef",
+   "lang": "ro",
+   "title": "Operaţiune de salvare. O navă care transporta peste 6.000 de tone de cereale a eșuat în largul Istanbulului",
+   "titles": {
+    "ro": "Operaţiune de salvare. O navă care transporta peste 6.000 de tone de cereale a eșuat în largul Istanbulului",
+    "en": "Rescue operation. A ship carrying over 6,000 tonnes of grain has run aground off the coast of Istanbul",
+    "bg": "Спасителна операция. Кораб, превозващ над 6 000 тона зърно, се е засял в открито море край Истанбул"
+   },
+   "summary": "Operaţiune de salvare pe Marea Neagră, în largul Istanbulului. O navă care transporta peste 6.000 de tone de cereale a eșuat în largul Istanbulului, la aproximativ 350 de metri de țărm. Cauza incident ...",
+   "url": "https://tvrinfo.ro/operatiune-de-salvare-o-nava-care-transporta-peste-6-000-de-tone-de-cereale-a-esuat-in-largul-istanbulului/",
+   "source": "TVR Info",
+   "published": "2026-12-07T11:04:00Z",
+   "fetched": "2026-12-07T23:15:11Z",
+   "image": "https://www.bing.com/th?id=ONUT.Pa2PVqQItR3sNZHyOeqPjQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pa2PVqQItR3sNZHyOeqPjQ&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -1953,6 +1999,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-07T23:15:11Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -10353,6 +10424,31 @@
    "img_checked": true
   },
   {
+   "id": "44c2138c1351",
+   "lang": "en",
+   "title": "Russia Wants Oil Included in Black Sea Ceasefire",
+   "titles": {
+    "en": "Russia Wants Oil Included in Black Sea Ceasefire",
+    "ro": "Rusia dorește ca petrolul să fie inclus în acordul de încetare a focului din Marea Neagră",
+    "bg": "Русия иска петролът да бъде включен в примирието в Черно море"
+   },
+   "summary": "Ukraine insists that the arrangements be limited to the safety of shipping and the export of agricultural products ...",
+   "url": "https://fakti.bg/en/world/1105269-russia-wants-oil-included-in-black-sea-ceasefire",
+   "source": "Fakti.bg",
+   "published": "2026-11-27T14:05:00Z",
+   "fetched": "2026-12-07T23:15:11Z",
+   "image": "https://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "08afc20150cc",
    "lang": "ro",
    "title": "FOTO România cheamă Germania, de la Berlin, să se alăture Hub-ului de Securitate Maritimă la Marea Neagră, pe care îl va găzdui împreună cu Bulgaria. Discuție Dan ...",
@@ -10703,7 +10799,9 @@
    "lang": "en",
    "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
    "titles": {
-    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue"
+    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+    "ro": "Două nave de marfă vrac ale grupului Restis au fost confirmate ca fiind lovite în apropiere de Odesa, pe fondul continuării atacurilor din Marea Neagră",
+    "bg": "Два балкера от групата „Рестис“ са потвърдени като ударени в близост до Одеса, докато ударите в Черно море продължават"
    },
    "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
    "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
@@ -11127,138 +11225,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "da4a5723458b",
-   "lang": "ro",
-   "title": "CBS News: România, în prima linie a tensiunilor din Marea Neagră, riscuri tot mai mari pentru NATO şi SUA",
-   "titles": {
-    "ro": "CBS News: România, în prima linie a tensiunilor din Marea Neagră, riscuri tot mai mari pentru NATO şi SUA"
-   },
-   "summary": "Incidentele maritime din Marea Neagră s-au înmulţit semnificativ de la începutul anului, iar riscurile generate de drone, mine şi nave comerciale afectate de războiul dintre Rusia şi Ucraina se extind ...",
-   "url": "https://www.bursa.ro/cbs-news-romania-in-prima-linie-a-tensiunilor-din-marea-neagra-riscuri-tot-mai-mari-pentru-nato-si-sua-22791166",
-   "source": "BURSA",
-   "published": "2026-11-27T01:46:00Z",
-   "fetched": "2026-12-07T22:10:22Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/611972.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9IS4f7yZeB-MT2budsBUfw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c34eef557db9",
-   "lang": "en",
-   "title": "Zelenskyy Warns Black Sea Export Disruptions Threaten Food Supplies for 'Hundreds of Millions'",
-   "titles": {
-    "en": "Zelenskyy Warns Black Sea Export Disruptions Threaten Food Supplies for 'Hundreds of Millions'",
-    "ro": "Zelenskyy avertizează că întreruperile exporturilor din Marea Neagră pun în pericol aprovizionarea cu alimente pentru „sute de milioane” de oameni",
-    "bg": "Зеленски предупреждава, че прекъсванията в износа през Черно море застрашават снабдяването с храни за „стотици милиони“"
-   },
-   "summary": "Zelenskyy warned Black Sea export disruptions could threaten food supplies for hundreds of millions, raise prices and put pressure on Ukraine's farmers.",
-   "url": "https://www.ibtimes.sg/zelenskyy-warns-black-sea-export-disruptions-threaten-food-supplies-hundreds-millions-96761",
-   "source": "International Business Times Singapore",
-   "published": "2026-11-27T01:43:00Z",
-   "fetched": "2026-11-27T16:11:47Z",
-   "image": "https://cdn.data.ibtimes.sg/en/full/100280/zelenskyy-visits-odesa-port-black-sea-grain-export-disruptions-threaten-food-supplies.jpg?w=1200&h=630?q=60",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.wZY2Fqqkl21HwA3_BluoSg&pid=News",
-   "topics": [
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4f47f53e2600",
-   "lang": "en",
-   "title": "Russia strikes two Greek grain ships running blockade of Ukraine’s ports",
-   "titles": {
-    "en": "Russia strikes two Greek grain ships running blockade of Ukraine’s ports",
-    "ro": "Rusia lovește două nave grecești de transport de cereale care încalcă blocada porturilor din Ucraina",
-    "bg": "Русия нанесе удари по два гръцки кораба за превоз на зърно, които нарушават блокадата на украинските пристанища"
-   },
-   "summary": "When you click on “Accept all”, you consent to ads on this site being customized to a personal profile we or our advertising partners may have about you. Choose “Customize or Reject all” if you want ...",
-   "url": "https://www.tradewindsnews.com/casualties/russia-strikes-two-greek-grain-ships-running-blockade-of-ukraine-s-ports/2-1-2080549",
-   "source": "TradeWinds",
-   "published": "2026-11-27T01:22:00Z",
-   "fetched": "2026-11-27T12:04:00Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/447475d6c745ef8d57c6bb34ae5c8360?crop=1280%2C640%2Cx0%2Cy107%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kKAzXpSViuNT36JH2Vi-AQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONnlXR3JhdEVBdzNOTWNtamxCaHhwRFNWcFk1X1NrenVpWV9BQnlwWDFadnpxMW9BZkt2YWw3ZHZrdlVvWS1GUHY1WVZCYl85OUxGYnFJZk5NVHdiandlTkxicWpydzEwSjNiQVlFWXNBbnh1bXNlalJMSVRPc01ubUxEWnhQQUJTS1VCRzZQYUNBSjE1d0pRMkxDUTdCMVIwV3I4SnVOX1RxbmRfODhvMXJrYU8zVElmYmttRXFYQjBHREE?oc=5"
-    },
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTVqNlFsUjlkUjJFZHdIa0ZPbG5wMWZHT21jeml3VGtMOXEzdGdFUUZyaEVadWxaOFI3S2FwVVYwUktrVTlDYm9ZRjFfU0ZoLUo3M0p5elB2bmRvTDZYQ0RtVVBuSHcwa0M0WFY0c2FTdWlOcjkzbGt5ZVA4eXVMUjNwUHdHUWJzempzMWFpeG9tNFI0M1RSRmoxTWJSRWtpM2c4SjB5dENvYmJXeFRxNGlDUGdkUm95YjhzUmh4VzNvZWNN?oc=5"
-    },
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/"
-    },
-    {
-     "source": "Marine Insight",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXlJejVJb1RQeHJSd204eGhQLURGandZWXNkSDNsV3ZRMGZIeTRBamdWVm5rMWtSaWNhUG40UWJiSjJsMkNrWGZLVlpDS0lOTkZxaWs3TUtvV19hSUU5cWNyaVlKVUNkQWk0aHRaVzVPd1otbDZ3RWZHVzZ5NzdTM2prM1dVSjBlUlhxYW9HS0F4a0NNRDNFbmtwWHVHS0NCY1ZaNl9URlV4cy1mVHB2Zw?oc=5"
-    },
-    {
-     "source": "TradeWinds",
-     "url": "https://www.tradewindsnews.com/casualties/russia-strikes-two-greek-grain-ships-running-blockade-of-ukraines-ports/2-1-2080549"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6dcf52840fbf",
-   "lang": "ro",
-   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-   "titles": {
-    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
-    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
-   },
-   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
-   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
-   "source": "monitorulapararii",
-   "published": "2026-11-27T01:08:00Z",
-   "fetched": "2026-12-07T10:28:03Z",
-   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
