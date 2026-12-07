@@ -1349,6 +1349,19 @@
    "name": "ASTERI",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-07T12:12:04Z",
+   "dir": "out",
+   "mmsi": "219034373",
+   "imo": "9988994",
+   "name": "TERN LAND",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
