@@ -1861,6 +1861,48 @@
    "lat": 59.4857,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273343810-1796633826",
+   "type": "ENTRY_RED",
+   "t": "2026-12-07T08:57:12Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5119,
+   "lat": 59.5628,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273350220-1796633829",
+   "type": "ENTRY_RED",
+   "t": "2026-12-07T08:57:12Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.0052,
+   "lat": 59.6442,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-422031200-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T08:57:12Z",
+   "mmsi": "422031200",
+   "imo": "9349588",
+   "name": "SHABDIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.1865,
+   "lat": 59.9996,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

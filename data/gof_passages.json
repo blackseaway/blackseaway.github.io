@@ -1287,6 +1287,37 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-07T08:57:01Z",
+   "dir": "out",
+   "mmsi": "230689000",
+   "imo": "9797814",
+   "name": "UIKKU",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-07T08:57:06Z",
+   "dir": "in",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-07T08:57:09Z",
+   "dir": "in",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
