@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-07T12:12:44Z",
+ "updated": "2026-12-07T13:34:31Z",
  "items": [
+  {
+   "id": "b00f44620f68",
+   "lang": "en",
+   "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+   "titles": {
+    "en": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5",
+   "source": "Marine Insight",
+   "published": "2026-12-07T11:32:27Z",
+   "fetched": "2026-12-07T13:30:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "27ea00a52fd8",
    "lang": "en",
@@ -144,6 +169,31 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "48bc57184f75",
+   "lang": "en",
+   "title": "Romania, Bulgaria Discuss Black Sea Shipping Security After Deadly Drone Attacks",
+   "titles": {
+    "en": "Romania, Bulgaria Discuss Black Sea Shipping Security After Deadly Drone Attacks",
+    "ro": "România și Bulgaria discută despre securitatea transportului maritim pe Marea Neagră în urma unor atacuri mortale cu drone",
+    "bg": "Румъния и България обсъждат сигурността на корабоплаването в Черно море след смъртоносни атаки с дронове"
+   },
+   "summary": "Romania and Bulgaria are looking to improve how they monitor Black Sea shipping after drone attacks on commercial vessels.",
+   "url": "https://thedefensepost.com/2026/12/07/romania-bulgaria-black-sea-security/",
+   "source": "The Defense Post",
+   "published": "2026-12-07T03:58:00Z",
+   "fetched": "2026-12-07T13:30:00Z",
+   "image": "https://thedefensepost.com/wp-content/uploads/2023/08/ships-black-sea.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vp2KnDDB66PTaj19XgREYw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -295,6 +345,59 @@
    "img_checked": true
   },
   {
+   "id": "f21e9a3d47a3",
+   "lang": "ro",
+   "title": "Acasă • Economie • România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Portul Constanța, în centrul oportunităților comerciale",
+   "titles": {
+    "ro": "Acasă • Economie • România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Portul Constanța, în centrul oportunităților comerciale",
+    "en": "Home • Economy • Romania could become a key gateway for the Middle Corridor in Europe. The Port of Constanța: at the heart of commercial opportunities",
+    "bg": "Начало • Икономика • Румъния може да се превърне във важен пункт за достъп на „Средния коридор“ към Европа. Пристанището в Констанца – център на търговските възможности"
+   },
+   "summary": "România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Clara Volintiru indică Portul Constanța drept o oportunitate pentru comerț și investiții.",
+   "url": "https://economedia.ro/romania-ar-putea-deveni-un-punct-important-de-acces-al-coridorului-mijlociu-in-europa-portul-constanta-in-centrul-oportunitatilor-comerciale.html",
+   "source": "Economedia.ro",
+   "published": "2026-12-06T16:57:00Z",
+   "fetched": "2026-12-07T13:30:00Z",
+   "image": "https://www.economedia.ro/wp-content/uploads/2025/02/portul-constanta.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TPrUrK08Nclmm4J8oa2CHg&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bc73dce48318",
+   "lang": "ro",
+   "title": "Apărarea resurselor din Marea Neagră unește românii: peste 90% vor implicarea NATO pentru protejarea proiectului Neptun Deep",
+   "titles": {
+    "ro": "Apărarea resurselor din Marea Neagră unește românii: peste 90% vor implicarea NATO pentru protejarea proiectului Neptun Deep",
+    "en": "Protecting the Black Sea’s resources unites Romanians: over 90 per cent want NATO to be involved in safeguarding the Neptun Deep project",
+    "bg": "Защитата на ресурсите в Черно море обединява румънците: над 90% подкрепят участието на НАТО в защитата на проекта „Нептун Дийп“"
+   },
+   "summary": "Peste 91% dintre români consideră că statul român și aliații NATO ar trebui să asigure o protecție militară suplimentară pentru platformele de gaze din Marea Neagră, inclusiv pentru proiectul Neptun D ...",
+   "url": "https://adevarul.ro/stiri-interne/societate/apararea-resurselor-din-marea-neagra-uneste-2577145.html",
+   "source": "Adevărul",
+   "published": "2026-12-06T16:27:00Z",
+   "fetched": "2026-12-07T13:30:00Z",
+   "image": "https://cdn.adh.reperio.news/image-1/1e4c5b20-0321-4c83-a2bf-66c4848c5095/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Spofs7k1dS-OOSxe5UX3NQ&pid=News",
+   "topics": [
+    "policy",
+    "insurance"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "eb6e218e5218",
    "lang": "ro",
    "title": "Rusia atacă un transport de arme ucrainene în Marea Neagră; centrala nucleară din Zaporijia a fost restabilită.",
@@ -315,6 +418,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4b0d46abb0a5",
+   "lang": "ro",
+   "title": "Dezvoltarea Portului Constanța intră în coordonarea Cancelariei Prim-Ministrului. Cine face parte din organism și care sunt obiectivele (DOCUMENT)",
+   "titles": {
+    "ro": "Dezvoltarea Portului Constanța intră în coordonarea Cancelariei Prim-Ministrului. Cine face parte din organism și care sunt obiectivele (DOCUMENT)",
+    "en": "The development of the Port of Constanța is now being co-ordinated by the Prime Minister’s Office. Who are the members of the body and what are its objectives? (DOCUMENT)",
+    "bg": "Развитието на пристанището в Констанца се координира от канцеларията на министър-председателя. Кои са членовете на този орган и какви са целите му (ДОКУМЕНТ)"
+   },
+   "summary": "Un nou organism consultativ la nivel inalt, coordonat direct de la nivelul Cancelariei Prim-Ministrului, a fost constituit oficial pentru a gestiona strategia de extindere si modernizare a Portului ..",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/dezvoltarea-portului-constanta-intra-in-coordonarea-cancelariei-prim-ministrului-cine-face-parte-din-organism-si-care-sunt-obiectivele-document-963136.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-06T15:52:00Z",
+   "fetched": "2026-12-07T13:30:00Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/28/port.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.n5MIcTOY85Mo1WGvDCdKuw&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1501,31 +1631,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-07T12:09:46Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -6633,6 +6738,10 @@
     {
      "source": "skandal.bg",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzVoTDVOTExyN0pCTEJ6NWFMZVJhR1NHRmhGdTFKRXlDQkZIRnQ0WDJ0cHFESDkxUDg2ZTByZGczTFZ1dDF1Y05jckl2YklFYm44cWVWR2FqWmxqejNRZk1EMHpkcWp3Q2FVTEZoUEl6dW9GdjlHRXM4MWZnQ1lXNWpndi11RENCZlhCdnpjR3RucG1PQlJaUURpUQ?oc=5"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbzRrSDh4QVV1THFKYzBjcW15UmlSWHhMbjFoMzlWaE0xQzYzVXFuOVNfRDVHb09ZNXhkeU1Mc2VXYXkxQXVRVWlRNV9NNUFfWWJHOV9qZlNVMnpkZjlXWnllaTBMRFA4SG83UW1DOGN6SV9WUGloVC1qYk04c0FtOUFsRFl1X0x0NDVGcUF3SQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -11148,132 +11257,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c68c50d9a28c",
-   "lang": "bg",
-   "title": "Черноморският фронт може да вкара САЩ във войната с Русия",
-   "titles": {
-    "bg": "Черноморският фронт може да вкара САЩ във войната с Русия",
-    "en": "The Black Sea front could drag the US into a war with Russia",
-    "ro": "Frontul de la Marea Neagră ar putea implica SUA în războiul cu Rusia"
-   },
-   "summary": "Наблюдава рязко увеличение на инцидентите, включващи дронове, морски мини и търговски плавателни съдове в Черно море.",
-   "url": "https://news.bg/konflikti/chernomorskiyat-front-mozhe-da-vkara-sasht-vav-voynata-s-rusiya.html",
-   "source": "News.bg",
-   "published": "2026-11-26T13:40:00Z",
-   "fetched": "2026-11-27T10:05:23Z",
-   "image": "https://webnews.bg/uploads/images/36/8336/788336/1200x675.jpg?_=1795771502",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.S68ie9JYcjAQ5zZODliqJA&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "chornomorsk"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "715a9aa71b4b",
-   "lang": "en",
-   "title": "Romania urges EU, NATO to prioritise Black Sea security, seeks sustained German defence presence",
-   "titles": {
-    "en": "Romania urges EU, NATO to prioritise Black Sea security, seeks sustained German defence presence",
-    "ro": "România îndeamnă UE și NATO să acorde prioritate securității din Marea Neagră și solicită o prezență susținută a Germaniei în domeniul apărării",
-    "bg": "Румъния призовава ЕС и НАТО да отдадат приоритет на сигурността в Черно море и се стреми към трайно германско военно присъствие"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDFaQnRYTEVYSFhzeUx2UGNwVEJnQ2FkRzFVeXZqVjlwSHRNaEhuOXRrZEM3cXhLRDFzZXdhaXp5aHo5VFJhd0h6OWdKSnVtVWY1STJyS1NpZHBPQUFiMEdxZzgzZ0NLR292QjVhQ2xld04zOU12bG5Uem9VdGQ0UVE1di0wc2ZSNmFQTUhNeV95TWVmVHE4M3ZBZS1KNmp5MzlHZEhTSy1FYm5NNk1ZXzZHb1g5ckhobzFPZUl4VnhrZnVVM19r?oc=5",
-   "source": "Business Upturn",
-   "published": "2026-11-26T13:05:35Z",
-   "fetched": "2026-11-26T20:12:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ee04a52d5512",
-   "lang": "ro",
-   "title": "Ministrul Transporturilor: Echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct de la mal, au ajuns în Portul Constanţa/ Investiţie ...",
-   "titles": {
-    "ro": "Ministrul Transporturilor: Echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct de la mal, au ajuns în Portul Constanţa/ Investiţie ...",
-    "en": "Minister for Transport: The equipment for the E-COLD system, which enables ships to be supplied with electricity directly from the shore, has arrived at the Port of Constanța / Investment ...",
-    "bg": "Министърът на транспорта: Оборудването на системата E-COLD, която позволява захранването на корабите с електроенергия директно от брега, пристигна в пристанището на Констанца / Инвестиция ..."
-   },
-   "summary": "Ministrul Transporturilor, Ştefan Ovidiu Popa, anunţă că în Portul Constanţa au ajuns o mare parte dintre echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct ...",
-   "url": "https://www.news.ro/economic/ministrul-transporturilor-echipamentele-sistemului-e-cold-permite-alimentarea-navelor-energie-electrica-direct-mal-au-ajuns-portul-constanta-investitie-29-6-milioane-euro-putine-emisii-poluante-1922405127132026111023014106",
-   "source": "News.ro",
-   "published": "2026-11-26T12:51:00Z",
-   "fetched": "2026-11-27T10:05:23Z",
-   "image": "https://stirileprotv.ro/img/2026/09/16/140904/portul-constanta-nave-inquam-photos-daniel-stoenciu.jpg?fm=jpg&q=80&fit=crop&crop=6016%2C3389%2C0%2C628&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.65K9HMNVKV0cQwqOVt44WQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Știrile PRO TV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/ministrul-transporturilor-o-mare-parte-din-echipamentele-pentru-alimentarea-electrica-a-navelor-au-ajuns-in-portul-constanta.html"
-    },
-    {
-     "source": "radioconstanta",
-     "url": "https://www.radioconstanta.ro/2026/11/27/portul-constanta-au-sosit-echipamentele-sistemului-e-cold-prin-care-navele-se-vor-alimenta-electric-de-la-tarm/"
-    },
-    {
-     "source": "Stirile ProTV",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVRWY01nMXBqZ2FZdUZVTzREU0FNdFFCRkVWRnk4TkVVRlhxS3dVWXlZMUdrNk1WRnVHenh5WGZaWkw1cVNVSFFLajg1S2NmQ1FTUGdob2xBSzVQNVBXX1N5bUJCSm8tbUxLT3c0cFlCUWpUNF9VMThUWHZNSlYyclhGOEplLTZFeFZ4ZENxOURVbFRxT3hXTHhXcmpXaUNaM0lsTkd1STIyNllUeFltSXFDeERESEZCbUQtNlYwNzBPWThrak5JNTNWRVI5VDZ6TkJKbjhLWXVBV0dyQ1VkRTZzSmRLU2VNeWlXeDMyeTFDYVRmUDZvNVU2RGVIelFS?oc=5"
-    },
-    {
-     "source": "ctnews",
-     "url": "https://www.ctnews.ro/ministrul-transporturilor-a-anuntat-ca-echipamentele-sistemului-e-cold-au-ajuns-in-portul-constanta-navele-vor-putea-fi-alimentate-cu-energie-electrica-de-la-tarm/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "58752846df82",
-   "lang": "ro",
-   "title": "Portul Constanța face un pas spre reducerea poluării. Navele vor putea fi alimentate cu energie electrică direct de la țărm",
-   "titles": {
-    "ro": "Portul Constanța face un pas spre reducerea poluării. Navele vor putea fi alimentate cu energie electrică direct de la țărm",
-    "en": "The Port of Constanța is taking a step towards reducing pollution. Ships will be able to be powered by electricity directly from the shore",
-    "bg": "Пристанището в Констанца прави крачка към намаляване на замърсяването. Корабите ще могат да се захранват с електроенергия директно от брега"
-   },
-   "summary": "Ministrul Transporturilor, Ștefan Ovidiu Popa, a anunțat că echipamentele sistemului E-COLD au ajuns în mare parte în Portul Constanța. Investiția de 29,6 milioane de euro va permite alimentarea navel ...",
-   "url": "https://www.mediafax.ro/energie/portul-constanta-face-un-pas-spre-reducerea-poluarii-navele-vor-putea-fi-alimentate-cu-energie-electrica-direct-de-la-tarm-23850532",
-   "source": "Mediafax",
-   "published": "2026-11-26T12:44:00Z",
-   "fetched": "2026-11-27T09:16:38Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/07/portul-constanta-01.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.DQIztnojt-De3hunLee-tQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Economica.net",
-     "url": "https://www.economica.net/portul-constanta-6_999793.html"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

@@ -1917,6 +1917,20 @@
    "lat": 59.5262,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273343810-41589",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-07T13:35:19Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.872,
+   "lat": 59.7681,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

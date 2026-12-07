@@ -1362,6 +1362,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-07T13:34:18Z",
+   "dir": "in",
+   "mmsi": "374007000",
+   "imo": "9806627",
+   "name": "SEA BEAUTY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-07T13:34:17Z",
+   "dir": "out",
+   "mmsi": "219249000",
+   "imo": "9443152",
+   "name": "TORM NEW ZEALAND",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
