@@ -1274,6 +1274,19 @@
    "name": "HONG XIANG",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-07T06:29:16Z",
+   "dir": "out",
+   "mmsi": "511101642",
+   "imo": "9359569",
+   "name": "SAMANYOLU",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

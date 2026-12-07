@@ -1833,6 +1833,34 @@
    "lat": 59.7891,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273343810-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T06:30:17Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.7129,
+   "lat": 59.4178,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273350220-20794",
+   "type": "COURSE_RU",
+   "t": "2026-12-07T06:30:17Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.1291,
+   "lat": 59.4857,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

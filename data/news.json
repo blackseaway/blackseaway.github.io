@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:28:02Z",
+ "updated": "2026-12-07T06:29:27Z",
  "items": [
   {
    "id": "e52615e302de",
@@ -830,31 +830,6 @@
    "fallback_image": "",
    "topics": [
     "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-07T04:23:59Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
     "shipping"
    ],
    "places": [
@@ -3244,41 +3219,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия удари два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-07T04:23:59Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -7059,6 +6999,30 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0c7ccf9f5cce",
+   "lang": "bg",
+   "title": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
+   "titles": {
+    "bg": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
+    "en": "Explosion in the Black Sea: Russia strikes a ship carrying military supplies for Ukraine",
+    "ro": "Explozie în Marea Neagră: Rusia a lovit o navă care transporta mărfuri militare destinate Ucrainei"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0pGM0xndTd0NlMwUzNJeUtfbG8zaTFOU0hpSDF5Qm1EdnhHeGlmUTIta3Zuai0xNzRnMDdZX3J4YUU5WVdTRHhzcGZKRWhGdzJsaFRXeTd4eEtvNzZELUt0LUZGMVhZb3RqaGRMdDZ0WVVBVG01REUxeW9UZnR3cDk5dGxGbFR6Y2xNX0RkdHQzYmNm0gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5",
+   "source": "marica.bg",
+   "published": "2026-11-30T16:00:00Z",
+   "fetched": "2026-12-07T06:25:15Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11293,6 +11257,34 @@
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUpzSkxidW5sd05vOUNQOFZhY1otOVZWcFZobUE4VkdHSVVaRFR6UW5aTVRxVlgzYjlOLUdOYmVPUVRzUkZtQVAwcURQNmlRRVdkWnZfQVZuajJpSldMYW9fZHRQQzlCZjR6TlNYN1hubVFtd2dRcHBZQ3poeHc2U0tGV2w5YjVyYWxPUXNwaFR0SlNiMHJrWXpvMmRGNU4zVkN4anNpM2NfdmhzemlWbzJKM29XNEVqT0h1QTdMWF93RXR0Vzc4Y1Y1NUw2U1Z4bDRGM2tXazU3Q3ZLT1E?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0d7c9ef96af1",
+   "lang": "en",
+   "title": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+   "titles": {
+    "en": "Black Sea and Danube marine insurance costs surge as reinsurers restrict cover",
+    "ro": "Costurile asigurărilor maritime pentru Marea Neagră și Dunăre cresc vertiginos, pe măsură ce reasigurătorii restricționează acoperirea",
+    "bg": "Цените на морското застраховане в Черно море и по река Дунав скочиха, тъй като презастрахователите ограничават покритието"
+   },
+   "summary": "Marine insurance premiums on the Danube and Black Sea have surged as insurers and reinsurers restrict war-risk coverage, threatening commercial shipping ...",
+   "url": "https://beinsure.com/news/black-sea-and-danube-marine-insurance-costs-surge/",
+   "source": "beinsure",
+   "published": "2026-11-25T11:57:00Z",
+   "fetched": "2026-12-07T06:25:15Z",
+   "image": "https://beinsure.com/wp-content/uploads/2026/11/4-75.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AgXzBB420Gmfq2xsmJcFYA&pid=News",
+   "topics": [
+    "shipping",
+    "insurance",
+    "prices"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   }
