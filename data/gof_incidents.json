@@ -1805,6 +1805,34 @@
    "lat": 59.5587,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-461000234-83176",
+   "type": "SPOOFING",
+   "t": "2026-12-07T04:28:50Z",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.898,
+   "lat": 60.4355,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
+  },
+  {
+   "id": "FERRY_CORRIDOR-422031200-41588",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-07T04:28:50Z",
+   "mmsi": "422031200",
+   "imo": "9349588",
+   "name": "SHABDIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8655,
+   "lat": 59.7891,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
