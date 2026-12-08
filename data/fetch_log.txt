@@ -1,11 +1,11 @@
-[fetch]  11/ 32 kept  Google News en
+[fetch]  12/ 34 kept  Google News en
 [fetch]   5/ 20 kept  Google News en
-[fetch]   6/ 13 kept  Google News en
-[fetch]   3/ 18 kept  Google News en
-[fetch]  24/ 55 kept  Google News en
-[fetch]   5/  9 kept  Google News en
-[fetch]  11/ 39 kept  Google News en
-[fetch]  15/ 36 kept  Google News ro
+[fetch]   5/ 12 kept  Google News en
+[fetch]   3/ 17 kept  Google News en
+[fetch]  24/ 54 kept  Google News en
+[fetch]   5/ 11 kept  Google News en
+[fetch]  12/ 39 kept  Google News en
+[fetch]  14/ 34 kept  Google News ro
 [fetch]   2/  5 kept  Google News ro
 [fetch]   7/  9 kept  Google News ro
 [fetch]   4/ 14 kept  Google News ro
@@ -23,61 +23,61 @@
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/ 12 kept  gCaptain
-[fetch]   0/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   3/225 kept  Digi24
-[fetch]   0/ 20 kept  БТА
+[fetch]   3/227 kept  Digi24
+[fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 429: Too Many Requests
 [fetch]   0/ 30 kept  Дневник
 [fetch]   1/ 10 kept  Naval News
 [fetch]   1/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   1/ 50 kept  ERR News
-[fetch]   0/ 16 kept  Helsinki Times
+[fetch]   0/  0 kept  Helsinki Times
 [fetch]  10/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
 [fetch]  10/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News ro
-[fetch]   5/ 10 kept  Bing News bg
-[fetch]   5/ 11 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   7/ 11 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News ro
+[fetch]  11/ 12 kept  Bing News ro
+[fetch]   4/  9 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
+[fetch]   6/  9 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News ro
+[fetch]   5/ 12 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News ro
 [fetch]   8/ 12 kept  Bing News bg
 [fetch]   9/ 11 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News bg
+[fetch]   3/  6 kept  Bing News bg
 [fetch]   4/ 12 kept  Bing News en
-[fetch]   3/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]   3/ 11 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News ro
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]   7/ 12 kept  Bing News bg
+[fetch]   6/ 11 kept  Bing News bg
 [fetch]   5/ 12 kept  Bing News bg
 [fetch]   3/ 10 kept  Bing News en
 [fetch]   8/ 10 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   2/ 12 kept  Bing News en
+[fetch]   2/ 11 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/ 10 kept  Bing News en
+[fetch]   0/  9 kept  Bing News en
 [fetch]   0/  8 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
+[fetch]   4/ 11 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
@@ -86,15 +86,15 @@
 [fetch]  11/ 12 kept  Bing News en
 [fetch]   0/  6 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[fetch]   0/  8 kept  GDELT en
+[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
 [images] 1/1 pictures found
-[images] verified 3: 1 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 303534 chars
-[news] +11 new, 400 total, 19 from the last 24 h, newest 2026-12-08T01:05:25Z
+[images] verified 2: 1 usable on the site
+[deepl] translated 6 headlines, used this month ≈ 304308 chars
+[news] +8 new, 400 total, 19 from the last 24 h, newest 2026-12-08T01:05:25Z
 [weather] 8/8 ports updated
-Ran 13 tests in 0.001s
+Ran 13 tests in 0.000s
 
 OK
-[gof] digitraffic: 946 positions, 868 vessel records
-[gof] tracked 73 vessels in the Gulf now (21 red), 0 new incidents, feed ok=True (median age 2.8 min)
+[gof] digitraffic: 949 positions, 866 vessel records
+[gof] tracked 85 vessels in the Gulf now (25 red), 1 new incidents, feed ok=True (median age 2.5 min)

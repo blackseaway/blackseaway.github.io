@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:19:30Z",
+ "updated": "2026-12-08T05:24:36Z",
  "items": [
   {
    "id": "3b3352a839f9",
@@ -1680,6 +1680,36 @@
    "img_checked": true
   },
   {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-08T05:20:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Днес България",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -2040,31 +2070,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-08T04:15:34Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -4118,41 +4123,6 @@
    "img_checked": true
   },
   {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия е поразила два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-07T08:52:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "e3bcb81e985b",
    "lang": "ro",
    "title": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
@@ -6134,7 +6104,9 @@
    "lang": "en",
    "title": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting.",
    "titles": {
-    "en": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting."
+    "en": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting.",
+    "ro": "Avariile suferite de Podul din Crimeea perturbă exporturile rusești de cereale și determină redirecționarea rutelor către Arctica.",
+    "bg": "Повредата на Кримския мост прекъсва руския износ на зърно и налага промяна на маршрута през Арктика."
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3hJZU1UZWdsSURGcnVzalN2UUdpbjU0Z2Y0b2h0d3NiQXNhTExqQ1B4YWRQLUh1LTRxcWVSczZUenc0eFJnMm9nWjdOS2hKY3BwenRkY29lc0pjUHhLQ0VIbHVCTkQyMFdidkMzcUNGMjg1X2VZZ2ZBRHZYcGRVVS1nd2FDc0pwX2R6ODZmbkExODBNUHg2Q21Wc9IBowFBVV95cUxNalZJQUpNQm5Sc2ZOMG1NbWdqaV85RWVIVThJQjQ4QU92ek1HVkExZUw3dXBUQmQwNF9hblBQVHJ6SXA0QlVKbkxoajlwSmFua2V3UDU2YjRXaDBnQ0FtNHk1S25OQzA1RUczSFFIcHVMOW85ZTRCN29scWY1SUxuZG9vR3F1YnVVTTU5QVdYcHVYaDFZbnVScWt3OTEyNHlqZkw0?oc=5",
@@ -11255,6 +11227,41 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6dcf52840fbf",
+   "lang": "ro",
+   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+   "titles": {
+    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
+    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
+   },
+   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
+   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
+   "source": "monitorulapararii",
+   "published": "2026-11-27T01:08:00Z",
+   "fetched": "2026-12-08T05:20:00Z",
+   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   }

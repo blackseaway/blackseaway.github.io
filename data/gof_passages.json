@@ -1513,6 +1513,28 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T05:23:51Z",
+   "dir": "in",
+   "mmsi": "215936000",
+   "imo": "9895915",
+   "name": "EUROSAILOR",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-08T05:23:52Z",
+   "dir": "out",
+   "mmsi": "273251360",
+   "imo": "9244207",
+   "name": "ALISA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
