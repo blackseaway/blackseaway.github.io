@@ -2043,6 +2043,34 @@
    "lat": 59.5488,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273128540-20795",
+   "type": "COURSE_RU",
+   "t": "2026-12-08T15:20:06Z",
+   "mmsi": "273128540",
+   "imo": "9298595",
+   "name": "DORRY",
+   "score": 60,
+   "tier": "red",
+   "lon": 25.9524,
+   "lat": 59.8798,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352001849-20795",
+   "type": "COURSE_RU",
+   "t": "2026-12-08T15:20:06Z",
+   "mmsi": "352001849",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7628,
+   "lat": 59.9451,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

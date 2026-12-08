@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:33:29Z",
+ "updated": "2026-12-08T15:19:19Z",
  "items": [
   {
    "id": "d66e9e13f00a",
@@ -104,7 +104,9 @@
    "lang": "en",
    "title": "‘No red lines’: Ukraine hits another ship in Black Sea as Zelenskyy vows to defend country",
    "titles": {
-    "en": "‘No red lines’: Ukraine hits another ship in Black Sea as Zelenskyy vows to defend country"
+    "en": "‘No red lines’: Ukraine hits another ship in Black Sea as Zelenskyy vows to defend country",
+    "ro": "„Fără limite”: Ucraina lovește o altă navă în Marea Neagră, în timp ce Zelenskyy promite să-și apere țara",
+    "bg": "„Няма червени линии“: Украйна поразява още един кораб в Черно море, а Зеленски се зарича да защити страната"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVVJ0M1VmOWlOZ2Vqa2FGVVVvc1BIU0lMcVRhejdGMzRHeUN3dVROVXprekxLajlPOHNIeXprVHoxMzA3TWZwNXppTFRMVnY1a3VvbWhhNkFtNXcyNHU3bG9XdERvVjYzXzZHUVNkXzR1SU5sSUJ3dG5FNTVQeFBxMEZnaWJqLWJGOC04aEl3cWRncXF0blF0aHN3ZXJLRGMtRE5fWW91RUw1Y3czNlRwZG00WEV6ZG1maGdIVlYxSk1PeEtETVUzN0U5QlB1VndyTnphSlQ3cGJqZw?oc=5",
@@ -117,6 +119,30 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ccbac76f7b3b",
+   "lang": "en",
+   "title": "Drone attack near Tuapse: vessel traveling from Turkey damaged",
+   "titles": {
+    "en": "Drone attack near Tuapse: vessel traveling from Turkey damaged"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXJHTEZuYzVZMENJTUQxT3BDaVJTckdWSUE1Z252YmdsZFBuNGZ0aGtiNGpvcnVfMGhMM3V2TkI5a2k4NUtaVDdOSFMzMmwyNDQ1OFZkV0tzSmY2RFRtSUIxVEgwZC12dDUzcHVDM1pvb3BGcHllSEg5NlZGQzdHYmZNNnRaQmp6eUJCTEFKODIxTEdxNHhXWE5sQVBmNl9zSnlHWFczMA?oc=5",
+   "source": "1News.az",
+   "published": "2026-12-08T09:15:00Z",
+   "fetched": "2026-12-08T15:15:03Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "tuapse"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -144,6 +170,63 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "eb2d8fba1eaa",
+   "lang": "ro",
+   "title": "Forțele Navale Române au mobilizat mai multe nave și un elicopter pe Marea Neagră. Sunt căutate drone și mine marine",
+   "titles": {
+    "ro": "Forțele Navale Române au mobilizat mai multe nave și un elicopter pe Marea Neagră. Sunt căutate drone și mine marine",
+    "en": "The Romanian Navy has deployed several ships and a helicopter to the Black Sea. They are searching for drones and sea mines.",
+    "bg": "Румънските военноморски сили са мобилизирали няколко кораба и един хеликоптер в Черно море. Търсят се дронове и морски мини"
+   },
+   "summary": "Forțele Navale Române au mobilizat mai multe nave militare și un elicopter pentru misiuni de supraveghere în Marea Neagră și pe Dunăre, în contextul riscurilor generate de posibile fragmente de drone ...",
+   "url": "https://ziare.com/razboi-ucraina/forte-navale-romane-mobilizat-nave-militare-marea-neagra-drone-mine-marine-2052307",
+   "source": "Ziare.com",
+   "published": "2026-12-08T06:42:00Z",
+   "fetched": "2026-12-08T15:15:03Z",
+   "image": "https://s1.ziareromania.ro/?mmid=332fb56b3ff3800964",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tpi7slVE-Xk8OwTd8P1kTg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUFocGplbldJSWpzakstakZCeGFNLXFYNG1QV3RwTHhaOXRTUXRVRnR6TG5VZU9Ycm5zU3ppYnkxSlo3WVRQWUtDUXhqZmQ2MGNOV0hpenZnLTh4cnF4b2FlUFhnWUd5anUyYmVTb1FGUmI3dzVlc25sZHZNR3NySkZjRHcweU5yeG9BVng3RWdqUnRramJOcHBibVBGbDFERjdlb0hkZVlUalo2V1dZdlJha2RJUXp0OEhwczJaei1iSkF0aEl1NjZfX0F4X1Q1QzA2aDVlUmExem9NR0ZzS3lFbzZGcThVcTZHczhVWWlfRVhUVTBaNTV3?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "65454c609f5f",
+   "lang": "en",
+   "title": "Sanctions against Russia's shadow fleet are working",
+   "titles": {
+    "en": "Sanctions against Russia's shadow fleet are working",
+    "ro": "Sancțiunile împotriva flotei paralele a Rusiei dau roade",
+    "bg": "Санкциите срещу „сенчестия флот“ на Русия дават резултат"
+   },
+   "summary": "Since Russia's invasion of Ukraine, Western countries have imposed thousands of sanctions, including against entities linked to the so-called shadow fleet. Nevertheless, Russia has continued to export ...",
+   "url": "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
+   "source": "Phys.org",
+   "published": "2026-12-08T05:20:00Z",
+   "fetched": "2026-12-08T15:15:03Z",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/oil-ships.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.L-8__UB6nrZk6IhiBZyFrA&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -293,6 +376,32 @@
    "img_checked": true
   },
   {
+   "id": "2409b10dc0a6",
+   "lang": "bg",
+   "title": "Черно море се превърна в най-опасния маршрут за храни в света: 600 удара по кораби и пристанища ...",
+   "titles": {
+    "bg": "Черно море се превърна в най-опасния маршрут за храни в света: 600 удара по кораби и пристанища ...",
+    "en": "The Black Sea has become the world’s most dangerous route for food shipments: 600 attacks on ships and ports ...",
+    "ro": "Marea Neagră a devenit cea mai periculoasă rută maritimă pentru transportul alimentelor din lume: 600 de atacuri asupra navelor și porturilor..."
+   },
+   "summary": "През последните два месеца дронове са поразили най-малко 15 кораба край бреговете на Румъния и България, а според компанията за морска сигурност Ambrey ударите са 21 ...",
+   "url": "https://blitz.bg/analizi-i-komentari/cherno-more-se-prevarna-v-nay-opasniya-marshrut-za-hrani-v-sveta-600-udara-po-korabi-i-pristanishta-zaplashvat-svetovnite-ceni-na-pshenicata_news1186356.html",
+   "source": "Блиц",
+   "published": "2026-12-07T18:43:00Z",
+   "fetched": "2026-12-08T15:15:03Z",
+   "image": "https://www.bing.com/th?id=ONUT.89wXfa87RXTBoHShxGaP_Q&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.89wXfa87RXTBoHShxGaP_Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a8740c4dcca3",
    "lang": "ro",
    "title": "Forțele Navale Române au primit două noi șalupe speciale de cercetare. La ce misiuni vor fi folosite",
@@ -323,6 +432,10 @@
     {
      "source": "Newsweek România",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb0tUMzd4ZkVDSFhpeE9WTzBXX3pjeS04aDJma3pDWlBrZkY5cmZIVlVQUFZETUlKb0RVaHhFOEtleFVjYmxtQlhldkhNWTlSNDZrNm5fLVA1VE9hanY3SjFqakFZWXpUaWJCRW5lY0tYSXRIa0VvRGJSZjdiQXYwSzE4cUZ1XzJRd01vT2tMSFFiWTJhM0dEVXhsekdkOUtzd3RoOUhINTVXTkIzbzJRNFpoRHRQeGVrR0ItUGgyUUYwUHFvZlRnZU5kbUJQdmc?oc=5"
+    },
+    {
+     "source": "Newsweek Romania",
+     "url": "https://newsweek.ro/aparare/fortele-navale-romane-misiuni-in-marea-neagra-si-pe-dunare-pentru-identificarea-dronelor-si-minelor-marine"
     }
    ],
    "img_checked": true
@@ -362,6 +475,10 @@
     {
      "source": "Ziarul Amprenta",
      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZ2NoMWY3ZHMxX1QyYTdaU1VSVUFmRUpFcDRXLV9VUHVUVnRkR3hqVkZDSzZOWEl3LWdLbXhLTGxfNjdzb29XQ3FRdHhncWJpY2NDZ1NfaEFoVFB1U3d6c2RDS0JmeFFlU0NSVEtydHBDMkhBZVpwek41eEdNRGlPNV9tRHo3T0dQZW9xV3Fha2F0ZFFBNkEtbDhRRVUtUU5rUjAzMjFjNW50c2dBUHYzcTdfYWIzdkhxaGduVVFNVTJTX1dsWjZyUkd5cTlCVmM5Y2dXd3F4OHA5WlNZc2dYRzB5aUVnUGRrU1gwT1ZFUHgxSGVoSDZTZEdqTjI5bk9IeXE2Y0RHMnNIRFRzeEs3R2hxNEdTWS1SZVN2N3RpMjFCYmtGdGhhbkdGT1NMTjF3cEE?oc=5"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://www.news.ro/social/mai-multe-nave-militare-si-un-elicopter-misiune-de-supraveghere-in-marea-neagra-si-pe-dunare-pentru-identificarea-si-neutralizarea-posibilelor-fragmente-de-drone-si-mine-marine-1922402408282026121423039148"
     }
    ],
    "img_tried": true,
@@ -426,6 +543,10 @@
     {
      "source": "Ziare.com",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFdZUkNHdUZTTXdRU0xyVnBlRUNMYXFFOW1UcWVlcmxoa3llTFNKemlldEhaanMyME1fc0ZzSVJtenlOSWJyLUY2cTMzam9jaEpscFc2RXBxcWdmcmdlQ1F3QWJxZmk5TXJCTHNjOGFiUllrMS1ZUFBZUlRIcGM3NGRPOWJMaTc5QXh4bk1pd2o0UG04a0lmSnItQlZEdkFQSG82N2NxLWxQdDQtdU55Wm5RZUFfQdIBvgFBVV95cUxPZEpUaUJVY1ZfTHN0aElJTW5HaXdPQlRJZnUycno5X0k1bjdsaHFYN2NySjJpakhWbWZOVWFISS1HcHF0Q0k1VGN0Q056UFk1RHNnakhwdXE2dE5mOXRGTHNsSDE1SEpINEdxWTh1UVBKd1MybXM5VG1FblZ1UHB4SnB0RFQyd1RzaGNJWmhUdTBnRmxDSHgzRE84SkI4czNmTmJGWkpHdGNEaTR0cjdQUFlScnoxZk1IWHZvaENB?oc=5"
+    },
+    {
+     "source": "dobrogeanews",
+     "url": "https://www.dobrogeanews.ro/fortele-navale-romane-furnizor-de-securitate-pe-dunare-si-in-marea-neagra/"
     }
    ],
    "img_tried": true,
@@ -2588,31 +2709,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-08T12:13:04Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -11232,89 +11328,6 @@
    "fallback_image": "",
    "topics": [
     "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e0bab48035ec",
-   "lang": "bg",
-   "title": "Министър: Дронове в Черно море ще има, но туристите напират да дойдат",
-   "titles": {
-    "bg": "Министър: Дронове в Черно море ще има, но туристите напират да дойдат",
-    "en": "Minister: There will be drones in the Black Sea, but tourists are keen to visit",
-    "ro": "Ministrul: Vor fi drone în Marea Neagră, dar turiștii se înghesuie să vină"
-   },
-   "summary": "Министърът на туризма Илин Димитров не вижда проблем и заплаха за бизнеса в зачестилите атаки с дронове по кораби край българското Черноморие.",
-   "url": "https://www.segabg.com/hot/category-economy/ministur-dronove-cherno-more-shte-ima-no-turistite-napirat-da-doydat",
-   "source": "СЕГА",
-   "published": "2026-11-27T12:23:00Z",
-   "fetched": "2026-11-28T08:36:37Z",
-   "image": "https://www.segabg.com/sites/default/files/_sega/styles/article_sega_bar/public/2023/01/snim_4.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ypM8AeKaSnQh1bv1b84Teg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Флагман.Бг",
-     "url": "https://www.flagman.bg/article/395099"
-    },
-    {
-     "source": "bgvoice",
-     "url": "https://bgvoice.com/ministur-dronove-v-cherno-more-shte-ima-no-turistite-napirat-kum-bulgariia"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3759b5d34525",
-   "lang": "ro",
-   "title": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
-   "titles": {
-    "ro": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
-    "en": "Romania calls on NATO to monitor Neptun Deep. Dan Neculăescu: “Russia is trying to lay claim to the Black Sea”",
-    "bg": "Румъния призовава НАТО да наблюдава „Нептун Дийп“. Дан Некулаеску: „Русия се опитва да предяви претенции към Черно море“"
-   },
-   "summary": "România cere NATO să monitorizeze instalațiile Neptun Deep din Marea Neagră, unde incidentele de securitate sunt tot mai frecvente.",
-   "url": "https://www.mediafax.ro/aparare/romania-cere-nato-sa-monitorizeze-neptun-deep-dan-neculaescu-rusia-incearca-sa-isi-revendice-marea-neagra-23850909",
-   "source": "Mediafax",
-   "published": "2026-11-27T12:05:00Z",
-   "fetched": "2026-12-07T22:10:22Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/neptun-deep.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Phymt-N_xknqOnU0zJf9mA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3b36f904a0a0",
-   "lang": "en",
-   "title": "The closure of Black Sea ports has changed the export logistics of oil and meal not only for Ukraine, but also for Kazakhstan",
-   "titles": {
-    "en": "The closure of Black Sea ports has changed the export logistics of oil and meal not only for Ukraine, but also for Kazakhstan",
-    "ro": "Închiderea porturilor de la Marea Neagră a modificat logistica exporturilor de ulei și făină nu numai pentru Ucraina, ci și pentru Kazahstan",
-    "bg": "Затварянето на черноморските пристанища промени логистиката на износа на масло и шрот не само за Украйна, но и за Казахстан"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSE12dk1LOTlmYWtOVlExblNYSzcwSU1zWGZZbUM2bEI5MFI2Sjc0c0NWSlRTV19WRXdSOGNpeFBrR2lER01TOGlLRHF3WFM5bVBVcmdpYTVDU1drMWFhdUdJNVluVEtoWkNTZVFoaXBMeFhZR2lkU01NZ3RQY3JSVXAwZXM0endKUjZlRUFXYWFYNDd1VzRKdUxhTzdGODRJUGxybEdWOTdDRWpjWmNNUHp5SFY0TmN0eExjT0lvVWVpb0Z2YWxoZjJTSnM?oc=5",
-   "source": "електронна зернова біржа України",
-   "published": "2026-11-27T11:54:42Z",
-   "fetched": "2026-12-04T07:22:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy",
-    "ports"
    ],
    "places": [],
    "also": [],
