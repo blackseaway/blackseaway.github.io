@@ -1692,6 +1692,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T22:07:26Z",
+   "dir": "in",
+   "mmsi": "304183000",
+   "imo": "9302126",
+   "name": "RAINBOW",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
