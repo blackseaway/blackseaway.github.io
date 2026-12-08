@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:17:56Z",
+ "updated": "2026-12-08T21:07:19Z",
  "items": [
   {
    "id": "f54cb740bd15",
@@ -23,6 +23,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6310e472b7f3",
+   "lang": "ro",
+   "title": "Apărare, Marea Neagră și minerale critice în discuția Dan Neculăescu - Marco Rubio: Ce arată dialogul de la vârful diplomației despre starea reală a Parteneriatului ...",
+   "titles": {
+    "ro": "Apărare, Marea Neagră și minerale critice în discuția Dan Neculăescu - Marco Rubio: Ce arată dialogul de la vârful diplomației despre starea reală a Parteneriatului ...",
+    "en": "Defence, the Black Sea and critical minerals in the discussion between Dan Neculăescu and Marco Rubio: What does this high-level diplomatic dialogue reveal about the true state of the Partnership ...",
+    "bg": "Отбраната, Черно море и критичните минерали в разговора между Дан Некулаеску и Марко Рубио: Какво разкрива диалогът на най-високо дипломатическо ниво за реалното състояние на партньорството..."
+   },
+   "summary": "De la declarații la bugete de apărare și materii prime strategice: de ce intră mineralele critice pe aceeași agendă cu securitatea militară în relația României cu Statele Unite ...",
+   "url": "https://www.defenseromania.ro/aparare-marea-neagra-si-minerale-critice-in-discutia-dan-neculaescu-marco-rubio-ce-arata-dialogul-de-la-varful-diplomatiei-despre-starea-reala-a-parteneriatului-strategic-romania-sua_652998.html",
+   "source": "DefenseRomania.ro",
+   "published": "2026-12-08T12:07:00Z",
+   "fetched": "2026-12-08T21:03:47Z",
+   "image": "https://www.defenseromania.ro/thumbs/amp/2026/12/08/aparare-marea-neagra-si-minerale-critice-in-discutia-dan-neculaescu-marco-rubio-ce-arata-dialogul-de-la-varful-diplomatiei-despre-starea-reala-a-parteneriatului-strategic-romania-sua-239574.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.8F_WzRantBVr1ci3ykR6Wg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2451,6 +2475,36 @@
    "img_checked": true
   },
   {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-08T21:03:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Днес България",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -4865,32 +4919,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1e8083a78598",
-   "lang": "ro",
-   "title": "Atacuri rusești asupra a două nave de marfă, lângă Odesa",
-   "titles": {
-    "ro": "Atacuri rusești asupra a două nave de marfă, lângă Odesa",
-    "en": "Russian attacks on two cargo ships near Odessa",
-    "bg": "Руски атаки срещу два товарни кораба край Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5",
-   "source": "TRUmedia.ro",
-   "published": "2026-12-03T07:55:00Z",
-   "fetched": "2026-12-08T20:15:06Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
    "img_checked": true
   },
   {
@@ -8240,29 +8268,6 @@
    "img_checked": true
   },
   {
-   "id": "8d7b3795eb83",
-   "lang": "bg",
-   "title": "Управляващите превръщат Черно море в морга за кораби",
-   "titles": {
-    "bg": "Управляващите превръщат Черно море в морга за кораби",
-    "en": "Those in power are turning the Black Sea into a ship graveyard",
-    "ro": "Cei aflați la putere transformă Marea Neagră într-o morgă pentru nave"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnkzd3J3RXF4SjJoUGFqeWJYYnJMcGlTZFV5emprak1OdEZmOE5QTE9wcXpnNlphdk5RNWxBXzJqdVNSMXBnU241cXkwcWNTY2dyTWNzT0YzbmtQXzVBWWFMeFV6SFdHY3NLNkVnZHpDazVuZjhiQXJfaDZSMUhBeXZfU1k?oc=5",
-   "source": "BG VOICE",
-   "published": "2026-12-01T08:18:00Z",
-   "fetched": "2026-12-08T07:29:30Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "eb2ef1f7b8c0",
    "lang": "en",
    "title": "Barley Price Black Sea, 1 Dec 2026: EUR 0.127/kg FOB",
@@ -8441,6 +8446,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVpFNnlhd2V0VV96YzVHeEZFRUdBOVE3U19iSkxJWGJBQjRrc2tQYU44Um1qZGNXcTZqazFoWDNuYU40dkQ3NDhOUEhfVThHRk8tRTU4M2hJTGlJbFVQSnlxeEttbkRWNXNKbVVVMEZBRV8zd2JZRjNpVzJUM2I3VnRmUHBRNVhFZXc?oc=5"
+    },
+    {
+     "source": "BG VOICE",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnkzd3J3RXF4SjJoUGFqeWJYYnJMcGlTZFV5emprak1OdEZmOE5QTE9wcXpnNlphdk5RNWxBXzJqdVNSMXBnU241cXkwcWNTY2dyTWNzT0YzbmtQXzVBWWFMeFV6SFdHY3NLNkVnZHpDazVuZjhiQXJfaDZSMUhBeXZfU1k?oc=5"
     }
    ],
    "img_tried": true,
