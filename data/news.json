@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-08T01:32:55Z",
+ "updated": "2026-12-08T03:09:45Z",
  "items": [
+  {
+   "id": "8effd8d31028",
+   "lang": "en",
+   "title": "Black Sea drone strike and South China Sea standoff | Maritime Intelligence Update",
+   "titles": {
+    "en": "Black Sea drone strike and South China Sea standoff | Maritime Intelligence Update",
+    "ro": "Atac cu drone în Marea Neagră și confruntarea din Marea Chinei de Sud | Actualizare privind informațiile maritime",
+    "bg": "Удар с дрон в Черно море и конфликтна ситуация в Южнокитайско море | Актуална информация за морската обстановка"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFE3eG9YdFdNYlhPaTFsSkEzTTBsRUtMOFNwblNWekpkV0labWNsWmM5c2hYRVN2TlVWVlh6MHJra3NjLU5oaFRzaFR6RkJVVFhmWFhFVUo2QVY5RFQtd0Z6V1pPNG9iOGpKME5WZVowQUZRbjhZYnpkRnBwdUV3VmV6bm1kY05DUlQ0M0Fnbm1fMlhaZG9IbUVZZHpUNGU5SjZWYXhoN1FsRzl6MXcteEFMcjFKaS0wNVZYbzZFSTdObFF30gHEAUFVX3lxTFBQUTd4b1h0V01iWE9pMWxKQTNNMGxFS0w4U3BuU1Z6SmRXSVptY2xaYzlzaFhFU3ZOVVZWWHowcmtrc2MtTmhoVHNoVHpGQlVUWGZYWEVVSjZBVjlEVC13RnpXWk80b2I4akowTlZlWjBBRlFuOFliemRGcHB1RXdWZXpubWRjTkNSVDQzQWdubV8yWFpkb0htRVlkelQ0ZTlKNlZheGg3UWxHOXoxdy14QUxyMUppLTA1VlhvNkVJN05sUXc?oc=5",
+   "source": "Channel 16 Maritime Risk Intelligence",
+   "published": "2026-12-07T23:58:01Z",
+   "fetched": "2026-12-08T03:06:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "a8740c4dcca3",
    "lang": "ro",
@@ -401,7 +424,9 @@
    "lang": "bg",
    "title": "Втори кораб заседна в Черно море край Турция за пет дни - Maritime.bg",
    "titles": {
-    "bg": "Втори кораб заседна в Черно море край Турция за пет дни - Maritime.bg"
+    "bg": "Втори кораб заседна в Черно море край Турция за пет дни - Maritime.bg",
+    "en": "Second ship runs aground in the Black Sea off the coast of Turkey in five days - Maritime.bg",
+    "ro": "A doua navă a eșuat în Marea Neagră, în largul Turciei, în decurs de cinci zile - Maritime.bg"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IX3gtT1V3Z29Za21PRnpMci1jN0E0S1pLaHBXWFVTX09CdjRxb0F3RUVCTEd4OFM3WmFBTXkxVTNRY2c4Rnc?oc=5",
@@ -546,7 +571,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY3ZVWG92aG0wSUVXWXhScVAtOFFmblVsaW90S2dBYUM4UmhGQUVSRDhSc0NXSDYwNjFWd19qRGhsbU1LX3ZaMk1nbVRNRGhWeFk5YnItTm9oT3hnVlVHRFJkQmg0aTBEdjZHUkNBcGZiMzN4MF9QVllHZDJuaFJFSmx5THA3RHN1ekdWc3E3VjRWYm9lR1lhSjIwR01BR1NaalFfbjRmR04zWjVBS2c?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1623,7 +1653,9 @@
    "lang": "bg",
    "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
    "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област"
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
@@ -2007,31 +2039,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-08T01:25:32Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -2814,7 +2821,9 @@
    "lang": "en",
    "title": "Near the Danube Delta, drones attacked three commercial vessels",
    "titles": {
-    "en": "Near the Danube Delta, drones attacked three commercial vessels"
+    "en": "Near the Danube Delta, drones attacked three commercial vessels",
+    "ro": "În apropierea Deltei Dunării, niște drone au atacat trei nave comerciale",
+    "bg": "В близост до делтата на Дунава дронове атакуваха три търговски кораба"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZk5QVERadHhNbmdtMGVWNlczUXNidGFHc2J6bVp5Z3doZFdyU0dOTjB6UUcybXJ6VFZGSFhFV0MtWmxEX3FnN09Kd05VZVA1VDFLdm5ucUZYVkpkeXNxZi03aFMyc1pSd0JzUGxtM0VxOW1HUDhJZDdSNHZtTDExWDF3aC00Y1JOWTFXOWtCbnZsMjVubXVwWkk4OHZvME1FLWprMjBESWkwWUo1NVRz?oc=5",
@@ -5430,6 +5439,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/politica/2026/12/02/x--1618607"
+    },
+    {
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/politics/romanian-bulgarian-presidents-discuss-bilateral-ties-black-sea-security/4145687"
     }
    ],
    "img_tried": true,
