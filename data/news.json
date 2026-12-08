@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:08:10Z",
+ "updated": "2026-12-08T23:11:36Z",
  "items": [
   {
    "id": "f54cb740bd15",
@@ -255,6 +255,10 @@
     {
      "source": "Ziarul Amprenta",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSkJzQWhKQldUbjBadl94RVJqcXpvdUtzNXM3eVpEeFI5SXZTbDFOZUQyZC1qb0h5WEJTN3JTcXFOYnRLeUFfVGJITERIZUFmSnhRLS1NZmZtbVBtVUI2TVJOQWM5cGxrN3ZFamFZWkpvZUZ1ZHJuRm5qd0NhbzRuallfVWJxbS13RGNzRm9SaWVpcDRuQXpKOUJPSHE1S29HWHl3SVVkODJWX0hKZGtUUDF6Y1hja3BNeU92Tmo3Yk1aTVpxQmp2X1BtLS1XYzN4UmNXdVdjanJueFE5c3NjcnNpREx2dWRyV05DWmVlems4VFpwTmtQY3Vvdjg?oc=5"
+    },
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://evz.ro/fortele-navale-romane-intensifica-supravegherea-in-marea-neagra-si-pe-dunare-nave-militare-si-un-elicopter-cauta-fragmente-de-drone-si-mine-marine.html"
     }
    ],
    "img_tried": true,
@@ -2472,6 +2476,36 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-08T23:08:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Днес България",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -4892,37 +4926,6 @@
    "img_checked": true
   },
   {
-   "id": "2c26affee7c1",
-   "lang": "ro",
-   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-   "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
-    "en": "Russia struck two cargo ships near Odessa",
-    "bg": "Русия е поразила два товарни кораба в близост до Одеса"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-03T07:20:00Z",
-   "fetched": "2026-12-08T22:03:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "TRUmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "e3bcb81e985b",
    "lang": "ro",
    "title": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
@@ -6226,6 +6229,29 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c3e0da064174",
+   "lang": "bg",
+   "title": "Буря в Черно море изхвърли товарен кораб на брега край Истанбул, 10 моряци чакат евакуация",
+   "titles": {
+    "bg": "Буря в Черно море изхвърли товарен кораб на брега край Истанбул, 10 моряци чакат евакуация",
+    "en": "A storm in the Black Sea has washed a cargo ship ashore near Istanbul; 10 sailors are awaiting evacuation",
+    "ro": "O furtună în Marea Neagră a aruncat un cargou pe țărmul de lângă Istanbul; 10 marinari așteaptă să fie evacuați"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlZnNUcwOTQwZGFkdk55dVNCZFY5a0tMdlgwUS1uVDgyOUx6bEZEQnBlcWVXZlVLSHl2VmJvVWwxZkNJQ0VPWE1zVGNuVlBwamZDRTNUbHRfYkpuOGZ0RU1BSVNXLWVCWkp6UXo0N1B2VlRqblRjLVNlNVA1eUpTaDZuZVRvUnBaQkRxTDJ5Qk9yOVU4V0ZpTFpDalJHWnppX0RaaHRJX3RKNVdxNVFIMldmYjc4TlN0N0HSAb8BQVVfeXFMUG9FbDYzRWk1OUgxVjhjN3hnSEcyblIydHdydEdvUlltaUZBZGNaOTA1clQwN1ZRMXJHYnJZUm5obGhXcHhDUjRjcUFiZThkNktxZklKZVRpTjRMaFpZbWFjNlFObjVXa3hEVGhiYWpaSEFnOWp3UktqYkwtTXhJbThtM0xESno5azJWeEZ2MFhRU3ZwZVZaa05ZSzJNbFFHX3hhYWFSZnZpejNMZC1yWnVRODVHY3k3N2pycnY5NTg?oc=5",
+   "source": "marica.bg",
+   "published": "2026-12-02T09:00:00Z",
+   "fetched": "2026-12-08T23:08:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11338,31 +11364,6 @@
      "url": "https://www.realitatea.net/stiri/politica/gabriel-oprea-cere-constituirea-unui-scut-integrat-de-protectie-la-marea-neagra-romania-are-nevoie-urgenta-de-un-scut-de-protectie-b2qhm2"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "44c2138c1351",
-   "lang": "en",
-   "title": "Russia Wants Oil Included in Black Sea Ceasefire",
-   "titles": {
-    "en": "Russia Wants Oil Included in Black Sea Ceasefire",
-    "ro": "Rusia dorește ca petrolul să fie inclus în acordul de încetare a focului din Marea Neagră",
-    "bg": "Русия иска петролът да бъде включен в примирието в Черно море"
-   },
-   "summary": "Ukraine insists that the arrangements be limited to the safety of shipping and the export of agricultural products ...",
-   "url": "https://fakti.bg/en/world/1105269-russia-wants-oil-included-in-black-sea-ceasefire",
-   "source": "Fakti.bg",
-   "published": "2026-11-27T14:05:00Z",
-   "fetched": "2026-12-07T23:15:11Z",
-   "image": "https://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
