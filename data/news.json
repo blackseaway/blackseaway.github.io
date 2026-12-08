@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:19:23Z",
+ "updated": "2026-12-08T00:11:24Z",
  "items": [
   {
    "id": "a8740c4dcca3",
@@ -32,7 +32,9 @@
    "lang": "ro",
    "title": "FOTO: Intervenție de urgență a ARSVOM pe Marea Neagră la o navă sub pavilion Turcia",
    "titles": {
-    "ro": "FOTO: Intervenție de urgență a ARSVOM pe Marea Neagră la o navă sub pavilion Turcia"
+    "ro": "FOTO: Intervenție de urgență a ARSVOM pe Marea Neagră la o navă sub pavilion Turcia",
+    "en": "PHOTO: ARSVOM emergency operation on the Black Sea involving a vessel flying the Turkish flag",
+    "bg": "СНИМКА: Спешна интервенция на ARSVOM в Черно море на кораб под турски флаг"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcUtQdGJ3MnA2QlZRc3A5eTZSSXByWjgwSTFra2Q4amdoRmhfOEZyX0k1UnNMR0pIYVJtcm9pYzNSeURMd0RmSzRjNEdmSG5QUTlYem4yQzVDQWhCYWxGUmFMdHJVRWJabF91QzhTOUxNVS12NTl2dTFLRWpEN0w2RWFrVXFWYzJPZFRDbmtHZTlPYkNqcXVpeVF0V0RwUlBtaVBnVmhWWG9tUEN2WkJxU3Q3OS1NaGx1M3gwd2c2eVlUSVpyS2hwQ291SjIxY0Nzd3ZYenpvU2g?oc=5",
@@ -80,7 +82,9 @@
    "lang": "en",
    "title": "SAMSUN SHIPPING",
    "titles": {
-    "en": "SAMSUN SHIPPING"
+    "en": "SAMSUN SHIPPING",
+    "ro": "SAMSUN SHIPPING",
+    "bg": "САМСУН ШИПИНГ"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UcDQ0SGZYaGpSeHlvSmN4TUh5QmU0cHQ2ZVZ5MDFNX2pIc2F6dUt3bHhqTVItT0JPd1ZVd0JnME5FeDc0UE5kTmlQd2ZCdndydk04dWVvZ3NmWWZwZGl3?oc=5",
@@ -1999,31 +2003,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-07T23:15:11Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -9825,6 +9804,34 @@
    "img_checked": true
   },
   {
+   "id": "f056ebfc6616",
+   "lang": "en",
+   "title": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+   "titles": {
+    "en": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+    "ro": "Rusia a atacat două nave de transport cereale gestionate de greci, care transportau peste 100.000 de tone, în apropiere de Odesa",
+    "bg": "Русия нанесе удари по два кораба за превоз на зърно, управлявани от гръцки оператори, които превозваха над 100 000 тона в близост до Одеса"
+   },
+   "summary": "The two vessels have been identified in reports as the bulk carriers Gladiator and Virtuous Striker, which fly the flags of the Bahamas and the Isle of Man. These identical Supramax ships are managed ...",
+   "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+   "source": "Marine Insight",
+   "published": "2026-11-28T01:52:00Z",
+   "fetched": "2026-12-08T00:06:56Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/11/Russia-Strikes-Vessels.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zY483ybcPj3bfipOdyo2wQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "325ecd2372f6",
    "lang": "en",
    "title": "Turkey pushes for Black Sea shipping deal as UN warns global food crisis looms",
@@ -10795,34 +10802,6 @@
    "img_checked": true
   },
   {
-   "id": "3039410d003c",
-   "lang": "en",
-   "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
-   "titles": {
-    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
-    "ro": "Două nave de marfă vrac ale grupului Restis au fost confirmate ca fiind lovite în apropiere de Odesa, pe fondul continuării atacurilor din Marea Neagră",
-    "bg": "Два балкера от групата „Рестис“ са потвърдени като ударени в близост до Одеса, докато ударите в Черно море продължават"
-   },
-   "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
-   "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
-   "source": "Lloyd's List",
-   "published": "2026-11-27T08:22:00Z",
-   "fetched": "2026-12-07T22:10:22Z",
-   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/ukraine-russia-conflict/2026-new-pictures/ukraine-prime-minister-sergii-koretskyi.png?rev=5a9928b09b644a939280d71ce4dedf83",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "a04ccffedec5",
    "lang": "ro",
    "title": "Reportaj CBS News realizat în România: Războiul ruso-ucrainean din Marea Neagră suprasolicită Forțele Navale Române și riscă să tragă NATO în conflict",
@@ -11225,6 +11204,41 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6dcf52840fbf",
+   "lang": "ro",
+   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+   "titles": {
+    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
+    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
+    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
+   },
+   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
+   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
+   "source": "monitorulapararii",
+   "published": "2026-11-27T01:08:00Z",
+   "fetched": "2026-12-08T00:06:56Z",
+   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   }
  ]
