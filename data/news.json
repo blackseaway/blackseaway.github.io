@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:24:34Z",
+ "updated": "2026-12-08T18:03:52Z",
  "items": [
   {
    "id": "f54cb740bd15",
@@ -75,29 +75,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c8ac52347f12",
-   "lang": "bg",
-   "title": "Корабът за Neptun Deep в Черно море се достроява в Норвегия - Maritime.bg",
-   "titles": {
-    "bg": "Корабът за Neptun Deep в Черно море се достроява в Норвегия - Maritime.bg",
-    "en": "The vessel for Neptun Deep in the Black Sea is being completed in Norway - Maritime.bg",
-    "ro": "Nava destinată proiectului Neptun Deep din Marea Neagră este în curs de finalizare în Norvegia - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tR09kNXJET0dNXzV2cHlFTV8wTElWbXVuRU1wT2NLZGZHT2JxQWF5SVpYbk5ZVURYY0ZCbzJzWUxwNUJmQmc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-08T09:46:32Z",
-   "fetched": "2026-12-08T11:07:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -225,6 +202,10 @@
     {
      "source": "Evenimentul Zilei",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUFocGplbldJSWpzakstakZCeGFNLXFYNG1QV3RwTHhaOXRTUXRVRnR6TG5VZU9Ycm5zU3ppYnkxSlo3WVRQWUtDUXhqZmQ2MGNOV0hpenZnLTh4cnF4b2FlUFhnWUd5anUyYmVTb1FGUmI3dzVlc25sZHZNR3NySkZjRHcweU5yeG9BVng3RWdqUnRramJOcHBibVBGbDFERjdlb0hkZVlUalo2V1dZdlJha2RJUXp0OEhwczJaei1iSkF0aEl1NjZfX0F4X1Q1QzA2aDVlUmExem9NR0ZzS3lFbzZGcThVcTZHczhVWWlfRVhUVTBaNTV3?oc=5"
+    },
+    {
+     "source": "Ziarul Amprenta",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSkJzQWhKQldUbjBadl94RVJqcXpvdUtzNXM3eVpEeFI5SXZTbDFOZUQyZC1qb0h5WEJTN3JTcXFOYnRLeUFfVGJITERIZUFmSnhRLS1NZmZtbVBtVUI2TVJOQWM5cGxrN3ZFamFZWkpvZUZ1ZHJuRm5qd0NhbzRuallfVWJxbS13RGNzRm9SaWVpcDRuQXpKOUJPSHE1S29HWHl3SVVkODJWX0hKZGtUUDF6Y1hja3BNeU92Tmo3Yk1aTVpxQmp2X1BtLS1XYzN4UmNXdVdjanJueFE5c3NjcnNpREx2dWRyV05DWmVlems4VFpwTmtQY3Vvdjg?oc=5"
     }
    ],
    "img_tried": true,
@@ -398,7 +379,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Maritime.bg - Морският портал",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tR09kNXJET0dNXzV2cHlFTV8wTElWbXVuRU1wT2NLZGZHT2JxQWF5SVpYbk5ZVURYY0ZCbzJzWUxwNUJmQmc?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1050,6 +1036,10 @@
     {
      "source": "Agerpres",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEZaNFozdGlhMC15ekhTZi1EUk5XaXRVeVNITmZoOHlzWXpZTVYzbV9XaFFvNWowdENoTWtiYnlCWDdCbHRtNUF4c19GdjJIdGc2Rk5kSUxOT3A1SHNrVDRNVGFjbllQQktEMTdsWmNUa2JFTkh1SktGWGVhem9rX2JDZzZtNE1iSW1BdkhXMTJCYmN1Vm1OSkdSejFvM2p1UzZHdjI1bzByRjJ4S2FDZk1kVnJ1YjRMX2xOR0dFRWRRQlhINm9mVEFBVHFVdw?oc=5"
+    },
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/politica/2026/12/07/x--1620073"
     }
    ],
    "img_tried": true,
@@ -2329,6 +2319,33 @@
    "img_checked": true
   },
   {
+   "id": "fadead76d201",
+   "lang": "ro",
+   "title": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
+   "titles": {
+    "ro": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
+    "en": "Update: Ship in danger of sinking after being struck by drones in the Black Sea, off the coast of Constanța",
+    "bg": "Актуализация: Кораб е в опасност от потъване, след като беше ударен от дронове в Черно море, в открито море край пристанището на Констанца"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRm5MNGhUMEVSelMzRkJULTdUSmxwNlIta3hZM0hMSGZZZ2cyd3NsNm1QOTVIOGx0aTJqRzZWVDBOZGVCaXhhSktQRWI2RTVjdm05dG1UejZoNlQ2ZE02U3B4MGhmeHplRmJWbjdNa1lQZnRmLVBWMWYtd1NaRFhVRXNfQTFhanJ2S0kzNzBKSzlFREtLd09PMS0tSlhaWFFkamZQNGlJV0pNZ25nekwzek5WWHp1NXp0RHVpcUFUY0hTa3k0Ykc3OTVLRXZuUQ?oc=5",
+   "source": "ipn.md",
+   "published": "2026-12-05T08:50:16Z",
+   "fetched": "2026-12-08T18:00:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "35ae74329d42",
    "lang": "bg",
    "title": "Руски дронове поразиха пореден кораб в Черно море",
@@ -2376,36 +2393,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-08T09:19:03Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -3218,6 +3205,10 @@
     {
      "source": "LIGA.net",
      "url": "https://news.liga.net/en/politics/news/the-eu-plans-to-launch-a-maritime-security-center-in-the-black-sea"
+    },
+    {
+     "source": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMUxXQzZlU2dVMnpqZzEtZnhJUmJZeXJnQmc2YlJxYTNvUlkyeUp6My1hWVVSNVRyVzBVLTZRVjRmTFV2bVNNUXY1S01pcjJKd0d0Z2hQanZxSXg4NWR0VnZlQkxpeV8xd0RwOWp4QVJ3endkSlVXR2xMZmc0OUtsclFHYUJfM0pkelJ3NklGTXZaNHJxRGltaHVTWWFfZnhIeEFJTmdrZVHSAagBQVVfeXFMTzFMV0M2ZVNnVTJ6amcxLWZ4SVJiWXlyZ0JnNmJScWEzb1JZMnlKejMtYVlVUjVUclcwVS02UVY0ZkxVdm1TTVF2NUtNaXIySndHdGdoUGp2cUl4ODVkdFZ2ZUJMaXlfMXdEcDlqeEFSd3p3ZEpVV0dsTGZnNDlLbHJRR2FCXzNKZHpSdzZJRk12WjRycURpbWh1U1lhX2Z4SHhBSU5na2VR?oc=5"
     }
    ],
    "img_tried": true,
@@ -4826,7 +4817,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия е поразила два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -5711,7 +5704,9 @@
    "lang": "en",
    "title": "A grain ship that had left a port in the Odesa region ran aground",
    "titles": {
-    "en": "A grain ship that had left a port in the Odesa region ran aground"
+    "en": "A grain ship that had left a port in the Odesa region ran aground",
+    "ro": "O navă de transport cereale care plecase dintr-un port din regiunea Odesa s-a împotmolit",
+    "bg": "Търговски кораб за превоз на зърно, който беше отплавал от пристанище в Одеската област, се заседна"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2o3S1ZEcjg3dU9UM3p2X3ZFY1Y1Unp4V3FaSFpCVy14QW5JTWpPdnJwYWJmLW56N0lIY25ZWkpOYTRoLXMtNVZMVEhaX0JrbGxvcUtyR1cxc3p1UjM3TjBobGI0RVl3ZC1wd3FOYk9XM294OXozQkxCSGhRQ2tFX1NoQWdhTkZmUlZCeS1xeGcxU1V5NFkybURHWHZZRzdlMzMtVjRBdU1qbkFf?oc=5",
@@ -11327,6 +11322,30 @@
     "policy",
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3759b5d34525",
+   "lang": "ro",
+   "title": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
+   "titles": {
+    "ro": "România cere NATO să monitorizeze Neptun Deep. Dan Neculăescu: „Rusia încearcă să își revendice Marea Neagră”",
+    "en": "Romania calls on NATO to monitor Neptun Deep. Dan Neculăescu: “Russia is trying to lay claim to the Black Sea”",
+    "bg": "Румъния призовава НАТО да наблюдава „Нептун Дийп“. Дан Некулаеску: „Русия се опитва да предяви претенции към Черно море“"
+   },
+   "summary": "România cere NATO să monitorizeze instalațiile Neptun Deep din Marea Neagră, unde incidentele de securitate sunt tot mai frecvente.",
+   "url": "https://www.mediafax.ro/aparare/romania-cere-nato-sa-monitorizeze-neptun-deep-dan-neculaescu-rusia-incearca-sa-isi-revendice-marea-neagra-23850909",
+   "source": "Mediafax",
+   "published": "2026-11-27T12:05:00Z",
+   "fetched": "2026-12-08T18:00:17Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/neptun-deep.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Phymt-N_xknqOnU0zJf9mA&pid=News",
+   "topics": [
+    "policy"
    ],
    "places": [],
    "also": [],

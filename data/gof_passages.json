@@ -1605,6 +1605,32 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T18:04:05Z",
+   "dir": "out",
+   "mmsi": "273217120",
+   "imo": "9251509",
+   "name": "CRYSTAL VLADIVOSTOK",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-08T18:03:58Z",
+   "dir": "out",
+   "mmsi": "352005552",
+   "imo": "9310434",
+   "name": "TEN YUAN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
