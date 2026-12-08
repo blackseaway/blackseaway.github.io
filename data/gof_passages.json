@@ -1473,6 +1473,24 @@
    "name": "DORRY",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-08T01:31:33Z",
+   "dir": "in",
+   "mmsi": "230690000",
+   "imo": "9797802",
+   "name": "LUNNI",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-08T01:31:42Z",
+   "dir": "in",
+   "mmsi": "219775000",
+   "imo": "9722390",
+   "name": "TERNSUND",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

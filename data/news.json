@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:11:24Z",
+ "updated": "2026-12-08T01:32:55Z",
  "items": [
   {
    "id": "a8740c4dcca3",
@@ -160,7 +160,9 @@
    "lang": "en",
    "title": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
    "titles": {
-    "en": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued"
+    "en": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
+    "ro": "O furtună violentă pe Marea Neagră a Turciei a blocat o navă, iar 15 marinari au fost salvați",
+    "bg": "Бушуваща буря в турската част на Черно море принуди кораб да акостира, като 15 моряци бяха спасени"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd21fVW03Q2tmdnEtRW9MZ0o0S1lzQWxaN0ljdkJlTDA2R2NuMmtVRVp1bFV2WS1wbjZrM1R3LXh5SzIyVEsyQndtYnQtRl9rOGZxY2hxY1lSRG5Edy1kT3hPUGFrUDcxQzBmLVVXMk1oTmxoa0l3UnAzd2llSjZrQlNFOU50NTl1X1ZsQ3RLdGgyYUZYVi1tc1hsS1liVEdKckFISUtuRk1sU3E5TWYtMC1mUDNRR1NBc2Q3SThn?oc=5",
@@ -374,7 +376,9 @@
    "lang": "en",
    "title": "Multiple drones strike Turkish ship in the Black Sea",
    "titles": {
-    "en": "Multiple drones strike Turkish ship in the Black Sea"
+    "en": "Multiple drones strike Turkish ship in the Black Sea",
+    "ro": "Mai multe drone au lovit o navă turcă în Marea Neagră",
+    "bg": "Няколко дрона атакуват турски кораб в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnpEbzdzQkd5dmJ4VUJ5azViWnZCbmlfR0twSU11Rm9RTDZmenM0dGNBcVhkQTVDdndkTWxzWDhvWFFqM01TSmdkM2pjVmItQjgxdnZTNGU0MTBzbER3WmQ5Zy05VkQyVXdIUFVhdy1mU1Zfcjd6LXR0T0tZc2NZQVFSQVFxQ3RoY0M0S0tzdGJpYTNlT0tldDZHWG5DaVBWNXlnYkxmOFZhdw?oc=5",
@@ -2003,6 +2007,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-08T01:25:32Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -10802,6 +10831,34 @@
    "img_checked": true
   },
   {
+   "id": "3039410d003c",
+   "lang": "en",
+   "title": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+   "titles": {
+    "en": "Two Restis group bulkers confirmed hit near Odesa as Black Sea strikes continue",
+    "ro": "Două nave de marfă vrac ale grupului Restis au fost confirmate ca fiind lovite în apropiere de Odesa, pe fondul continuării atacurilor din Marea Neagră",
+    "bg": "Два балкера от групата „Рестис“ са потвърдени като ударени в близост до Одеса, докато ударите в Черно море продължават"
+   },
+   "summary": "Attacks on commercial shipping in both the Black Sea and Middle East Gulf continue with alarming frequency, as a further four vessels have been targeted over the past two days A subscription is ...",
+   "url": "https://www.lloydslist.com/LL1159363/Two-Restis-group-bulkers-confirmed-hit-near-Odesa-as-Black-Sea-strikes-continue",
+   "source": "Lloyd's List",
+   "published": "2026-11-27T08:22:00Z",
+   "fetched": "2026-12-08T01:25:32Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/ukraine-russia-conflict/2026-new-pictures/ukraine-prime-minister-sergii-koretskyi.png?rev=5a9928b09b644a939280d71ce4dedf83",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a04ccffedec5",
    "lang": "ro",
    "title": "Reportaj CBS News realizat în România: Războiul ruso-ucrainean din Marea Neagră suprasolicită Forțele Navale Române și riscă să tragă NATO în conflict",
@@ -11181,64 +11238,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f6544f29959f",
-   "lang": "bg",
-   "title": "Черно море носи нарастващи рискове за НАТО и корабоплаването",
-   "titles": {
-    "bg": "Черно море носи нарастващи рискове за НАТО и корабоплаването",
-    "en": "The Black Sea poses growing risks to NATO and shipping",
-    "ro": "Marea Neagră prezintă riscuri tot mai mari pentru NATO și pentru navigație"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTdpMUJRYkhDcDZWSWMxSXpocmg0ZU9DYndxWFF3MzNoNlRuTTQyakNfQ0dGSHRrcmJEWDVYMERobGZPWGw3ZnZYN2QyUTFrWTduczZXMEVHc1E4MnhrZWhqMTNlcm1INWc0Z3VDNF9vVERsTjBiX0dXYklNVC1SN2lFY2ZyZFAydWtObmhOeDBOdzF6RlBnMUs0OVo?oc=5",
-   "source": "Ruse news",
-   "published": "2026-11-27T02:03:41Z",
-   "fetched": "2026-11-27T03:04:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6dcf52840fbf",
-   "lang": "ro",
-   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-   "titles": {
-    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
-    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
-   },
-   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
-   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
-   "source": "monitorulapararii",
-   "published": "2026-11-27T01:08:00Z",
-   "fetched": "2026-12-08T00:06:56Z",
-   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
