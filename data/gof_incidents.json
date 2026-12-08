@@ -2015,6 +2015,34 @@
    "lat": 59.8492,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-309832000-20795",
+   "type": "COURSE_RU",
+   "t": "2026-12-08T09:24:12Z",
+   "mmsi": "309832000",
+   "imo": "9335123",
+   "name": "MILOU",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1786,
+   "lat": 59.8867,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002323-1796721761",
+   "type": "ENTRY_RED",
+   "t": "2026-12-08T09:24:12Z",
+   "mmsi": "667002323",
+   "imo": "9292838",
+   "name": "LISTIGA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3264,
+   "lat": 59.5488,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

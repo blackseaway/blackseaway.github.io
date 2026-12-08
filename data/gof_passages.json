@@ -1548,6 +1548,28 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T09:22:48Z",
+   "dir": "out",
+   "mmsi": "636019055",
+   "imo": "9843572",
+   "name": "AMEINON",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-08T09:22:41Z",
+   "dir": "in",
+   "mmsi": "667002323",
+   "imo": "9292838",
+   "name": "LISTIGA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
