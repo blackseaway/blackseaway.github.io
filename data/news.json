@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-08T03:09:45Z",
+ "updated": "2026-12-08T04:19:30Z",
  "items": [
+  {
+   "id": "3b3352a839f9",
+   "lang": "en",
+   "title": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
+   "titles": {
+    "en": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
+    "ro": "Nava de marfă „Omaya” s-a eșuat în Marea Neagră, în apele teritoriale turce; toți cei 15 membri ai echipajului au fost salvați",
+    "bg": "Търговският кораб „Омая“ се е засял в турската част на Черно море, всички 15 члена на екипажа са спасени"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclZvV2ZpQ3pFNlQ5M2NybzZXejZPZ1JYWW1NSHBSRFFHa1ltWGJzSEJ6SEMzT1RNSG5hTEZTT0xxc2w3N1hwcE8wcXlHalB1TDlyVmlLZlM2NVJiU19wOEMyNjlLSUpnV3BTSkRaOVdVTnNfelR6X2E0MUxrbndUWkljSGtEcDZydFF0RjAteXdFYWVncWszd0NfekM0OGNxSXJnWG5qZjk2dExVNHR3bHFSdmlTNEJ5LUpybGxZZXllczA?oc=5",
+   "source": "Data Portuaria",
+   "published": "2026-12-08T01:05:25Z",
+   "fetched": "2026-12-08T04:15:34Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "87f3a0b4d0ac",
+   "lang": "en",
+   "title": "Drones Strike Turkish Ro/Ro Vessel in Black Sea off Tuapse",
+   "titles": {
+    "en": "Drones Strike Turkish Ro/Ro Vessel in Black Sea off Tuapse",
+    "ro": "Dronele au lovit o navă turcă de tip Ro/Ro în Marea Neagră, în largul orașului Tuapse",
+    "bg": "Дронове атакуват турски ро-ро кораб в Черно море край Туапсе"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDF4SU5Xb1RtREc3NXhGOTY4SGxPRzIzWUV2ZE92M1JBVEpLOExJUDJIczdPQjdody10ZnFhR1dLQU5hZE1UQzFtVW93RTcwbVd0WFlNV1BISHloU2RmVGItQ29NSS1PYzVkM3U0aFNEdGRRZ2s0eWNteTE2cU1wZ1NxSk1uU3dpWXpQWk00QjFuOUNWUUlLUXhoU3FTQ1JGTlV0S1lsNWQ?oc=5",
+   "source": "Data Portuaria",
+   "published": "2026-12-08T00:35:23Z",
+   "fetched": "2026-12-08T04:15:34Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "tuapse"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "8effd8d31028",
    "lang": "en",
@@ -282,29 +331,6 @@
    "img_checked": true
   },
   {
-   "id": "c43ec09e1b8b",
-   "lang": "bg",
-   "title": "Украйна порази търговски кораб в Черно море край Русия - Maritime.bg",
-   "titles": {
-    "bg": "Украйна порази търговски кораб в Черно море край Русия - Maritime.bg",
-    "en": "Ukraine strikes a merchant ship in the Black Sea off the coast of Russia - Maritime.bg",
-    "ro": "Ucraina a lovit o navă comercială în Marea Neagră, în largul Rusiei - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSckN3R0pNenotMDZGS0F4dUhBakJISGFXQnBMM0xmRFc2dFVrUFQ0RzI5TUt3S3FINVVFTmpDbEl4VV9BYXc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-07T08:45:03Z",
-   "fetched": "2026-12-07T08:52:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "bcd1341449e7",
    "lang": "ro",
    "title": "War and sanctions reshape Eastern Europe’s port trade",
@@ -439,7 +465,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Maritime.bg - Морският портал",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSckN3R0pNenotMDZGS0F4dUhBakJISGFXQnBMM0xmRFc2dFVrUFQ0RzI5TUt3S3FINVVFTmpDbEl4VV9BYXc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1649,36 +1680,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazului din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-07T08:52:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -2039,6 +2040,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-08T04:15:34Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -4096,7 +4122,9 @@
    "lang": "ro",
    "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
    "titles": {
-    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+    "en": "Russia struck two cargo ships near Odessa",
+    "bg": "Русия е поразила два товарни кораба в близост до Одеса"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
@@ -11228,29 +11256,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c24e056b9c29",
-   "lang": "en",
-   "title": "Black Sea Maritime Escalation Puts NATO and the U.S. on a Collision Course",
-   "titles": {
-    "en": "Black Sea Maritime Escalation Puts NATO and the U.S. on a Collision Course",
-    "ro": "Escaladarea conflictului maritim din Marea Neagră pune NATO și SUA pe o traiectorie de coliziune",
-    "bg": "Ескалацията на напрежението в Черно море поставя НАТО и САЩ на курс към сблъсък"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rTkhrR1J1cUttQndRLV80QzdobE4tNFZweW5RRDlLU2xxVXZ5MW5Qa200Mkc2WjFMVGVyOTBvbGxacDR4d0pfYjBtQ0NkZVdSVXR1WUJrMWJ5S0tHMXpKRGVFMlAxMDFENHR1cnEyZ2tfb3Rh?oc=5",
-   "source": "azat.tv",
-   "published": "2026-11-27T02:15:00Z",
-   "fetched": "2026-11-27T21:04:02Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

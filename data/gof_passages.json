@@ -1500,6 +1500,19 @@
    "name": "ZEA AUGUSTA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-08T04:19:25Z",
+   "dir": "out",
+   "mmsi": "240447000",
+   "imo": "9298650",
+   "name": "AMALTHEA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
