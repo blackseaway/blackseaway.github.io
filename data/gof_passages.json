@@ -1570,6 +1570,28 @@
    "name": "LISTIGA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-08T11:10:45Z",
+   "dir": "in",
+   "mmsi": "511101557",
+   "imo": "9328297",
+   "name": "YILDIZ",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-08T11:10:41Z",
+   "dir": "out",
+   "mmsi": "667002072",
+   "imo": "9394935",
+   "name": "OSANA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
