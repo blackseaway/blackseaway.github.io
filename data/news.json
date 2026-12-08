@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T05:24:36Z",
+ "updated": "2026-12-08T07:33:49Z",
  "items": [
+  {
+   "id": "1c6355159cd2",
+   "lang": "en",
+   "title": "Russia Strikes Odesa Weapons Ship and Kyiv Energy Sites",
+   "titles": {
+    "en": "Russia Strikes Odesa Weapons Ship and Kyiv Energy Sites"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnR0cy1VZ2JxR0QyRndrQ1dnN09fOXpBcUctTk4wUWRjVWYyN29UNGozeDFvV0o3NVJIQTF2cFgwM2lQVTlLbDd3eTlkdlJELWFVU01lZFp1QVZXWVU1Z1ViaUQ0ZW5aaHctY1BLajhGV2ZtbFNnTHF0MmUxNFpGSGVLMDlCSUIzeTBEYg?oc=5",
+   "source": "Daily Beirut",
+   "published": "2026-12-08T07:02:50Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "3b3352a839f9",
    "lang": "en",
@@ -74,6 +98,27 @@
    "img_checked": true
   },
   {
+   "id": "4bedd8836f2d",
+   "lang": "ro",
+   "title": "Alertă pe Marea Neagră. Un pacient de pe nava DARMIK, preluat de ARSVOM și adus la țărm » Ordinea.RO",
+   "titles": {
+    "ro": "Alertă pe Marea Neagră. Un pacient de pe nava DARMIK, preluat de ARSVOM și adus la țărm » Ordinea.RO"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUlVFRS16dUZsZ1FsMV9DYUt4VEFrcXdmNW04cHBHSnAtamRER2dfTXVqeTFXZkljVkl1MUhRLXR1YmFGelVtWDB1VW0yemg4amYwUHAxWjBpNFQ2cHNURFFLcnVHcE1jQ001ZXZDLVZjZkxOY0w2MXlRTzZqUlhjM1R4aUtvR1JxTWZtM2FBVHJOTU9kMW5WaUJROE9iSGhjZlhDY1JTb1hOWUh4N3fSAbMBQVVfeXFMT3RpLUhLUTFib25ZR0kzOWFWc3BhaEk1dFU4OE1qOWtWN1ZXSkd5Ymo3aXBCc21hb0RTM013QW5KZzhicE9VU25QcVZSX3lIOWtOc1BTdWpVdVY4UnloWmxrdjFYX2kwMF9SZ1JVRnBDOVkzaVNpdVlPZXBSNDU5SUtfTmZuNWhfVHNMR2llSDYzWm9UYmwwc01VRUk0REpQMmp6YWlaa2k2M0FkUEJZZXBxSzA?oc=5",
+   "source": "Ordinea.RO",
+   "published": "2026-12-07T19:11:36Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "a8740c4dcca3",
    "lang": "ro",
    "title": "Forțele Navale Române au primit două noi șalupe speciale de cercetare. La ce misiuni vor fi folosite",
@@ -96,7 +141,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/social/doua-noi-ambarcatiuni-de-cercetare-au-intrat-in-dotarea-fortelor-navale-romane-ce-misiuni-vor-indeplini-pe-dunare-si-in-marea-neagra-4070127"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -120,6 +170,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "612f393e61d7",
+   "lang": "en",
+   "title": "Another Turkish RoRo vessel reportedly hit by aerial drones in the Black Sea",
+   "titles": {
+    "en": "Another Turkish RoRo vessel reportedly hit by aerial drones in the Black Sea",
+    "ro": "O altă navă turcă de tip RoRo ar fi fost lovită de drone în Marea Neagră",
+    "bg": "Според съобщения, още един турски кораб от типа „Ро-Ро“ е бил ударен от безпилотни летателни апарати в Черно море"
+   },
+   "summary": "Ro-ro Turkish operator Liderlines’ RoRo vessel LIDER ILYAS was reportedly attacked by aerial drones 70 nautical miles off the Russian Black Sea port of Tuapse.",
+   "url": "https://www.shippax.com/en/news/another-turkish-roro-vessel-reportedly-hit-by-aerial-drones-in-the-black-sea.aspx",
+   "source": "shippax",
+   "published": "2026-12-07T16:00:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "https://www.shippax.com/inc/img/logo.png",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "tuapse"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -173,6 +251,37 @@
    ],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1840e733117e",
+   "lang": "ro",
+   "title": "Romania creates committee to develop Constanța Port as Black Sea hub — Romania Insider",
+   "titles": {
+    "ro": "Romania creates committee to develop Constanța Port as Black Sea hub — Romania Insider",
+    "en": "Romania sets up committee to develop the Port of Constanța as a Black Sea hub — Romania Insider",
+    "bg": "Румъния създава комисия за развитие на пристанището в Констанца като център на Черно море — Romania Insider"
+   },
+   "summary": "Romania has established an interagency committee to coordinate the expansion of Constanța Port, attract investment and strengthen its role as a logistics hub for Ukraine’s reconstruction.",
+   "url": "https://ua.news/en/dovkolo-svitu/rumuniia-stvorila-komitet-dlia-rozvitku-portu-konstantsa-iak-chornomorskogo-khabu-romania-insider",
+   "source": "UA.NEWS",
+   "published": "2026-12-07T11:05:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/romania_committee_develop_constanta_port_1796713521229.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.c_pAjUUGMmdABhdr_mFV7A&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/romania-establishes-advisory-committee-develop-063625970.html"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -274,6 +383,57 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9c68264004b9",
+   "lang": "ro",
+   "title": "România își întărește prezența pe Dunăre și la Marea Neagră. Două noi ambarcațiuni au intrat în dotarea Marinei Militare",
+   "titles": {
+    "ro": "România își întărește prezența pe Dunăre și la Marea Neagră. Două noi ambarcațiuni au intrat în dotarea Marinei Militare",
+    "en": "Romania is strengthening its presence on the Danube and in the Black Sea. Two new vessels have been added to the Navy’s fleet",
+    "bg": "Румъния засилва присъствието си по река Дунав и в Черно море. Две нови плавателни съда бяха включени във флота на Военноморските сили"
+   },
+   "summary": "Forțele Navale Române au introdus în serviciu două noi ambarcațiuni de cercetare, destinate misiunilor desfășurate pe Dunăre, în Delta Dunării și în zona costieră a Mării Negre. Anunțul a fost făcut d ...",
+   "url": "https://www.mediafax.ro/politic/romania-isi-intareste-prezenta-pe-dunare-si-la-marea-neagra-doua-noi-ambarcatiuni-au-intrat-in-dotarea-marinei-militare-23855919",
+   "source": "Mediafax",
+   "published": "2026-12-07T10:11:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/nave-noi-fortele-maritime-01.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2jy2y16Ny4Wpxg0t65sEpQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b988803baf8e",
+   "lang": "bg",
+   "title": "Министър Петрова би тревога за Черно море, корабните атаки надминаха тези в Ормузкия проток",
+   "titles": {
+    "bg": "Министър Петрова би тревога за Черно море, корабните атаки надминаха тези в Ормузкия проток",
+    "en": "Minister Petrova has sounded the alarm over the Black Sea; attacks on ships there have surpassed those in the Strait of Hormuz",
+    "ro": "Ministra Petrova a tras un semnal de alarmă cu privire la Marea Neagră; atacurile asupra navelor au depășit numărul celor din Strâmtoarea Ormuz"
+   },
+   "summary": "България работи със съюзници извън Европа за прекратяване на нападенията, които поставят под риск търговското корабоплаване и националната сигурност ...",
+   "url": "https://blitz.bg/politika/ministar-petrova-bi-trevoga-za-cherno-more-korabnite-ataki-nadminaha-tezi-v-ormuzkiya-protok_news1186251.html",
+   "source": "Блиц",
+   "published": "2026-12-07T09:58:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "https://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -640,6 +800,10 @@
     {
      "source": "DUNAVMOST",
      "url": "https://www.dunavmost.com/novini/petar-vitanov-veroyatno-rusiya-stoi-zad-atakite-v-cherno-more"
+    },
+    {
+     "source": "Epoch Times Bulgaria",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXhOOFgzUjBxS2VZREw5TUhjc0w0N1A4azVrbm1nMTFWbmJmcER0d0NuanFDNTBRVTJITjRtVFhlb29oRnIxd042M0EwUEFOWEx5Y1lXenlLSHR0VjQ2OU9vOENib3NoMVhCRjJYcHY5RmZXckY4Z3NBM0R2ejZWMWE0MXJhMFBTU3MzdDB1MEVkenBFYkRGcHFrQVBxQQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -1680,36 +1844,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-08T05:20:00Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -2070,6 +2204,29 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -4120,6 +4277,39 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c26affee7c1",
+   "lang": "ro",
+   "title": "Rusia a lovit două nave de marfă în apropiere de Odesa",
+   "titles": {
+    "ro": "Rusia a lovit două nave de marfă în apropiere de Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ09NbzlQU205cEpndVVSSGtWMTROQkVQUjJGdEZma1lPVjRtVlg4RDgxSFNyNWVLZ081R20ydTVCTHlwUmg5RUhLZ0tPYjZaNWJQMDljbE15cHk3bUhzNUFjVXBQcG40M2lnajhoVVo2Q2VPcjRXM1NJVTdRVTBYVjk2U3NSQlJiUkZ4UFNkUWQwLUlRQ2RVME1GRmN3VkV2RlN0aU9VNUM2TGw2QXJDMA?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-03T07:20:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "TRUmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5"
+    },
+    {
+     "source": "BZI.ro",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7426,6 +7616,27 @@
    "places": [
     "tuapse"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8d7b3795eb83",
+   "lang": "bg",
+   "title": "Управляващите превръщат Черно море в морга за кораби",
+   "titles": {
+    "bg": "Управляващите превръщат Черно море в морга за кораби"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnkzd3J3RXF4SjJoUGFqeWJYYnJMcGlTZFV5emprak1OdEZmOE5QTE9wcXpnNlphdk5RNWxBXzJqdVNSMXBnU241cXkwcWNTY2dyTWNzT0YzbmtQXzVBWWFMeFV6SFdHY3NLNkVnZHpDazVuZjhiQXJfaDZSMUhBeXZfU1k?oc=5",
+   "source": "BG VOICE",
+   "published": "2026-12-01T08:18:00Z",
+   "fetched": "2026-12-08T07:29:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -11041,228 +11252,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "699fe4de424a",
-   "lang": "bg",
-   "title": "Войната в Черно море засегна корабите по Дунав до 200 км от Украйна - Maritime.bg",
-   "titles": {
-    "bg": "Войната в Черно море засегна корабите по Дунав до 200 км от Украйна - Maritime.bg",
-    "en": "The war in the Black Sea has affected ships on the Danube up to 200 km from Ukraine - Maritime.bg",
-    "ro": "Războiul din Marea Neagră a afectat navele de pe Dunăre aflate la o distanță de până la 200 km de Ucraina - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DMDRtV0FSTFFta2ViRUJQdnlaZjAteU5VYXJ5RFZoVENoa3g1bmU3R01DVXhuTXY1TmRZNW1YdDU0XzFpclE?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-11-27T07:11:20Z",
-   "fetched": "2026-11-27T07:28:35Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "57392ce3c033",
-   "lang": "en",
-   "title": "“The Port Shutdown Has Put All Agricultural Exports at Risk,”- Says Orexim Co-Owner Artem Malynovskyi",
-   "titles": {
-    "en": "“The Port Shutdown Has Put All Agricultural Exports at Risk,”- Says Orexim Co-Owner Artem Malynovskyi",
-    "ro": "„Închiderea portului a pus în pericol toate exporturile agricole”, afirmă Artem Malynovskyi, coproprietar al Orexim",
-    "bg": "„Затварянето на пристанището изложи на риск целия селскостопански износ“, – заявява съсобственикът на „Орексим“ Артем Малиновски"
-   },
-   "summary": "Because of constant enemy attacks, vessel calls at the ports of Greater Odesa have dropped almost to zero, effectively bringing operations to a halt. Strikes on ...",
-   "url": "https://agronews.ua/en/news/the-port-shutdown-has-put-all-agricultural-exports-at-risk-says-orexim-co-owner-artem-malynovskyi/",
-   "source": "agronews",
-   "published": "2026-11-27T04:29:00Z",
-   "fetched": "2026-11-27T21:04:02Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "722b2f2d2d6a",
-   "lang": "ro",
-   "title": "Rusia pierde avantajul pe un front neașteptat. Ucraina își demonstrează forța cu drone care lovesc de la Marea Neagră până la Marea Baltică",
-   "titles": {
-    "ro": "Rusia pierde avantajul pe un front neașteptat. Ucraina își demonstrează forța cu drone care lovesc de la Marea Neagră până la Marea Baltică",
-    "en": "Russia is losing ground on an unexpected front. Ukraine is demonstrating its strength with drones striking from the Black Sea to the Baltic Sea",
-    "bg": "Русия губи предимството си на неочакван фронт. Украйна демонстрира силата си с дронове, които нанасят удари от Черно море до Балтийско море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUtBeGR6U0haSlNQUmFiYkhBTkwySzdHU1ZsUVpNRldidFgxWlJjNnpBR1hMbkN5MFozUVBWSHFJcXZ6TlY5TmpHQUtTc3ZxN3h0dV9nZ1pBNVRtcFMyTWxlVDM2VGVUVmx5NF8tR3l0V25MMVFXU0E1Zm5JNXpSNHNQeHhZT3pHbVdFbk5VblFad25YVThBczVTOXBDM01F?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-11-27T04:20:25Z",
-   "fetched": "2026-11-27T05:20:41Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8c7401ab1a58",
-   "lang": "en",
-   "title": "Russia blockaded Ukraine's Black Sea ports - Kyiv invested over $100 million in alternative Danube ports",
-   "titles": {
-    "en": "Russia blockaded Ukraine's Black Sea ports - Kyiv invested over $100 million in alternative Danube ports",
-    "ro": "Rusia a blocat porturile ucrainene de la Marea Neagră – Kievul a investit peste 100 de milioane de dolari în porturi alternative de pe Dunăre",
-    "bg": "Русия блокира украинските пристанища на Черно море – Киев инвестира над 100 милиона долара в алтернативни пристанища по Дунава"
-   },
-   "summary": "Russia's naval blockade severely disrupted Ukraine's agricultural exports, threatening global food supplies. Following Moscow's withdrawal from the Black Sea grain agreement in July 2023, Ukraine ...",
-   "url": "https://www.msn.com/en-us/news/other/russia-blockaded-ukraine-s-black-sea-ports-kyiv-invested-over-100-million-in-alternative-danube-ports/vi-AA2ilLMO",
-   "source": "RealLifeLore on MSN",
-   "published": "2026-11-27T04:18:52Z",
-   "fetched": "2026-11-27T13:24:19Z",
-   "image": "https://www.bing.com/th?id=ONUT.3e8HFm9E_atBhws7iD8S5w&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3e8HFm9E_atBhws7iD8S5w&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "43128b45e951",
-   "lang": "en",
-   "title": "Rocking the boat: Russia’s expanding campaign against Black Sea shipping",
-   "titles": {
-    "en": "Rocking the boat: Russia’s expanding campaign against Black Sea shipping",
-    "ro": "Agitarea apelor: campania tot mai amplă a Rusiei împotriva transportului maritim din Marea Neagră",
-    "bg": "Разбунва вълните: Разширяващата се кампания на Русия срещу корабоплаването в Черно море"
-   },
-   "summary": "Between 13 and 15 November, Russia launched its first large-scale attacks on vessels bound for Ukrainian ports within the territorial waters of Romania, a NATO member state. This marked a further ...",
-   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea",
-   "source": "OSW Centre for Eastern Studies",
-   "published": "2026-11-27T04:01:00Z",
-   "fetched": "2026-12-07T16:24:05Z",
-   "image": "https://www.osw.waw.pl/sites/default/files/styles/max_1300x1300/public/okladki/Fot.-USS-Ross_800x500.png?itok=jgkxKCCO",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.X15iH-GwETw811WjEKRGDg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ee04a52d5512",
-   "lang": "ro",
-   "title": "Ministrul Transporturilor: Echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct de la mal, au ajuns în Portul Constanţa/ Investiţie ...",
-   "titles": {
-    "ro": "Ministrul Transporturilor: Echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct de la mal, au ajuns în Portul Constanţa/ Investiţie ...",
-    "en": "Minister for Transport: The equipment for the E-COLD system, which enables ships to be supplied with electricity directly from the shore, has arrived at the Port of Constanța / Investment ...",
-    "bg": "Министърът на транспорта: Оборудването на системата E-COLD, която позволява захранването на корабите с електроенергия директно от брега, пристигна в пристанището на Констанца / Инвестиция ..."
-   },
-   "summary": "Ministrul Transporturilor, Ştefan Ovidiu Popa, anunţă că în Portul Constanţa au ajuns o mare parte dintre echipamentele sistemului E-COLD, care permite alimentarea navelor cu energie electrică direct ...",
-   "url": "https://www.news.ro/economic/ministrul-transporturilor-echipamentele-sistemului-e-cold-permite-alimentarea-navelor-energie-electrica-direct-mal-au-ajuns-portul-constanta-investitie-29-6-milioane-euro-putine-emisii-poluante-1922405127132026111023014106",
-   "source": "News.ro",
-   "published": "2026-11-27T02:51:00Z",
-   "fetched": "2026-12-07T15:16:11Z",
-   "image": "https://i0.1616.ro/media/2/2701/33613/23014106/1/constanta.png?width=640",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vGZr9DgHYdL7o6ZvGiQGuA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "24bc3bee0087",
-   "lang": "en",
-   "title": "China calls for protection of commercial shipping in Black Sea",
-   "titles": {
-    "en": "China calls for protection of commercial shipping in Black Sea",
-    "ro": "China solicită protejarea navigației comerciale în Marea Neagră",
-    "bg": "Китай призовава за защита на търговското корабоплаване в Черно море"
-   },
-   "summary": "China has called for the protection of civilian vessels and maritime infrastructure in the Black Sea amid growing threats to global food and energy supplies.",
-   "url": "https://safety4sea.com/china-calls-for-protection-of-commercial-shipping-in-black-sea/",
-   "source": "SAFETY4SEA",
-   "published": "2026-11-27T02:29:00Z",
-   "fetched": "2026-11-27T12:04:00Z",
-   "image": "https://safety4sea.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-122421-e1795775134888.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.wlCdTxAJ-a_Tsy-Cox4ucQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6dcf52840fbf",
-   "lang": "ro",
-   "title": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-   "titles": {
-    "ro": "CBS: Frontul din Marea Neagră riscă să atragă SUA în conflict. României i-a fost atacat teritoriul pentru prima dată după Al Doilea Război Mondial, când nave au fost ...",
-    "en": "CBS: The Black Sea front risks drawing the US into the conflict. Romania’s territory has been attacked for the first time since the Second World War, when ships were …",
-    "bg": "CBS: Фронтът в Черно море рискува да въвлече САЩ в конфликта. За първи път след Втората световна война територията на Румъния беше атакувана, когато кораби бяха..."
-   },
-   "summary": "Este un front al războiului dintre Rusia şi Ucraina pe care majoritatea oamenilor îl văd rareori. Acesta ajunge chiar la pragul NATO şi, uneori, pătrunde în apele Alianţei — riscând să atragă NATO, şi ...",
-   "url": "https://monitorulapararii.ro/cbs-frontul-din-marea-neagra-risca-sa-atraga-sua-in-conflict-romaniei-i-a-fost-atacat-teritoriul-pentru-prima-data-dupa-al-doilea-razboi-mondial-cand-1-63418",
-   "source": "monitorulapararii",
-   "published": "2026-11-27T01:08:00Z",
-   "fetched": "2026-12-08T05:20:00Z",
-   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23290917/1/hvkrlbixuaa1igi.jpg?width=620",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zDDkTMIcxGjLn77pHOc6gg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/observator/cbs-news-romania-razboi-marea-neagra-atragere-nato-conflictul-ruso-ucrainean-1050639.html"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/frontul-de-la-marea-neagra-ameninta-sa-atraga-sua-si-nato-in-razboiul-din-ucraina-reportaj-cbs-in-romania-zfeb5x1"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

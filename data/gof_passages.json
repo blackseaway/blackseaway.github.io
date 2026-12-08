@@ -1535,6 +1535,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T07:33:27Z",
+   "dir": "out",
+   "mmsi": "311001724",
+   "imo": "9428384",
+   "name": "GUNMETAL JAG",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
