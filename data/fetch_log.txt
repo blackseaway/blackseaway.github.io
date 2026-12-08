@@ -1,17 +1,17 @@
 [fetch]  13/ 34 kept  Google News en
-[fetch]   6/ 23 kept  Google News en
-[fetch]   6/ 14 kept  Google News en
+[fetch]   6/ 22 kept  Google News en
+[fetch]   7/ 15 kept  Google News en
 [fetch]   4/ 16 kept  Google News en
-[fetch]  22/ 58 kept  Google News en
+[fetch]  20/ 56 kept  Google News en
 [fetch]   4/  8 kept  Google News en
-[fetch]  11/ 36 kept  Google News en
+[fetch]  11/ 34 kept  Google News en
 [fetch]  11/ 36 kept  Google News ro
 [fetch]   2/  5 kept  Google News ro
 [fetch]  16/ 23 kept  Google News ro
 [fetch]   4/ 12 kept  Google News ro
-[fetch]  23/ 60 kept  Google News bg
+[fetch]  23/ 59 kept  Google News bg
 [fetch]   7/ 12 kept  Google News bg
-[fetch]   0/  1 kept  Google News bg
+[fetch]   0/  0 kept  Google News bg
 [fetch]   0/  4 kept  Google News en
 [fetch]   6/  8 kept  Google News en
 [fetch]   0/  1 kept  Google News en
@@ -30,7 +30,7 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   6/267 kept  Digi24
+[fetch]   6/272 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
@@ -41,60 +41,60 @@
 [fetch]  11/ 12 kept  Bing News en
 [fetch]  10/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]   1/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]   2/ 10 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
+[fetch]   6/ 11 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News bg
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   6/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   5/ 12 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]   7/ 12 kept  Bing News ro
+[fetch]   6/ 12 kept  Bing News bg
+[fetch]   7/ 11 kept  Bing News bg
 [fetch]   3/  7 kept  Bing News bg
 [fetch]   5/ 12 kept  Bing News en
 [fetch]   3/  9 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
+[fetch]   7/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News ro
+[fetch]   7/ 12 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News ro
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]   0/  0 kept  Bing News bg
-[fetch]   3/ 12 kept  Bing News bg
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]   4/ 12 kept  Bing News bg
+[fetch]   3/ 11 kept  Bing News bg
+[fetch]   3/ 10 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   2/ 11 kept  Bing News en
+[fetch]   2/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  9 kept  Bing News en
+[fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  8 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]   4/ 11 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]   9/ 12 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   2/ 11 kept  Bing News en
-[fetch]   1/ 12 kept  Bing News en
+[fetch]   2/ 12 kept  Bing News en
 [fetch]   5/ 12 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]  11/ 12 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
 [fetch]   0/  6 kept  Bing News ro
-[fetch]   6/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] 1/2 pictures found
-[images] verified 4: 2 usable on the site
-[deepl] translated 8 headlines, used this month ≈ 310996 chars
-[news] +10 new, 400 total, 18 from the last 24 h, newest 2026-12-08T15:03:13Z
+[fetch]   5/ 11 kept  Bing News bg
+[fetch]   0/  8 kept  GDELT en
+[fetch]   0/  3 kept  GDELT en
+[images] 1/1 pictures found
+[images] verified 2: 1 usable on the site
+[deepl] translated 6 headlines, used this month ≈ 311426 chars
+[news] +12 new, 400 total, 16 from the last 24 h, newest 2026-12-08T15:03:13Z
 [weather] 8/8 ports updated
 Ran 13 tests in 0.001s
 
 OK
-[gof] digitraffic: 801 positions, 760 vessel records
-[gof] tracked 98 vessels in the Gulf now (36 red), 0 new incidents, feed ok=True (median age 2.2 min)
+[gof] digitraffic: 800 positions, 761 vessel records
+[gof] tracked 96 vessels in the Gulf now (34 red), 0 new incidents, feed ok=True (median age 3.1 min)

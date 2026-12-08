@@ -1657,6 +1657,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-08T20:17:23Z",
+   "dir": "in",
+   "mmsi": "314352000",
+   "imo": "9337779",
+   "name": "PANAREA MM2",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-08T20:17:22Z",
+   "dir": "out",
+   "mmsi": "356312000",
+   "imo": "9571650",
+   "name": "MARIA H",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
