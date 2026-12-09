@@ -2141,6 +2141,20 @@
    "lat": 59.7683,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-461000234-83185",
+   "type": "SPOOFING",
+   "t": "2026-12-09T10:04:37Z",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.8977,
+   "lat": 60.5154,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
