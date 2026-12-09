@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:44:17Z",
+ "updated": "2026-12-09T19:16:08Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -65,30 +65,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2b1f18160f12",
-   "lang": "bg",
-   "title": "\"Демократична България\" предлага законопроект за поразяване на дронове в Черно море",
-   "titles": {
-    "bg": "\"Демократична България\" предлага законопроект за поразяване на дронове в Черно море",
-    "en": "\"Democratic Bulgaria\" proposes a bill to shoot down drones in the Black Sea",
-    "ro": "„Bulgaria Democratică” propune un proiect de lege privind doborârea dronelor în Marea Neagră"
-   },
-   "summary": "\"Демократична България\" предлага законова промяна, която да позволява удари по дронове в Черно море. Това съобщи пресцентърът на коалицията. Министерството на отбраната посочва законови ограничения за използването на сила извън...",
-   "url": "https://www.dnevnik.bg/burzi-novini/2026/12/09/4990152_demokratichna_bulgariia_predlaga_zakonoproekt_za/?ref=rss",
-   "source": "Дневник",
-   "published": "2026-12-09T14:19:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4973676.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
+   "also": [
+    {
+     "source": "BG VOICE",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0Jqc0R4VVFlVUZQWWFoSVNjbTROcmxGU0dEUG11YWxfZTN4bEpPd1liTkhCZGtzN2tNWGhMTGRQQXNXcDRZa1N2cmlaanBxWHdRM0ZqekxmMjZhOFMwT2pSUy01d2xrSWlaOXc5c01WMFZRVTQyTTR5LWlidVhXdEl5WjAzUXN2cWY2LVpfQk9LTmVxVk01cXpmazY3ODJNX3FlcllDNEZWeVJEeng1aHJOZG1UdDg?oc=5"
+    }
    ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -113,26 +95,34 @@
    "img_checked": true
   },
   {
-   "id": "696935ade9d2",
-   "lang": "bg",
-   "title": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да ...",
+   "id": "227e61da442e",
+   "lang": "en",
+   "title": "Swedish authorities release suspected \"shadow fleet\" tanker seized in May",
    "titles": {
-    "bg": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да ...",
-    "en": "DB: Following seven drone attacks in the Black Sea – we are proposing a change that would make it possible to ...",
-    "ro": "DB: După șapte atacuri cu drone în Marea Neagră – propunem o modificare care să permită..."
+    "en": "Swedish authorities release suspected \"shadow fleet\" tanker seized in May",
+    "ro": "Autoritățile suedeze eliberează petrolierul suspectat de a face parte din „flota fantomă”, reținut în luna mai",
+    "bg": "Шведските власти освободиха танкер, заподозрян в принадлежност към „сенчестия флот“, който беше задържан през май"
    },
-   "summary": "/КРОСС/„Демократична България\" предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в ...",
-   "url": "https://www.cross.bg/dronove-bulgariya-edinstveno-1812345.html",
-   "source": "КРОСС",
-   "published": "2026-12-09T08:32:00Z",
-   "fetched": "2026-12-09T17:40:26Z",
-   "image": "https://www.cross.bg/photo_new_gallery/2026/07/23/5746bf37272855f51a35bd67d243b736.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tvZNHiv0seHuFsnzy3Se9g&pid=News",
+   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false documents, violating la ...",
+   "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may",
+   "source": "Baird Maritime",
+   "published": "2026-12-09T10:05:00Z",
+   "fetched": "2026-12-09T19:11:53Z",
+   "image": "https://media.assettype.com/bairdmaritime%2F2026-05-04%2F44guoq51%2Fzatrymannya-sudna-Jin-Hui-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VIm-Wik5OfaRbOQ_DeJatg&pid=News",
    "topics": [
-    "attacks"
+    "policy",
+    "energy"
    ],
-   "places": [],
-   "also": [],
+   "places": [
+    "baltic"
+   ],
+   "also": [
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -161,6 +151,10 @@
     {
      "source": "TradeWinds News",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVVDZmE3WndHUDdkb01VRFhPNU1FTkVDUDRWSktIOFkyU2htQVpnUW9ZTGRyR1ZzRGlUVHZLNFctVHFBY1V0TkxvNjZDSmRwWjlwVm1vRmdSbHdHREptVkQzejdBX1lZa2VNT0RqeHFmNnpTcTFhdmRRb3pnTmdndjh1RkdKdy1RRXNRN0hldVlaYmRVSFNEX01mYkJyX3lWekpFQU16bUFkM21lR2VmR3JueFBCN2NyX0E?oc=5"
+    },
+    {
+     "source": "TradeWinds",
+     "url": "https://www.tradewindsnews.com/tankers/abandoned-ships-litter-black-sea-with-deadly-targeting-on-the-rise/2-1-2086752"
     }
    ],
    "img_tried": true,
@@ -361,7 +355,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Дневник",
+     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/09/4990152_demokratichna_bulgariia_predlaga_zakonoproekt_za/?ref=rss"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -418,7 +417,9 @@
    "lang": "en",
    "title": "Germany Plans to Step Up Inspections of Russian Shadow Fleet Vessels in 2027 — Merz",
    "titles": {
-    "en": "Germany Plans to Step Up Inspections of Russian Shadow Fleet Vessels in 2027 — Merz"
+    "en": "Germany Plans to Step Up Inspections of Russian Shadow Fleet Vessels in 2027 — Merz",
+    "ro": "Germania intenționează să intensifice inspecțiile asupra navelor din flota „din umbră” a Rusiei în 2027 — Merz",
+    "bg": "Германия планира да засили проверките на корабите от руския „сенчест флот“ през 2027 г. — Мерц"
    },
    "summary": "In 2027, Germany plans to step up measures to counter Russia’s “shadow fleet” in the Baltic Sea, specifically by increasing the frequency of patrols in the area and the number of inspections of ...",
    "url": "https://ua.news/en/world/nimechchina-planuie-u-2027-rotsi-posiliti-perevirki-suden-rosiiskogo-tinovogo-flotu-merts",
@@ -434,7 +435,12 @@
    "places": [
     "baltic"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "operativmm",
+     "url": "https://operativmm.az/en/post/germany-to-step-up-baltic-sea-patrols-over-russian-shadow-fleet/91346"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -443,7 +449,9 @@
    "lang": "en",
    "title": "Ukraine's Drone Campaign Cuts Russian Black Sea Oil Exports by 75%",
    "titles": {
-    "en": "Ukraine's Drone Campaign Cuts Russian Black Sea Oil Exports by 75%"
+    "en": "Ukraine's Drone Campaign Cuts Russian Black Sea Oil Exports by 75%",
+    "ro": "Campania cu drone a Ucrainei reduce cu 75% exporturile rusești de petrol din Marea Neagră",
+    "bg": "Кампанията на Украйна с дронове намалява руския износ на петрол през Черно море с 75%"
    },
    "summary": "Ukrainian drone strikes emptied Sea of Azov shipping lanes and turned tankers into \"drifting barges,\" cutting Black Sea oil exports by an estimated 75%.",
    "url": "https://united24media.com/war-in-ukraine/ukraines-drone-campaign-cuts-russian-black-sea-oil-exports-by-75-25095",
@@ -472,7 +480,9 @@
    "lang": "bg",
    "title": "Кризите в Черно море: 2400 г. война за проливите и целта винаги е само една",
    "titles": {
-    "bg": "Кризите в Черно море: 2400 г. война за проливите и целта винаги е само една"
+    "bg": "Кризите в Черно море: 2400 г. война за проливите и целта винаги е само една",
+    "en": "Crises in the Black Sea: 2,400 years of war over the straits, and there has always been just one objective",
+    "ro": "Crizele din Marea Neagră: 2400 de ani de război pentru strâmtori, iar obiectivul este întotdeauna același"
    },
    "summary": "Битките се водят с една цел - монопол над търговията и прехраната на милиони Първи спартанците разбират, че който го контролира, държи \"златния ключ\" Една от най-големите морски трагедии е взривяване ...",
    "url": "https://www.24chasa.bg/mneniya/article/24073153",
@@ -585,7 +595,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "КРОСС",
+     "url": "https://www.cross.bg/dronove-bulgariya-edinstveno-1812345.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -909,31 +924,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d13ac13c4f5c",
-   "lang": "en",
-   "title": "Bulgaria says Russia likely behind attacks on Black Sea shipping",
-   "titles": {
-    "en": "Bulgaria says Russia likely behind attacks on Black Sea shipping",
-    "ro": "Bulgaria susține că Rusia se află probabil în spatele atacurilor asupra navelor din Marea Neagră",
-    "bg": "България твърди, че вероятно Русия стои зад атаките срещу корабоплаването в Черно море"
-   },
-   "summary": "Bulgaria's ruling party believes Russia is most likely behind a series of attacks on commercial vessels in the Black Sea.",
-   "url": "https://www.intellinews.com/bulgaria-says-russia-likely-behind-attacks-on-black-sea-shipping/",
-   "source": "bne IntelliNews",
-   "published": "2026-12-08T09:37:00Z",
-   "fetched": "2026-12-08T19:09:34Z",
-   "image": "https://www.bing.com/th?id=ONUT.V8dBQBVkfaePn6pTAixDjA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.V8dBQBVkfaePn6pTAixDjA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1304,6 +1294,36 @@
     {
      "source": "Maritime.bg - Морският портал",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tR09kNXJET0dNXzV2cHlFTV8wTElWbXVuRU1wT2NLZGZHT2JxQWF5SVpYbk5ZVURYY0ZCbzJzWUxwNUJmQmc?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "fe0c1fc96dba",
+   "lang": "en",
+   "title": "Bulgaria says Russia likely behind attacks on Black Sea shipping",
+   "titles": {
+    "en": "Bulgaria says Russia likely behind attacks on Black Sea shipping",
+    "ro": "Bulgaria susține că Rusia se află probabil în spatele atacurilor asupra navelor din Marea Neagră",
+    "bg": "България твърди, че вероятно Русия стои зад атаките срещу корабоплаването в Черно море"
+   },
+   "summary": "Bulgaria's ruling party believes Russia is most likely behind a series of attacks on commercial vessels in the Black Sea.",
+   "url": "https://www.intellinews.com/bulgaria-says-russia-likely-behind-attacks-on-black-sea-shipping/",
+   "source": "bne IntelliNews",
+   "published": "2026-12-07T19:17:29Z",
+   "fetched": "2026-12-09T19:11:53Z",
+   "image": "https://www.bing.com/th?id=ONUT.V8dBQBVkfaePn6pTAixDjA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.V8dBQBVkfaePn6pTAixDjA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDhLVVRTLW9VeGhNWXJEQUh1aVJ4TGdDWnBlOUJQd3lVTGZpY3RDUGVHWFJhNU5KNi1TbVh1QTUxUDYxRURkMU54WFJURkI0SUpRMWJfZ3lqRnlMdHBXV0FLa0RYSzJXSDkxMjIzR01ueThWQ09JUzJSMHNtVVh2cW4ycnd2VFVmVWdteXZjN0tWZGpFQUVfTXhkTGRUVTAxcjJuQnM2ZUZ6SjlRUEZsT2J3ZTM?oc=5"
     }
    ],
    "img_tried": true,
@@ -5131,6 +5151,10 @@
     {
      "source": "Yahoo News UK",
      "url": "https://uk.news.yahoo.com/france-uk-lead-talks-squeeze-135732703.html"
+    },
+    {
+     "source": "Radio France Internationale",
+     "url": "https://www.rfi.fr/en/international-news/20261204-france-uk-lead-talks-to-squeeze-russia-s-shadow-fleet"
     }
    ],
    "img_tried": true,
@@ -5412,6 +5436,10 @@
     {
      "source": "Hellenic Shipping News",
      "url": "https://www.hellenicshippingnews.com/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/russias-shadow-fleet-france-britain-041201390.html"
     }
    ],
    "img_checked": true
@@ -11283,6 +11311,30 @@
    ],
    "img_checked": true,
    "img_tried": true
+  },
+  {
+   "id": "e114a14a65df",
+   "lang": "en",
+   "title": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
+   "titles": {
+    "en": "Kyiv seeks Black Sea truce as Russia pushes oil demands"
+   },
+   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
+   "url": "https://radiomoldova.md/p/90810",
+   "source": "radiomoldova",
+   "published": "2026-11-28T09:26:00Z",
+   "fetched": "2026-12-09T19:11:53Z",
+   "image": "https://storage.radiomoldova.md/images/b667e23e-a0b5-4655-abb7-f74866d0651c.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pzh5_WcxUsewpboLcyYuwA&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
   }
  ]
 }
