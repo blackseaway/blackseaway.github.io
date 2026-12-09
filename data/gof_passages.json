@@ -1780,6 +1780,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-09T08:00:41Z",
+   "dir": "in",
+   "mmsi": "255915984",
+   "imo": "9318565",
+   "name": "STEN AURORA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
