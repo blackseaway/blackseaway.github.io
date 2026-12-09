@@ -2071,6 +2071,48 @@
    "lat": 59.9451,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-461000238-1796795261",
+   "type": "ENTRY_RED",
+   "t": "2026-12-09T05:49:13Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.9293,
+   "lat": 59.6402,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273355640-20796",
+   "type": "COURSE_RU",
+   "t": "2026-12-09T05:49:13Z",
+   "mmsi": "273355640",
+   "imo": "9590137",
+   "name": "MEGION",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7337,
+   "lat": 60.3203,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002372-1796795257",
+   "type": "ENTRY_RED",
+   "t": "2026-12-09T05:49:13Z",
+   "mmsi": "667002372",
+   "imo": "9252967",
+   "name": "YVIKA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4795,
+   "lat": 59.5675,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

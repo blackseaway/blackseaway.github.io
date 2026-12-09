@@ -1736,6 +1736,24 @@
    "name": "HEINRICH",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-09T05:47:41Z",
+   "dir": "in",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-09T05:47:37Z",
+   "dir": "in",
+   "mmsi": "667002372",
+   "imo": "9252967",
+   "name": "YVIKA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
