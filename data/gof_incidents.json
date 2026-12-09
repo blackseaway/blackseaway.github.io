@@ -2155,6 +2155,20 @@
    "lat": 60.5154,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "DARK_VESSEL-273125420-1796810647",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-09T11:53:44Z",
+   "mmsi": "273125420",
+   "imo": "9378620",
+   "name": "REGLAMENT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.0745,
+   "lat": 59.5897,
+   "detail": "no AIS for 110 min",
+   "alert": true
   }
  ]
 }
