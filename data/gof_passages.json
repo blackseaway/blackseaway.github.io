@@ -1789,19 +1789,6 @@
    "name": "STEN AURORA",
    "score": 0,
    "tier": "green"
-  },
-  {
-   "t": "2026-12-09T09:58:47Z",
-   "dir": "out",
-   "mmsi": "273125420",
-   "imo": "9378620",
-   "name": "REGLAMENT",
-   "score": 60,
-   "tier": "red",
-   "laden": true,
-   "port": "primorsk",
-   "ig_pi": null,
-   "dwt": null
   }
  ]
 }

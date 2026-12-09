@@ -2113,62 +2113,6 @@
    "lat": 59.5675,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
-  },
-  {
-   "id": "COURSE_RU-636025354-20796",
-   "type": "COURSE_RU",
-   "t": "2026-12-09T10:00:05Z",
-   "mmsi": "636025354",
-   "imo": "9273351",
-   "name": "ETERNAL",
-   "score": 60,
-   "tier": "red",
-   "lon": 26.2593,
-   "lat": 59.9363,
-   "detail": "heading for Ust-Luga",
-   "alert": true
-  },
-  {
-   "id": "FERRY_CORRIDOR-667002372-41592",
-   "type": "FERRY_CORRIDOR",
-   "t": "2026-12-09T10:00:05Z",
-   "mmsi": "667002372",
-   "imo": "9252967",
-   "name": "YVIKA",
-   "score": 60,
-   "tier": "red",
-   "lon": 24.8567,
-   "lat": 59.7683,
-   "detail": "crossing the Helsinki – Tallinn ferry corridor",
-   "alert": true
-  },
-  {
-   "id": "SPOOFING-461000234-83185",
-   "type": "SPOOFING",
-   "t": "2026-12-09T10:04:37Z",
-   "mmsi": "461000234",
-   "imo": "9422457",
-   "name": "BOBCAT",
-   "score": 60,
-   "tier": "red",
-   "lon": 27.8977,
-   "lat": 60.5154,
-   "detail": "position jump implies > 35 kn",
-   "alert": false
-  },
-  {
-   "id": "DARK_VESSEL-273125420-1796810647",
-   "type": "DARK_VESSEL",
-   "t": "2026-12-09T11:53:44Z",
-   "mmsi": "273125420",
-   "imo": "9378620",
-   "name": "REGLAMENT",
-   "score": 60,
-   "tier": "red",
-   "lon": 23.0745,
-   "lat": 59.5897,
-   "detail": "no AIS for 110 min",
-   "alert": true
   }
  ]
 }
