@@ -1754,6 +1754,32 @@
    "name": "YVIKA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-09T07:06:36Z",
+   "dir": "out",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-09T07:06:35Z",
+   "dir": "out",
+   "mmsi": "667002590",
+   "imo": "9418793",
+   "name": "NEONE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
