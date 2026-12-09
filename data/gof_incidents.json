@@ -2183,6 +2183,20 @@
    "lat": 59.9118,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273298320-1796838202",
+   "type": "ENTRY_RED",
+   "t": "2026-12-09T17:45:07Z",
+   "mmsi": "273298320",
+   "imo": "9398046",
+   "name": "SMP NOVODVINSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3471,
+   "lat": 59.5361,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }

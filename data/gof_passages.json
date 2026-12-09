@@ -1881,6 +1881,37 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-09T17:43:22Z",
+   "dir": "in",
+   "mmsi": "273298320",
+   "imo": "9398046",
+   "name": "SMP NOVODVINSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-09T17:43:24Z",
+   "dir": "in",
+   "mmsi": "244870429",
+   "imo": "9425241",
+   "name": "CORAL PATULA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-09T17:43:20Z",
+   "dir": "out",
+   "mmsi": "273272930",
+   "imo": "9384435",
+   "name": "BELOMOR",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

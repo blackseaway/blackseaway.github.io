@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-09T15:53:44Z",
+ "updated": "2026-12-09T17:44:17Z",
  "items": [
+  {
+   "id": "cdd94b92ec25",
+   "lang": "en",
+   "title": "30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
+   "titles": {
+    "en": "30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
+    "ro": "30 de țări își vor intensifica eforturile de combatere a flotei fantomă a Rusiei",
+    "bg": "30 държави ще засилят усилията си за борба срещу „сенчестия флот“ на Русия"
+   },
+   "summary": "More than two dozen nations have agreed to increase boarding and inspections of Russia’s shadow fleet as part of a coordinated effort to support Ukraine. Thirty countries agreed to sanctions policies to further target vessels and actors supporting the activities of the shadow fleet – which operate…",
+   "url": "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet",
+   "source": "USNI News",
+   "published": "2026-12-09T15:56:57Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://news.usni.org/wp-content/uploads/2026/03/MTETHERA.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "34225a293352",
    "lang": "bg",
@@ -88,6 +113,60 @@
    "img_checked": true
   },
   {
+   "id": "696935ade9d2",
+   "lang": "bg",
+   "title": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да ...",
+   "titles": {
+    "bg": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да ...",
+    "en": "DB: Following seven drone attacks in the Black Sea – we are proposing a change that would make it possible to ...",
+    "ro": "DB: După șapte atacuri cu drone în Marea Neagră – propunem o modificare care să permită..."
+   },
+   "summary": "/КРОСС/„Демократична България\" предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в ...",
+   "url": "https://www.cross.bg/dronove-bulgariya-edinstveno-1812345.html",
+   "source": "КРОСС",
+   "published": "2026-12-09T08:32:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://www.cross.bg/photo_new_gallery/2026/07/23/5746bf37272855f51a35bd67d243b736.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tvZNHiv0seHuFsnzy3Se9g&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2be95c62dc77",
+   "lang": "en",
+   "title": "Abandoned ships litter Black Sea as deadly targeting is on the rise",
+   "titles": {
+    "en": "Abandoned ships litter Black Sea as deadly targeting is on the rise",
+    "ro": "Navele abandonate împânzesc Marea Neagră, pe fondul creșterii numărului de atacuri mortale",
+    "bg": "Изоставени кораби са разпръснати из Черно море, а броят на смъртоносните нападения нараства"
+   },
+   "summary": "The surge in attacks in the Black Sea during the Russia-Ukraine war has left dozens of damaged vessels abandoned, posing navigational hazards to commercial shipping, a conference heard on Wednesday.",
+   "url": "https://www.tradewindsnews.com/tankers/abandoned-ships-litter-black-sea-as-deadly-targeting-is-on-the-rise/2-1-2086752",
+   "source": "TradeWinds",
+   "published": "2026-12-09T08:18:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/7511153d3cfead5fe917b7bc9c28dfe6?crop=1523%2C762%2Cx0%2Cy0%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OzFNMcHMZMDeCNUJyVyAkQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVVDZmE3WndHUDdkb01VRFhPNU1FTkVDUDRWSktIOFkyU2htQVpnUW9ZTGRyR1ZzRGlUVHZLNFctVHFBY1V0TkxvNjZDSmRwWjlwVm1vRmdSbHdHREptVkQzejdBX1lZa2VNT0RqeHFmNnpTcTFhdmRRb3pnTmdndjh1RkdKdy1RRXNRN0hldVlaYmRVSFNEX01mYkJyX3lWekpFQU16bUFkM21lR2VmR3JueFBCN2NyX0E?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "bd6a0fd6788c",
    "lang": "en",
    "title": "Barley Prices Steady in Europe and Black Sea, 9 Dec 2026: EUR 0.225/kg EXW",
@@ -136,6 +215,28 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9c3b3f8918a2",
+   "lang": "en",
+   "title": "Ukrainian drones ‘effectively halt’ Russian shadow fleet in Sea of Azov",
+   "titles": {
+    "en": "Ukrainian drones ‘effectively halt’ Russian shadow fleet in Sea of Azov"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFR3eE5XZnc0OHRzZE5qWWR2OElMUmZQb1VXMmtCWGxVMEZBZ00xbFBnS0NSZEIzUHJxd3pwQWF0Y3hMaHZIRGc5bVBtel9oc0wwUVBESmdsRE1sWWhYV1RjVFlQTWV6SEsza1BUUGxiRGktRHFfYmhYQ21PRlBJb2RhNVhnc0V4d0lIMFI5MjI4RE8zTWppWXNjaw?oc=5",
+   "source": "TVP World",
+   "published": "2026-12-09T05:29:25Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -240,6 +341,31 @@
    "img_checked": true
   },
   {
+   "id": "435cf8ec09ff",
+   "lang": "bg",
+   "title": "ДБ предлага закон да позволи на военните стрелба по дронове в Черно море",
+   "titles": {
+    "bg": "ДБ предлага закон да позволи на военните стрелба по дронове в Черно море",
+    "en": "The DB is proposing a bill to allow the military to shoot down drones in the Black Sea",
+    "ro": "DB propune o lege care să permită militarilor să tragă asupra dronelor în Marea Neagră"
+   },
+   "summary": "Предложението се отнася за изключителната икономическа зона на България и само когато има заплаха за човешки живот ...",
+   "url": "https://dnes.dir.bg/politika/db-predlaga-zakon-da-pozvoli-na-voennite-strelba-po-dronove-v-cherno-more",
+   "source": "Dnes.dir.bg",
+   "published": "2026-12-08T23:48:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://static.dir.bg/uploads/images/2026/12/03/3054282/800x480.jpg?_=1796299718",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "9a21996d336e",
    "lang": "bg",
    "title": "Атаката с дронове: Потопен кораб, спасени моряци, институциите на крак след инцидента в Черно море (ОБЗОР)",
@@ -281,6 +407,82 @@
    "fallback_image": "",
    "topics": [
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f13f8addfa4c",
+   "lang": "en",
+   "title": "Germany Plans to Step Up Inspections of Russian Shadow Fleet Vessels in 2027 — Merz",
+   "titles": {
+    "en": "Germany Plans to Step Up Inspections of Russian Shadow Fleet Vessels in 2027 — Merz"
+   },
+   "summary": "In 2027, Germany plans to step up measures to counter Russia’s “shadow fleet” in the Baltic Sea, specifically by increasing the frequency of patrols in the area and the number of inspections of ...",
+   "url": "https://ua.news/en/world/nimechchina-planuie-u-2027-rotsi-posiliti-perevirki-suden-rosiiskogo-tinovogo-flotu-merts",
+   "source": "UA.NEWS",
+   "published": "2026-12-08T20:54:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/merts_gettyimages_2250577866_417a5407c7e01e54b871e75b99831ddf_650x410.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9c5b2bbc3cef",
+   "lang": "en",
+   "title": "Ukraine's Drone Campaign Cuts Russian Black Sea Oil Exports by 75%",
+   "titles": {
+    "en": "Ukraine's Drone Campaign Cuts Russian Black Sea Oil Exports by 75%"
+   },
+   "summary": "Ukrainian drone strikes emptied Sea of Azov shipping lanes and turned tankers into \"drifting barges,\" cutting Black Sea oil exports by an estimated 75%.",
+   "url": "https://united24media.com/war-in-ukraine/ukraines-drone-campaign-cuts-russian-black-sea-oil-exports-by-75-25095",
+   "source": "UNITED24 Media",
+   "published": "2026-12-08T20:25:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://storage.united24media.com/og/c/4e/ec2eda4fe32666051835a392c0a314ec.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ShMMYh7FGwhibcoQWukR4A&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclowa01jS1RxQnVYMnBxX0dodk1qbC1jZDZneXM3ZHR2alFXUVhkTUU3WGN2YTBocElFNnRsMzlzcGdfenlzak5EajFpeGtxRWdXdVVhWDNSdzNqWGltcHlRUFYwQ2RMMFZhMEZFNGtwRXdLUlQzUVh0ekJrcWN2c0IxcHQyQ1dFMmtMelFoelFMWTNCbDZxUmcxa2huMXBQSXhFZTRjbDR4NzB3Vkdfeg?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7af82b241743",
+   "lang": "bg",
+   "title": "Кризите в Черно море: 2400 г. война за проливите и целта винаги е само една",
+   "titles": {
+    "bg": "Кризите в Черно море: 2400 г. война за проливите и целта винаги е само една"
+   },
+   "summary": "Битките се водят с една цел - монопол над търговията и прехраната на милиони Първи спартанците разбират, че който го контролира, държи \"златния ключ\" Една от най-големите морски трагедии е взривяване ...",
+   "url": "https://www.24chasa.bg/mneniya/article/24073153",
+   "source": "24 Часа",
+   "published": "2026-12-08T20:17:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://cache1.24chasa.bg/Images/Cache/251/IMAGE_24079251_0_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Gt_HC958UyphnD-k5OyapA&pid=News",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -870,7 +1072,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/merz-promises-tougher-action-against-170339825.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -3570,6 +3777,29 @@
    "img_checked": true
   },
   {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ae52dbbff09a",
    "lang": "ro",
    "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
@@ -3734,6 +3964,28 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "026fd3f8c5ea",
+   "lang": "en",
+   "title": "Russia claims strikes on two cargo vessels in Black Sea",
+   "titles": {
+    "en": "Russia claims strikes on two cargo vessels in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeFU1NVpWU1lZOENVTnQtclZRMllhUnZtR2RITFpwVTVYX3hYSU8wWTJwOVpscHlqeU1RQk5DbUszTW9jZXBhYlJaM29fc1ZOSWRJU3FZS3VnMGh1MTZnRWw2ai1CZ19ZMDFna0hQT0M5RWlpdTEyVEEyTndBbEx1RWpLUDdKZw?oc=5",
+   "source": "safety4sea",
+   "published": "2026-12-04T15:59:09Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -4919,44 +5171,6 @@
    "img_checked": true
   },
   {
-   "id": "ce5b08bee51c",
-   "lang": "en",
-   "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
-   "titles": {
-    "en": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
-    "ro": "Flota ascunsă a Rusiei: Franța și Marea Britanie mobilizează UE și aliații pentru a intensifica presiunea asupra Moscovei",
-    "bg": "Скритият флот на Русия: Франция и Великобритания призовават ЕС и съюзниците да засилят натиска върху Москва"
-   },
-   "summary": "Despite successive rounds of Western sanctions, Russia's shadow fleet still transports around two-thirds of the country's oil exports by sea. An international conference in Paris this Friday will seek ...",
-   "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
-   "source": "Euronews",
-   "published": "2026-12-03T21:12:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://images.euronews.com/articles/stories/10/01/98/31/1200x675_cmsv2_c1c621b6-aa01-511a-816d-63337574487c-10019831.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Yahoo News UK",
-     "url": "https://uk.news.yahoo.com/britain-urges-allies-crack-down-090058217.html"
-    },
-    {
-     "source": "rapporteur.com",
-     "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/"
-    },
-    {
-     "source": "Hellenic Shipping News",
-     "url": "https://www.hellenicshippingnews.com/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "59f528bf2741",
    "lang": "en",
    "title": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
@@ -5162,6 +5376,44 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6d3965163392",
+   "lang": "en",
+   "title": "Britain urges allies to crack down on Russia’s shadow oil fleet",
+   "titles": {
+    "en": "Britain urges allies to crack down on Russia’s shadow oil fleet"
+   },
+   "summary": "Ed Miliband will press allies to do more against Russia's shadow fleet of tankers at a Coalition of the Willing meeting in Paris. The foreign secretary is expected to tell the gathering that more ...",
+   "url": "https://nz.news.yahoo.com/britain-urges-allies-crack-down-090058217.html",
+   "source": "Yahoo News New Zealand",
+   "published": "2026-12-03T16:59:00Z",
+   "fetched": "2026-12-09T17:40:26Z",
+   "image": "https://images.euronews.com/articles/stories/10/01/98/31/1200x675_cmsv2_c1c621b6-aa01-511a-816d-63337574487c-10019831.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.y70B62Udu36NibVl3PRYyA&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
+    },
+    {
+     "source": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/britain-urges-allies-crack-down-090058217.html"
+    },
+    {
+     "source": "rapporteur.com",
+     "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/"
+    },
+    {
+     "source": "Hellenic Shipping News",
+     "url": "https://www.hellenicshippingnews.com/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11031,261 +11283,6 @@
    ],
    "img_checked": true,
    "img_tried": true
-  },
-  {
-   "id": "5cd3db8fc0a9",
-   "lang": "ro",
-   "title": "Alertă la Vadu! O navă cargo avariată a eșuat pe litoralul românesc. Furtuna îngreunează intervenția",
-   "titles": {
-    "ro": "Alertă la Vadu! O navă cargo avariată a eșuat pe litoralul românesc. Furtuna îngreunează intervenția",
-    "en": "Alert in Vadu! A damaged cargo ship has run aground on the Romanian coast. The storm is hampering rescue efforts",
-    "bg": "Тревога във Ваду! Повреден товарен кораб се е засякъл на румънското крайбрежие. Бурята затруднява спасителната операция"
-   },
-   "summary": "Furtuna de pe Marea Neagră a atins duminică, 29 noiembrie, intensitatea de gradul 7–8 pe scara Beaufort, corespunzătoare unui vânt puternic și unei furtuni moderate. În larg, valurile ating și chiar d ...",
-   "url": "https://www.realitatea.net/stiri/vremea/alerta-la-vadu-o-nava-cargo-avariata-intr-un-atac-cu-drona-in-ucraina-a-esuat-pe-litoralul-romanesc-furtuna-ingreuneaza-interventia-nagqxx",
-   "source": "Realitatea.NET",
-   "published": "2026-11-28T12:08:00Z",
-   "fetched": "2026-11-29T08:58:04Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/11/nava-esuata-la-vadi-video-ionutvadupescarilor-XrLqhO.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.GFYIgMwoNkHkAzPueUZtwg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Puterea.ro",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblVMX0k5T1lRY1VNRWNIOUxadThYeEdCV1JWV2YyQjFfVi1VOUJCcFQ1U3NPdmVWUlhSbGV6RktodnBMY0M4aWRZVThIcW1qcDJBNTJvNzJyamtwMXc0dFpKTlBXSUNVazYwVW80QWJRZ1g5MU1ISGZFbVY2Njk4QlduT0Q1SkFZTmZHNlJublA4YUhzNXRzcVJFS1lTdms?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7c87e91334f2",
-   "lang": "bg",
-   "title": "Яхт клуб „Порт Бургас“ отпразнува 50 г. с ново споразумение - Maritime.bg",
-   "titles": {
-    "bg": "Яхт клуб „Порт Бургас“ отпразнува 50 г. с ново споразумение - Maritime.bg",
-    "en": "The ‘Port Burgas’ Yacht Club celebrates its 50th anniversary with a new agreement - Maritime.bg",
-    "ro": "Clubul nautic „Port Burgas” și-a sărbătorit cei 50 de ani cu un nou acord - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50WmxQWE01TF9ZMlFhaXB6ejh3aml3TF9mMEEzM2drNFJCaFJuV2hObzhFYTlSVmVOY2ZPc21tbWlrWGVjQVE?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-11-28T10:30:12Z",
-   "fetched": "2026-11-29T08:58:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "burgas"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "113ea33a17e3",
-   "lang": "en",
-   "title": "Russian Strikes on Grain Ships Threaten Ukraine’s Black Sea Exports",
-   "titles": {
-    "en": "Russian Strikes on Grain Ships Threaten Ukraine’s Black Sea Exports",
-    "ro": "Atacurile rusești asupra navelor de transport de cereale amenință exporturile Ucrainei către Marea Neagră",
-    "bg": "Руските удари по кораби с зърно заплашват украинския износ през Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbW5mV2N3cHRLUnQ3Rm5UVDMtTkJuY1Q5TlR5TFlCdEtNdUNXYWtNR3NXeVNPTHZaMjhLOTRJQUpydko5RUxpX0s3cExsdUQ3dFpicGJ4M2R1LTQ5YzR3SlljNXlHbl9STkJ0S1c3cE9YYm92Y3JoamdhYkx2dVdkLU81NGNhOC04WTlsdFRQaTVfTnpsXzU4RXZzTkVLRFFQN2V6SE4wNzM2T0F4YzdPaFU3eGJnX3pxczUycFF3?oc=5",
-   "source": "Global Agriculture",
-   "published": "2026-11-28T09:33:38Z",
-   "fetched": "2026-11-28T09:58:01Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e114a14a65df",
-   "lang": "en",
-   "title": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
-   "titles": {
-    "en": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
-    "ro": "Kievul caută să obțină un armistițiu în regiunea Mării Negre, în timp ce Rusia își intensifică cererile privind petrolul",
-    "bg": "Киев се стреми към примирие в Черно море, докато Русия настоява за удовлетворяване на изискванията си за петрол"
-   },
-   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
-   "url": "https://radiomoldova.md/p/90810",
-   "source": "radiomoldova",
-   "published": "2026-11-28T09:26:00Z",
-   "fetched": "2026-11-29T01:19:03Z",
-   "image": "https://storage.radiomoldova.md/images/b667e23e-a0b5-4655-abb7-f74866d0651c.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Pzh5_WcxUsewpboLcyYuwA&pid=News",
-   "topics": [
-    "policy",
-    "grain",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "25c481c1b6a2",
-   "lang": "en",
-   "title": "Ukraine offers Black Sea truce to resume food exports",
-   "titles": {
-    "en": "Ukraine offers Black Sea truce to resume food exports",
-    "ro": "Ucraina propune un armistițiu în regiunea Mării Negre pentru reluarea exporturilor de produse alimentare",
-    "bg": "Украйна предлага примирие в Черно море, за да възобнови износа на храни"
-   },
-   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
-   "url": "https://moldova1.md/p/91426",
-   "source": "moldova1",
-   "published": "2026-11-28T09:26:00Z",
-   "fetched": "2026-11-30T16:21:45Z",
-   "image": "https://storage.moldova1.md/images/f0613980-12cc-4318-9504-7cd11500b540.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d2478acbc7d7",
-   "lang": "ro",
-   "title": "„Inclusiv Germania va importa gaz din Marea Neagră”. Un expert în securitate explică de ce e nevoie de NATO pentru a apăra Neptun Deep",
-   "titles": {
-    "ro": "„Inclusiv Germania va importa gaz din Marea Neagră”. Un expert în securitate explică de ce e nevoie de NATO pentru a apăra Neptun Deep",
-    "en": "“Even Germany will import gas from the Black Sea”. A security expert explains why NATO is needed to defend Neptun Deep",
-    "bg": "„Дори Германия ще внася газ от Черно море“. Експерт по сигурността обяснява защо е необходим НАТО за защитата на „Нептун Дийп“"
-   },
-   "summary": "Din 2027, România va deveni cel mai mare producător de gaze naturale, odată ce vom începe să exploatăm gazul din perimetrul Neptun Deep. Acest perimetru se află în zona economică exclusivă, la 160 de ...",
-   "url": "https://www.antena3.ro/aliat/inclusiv-germania-va-importa-gaz-din-marea-neagra-un-expert-in-securitate-explica-de-ce-e-nevoie-de-nato-pentru-a-apara-neptun-deep-812962.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-11-28T07:41:00Z",
-   "fetched": "2026-11-28T15:54:37Z",
-   "image": "https://www.antena3.ro/thumbs/amp/2026/11/28/inclusiv-germania-va-importa-gaz-din-marea-neagra-un-expert-in-securitate-explica-de-ce-e-nevoie-de-nato-pentru-a-apara-neptun-deep-1123097.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zZqAoWrdpksWfmUaGOdb8Q&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3783a4bf2184",
-   "lang": "en",
-   "title": "Strikes on Kerch Bridge have blocked transit between Sea of Azov and Black Sea, - British intelligence. SATELLITE IMAGES",
-   "titles": {
-    "en": "Strikes on Kerch Bridge have blocked transit between Sea of Azov and Black Sea, - British intelligence. SATELLITE IMAGES",
-    "ro": "Atacurile asupra Podului de la Kerci au blocat traficul între Marea Azov și Marea Neagră, potrivit serviciilor secrete britanice. IMAGINI SATELITARE",
-    "bg": "Ударите по Керченския мост са блокирали транзита между Азовско и Черно море, – британските разузнавателни служби. СПУТНИКОВИ СНИМКИ"
-   },
-   "summary": "November, the arch of the road section of the bridge collapsed, and the railway structures were damaged. Maritime transit between the two seas was put at risk.",
-   "url": "https://censor.net/en/news/4036057/strikes-on-kerch-bridge-have-blocked-transit-between-sea-of-azov-and-black-sea-british-intelligence",
-   "source": "Censor.NET",
-   "published": "2026-11-28T06:47:00Z",
-   "fetched": "2026-11-28T14:57:11Z",
-   "image": "https://images.cnscdn.com/7/d/b/2/7db22af0242e8e2b83c51e167ba9675f/1200x630.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tPq6disvQBk_wtlZ9amn2g&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "kerch"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b147cd890c45",
-   "lang": "ro",
-   "title": "Rusia și Turcia discută reluarea transporturilor de cereale prin Marea Neagră; Ankara lucrează la un nou mecanism pentru securitatea navigației comerciale",
-   "titles": {
-    "ro": "Rusia și Turcia discută reluarea transporturilor de cereale prin Marea Neagră; Ankara lucrează la un nou mecanism pentru securitatea navigației comerciale",
-    "en": "Russia and Turkey are discussing the resumption of grain shipments via the Black Sea; Ankara is working on a new mechanism to ensure the safety of commercial shipping",
-    "bg": "Русия и Турция обсъждат възобновяването на превоза на зърно през Черно море; Анкара разработва нов механизъм за сигурността на търговското корабоплаване"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbDh5QVJmUTBBbGtMWi1kOE81aEZJRV9jdTVEY2JuWDdBMGxXV2gzSHlfMl9wYU4yc2x0MWY3MHpfQlZzTU5tODVtX3lUUE1Xc3FnMkZlWTc0c24wWGNFUGJONWtCWUhBVFNJcVUxZjZEbXNQWUlGVE5meHZpblpnM0hGRzh4Mk9na2dmd3ZiVDl1UnRZcXlsUlRiLTd3N2ZncW82Rzd3Sk45ODdsV2RkX2VrRndDYzVEanR5RlZaNkRCeHdFUnJIMWRGMWtINF9NT0dOTEhIV3g4X0hHYjBkaGdXTU1uYXRkTzRQaG52OEZLRXNmVnBHWk9xU2lOb3VYajFZSnVjUGtnTHQ5WnJkWUdydUJjUQ?oc=5",
-   "source": "Financial Intelligence",
-   "published": "2026-11-28T05:59:34Z",
-   "fetched": "2026-11-28T06:06:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0fbdfee1b8d9",
-   "lang": "en",
-   "title": "Black Sea incidents surge 10-fold as Ukraine war spills onto NATO's doorstep",
-   "titles": {
-    "en": "Black Sea incidents surge 10-fold as Ukraine war spills onto NATO's doorstep",
-    "ro": "Incidentele din Marea Neagră s-au înmulțit de zece ori, pe măsură ce războiul din Ucraina se extinde până la porțile NATO",
-    "bg": "Инцидентите в Черно море се увеличават 10 пъти, след като войната в Украйна достига прага на НАТО"
-   },
-   "summary": "Black Sea incidents involving drones, mines, and commercial ships jumped to 400-500 this year from under 50 in 2025, a NATO spokesperson says ...",
-   "url": "https://www.turkiyetoday.com/world/black-sea-incidents-surge-10-fold-as-ukraine-war-spills-onto-natos-doorstep-3233393",
-   "source": "Türkiye Today",
-   "published": "2026-11-28T05:42:00Z",
-   "fetched": "2026-11-28T14:11:36Z",
-   "image": "https://img.turkiyetoday.com/images/2026/11/28/black-sea-incidents-surge-tenfold-as-ukraine-war-spills-onto-natos-doorstep-3233393_20261128134016.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RdvAQkKbddT4-vbjmcfSLw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "943c869c6429",
-   "lang": "en",
-   "title": "Ukraine Offers Black Sea Farm-Cargo Truce and Awaits Russia's Answer",
-   "titles": {
-    "en": "Ukraine Offers Black Sea Farm-Cargo Truce and Awaits Russia's Answer",
-    "ro": "Ucraina propune un armistițiu privind transporturile agricole pe Marea Neagră și așteaptă răspunsul Rusiei",
-    "bg": "Украйна предлага примирие за селскостопанските превози през Черно море и очаква отговор от Русия"
-   },
-   "summary": "Ukraine's foreign minister said Friday that Kyiv had proposed a Black Sea truce covering farm cargo and merchant shipping and was waiting for Russia's answer.",
-   "url": "https://www.southshorepress.com/world/ukraine-offers-black-sea-farm-cargo-truce-and-awaits-russias-answer-93c5855c",
-   "source": "southshorepress",
-   "published": "2026-11-28T05:26:00Z",
-   "fetched": "2026-11-28T14:11:36Z",
-   "image": "https://pfjuqfybqkepyuuwwnnb.supabase.co/storage/v1/object/public/newspaper-images/4719ebb0-2f0b-4b5e-b052-23da6ad3b4a4.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.v33-QGrDjkole99gv5Lfyw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
