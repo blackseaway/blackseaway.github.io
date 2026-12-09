@@ -1802,6 +1802,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-09T12:55:02Z",
+   "dir": "out",
+   "mmsi": "255915771",
+   "imo": "9568172",
+   "name": "P.MONTEREY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-09T12:55:04Z",
+   "dir": "in",
+   "mmsi": "538008785",
+   "imo": "9302592",
+   "name": "NEROLI",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T11:52:56Z",
+ "updated": "2026-12-09T12:54:21Z",
  "items": [
+  {
+   "id": "bd6a0fd6788c",
+   "lang": "en",
+   "title": "Barley Prices Steady in Europe and Black Sea, 9 Dec 2026: EUR 0.225/kg EXW",
+   "titles": {
+    "en": "Barley Prices Steady in Europe and Black Sea, 9 Dec 2026: EUR 0.225/kg EXW",
+    "ro": "Prețurile orzului rămân stabile în Europa și în regiunea Mării Negre, 9 decembrie 2026: 0,225 EUR/kg EXW",
+    "bg": "Цените на ечемика остават стабилни в Европа и Черноморския регион, 9 декември 2026 г.: 0,225 евро/кг EXW"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeGgzd0t5TFA3eDZwT2d1LXlpaUs0Qkt1VEQ0cXQ2YW1hc1RXams4bEJDZFIzMmNxYzQzLTBYek1BSGxjU0x3d2NWR3ZsRmdsWTNJekJOYjNBUFE0c3MyREQ2Z1R1TVY0bVNibGdWanozNlBUVzNVRi16VW9sdG9nS2tLOVZiUTJQa0RlRldTTWt4V1Z3?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-09T08:04:23Z",
+   "fetched": "2026-12-09T12:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9cd2ddb96fa6",
    "lang": "en",
@@ -23,6 +47,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b0e3aa033d8f",
+   "lang": "bg",
+   "title": "Норвегия следи руски кораби, променили курса си към Балтийско море след украинския удар в Либия",
+   "titles": {
+    "bg": "Норвегия следи руски кораби, променили курса си към Балтийско море след украинския удар в Либия",
+    "en": "Norway is monitoring Russian ships that have changed course towards the Baltic Sea following the Ukrainian strike in Libya",
+    "ro": "Norvegia monitorizează navele rusești care și-au schimbat cursul către Marea Baltică după atacul ucrainean din Libia"
+   },
+   "summary": "Норвежките въоръжени сили съобщиха, че следят отблизо руски военноморски конвой, плаващ покрай бреговете на страната. Очакваше се корабите да доставят ...",
+   "url": "https://manager.bg/%D1%81%D0%B2%D1%8F%D1%82/norvegia-sledi-ruski-korabi-promenili-kursa-si-kam-baltiisko-more-sled-ukrainskia-udar-v-libia",
+   "source": "Мениджър",
+   "published": "2026-12-09T01:33:00Z",
+   "fetched": "2026-12-09T12:51:29Z",
+   "image": "https://manager.bg/media/302/shutterstock_2406218751.og.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.NMawL46I5r6kArdNbNrrtw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -96,6 +147,32 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2e7bf416f3a6",
+   "lang": "ro",
+   "title": "Portul Constanța, nod strategic pentru cerealele din regiunea Mării Negre. Avertismentul unui analist: „Poate deveni motiv de război”",
+   "titles": {
+    "ro": "Portul Constanța, nod strategic pentru cerealele din regiunea Mării Negre. Avertismentul unui analist: „Poate deveni motiv de război”",
+    "en": "The Port of Constanța, a strategic hub for grain from the Black Sea region. An analyst’s warning: “It could become a cause for war”",
+    "bg": "Пристанището в Констанца – стратегически възел за зърнените култури от Черноморския регион. Предупреждение от анализатор: „Може да се превърне в повод за война“"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVh6ZlEtbWJTblhKM2Y2TWV1bkZ3RXlpSEtPaXVaWWFEdzROU1ctajVERkRLWDRfRXhCS2l3dGtKcF8tV0xsV0xKRkoyVmJBd2VnTVpoaHRiTzktN1NiYzhkTjZFWC1sSzlGNldRN3k5Ri1IVzhsUkZmd09WNjUzYXJXaHpLanZMR1NyQ2xTbFNEQkU?oc=5",
+   "source": "Adevărul",
+   "published": "2026-12-08T19:37:21Z",
+   "fetched": "2026-12-09T12:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -2145,29 +2222,6 @@
    "img_checked": true
   },
   {
-   "id": "60deb1e8856d",
-   "lang": "bg",
-   "title": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
-   "titles": {
-    "bg": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
-    "en": "Local fishermen are limiting their trips due to drones and mines in the Black Sea",
-    "ro": "Pescarii locali își reduc ieșirile pe mare din cauza dronelor și a minelor din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZqa2MwbGp6bmdNNnRMUDhEUzJZcjJ2d1A2NVNadHFRYUtrcUljMUw2eW1LZjVFSlZ1X0xsMEdfZVlmdS1DSmItZzByR1psb25GMmZzZHpRVjdwSFNVUk1CWHUyV0UwakJtSTJ5SzdCTlczMDFGT0hxTnE0YTc5SmE0SVZKUlpJakVYbWVNcFVVT3dGVjFOZEx1N3lNMkRiaUNvYVRGbWpKcDVPNi05aU5aVlYyVEE?oc=5",
-   "source": "Fakti.bg",
-   "published": "2026-12-06T05:37:00Z",
-   "fetched": "2026-12-09T11:48:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "42f42f92f187",
    "lang": "bg",
    "title": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
@@ -2257,6 +2311,10 @@
     {
      "source": "ФАКТИ.БГ",
      "url": "https://fakti.bg/bulgaria/1108276-rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZqa2MwbGp6bmdNNnRMUDhEUzJZcjJ2d1A2NVNadHFRYUtrcUljMUw2eW1LZjVFSlZ1X0xsMEdfZVlmdS1DSmItZzByR1psb25GMmZzZHpRVjdwSFNVUk1CWHUyV0UwakJtSTJ5SzdCTlczMDFGT0hxTnE0YTc5SmE0SVZKUlpJakVYbWVNcFVVT3dGVjFOZEx1N3lNMkRiaUNvYVRGbWpKcDVPNi05aU5aVlYyVEE?oc=5"
     }
    ],
    "img_tried": true,
@@ -2656,6 +2714,30 @@
    "img_checked": true
   },
   {
+   "id": "e924047e22c1",
+   "lang": "bg",
+   "title": "Русия съобщи за удар по кораб в Черно море, превозвал военна техника за Украйна",
+   "titles": {
+    "bg": "Русия съобщи за удар по кораб в Черно море, превозвал военна техника за Украйна",
+    "en": "Russia has reported a strike on a ship in the Black Sea that was carrying military equipment to Ukraine",
+    "ro": "Rusia a anunțat că a lovit o navă în Marea Neagră, care transporta echipament militar către Ucraina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXZpLVpWandnZERsNzVDVDc0ZTJKMHBJV1p3d1drSkJTZ2R3TnZjNjF6SVJLaF9WRXpUbnZZS3psX0lZZjhwRGlHVEpnSmN2bkNfanVGN1Q5LXA5WEJQY3NINTRLV1VIZHdjRUNoV2UzaDliRXo3ZGFRLWpvX1B5M2ZfTmU4OEs4ak54MFd5SDRwZDUtaHlOTV9NbEQ?oc=5",
+   "source": "NewsPoint.bg",
+   "published": "2026-12-05T10:27:00Z",
+   "fetched": "2026-12-09T12:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "adce12d41e85",
    "lang": "en",
    "title": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov",
@@ -2779,6 +2861,34 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-05T06:59:00Z",
+   "fetched": "2026-12-09T12:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Днес България",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11235,106 +11345,6 @@
     "policy",
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "36527d339a16",
-   "lang": "ro",
-   "title": "Transportul maritim de pasageri, la nivel record în UE în 2025. România lipsește din statistici, deși are terminal la Constanța",
-   "titles": {
-    "ro": "Transportul maritim de pasageri, la nivel record în UE în 2025. România lipsește din statistici, deși are terminal la Constanța",
-    "en": "Passenger shipping set to reach record levels in the EU in 2025. Romania is missing from the statistics, despite having a terminal in Constanța",
-    "bg": "Морският пътнически транспорт ще достигне рекордно ниво в ЕС през 2025 г. Румъния не фигурира в статистиката, въпреки че разполага с терминал в Констанца"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGw2b3U0MUN2Rl9fRTNqMUVZbndjVGdXVS03WTFGSlcwOHpiVlVJNkNIRi1BcjJicnZvTkpBUmtValpLbVcwQWJVQi1EVzdMZ2dxcExqRnNUWTlrQzRJcDhCOEtWb0NwTER3VTZLVlpqRVpuZ3EyYmVZTlZBSzZGT3pGaHZlNC1DYktUM0pETzhYRDQ?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-11-27T18:40:33Z",
-   "fetched": "2026-11-27T19:05:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f4244d0979f0",
-   "lang": "ro",
-   "title": "Șeful diplomației ucrainene avertizează împotriva posibilității ca Rusia să transforme Marea Neagră „într-un fel de Strâmtoarea Ormuz”",
-   "titles": {
-    "ro": "Șeful diplomației ucrainene avertizează împotriva posibilității ca Rusia să transforme Marea Neagră „într-un fel de Strâmtoarea Ormuz”",
-    "en": "Ukraine’s foreign minister warns against the possibility of Russia turning the Black Sea “into a sort of Strait of Hormuz”",
-    "bg": "Ръководителят на украинската дипломация предупреждава за възможността Русия да превърне Черно море „в нещо като Ормузкия пролив“"
-   },
-   "summary": "Ministrul ucrainean de Externe Andrii Sibiha a avertizat împotriva posibilității ca Rusia să transforme Marea Neagră într-un „fel de Ormuz”, în cadrul unei conferințe privind securitatea alimentară care a avut loc la Kiev vineri, 27 noiembrie, relatează Kyiv Post.",
-   "url": "https://www.digi24.ro/stiri/externe/ue/seful-diplomatiei-ucrainene-avertizeaza-impotriva-posibilitatii-ca-rusia-sa-transforme-marea-neagra-intr-un-fel-de-stramtoarea-ormuz-4056433",
-   "source": "Digi24",
-   "published": "2026-11-27T17:32:32Z",
-   "fetched": "2026-11-27T18:03:58Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjA4JTJGMjMwMTA0M18yMzAx/MDQzX0FuZHJpaS1TaWJpaGEuanBnJmhh/c2g9MzUyYTE4NWEyYWMzYTJhNWE3NDk1NDU0NjQzZWU3NzE=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f06096d1af25",
-   "lang": "bg",
-   "title": "На фона на атаките срещу кораби край България : Украйна и Гърция обсъдиха сигурността в Черно море",
-   "titles": {
-    "bg": "На фона на атаките срещу кораби край България : Украйна и Гърция обсъдиха сигурността в Черно море",
-    "en": "Against the backdrop of attacks on ships off the coast of Bulgaria: Ukraine and Greece discussed security in the Black Sea",
-    "ro": "Pe fondul atacurilor asupra navelor din largul Bulgariei: Ucraina și Grecia au discutat despre securitatea în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://www.blagoevgrad24.bg/novini/mejdunarodni/Na-fona-na-atakite-sreshtu-korabi-krai-Bulgariya-Ukraina-i-Gurciya-obsudiha-sigurnostta-v-Cherno-more-3063198",
-   "source": "blagoevgrad24.bg",
-   "published": "2026-11-27T16:52:29Z",
-   "fetched": "2026-11-28T01:22:46Z",
-   "image": "https://i.id24.bg/i/3063198.webp",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ФОКУС",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOFBpbFZfRElGWVNqV2NzXzRMRzRQSTNuaG9JRThycjR1Wjh6MW9iUjYtbjJWd21zVTRqSWZOQVR2OWF4NzRXaVhoWG55TDk2am5BcGtuMVlmSG5nbHhScE4wYkYtU2ZzMFV3QWFnOWVZVzkzZUZSNTl0YXdRVWdiV3I5WmxSRTlMOU50NjZSa3k1X1NnUnRVTmh5SjZ5MkUxVmxFSGJQZEJsUHJNZ1BGallmVmRXZnlDTEs3NlMyTk1lMEYxSVh0a3JNbW5lZXYwczJhUXNmejdrNnYzQ243Y2ZJNmY0RFFfMHhXMA?oc=5"
-    }
-   ],
-   "img_tried": null,
-   "img_checked": true
-  },
-  {
-   "id": "5ce464a77363",
-   "lang": "en",
-   "title": "Ukraine Warns of a Black Sea ‘Hormuz’ as Attacks Threaten Food Aid to 3 Countries at Risk of Famine",
-   "titles": {
-    "en": "Ukraine Warns of a Black Sea ‘Hormuz’ as Attacks Threaten Food Aid to 3 Countries at Risk of Famine",
-    "ro": "Ucraina avertizează asupra apariției unui „Hormuz” al Mării Negre, în contextul în care atacurile pun în pericol ajutorul alimentar destinat a trei țări expuse riscului de foamete",
-    "bg": "Украйна предупреждава за „Хормуз“ в Черно море, тъй като атаките застрашават доставките на хранителна помощ за 3 държави, изложени на риск от глад"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aUzRYNl9vWWx6emZudGJTREtUaTRINVczbzIydnF6WTBpTHEyQTZxVzhRamhzN1NxQjkxMFBhZ19mMWFNU2tVWm9rQQ?oc=5",
-   "source": "Kyiv Post",
-   "published": "2026-11-27T16:20:48Z",
-   "fetched": "2026-11-27T18:03:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
    ],
    "places": [],
    "also": [],
