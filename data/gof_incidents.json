@@ -2113,6 +2113,34 @@
    "lat": 59.5675,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-636025354-20796",
+   "type": "COURSE_RU",
+   "t": "2026-12-09T10:00:05Z",
+   "mmsi": "636025354",
+   "imo": "9273351",
+   "name": "ETERNAL",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2593,
+   "lat": 59.9363,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-667002372-41592",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-09T10:00:05Z",
+   "mmsi": "667002372",
+   "imo": "9252967",
+   "name": "YVIKA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8567,
+   "lat": 59.7683,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
