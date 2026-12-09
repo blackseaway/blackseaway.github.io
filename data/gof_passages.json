@@ -1912,6 +1912,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-09T20:36:02Z",
+   "dir": "out",
+   "mmsi": "255915978",
+   "imo": "9460241",
+   "name": "STEN FJELL",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

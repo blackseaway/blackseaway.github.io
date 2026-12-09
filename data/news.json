@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:16:08Z",
+ "updated": "2026-12-09T20:35:43Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -45,32 +45,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0734447f9ae9",
-   "lang": "bg",
-   "title": "ДБ: След 7 атаки с дронове в Черно Море - предлагаме законова промяна за предотвратяване нападенията",
-   "titles": {
-    "bg": "ДБ: След 7 атаки с дронове в Черно Море - предлагаме законова промяна за предотвратяване нападенията"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjlyQ2NJTC1aQ0w5cXdTT3pEY3VlTVNuZmlvaUFxRmJGLVc5NnBOSWdfT1ZTbEVkM3VtRF9GdEg1RzZpb2FlYllHeXIwTWZtaGdyU0hsRUZYUkUxMXRLYkFaNUxUVV84WFE1Ym90cU9zNXFVbGVnSFdSbnRnRkh5bVhCdVNtSndLWFJ0Q1NoZEd4eW83a2ZXODZxTWFOb3Bpd2tFU3FrZWc0amNGX1BwZ3hhUHVrcWhsY3o0Mk4wbUw1TnI4S3NPNjhn?oc=5",
-   "source": "Фактор",
-   "published": "2026-12-09T14:57:35Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "BG VOICE",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0Jqc0R4VVFlVUZQWWFoSVNjbTROcmxGU0dEUG11YWxfZTN4bEpPd1liTkhCZGtzN2tNWGhMTGRQQXNXcDRZa1N2cmlaanBxWHdRM0ZqekxmMjZhOFMwT2pSUy01d2xrSWlaOXc5c01WMFZRVTQyTTR5LWlidVhXdEl5WjAzUXN2cWY2LVpfQk9LTmVxVk01cXpmazY3ODJNX3FlcllDNEZWeVJEeng1aHJOZG1UdDg?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -231,6 +205,40 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c96c3a7030d4",
+   "lang": "bg",
+   "title": "ДБ предлага законови промени, за да може армията да предотвратява атаки с дронове в Черно море",
+   "titles": {
+    "bg": "ДБ предлага законови промени, за да може армията да предотвратява атаки с дронове в Черно море",
+    "en": "The Defence Ministry is proposing legislative changes to enable the army to prevent drone attacks in the Black Sea",
+    "ro": "DB propune modificări legislative pentru ca armata să poată preveni atacurile cu drone în Marea Neagră"
+   },
+   "summary": "„Демократична България“ предлага законови промени, които да позволят на българските военни да унищожават дронове и безпилотни лодки, застрашаващи кораби в българската изключителна икономическа зона в ...",
+   "url": "https://bgvoice.com/db-predlaga-zakonovi-promeni-za-da-moje-armiiata-da-predotvratiava-ataki-s-dronove-v-cherno-more",
+   "source": "bgvoice",
+   "published": "2026-12-09T04:39:00Z",
+   "fetched": "2026-12-09T20:31:15Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/bulphoto6809826878f2abe1756dsc3618_179683786634-1200w.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.p22vL5x12Kqinqx6KQ7Hnw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Фактор",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjlyQ2NJTC1aQ0w5cXdTT3pEY3VlTVNuZmlvaUFxRmJGLVc5NnBOSWdfT1ZTbEVkM3VtRF9GdEg1RzZpb2FlYllHeXIwTWZtaGdyU0hsRUZYUkUxMXRLYkFaNUxUVV84WFE1Ym90cU9zNXFVbGVnSFdSbnRnRkh5bVhCdVNtSndLWFJ0Q1NoZEd4eW83a2ZXODZxTWFOb3Bpd2tFU3FrZWc0amNGX1BwZ3hhUHVrcWhsY3o0Mk4wbUw1TnI4S3NPNjhn?oc=5"
+    },
+    {
+     "source": "BG VOICE",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0Jqc0R4VVFlVUZQWWFoSVNjbTROcmxGU0dEUG11YWxfZTN4bEpPd1liTkhCZGtzN2tNWGhMTGRQQXNXcDRZa1N2cmlaanBxWHdRM0ZqekxmMjZhOFMwT2pSUy01d2xrSWlaOXc5c01WMFZRVTQyTTR5LWlidVhXdEl5WjAzUXN2cWY2LVpfQk9LTmVxVk01cXpmazY3ODJNX3FlcllDNEZWeVJEeng1aHJOZG1UdDg?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -609,7 +617,9 @@
    "lang": "bg",
    "title": "ДБ: След седем атаки с дронове в Черно Море предлагаме български военни да спират дроновете в ИИЗ",
    "titles": {
-    "bg": "ДБ: След седем атаки с дронове в Черно Море предлагаме български военни да спират дроновете в ИИЗ"
+    "bg": "ДБ: След седем атаки с дронове в Черно Море предлагаме български военни да спират дроновете в ИИЗ",
+    "en": "DB: Following seven drone attacks in the Black Sea, we propose that the Bulgarian armed forces intercept the drones in the EEZ",
+    "ro": "DB: După șapte atacuri cu drone în Marea Neagră, propunem ca militarii bulgari să oprească dronele în zona de interes strategic"
    },
    "summary": "„Демократична България“ предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в изключителната икономическа зона на България в Черно море. Само ...",
    "url": "https://taralej.bg/politika/db-sled-sedem-ataki-s-dronove-v-cherno-more-predlagame-balgarski-voenni-da-spirat-dronovete-v-iiz",
@@ -1324,6 +1334,10 @@
     {
      "source": "БТА",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDhLVVRTLW9VeGhNWXJEQUh1aVJ4TGdDWnBlOUJQd3lVTGZpY3RDUGVHWFJhNU5KNi1TbVh1QTUxUDYxRURkMU54WFJURkI0SUpRMWJfZ3lqRnlMdHBXV0FLa0RYSzJXSDkxMjIzR01ueThWQ09JUzJSMHNtVVh2cW4ycnd2VFVmVWdteXZjN0tWZGpFQUVfTXhkTGRUVTAxcjJuQnM2ZUZ6SjlRUEZsT2J3ZTM?oc=5"
+    },
+    {
+     "source": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWxyaC1tampyejNpYmltcGZZSmtEaUVPZDNXSEZTRmFZR0JtVHd5UGp5NHZ4cks0U29zbmptM3ZGRFE0ZUwyanhjOThmQ3VhTHdycFA5U2hnNXFBbnpYWDVTM3ptUXN2QXZ4Q1pJX0VpNzdpUFVWUF9HMjc4TUtlc0p2d3FlX3d3dmc5eXhVTmdvLTQwWDBsVw?oc=5"
     }
    ],
    "img_tried": true,
@@ -3801,7 +3815,9 @@
    "lang": "bg",
    "title": "Русия е поразила в Черно море товарен кораб",
    "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб"
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
    },
    "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
    "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
@@ -5407,7 +5423,9 @@
    "lang": "en",
    "title": "Britain urges allies to crack down on Russia’s shadow oil fleet",
    "titles": {
-    "en": "Britain urges allies to crack down on Russia’s shadow oil fleet"
+    "en": "Britain urges allies to crack down on Russia’s shadow oil fleet",
+    "ro": "Marea Britanie îndeamnă aliații să ia măsuri dure împotriva flotei petroliere clandestine a Rusiei",
+    "bg": "Великобритания призовава съюзниците си да предприемат строги мерки срещу „сенчестия“ нефтен флот на Русия"
    },
    "summary": "Ed Miliband will press allies to do more against Russia's shadow fleet of tankers at a Coalition of the Willing meeting in Paris. The foreign secretary is expected to tell the gathering that more ...",
    "url": "https://nz.news.yahoo.com/britain-urges-allies-crack-down-090058217.html",
