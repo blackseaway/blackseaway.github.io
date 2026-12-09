@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:33:24Z",
+ "updated": "2026-12-09T03:27:45Z",
  "items": [
   {
    "id": "15b3e07afbf9",
@@ -19,6 +19,30 @@
    "fallback_image": "",
    "topics": [
     "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9a21996d336e",
+   "lang": "bg",
+   "title": "Атаката с дронове: Потопен кораб, спасени моряци, институциите на крак след инцидента в Черно море (ОБЗОР)",
+   "titles": {
+    "bg": "Атаката с дронове: Потопен кораб, спасени моряци, институциите на крак след инцидента в Черно море (ОБЗОР)",
+    "en": "The drone attack: A sunken ship, rescued sailors, and authorities on high alert following the incident in the Black Sea (OVERVIEW)",
+    "ro": "Atacul cu drone: o navă scufundată, marinari salvați, instituțiile în alertă după incidentul din Marea Neagră (RECAPITULARE)"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOODBhQ2dJemlDa25QRy1meGhpeDdSVGl0Z1EtLWlxZnJoWVBDWFlFcUw1RnMxVGdvendQMlNqaHVKalBFeVplUE5ScmpGU0ZfYkdaeXhUUmlhSkVFSzN2OUU5VENGRlFiYTQ1cTVGRDd6YnhwRjFiem9aTmpLVThsZGZnWXl0WUZQWGFIdVVpbTROdWM0b3FTdkItSWF4clBJV3JIenU4bmxoYWVXSTRlTVFoT2hKeFY0VjN4dEw5XzVPSm1pM2I4UDNqdG5FWEZBdjNlY0UtbjFYaUti?oc=5",
+   "source": "БНТ Новини",
+   "published": "2026-12-08T22:58:23Z",
+   "fetched": "2026-12-09T03:23:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
     "attacks",
     "shipping"
    ],
@@ -482,6 +506,29 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "dd9617086b7e",
+   "lang": "en",
+   "title": "Around 40 Countries Agree to Tighten Pressure on Russia’s Shadow Fleet.",
+   "titles": {
+    "en": "Around 40 Countries Agree to Tighten Pressure on Russia’s Shadow Fleet.",
+    "ro": "Aproximativ 40 de țări au convenit să intensifice presiunea asupra flotei „din umbră” a Rusiei.",
+    "bg": "Около 40 държави се споразумяха да засилят натиска върху „сенчестия флот“ на Русия."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1B6b3dYU1pUMWR4ckR4Y0d5TXMtY21jODM3MTVyNkE5ZFUzV1NaaFZoX0czc3BUWGpKUTFrc0hwMVBWS2lfSW11ajJIZ0p3WjBOOHdJWGVGZWQtRlQ4RjBUZklnbTg3bmQzZEhtRnl2SGJNRXRiYm9ZVFZ0dXVlU21QZnNRR1R0YjBKMG45a2TSAZgBQVVfeXFMUDAzc3laNTNBOXdZMGhoeEhLWGw3Yl9IdTNJWDlXUGRSNEtadUFDclF2N0ZCZFNha0hmZ2htUzRRa2NER0pSODloN0VreVVobjJRRm1JSnRBbVZRNGNjQ1VmbUw5UHFNY3VMRTYxMlpQam1pem9KMEU5Q3ZzVUlSQjdPakgwaktROUtWTGRpRUc3dXh6b1NVY2w?oc=5",
+   "source": "Ukraine Business News",
+   "published": "2026-12-07T23:10:17Z",
+   "fetched": "2026-12-09T03:23:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -2532,36 +2579,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-09T01:29:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -2922,6 +2939,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-09T03:23:21Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -4976,6 +5018,32 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1e8083a78598",
+   "lang": "ro",
+   "title": "Atacuri rusești asupra a două nave de marfă, lângă Odesa",
+   "titles": {
+    "ro": "Atacuri rusești asupra a două nave de marfă, lângă Odesa",
+    "en": "Russian attacks on two cargo ships near Odessa",
+    "bg": "Руски атаки срещу два товарни кораба край Одеса"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1loQmJyMkZuTFhpWmgtWXBQSHViN3VOZnZrZDlMMXc4STB6OVdROS1wSUVxa2RQN2ZENDBRTGdnV0dveTRNeThTMXpEV0JaanA2Wl9JbkN3VGpBWUM0QmxuTnhIT0VGUVVjVUtfUUFZQUc2dHN4ck90cWgwNTZNR0RqZ1ExaTdwdU9ubk44bHotU0E?oc=5",
+   "source": "TRUmedia.ro",
+   "published": "2026-12-03T07:55:00Z",
+   "fetched": "2026-12-09T03:23:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11272,99 +11340,6 @@
     "policy"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4d9c23d3bc00",
-   "lang": "en",
-   "title": "European wheat prices hit one-month high amid Black Sea shipping disruptions",
-   "titles": {
-    "en": "European wheat prices hit one-month high amid Black Sea shipping disruptions",
-    "ro": "Prețurile europene la grâu au atins cel mai ridicat nivel din ultima lună pe fondul perturbărilor din transportul maritim din Marea Neagră",
-    "bg": "Цените на пшеницата в Европа достигнаха едномесечен връх на фона на прекъсванията в корабоплаването по Черно море"
-   },
-   "summary": "European wheat futures climbed to their highest levels in a month on Friday as disruptions to Black Sea grain shipments amid the ...",
-   "url": "https://sana.sy/en/economic/2362458/",
-   "source": "Syrian Arab News Agency",
-   "published": "2026-11-27T15:01:00Z",
-   "fetched": "2026-11-28T10:56:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "صوت الإمارات",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTDRDSldDUDR0YkY4MlhlLVpmX2pzaENDbnk4TmNGRU5hSk13cVZzaEYwcmxGdzVpTkxNTHAwUDdiLVVadmdCU3VqX2ZYMjhkQmNtV2k3Z0FXc0UxbGxaSHJ2MlB3TjF1S29JWWdtWWhiemRaZ2lPSmUzMzJxMmx6ekV1VVZTa29Ta3N6OThZUDcxdFdYeFRMYjBvZzB0Q0xUNjd2ODZDVi02eXFoZEhrc19nWEczMERSZ0thelNIMmQ1T1lyWTJRSGhqak9MVjZVNWRCYmE3dFhrU0g3blNrSDh6WFJLQQ?oc=5"
-    },
-    {
-     "source": "وكالة سبأ",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmX19qc2V5cTNEb2lneUpPOW1jMkZ2WFpNVFQ1UUM5U2ozNUpBUnFTS3dVYTVfLXRvMW9OQmc5alpLR1BNTnNEcDI3ZkpwN2c5VDBtZUdaNGI?oc=5"
-    },
-    {
-     "source": "وكالة سبأ",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96cTBzbG0zbHBJUUlYWmp5RkZ6YXJmVjFrbUdMTW1ubWZTU3hrVHFUcTZESWh4RUh6Rjc4WFpsSU5QTVhqY1NmXzRQNjAyWFk?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "995fb8499966",
-   "lang": "en",
-   "title": "Odessa grain ships hit as Zelensky warns of a new massive Russian strike",
-   "titles": {
-    "en": "Odessa grain ships hit as Zelensky warns of a new massive Russian strike",
-    "ro": "Navele de transport de cereale din Odesa au fost lovite, în timp ce Zelenski avertizează asupra unui nou atac rus de amploare",
-    "bg": "Зърнопревозни кораби в Одеса са били ударени, докато Зеленски предупреждава за нов масивен руски удар"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHNMWDRTWFVxZzUwTjdEU1YwcDYtcVhGaFhMbkJFVWJkdVdVWTJ3ZlV1NzRxLWloRkU5dzQ1ZzNreExUYl9hSHh6czA4ZF9iM2RPWS1TQVNMZ3ROalBwYmdGVWhWSUxHc2k0YWtRdkV5MFF1Vzk4QVp6LXRQSjNyN1I5RHdRb1R1X3cwa3I5RQ?oc=5",
-   "source": "Il Politico Web",
-   "published": "2026-11-27T14:35:03Z",
-   "fetched": "2026-11-30T16:21:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4a0343c6229f",
-   "lang": "ro",
-   "title": "Tribunalul Constanța a deschis procedura generală a insolvenței împotriva HGM Port Logistics SRL, la cererea Euro River Transport SRL și Exim Banca Românească",
-   "titles": {
-    "ro": "Tribunalul Constanța a deschis procedura generală a insolvenței împotriva HGM Port Logistics SRL, la cererea Euro River Transport SRL și Exim Banca Românească",
-    "en": "The Constanța Court has opened general insolvency proceedings against HGM Port Logistics SRL, at the request of Euro River Transport SRL and Exim Banca Românească",
-    "bg": "Съдът в Констанца започна обща процедура по несъстоятелност срещу „HGM Port Logistics SRL“ по искане на „Euro River Transport SRL“ и „Exim Banca Românească“"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNc2NBNURSQ3JHRVhfNXJoS0pTVzZodm5Vd2ZOMWpnenhXVmo3ejVKREtTblA5dTM0YUFxQ0tKeXZaYThucXR4MmtHVERCVk1mWm5KVjBPblE4cm5mU2ZoaUhoaEgta0FMUFZZV2d6aExhZVptZXdSOGxBQkpkN21ZcEdvRFRmWFJXWG1ESmdrZnNDcU1tTldxOTI3bTNVbVlGOTlmaWpta1h6czlkVDFoZ2FnSzFfS1NzaVpqX0l3akp5MThGZDQ5czBPS2ZDVTRXZkE2MHJGNlROeTNwZWE3UmRRTEhLQmRRYlZMWGp6ZlEtdHQ0VWlyNFdlMGJ3cWg1ckVsNjhoSTlfNGZJVW5iT0tEN2tsdWJMRUNoeHl5WmZ6U0dVbV82ME4tSDhKb1hMVWdkREwwR3k?oc=5",
-   "source": "ZIUA de Constanta",
-   "published": "2026-11-27T14:17:00Z",
-   "fetched": "2026-11-27T15:04:17Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_checked": true
   }
