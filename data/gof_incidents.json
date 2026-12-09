@@ -2169,6 +2169,20 @@
    "lat": 59.5897,
    "detail": "no AIS for 110 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273128330-20796",
+   "type": "COURSE_RU",
+   "t": "2026-12-09T13:52:05Z",
+   "mmsi": "273128330",
+   "imo": "9337418",
+   "name": "TSIRKON",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1097,
+   "lat": 59.9118,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
