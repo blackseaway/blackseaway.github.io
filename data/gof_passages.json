@@ -1925,6 +1925,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-09T22:24:50Z",
+   "dir": "in",
+   "mmsi": "461001004",
+   "imo": "9630028",
+   "name": "PERLE",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

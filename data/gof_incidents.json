@@ -2197,6 +2197,20 @@
    "lat": 59.5361,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-461001004-1796855090",
+   "type": "ENTRY_RED",
+   "t": "2026-12-09T22:26:20Z",
+   "mmsi": "461001004",
+   "imo": "9630028",
+   "name": "PERLE",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.0895,
+   "lat": 59.6579,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~1 h",
+   "alert": true
   }
  ]
 }

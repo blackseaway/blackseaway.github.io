@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:35:43Z",
+ "updated": "2026-12-09T22:25:32Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -31,13 +31,63 @@
    "lang": "bg",
    "title": "ДБ иска законът да позволи на армията ни да сваля опасни дронове в Черно море",
    "titles": {
-    "bg": "ДБ иска законът да позволи на армията ни да сваля опасни дронове в Черно море"
+    "bg": "ДБ иска законът да позволи на армията ни да сваля опасни дронове в Черно море",
+    "en": "The Defence Ministry wants the law to allow our armed forces to shoot down dangerous drones in the Black Sea",
+    "ro": "DB dorește ca legea să permită armatei noastre să doboare dronele periculoase din Marea Neagră"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlRsTG5HQzVRby1fX2FGMElNdnd2UGh1dzhkWVdPdFozaEpENWdKa2w5R2UwVFRmZlRQcXkyR0xLQ2hPT3VHaWhiNVlxUmQ0ZnkwRzdnU1RZcW5pcEJGUlpYOU14YWZkYnhRLXZlWVZaWS1QQS12bGxMSENtQmU1ZldPTUNBMzRNRnpUdXVOU3ZRX0tmckdLazlJYXpUR1lPTVpLUHZ2VXpDbWFHMDBJ?oc=5",
    "source": "News.bg",
    "published": "2026-12-09T15:17:00Z",
    "fetched": "2026-12-09T15:49:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "af635cc80c9e",
+   "lang": "en",
+   "title": "Romania establishes advisory committee to develop Constanta port as Black Sea hub",
+   "titles": {
+    "en": "Romania establishes advisory committee to develop Constanta port as Black Sea hub",
+    "ro": "România înființează un comitet consultativ pentru dezvoltarea portului Constanța ca nod de transport al Mării Negre",
+    "bg": "Румъния създава консултативен комитет за превръщането на пристанището в Констанца в транспортен център на Черно море"
+   },
+   "summary": "Romania’s government has established an interinstitutional committee to coordinate proposals for expanding the Port of Constanta, attracting investment and strengthening its position as a regional ...",
+   "url": "https://dredgewire.com/romania-establishes-advisory-committee-to-develop-constanta-port-as-black-sea-hub/",
+   "source": "dredgewire",
+   "published": "2026-12-09T14:16:00Z",
+   "fetched": "2026-12-09T22:21:09Z",
+   "image": "https://dredgewire.com/wp-content/uploads/2024/05/Ro-Ro-terminal-at-Constanta-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9dPjwYxLXUK1-vhXW1Gl8w&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "696935ade9d2",
+   "lang": "bg",
+   "title": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да предотвратяваме нападенията",
+   "titles": {
+    "bg": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да предотвратяваме нападенията"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zR0d0RXlUSHF4eERoNWlZX0pTa1hiMFlFUE9YMm1IaW1sa0FLQkxZckY1RHRCazVER2E3Vk9vMzJ0ZTRFVzVaSllRaXZjQXFkVlhsZ3BRSFpCSTQ1YUlFaVlOajFvYzR5Z0NES0w4OA?oc=5",
+   "source": "Cross.bg",
+   "published": "2026-12-09T13:52:00Z",
+   "fetched": "2026-12-09T22:21:09Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -309,6 +359,32 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "394fe68509b1",
+   "lang": "bg",
+   "title": "Мерц се закани на руския сенчест флот в Балтийско море",
+   "titles": {
+    "bg": "Мерц се закани на руския сенчест флот в Балтийско море",
+    "en": "Merz has threatened the Russian shadow fleet in the Baltic Sea",
+    "ro": "Merz a amenințat flota rusă clandestină din Marea Baltică"
+   },
+   "summary": "Германският канцлер Фридрих Мерц обяви засилване на мерките срещу руския \"сенчест флот\" в района на Балтийско море през следващата година, съобщава ДПА. \"Искаме допълнително да увеличим честотата на ...",
+   "url": "https://news.bg/konflikti/merts-se-zakani-na-ruskiya-senchest-flot-v-baltiysko-more.html",
+   "source": "News.bg",
+   "published": "2026-12-09T00:44:00Z",
+   "fetched": "2026-12-09T22:21:09Z",
+   "image": "https://webnews.bg/uploads/images/36/8036/788036/1200x675.jpg?_=1795607895",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cWDKiGbI51iTtZT9eJYpvA&pid=News",
+   "topics": [
+    "energy"
    ],
    "places": [
     "baltic"
@@ -1232,6 +1308,32 @@
     "tuapse"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "3979f2d9ca2c",
+   "lang": "bg",
+   "title": "Когато Дунав пресъхва: Икономически щети, екологична криза и фалшиви новини",
+   "titles": {
+    "bg": "Когато Дунав пресъхва: Икономически щети, екологична криза и фалшиви новини",
+    "en": "When the Danube Runs Dry: Economic Damage, an Environmental Crisis and Fake News",
+    "ro": "Când Dunărea seacă: Pierderi economice, criză ecologică și știri false"
+   },
+   "summary": "На Дунав вече е спокойно и корабоплаването днес върви нормално, но доскоро цялата река беше един голям праг. През лятото и есента на 2026 г. втората най-дълга река в Европа на места заприлича на пясъч ...",
+   "url": "https://www.mediapool.bg/pulse/kogato-dunav-presahva-ikonomicheski-shteti-ekologichna-kriza-i-falshivi-novini/",
+   "source": "Mediapool.bg",
+   "published": "2026-12-08T00:01:00Z",
+   "fetched": "2026-12-09T22:21:09Z",
+   "image": "https://www.bing.com/th?id=ONUT.RcuQpNTEM_mOutT057RTEw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RcuQpNTEM_mOutT057RTEw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -3803,31 +3905,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-09T17:40:26Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -11254,104 +11331,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0ZVOXlrdjVuNHdYRjkwRkRUMzZ0bzM1dXdIMXdXanR1ZXdBNmN4TGp4Y3pMUlUzS0NMT3JRakVKTnd6SWRwTmZYb1pUbEtnQklCMjVFaC1mQ0J6cjJCUFJNNmo2NXJ6WjlVWnhreFIwX3cxc0Y0S3M0MG8xWTRsVkl3MUt2WVVEeENpUV9MT0dUOTdvS3ZNTjhRck92bUE5Q201Z2FQV3pJNU5WU05sZjVod0xIeWFxU293ZGpWWXhoUUFQVWdWVTNKWjdfaXZIZWlVaWdVakdlYzFf?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "9ce467a91ea2",
-   "lang": "ro",
-   "title": "Incident alarmant în Marea Neagră. Nave avariate de drone, ajunse periculos de aproape de litoralul românesc și bulgăresc",
-   "titles": {
-    "ro": "Incident alarmant în Marea Neagră. Nave avariate de drone, ajunse periculos de aproape de litoralul românesc și bulgăresc",
-    "en": "Alarming incident in the Black Sea. Ships damaged by drones have come dangerously close to the Romanian and Bulgarian coasts",
-    "bg": "Тревожен инцидент в Черно море. Кораби, повредени от дронове, се приближиха опасно близо до румънското и българското крайбрежие"
-   },
-   "summary": "Două nave lovite de drone în Marea Neagră au ajuns să pună probleme autorităților. Una a eșuat pe țărmul Bulgariei, după ce a luat foc în urma unui atac ucrainean. Cealaltă a fost adusă pe litoralul r ...",
-   "url": "https://www.euronews.ro/articole/incident-alarmant-in-marea-neagra-nave-avariate-de-drone-ajunse-periculos-de-apro",
-   "source": "Euronews România",
-   "published": "2026-11-28T15:18:00Z",
-   "fetched": "2026-11-29T11:55:50Z",
-   "image": "https://www.datocms-assets.com/43475/1795953209-nava-marea-neagra.png?auto=format&fit=max&w=1200",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xp_teYatAt8v_zwWLJ4v1Q&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a61ed5e55a2b",
-   "lang": "bg",
-   "title": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
-   "titles": {
-    "bg": "Русия порази товарен кораб с военни стоки за Украйна в Черно море",
-    "en": "Russia struck a cargo ship carrying military supplies for Ukraine in the Black Sea",
-    "ro": "Rusia a lovit în Marea Neagră o navă de marfă care transporta bunuri militare destinate Ucrainei"
-   },
-   "summary": "Руските военни са поразили товарен кораб в Черно море, за който твърдят, че е превозвал стоки с двойно предназначение за украинската армия. Това съобщи руското министерство на отбраната в публикация в ...",
-   "url": "https://skandal.bg/news/17960512115174/rusiya-porazi-tovaren-korab-s-voenni-stoki-za-ukrayna-v-cherno-more",
-   "source": "skandal.bg",
-   "published": "2026-11-28T15:01:00Z",
-   "fetched": "2026-11-28T15:54:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.IFU4SOJR-w8Q-d18MNib7w&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IFU4SOJR-w8Q-d18MNib7w&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "www.24chasa.bg",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Cb1NLNDdyUGZLVllXRTc3d0ZqaWRYV2JHRVVVVmVRakd6eTBMb1lIbnhlQ2hFUC1IeVZhd2JXMTJyNE0yQ2R6Z2JFdmxZN3FVU3I3TU0xenNKZUEyWTBlVWhlYw?oc=5"
-    },
-    {
-     "source": "Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3kwUUstTU53eHUtZ2djMEdTVVQ3SG1wZExRNHh5VHdwSXR5RjhYZUNyeWl5LXA1THVjdExJcmhMLUM0RkdTX3dGZjBzZjNzMWxlWmlDWWtmdWIyV3czeHlpSlJUS1NPdTVZcDBTOU9JN0pBMnhLcjItdlFkUXNXVVdfY01lbTBVLVFtRjBRZ3h4bHFDbjZRbTRxcHRXUXMtd00ta1dNejRncVpobWJURlRSU2UyTVN6SGVGcUM0RFp2Q2I5T216R3hDMHRybGJvWkE?oc=5"
-    },
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24026411"
-    },
-    {
-     "source": "marica.bg",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVgxM1VLS2ZDSFpTTGZiMjV3RUhPRXhVbGQ3Q3poM0k4TDB5VjUwT0FRX1o2RGt3ZHU4OXNQdDFBUk4zdlY4SUN6NnhpaUZMYno2YW1RaWZWQnYtTjlyQTU5SHU5Zi1YdC1qS2xvV2pRNXU3cVp4RGRrNnNFZHh6NHQyRWdERnc3UjZKOE05NEt3eUIxWll5Qkt30gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5"
-    },
-    {
-     "source": "Марица",
-     "url": "https://www.marica.bg/svqt/vzriv-v-cherno-more-rusiq-udari-korab-s-voenni-stoki-za-ukrayna"
-    },
-    {
-     "source": "Apa.az",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0gwUVgtRVo1MTRZam1YbnhhUldOdDk0VjM5dFNkY243VWxKdWE2bTRuNEh6bDVGcXRSaE1OS2VjRngzZV9KeWNUR1JlQ3BEUDF2V3d5NUVIM2ZYSnI4OG93MW9tcTBISFBuRzNrTTlNN2Z1Vy00aFJxb21DYjR1bGZqU1BJUDhwTEZnTE9LS3RqUV93cTJ2WWtmSmQ1NjMxX0lBMmVoYVZvRVdXeklGclZ5aWdwMmF6RjdnTUR2Z0xicHR5X0dYQjhIdlFaNlE?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
-   "id": "e114a14a65df",
-   "lang": "en",
-   "title": "Kyiv seeks Black Sea truce as Russia pushes oil demands",
-   "titles": {
-    "en": "Kyiv seeks Black Sea truce as Russia pushes oil demands"
-   },
-   "summary": "Ukraine has proposed a limited ceasefire in the Black Sea to restore safe navigation and agricultural exports, while awaiting Russia’s response, Foreign Minister Andrii Sybiha said on Friday.",
-   "url": "https://radiomoldova.md/p/90810",
-   "source": "radiomoldova",
-   "published": "2026-11-28T09:26:00Z",
-   "fetched": "2026-12-09T19:11:53Z",
-   "image": "https://storage.radiomoldova.md/images/b667e23e-a0b5-4655-abb7-f74866d0651c.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Pzh5_WcxUsewpboLcyYuwA&pid=News",
-   "topics": [
-    "policy",
-    "grain",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
