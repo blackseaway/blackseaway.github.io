@@ -1846,6 +1846,41 @@
    "name": "CHEM NEW YORK",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-09T15:53:17Z",
+   "dir": "in",
+   "mmsi": "538005401",
+   "imo": "9686883",
+   "name": "STI HACKNEY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-09T15:53:12Z",
+   "dir": "out",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-09T15:53:17Z",
+   "dir": "out",
+   "mmsi": "356083000",
+   "imo": "9067582",
+   "name": "LDR SAKINE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
