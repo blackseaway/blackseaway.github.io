@@ -1824,6 +1824,19 @@
    "name": "NEROLI",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-09T12:59:37Z",
+   "dir": "out",
+   "mmsi": "374780000",
+   "imo": "9318606",
+   "name": "ALPHA TEAM",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
