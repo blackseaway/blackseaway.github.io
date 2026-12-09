@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:00:42Z",
+ "updated": "2026-12-09T11:52:56Z",
  "items": [
   {
    "id": "9cd2ddb96fa6",
@@ -121,6 +121,55 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "766cf86aa012",
+   "lang": "bg",
+   "title": "NYT: Черно море вече е най-смъртоностният морски маршрут, ударите секват приходите на Украйна",
+   "titles": {
+    "bg": "NYT: Черно море вече е най-смъртоностният морски маршрут, ударите секват приходите на Украйна",
+    "en": "NYT: The Black Sea is now the deadliest maritime route; the attacks are cutting into Ukraine’s revenue",
+    "ro": "NYT: Marea Neagră este deja cea mai mortală rută maritimă, iar atacurile afectează veniturile Ucrainei"
+   },
+   "summary": "Заради бойните действия 10 милиона тона пшеница, достатъчни за изхранването на 44 милиона души, може да не достигнат до световните пазари ...",
+   "url": "https://blitz.bg/voinite/nyt-cherno-more-veche-e-nay-smartonostniyat-morski-marshrut-udarite-sekvat-prihodite-na-ukrayna_news1186428.html",
+   "source": "Блиц",
+   "published": "2026-12-08T15:23:00Z",
+   "fetched": "2026-12-09T11:48:54Z",
+   "image": "https://www.bing.com/th?id=ONUT.6trYihWXIz7tk2w3uT52WA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6trYihWXIz7tk2w3uT52WA&pid=News",
+   "topics": [
+    "attacks",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c6c22f644b53",
+   "lang": "ro",
+   "title": "Acasă • Energie • ASPES propune un pact energetic și militar la Marea Neagră. România ar urma să ceară UE să plătească protecția infrastructurii de gaze",
+   "titles": {
+    "ro": "Acasă • Energie • ASPES propune un pact energetic și militar la Marea Neagră. România ar urma să ceară UE să plătească protecția infrastructurii de gaze",
+    "en": "Home • Energy • ASPES proposes an energy and military pact in the Black Sea. Romania is set to ask the EU to pay for the protection of its gas infrastructure",
+    "bg": "Начало • Енергетика • ASPES предлага енергиен и военен пакт в Черно море. Румъния ще поиска от ЕС да поеме разходите за защитата на газопреносната инфраструктура"
+   },
+   "summary": "ASPES propune ca UE și statele partenere să finanțeze protecția infrastructurii de gaze din Marea Neagră, fără costuri suplimentare pentru bugetul României.",
+   "url": "https://economedia.ro/aspes-propune-un-pact-energetic-si-militar-la-marea-neagra-romania-ar-urma-sa-ceara-ue-sa-plateasca-protectia-infrastructurii-de-gaze.html",
+   "source": "Economedia.ro",
+   "published": "2026-12-08T15:12:00Z",
+   "fetched": "2026-12-09T11:48:54Z",
+   "image": "https://www.economedia.ro/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-10-at-18.49.22.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FudKY831YmuzmpsHJDWXFQ&pid=News",
+   "topics": [
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -821,6 +870,10 @@
     {
      "source": "News.ro",
      "url": "https://www.news.ro/social/mai-multe-nave-militare-si-un-elicopter-misiune-de-supraveghere-in-marea-neagra-si-pe-dunare-pentru-identificarea-si-neutralizarea-posibilelor-fragmente-de-drone-si-mine-marine-1922402408282026121423039148"
+    },
+    {
+     "source": "MediaFLUX.ro",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWRoZ1ZzU0lNd3FXR3JxSnpYazl6aElUX2xWUDUwcmREUTNvV0ZDclE4Q2FWbjBnX0hrNWxNMU9xU1YxSmtrc2xoTmgyZGNRREZES21rdTVwR1FDaXJ1clptOVdUeFJrQXBhTGFKYWdIdXl3TmU1RkFrN2ZYU2xqdXJ6TkRRMDdDZWZBM2V4QUVEN1BXNGs4blZhQm95d3d1akVFUmszTzdUN1ZBLVlyOGNmeEZHc0ZlanhNRXRFZzZpWjRTbEpBVGZ4U0JuQmVNb3BJQ2c4UzNsZmhpMXFsSkVqLXlaUDBzRUY4ak0zUQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -2092,6 +2145,29 @@
    "img_checked": true
   },
   {
+   "id": "60deb1e8856d",
+   "lang": "bg",
+   "title": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
+   "titles": {
+    "bg": "Родните рибари ограничават излизанията си заради дронове и мини в Черно море",
+    "en": "Local fishermen are limiting their trips due to drones and mines in the Black Sea",
+    "ro": "Pescarii locali își reduc ieșirile pe mare din cauza dronelor și a minelor din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZqa2MwbGp6bmdNNnRMUDhEUzJZcjJ2d1A2NVNadHFRYUtrcUljMUw2eW1LZjVFSlZ1X0xsMEdfZVlmdS1DSmItZzByR1psb25GMmZzZHpRVjdwSFNVUk1CWHUyV0UwakJtSTJ5SzdCTlczMDFGT0hxTnE0YTc5SmE0SVZKUlpJakVYbWVNcFVVT3dGVjFOZEx1N3lNMkRiaUNvYVRGbWpKcDVPNi05aU5aVlYyVEE?oc=5",
+   "source": "Fakti.bg",
+   "published": "2026-12-06T05:37:00Z",
+   "fetched": "2026-12-09T11:48:54Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "42f42f92f187",
    "lang": "bg",
    "title": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
@@ -2703,36 +2779,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-09T07:56:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Днес България",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGR5d196TWpUV3NwdV9senZmaUlwMkh4MmJ1TDNBYnFQTlVFeTZpWnVTSTZNSUxZcmpFVDJhWWhaTnpCTDZFdjZWZkh2bTA1VmEzQXBSSzhqeFJWczRZbGE2c3VPdS1ycmtWQktHZjNERFpvVnNiVHU5bEoxX052djJ2Y2trQ25wTXlJYW1aVzQzQXhIUHVOaG04Vm5uZ3VHbjVoTlVyTU80UTZ0UzBBS1l5aURZbXRCVEp4ZEoxU0QyYWJpTmtQNzcybWxxdGNxVHB3WlRXY1ZxTHc4VFdiQTJma3NHaVpOR3lBY0NqeWNGUXlGMkZYbndsTktLZDVIdzRzUU9XcndYY201dmVmNDFYY2hDWUJxR055QWc0azVRQ3hRcU5OR3JtWkg4ZWViV1RrMUtjLTllZ0RxSGN5OGdMQWU4cUE?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -11292,56 +11338,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7b31c89985d9",
-   "lang": "en",
-   "title": "Russia seeks to bring oil shipments under proposed Black Sea ceasefire",
-   "titles": {
-    "en": "Russia seeks to bring oil shipments under proposed Black Sea ceasefire",
-    "ro": "Rusia urmărește să includă transporturile de petrol în cadrul armistițiului propus pentru Marea Neagră",
-    "bg": "Русия се стреми да включи доставките на петрол в предложеното примирие в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmNOTGg4LWZRVmtLZDNkVmFwXzd6aUNMbGJ2RlJpWEpJbk92WnNGRnhTdEFiV2JtR3FYR3hxTlIzcHZrbzEzT3RPOTZ0Rml1elpHZmhjWHNLNG43aVEyV3FrVHlCazdNSm5hVHlMZnU0N3lqTFFOXzZVMUxlUFU0SGJvWG5OUkhoY28wcjIweHRwRHZLamdHd3Y1NGRhNElkWWNzNi1aak1rSkV4TFpRanJxTU9qTFMzcm40b2l1cmRzdw?oc=5",
-   "source": "Business Upturn",
-   "published": "2026-11-27T16:02:46Z",
-   "fetched": "2026-11-27T16:11:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9af65b3e210f",
-   "lang": "ro",
-   "title": "COREMAR pierde un nou proces cu Portul Constanța",
-   "titles": {
-    "ro": "COREMAR pierde un nou proces cu Portul Constanța",
-    "en": "COREMAR loses yet another court case against the Port of Constanța",
-    "bg": "COREMAR губи поредно дело срещу пристанището в Констанца"
-   },
-   "summary": ". Tribunalul a respins cererea de rejudecare solicitată de compania de remorcare maritimă Litigiile dintre Compania de Remorcare Maritimă COREMAR SA și Compania Națională Administrația Porturilor Mari ...",
-   "url": "https://focuspress.ro/coremar-pierde-un-nou-proces-cu-portul-constanta-22af1fe7a/",
-   "source": "FocusPress",
-   "published": "2026-11-27T16:00:00Z",
-   "fetched": "2026-11-28T01:22:46Z",
-   "image": "https://www.bing.com/th?id=ONUT.3wU5vUv2PWjz_CfmPn_glw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3wU5vUv2PWjz_CfmPn_glw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
