@@ -10,6 +10,9 @@ draft: false
 ---
 <p class="note">Hogland and the routes of shuttle and export tankers. Schematic map: Black Sea Way.</p>
 
+<img src="/assets/uploads/2026-12-09-hogland-sar-tankers.jpg" alt="Satellite radar image of Hogland island with two tankers off its eastern shore" style="display:block;width:100%;max-width:620px;margin:12px auto 4px;background:#000">
+<p class="note" style="text-align:center">Satellite radar (SAR) image: two tankers preparing for a ship-to-ship oil transfer off the eastern shore of Hogland. The bright spots to the right of the island are the ships.</p>
+
 In the eastern Gulf of Finland, a few dozen kilometres from Finnish and Estonian territorial waters, one of the most convenient logistics hubs of Russia's shadow fleet has taken shape. Off the eastern coast of **Hogland** (Finnish: Suursaari), sanctioned tankers wait in roadstead and transfer oil from ship to ship (STS). They hide these moves behind false AIS transponder data.
 
 The risks to the fragile Baltic ecosystem are serious, yet Russia keeps expanding the practice. The reason is simple: Moscow knows exactly where international maritime law draws its limits. Neither Finnish nor Estonian authorities have the tools to physically stop the transfers.
