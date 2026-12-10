@@ -1991,6 +1991,37 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-10T05:57:14Z",
+   "dir": "in",
+   "mmsi": "613425603",
+   "imo": "9263198",
+   "name": "FEI YUN HE",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-10T05:57:20Z",
+   "dir": "out",
+   "mmsi": "273121920",
+   "imo": "9290335",
+   "name": "DOZOR",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T05:57:23Z",
+   "dir": "in",
+   "mmsi": "636022888",
+   "imo": "9376828",
+   "name": "ATLAS STAR",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

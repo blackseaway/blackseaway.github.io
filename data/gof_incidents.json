@@ -2281,6 +2281,20 @@
    "lat": 59.9659,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-613425603-1796882234",
+   "type": "ENTRY_RED",
+   "t": "2026-12-10T05:57:51Z",
+   "mmsi": "613425603",
+   "imo": "9263198",
+   "name": "FEI YUN HE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3071,
+   "lat": 59.5316,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }
