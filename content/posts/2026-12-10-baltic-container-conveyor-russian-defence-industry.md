@@ -7,9 +7,6 @@ image: assets/uploads/2026-12-10-baltic-container-conveyor-newnew-star-2.jpg
 kind: analysis
 draft: false
 ---
-<img src="/assets/uploads/2026-12-10-baltic-container-conveyor-newnew-star-2.jpg" alt="The container ship NewNew Star 2 at a container terminal in St Petersburg" style="width:100%;border-radius:8px">
-<p class="note">NewNew Star 2, a container ship of China's NewNew Shipping Line, at a terminal in St Petersburg. Photo: open sources.</p>
-
 Western sanctions in the Baltic mostly target the "shadow fleet": tankers that carry Russian oil out of Primorsk and Ust-Luga. But ships also move through the Gulf of Finland in the opposite direction. Every week, container ships sail between Finland and Estonia, two NATO members, into Russian ports. Their containers carry, among other things, goods that Russian weapons plants depend on: machine tools, electronics, industrial components and chemicals.
 
 ## Two hubs on the gulf
@@ -64,4 +61,4 @@ The same civilian traffic also hides openly military logistics. Ships of Oboronl
 
 Sanctions in the Baltic still focus mainly on oil tankers. Container imports into St Petersburg and Ust-Luga remain a quieter supply line for Russia's arms industry. Closing it would need more targeted measures: sanctions on the specific shipping lines and terminals that carry this cargo, and tighter export control over Western machine tool makers' subsidiaries and distributors in Asia and Turkey.
 
-<p class="note">This analysis is based on open sources and on a text prepared by the Black Sea Way team. Customs figures cover 2023 and January–July 2024, the latest period with detailed public analysis.</p>
+<p class="note">This analysis is based on open sources and on a text prepared by the Black Sea Way team. Customs figures cover 2023 and January–July 2024, the latest period with detailed public analysis. Cover photo: NewNew Star 2, a container ship of China's NewNew Shipping Line, at a terminal in St Petersburg (open sources).</p>
