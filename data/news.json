@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:07:09Z",
+ "updated": "2026-12-10T09:51:09Z",
  "items": [
   {
    "id": "257fc0c64f18",
@@ -226,6 +226,29 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9fee9641cb5a",
+   "lang": "bg",
+   "title": "Велислава Петрова: Сигурността в Черно море е нашият акцент при преговори за край на войната в ...",
+   "titles": {
+    "bg": "Велислава Петрова: Сигурността в Черно море е нашият акцент при преговори за край на войната в ...",
+    "en": "Velislava Petrova: Security in the Black Sea is our priority in the negotiations to end the war in ..."
+   },
+   "summary": "България ще настоява ЕС да постави сигурността в Черно море на преден план при преговори за край на войната в Украйна. Това стана ясно от думите на външния министър Велислава Петрова - Чамова на форум ...",
+   "url": "https://taralej.bg/politika/velislava-petrova-sigurnostta-v-cherno-more-e-nashiqt-akcent-pri-pregovori-za-kray-na-voynata-v-ukrayna",
+   "source": "taralej",
+   "published": "2026-12-09T13:17:00Z",
+   "fetched": "2026-12-10T09:47:30Z",
+   "image": "https://taralej.bg/static/images/articles/2026/12/10/70249/1280-720-43833da7-eff7-416a-9be4-438a4f57e1ce.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.KEAq2Idrxc66L_kU-bN-9A&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -2336,6 +2359,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/politica/2026/12/07/x--1620073"
+    },
+    {
+     "source": "ActiveNews",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazFJcWhjSWdBb3Y3NGNlaVhfc2RMeGswVWJJRTlva0pKU0NpYTJlWm5ENlRGUmRaQ0lUbW9VWnM0S0c1enN6YTFsOHNheWpjcWxnTHZHcUp5QUxZbTFYdTY0Mk5VN19UeS1kaVFnQ0hONDZkWmhnY2NERUtqSmZRUThoTDRpOW0zSmZ1SGlBRmlYMFFHWGIyMERhVWNZM0dTS2QtVU5oOU9qVnZYaHpqdWNGMUdsSkp6VmFtQVk4eGF3Nko3R1pKNzN2Zw?oc=5"
     }
    ],
    "img_tried": true,
@@ -3753,7 +3780,8 @@
    "lang": "bg",
    "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
    "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област"
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMm5JLUFHM0phTDl0RFZ1OWUyS2o2Uy1HcFlQOWY4QjFrSHo1YlhockFmMkVybTc4cjMya1lzaV9NeUxRRzF0UkszamZzeXB6TGJNUktLOTlPeC1kM1dlREdwWDNhSlFPUDV3UHRYcE5mYmdQcG1UY0ZxTlVjLW1NY1VsTmNGZlRfYlhlYnkzQk10LVpyYm96b2Z3eVZ3dGYwSDRsaVo0NEc2LWYxY1huN0lhUlJZYk9TZ3Q0T1ljaGgxUXpPbWVJZmNocmVsR09Za0hVLXE3TmxzWkVKTVZzOW9MTGRRVlhYejZleWI3SjdDV1pob3BhbVZHOFVDOC1WaGlnalUxUG9idnlFUWpYNzlsN2tEdUg3XzZfRjBXZ1cxQUJXaTUwYXVyRVY2cGFsdy1FT0k4WWhuQzhmLW5QazVpMEtDOWVwOUZr?oc=5",
@@ -4132,31 +4160,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-10T09:02:48Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -11154,6 +11157,29 @@
    "img_checked": true
   },
   {
+   "id": "4ad06cd53356",
+   "lang": "en",
+   "title": "Russian Drones Strike Ukrainian Defense Facilities, Power Substations and Black Sea Cargo Ship",
+   "titles": {
+    "en": "Russian Drones Strike Ukrainian Defense Facilities, Power Substations and Black Sea Cargo Ship"
+   },
+   "summary": "Russia reports drone strikes on Ukrainian defense facilities, power substations and a Black Sea cargo vessel allegedly involved in transporting military supplies.",
+   "url": "https://voennoedelo.com/en/posts/id22829-russia-strikes-ukrainian-defense-and-energy-facilities",
+   "source": "Voennoe Delo",
+   "published": "2026-11-29T12:01:00Z",
+   "fetched": "2026-12-10T09:47:30Z",
+   "image": "https://voennoedelo.com/uploads/en_materials/big/5kflv5rNbCc7TiDXDkjw.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.nbF9M_GGjKbjn7KBPVyQMQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c27efcf2e0a0",
    "lang": "ro",
    "title": "Alertă în Marea Neagră: Un petrolier din „flota fantomă” a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în mare",
@@ -11348,38 +11374,6 @@
     "gulf-of-finland"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e99cab5e892e",
-   "lang": "bg",
-   "title": "Още един кораб потопен в Черно море",
-   "titles": {
-    "bg": "Още един кораб потопен в Черно море",
-    "en": "Yet another ship sunk in the Black Sea",
-    "ro": "Încă o navă scufundată în Marea Neagră"
-   },
-   "summary": "Руските сили поразиха през нощта логистичния център „Мирс“ в Одеса, който е бил използван за съхранение на военни товари. Руски дронове са поразили товарен кораб в Черно море, на 93 км югозападно от О ...",
-   "url": "https://filternews.bg/osthe-edin-korab-potopen-v-cherno-more/",
-   "source": "filternews",
-   "published": "2026-11-29T03:00:00Z",
-   "fetched": "2026-11-29T11:55:50Z",
-   "image": "https://filternews.bg/wp-content/uploads/2026/11/rusiya.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TU0yJaL2Ic3K0QY317coAQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Vesti.bg",
-     "url": "https://www.vesti.bg/sviat/rusiia-udari-oshte-edin-tovaren-korab-v-cherno-more-6277776"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
