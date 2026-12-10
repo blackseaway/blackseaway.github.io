@@ -2323,6 +2323,34 @@
    "lat": 59.8407,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273342810-1796911171",
+   "type": "ENTRY_RED",
+   "t": "2026-12-10T14:01:03Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3313,
+   "lat": 59.5286,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273342810-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T14:01:03Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3313,
+   "lat": 59.5286,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

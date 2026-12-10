@@ -2044,6 +2044,50 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-10T13:59:23Z",
+   "dir": "out",
+   "mmsi": "311002013",
+   "imo": "9241683",
+   "name": "QUOTA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T13:59:31Z",
+   "dir": "in",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-10T13:59:28Z",
+   "dir": "in",
+   "mmsi": "636021459",
+   "imo": "9360972",
+   "name": "ADMIRAL STAR",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-10T13:59:30Z",
+   "dir": "out",
+   "mmsi": "273123540",
+   "imo": "9472634",
+   "name": "GESSONIT",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
