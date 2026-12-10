@@ -22,7 +22,8 @@ from common import (CONFIG, DATA, has_any, http_request, iso, load_json, normali
 from translate import Translator
 
 NEWS_FILE = DATA / "news.json"
-GN = {"en": ("en-US", "US", "US:en"), "ro": ("ro", "RO", "RO:ro"), "bg": ("bg", "BG", "BG:bg")}
+GN = {"en": ("en-US", "US", "US:en"), "ro": ("ro", "RO", "RO:ro"), "bg": ("bg", "BG", "BG:bg"),
+      "fi": ("fi", "FI", "FI:fi"), "et": ("et", "EE", "EE:et"), "lt": ("lt", "LT", "LT:lt")}
 MAX_FETCH_AGE = dt.timedelta(days=14)
 
 
@@ -478,20 +479,26 @@ def translate_missing(items: list[dict], langs: list[str], per_run: int) -> int:
     if tr.disabled_reason:
         print(f"[deepl] translation skipped: {tr.disabled_reason}")
         return 0
-    # stories with pictures go to the featured block and sections, so translate them first
-    todo = [i for i in sorted(items, key=lambda i: (bool(i.get("image")), i["published"]), reverse=True)
-            if any(lang not in i["titles"] for lang in langs)][:per_run]
+    # stories with pictures go to the featured block and sections, so translate them first;
+    # core languages (EN/RO/BG) get their slots before the languages added later (FI/ET/LT)
+    core = [l for l in langs if l in tr.core]
+    extra = [l for l in langs if l not in tr.core]
+    ranked = sorted(items, key=lambda i: (bool(i.get("image")), i["published"]), reverse=True)
     done = 0
-    for target in langs:
-        batch = [i for i in todo if target not in i["titles"]]
-        for src in {i["lang"] for i in batch}:
-            group = [i for i in batch if i["lang"] == src]
-            res = tr.translate([i["title"] for i in group], target, source=src)
-            if res is None:
-                continue
-            for i, t in zip(group, res):
-                i["titles"][target] = t
-                done += 1
+    for group_langs in (core, extra):
+        if not group_langs:
+            continue
+        todo = [i for i in ranked if any(lang not in i["titles"] for lang in group_langs)][:per_run]
+        for target in group_langs:
+            batch = [i for i in todo if target not in i["titles"] and i["lang"] != target]
+            for src in {i["lang"] for i in batch}:
+                group = [i for i in batch if i["lang"] == src]
+                res = tr.translate([i["title"] for i in group], target, source=src)
+                if res is None:
+                    continue
+                for i, t in zip(group, res):
+                    i["titles"][target] = t
+                    done += 1
     tr.save()
     print(f"[deepl] translated {done} headlines, used this month ≈ {tr.used()} chars")
     return done

@@ -4,6 +4,7 @@
 {% set title = v.title %}
 {% set description = v.summary %}
 {% set og_type = 'article' %}
+{% if v.untranslated %}{% set robots = 'noindex, follow' %}{% endif %}
 {% block meta_extra %}
 <meta property="article:published_time" content="{{ post.date.isoformat() }}T08:00:00Z">
 <meta property="article:modified_time" content="{{ post.modified }}">

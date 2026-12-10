@@ -54,7 +54,7 @@
   <nav class="wrap main-nav" aria-label="Main">
     <a href="{{ url(nav_lang ~ '/') }}" {% if page_id=='home' %}aria-current="page"{% endif %}>{{ t.nav_home }}</a>
     <a href="{{ url(nav_lang ~ '/news.html') }}" {% if page_id=='news' %}aria-current="page"{% endif %}>{{ t.nav_news }}</a>
-    <a href="{{ url(nav_lang ~ '/topics/') }}" {% if page_id=='topics' %}aria-current="page"{% endif %}>{{ t.nav_topics }}</a>
+    <a href="{{ url(nav_lang ~ '/statements.html') }}" {% if page_id=='statements' %}aria-current="page"{% endif %}>{{ t.nav_statements }}</a>
     <a href="{{ url(nav_lang ~ '/articles/') }}" {% if page_id=='articles' %}aria-current="page"{% endif %}>{{ t.nav_articles }}</a>
     <a class="nav-hl" href="{{ url(nav_lang ~ '/gulf-of-finland.html') }}" {% if page_id=='gof' %}aria-current="page"{% endif %}>{{ t.nav_gof }}</a>
     <a href="{{ url(nav_lang ~ '/stats.html') }}" {% if page_id=='stats' %}aria-current="page"{% endif %}>{{ t.nav_stats }}</a>
@@ -81,6 +81,11 @@
       <ul class="plain-links">
         <li><a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a></li>
         <li><a href="{{ url(nav_lang ~ '/contact.html') }}">{{ t.contact_title }}</a></li>
+      </ul>
+      <h3 class="mt">{{ t.nav_topics }}</h3>
+      <ul class="plain-links">
+        <li><a href="{{ url(nav_lang ~ '/topics/') }}">{{ t.topics_title }}</a></li>
+        <li><a href="{{ url(nav_lang ~ '/incidents.html') }}">{{ t.incidents_short }}</a></li>
       </ul>
     </div>
     <div>

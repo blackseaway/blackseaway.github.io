@@ -1,4 +1,4 @@
-"""Build the static site into _site/ (EN / RO / BG).
+"""Build the static site into _site/ (EN / RO / BG / FI / ET / LT).
 
 python scripts/build.py           build with DeepL translation of articles (if key present)
 python scripts/build.py --offline build without calling DeepL
@@ -48,13 +48,15 @@ def load_posts(cfg: dict) -> list[dict]:
     manual = {}  # (slug, lang) -> file for hand-made translations like 2026-11-25-x.ro.md
     originals = []
     for f in files:
-        m = re.match(r"^(.*)\.(en|ro|bg)$", f.stem)
+        m = re.match(r"^(.*)\.(" + "|".join(langs) + r")$", f.stem)
         if m:
             manual[(m.group(1), m.group(2))] = f
         else:
             originals.append(f)
     tr_cache = load_json(POST_TR_FILE, {}) or {}
     translator = None
+    core = set(cfg.get("core_languages") or langs)
+    extra_days = int(cfg["news"].get("extra_translate_post_days", 21))
     posts = []
     for f in originals:
         meta, body = read_md(f)
@@ -92,9 +94,11 @@ def load_posts(cfg: dict) -> list[dict]:
                 continue
             key = f"{slug}:{lang}"
             cached = tr_cache.get(key)
+            # older posts are not machine-translated into the languages added later (DeepL budget)
+            recent = lang in core or (dt.date.today() - date).days <= extra_days
             if not cached or cached.get("hash") != digest:
                 cached = None
-                if not OFFLINE:
+                if not OFFLINE and recent:
                     if translator is None:
                         from translate import Translator
                         translator = Translator()
@@ -185,6 +189,26 @@ def load_incidents(cfg: dict, tr: _Tr) -> list[dict]:
                 if got:
                     desc[lang] = got[0][0]
         out.append(dict(inc, description=desc))
+    return out
+
+
+def load_statements(cfg: dict, tr: _Tr) -> list[dict]:
+    """Official statements (data/statements.json): summary and role written in English, translated automatically."""
+    data = (load_json(DATA / "statements.json", {}) or {}).get("statements", [])
+    out = []
+    for s in sorted(data, key=lambda x: x.get("date", ""), reverse=True):
+        summary, role = dict(s.get("summary") or {}), dict(s.get("role") or {})
+        auto = {}
+        for lang in cfg["languages"]:
+            if summary.get(lang) or not summary.get("en"):
+                continue
+            got = tr.get(f"st:{s['id']}:{lang}", "en", lang, [summary["en"], role.get("en", "")])
+            if got:
+                summary[lang] = got[0][0]
+                if not role.get(lang):
+                    role[lang] = got[0][1]
+                auto[lang] = True
+        out.append(dict(s, summary=summary, role=role, auto=auto, day=dt.date.fromisoformat(s["date"][:10])))
     return out
 
 
@@ -325,7 +349,8 @@ def make_env(cfg, i18n):
              "url": cfg["base_url"] + "/", "logo": {"@type": "ImageObject", "url": cfg["base_url"] + "/assets/logo.jpg",
                                                   "width": 600, "height": 600},
              "email": cfg.get("contact_email", ""), "sameAs": [x["url"] for x in cfg.get("social", [])],
-             "areaServed": ["Black Sea", "Romania", "Bulgaria", "Ukraine", "Türkiye", "Georgia"]},
+             "areaServed": ["Black Sea", "Romania", "Bulgaria", "Ukraine", "Türkiye", "Georgia",
+                             "Baltic Sea", "Gulf of Finland", "Finland", "Estonia", "Lithuania"]},
             {"@type": "WebSite", "@id": cfg["base_url"] + "/#website", "name": cfg["name"], "url": cfg["base_url"] + "/",
              "inLanguage": cfg["languages"], "publisher": {"@id": cfg["base_url"] + "/#org"}},
         ],
@@ -436,11 +461,24 @@ def localize_images(items: list[dict]) -> None:
 def build():
     cfg = site_config()
     i18n = load_json(CONFIG / "i18n.json")
-    # Finnish and Estonian exist only for the Gulf of Finland monitor: everything else falls back to English
-    gof_only = [l for l in ("fi", "et") if l in i18n]
-    for l in gof_only:
-        i18n[l] = {**i18n["en"], **i18n[l], "gof": {**i18n["en"]["gof"], **i18n[l].get("gof", {})}}
+    # any interface text missing in a language falls back to English
+    for l in cfg["languages"]:
+        base_en = i18n["en"]
+        mine = i18n.setdefault(l, {})
+        merged = {**base_en, **mine}
+        for k, v in base_en.items():
+            if isinstance(v, dict):
+                merged[k] = {**v, **(mine.get(k) or {})}
+                if k == "gof":
+                    for kk, vv in v.items():
+                        if isinstance(vv, dict):
+                            merged[k][kk] = {**vv, **((mine.get(k) or {}).get(kk) or {})}
+        i18n[l] = merged
     sources = load_json(CONFIG / "sources.json")
+    # place and port names: English when a language has no name of its own
+    for p in sources["places"]:
+        for l in cfg["languages"]:
+            p["names"].setdefault(l, p["names"]["en"])
     news = load_json(DATA / "news.json", {"updated": None, "items": []})
     indicators = [i for i in (load_json(DATA / "indicators.json", {}) or {}).get("indicators", [])
                   if i.get("published")]
@@ -448,6 +486,9 @@ def build():
     weather = load_json(DATA / "weather.json", {}) or {}
     safety = load_json(CONFIG / "safety.json", {}) or {}
     ports_cfg = (load_json(CONFIG / "ports.json", {}) or {}).get("ports", [])
+    for p in ports_cfg:
+        for l in cfg["languages"]:
+            p["names"].setdefault(l, p["names"]["en"])
     items = news["items"]
     today = dt.date.today().isoformat()
     pins = [p for p in (load_json(CONFIG / "pinned.json", {}) or {}).get("items", [])
@@ -460,6 +501,7 @@ def build():
     hub_tr = _Tr()
     hubs = load_hubs(cfg, hub_tr)
     incidents = load_incidents(cfg, hub_tr)
+    statements = load_statements(cfg, hub_tr)
     hub_tr.save()
     gof_cfg = load_json(CONFIG / "gof.json", {}) or {}
     stats = compute_stats(items, sources)
@@ -522,8 +564,12 @@ def build():
             render("topic.html", f"topics/{h['slug']}.html", lang, hub=h, v=h["versions"][lang],
                    news=[news_view(i, lang) for i in rel[:20]], port=ports_by_id.get(h.get("port")),
                    others=[o for o in hubs if o["slug"] != h["slug"]], **common_ctx)
-        render("gof.html", "gulf-of-finland.html", lang, gof_weights=gof_cfg.get("weights", {}),
-               langs=cfg["languages"] + gof_only, **common_ctx)
+        render("gof.html", "gulf-of-finland.html", lang, gof_weights=gof_cfg.get("weights", {}), **common_ctx)
+        st_countries = sorted({c for s in statements for c in s.get("countries", [])},
+                              key=lambda c: i18n[lang]["countries"].get(c, c))
+        render("statements.html", "statements.html", lang, statements=statements, st_countries=st_countries,
+               news=[news_view(i, lang) for i in items if "policy" in i["topics"]][:20],
+               posts_by_slug={p["slug"]: p for p in posts}, hubs=hubs, **common_ctx)
         render("incidents.html", "incidents.html", lang, incidents=incidents,
                news=[news_view(i, lang) for i in items if "attacks" in i["topics"]][:15], hubs=hubs, **common_ctx)
 
@@ -532,11 +578,8 @@ def build():
     write(OUT / "404.html", env.get_template("404.html").render(t=i18n["en"], lang="en", path=""))
     write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/thanks.html\n"
                               f"Sitemap: {cfg['base_url']}/sitemap.xml\nSitemap: {cfg['base_url']}/news-sitemap.xml\n")
-    for l in gof_only:
-        render("gof.html", "gulf-of-finland.html", l, gof_weights=gof_cfg.get("weights", {}),
-               langs=cfg["languages"] + gof_only, nav_lang="en", news_updated=news.get("updated"))
     gof_build(cfg, i18n)
-    extra_pages = [("gulf-of-finland.html", news.get("updated"), "hourly", "0.9"), ("topics/", news.get("updated"), "daily", "0.8"), ("incidents.html", news.get("updated"), "daily", "0.8")]
+    extra_pages = [("gulf-of-finland.html", news.get("updated"), "hourly", "0.9"), ("statements.html", news.get("updated"), "daily", "0.9"), ("topics/", news.get("updated"), "daily", "0.8"), ("incidents.html", news.get("updated"), "daily", "0.8")]
     extra_pages += [(f"topics/{h['slug']}.html", news.get("updated"), "hourly", "0.9") for h in hubs]
     write(OUT / "sitemap.xml", sitemap_xml(cfg, posts, news.get("updated"), extra=extra_pages))
     write(OUT / "news-sitemap.xml", news_sitemap_xml(cfg, posts))
@@ -611,13 +654,18 @@ def sitemap_xml(cfg, posts, news_updated, only=None, extra=None) -> str:
     pages = [("", now, "hourly", "1.0"), ("news.html", now, "hourly", "0.9"),
              ("stats.html", now, "daily", "0.7"), ("articles/", now, "daily", "0.8"),
              ("about.html", None, "monthly", "0.4"), ("contact.html", None, "yearly", "0.3")]
-    pages += [(f"articles/{p['slug']}.html", p["modified"], "weekly", "0.8") for p in posts]
-    pages += extra or []
+    pages = [pg + (langs,) for pg in pages]
+    # an article is listed only in the languages it actually exists in (untranslated copies are noindex)
+    pages += [(f"articles/{p['slug']}.html", p["modified"], "weekly", "0.8",
+               [l for l in langs if not p["versions"][l]["untranslated"]]) for p in posts]
+    pages += [pg + (langs,) for pg in (extra or [])]
     out = []
-    for path, lastmod, freq, prio in pages:
-        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{base}/{l}/{path}"/>' for l in langs)
+    for path, lastmod, freq, prio, have in pages:
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{base}/{l}/{path}"/>' for l in have)
         alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{base}/{cfg["default_language"]}/{path}"/>'
         for l in ([only] if only else langs):
+            if l not in have:
+                continue
             out.append(f"<url><loc>{base}/{l}/{path}</loc>" + (f"<lastmod>{lastmod}</lastmod>" if lastmod else "")
                        + f"<changefreq>{freq}</changefreq><priority>{prio}</priority>{alts}</url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -633,6 +681,8 @@ def news_sitemap_xml(cfg, posts, only=None) -> str:
             continue
         for l in ([only] if only else cfg["languages"]):
             v = p["versions"][l]
+            if v["untranslated"]:
+                continue
             out.append(f"<url><loc>{cfg['base_url']}/{l}/articles/{p['slug']}.html</loc><news:news>"
                        f"<news:publication><news:name>{cfg['name']}</news:name><news:language>{l}</news:language>"
                        f"</news:publication><news:publication_date>{p['date'].isoformat()}</news:publication_date>"

@@ -5,7 +5,10 @@
   "languages": [
     "en",
     "ro",
-    "bg"
+    "bg",
+    "fi",
+    "et",
+    "lt"
   ],
   "default_language": "en",
   "editor": "Roman Bobeshto",
@@ -37,7 +40,9 @@
     "max_age_days": 120,
     "translate_per_run": 4,
     "deepl_monthly_limit": 450000,
-    "deepl_stop_at_share": 0.85
+    "deepl_stop_at_share": 0.85,
+    "deepl_extra_stop_at_share": 0.7,
+    "extra_translate_post_days": 21
   },
   "social_posting": {
     "max_posts_per_day": 4,
@@ -48,5 +53,10 @@
   "goatcounter": "blackseaway",
   "cloudflare_analytics": "42ca2b98de84457a9e2ab598eab43420",
   "google_site_verification": "",
-  "bing_site_verification": ""
+  "bing_site_verification": "",
+  "core_languages": [
+    "en",
+    "ro",
+    "bg"
+  ]
 }
