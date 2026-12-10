@@ -2031,6 +2031,19 @@
    "name": "ISTANBUL-M",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-10T11:58:38Z",
+   "dir": "out",
+   "mmsi": "636014609",
+   "imo": "9425318",
+   "name": "CLEAN RAIDER",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

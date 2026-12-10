@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T10:27:45Z",
+ "updated": "2026-12-10T11:58:39Z",
  "items": [
+  {
+   "id": "c806f5992b4b",
+   "lang": "en",
+   "title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
+   "titles": {
+    "en": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmF0UjZ6WHN1SlhYSTZJYmd1T0Vkb3IwTmwtYkV1bHlTaEFKWGx1UmY0am1NaGJoTWFnOTBpWTIwbFBkOXJ5THZaZWpVQVlDeTFyTFhkUDZHYjZxeGwtT29PNXNBZ19MVlZKb21rejExODVuME5CaUp4LTFRdzVzVElXTDBES1BKZjBwaHlWV1BxZTN6MnZtUDlkTXlkRVhnTnZ1Q0ZWWkJHeWpTZ2k5bHJkNno?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-10T11:33:55Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9590f389e5ab",
+   "lang": "en",
+   "title": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim",
+   "titles": {
+    "en": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnlvdVJ5azdESFhuakhOczVMdGtLVWFJbG80ckVkUXV2VnRodFFYazY1Y25rX3NoNjh5d0JNQzZBTUNEb1NnY0ZTU2hDZTIyRXdXdkhWUHhuNjVHUnp2b1BEOTVIclBvZ3FoQWhpTi1nRnBCeHplb0xGQUdYd1dYWkNCaVJBUXUwdTNvSEJtRHRYWW04bmxQd0tPMHFTMnYzdFFUNTZ0Z2JoR04zMDI4UU83eWF0QQ?oc=5",
+   "source": "Türkiye Today",
+   "published": "2026-12-10T11:28:04Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "257fc0c64f18",
    "lang": "en",
@@ -111,30 +155,6 @@
    "img_checked": true
   },
   {
-   "id": "8ae170e51fb4",
-   "lang": "en",
-   "title": "Shadow fleet tanker cleared to leave Sweden",
-   "titles": {
-    "en": "Shadow fleet tanker cleared to leave Sweden",
-    "ro": "Petrolierul flotei fantomă a primit permisiunea să părăsească Suedia",
-    "bg": "На танкер от „Сенчестия флот“ е дадено разрешение да напусне Швеция"
-   },
-   "summary": "Swedish authorities have cleared another sanctioned product tanker to leave the country after more than seven months at anchor, following confirmation of its registration under a new flag. The Swedish Transport Agency on Wednesday lifted an operating ban on the 2009-built, 46,105 dwt Jin Hui after…",
-   "url": "https://splash247.com/shadow-fleet-tanker-cleared-to-leave-sweden/",
-   "source": "Splash247",
-   "published": "2026-12-10T06:00:20Z",
-   "fetched": "2026-12-10T09:02:48Z",
-   "image": "https://splash247.com/wp-content/uploads/2026/12/jin-hui-Kustbevakningsflyget.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "0a6737c1caab",
    "lang": "en",
    "title": "Chicago wheat climbs off nine-month low as Black Sea disruption curbs selling",
@@ -155,6 +175,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "cd317bba4772",
+   "lang": "en",
+   "title": "Sweden releases suspected shadow fleet tanker after seven months",
+   "titles": {
+    "en": "Sweden releases suspected shadow fleet tanker after seven months"
+   },
+   "summary": "Swedish authorities have cleared a suspected shadow fleet tanker to leave the country more than seven months after its initial boarding.",
+   "url": "https://safety4sea.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-months/",
+   "source": "SAFETY4SEA",
+   "published": "2026-12-10T03:20:00Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "https://splash247.com/wp-content/uploads/2026/12/jin-hui-Kustbevakningsflyget.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._gM-agKoytQIVQgIjgMm5g&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Splash247",
+     "url": "https://splash247.com/shadow-fleet-tanker-cleared-to-leave-sweden/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -231,6 +277,29 @@
    "img_checked": true
   },
   {
+   "id": "903e82802919",
+   "lang": "en",
+   "title": "Australia Ships Record Grain in November on China, Black Sea",
+   "titles": {
+    "en": "Australia Ships Record Grain in November on China, Black Sea"
+   },
+   "summary": "Australia shipped a record amount of grain for the month of November on strong demand from China for barley and canola, as well as filling gaps in wheat supply left by the shipping crisis in the Black ...",
+   "url": "https://news.bloomberglaw.com/international-trade/australia-ships-record-grain-in-november-on-china-black-sea",
+   "source": "Bloomberg Law News",
+   "published": "2026-12-09T22:04:00Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "cdd94b92ec25",
    "lang": "en",
    "title": "30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
@@ -281,6 +350,52 @@
    "img_checked": true
   },
   {
+   "id": "58bf5cdc0285",
+   "lang": "bg",
+   "title": "site.btaОдеса бе подложена тази сутрин на атака с дронове от акваторията на Черно море, съобщи ...",
+   "titles": {
+    "bg": "site.btaОдеса бе подложена тази сутрин на атака с дронове от акваторията на Черно море, съобщи ..."
+   },
+   "summary": "Одеса бе подложена тази сутрин на атака с дронове от акваторията на Черно море, съобщи председателят на Одеската областна военна администрация Олег Кипер в канала си в Телеграм.",
+   "url": "https://www.bta.bg/bg/news/world/1264746-odesa-be-podlozhena-tazi-sutrin-na-ataka-s-dronove-ot-akvatoriyata-na-cherno-mor",
+   "source": "БТА",
+   "published": "2026-12-09T14:58:00Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "https://www.bing.com/th?id=ONUT.tPHjUfWx3pHsjpxWaiLmrA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tPHjUfWx3pHsjpxWaiLmrA&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "461696a748fd",
+   "lang": "bg",
+   "title": "Българският външен министър: Сигурността в Черно море да е сред основните теми в преговорите за ...",
+   "titles": {
+    "bg": "Българският външен министър: Сигурността в Черно море да е сред основните теми в преговорите за ..."
+   },
+   "summary": "Велислава Петрова подчерта, че подобна цел не може да бъде постигната от отделна държава и изисква съгласувани усилия на международната общност ...",
+   "url": "https://btvnovinite.bg/bulgaria/balgarskijat-vanshen-ministar-sigurnostta-v-cherno-more-da-e-sred-osnovnite-temi-v-pregovorite-za-ukrajna.html",
+   "source": "bTV Новините",
+   "published": "2026-12-09T14:45:00Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "https://www.bing.com/th?id=ONUT.3pluJa5lIc2bnwiS7TDMpw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.3pluJa5lIc2bnwiS7TDMpw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "af635cc80c9e",
    "lang": "en",
    "title": "Romania establishes advisory committee to develop Constanta port as Black Sea hub",
@@ -303,6 +418,28 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f42b2472aea3",
+   "lang": "bg",
+   "title": "България настоява сигурността в Черно море да е приоритет в мирните преговори",
+   "titles": {
+    "bg": "България настоява сигурността в Черно море да е приоритет в мирните преговори"
+   },
+   "summary": "снимка: МВнР България ще настоява сигурността в Черно море да бъде поставена на преден план при преговорите за край на войната в Украйна. Това заяви външният министър Велислава Петрова на форум, посве ...",
+   "url": "https://petel.bg/Balgariya-nastoyava-sigurnostta-v-CHerno-more-da-e-prioritet-v-mirnite-pregovori__681870",
+   "source": "Petel.bg",
+   "published": "2026-12-09T13:57:00Z",
+   "fetched": "2026-12-10T11:55:13Z",
+   "image": "https://static.petel.bg/resources/2026/12/10/medium_Velislava_Petrova_MVnR.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.qT87c3hjdyrOdyiJFRr7WA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11185,186 +11322,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7a8f0d103e4a",
-   "lang": "ro",
-   "title": "FOTO Captură în Portul Constanța. Peste 70.000 de produse suspectate că sunt contrafăcute, în valoare de 52 de milioane de lei",
-   "titles": {
-    "ro": "FOTO Captură în Portul Constanța. Peste 70.000 de produse suspectate că sunt contrafăcute, în valoare de 52 de milioane de lei",
-    "en": "PHOTO: Seizure at the Port of Constanța. Over 70,000 items suspected of being counterfeit, worth 52 million lei",
-    "bg": "СНИМКА: Задържани стоки в пристанището на Констанца. Над 70 000 артикула, за които се подозира, че са фалшиви, на стойност 52 милиона леи"
-   },
-   "summary": "Politistii de frontiera din cadrul Garzii de Coasta au descoperit, in Portul Constanta, in urma unui control efectuat asupra unui container sosit din Indonezia, mai multe articole de vestimentatie, ..",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-captura-in-portul-constanta-peste-70-000-de-produse-suspectate-ca-sunt-contrafacute-in-valoare-de-52-de-milioane-de-lei-962350.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-29T12:43:00Z",
-   "fetched": "2026-11-30T10:31:39Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/30/C%C4%82T%C4%82/garda-fundal.JPG",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.GD3MgtFJh5COgDct_JW3nA&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/social/peste-70-000-de-produse-susceptibile-a-fi-contrafacute-in-valoare-de-52-de-milioane-de-lei-descoperite-in-portul-constanta-23852004"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://www.realitatea.net/stiri/social/captura-uriasa-in-portul-constanta-peste-70000-de-produse-suspectate-ca-sunt-contrafacute-in-valoare-de-52-de-milioane-de-lei-d48mcu"
-    },
-    {
-     "source": "ct100.ro",
-     "url": "https://www.ct100.ro/captura-de-52-de-milioane-de-lei-in-portul-constanta/"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/eveniment/peste-70-000-de-produse-susceptibile-a-fi-contrafacute-in-valoare-de-52-de-milioane-de-lei-descoperite-in-portul-constanta-bunurile-erau-destinate-unei-firme-din-ucraina-si-proveneau-din-indonezia-1922401430392026111123019534"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a7d2520fe296",
-   "lang": "en",
-   "title": "Black Sea Synergy - European Commission",
-   "titles": {
-    "en": "Black Sea Synergy - European Commission",
-    "ro": "Sinergia Mării Negre – Comisia Europeană",
-    "bg": "„Синергия на Черно море“ – Европейска комисия"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0NmSENoRUl2cEs4dzhqcW1fYTYwc2h0a0V2RXpKaXprM2NERDZDQ1pTMGhxUWdmZ21mT0wxcjN3alU4LXN0dFAzQjczazE1LWMwd2FuWkhNUXNTMnpwZlhQSktmMHNhaGo4NmZEbVFRRGxvWlNtT2tyRkxtTVVqOWg4WkVfZFMxLWE1UENPMzZ3TjV5RVdKWmt4UlR0VE1meVlkOGVLRzZKMW81a296YTQzWQ?oc=5",
-   "source": "European Commission",
-   "published": "2026-11-29T12:08:43Z",
-   "fetched": "2026-12-05T11:58:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4ad06cd53356",
-   "lang": "en",
-   "title": "Russian Drones Strike Ukrainian Defense Facilities, Power Substations and Black Sea Cargo Ship",
-   "titles": {
-    "en": "Russian Drones Strike Ukrainian Defense Facilities, Power Substations and Black Sea Cargo Ship"
-   },
-   "summary": "Russia reports drone strikes on Ukrainian defense facilities, power substations and a Black Sea cargo vessel allegedly involved in transporting military supplies.",
-   "url": "https://voennoedelo.com/en/posts/id22829-russia-strikes-ukrainian-defense-and-energy-facilities",
-   "source": "Voennoe Delo",
-   "published": "2026-11-29T12:01:00Z",
-   "fetched": "2026-12-10T09:47:30Z",
-   "image": "https://voennoedelo.com/uploads/en_materials/big/5kflv5rNbCc7TiDXDkjw.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nbF9M_GGjKbjn7KBPVyQMQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c27efcf2e0a0",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră: Un petrolier din „flota fantomă” a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în mare",
-   "titles": {
-    "ro": "Alertă în Marea Neagră: Un petrolier din „flota fantomă” a Rusiei a eșuat pe litoralul Bulgariei. Pete de combustibil în mare",
-    "en": "Black Sea alert: An oil tanker from Russia’s ‘ghost fleet’ has run aground on the Bulgarian coast. Fuel spills in the sea",
-    "bg": "Тревога в Черно море: Танкер от „флота-призрак“ на Русия се е засял на българското крайбрежие. Петролни петна в морето"
-   },
-   "summary": "Un petrolier de 274 de metri lungime, aflat pe lista sancțiunilor internaționale pentru transportul petrolului rusesc, a eșuat pe stânci în apropierea stațiunii bulgare Sozopol ...",
-   "url": "https://www.stiripesurse.ro/alerta-in-marea-neagra-un-petrolier-din-flota-fantoma-a-rusiei-a-esuat-pe-litoralul-bulgariei_3940814",
-   "source": "Stiri pe surse",
-   "published": "2026-11-29T11:07:00Z",
-   "fetched": "2026-12-10T09:02:48Z",
-   "image": "https://www.bing.com/th?id=ONUT.7P4Hp6zZ68aKWXU2jpqMbg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7P4Hp6zZ68aKWXU2jpqMbg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "87762684a1af",
-   "lang": "en",
-   "title": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
-   "titles": {
-    "en": "Wheat Climbs as Black Sea Cargo Disruptions Tighten Global Supply",
-    "ro": "Prețul grâului crește pe fondul perturbărilor în transportul maritim din Marea Neagră, care restrâng oferta globală",
-    "bg": "Цената на пшеницата се повишава, тъй като прекъсванията в превоза на товари от Черно море ограничават световните доставки"
-   },
-   "summary": "Chicago wheat futures rose 0.6% to $5.94-1/2 a bushel as Black Sea shipping disruptions and strong import demand tightened the supply outlook.",
-   "url": "https://finance.biggo.com/news/00e54556-6fb2-47be-919c-1d04ebadf550",
-   "source": "finance.biggo",
-   "published": "2026-11-29T08:00:00Z",
-   "fetched": "2026-12-01T22:00:57Z",
-   "image": "https://img.biggo.com/zHOvxHOh1Y0MW0pjytFIs2xTZAIO1tmtuA6_etS0nHw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzAwZTU0NTU2LTZmYjItNDdiZS05MTljLTFkMDRlYmFkZjU1MF8xNzk2MDA0MDM3X2RlZmF1bHQuanBn.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Marine News Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWXllMzZDaVBhWlE4UUQxT0VxTE1TSDBMNkk4LXlNQzl5Mk1ZX1JET1AwdGlQTUNzdHFSZFp1bWQzb3hsZVlyUHVSQjZvRHFnUlUtTW92VXpOa1BaVHN3czhlMWZyQ08yT000aUYxdzRYeXlJdUtWbWJKU0p1aHJYbjFtVXdwQ1I3MGg3T2x4SUE4S0ZGSHBibDhYMXNnREFMRzAyXzRwV0I?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzVhUHFHUGNhV092ZTNOcVBkMktwRE5fQkRXY2cwVTF2bjYyU3M3aXZmR1dpSTViSGZqWlpnRHpPaTF3bk9DY2ljSHhXQmlJa096TUVpdzFkbE9FNU50SXlUUGR6bThOUmlseGVRcEYxZ3diV1FZWXpBaFBVTHNUS09obVdXZ043LWFJc2VGOWVJRmMydmc?oc=5"
-    },
-    {
-     "source": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSQzk4VGtCQllnRVk3bEhHTm5ZYUVlNGZnVUFacXI3OGl0c3dfRWo3YmhuLTB6UXM5eGhzY1VvekljTkhoMFZJTU40T3hheFYxcW5UMG9MUHFuX3VFal9oZmFVdXFCNF92RDZ4ODFyN1h6RVdNMFE?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "13f7f2a2b990",
-   "lang": "en",
-   "title": "Satellite imagery reveals Black Sea-style defenses at Libya’s Benghazi port",
-   "titles": {
-    "en": "Satellite imagery reveals Black Sea-style defenses at Libya’s Benghazi port",
-    "ro": "Imaginile din satelit dezvăluie sisteme de apărare similare celor de la Marea Neagră în portul Benghazi din Libia",
-    "bg": "Спътникови снимки разкриват укрепления, подобни на тези по Черно море, в либийското пристанище Бенгази"
-   },
-   "summary": "The outlet noted that the newly installed protective booms resemble those Russia uses at its Black Sea ports and near the bridge across the Kerch Strait. The satellite image also shows the Russian dry ...",
-   "url": "https://www.msn.com/en-us/news/other/satellite-imagery-reveals-black-sea-style-defenses-at-libya-s-benghazi-port/ar-AA2iu0M7",
-   "source": "The New Voice of Ukraine on MSN",
-   "published": "2026-11-29T07:32:00Z",
-   "fetched": "2026-11-29T15:53:45Z",
-   "image": "https://www.bing.com/th?id=ONUT.qRlcdAjj8MmXToxAICM2Bw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qRlcdAjj8MmXToxAICM2Bw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "kerch"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
