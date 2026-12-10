@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:39:58Z",
+ "updated": "2026-12-10T21:30:29Z",
  "items": [
   {
    "id": "076cbbfb3f17",
@@ -162,6 +162,28 @@
     "constanta"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4040fe8c88c6",
+   "lang": "en",
+   "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
+   "titles": {
+    "en": "Black Sea transit deal \"not rocket science\", needs political will, UN says"
+   },
+   "summary": "KYIV, Dec 10 () - Creating a UN-backed mechanism to allow the transit of grain through the Black Sea \"is not rocket science\" and could be done quickly, ‌but there is not yet political will to do so, ...",
+   "url": "https://www.yahoo.com/news/politics/articles/black-sea-transit-deal-not-211211382.html",
+   "source": "Yahoo",
+   "published": "2026-12-10T13:12:00Z",
+   "fetched": "2026-12-10T21:26:42Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/18517aa9ed334784025d26e4de271c5a0df79000ffd1bcb60ae462280931e215/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Faf95dee09ab36f55e53458c164d90c36.jpg_up.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.B4XL9qFS7CCUijS9X_YxfA&pid=News",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -486,6 +508,29 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSDFPZ0RjcVhOeVRsMjBrMGxTRm5mUzV6SjlaS1RCbmlKNlBXX0tnczRQN0toY3BteE94SUR6cVVNTHE2MXhFUTh6cmxJY0pDeDVjMXNGVk1tTGJnaGhFSzFpTm5hRzFjczhhM19uWFVUZzQwdmtyOTI4NXRCMURIRnM4eUJGb0RjUmc4anVmV0EtMV9leEJMSQ?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "3ece6dcf838e",
+   "lang": "bg",
+   "title": "Атаките в Черно море",
+   "titles": {
+    "bg": "Атаките в Черно море"
+   },
+   "summary": "През 2026 г. в Черно море са регистрирани атаки срещу търговски кораби, при които са загинали най-малко 40 цивилни моряци. На 13 октомври дронове поразиха два кораба в изключителната икономическа зона ...",
+   "url": "https://paragraf.bg/tema/atakite-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-10T06:42:00Z",
+   "fetched": "2026-12-10T21:26:42Z",
+   "image": "https://paragraf.bg/wp-content/uploads/2025/09/cropped-cropped-add-a-heading-facebook-cover-1-1758941304-scaled-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yrGDrAsX-1XOO4V51wjFog&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1245,45 +1290,6 @@
    "img_checked": true
   },
   {
-   "id": "e3bd119fc0d6",
-   "lang": "en",
-   "title": "Sweden Releases Suspicious Tanker Seized in May",
-   "titles": {
-    "en": "Sweden Releases Suspicious Tanker Seized in May",
-    "ro": "Suedia eliberează petrolierul suspect reținut în luna mai",
-    "bg": "Швеция освобождава подозрителен танкер, задържан през май"
-   },
-   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false ...",
-   "url": "https://www.marinelink.com/news/sweden-releases-suspicious-tanker-seized-544934",
-   "source": "MarineLink",
-   "published": "2026-12-09T05:46:00Z",
-   "fetched": "2026-12-10T02:00:24Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.dWnKrphPkfsyjc0J3Kgw4Q&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/articles/sweden-releases-tanker-seized-may-153447468.html"
-    },
-    {
-     "source": "Baird Maritime",
-     "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may"
-    },
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "9c3b3f8918a2",
    "lang": "en",
    "title": "Ukrainian drones ‘effectively halt’ Russian shadow fleet in Sea of Azov",
@@ -1388,6 +1394,47 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "637b285f35f3",
+   "lang": "en",
+   "title": "Sweden releases tanker seized in May on suspicion of sailing under false flag",
+   "titles": {
+    "en": "Sweden releases tanker seized in May on suspicion of sailing under false flag"
+   },
+   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false documents, violating laws on seaworthiness and being on Western ...",
+   "url": "https://www.kentucky.com/news/nation-world/world/article318472044.html",
+   "source": "Lexington Herald-Leader",
+   "published": "2026-12-09T03:05:00Z",
+   "fetched": "2026-12-10T21:26:42Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.i0FoLXhBjCU94sQkYs_VjQ&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [
+    {
+     "source": "MarineLink",
+     "url": "https://www.marinelink.com/news/sweden-releases-suspicious-tanker-seized-544934"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/articles/sweden-releases-tanker-seized-may-153447468.html"
+    },
+    {
+     "source": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may"
+    },
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11195,84 +11242,6 @@
    "fallback_image": "",
    "topics": [
     "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1293137576a5",
-   "lang": "bg",
-   "title": "Йотова ще обсъди с Дан сигурността в Черно море при визита в Румъния",
-   "titles": {
-    "bg": "Йотова ще обсъди с Дан сигурността в Черно море при визита в Румъния",
-    "en": "Yotova is to discuss security in the Black Sea with Dan during her visit to Romania",
-    "ro": "Yotova va discuta cu Dan despre securitatea în Marea Neagră în cadrul vizitei sale în România"
-   },
-   "summary": "Президентът Илияна Йотова ще посети Румъния на 2 декември. Сред темите с Никушор Дан са сигурността, икономическите връзки и транспортът.",
-   "url": "https://paragraf.bg/jotova-shte-obsadi-s-dan-sigurnostta-v-cherno-more-pri-vizita-v-rumaniya/",
-   "source": "paragraf",
-   "published": "2026-11-30T12:17:00Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796113096168821.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qm6HTvQkwa72XI0evdn9fQ&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Искра.бг",
-     "url": "https://www.iskra.bg/yotova-zanimava-na-klyuchova-vizita-v-rumaniya-sled-atakite-s-dronove-v-cherno-more/"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/world/1106760-iotova-discusses-black-sea-security-in-romania"
-    },
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1106760-iotova-obsajda-sigurnostta-v-cherno-more-v-rumania"
-    },
-    {
-     "source": "plovdiv-press",
-     "url": "https://www.plovdiv-press.bg/2026/12/02/%d0%bf%d1%80%d0%b5%d0%b7%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d1%8a%d1%82-%d0%b9%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d0%bd%d0%b0-%d0%b2%d0%b8%d0%b7%d0%b8%d1%82%d0%b0-%d0%b2-%d1%80%d1%83%d0%bc%d1%8a%d0%bd%d0%b8/568845/"
-    },
-    {
-     "source": "БТА",
-     "url": "https://www.bta.bg/bg/news/balkans/1258671-prezidentat-iliyana-yotova-shte-poseti-bukuresht-i-konstantsa-sigurnostta-v-che"
-    },
-    {
-     "source": "Bulgaria ON AIR",
-     "url": "https://www.bgonair.bg/a/2-bulgaria/438381-yotova-i-nikushor-dan-obsazhdat-sigurnostta-v-cherno-more"
-    },
-    {
-     "source": "town",
-     "url": "https://town.bg/jotova-v-bukuresth-sigurnostta-v-cherno-more-v-czentara-na-razgovorite/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4a0b484af022",
-   "lang": "en",
-   "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
-   "titles": {
-    "en": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
-    "ro": "Prețul grâului crește pe fondul unor noi atacuri în regiunea Mării Negre, care sporesc riscurile legate de transportul maritim",
-    "bg": "Цената на пшеницата се повишава, тъй като новите атаки в Черно море увеличават рисковете за морските превози"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhakJ0dktsMjdQX1pWY3FhTjBadFV5NDlMaDZEWEFmb2xvbzV6TXhmSE9TMGNrZ2ptSk5wdER1d3FhTlBXTmhmdEtlenJ2aENMZjFPdG1tN0FzLW4xb1FRX01peHFxVjFYeEp5Q2I1UlN1MkhyeVlKRnpSY3JZdw?oc=5",
-   "source": "Insurance Journal",
-   "published": "2026-11-30T11:46:56Z",
-   "fetched": "2026-11-30T12:12:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
     "grain"
    ],
    "places": [],

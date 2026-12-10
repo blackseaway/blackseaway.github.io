@@ -1,28 +1,28 @@
-[fetch]  25/ 38 kept  Google News en
+[fetch]  26/ 39 kept  Google News en
 [fetch]   6/ 19 kept  Google News en
-[fetch]   8/ 17 kept  Google News en
+[fetch]   7/ 15 kept  Google News en
 [fetch]   6/ 18 kept  Google News en
-[fetch]  20/ 53 kept  Google News en
-[fetch]   7/ 25 kept  Google News en
-[fetch]  12/ 38 kept  Google News en
-[fetch]   8/ 31 kept  Google News ro
+[fetch]  20/ 52 kept  Google News en
+[fetch]   8/ 25 kept  Google News en
+[fetch]  13/ 37 kept  Google News en
+[fetch]   7/ 32 kept  Google News ro
 [fetch]   3/  4 kept  Google News ro
 [fetch]  12/ 18 kept  Google News ro
 [fetch]   2/  5 kept  Google News ro
-[fetch]  17/ 43 kept  Google News bg
-[fetch]   6/ 11 kept  Google News bg
+[fetch]  17/ 45 kept  Google News bg
+[fetch]   5/ 10 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
 [fetch]   0/  3 kept  Google News en
-[fetch]   7/  7 kept  Google News en
-[fetch]   0/  1 kept  Google News en
+[fetch]   9/  9 kept  Google News en
+[fetch]   0/  2 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch]   0/  4 kept  Google News en
+[fetch]   0/  3 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch]   1/ 12 kept  gCaptain
+[fetch]   0/ 12 kept  gCaptain
 [fetch]   0/ 10 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
@@ -30,72 +30,72 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   2/261 kept  Digi24
+[fetch]   2/258 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   2/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
-[fetch]   0/  0 kept  Helsinki Times
+[fetch]   0/ 16 kept  Helsinki Times
 [fetch]  11/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]   2/  8 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   2/  7 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
-[fetch]   9/ 11 kept  Bing News bg
+[fetch]   8/ 11 kept  Bing News bg
 [fetch]   8/ 12 kept  Bing News en
-[fetch]   4/ 12 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
+[fetch]   5/ 11 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   5/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   8/ 11 kept  Bing News bg
-[fetch]   5/ 10 kept  Bing News bg
-[fetch]   3/  6 kept  Bing News bg
-[fetch]   4/ 12 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]   7/ 11 kept  Bing News bg
+[fetch]   6/ 10 kept  Bing News bg
+[fetch]   3/  7 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
 [fetch]   6/ 11 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News ro
-[fetch]   9/ 12 kept  Bing News ro
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News bg
-[fetch]   6/ 12 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News bg
 [fetch]   2/ 10 kept  Bing News en
-[fetch]   7/ 10 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   1/ 10 kept  Bing News en
+[fetch]   1/ 11 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   0/ 10 kept  Bing News en
+[fetch]   0/  9 kept  Bing News en
 [fetch]   0/  8 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
-[fetch]   5/ 12 kept  Bing News en
-[fetch]  10/ 11 kept  Bing News en
-[fetch] FAIL https://www.bing.com/news/search?q=%22Baltic+Sea%22+undersea+cable+damage+ship&format=rss&: <urlopen error _ssl.c:994: The handshake operation timed out>
-[fetch]   2/ 12 kept  Bing News en
+[fetch]   5/ 11 kept  Bing News en
+[fetch]  11/ 11 kept  Bing News en
+[fetch]   2/ 11 kept  Bing News en
+[fetch]   1/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
-[fetch]   1/ 11 kept  Bing News en
+[fetch]   1/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   0/  5 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch]   0/ 18 kept  GDELT en
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] 3/3 pictures found
-[images] verified 6: 4 usable on the site
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[fetch]   0/  8 kept  GDELT en
+[images] 2/2 pictures found
+[images] verified 3: 3 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +17 new, 400 total, 30 from the last 24 h, newest 2026-12-10T19:11:30Z
+[news] +13 new, 400 total, 32 from the last 24 h, newest 2026-12-10T19:11:30Z
 [weather] 8/8 ports updated
 Ran 13 tests in 0.001s
 
 OK
-[gof] digitraffic: 848 positions, 766 vessel records
-[gof] tracked 97 vessels in the Gulf now (38 red), 1 new incidents, feed ok=True (median age 2.3 min)
+[gof] digitraffic: 835 positions, 760 vessel records
+[gof] tracked 93 vessels in the Gulf now (38 red), 1 new incidents, feed ok=True (median age 2.5 min)

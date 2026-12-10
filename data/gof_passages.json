@@ -2202,6 +2202,28 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-10T21:30:50Z",
+   "dir": "out",
+   "mmsi": "371628000",
+   "imo": "9316945",
+   "name": "VENUS H",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T21:30:49Z",
+   "dir": "in",
+   "mmsi": "273395150",
+   "imo": "9279434",
+   "name": "KAPITAN SAKHAROV",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
