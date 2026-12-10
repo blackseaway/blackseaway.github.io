@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% set page_id = 'statements' %}
+{% set title = t.statements_seo_title %}
+{% set description = t.statements_intro %}
+{% block meta_extra %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "CollectionPage", "name": t.statements_title, "description": t.statements_intro,
+  "inLanguage": lang, "url": cfg.base_url ~ "/" ~ lang ~ "/statements.html", "dateModified": news_updated,
+  "publisher": {"@id": cfg.base_url ~ "/#org"}, "isAccessibleForFree": true
+}|tojson }}</script>
+{% endblock %}
+{% block content %}
+<div class="wrap block">
+  <h1 class="page-title">{{ t.statements_title }}</h1>
+  <p class="lead narrow">{{ t.statements_intro }}</p>
+
+  <div class="filters st-filters" role="toolbar" aria-label="{{ t.statements_title }}">
+    <button class="chip" type="button" aria-pressed="true" data-region="">{{ t.st_region_all }}</button>
+    <button class="chip" type="button" aria-pressed="false" data-region="black_sea">{{ t.st_region_black_sea }}</button>
+    <button class="chip" type="button" aria-pressed="false" data-region="baltic">{{ t.st_region_baltic }}</button>
+    <select id="st-country" aria-label="{{ t.st_country_all }}">
+      <option value="">{{ t.st_country_all }}</option>
+      {% for c in st_countries %}<option value="{{ c }}">{{ t.countries[c] or c }}</option>{% endfor %}
+    </select>
+  </div>
+
+  <ol class="statements" id="st-list">
+    {% for s in statements %}
+    <li class="statement" data-region="{{ s.region }}" data-countries="{{ s.countries|join(' ') }}">
+      <div class="st-meta">
+        <time datetime="{{ s.date }}">{{ s.day|date(lang) }}</time>
+        <span class="st-countries">{% for c in s.countries %}{{ t.countries[c] or c }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+        {% for tp in s.topics[:2] %}<span class="badge">{{ t.topics[tp] }}</span> {% endfor %}
+        {% if s.exclusive %}<span class="badge st-excl">{{ t.st_exclusive }}</span>{% endif %}
+      </div>
+      <h2 class="st-who">{{ s.who }}</h2>
+      {% set role = s.role[lang] or s.role.en %}{% if role %}<p class="st-role">{{ role }}</p>{% endif %}
+      <p class="st-summary" lang="{{ lang if s.summary[lang] else 'en' }}">{{ s.summary[lang] or s.summary.en }}</p>
+      {% if s.quote %}<blockquote class="st-quote" lang="{{ s.quote_lang or 'en' }}">“{{ s.quote }}”</blockquote>{% endif %}
+      <p class="st-links">
+        {{ t.source }}: <a href="{{ s.source.url }}" target="_blank" rel="noopener">{{ s.source.name }}</a>
+        {% if s.article and posts_by_slug.get(s.article) %}{% set ap = posts_by_slug[s.article] %} · {{ t.st_our_article }}: <a href="{{ url(lang ~ '/articles/' ~ s.article ~ '.html') }}" lang="{{ ap.lang if ap.versions[lang].untranslated else lang }}">{{ ap.versions[lang].title }}</a>{% endif %}
+        {% if s.auto.get(lang) %} · <span class="badge" title="{{ t.auto_translated_page }}">EN→{{ lang|upper }}</span>{% endif %}
+      </p>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="empty" id="st-empty" hidden>{{ t.no_results }}</p>
+  <p class="notice narrow-box">{{ t.st_note }} {{ t.st_send }} <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a></p>
+
+  {% if news %}
+  <section class="section">
+    <h2 class="section-title">{{ t.st_media_title }}</h2>
+    <p class="muted">{{ t.st_media_note }}</p>
+    <ul class="news-list">
+      {% for n in news %}{{ m.news_item(n, t, lang, place_names) }}{% endfor %}
+    </ul>
+    <p><a class="more-link" href="{{ url(lang ~ '/news.html?topic=policy') }}">{{ t.all_news }} →</a></p>
+  </section>
+  {% endif %}
+
+  <section class="section">
+    <h2 class="section-title">{{ t.explore }}</h2>
+    <p class="hub-links">{% for h in hubs %}<a href="{{ url(lang ~ '/topics/' ~ h.slug ~ '.html') }}">{{ h.versions[lang].title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function () {
+  var list = document.getElementById("st-list"); if (!list) return;
+  var items = Array.prototype.slice.call(list.children), region = "", country = "";
+  var chips = document.querySelectorAll(".st-filters .chip"), sel = document.getElementById("st-country");
+  var empty = document.getElementById("st-empty");
+  function apply() {
+    var n = 0;
+    items.forEach(function (li) {
+      var ok = (!region || li.dataset.region === region) &&
+               (!country || (" " + li.dataset.countries + " ").indexOf(" " + country + " ") >= 0);
+      li.hidden = !ok; if (ok) n++;
+    });
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.region === region)); });
+    empty.hidden = n > 0;
+  }
+  chips.forEach(function (c) { c.addEventListener("click", function () { region = c.dataset.region; apply(); }); });
+  sel.addEventListener("change", function () { country = sel.value; apply(); });
+})();
+</script>
+{% endblock %}

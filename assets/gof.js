@@ -7,7 +7,7 @@
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const COLORS = { red: "#c4182b", yellow: "#c98a00", green: "#2e7d46" };
-  const locale = { en: "en-GB", ro: "ro-RO", bg: "bg-BG" }[C.lang] || "en-GB";
+  const locale = { en: "en-GB", ro: "ro-RO", bg: "bg-BG", fi: "fi-FI", et: "et-EE", lt: "lt-LT" }[C.lang] || "en-GB";
   const fmt = (iso) => (iso ? new Date(typeof iso === "number" ? iso * 1000 : iso).toLocaleString(locale, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "–");
   const drawer = $("#gof-drawer");
   document.body.appendChild(drawer); // so the print view can show only the dossier

@@ -10,14 +10,19 @@ import urllib.request
 
 from common import DATA, USER_AGENT, env, load_json, now_utc, save_json, site_config
 
-TARGET = {"en": "EN-GB", "ro": "RO", "bg": "BG"}
-SOURCE = {"en": "EN", "ro": "RO", "bg": "BG"}
+TARGET = {"en": "EN-GB", "ro": "RO", "bg": "BG", "fi": "FI", "et": "ET", "lt": "LT"}
+SOURCE = {"en": "EN", "ro": "RO", "bg": "BG", "fi": "FI", "et": "ET", "lt": "LT"}
 USAGE_FILE = DATA / "deepl_usage.json"
 
 
 class Translator:
     def __init__(self):
-        cfg = site_config()["news"]
+        site = site_config()
+        cfg = site["news"]
+        # languages added later (fi, et, lt) only get DeepL while usage is below a lower share of the
+        # monthly budget, so they never use up the characters RO and BG headlines need
+        self.core = set(site.get("core_languages") or site["languages"])
+        self.extra_share = float(cfg.get("deepl_extra_stop_at_share", 0.7))
         self.key = env("DEEPL_API_KEY")
         self.limit = int(cfg.get("deepl_monthly_limit", 450000))
         self.stop_share = float(cfg.get("deepl_stop_at_share", 0.85))
@@ -55,6 +60,9 @@ class Translator:
             return False
         return True
 
+    def can_spend_extra(self, chars: int) -> bool:
+        return self.used() + chars <= self.limit * self.extra_share
+
     def save(self):
         save_json(USAGE_FILE, self.usage)
 
@@ -73,10 +81,12 @@ class Translator:
 
     def translate(self, texts: list[str], target: str, source: str | None = None,
                   html: bool = False) -> list[str] | None:
-        """Translate a batch into `target` ('en'|'ro'|'bg'). Returns None if skipped."""
+        """Translate a batch into `target` ('en'|'ro'|'bg'|'fi'|'et'|'lt'). Returns None if skipped."""
         texts = [t or "" for t in texts]
         chars = sum(len(t) for t in texts)
         if not texts or not self.can_spend(chars):
+            return None
+        if target not in self.core and not self.can_spend_extra(chars):
             return None
         payload = {"text": texts, "target_lang": TARGET[target]}
         if source in SOURCE:
