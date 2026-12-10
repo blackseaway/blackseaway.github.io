@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T21:30:29Z",
+ "updated": "2026-12-10T23:36:58Z",
  "items": [
+  {
+   "id": "1af66669d86c",
+   "lang": "en",
+   "title": "UN says Black Sea goods corridor depends on political agreement",
+   "titles": {
+    "en": "UN says Black Sea goods corridor depends on political agreement"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazhxNkU3TkRjSks3YmV2ck03U3l6TFBib3Z2SktKS01kVDAwUXlXUXk2UFYyT2xpaElZcnhaV05SVjdFZFpHOTdFUGFlNTdkeEc4dXdNdmJNRnpma1Q3T08wbEk4RHMyV0dOSmJybWQySndNcE00akxkSEtpUGZSeHhhMnIwNW9wNW11STc5WS1qaUVGVm5WVW5lOVlFeTJjZXpodzlvMzl3UQ?oc=5",
+   "source": "Traders Union",
+   "published": "2026-12-10T22:22:51Z",
+   "fetched": "2026-12-10T23:32:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1dc1c34a41ef",
+   "lang": "en",
+   "title": "UN Official Says Black Sea Grain Transit Mechanism Is Possible but Lacks Political Will",
+   "titles": {
+    "en": "UN Official Says Black Sea Grain Transit Mechanism Is Possible but Lacks Political Will"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTU1b215Z2w3YkJRYTJLM1dUWUtNQ0tJSkNJNWFfS25sVHlrb000WUduTkl2T2J1anlNcFBQRl9lVmt5T3dPQjB1Q08tclRLdE1kNXBWZjVRVW9zemZjeG5paXhOa2ZickxnVXRwOWlrUXNDWENhYWU2bU5uQVF2LTlOVlUwOUFSNnVVdA?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-10T21:39:00Z",
+   "fetched": "2026-12-10T23:32:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "076cbbfb3f17",
    "lang": "en",
@@ -162,28 +206,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4040fe8c88c6",
-   "lang": "en",
-   "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
-   "titles": {
-    "en": "Black Sea transit deal \"not rocket science\", needs political will, UN says"
-   },
-   "summary": "KYIV, Dec 10 () - Creating a UN-backed mechanism to allow the transit of grain through the Black Sea \"is not rocket science\" and could be done quickly, ‌but there is not yet political will to do so, ...",
-   "url": "https://www.yahoo.com/news/politics/articles/black-sea-transit-deal-not-211211382.html",
-   "source": "Yahoo",
-   "published": "2026-12-10T13:12:00Z",
-   "fetched": "2026-12-10T21:26:42Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/18517aa9ed334784025d26e4de271c5a0df79000ffd1bcb60ae462280931e215/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Faf95dee09ab36f55e53458c164d90c36.jpg_up.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.B4XL9qFS7CCUijS9X_YxfA&pid=News",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -377,6 +399,32 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5c059e9c2753",
+   "lang": "en",
+   "title": "Black Sea Transit Deal 'Not Rocket Science', Needs Political Will, UN Says",
+   "titles": {
+    "en": "Black Sea Transit Deal 'Not Rocket Science', Needs Political Will, UN Says"
+   },
+   "summary": "KYIV, Dec 10 (Reuters) - Creating a UN-backed mechanism to ⁠allow ⁠the transit of grain through ⁠the Black Sea \"is not rocket science\" and could be done quickly, but ​there is not yet political will ...",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-10/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says",
+   "source": "U.S. News & World Report",
+   "published": "2026-12-10T08:11:00Z",
+   "fetched": "2026-12-10T23:32:48Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/18517aa9ed334784025d26e4de271c5a0df79000ffd1bcb60ae462280931e215/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Faf95dee09ab36f55e53458c164d90c36.jpg_up.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Dgm4UFKFFmB46kpHtEtVvg&pid=News",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/black-sea-transit-deal-not-211211382.html"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -977,6 +1025,31 @@
     "policy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "444eafb3b163",
+   "lang": "en",
+   "title": "Romania: three merchant ships struck by drones",
+   "titles": {
+    "en": "Romania: three merchant ships struck by drones"
+   },
+   "summary": "Romanian authorities confirmed attacks near the Sulina Canal. Crews extinguished onboard fires, with no casualties reported.",
+   "url": "https://logos-pres.md/en/news/romania-three-merchant-ships-struck-by-drones/",
+   "source": "logos-pres",
+   "published": "2026-12-09T16:00:00Z",
+   "fetched": "2026-12-10T23:32:48Z",
+   "image": "https://logos-pres.md/wp-content/uploads/2026/11/Luca-Niculescu.webp",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11169,83 +11242,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fc37fddc351c",
-   "lang": "en",
-   "title": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel",
-   "titles": {
-    "en": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel",
-    "ro": "Rusia lansează în timpul nopții atacuri cu drone asupra instalațiilor energetice și a obiectivelor militare ucrainene, precum și asupra unei nave din Marea Neagră",
-    "bg": "Русия нанесе нощни удари с дронове срещу украински енергийни съоръжения, военни обекти и кораб в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVkcHRXNk5pZ1FGR1RDSDZWNWdvbldMZktndENNM2Z0ejl4UTdUYUFnZ25UQjdkdlAwbXpteEVqQUtwQTU0QUhEbHctdlBqR04xUXZldW05dW5hZ3hGdkFDOEVJS28wb3F6UG84TDZoam5maGRadUdhaXlPR0w3aE9LaF9yOTU0Tmo0bUVEejVUNDhSWGdRX01WTGJvUGE2WHFVandHRC13WG1admxPejdFaFdVVW9oUmVsaEZMejJ2eEFN?oc=5",
-   "source": "Aviamost",
-   "published": "2026-11-30T15:03:57Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8b0bad50e3ce",
-   "lang": "en",
-   "title": "EU Calls for Ceasefire in the Black Sea and Restoration of Freedom of Navigation",
-   "titles": {
-    "en": "EU Calls for Ceasefire in the Black Sea and Restoration of Freedom of Navigation",
-    "ro": "UE solicită încetarea focului în Marea Neagră și restabilirea libertății de navigație",
-    "bg": "ЕС призовава за прекратяване на огъня в Черно море и възстановяване на свободата на корабоплаването"
-   },
-   "summary": "The EU’s High Representative called for the restoration of freedom of navigation and warned of Russian traps in peace talks ...",
-   "url": "https://fakti.bg/en/world/1106511-eu-calls-for-ceasefire-in-the-black-sea-and-restoration-of-freedom-of-navigation",
-   "source": "Fakti.bg",
-   "published": "2026-11-30T12:50:00Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "https://www.bing.com/th?id=ONUT.reDcNyoI3tSpWpwopM7j-A&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.reDcNyoI3tSpWpwopM7j-A&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Dnes.dir.bg",
-     "url": "https://dnes.dir.bg/svyat/kalas-prizova-za-spirane-na-oganya-v-cherno-more-i-svobodno-koraboplavane"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7edc51994cf9",
-   "lang": "en",
-   "title": "First Thing Today | Black Sea strikes lift wheat as crude eyes 20% November drop",
-   "titles": {
-    "en": "First Thing Today | Black Sea strikes lift wheat as crude eyes 20% November drop",
-    "ro": "Primele știri ale zilei | Grevele de la Marea Neagră determină creșterea prețului grâului, în timp ce petrolul se îndreaptă spre o scădere de 20% în noiembrie",
-    "bg": "Първото събитие днес | Сделките на Черноморската борса повишават цените на пшеницата, докато петролът се очаква да отбележи спад от 20% през ноември"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmZaN0ZIZGR4NW9kdFQ4aGF5dFhhcjBQOUFXNzFFN0o1RmRIa1owNDBLOTE2akR1c1c4cTlGM2xsM2Jaa2xsSURSRTJ2a1JuazZDLWRGcEcxVmZFbTNVWUdrbVo5VDdlaXNvYXM3dFdiWUhWRzVXazdNb0hJbnRLVmRXdVlBd1FTRXNmZXJ0VTNydHg2QVMxcDJpWGtZdWQzaGdmZ3YwQWh5aUtWNWd2STNRWE5BNmJHYjQ3Q2lURk5qaG9OZDlvdw?oc=5",
-   "source": "Pro Farmer",
-   "published": "2026-11-30T12:21:59Z",
-   "fetched": "2026-11-30T23:19:59Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
