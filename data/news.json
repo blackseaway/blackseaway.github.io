@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:11:26Z",
+ "updated": "2026-12-10T10:17:11Z",
  "items": [
   {
    "id": "257fc0c64f18",
@@ -102,6 +102,10 @@
     {
      "source": "Bgonair",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaEJVOFlYMGl5RHMxa2VHb2RFY3JFSmdHYTNBeExCQ1RKdERGaUItOWFXT3FublVLZzQ5M0xkTWxDTGIxNFpHVlhXcS01X2ZOZkViSnJrVHFsTDZMeVRsWHVtN3d4THV2Y18yZlZMVG82dVNqTWxnek04ZzFndzg3SlFLVjVUdVAwUVBrU24yb2tCTW95Wm9J?oc=5"
+    },
+    {
+     "source": "Евроком",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSDFPZ0RjcVhOeVRsMjBrMGxTRm5mUzV6SjlaS1RCbmlKNlBXX0tnczRQN0toY3BteE94SUR6cVVNTHE2MXhFUTh6cmxJY0pDeDVjMXNGVk1tTGJnaGhFSzFpTm5hRzFjczhhM19uWFVUZzQwdmtyOTI4NXRCMURIRnM4eUJGb0RjUmc4anVmV0EtMV9leEJMSQ?oc=5"
     }
    ],
    "img_checked": true
@@ -151,6 +155,53 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "558564b65264",
+   "lang": "en",
+   "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+   "titles": {
+    "en": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO"
+   },
+   "summary": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance. By Lara Jakes Lara ...",
+   "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+   "source": "nytimes.com",
+   "published": "2026-12-10T02:02:00Z",
+   "fetched": "2026-12-10T10:13:01Z",
+   "image": "https://www.bing.com/th?id=ONUT.hMZ8QR3xoIpQeq0A-QRRiA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hMZ8QR3xoIpQeq0A-QRRiA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a2520b3ea85d",
+   "lang": "en",
+   "title": "Germany to take tougher line on Russia’s dark fleet ships, says Chancellor Merz",
+   "titles": {
+    "en": "Germany to take tougher line on Russia’s dark fleet ships, says Chancellor Merz"
+   },
+   "summary": "TradeWinds depends on being able to display ads on our services in order to finance our journalism. German Chancellor says Berlin will increase inspections of suspected shadow fleet vessels in the ...",
+   "url": "https://www.tradewindsnews.com/tankers/germany-to-take-tougher-line-on-russia-s-dark-fleet-ships-says-chancellor-merz/2-1-2087020",
+   "source": "TradeWinds",
+   "published": "2026-12-10T01:56:00Z",
+   "fetched": "2026-12-10T10:13:01Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/a64385d64a302f456e64a653ea64206d?crop=990%2C495%2Cx0%2Cy0%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LtoAZHIsesYwIUvtWa1RnQ&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -4159,6 +4210,29 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-10T10:13:01Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -11289,89 +11363,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3768581e3438",
-   "lang": "ro",
-   "title": "România vrea să lege Constanța de Odesa și porturile din Balcani printr-un nou coridor la Marea Neagră. Proiectul discutat la Bruxelles",
-   "titles": {
-    "ro": "România vrea să lege Constanța de Odesa și porturile din Balcani printr-un nou coridor la Marea Neagră. Proiectul discutat la Bruxelles",
-    "en": "Romania wants to link Constanța to Odessa and the ports in the Balkans via a new Black Sea corridor. The project was discussed in Brussels",
-    "bg": "Румъния иска да свърже Констанца с Одеса и пристанищата в Балканите чрез нов коридор към Черно море. Проектът беше обсъден в Брюксел"
-   },
-   "summary": "Constanța ar putea fi conectată cu Odesa printr-un nou coridor strategic la Marea Neagră, în cadrul unui proiect care vizează și legături cu porturile din Balcani. Planul este susținut în negocierile ...",
-   "url": "https://www.antena3.ro/be-eu/romania-vrea-sa-lege-constanta-de-odesa-si-porturile-din-balcani-printr-un-nou-coridor-la-marea-neagra-proiectul-discutat-la-bruxelles-813041.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-11-29T07:09:00Z",
-   "fetched": "2026-11-29T15:53:45Z",
-   "image": "https://www.antena3.ro/thumbs/amp/2026/11/29/romania-vrea-sa-lege-constanta-de-odesa-si-porturile-din-balcani-printr-un-nou-coridor-la-marea-neagra-proiectul-discutat-la-bruxelles-1123213.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1Rfn_yQvBCBUWtYW-Ij3XQ&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa",
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5f973489b3e7",
-   "lang": "ro",
-   "title": "Portul Constanța, învinsă și în deplasarea de la Agigea. Gloria Băneasa și Axiopolis Cernavodă au pierdut și ele",
-   "titles": {
-    "ro": "Portul Constanța, învinsă și în deplasarea de la Agigea. Gloria Băneasa și Axiopolis Cernavodă au pierdut și ele",
-    "en": "Constanța Port suffered another defeat in their away match at Agigea. Gloria Băneasa and Axiopolis Cernavodă also lost",
-    "bg": "„Порт Констанца“ претърпя поражение и в гостуването си в Агигеа. „Глория Банеаса“ и „Аксиополис Чернавода“ също загубиха"
-   },
-   "summary": "Etapa cu numarul 15 din Liga a III-a, seria a IV-a, a adus fata in fata doua echipe din judetul Constanta CS Agigea si Portul Constanta. Meciul disputat in conditii meteo extrem de dificile, ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/sport/portul-constanta-invinsa-si-in-deplasarea-de-la-agigea-gloria-baneasa-si-axiopolis-cernavoda-au-pierdut-si-ele-962265.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-11-29T03:48:00Z",
-   "fetched": "2026-11-29T13:07:25Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/29/portul-agigea.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.YY3tg-Y9GaK9eIqPhMfnXQ&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "efa42b4d9910",
-   "lang": "en",
-   "title": "Stopping Russia's tankers in the Danish straits could start World War III",
-   "titles": {
-    "en": "Stopping Russia's tankers in the Danish straits could start World War III",
-    "ro": "Oprirea petrolierelor rusești în strâmtorile daneze ar putea declanșa cel de-al Treilea Război Mondial",
-    "bg": "Спирането на руските танкери в датските проливи може да предизвика Трета световна война"
-   },
-   "summary": "Ukraine has moved its strikes from Russia's Baltic oil terminals to ships at sea, with the Sparta II set on fire in the Gulf of Finland on1. Russia has escorted ...",
-   "url": "https://www.yahoo.com/news/world/articles/stopping-russias-tankers-danish-straits-110618581.html",
-   "source": "Yahoo",
-   "published": "2026-11-29T03:06:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9aed47f592a0dbaa2ec255ba1f0123433f677c05dc7c83f07920d0dab8cd1c20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2F6ce6c06d590be30b3058d658e9348fd1.png",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [
-    "gulf-of-finland"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
