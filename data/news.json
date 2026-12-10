@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:21:21Z",
+ "updated": "2026-12-10T02:03:56Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -54,29 +54,6 @@
    "img_checked": true
   },
   {
-   "id": "696935ade9d2",
-   "lang": "bg",
-   "title": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да предотвратяваме нападенията",
-   "titles": {
-    "bg": "ДБ: След седем атаки с дронове в Черно Море - предлагаме промяна, която дава възможност да предотвратяваме нападенията",
-    "en": "DB: Following seven drone attacks in the Black Sea – we are proposing a change that will enable us to prevent such attacks",
-    "ro": "DB: După șapte atacuri cu drone în Marea Neagră – propunem o modificare care să ne permită să prevenim atacurile"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zR0d0RXlUSHF4eERoNWlZX0pTa1hiMFlFUE9YMm1IaW1sa0FLQkxZckY1RHRCazVER2E3Vk9vMzJ0ZTRFVzVaSllRaXZjQXFkVlhsZ3BRSFpCSTQ1YUlFaVlOajFvYzR5Z0NES0w4OA?oc=5",
-   "source": "Cross.bg",
-   "published": "2026-12-09T13:52:00Z",
-   "fetched": "2026-12-09T22:21:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "5350cf0e318d",
    "lang": "bg",
    "title": "Van Oord драгира новото турско пристанище на Черно море - Maritime.bg",
@@ -97,38 +74,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "227e61da442e",
-   "lang": "en",
-   "title": "Swedish authorities release suspected \"shadow fleet\" tanker seized in May",
-   "titles": {
-    "en": "Swedish authorities release suspected \"shadow fleet\" tanker seized in May",
-    "ro": "Autoritățile suedeze eliberează petrolierul suspectat de a face parte din „flota fantomă”, reținut în luna mai",
-    "bg": "Шведските власти освободиха танкер, заподозрян в принадлежност към „сенчестия флот“, който беше задържан през май"
-   },
-   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false documents, violating la ...",
-   "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may",
-   "source": "Baird Maritime",
-   "published": "2026-12-09T10:05:00Z",
-   "fetched": "2026-12-09T19:11:53Z",
-   "image": "https://media.assettype.com/bairdmaritime%2F2026-05-04%2F44guoq51%2Fzatrymannya-sudna-Jin-Hui-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VIm-Wik5OfaRbOQ_DeJatg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -190,21 +135,21 @@
    "img_checked": true
   },
   {
-   "id": "637b285f35f3",
+   "id": "e3bd119fc0d6",
    "lang": "en",
-   "title": "Sweden releases tanker seized in May on suspicion of sailing under false flag",
+   "title": "Sweden Releases Suspicious Tanker Seized in May",
    "titles": {
-    "en": "Sweden releases tanker seized in May on suspicion of sailing under false flag",
-    "ro": "Suedia eliberează petrolierul reținut în luna mai, sub suspiciunea că ar fi navigat sub pavilion fals",
-    "bg": "Швеция освобождава танкер, задържан през май по подозрение, че плава под фалшив флаг"
+    "en": "Sweden Releases Suspicious Tanker Seized in May",
+    "ro": "Suedia eliberează petrolierul suspect reținut în luna mai",
+    "bg": "Швеция освобождава подозрителен танкер, задържан през май"
    },
-   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false documents, violating laws on ...",
-   "url": "https://www.yahoo.com/news/articles/sweden-releases-tanker-seized-may-153447468.html",
-   "source": "Yahoo",
-   "published": "2026-12-09T07:34:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
+   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false ...",
+   "url": "https://www.marinelink.com/news/sweden-releases-suspicious-tanker-seized-544934",
+   "source": "MarineLink",
+   "published": "2026-12-09T05:46:00Z",
+   "fetched": "2026-12-10T02:00:24Z",
    "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.dWnKrphPkfsyjc0J3Kgw4Q&pid=News",
    "topics": [
     "policy",
     "energy"
@@ -212,8 +157,20 @@
    "places": [
     "baltic"
    ],
-   "also": [],
-   "img_tried": true,
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/articles/sweden-releases-tanker-seized-may-153447468.html"
+    },
+    {
+     "source": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may"
+    },
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -670,6 +627,10 @@
     {
      "source": "КРОСС",
      "url": "https://www.cross.bg/dronove-bulgariya-edinstveno-1812345.html"
+    },
+    {
+     "source": "Cross.bg",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zR0d0RXlUSHF4eERoNWlZX0pTa1hiMFlFUE9YMm1IaW1sa0FLQkxZckY1RHRCazVER2E3Vk9vMzJ0ZTRFVzVaSllRaXZjQXFkVlhsZ3BRSFpCSTQ1YUlFaVlOajFvYzR5Z0NES0w4OA?oc=5"
     }
    ],
    "img_tried": true,
@@ -3513,7 +3474,9 @@
    "lang": "bg",
    "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
    "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област"
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
+    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
@@ -3892,31 +3855,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб",
-    "en": "Russia has struck a cargo ship in the Black Sea",
-    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-10T00:16:58Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [],
@@ -4743,6 +4681,28 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "f9501b0d87fe",
+   "lang": "en",
+   "title": "Black Sea grain shipments: several countries consider roles as guarantors",
+   "titles": {
+    "en": "Black Sea grain shipments: several countries consider roles as guarantors"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-04T08:00:00Z",
+   "fetched": "2026-12-10T02:00:24Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -11347,6 +11307,60 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0ZVOXlrdjVuNHdYRjkwRkRUMzZ0bzM1dXdIMXdXanR1ZXdBNmN4TGp4Y3pMUlUzS0NMT3JRakVKTnd6SWRwTmZYb1pUbEtnQklCMjVFaC1mQ0J6cjJCUFJNNmo2NXJ6WjlVWnhreFIwX3cxc0Y0S3M0MG8xWTRsVkl3MUt2WVVEeENpUV9MT0dUOTdvS3ZNTjhRck92bUE5Q201Z2FQV3pJNU5WU05sZjVod0xIeWFxU293ZGpWWXhoUUFQVWdWVTNKWjdfaXZIZWlVaWdVakdlYzFf?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "c34bce02bb3f",
+   "lang": "ro",
+   "title": "Ministrul de Externe, avertisment despre planurile Rusiei: „Încearcă să revendice Marea Neagră pentru sine”",
+   "titles": {
+    "ro": "Ministrul de Externe, avertisment despre planurile Rusiei: „Încearcă să revendice Marea Neagră pentru sine”",
+    "en": "Foreign Minister issues warning about Russia’s plans: “They are trying to lay claim to the Black Sea for themselves”",
+    "bg": "Министърът на външните работи отправи предупреждение относно плановете на Русия: „Тя се опитва да си присвои Черно море“"
+   },
+   "summary": "Rusia încearcă să își consolideze controlul asupra Mării Negre și să limiteze prezența celorlalte state din regiune, iar atacurile asupra navelor comerciale, dronele și minele marine reprezintă riscur ...",
+   "url": "https://psnews.ro/ministrul-de-externe-avertisment-despre-planurile-rusiei-incearca-sa-revendice-marea-neagra-pentru-sine/",
+   "source": "PS News",
+   "published": "2026-11-28T04:00:00Z",
+   "fetched": "2026-12-10T02:00:24Z",
+   "image": "https://psnews.ro/wp-content/uploads/2026/10/neculaescu-externe.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6xS5FOMzSgV_Ahpc4mk-DQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f056ebfc6616",
+   "lang": "en",
+   "title": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+   "titles": {
+    "en": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+    "ro": "Rusia a atacat două nave de transport cereale gestionate de greci, care transportau peste 100.000 de tone, în apropiere de Odesa",
+    "bg": "Русия нанесе удари по два кораба за превоз на зърно, управлявани от гръцки оператори, които превозваха над 100 000 тона в близост до Одеса"
+   },
+   "summary": "The two vessels have been identified in reports as the bulk carriers Gladiator and Virtuous Striker, which fly the flags of the Bahamas and the Isle of Man. These identical Supramax ships are managed ...",
+   "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+   "source": "Marine Insight",
+   "published": "2026-11-28T01:52:00Z",
+   "fetched": "2026-12-10T02:00:24Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/11/Russia-Strikes-Vessels.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zY483ybcPj3bfipOdyo2wQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]

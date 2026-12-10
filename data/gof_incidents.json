@@ -2211,6 +2211,48 @@
    "lat": 59.6579,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~1 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273370640-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T02:04:46Z",
+   "mmsi": "273370640",
+   "imo": "9682423",
+   "name": "MURMAN",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.9516,
+   "lat": 59.9797,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273432110-1796868191",
+   "type": "ENTRY_RED",
+   "t": "2026-12-10T02:04:46Z",
+   "mmsi": "273432110",
+   "imo": "9202053",
+   "name": "SEVERNIY PROECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8895,
+   "lat": 59.6338,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-461001004-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T02:04:46Z",
+   "mmsi": "461001004",
+   "imo": "9630028",
+   "name": "PERLE",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0286,
+   "lat": 59.906,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
