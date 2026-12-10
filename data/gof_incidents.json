@@ -2351,6 +2351,48 @@
    "lat": 59.5286,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273272450-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T16:00:38Z",
+   "mmsi": "273272450",
+   "imo": "9303869",
+   "name": "ABINSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.5854,
+   "lat": 59.4036,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-613425603-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T16:00:38Z",
+   "mmsi": "613425603",
+   "imo": "9263198",
+   "name": "FEI YUN HE",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.5443,
+   "lat": 59.9764,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273123540-1796911170",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-10T16:00:38Z",
+   "mmsi": "273123540",
+   "imo": "9472634",
+   "name": "GESSONIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.0968,
+   "lat": 59.5881,
+   "detail": "no AIS for 121 min",
+   "alert": true
   }
  ]
 }

@@ -2088,6 +2088,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-10T15:59:22Z",
+   "dir": "out",
+   "mmsi": "314362000",
+   "imo": "9274525",
+   "name": "SEA PARROT",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T15:59:22Z",
+   "dir": "in",
+   "mmsi": "305579000",
+   "imo": "9360996",
+   "name": "SADALSUUD",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
