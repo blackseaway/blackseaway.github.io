@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:03:56Z",
+ "updated": "2026-12-10T03:53:54Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -21,6 +21,31 @@
     "policy",
     "shipping",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b3884e340639",
+   "lang": "en",
+   "title": "Black Sea Attacks Disrupts Food Supply Chain, Raises Freight Costs",
+   "titles": {
+    "en": "Black Sea Attacks Disrupts Food Supply Chain, Raises Freight Costs",
+    "ro": "Atacurile din Marea Neagră perturbă lanțul de aprovizionare cu alimente și determină creșterea costurilor de transport",
+    "bg": "Атаките в Черно море нарушават веригата за доставки на храни и повишават разходите за превоз"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEpfOS1GSGVLQmpfSjNUNDBXX0VoNS13N1UwTEpoQWVNY3B4MXd4cktpZzd3NTExSzRfLVpyT1Z6ZjR3MWhBZTZLSTRIZDdxbDlXYnVsLXhOSl9yaFlUSU1tRUliTTVNQnV1SVdwOEVWeVFRQ3ExUUhQMkppOTBVQkVIeFdpQmRsb3BmMUNfTEsyMDVXRERNQ0drNDI?oc=5",
+   "source": "Sea News",
+   "published": "2026-12-09T15:34:44Z",
+   "fetched": "2026-12-10T03:50:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "prices"
    ],
    "places": [],
    "also": [],
@@ -3470,31 +3495,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -3863,6 +3863,31 @@
    "img_checked": true
   },
   {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-10T03:50:32Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ae52dbbff09a",
    "lang": "ro",
    "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
@@ -4034,7 +4059,9 @@
    "lang": "en",
    "title": "Russia claims strikes on two cargo vessels in Black Sea",
    "titles": {
-    "en": "Russia claims strikes on two cargo vessels in Black Sea"
+    "en": "Russia claims strikes on two cargo vessels in Black Sea",
+    "ro": "Rusia susține că a lansat atacuri asupra a două nave de marfă în Marea Neagră",
+    "bg": "Русия твърди, че е нанесла удари по два товарни кораба в Черно море"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeFU1NVpWU1lZOENVTnQtclZRMllhUnZtR2RITFpwVTVYX3hYSU8wWTJwOVpscHlqeU1RQk5DbUszTW9jZXBhYlJaM29fc1ZOSWRJU3FZS3VnMGh1MTZnRWw2ai1CZ19ZMDFna0hQT0M5RWlpdTEyVEEyTndBbEx1RWpLUDdKZw?oc=5",
@@ -4689,7 +4716,9 @@
    "lang": "en",
    "title": "Black Sea grain shipments: several countries consider roles as guarantors",
    "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors"
+    "en": "Black Sea grain shipments: several countries consider roles as guarantors",
+    "ro": "Transporturile de cereale din regiunea Mării Negre: mai multe țări iau în considerare posibilitatea de a-și asuma rolul de garanți",
+    "bg": "Доставки на зърно от Черно море: няколко държави обмислят да поемат ролята на гаранти"
    },
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
@@ -11331,34 +11360,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f056ebfc6616",
-   "lang": "en",
-   "title": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
-   "titles": {
-    "en": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
-    "ro": "Rusia a atacat două nave de transport cereale gestionate de greci, care transportau peste 100.000 de tone, în apropiere de Odesa",
-    "bg": "Русия нанесе удари по два кораба за превоз на зърно, управлявани от гръцки оператори, които превозваха над 100 000 тона в близост до Одеса"
-   },
-   "summary": "The two vessels have been identified in reports as the bulk carriers Gladiator and Virtuous Striker, which fly the flags of the Bahamas and the Isle of Man. These identical Supramax ships are managed ...",
-   "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
-   "source": "Marine Insight",
-   "published": "2026-11-28T01:52:00Z",
-   "fetched": "2026-12-10T02:00:24Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/11/Russia-Strikes-Vessels.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zY483ybcPj3bfipOdyo2wQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "odesa"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true

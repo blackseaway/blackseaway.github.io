@@ -1965,6 +1965,32 @@
    "name": "NEW FRIENDSHIP",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-10T03:54:03Z",
+   "dir": "out",
+   "mmsi": "636019667",
+   "imo": "9258014",
+   "name": "NOSTOS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T03:53:59Z",
+   "dir": "out",
+   "mmsi": "511101845",
+   "imo": "9430313",
+   "name": "EVREN",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

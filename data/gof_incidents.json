@@ -2253,6 +2253,34 @@
    "lat": 59.906,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273256410-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T03:54:10Z",
+   "mmsi": "273256410",
+   "imo": "9621601",
+   "name": "VASILY LANOVOY",
+   "score": 60,
+   "tier": "red",
+   "lon": 29.3757,
+   "lat": 60.105,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273298320-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T03:54:10Z",
+   "mmsi": "273298320",
+   "imo": "9398046",
+   "name": "SMP NOVODVINSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4621,
+   "lat": 59.9659,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
