@@ -2295,6 +2295,20 @@
    "lat": 59.5316,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273432110-20797",
+   "type": "COURSE_RU",
+   "t": "2026-12-10T07:02:58Z",
+   "mmsi": "273432110",
+   "imo": "9202053",
+   "name": "SEVERNIY PROECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1538,
+   "lat": 59.9203,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

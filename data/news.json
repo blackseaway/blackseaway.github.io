@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:57:01Z",
+ "updated": "2026-12-10T07:02:41Z",
  "items": [
   {
    "id": "cdd94b92ec25",
@@ -99,6 +99,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "78a537d812c4",
+   "lang": "bg",
+   "title": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
+   "titles": {
+    "bg": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
+    "en": "Russian attacks on Chernomorsk: Moscow reports strikes on two ships carrying military cargo",
+    "ro": "Atacuri rusești împotriva orașului Chernomorsk: Moscova a anunțat că a lovit două nave care transportau încărcătură militară"
+   },
+   "summary": "Москва твърди, че плавателните съдове са превозвали доставки за украинската армия. Ройтерс не е успяла да потвърди информацията независимо ...",
+   "url": "https://fakti.bg/world/1109638-ruski-ataki-sreshtu-chernomorsk-moskva-saobshti-za-udari-po-dva-koraba-s-voenen-tovar",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-09T10:53:00Z",
+   "fetched": "2026-12-10T06:58:12Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/197/ruski-ataki-sreshtu-chernomorsk-moskva-saobshti-za-udari-po-dva-koraba-s-voenen-tovar-2.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1633,6 +1660,10 @@
     {
      "source": "Realitatea.NET",
      "url": "https://www.realitatea.net/stiri/locale/misiuni-militare-in-marea-neagra-si-pe-dunare-fortele-navale-romane-cauta-mine-marine-si-fragmente-de-drone-uhtgeh"
+    },
+    {
+     "source": "Stirile ProTV",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeFZDSmtsNGc4VU1nSDl0VlhXUkw1V0tneU81R09QV0NkR3U3T1lBSjBISVVhY3ZENFF2VmNmTkZ6UGd5OXRYYWxvRmgzWmFTRGpOcGRrRVgyTGVVRHBPS2NrenNlaWFGa21qTUpVSk5kNVpseDdjRTRhSkdOU203bzlaT2U2am5kdVhLQmhGR2xfclFna1NNSzNJRXgzY3l5SzBLOW1HZkZELXdULXFQeE9VU2hXOEo5WmIzdi1Pc3hKMzNiczRiMjVZSFVmQUp0RVFudUk4Q2xCOU1GblBZVGw0bGI2R3NVam1hRF8xUkU2OUI1WFVXR1JnYUg3Zw?oc=5"
     }
    ],
    "img_tried": true,
@@ -3495,31 +3526,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region",
-    "ro": "Rusia a declarat că a lovit, în Marea Neagră, o navă care transporta mărfuri destinate armatei ucrainene, la sud-vest de Odesa, precum și o stație de distribuție a gazelor din regiunea Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9SMEtiVGJMM2piVG5ZZF9WN085a3kxRGI0RzVHNGxqLURLeXFLWXhfVFlhbGNJMmJMbVpFUDJiVjIwMnZIdFFtLTQ2U1dTak52bDI4WFNDQW82R1hXQlB2ZUVMSWc5eTVhZWthOWNHclFoNVFfbWIzZ2xkaDVNWWtjMGQwaFNQSGFGTVRid1RydmMwOGtNYldEZ2xBeWp1M1lqOVZmTUpkUmVoQlFtLVBqN29HektnUzAxYw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-10T05:53:27Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -3880,6 +3886,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea",
+    "ro": "Rusia a doborât o navă de marfă în Marea Neagră"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-10T06:58:12Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -7485,30 +7516,6 @@
    "img_checked": true
   },
   {
-   "id": "ed833ad34cde",
-   "lang": "en",
-   "title": "Russia says it struck vessel with cargo for Ukrainian military in Black Sea",
-   "titles": {
-    "en": "Russia says it struck vessel with cargo for Ukrainian military in Black Sea",
-    "ro": "Rusia afirmă că a lovit o navă care transporta încărcătură destinată armatei ucrainene în Marea Neagră",
-    "bg": "Русия твърди, че е нанесла удар по кораб с товар за украинската армия в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5tdHRRVHoxTUtMRUtpUzhGWWRiYVQ2bzlKR0d0Wi1OeEg4c1JEeVdpbzRxbG9mdE1CU01GRk11ejgyczA1SDI4SHVMYlB6TVBjZ3NFUXR2aTJhSVpMcEFvYURjdDhWXzllYldQeTRiS3RuU2RMNVM2aS04M0h3bTd6UnFMa1ZyRTRDekZzaVpZTTVGSnJBeVlMcGJyYjRnUlZZMmx3S1d0NUd5SHhaczlORW1oUdIBVkFVX3lxTE9vWjZWaGhoWE5CRGR5ekJiUUc0ZW9GZjJ2Z0NWUE8yazhyaEVFdVROYXRmU0l4SHJzcUNhaWlla0hzRllzZ3B0SFJ2Wk5mV053bWhGTVRB?oc=5",
-   "source": "Business Recorder",
-   "published": "2026-12-02T06:36:22Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "8af52b3471d0",
    "lang": "ro",
    "title": "România și Bulgaria pregătesc un răspuns comun la amenințările din Marea Neagră. Ce au discutat Nicușor Dan și Iliana Iotova",
@@ -9835,35 +9842,6 @@
    "img_checked": true
   },
   {
-   "id": "d22c10a95204",
-   "lang": "bg",
-   "title": "Нова атака в Черно море! Русия порази товарен кораб",
-   "titles": {
-    "bg": "Нова атака в Черно море! Русия порази товарен кораб",
-    "en": "Another attack in the Black Sea! Russia has struck a cargo ship",
-    "ro": "Un nou atac în Marea Neagră! Rusia a lovit o navă de marfă"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUYxSVBKWGZjdmZTVjIyMkNDd1pkd19iSnVqbk95Y1dSbVNCSWt4dWc3RENqRWZQR0p1NjNwN2JQbm5VX29rc1NkYlN0OTd1eG4xLWZHSzRVM2lVb2RRWmlDRW1fSnhtbkFkS1pva25hUW4wRnhrRXlkdkFmTzBRckFVU2R1UVYtWjVKSE83VGxVY0RYLXhab01lV2ZSQlda?oc=5",
-   "source": "Стандарт нюз",
-   "published": "2026-11-30T16:07:27Z",
-   "fetched": "2026-11-30T18:12:35Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Vesti.bg",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEdLTlFPc29aUC1QRFVkN3h5TTJPLTlvWEdyRFRteUJWaWV0Vm9kdDJ0bDZaM3RZQThzMEdqaGFTeG5BdkxPekZkWldPM1JpczRLQTY3OG8xRU15M1BzZmlnNW1VWF9rb3BzQWgtM21NRW9EaXd5Rmw5VGhKMWhPa3V1YS1KVmcwVExLaG5uZw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "fcaeffc2e6aa",
    "lang": "en",
    "title": "European Wheat Prices Rise As Hopes of Black Sea Peace Fade",
@@ -9887,30 +9865,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0c7ccf9f5cce",
-   "lang": "bg",
-   "title": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
-   "titles": {
-    "bg": "Взрив в Черно море: Русия удари кораб с военни стоки за Украйна",
-    "en": "Explosion in the Black Sea: Russia strikes a ship carrying military supplies for Ukraine",
-    "ro": "Explozie în Marea Neagră: Rusia a lovit o navă care transporta mărfuri militare destinate Ucrainei"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0pGM0xndTd0NlMwUzNJeUtfbG8zaTFOU0hpSDF5Qm1EdnhHeGlmUTIta3Zuai0xNzRnMDdZX3J4YUU5WVdTRHhzcGZKRWhGdzJsaFRXeTd4eEtvNzZELUt0LUZGMVhZb3RqaGRMdDZ0WVVBVG01REUxeW9UZnR3cDk5dGxGbFR6Y2xNX0RkdHQzYmNm0gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5",
-   "source": "marica.bg",
-   "published": "2026-11-30T16:00:00Z",
-   "fetched": "2026-12-07T06:25:15Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -9985,29 +9939,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "565a178c9aec",
-   "lang": "bg",
-   "title": "Русия е поразила плавателен съд в Черно море, превозващ стоки за украинската армия",
-   "titles": {
-    "bg": "Русия е поразила плавателен съд в Черно море, превозващ стоки за украинската армия",
-    "en": "Russia has struck a vessel in the Black Sea carrying supplies for the Ukrainian army",
-    "ro": "Rusia a lovit o navă în Marea Neagră, care transporta mărfuri pentru armata ucraineană"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXNqaXJIb3pEdkVVakNfSTgyc0xfa3JXaUg5N2RkVTJZUzh5d0VWUzZyVG1WOHk5NVp6S1JBTW5Ea0NSZmNRMi1qQm9OM2hCdWZHQnJRSlFEZ0lGYk1Oc3RhZEhjZ010RFVIeHVwVzBoSWF0LVZ6b3RsQ3FiSkg1Q2FIX2tCM3RnODRMQm16NEhwTm1MUGxMMGQ4ejlKMWZVTGdBUDhPYTR5bjNNQlBQbFNhMEx3ZUtNV3hscldlRjcwOGtybFNydUJGM3YtY2J6?oc=5",
-   "source": "bTV Новините",
-   "published": "2026-11-30T15:15:00Z",
-   "fetched": "2026-12-05T07:21:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -10324,7 +10255,28 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "bTV Новините",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXNqaXJIb3pEdkVVakNfSTgyc0xfa3JXaUg5N2RkVTJZUzh5d0VWUzZyVG1WOHk5NVp6S1JBTW5Ea0NSZmNRMi1qQm9OM2hCdWZHQnJRSlFEZ0lGYk1Oc3RhZEhjZ010RFVIeHVwVzBoSWF0LVZ6b3RsQ3FiSkg1Q2FIX2tCM3RnODRMQm16NEhwTm1MUGxMMGQ4ejlKMWZVTGdBUDhPYTR5bjNNQlBQbFNhMEx3ZUtNV3hscldlRjcwOGtybFNydUJGM3YtY2J6?oc=5"
+    },
+    {
+     "source": "marica.bg",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0pGM0xndTd0NlMwUzNJeUtfbG8zaTFOU0hpSDF5Qm1EdnhHeGlmUTIta3Zuai0xNzRnMDdZX3J4YUU5WVdTRHhzcGZKRWhGdzJsaFRXeTd4eEtvNzZELUt0LUZGMVhZb3RqaGRMdDZ0WVVBVG01REUxeW9UZnR3cDk5dGxGbFR6Y2xNX0RkdHQzYmNm0gGaAUFVX3lxTE5FWDEzVUtLZkNIWlNMZmIyNXdFSE9FeFVsZDdDemgzSThMMHlWNTBPQVFfWjZEa3dkdTg5c1B0MUFSTjN2VjhJQ3o2eGlpRkxiejZhbVFpZlZCdi1OOXJBNTlIdTlmLVh0LWpLbG9XalE1dTdxWnhEZGs2c0VkeHo0dDJFZ0RGdzdSNko4TTk0S3d5QjFaWXlCS3c?oc=5"
+    },
+    {
+     "source": "Стандарт нюз",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUYxSVBKWGZjdmZTVjIyMkNDd1pkd19iSnVqbk95Y1dSbVNCSWt4dWc3RENqRWZQR0p1NjNwN2JQbm5VX29rc1NkYlN0OTd1eG4xLWZHSzRVM2lVb2RRWmlDRW1fSnhtbkFkS1pva25hUW4wRnhrRXlkdkFmTzBRckFVU2R1UVYtWjVKSE83VGxVY0RYLXhab01lV2ZSQlda?oc=5"
+    },
+    {
+     "source": "Vesti.bg",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEdLTlFPc29aUC1QRFVkN3h5TTJPLTlvWEdyRFRteUJWaWV0Vm9kdDJ0bDZaM3RZQThzMEdqaGFTeG5BdkxPekZkWldPM1JpczRLQTY3OG8xRU15M1BzZmlnNW1VWF9rb3BzQWgtM21NRW9EaXd5Rmw5VGhKMWhPa3V1YS1KVmcwVExLaG5uZw?oc=5"
+    },
+    {
+     "source": "Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5tdHRRVHoxTUtMRUtpUzhGWWRiYVQ2bzlKR0d0Wi1OeEg4c1JEeVdpbzRxbG9mdE1CU01GRk11ejgyczA1SDI4SHVMYlB6TVBjZ3NFUXR2aTJhSVpMcEFvYURjdDhWXzllYldQeTRiS3RuU2RMNVM2aS04M0h3bTd6UnFMa1ZyRTRDekZzaVpZTTVGSnJBeVlMcGJyYjRnUlZZMmx3S1d0NUd5SHhaczlORW1oUdIBVkFVX3lxTE9vWjZWaGhoWE5CRGR5ekJiUUc0ZW9GZjJ2Z0NWUE8yazhyaEVFdVROYXRmU0l4SHJzcUNhaWlla0hzRllzZ3B0SFJ2Wk5mV053bWhGTVRB?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -11360,6 +11312,87 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0ZVOXlrdjVuNHdYRjkwRkRUMzZ0bzM1dXdIMXdXanR1ZXdBNmN4TGp4Y3pMUlUzS0NMT3JRakVKTnd6SWRwTmZYb1pUbEtnQklCMjVFaC1mQ0J6cjJCUFJNNmo2NXJ6WjlVWnhreFIwX3cxc0Y0S3M0MG8xWTRsVkl3MUt2WVVEeENpUV9MT0dUOTdvS3ZNTjhRck92bUE5Q201Z2FQV3pJNU5WU05sZjVod0xIeWFxU293ZGpWWXhoUUFQVWdWVTNKWjdfaXZIZWlVaWdVakdlYzFf?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "f056ebfc6616",
+   "lang": "en",
+   "title": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+   "titles": {
+    "en": "Russia Strikes Two Greek-Managed Grain Ships Carrying Over 100,000 Tonnes Near Odesa",
+    "ro": "Rusia a atacat două nave de transport cereale gestionate de greci, care transportau peste 100.000 de tone, în apropiere de Odesa",
+    "bg": "Русия нанесе удари по два кораба за превоз на зърно, управлявани от гръцка компания, които превозваха над 100 000 тона в близост до Одеса"
+   },
+   "summary": "The two vessels have been identified in reports as the bulk carriers Gladiator and Virtuous Striker, which fly the flags of the Bahamas and the Isle of Man. These identical Supramax ships are managed ...",
+   "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+   "source": "Marine Insight",
+   "published": "2026-11-28T01:52:00Z",
+   "fetched": "2026-12-10T06:58:12Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/11/Russia-Strikes-Vessels.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zY483ybcPj3bfipOdyo2wQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "325ecd2372f6",
+   "lang": "en",
+   "title": "Turkey pushes for Black Sea shipping deal as UN warns global food crisis looms",
+   "titles": {
+    "en": "Turkey pushes for Black Sea shipping deal as UN warns global food crisis looms",
+    "ro": "Turcia face presiuni pentru încheierea unui acord privind transportul maritim pe Marea Neagră, în timp ce ONU avertizează că se profilează o criză alimentară globală",
+    "bg": "Турция настоява за сключване на споразумение за корабоплаването в Черно море, докато ООН предупреждава, че се задава глобална продоволствена криза"
+   },
+   "summary": "Turkey is intensifying its diplomatic push to halt attacks on commercial shipping in the Black Sea, where Russia’s war in Ukraine has all but frozen exports from a region that is a vital global ...",
+   "url": "https://www.inkl.com/news/turkey-pushes-for-black-sea-shipping-deal-as-un-warns-global-food-crisis-looms",
+   "source": "inkl",
+   "published": "2026-11-28T01:19:00Z",
+   "fetched": "2026-12-10T06:58:12Z",
+   "image": "https://images.inkl.com/s3/article/lead_image/24112693/AP26305797349649.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.d6DC6ifRIkKCOFy-D4Z9Iw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3407913/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "44c2138c1351",
+   "lang": "en",
+   "title": "Russia Wants Oil Included in Black Sea Ceasefire",
+   "titles": {
+    "en": "Russia Wants Oil Included in Black Sea Ceasefire"
+   },
+   "summary": "Ukraine insists that the arrangements be limited to the safety of shipping and the export of agricultural products ...",
+   "url": "https://fakti.bg/en/world/1105269-russia-wants-oil-included-in-black-sea-ceasefire",
+   "source": "Fakti.bg",
+   "published": "2026-11-27T14:05:00Z",
+   "fetched": "2026-12-10T06:58:12Z",
+   "image": "https://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.f6ZL0Y33a98xAorbldyXtA&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]
