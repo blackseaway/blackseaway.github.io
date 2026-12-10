@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:51:09Z",
+ "updated": "2026-12-10T10:04:26Z",
  "items": [
   {
    "id": "257fc0c64f18",
@@ -3776,30 +3776,6 @@
    "img_checked": true
   },
   {
-   "id": "4522c8babfed",
-   "lang": "bg",
-   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-   "titles": {
-    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
-    "en": "Russia said it had struck a ship in the Black Sea carrying supplies for the Ukrainian army, south-west of Odessa, and a gas distribution station in the Odessa region"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMm5JLUFHM0phTDl0RFZ1OWUyS2o2Uy1HcFlQOWY4QjFrSHo1YlhockFmMkVybTc4cjMya1lzaV9NeUxRRzF0UkszamZzeXB6TGJNUktLOTlPeC1kM1dlREdwWDNhSlFPUDV3UHRYcE5mYmdQcG1UY0ZxTlVjLW1NY1VsTmNGZlRfYlhlYnkzQk10LVpyYm96b2Z3eVZ3dGYwSDRsaVo0NEc2LWYxY1huN0lhUlJZYk9TZ3Q0T1ljaGgxUXpPbWVJZmNocmVsR09Za0hVLXE3TmxzWkVKTVZzOW9MTGRRVlhYejZleWI3SjdDV1pob3BhbVZHOFVDOC1WaGlnalUxUG9idnlFUWpYNzlsN2tEdUg3XzZfRjBXZ1cxQUJXaTUwYXVyRVY2cGFsdy1FT0k4WWhuQzhmLW5QazVpMEtDOWVwOUZr?oc=5",
-   "source": "Делник БГ",
-   "published": "2026-12-05T06:59:00Z",
-   "fetched": "2026-12-10T09:02:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "d4e197fd4263",
    "lang": "en",
    "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
@@ -4160,6 +4136,30 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18ea7b1987b7",
+   "lang": "bg",
+   "title": "Русия е поразила в Черно море товарен кораб",
+   "titles": {
+    "bg": "Русия е поразила в Черно море товарен кораб",
+    "en": "Russia has struck a cargo ship in the Black Sea"
+   },
+   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
+   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
+   "source": "Petel.bg",
+   "published": "2026-12-04T20:05:00Z",
+   "fetched": "2026-12-10T10:00:20Z",
+   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
