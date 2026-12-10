@@ -2407,6 +2407,20 @@
    "lat": 59.5579,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~12 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273272450-1796931639",
+   "type": "ENTRY_RED",
+   "t": "2026-12-10T19:40:49Z",
+   "mmsi": "273272450",
+   "imo": "9303869",
+   "name": "ABINSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4353,
+   "lat": 59.5461,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~6 h",
+   "alert": true
   }
  ]
 }

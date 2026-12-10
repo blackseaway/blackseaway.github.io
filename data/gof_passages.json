@@ -2141,6 +2141,67 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-10T19:40:40Z",
+   "dir": "out",
+   "mmsi": "256371000",
+   "imo": "9960980",
+   "name": "NOUNOU",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T19:40:35Z",
+   "dir": "out",
+   "mmsi": "370092000",
+   "imo": "9241504",
+   "name": "BETELGEUSE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T19:40:39Z",
+   "dir": "in",
+   "mmsi": "273272450",
+   "imo": "9303869",
+   "name": "ABINSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-10T19:40:37Z",
+   "dir": "out",
+   "mmsi": "314001160",
+   "imo": "9306457",
+   "name": "ANNABEL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-10T19:40:40Z",
+   "dir": "out",
+   "mmsi": "273253130",
+   "imo": "9610808",
+   "name": "ANATOLY KOLODKIN",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

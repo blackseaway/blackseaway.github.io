@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-10T17:49:18Z",
+ "updated": "2026-12-10T19:39:58Z",
  "items": [
+  {
+   "id": "076cbbfb3f17",
+   "lang": "en",
+   "title": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance",
+   "titles": {
+    "en": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yeUUwc1hLdV9vYjNOZjBMQ0ZJRFJmandqZmtDbnEwWW5XM0RiS005QmxVaWpIQ0Z5WlVhZ05LaE5VbDJQVlpwUkNMM1RJVEM5UEtOQkJlaUNGRGlyWFZBcnpCWmhmdmdxOTJsU3d3ZVBjSTJVVjNtUHB2R3pMQjA?oc=5",
+   "source": "Marine News Magazine",
+   "published": "2026-12-10T19:11:30Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2e3357ec63a9",
+   "lang": "en",
+   "title": "Black Sea Drone Attacks Test NATO's Ability to Deter Russia",
+   "titles": {
+    "en": "Black Sea Drone Attacks Test NATO's Ability to Deter Russia"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVXYxY1VBTEVHTDA4a1NMc1gyYmtfUVZla2hURWVGTTV2a0pCWFl0Yk9MamQ4Q3ZfU1FBbXFQUzN2ZktvWC1scXJocjBrNTBnRlNMelhZdmhTbTVLc1lGWGxfYkZRQ1FpdzJpMnEzZXBMTmk2YWZtci00TEhDSE1BbWh1SUd2REg0ZGVTem9aTDB2UQ?oc=5",
+   "source": "Newsmax",
+   "published": "2026-12-10T18:00:06Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "82a2015f440d",
    "lang": "ro",
@@ -264,6 +309,55 @@
    "img_checked": true
   },
   {
+   "id": "8a6a69758439",
+   "lang": "en",
+   "title": "Romania's Constanta port invests $13.95m in US-made drones for security",
+   "titles": {
+    "en": "Romania's Constanta port invests $13.95m in US-made drones for security"
+   },
+   "summary": "Romania's Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union's largest g ...",
+   "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/romanias-constanta-port-invests-1395m-in-us-made-drones-for-security",
+   "source": "Baird Maritime",
+   "published": "2026-12-10T09:27:00Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "https://media.assettype.com/bairdmaritime%2F2026-10-26%2Fvyb3fxkf%2Fromaniaportexpansion01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.wb2mquLnOmrS48Nn6Jicxw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "48b4f5b55ffc",
+   "lang": "bg",
+   "title": "Радев коментира сигурността в Черно море",
+   "titles": {
+    "bg": "Радев коментира сигурността в Черно море"
+   },
+   "summary": "Пред медии премиерът Румен Радев коментира ситуацията в Черно море. Министър председателят отбеляза, че най-важното е, че атаките към кораби в нашата изключителна икономическа зона са престанали, ...",
+   "url": "https://www.burgas24.bg/novini/Bylgaria/Radev-komentira-sigurnostta-v-Cherno-more-3070151",
+   "source": "burgas24",
+   "published": "2026-12-10T08:11:00Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "https://i.id24.bg/i/3070151.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pEoHzn1jLch5mpjlTzLRYQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "257fc0c64f18",
    "lang": "en",
    "title": "Wheat Prices Ease in Black Sea, 10 Dec 2026: EUR 0.152/kg CPT",
@@ -412,30 +506,6 @@
     "attacks",
     "ports",
     "prices"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7e7b7a79bb98",
-   "lang": "ro",
-   "title": "Americanii vor să producă roboți maritimi în România. Investiție de peste 68 de milioane de lei în Portul Constanța",
-   "titles": {
-    "ro": "Americanii vor să producă roboți maritimi în România. Investiție de peste 68 de milioane de lei în Portul Constanța"
-   },
-   "summary": "Portul Constanța va beneficia de patru sisteme maritime autonome Triton, în urma unei investiții de peste 68 de milioane de lei. Proiectul ar putea aduce și o fabrică de roboți maritimi, cu până la 25 ...",
-   "url": "https://www.mediafax.ro/economic/americanii-vor-sa-produca-roboti-maritimi-in-romania-investitie-de-peste-68-de-milioane-de-lei-in-portul-constanta-23857568",
-   "source": "Mediafax",
-   "published": "2026-12-10T05:43:00Z",
-   "fetched": "2026-12-10T13:56:26Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/7091821-mediafax_foto-alexandru_raita-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.H4hCFH-D1z8nJarPBIfIAw&pid=News",
-   "topics": [
-    "ports"
    ],
    "places": [
     "constanta"
@@ -619,6 +689,36 @@
    "img_checked": true
   },
   {
+   "id": "826f740684bd",
+   "lang": "ro",
+   "title": "Americanii vor produce drone maritime în România. „E prima fabrică în Europa. Aici este epicentrul”",
+   "titles": {
+    "ro": "Americanii vor produce drone maritime în România. „E prima fabrică în Europa. Aici este epicentrul”"
+   },
+   "summary": "O companie americană va construi la Constanța prima fabrică de drone maritime fără pilot din țară. Tehnologia a fost prezentată joi și deja patru astfel de ambarcațiuni autonome vor supraveghea Portul ...",
+   "url": "https://stirileprotv.ro/stiri/actualitate/americanii-vor-produce-drone-maritime-in-romania-e-prima-fabrica-in-europa-aici-este-epicentrul.html",
+   "source": "Știrile PRO TV",
+   "published": "2026-12-09T22:43:00Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/7091821-mediafax_foto-alexandru_raita-scaled.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HaMp3Rb0AMHfG-t62nju5w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/economic/americanii-vor-sa-produca-roboti-maritimi-in-romania-investitie-de-peste-68-de-milioane-de-lei-in-portul-constanta-23857568"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "903e82802919",
    "lang": "en",
    "title": "Australia Ships Record Grain in November on China, Black Sea",
@@ -663,7 +763,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Europa FM",
+     "url": "https://www.europafm.ro/constanta-patru-drone-maritime-triton-cumparate-cu-14-milioane-de-euro-pentru-protejarea-portului/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10247,6 +10352,28 @@
    "img_checked": true
   },
   {
+   "id": "f7ce4573e4a9",
+   "lang": "ro",
+   "title": "EXCLUSIVITATE cu Alessia Păcuraru. Ministrul Apărării, Radu Oprea, anunț despre apărarea României la Marea Neagră: „Nu suntem singuri!”",
+   "titles": {
+    "ro": "EXCLUSIVITATE cu Alessia Păcuraru. Ministrul Apărării, Radu Oprea, anunț despre apărarea României la Marea Neagră: „Nu suntem singuri!”"
+   },
+   "summary": "Radu Oprea, ministrul Apărării, anunță în exclusivitate la Realitatea PLUS, într-un interviu cu Alessia Păcuraru, radare și echipamente suplimentare pentru securitatea României.",
+   "url": "https://www.realitatea.net/stiri/politica/exclusivitate-cu-alessia-pacuraru-ministrul-apararii-radu-oprea-anunt-despre-apararea-romaniei-la-marea-neagra-nu-suntem-singuri-bxc3wn",
+   "source": "Realitatea.NET",
+   "published": "2026-12-01T10:19:00Z",
+   "fetched": "2026-12-10T19:35:25Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/radu-oprea-si-alessia-pacuraru-uGnZbG.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yUEb45m1CWxi-SvZeJmlLg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "db2306231b7f",
    "lang": "bg",
    "title": "Киев и Москва си размениха удари срещу кораби при Азов и Одеса",
@@ -11149,145 +11276,6 @@
     "grain"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c844551d6f32",
-   "lang": "en",
-   "title": "Ukraine considers grain transit through Belarus to Baltic ports - Reuters",
-   "titles": {
-    "en": "Ukraine considers grain transit through Belarus to Baltic ports - Reuters",
-    "ro": "Ucraina ia în considerare tranzitul cerealelor prin Belarus către porturile baltice - Reuters",
-    "bg": "Украйна обмисля транзитно преминаване на зърно през Беларус към пристанищата на Балтийско море – Ройтерс"
-   },
-   "summary": "Ukraine is considering the possibility of transporting grain by rail through Belarus to Baltic ports, as Russia has blocked the \"corridor\" for exports in the Black Sea, according to Reuters. New grain ...",
-   "url": "https://www.msn.com/en-us/news/other/ukraine-considers-grain-transit-through-belarus-to-baltic-ports-reuters/ar-AA2iyGXT",
-   "source": "RBC Ukraine on MSN",
-   "published": "2026-11-30T11:32:48Z",
-   "fetched": "2026-11-30T20:13:34Z",
-   "image": "https://www.bing.com/th?id=ONUT.RgpN0knIXPXAkluLy6bU2w&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RgpN0knIXPXAkluLy6bU2w&pid=News",
-   "topics": [
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Adevărul",
-     "url": "https://adevarul.ro/stiri-externe/europa/ucraina-ia-in-calcul-transportul-cerealelor-prin-2575714.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c2d8aa7b0e92",
-   "lang": "en",
-   "title": "Bulgarian MP Suspects Third Party Behind Black Sea Ship Attacks Aimed at Blaming Russia",
-   "titles": {
-    "en": "Bulgarian MP Suspects Third Party Behind Black Sea Ship Attacks Aimed at Blaming Russia",
-    "ro": "Un deputat bulgar suspectează că în spatele atacurilor asupra navelor din Marea Neagră se află o terță parte, cu scopul de a da vina pe Rusia",
-    "bg": "Български депутат подозира, че зад атаките срещу кораби в Черно море, целящи да се хвърли вината върху Русия, стои трета страна"
-   },
-   "summary": "Bulgarian MP Ivelin Pyrvanov suggests a third party may be attacking ships in the Black Sea to blame Russia, while NATO and EU help investigate the incidents.",
-   "url": "https://voennoedelo.com/en/posts/id22879-black-sea-ship-attacks-may-be-plot-to-blame-russia-mp",
-   "source": "Voennoe Delo",
-   "published": "2026-11-30T11:21:00Z",
-   "fetched": "2026-11-30T23:19:59Z",
-   "image": "https://voennoedelo.com/uploads/en_materials/big/qYd6WCfgIA8mgwVTrNFG.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Ai66Jb6TrLC_IfPYGE-X9w&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "62b75216ec7f",
-   "lang": "en",
-   "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
-   "titles": {
-    "en": "Wheat Rises as Black Sea Shipping Risks Intensify",
-    "ro": "Prețul grâului crește pe fondul intensificării riscurilor legate de transportul maritim pe Marea Neagră",
-    "bg": "Цената на пшеницата се повишава на фона на засилващите се рискове за корабоплаването в Черно море"
-   },
-   "summary": "Wheat rose above $5.7 per bushel, climbing off its lowest level since February as escalating attacks in the Black Sea raised concerns over further disruptions to grain exports. Ukraine struck an oil refinery in Russia over the weekend, while Russian forces hit a dry-cargo vessel near Odesa. At…",
-   "url": "https://www.hellenicshippingnews.com/wheat-rises-as-black-sea-shipping-risks-intensify/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-30T11:00:33Z",
-   "fetched": "2026-11-30T12:12:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain",
-    "energy"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "millingmea",
-     "url": "https://millingmea.com/european-wheat-prices-fall-7-in-november-as-black-sea-export-risks-intensify/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f5ca8d422dbe",
-   "lang": "en",
-   "title": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast",
-   "titles": {
-    "en": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast",
-    "ro": "Nava-cisternă abandonată „Kairos” s-a eșuat în apropierea orașului Sozopol din Bulgaria, pe coasta Mării Negre",
-    "bg": "Изоставеният танкер „Кайрос“ се е засядал в близост до българския град Созопол на брега на Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3VHdXBBWUdxaGVKeFkzSnZEVTcyeEZyNkhtNnROaXkzS0J0X0kya3I5cjF3MDNaLTBxOXpuU1Z3VkVRUGdPVERLdHFuSEFobUVIQ1ZDeXJFMGU2eENFenItWlg1aERYalZ1SHd1bE9WZE8tTFhLeE05TlliWUV0RUxjaURBekZrTk03UEJiZ2UyRVlpOGVpLUFDQjFmN0NzUGE0Z1hR?oc=5",
-   "source": "БНР Новини",
-   "published": "2026-11-30T10:05:37Z",
-   "fetched": "2026-11-30T10:31:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e28b80e510a8",
-   "lang": "bg",
-   "title": "Русия порази логистичен център в Одеса и кораб в Черно море",
-   "titles": {
-    "bg": "Русия порази логистичен център в Одеса и кораб в Черно море",
-    "en": "Russia struck a logistics centre in Odessa and a ship in the Black Sea",
-    "ro": "Rusia a lovit un centru logistic din Odesa și o navă din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVFlTzI0NllZRUN1VmxiUkx5V2F2aFl0TDUxWENnampXdkJFMTY2dTNPalJidFJ6Y1VwaWVMRFJCMHQ0N3JfNDhGMnk0blg2YTNibWhvbERwZ09YVS1iY1Qta1ROOF9oelcxNTNFWUZ1SWxXUjJhLWJaTlBVTXZVTm53djZyLUc4cWJZcjFqWHJLVjdINnE5ck52RVVIbnR3?oc=5",
-   "source": "Lupa BG",
-   "published": "2026-11-30T09:34:52Z",
-   "fetched": "2026-11-30T16:21:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
    "also": [],
    "img_checked": true
   }
