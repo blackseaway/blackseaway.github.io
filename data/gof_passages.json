@@ -2110,6 +2110,37 @@
    "name": "SADALSUUD",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-10T17:48:55Z",
+   "dir": "in",
+   "mmsi": "273330620",
+   "imo": "9372561",
+   "name": "TIMOFEY GUZHENKO",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-10T17:48:56Z",
+   "dir": "in",
+   "mmsi": "219008000",
+   "imo": "9747986",
+   "name": "TERN OCEAN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-10T17:48:56Z",
+   "dir": "out",
+   "mmsi": "273370640",
+   "imo": "9682423",
+   "name": "MURMAN",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

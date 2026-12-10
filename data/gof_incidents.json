@@ -2393,6 +2393,20 @@
    "lat": 59.5881,
    "detail": "no AIS for 121 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273330620-1796924935",
+   "type": "ENTRY_RED",
+   "t": "2026-12-10T17:50:09Z",
+   "mmsi": "273330620",
+   "imo": "9372561",
+   "name": "TIMOFEY GUZHENKO",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3406,
+   "lat": 59.5579,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~12 h",
+   "alert": true
   }
  ]
 }
