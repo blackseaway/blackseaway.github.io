@@ -2309,6 +2309,20 @@
    "lat": 59.9203,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273123540-41594",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-10T09:07:59Z",
+   "mmsi": "273123540",
+   "imo": "9472634",
+   "name": "GESSONIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9082,
+   "lat": 59.8407,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
