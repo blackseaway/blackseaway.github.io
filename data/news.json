@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:17:11Z",
+ "updated": "2026-12-10T10:27:45Z",
  "items": [
   {
    "id": "257fc0c64f18",
@@ -200,6 +200,32 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "282218fed593",
+   "lang": "ro",
+   "title": "FOTO Dronele maritime de supraveghere Triton vor fi produse în Portul Midia / Compania americană Ocean Aero prezintă echipamentele de supraveghere cumpărate de Portul ...",
+   "titles": {
+    "ro": "FOTO Dronele maritime de supraveghere Triton vor fi produse în Portul Midia / Compania americană Ocean Aero prezintă echipamentele de supraveghere cumpărate de Portul ..."
+   },
+   "summary": "Dronele maritime de supraveghere Triton vor fi produse în Portul Midia. Compania americană Ocean Aero prezintă echipamentele de supraveghere cumpărate de Portul Constanţa cu 14 milioane de euro. Ambas ...",
+   "url": "https://www.g4media.ro/foto-dronele-maritime-de-supraveghere-triton-vor-fi-produse-in-portul-midia-compania-americana-ocean-aero-prezinta-echipamentele-de-supraveghere-cumparate-de-portul-constanta-cu-14-milioane-de-euro.html",
+   "source": "G4Media.ro",
+   "published": "2026-12-10T01:14:00Z",
+   "fetched": "2026-12-10T10:23:38Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.05.56-1.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UecsPGhCEMigsVgPiQIKFg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11337,32 +11363,6 @@
    "places": [
     "kerch"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c725e9658561",
-   "lang": "ro",
-   "title": "Atac marea neagra",
-   "titles": {
-    "ro": "Atac marea neagra",
-    "en": "Black Sea Attack",
-    "bg": "Атака в Черно море"
-   },
-   "summary": "O dronă de atac rusească Shahed a lovit o navă comercială chineză în Marea Neagră, a declarat purtătorul de cuvânt al Marinei Ucrainene, Dmytro Pletenchuk, pe 18 mai. Potrivit lui Pletenchuk ...",
-   "url": "https://ziare.com/atac-marea-neagra/",
-   "source": "Ziare.com",
-   "published": "2026-11-29T07:29:00Z",
-   "fetched": "2026-12-02T22:58:19Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
