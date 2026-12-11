@@ -2282,6 +2282,46 @@
    "name": "SOLSTRAUM",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-11T03:52:01Z",
+   "dir": "in",
+   "mmsi": "220634000",
+   "imo": "9392470",
+   "name": "TORM LILLY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T03:51:58Z",
+   "dir": "out",
+   "mmsi": "257600000",
+   "imo": "9854478",
+   "name": "SYDSTRAUM",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-11T03:52:03Z",
+   "dir": "in",
+   "mmsi": "255806226",
+   "imo": "9485368",
+   "name": "KATELINA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T03:52:01Z",
+   "dir": "in",
+   "mmsi": "219034373",
+   "imo": "9988994",
+   "name": "TERN LAND",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-11T01:51:56Z",
+ "updated": "2026-12-11T03:51:28Z",
  "items": [
+  {
+   "id": "65ab4e0d0edb",
+   "lang": "en",
+   "title": "Polish military expert explains why Ukraine cannot replace its Black Sea ports",
+   "titles": {
+    "en": "Polish military expert explains why Ukraine cannot replace its Black Sea ports"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1kxZlp2Nkl1UnVUa0QyU1FXVmU4NVFIOFVUZ1FKUHpHaGVtMWNQSmltMldPVDQwTVVhUG1sMTkzYnNfOGswazJYeGpqUTJncDJFcklEOUcwVFUwMFZuYTF3NjFvd1E5NUVadjk0VGsxR1RLZjQ5QW9rUlJ6ZFYzZWRqQkhZd2djMEl2eFlpNkdwMnd2REV6TkxKQVN2OEVWd0JyWUhGTGtSNDZnTW9mY2s3Z2VfdlRLZUhN?oc=5",
+   "source": "Военное дело",
+   "published": "2026-12-10T22:38:02Z",
+   "fetched": "2026-12-11T03:47:27Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "1af66669d86c",
    "lang": "en",
@@ -703,6 +724,10 @@
     {
      "source": "Splash247",
      "url": "https://splash247.com/shadow-fleet-tanker-cleared-to-leave-sweden/"
+    },
+    {
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/sweden-releases-shadow-fleet-tanker-jin-hui/"
     }
    ],
    "img_checked": true
@@ -11218,30 +11243,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d67d665c9db9",
-   "lang": "bg",
-   "title": "Илюстративна снимка: Плавателни съдове на финландската брегова охрана гасят пожар, възникнал ...",
-   "titles": {
-    "bg": "Илюстративна снимка: Плавателни съдове на финландската брегова охрана гасят пожар, възникнал ...",
-    "en": "File photo: Finnish Coast Guard vessels are extinguishing a fire that broke out ...",
-    "ro": "Fotografie ilustrativă: Navele Gărzii de Coastă finlandeze sting un incendiu izbucnit ..."
-   },
-   "summary": "Руските военни са поразили товарен кораб в Черно море, превозващ стоки с двойно предназначение за украинската армия, предаде Ройтерс, като се подова на на публикация в приложението Телеграм на Министе ...",
-   "url": "https://www.bta.bg/bg/news/world/1257676-rusiya-e-porazila-plavatelen-sad-v-cherno-more-prevozvasht-stoki-s-dvoyno-predn",
-   "source": "БТА",
-   "published": "2026-11-30T15:24:00Z",
-   "fetched": "2026-12-01T04:08:43Z",
-   "image": "https://www.bing.com/th?id=ONUT.yVrHLFDZr_9LEVubNBuC7Q&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.yVrHLFDZr_9LEVubNBuC7Q&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
