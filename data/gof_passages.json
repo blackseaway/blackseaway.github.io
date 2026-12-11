@@ -2463,6 +2463,41 @@
    "name": "CORAL LACERA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-11T19:35:24Z",
+   "dir": "in",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T19:35:29Z",
+   "dir": "out",
+   "mmsi": "477149500",
+   "imo": "9827944",
+   "name": "SEA LION",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-11T19:35:26Z",
+   "dir": "out",
+   "mmsi": "311002404",
+   "imo": "9438042",
+   "name": "CATHY OCEAN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

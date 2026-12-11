@@ -2645,6 +2645,34 @@
    "lat": 59.5945,
    "detail": "no AIS for 118 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273277840-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T19:36:40Z",
+   "mmsi": "273277840",
+   "imo": "9389095",
+   "name": "TRIUMF",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2402,
+   "lat": 59.9343,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "CABLE_LOITER-352004264-1797017729",
+   "type": "CABLE_LOITER",
+   "t": "2026-12-11T19:36:40Z",
+   "mmsi": "352004264",
+   "imo": "9432048",
+   "name": "GRACE VENDAVEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1387,
+   "lat": 59.992,
+   "detail": "2.0 kn over Estlink 2 (power)",
+   "alert": true
   }
  ]
 }
