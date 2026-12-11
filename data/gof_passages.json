@@ -2441,6 +2441,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-11T17:45:03Z",
+   "dir": "out",
+   "mmsi": "538009008",
+   "imo": "9209128",
+   "name": "GOLDEN DAY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-11T17:45:06Z",
+   "dir": "in",
+   "mmsi": "636016149",
+   "imo": "9350898",
+   "name": "CORAL LACERA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

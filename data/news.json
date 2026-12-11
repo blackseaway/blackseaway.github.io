@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:48:25Z",
+ "updated": "2026-12-11T17:45:03Z",
  "items": [
   {
    "id": "04134601cc4f",
@@ -44,6 +44,32 @@
    "img_checked": true
   },
   {
+   "id": "f6ed759235d8",
+   "lang": "en",
+   "title": "The General Staff confirmed that an oil refinery complex in the port of Ust-Luga had been hit",
+   "titles": {
+    "en": "The General Staff confirmed that an oil refinery complex in the port of Ust-Luga had been hit"
+   },
+   "summary": "On the night of Friday, December 11, the Ukrainian Defense Forces struck the “Novatek-Ust-Luga” oil refinery complex in Russia’s Leningrad Oblast. The facility processes millions of metric tons of gas ...",
+   "url": "https://ua.news/en/war-vs-rf/genshtab-pidtverdiv-urazhennia-naftopererobnogo-kompleksu-v-portu-ust-luga",
+   "source": "UA.NEWS",
+   "published": "2026-12-11T09:39:00Z",
+   "fetched": "2026-12-11T17:41:31Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/roszmi7_f6fa0929507929f6a5f72209bdd98ba6_650x410.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.eLbjg66JaMbIeRejPBJ--g&pid=News",
+   "topics": [
+    "attacks",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c837aee2f32c",
    "lang": "en",
    "title": "UN ready to establish a mechanism to facilitate grain exports through the Black Sea",
@@ -62,6 +88,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "36f47d808df4",
+   "lang": "en",
+   "title": "How did Russia's shadow fleet ship end up on Bulgaria's coast? | World",
+   "titles": {
+    "en": "How did Russia's shadow fleet ship end up on Bulgaria's coast? | World"
+   },
+   "summary": "A massive oil tanker linked to Russia's so-called shadow fleet has run aground near the popular Black Sea resort of Sozopol, Bulgaria. The sanctioned vessel, Kairos, broke free from its anchorage in ...",
+   "url": "https://www.msn.com/en-in/news/other/how-did-russia-s-shadow-fleet-ship-end-up-on-bulgaria-s-coast-world/ar-AA2jmcZr",
+   "source": "Asianet Newsable on MSN",
+   "published": "2026-12-11T08:35:05Z",
+   "fetched": "2026-12-11T17:41:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -326,7 +376,12 @@
    "places": [
     "ust-luga"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "RBC Ukraine on MSN",
+     "url": "https://www.msn.com/en-us/news/other/ukraine-confirms-strike-on-oil-refinery-at-russia-s-ust-luga-port/ar-AA2jmzwV"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -857,6 +912,30 @@
    "topics": [
     "policy",
     "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0c79a33ecae0",
+   "lang": "ro",
+   "title": "Tehnologie militară americană produsă în România. Vehiculele autonome care vor supraveghea Marea Neagră",
+   "titles": {
+    "ro": "Tehnologie militară americană produsă în România. Vehiculele autonome care vor supraveghea Marea Neagră"
+   },
+   "summary": "România va produce la Midia vehicule maritime autonome dezvoltate de compania americană Ocean Aero, destinate supravegherii și securității maritime în Marea Neagră. Portul Constanța va achiziționa 12 ...",
+   "url": "https://psnews.ro/tehnologie-militara-americana-produsa-in-romania-vehiculele-autonome-care-vor-supraveghea-marea-neagra/",
+   "source": "PS News",
+   "published": "2026-12-10T09:15:00Z",
+   "fetched": "2026-12-11T17:41:31Z",
+   "image": "https://psnews.ro/wp-content/uploads/2026/12/oceanaero.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QkrAOz9vm7MeEu5dbwsB5A&pid=News",
+   "topics": [
     "ports"
    ],
    "places": [
@@ -11124,81 +11203,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "af0edbefae7f",
-   "lang": "bg",
-   "title": "Русия порази кораб на ВСУ във водите на Черно море",
-   "titles": {
-    "bg": "Русия порази кораб на ВСУ във водите на Черно море",
-    "en": "Russia struck a Ukrainian Navy vessel in the Black Sea",
-    "ro": "Rusia a lovit o navă a Forțelor Armate ale Ucrainei în apele Mării Negre"
-   },
-   "summary": "Във водите на Черно море, източно от Одеса, бе поразен товарен кораб, превозващ товари с двойно предназначение за нуждите на Въоръжените сили на Украйна (ВСУ).",
-   "url": "https://www.focus-news.net/novini/mejdunarodni/Rusiya-porazi-korab-na-VSU-vuv-vodite-na-Cherno-more-3065583",
-   "source": "focus-news.net",
-   "published": "2026-12-01T10:08:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "https://i.id24.bg/i/3065583.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Sdj_G0MsI07E-OTqBw0gcw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "122312b3c02e",
-   "lang": "bg",
-   "title": "Външните министри на НАТО обсъждат сигурността в Черно море и Европа",
-   "titles": {
-    "bg": "Външните министри на НАТО обсъждат сигурността в Черно море и Европа",
-    "en": "NATO foreign ministers discuss security in the Black Sea and Europe",
-    "ro": "Miniștrii de externe ai NATO discută despre securitatea din Marea Neagră și din Europa"
-   },
-   "summary": "Атаките срещу търговски кораби в Черно море и мерките за укрепване на сигурността по източния фланг на НАТО ще бъдат сред темите на срещата на външните министри на Алианса днес в Брюксел. България ще ...",
-   "url": "https://www.flagman.bg/article/395366",
-   "source": "Флагман.Бг",
-   "published": "2026-12-01T10:00:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "https://www.flagman.bg/news/2026/12/02/179618955319058.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XfpTyK4H4EGFn4Cl9kGNCA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8ecdea950f42",
-   "lang": "ro",
-   "title": "Marea Neagră devine mai greu de navigat pentru unele nave. Insulele Cook au impus restricții, inclusiv pe rutele comerciale spre Constanța",
-   "titles": {
-    "ro": "Marea Neagră devine mai greu de navigat pentru unele nave. Insulele Cook au impus restricții, inclusiv pe rutele comerciale spre Constanța",
-    "en": "The Black Sea is becoming more difficult to navigate for some ships. The Cook Islands have imposed restrictions, including on commercial routes to Constanța",
-    "bg": "Черно море става все по-трудно за плаване за някои кораби. Островите Кук наложиха ограничения, включително по търговските маршрути към Констанца"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnJSN1lzY2dFRUROMFVIZzB6cVBmWFVJQ2R0cjdUSDdRMHB1NzN4TTdqNmxGMS1EX2ctcWRXTjNFUkN6d29wMlJzMEZ1eWV4dXF2Q3oyQjgtUXViY3Y1ZHNrekdPRmM0WHFTMms1M0R0aWtEcHFOSXZiNnVzd3lIcjlrc0NqZzd3MFAzVjR3ZmJwUQ?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-12-01T09:49:28Z",
-   "fetched": "2026-12-01T12:22:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]
