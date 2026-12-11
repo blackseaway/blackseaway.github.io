@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-11T05:54:12Z",
+ "updated": "2026-12-11T08:00:56Z",
  "items": [
+  {
+   "id": "b71d7b00e02e",
+   "lang": "en",
+   "title": "Drones attack Russia's Ust-Luga port, explosives-producing chemical plant – media",
+   "titles": {
+    "en": "Drones attack Russia's Ust-Luga port, explosives-producing chemical plant – media"
+   },
+   "summary": "Drones attacked the Russian port of Ust-Luga, a key energy export hub in the Leningrad region, overnight into Friday, December 11.",
+   "url": "https://www.ukrinform.net/rubric-ato/4194065-drones-attack-russias-ustluga-port-explosivesproducing-chemical-plant-media.html",
+   "source": "Ukrinform",
+   "published": "2026-12-11T07:44:00Z",
+   "fetched": "2026-12-11T07:56:48Z",
+   "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796974917-569.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8177a82b5ec7",
+   "lang": "bg",
+   "title": "ООН: Няма воля за зърнен коридор през Черно море",
+   "titles": {
+    "bg": "ООН: Няма воля за зърнен коридор през Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4UkEtQUJBb2lkbzlkYUtrdlJvX0M3cWFMdUtZQmlKcGRtN192bDB6ZGRBMEZuLWdiT3NMaWc3aVJUTFZXZTJnTkppVEJZLVVnallmd3VxYXFhejhXMU5PTldQQQ?oc=5",
+   "source": "www.24chasa.bg",
+   "published": "2026-12-11T06:45:00Z",
+   "fetched": "2026-12-11T07:56:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "914ebbd03322",
    "lang": "ro",
@@ -65,6 +111,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "513a8f474f73",
+   "lang": "en",
+   "title": "Life on board Putin’s shadow fleet – from toxic cargo to bullying mercenaries",
+   "titles": {
+    "en": "Life on board Putin’s shadow fleet – from toxic cargo to bullying mercenaries"
+   },
+   "summary": "Three seafarers reveal what it is like to work on sanctioned tankers, knowing they could be hit by Ukrainian explosive mines or boarded by Western troops ...",
+   "url": "https://inews.co.uk/news/putins-shadow-fleet-toxic-cargo-bullying-mercenaries-4869047",
+   "source": "inews.co.uk",
+   "published": "2026-12-10T22:00:00Z",
+   "fetched": "2026-12-11T07:56:48Z",
+   "image": "https://inews.co.uk/wp-content/uploads/2026/11/shadowfleet_desk2.jpg?crop=0px,0px,1911px,1080px&resize=1200,675",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oDqB8W1SrnOF-hVhpeYE8g&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -182,6 +252,31 @@
    "img_checked": true
   },
   {
+   "id": "50e55129f9ca",
+   "lang": "ro",
+   "title": "Americanii pregătesc o fabrică de roboți maritimi în România, cu până la 250 de angajați în Portul Constanța",
+   "titles": {
+    "ro": "Americanii pregătesc o fabrică de roboți maritimi în România, cu până la 250 de angajați în Portul Constanța"
+   },
+   "summary": "Constanța ar putea deveni un centru european de producție și export al sistemelor maritime autonome, în urma unui parteneriat între administrația portuară și ...",
+   "url": "https://jurnaluldearges.ro/americanii-pregatesc-o-fabrica-de-roboti-maritimi-in-romania-cu-pana-la-250-de-angajati-in-portul-constanta-482282/",
+   "source": "Jurnalul de Arges",
+   "published": "2026-12-10T16:00:00Z",
+   "fetched": "2026-12-11T07:56:48Z",
+   "image": "https://jurnaluldearges.ro/wp-content/uploads/2019/04/portul-constanta.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "fc9a60070d19",
    "lang": "ro",
    "title": "Nava „hotel” Elisa, construită pentru Neptun Deep, e aproape gata în Norvegia. Cum va susține exploatarea gazelor din Marea Neagră",
@@ -274,6 +369,28 @@
     "chornomorsk",
     "constanta"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a7dbd888f924",
+   "lang": "en",
+   "title": "Russia claims strikes on 82 ships as Black Sea security concerns mount",
+   "titles": {
+    "en": "Russia claims strikes on 82 ships as Black Sea security concerns mount"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRi1lclZxZXFNd3ZVdUlVYWp2VnFVRjVMcTlUWS1jMEF3bl9FRWtFZGUxOTBrVVhldXJqbDBsMkJIMk5lWlQwejhocVdmcFNSRkRTelN2MmVpeDAwbzFXdHVnODdZVjdPTl9fMlNkX2RVMVowa0gyRWFnaDdieU10SXFDZlNlM3NndXJtZ082d3piZ3A2U0FnMHVn?oc=5",
+   "source": "safety4sea",
+   "published": "2026-12-10T13:12:04Z",
+   "fetched": "2026-12-11T07:56:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -11121,131 +11238,6 @@
    "places": [
     "varna"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cf2c1210eff8",
-   "lang": "bg",
-   "title": "Бурното море изхвърли преобърнат кораб на брега на Черно море в Турция (Видео)",
-   "titles": {
-    "bg": "Бурното море изхвърли преобърнат кораб на брега на Черно море в Турция (Видео)",
-    "en": "Rough seas have washed an overturned ship ashore on the Black Sea coast in Turkey (Video)",
-    "ro": "Marea agitată a aruncat o navă răsturnată pe țărmul Mării Negre, în Turcia (Video)"
-   },
-   "summary": "Бурното море изхвърли на брега кораб в района на Караджакьой, община Чаталджа в Истанбул. Предполага се, че корабът се е преобърнал в Черно море заради буря, съобщи агенция ИХА. Предполага се, че пла ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24034817",
-   "source": "24 Часа",
-   "published": "2026-11-30T21:48:00Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "https://cache1.24chasa.bg/Images/Cache/841/IMAGE_24034841_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.s_vRwnYmlfImSjfGoBBu6A&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6aced5e489e4",
-   "lang": "ro",
-   "title": "Analiză Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere",
-   "titles": {
-    "ro": "Analiză Cerealele Ucrainei și petrolul Rusiei, mizele armistițiului din Marea Neagră. De ce nu se înțeleg cele două tabere",
-    "en": "Analysis: Ukraine’s grain and Russia’s oil – the stakes in the Black Sea ceasefire. Why the two sides cannot see eye to eye",
-    "bg": "Анализ: Зърнените култури на Украйна и петролът на Русия – залозите на примирието в Черно море. Защо двете страни не могат да се разберат"
-   },
-   "summary": "Ucraina încearcă să-și protejeze exporturile agricole, în timp ce Rusia vrea garanții pentru transporturile de petrol. Cele două interese economice complică negocierile pentru securizarea navigației î ...",
-   "url": "https://adevarul.ro/securitate-si-aparare/cerealele-ucrainei-si-petrolul-rusiei-mizele-2575253.html",
-   "source": "Adevărul",
-   "published": "2026-11-30T20:00:00Z",
-   "fetched": "2026-12-01T04:08:43Z",
-   "image": "https://cdn.adh.reperio.news/image-9/938dc804-696f-4686-85d4-5e5be8836d77/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ABW2uL-qETdBSoNOJVCm-w&pid=News",
-   "topics": [
-    "grain",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Adevarul.ro",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzU0bXFLTFVjUDVzRWN5Vm5HSnBXVjdmd0ZOUHM5ZGZSMWphNkhDcUVzMFVuQWVJb3dVaW4wc081aS1sMEtjaUdHaTg5dHpLZFhOY0MzT01zaGxxeE13MmdHUmVFeENtRWVUM29NM0h3bDdWLTl2TDdoRTMxb2JWamlmUUZwSW44RTVHR3pGR3ZKMUZIRnpMV05nZVZELWpC?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "aeeeb61c4cc3",
-   "lang": "en",
-   "title": "Black Sea Ship Attacks May Be Plot to Blame Russia: MP",
-   "titles": {
-    "en": "Black Sea Ship Attacks May Be Plot to Blame Russia: MP",
-    "ro": "Atacurile asupra navelor din Marea Neagră ar putea fi un complot menit să arunce vina pe Rusia: deputat",
-    "bg": "Атаките срещу кораби в Черно море може да са заговор, целящ да се обвини Русия: депутат"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnhkdDl1aWNmM2tCWEhYTnFFOWJNYmdqR0Vkd2d6cXRjMWVjUWJLdFJYbFVPU3NNeFZtUHRJbGVuMHA5VEVBbTVSRmd3NmE2ZEhKZnZDUXZVdXZUSENnb0VXbVNJYkhIazhZckR5aWVDaGNVRTY4UUVabWh3bWdVWmFLaVN4QjJtdktCME1qWS1xMUNoTGZ1M2FR?oc=5",
-   "source": "Военное дело",
-   "published": "2026-11-30T19:21:02Z",
-   "fetched": "2026-11-30T23:19:59Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "dc7abeaeff6e",
-   "lang": "en",
-   "title": "Ukraine eyes grain trains through Belarus to dodge Russia’s Black Sea blockade",
-   "titles": {
-    "en": "Ukraine eyes grain trains through Belarus to dodge Russia’s Black Sea blockade",
-    "ro": "Ucraina are în vedere transportul de cereale cu trenul prin Belarus pentru a ocoli blocada rusă din Marea Neagră",
-    "bg": "Украйна обмисля да превозва зърно с влакове през Беларус, за да заобиколи руската блокада на Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG5qbGY4WGl3XzNQSU5MbUpkdmtyZjExVW5hS1QzemVLN2Zaa21kRy04aUxhOHJhMHVIZUs4V0xkcHpOQXZrWkNtYlpCbW50OG5UaExhanNRYW5IY0RIRFc4d19BMU1xU2ZpdHZuUV81Ti1GQ0lxMnh3Zm5KQnFNVndOUWJJQzg?oc=5",
-   "source": "Il Politico Web",
-   "published": "2026-11-30T18:00:04Z",
-   "fetched": "2026-11-30T20:57:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "73fbf76e93c5",
-   "lang": "en",
-   "title": "Spread of war’s repercussions beyond Black Sea is creating new risks, - Turkish Ministry of Defence",
-   "titles": {
-    "en": "Spread of war’s repercussions beyond Black Sea is creating new risks, - Turkish Ministry of Defence",
-    "ro": "Extinderea repercusiunilor războiului dincolo de Marea Neagră generează noi riscuri, - Ministerul Apărării din Turcia",
-    "bg": "Разпространението на последиците от войната извън Черно море създава нови рискове, – Министерството на отбраната на Турция"
-   },
-   "summary": "The Turkish Ministry of Defence has stated that the spillover of the Russian-Ukrainian war beyond the Black Sea poses a threat to maritime security and regional stability.",
-   "url": "https://censor.net/en/news/4036549/spread-of-war-s-repercussions-beyond-black-sea-is-creating-new-risks-turkish-ministry-of-defence",
-   "source": "Censor.NET",
-   "published": "2026-11-30T17:12:00Z",
-   "fetched": "2026-12-01T20:07:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true

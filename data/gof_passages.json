@@ -2353,6 +2353,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-11T08:00:59Z",
+   "dir": "in",
+   "mmsi": "314001174",
+   "imo": "9309423",
+   "name": "ERVA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

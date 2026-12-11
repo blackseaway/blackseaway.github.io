@@ -2505,6 +2505,48 @@
    "lat": 59.5551,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~7 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-352004264-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T08:01:47Z",
+   "mmsi": "352004264",
+   "imo": "9432048",
+   "name": "GRACE VENDAVEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1392,
+   "lat": 59.9389,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352004997-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T08:01:47Z",
+   "mmsi": "352004997",
+   "imo": "9292515",
+   "name": "PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3297,
+   "lat": 59.9412,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273343810-1796968465",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-11T08:01:47Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.017,
+   "lat": 59.5778,
+   "detail": "no AIS for 127 min",
+   "alert": true
   }
  ]
 }
