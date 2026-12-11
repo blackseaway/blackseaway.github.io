@@ -2428,6 +2428,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-11T15:47:31Z",
+   "dir": "out",
+   "mmsi": "309832000",
+   "imo": "9335123",
+   "name": "MILOU",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
