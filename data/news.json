@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:00:22Z",
+ "updated": "2026-12-11T11:47:02Z",
  "items": [
   {
    "id": "b71d7b00e02e",
@@ -22,28 +22,6 @@
    "places": [
     "ust-luga"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8177a82b5ec7",
-   "lang": "bg",
-   "title": "ООН: Няма воля за зърнен коридор през Черно море",
-   "titles": {
-    "bg": "ООН: Няма воля за зърнен коридор през Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4UkEtQUJBb2lkbzlkYUtrdlJvX0M3cWFMdUtZQmlKcGRtN192bDB6ZGRBMEZuLWdiT3NMaWc3aVJUTFZXZTJnTkppVEJZLVVnallmd3VxYXFhejhXMU5PTldQQQ?oc=5",
-   "source": "www.24chasa.bg",
-   "published": "2026-12-11T06:45:00Z",
-   "fetched": "2026-12-11T07:56:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -295,7 +273,42 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "România Liberă",
+     "url": "https://romanialibera.ro/la-zi/prima-fabrica-de-drone-maritime-fara-pilot-din-romania-va-fi-construita-la-constanta/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "83bcecde249b",
+   "lang": "bg",
+   "title": "ООН: Няма политическа воля за зърнен коридор в Черно море",
+   "titles": {
+    "bg": "ООН: Няма политическа воля за зърнен коридор в Черно море"
+   },
+   "summary": "Създаването на механизъм, който да позволи транзита на зърно през Черно море, „не е ракетна наука“ и „може да се направи бързо, но все още няма политическа воля за това“, заяви Жорже Морейра да Силва, ...",
+   "url": "https://duma.bg/oon-nyama-politicheska-volya-za-zarnen-koridor-v-cherno-more-n331269",
+   "source": "ДУМА",
+   "published": "2026-12-10T14:40:00Z",
+   "fetched": "2026-12-11T11:42:49Z",
+   "image": "https://duma.bg/images/2026/12/148127.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.T7N0jzDhIKpmy7h5R410tw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "www.24chasa.bg",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4UkEtQUJBb2lkbzlkYUtrdlJvX0M3cWFMdUtZQmlKcGRtN192bDB6ZGRBMEZuLWdiT3NMaWc3aVJUTFZXZTJnTkppVEJZLVVnallmd3VxYXFhejhXMU5PTldQQQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -318,6 +331,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "784ce601198c",
+   "lang": "ro",
+   "title": "După atacurile asupra navelor, România, Bulgaria și Turcia discută întărirea cooperării în Marea Neagră: Ce propuneri sunt pentru grupul naval",
+   "titles": {
+    "ro": "După atacurile asupra navelor, România, Bulgaria și Turcia discută întărirea cooperării în Marea Neagră: Ce propuneri sunt pentru grupul naval"
+   },
+   "summary": "România, Bulgaria și Turcia vor discuta la sfârșitul lunii decembrie măsuri pentru a-și întări cooperarea militară în Marea Neagră ...",
+   "url": "https://www.stiripesurse.ro/romania-bulgaria-si-turcia-vor-sa-si-intareasca-prezenta-in-marea-neagra-ce-misiuni-in-plus-ar-putea-primi-grupul-naval-comun_3943696",
+   "source": "Stiri pe surse",
+   "published": "2026-12-10T14:30:00Z",
+   "fetched": "2026-12-11T11:42:49Z",
+   "image": "https://www.bing.com/th?id=ONUT.-p-r34f16j60SEKfmMp6Og&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-p-r34f16j60SEKfmMp6Og&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -9535,6 +9571,30 @@
    "img_checked": true
   },
   {
+   "id": "ef6ff59509c7",
+   "lang": "ro",
+   "title": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO",
+   "titles": {
+    "ro": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO"
+   },
+   "summary": "Escaladarea atacurilor asupra navelor comerciale din Marea Neagră ar putea provoca o confruntare militară directă între Rusia și NATO.",
+   "url": "https://www.romaniatv.net/avertisment-atacurile-din-marea-neagra-ar-putea-declansa-un-razboi-direct-intre-rusia-si-nato_9950890.html",
+   "source": "Romania TV",
+   "published": "2026-12-02T01:40:00Z",
+   "fetched": "2026-12-11T11:42:49Z",
+   "image": "https://www.romaniatv.net/wp-content/uploads/2026/11/Marea-Neagra-3311.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.K9xYOz-yZIIKfzJrv6qHiA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4fe44e6252de",
    "lang": "bg",
    "title": "Нов инцидент с кораб в Черно море",
@@ -11153,70 +11213,6 @@
     {
      "source": "darik",
      "url": "https://darik.bg/tanker-e-blokiran-vav-vodite-na-cherno-more-krai-istanbul~554319.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "90aab64271f1",
-   "lang": "bg",
-   "title": "„Грийнпийс“: Черно море се превръща в морга за кораби",
-   "titles": {
-    "bg": "„Грийнпийс“: Черно море се превръща в морга за кораби",
-    "en": "\"Greenpeace\": The Black Sea is turning into a ship graveyard",
-    "ro": "„Greenpeace”: Marea Neagră se transformă într-o morgă pentru nave"
-   },
-   "summary": "\"Грийнпийс\" - България обвини държавните институции в бездействие по отношение на танкера KAIROS, който след близо година престой в български териториални води заседна върху скалите край Созопол.",
-   "url": "https://news.bg/society/griynpiys-cherno-more-se-prevrashta-v-morga-za-korabi.html",
-   "source": "News.bg",
-   "published": "2026-12-01T00:42:00Z",
-   "fetched": "2026-12-01T09:49:46Z",
-   "image": "https://webnews.bg/uploads/images/26/8726/788726/1200x675.jpg?_=1796107743",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ie8eu1UE8cR1qBfpaB4fXQ&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVpFNnlhd2V0VV96YzVHeEZFRUdBOVE3U19iSkxJWGJBQjRrc2tQYU44Um1qZGNXcTZqazFoWDNuYU40dkQ3NDhOUEhfVThHRk8tRTU4M2hJTGlJbFVQSnlxeEttbkRWNXNKbVVVMEZBRV8zd2JZRjNpVzJUM2I3VnRmUHBRNVhFZXc?oc=5"
-    },
-    {
-     "source": "BG VOICE",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnkzd3J3RXF4SjJoUGFqeWJYYnJMcGlTZFV5emprak1OdEZmOE5QTE9wcXpnNlphdk5RNWxBXzJqdVNSMXBnU241cXkwcWNTY2dyTWNzT0YzbmtQXzVBWWFMeFV6SFdHY3NLNkVnZHpDazVuZjhiQXJfaDZSMUhBeXZfU1k?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d5c21de4cb47",
-   "lang": "en",
-   "title": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
-   "titles": {
-    "en": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
-    "ro": "Aliații occidentali vor lua în considerare efectuarea unui număr mai mare de abordări ale navelor pentru a perturba flota „din umbră” a Rusiei",
-    "bg": "Западните съюзници ще обмислят повече проверки на кораби, за да попречат на дейността на „сенчестия флот“ на Русия"
-   },
-   "summary": "Western allies are considering increased sea inspections to disrupt Russia’s shadow fleet of oil tankers. This move, discussed at a meeting co-chaired by France and Britain, seeks to apply more ...",
-   "url": "https://www.arabnews.com/world/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-3014783",
-   "source": "Arab News",
-   "published": "2026-11-30T23:53:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://www.bing.com/th?id=ONUT.AiVpXl4ZLhjNZYEOzU9wEA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.AiVpXl4ZLhjNZYEOzU9wEA&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Iran International",
-     "url": "https://www.iranintl.com/en/202612014990"
     }
    ],
    "img_tried": true,

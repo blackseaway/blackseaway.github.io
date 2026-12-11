@@ -2380,6 +2380,28 @@
    "name": "DONIA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-11T11:47:10Z",
+   "dir": "out",
+   "mmsi": "273121640",
+   "imo": "9382712",
+   "name": "MALVA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-11T11:47:12Z",
+   "dir": "in",
+   "mmsi": "636016436",
+   "imo": "9227314",
+   "name": "MSC ZLATA R",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

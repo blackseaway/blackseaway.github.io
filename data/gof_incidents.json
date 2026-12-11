@@ -2575,6 +2575,34 @@
    "lat": 59.6073,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "CABLE_LOITER-352004264-1796989629",
+   "type": "CABLE_LOITER",
+   "t": "2026-12-11T11:47:14Z",
+   "mmsi": "352004264",
+   "imo": "9432048",
+   "name": "GRACE VENDAVEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1576,
+   "lat": 60.0147,
+   "detail": "1.5 kn over Estlink 2 (power)",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-461000238-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T11:47:14Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2395,
+   "lat": 59.9328,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }
