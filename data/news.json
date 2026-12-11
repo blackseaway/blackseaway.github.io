@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:23:03Z",
+ "updated": "2026-12-11T23:22:06Z",
  "items": [
   {
    "id": "85a5665a7919",
@@ -109,7 +109,12 @@
     "grain"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "УкрАгроКонсалт",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUk94VzB2cVhXRHF5OGJkMUpSdk5mQUY1VXgxSC1tZjE3VUo1QnQySFk1akI2SzRmZ1h2U1Exd3lKY1dyeGliYXFZLXctVjdsQkpYX2lRRTdXUUFDc2xqLUZORUFkZlVGZTZuUTVSdjNTOFFxenNVQmFOTXc5Nl9ZSWxZQ0N6SzM2al82ekFTdngwU3NzUU5DUkQySzMyZVNISnNXVWF2OHpjRERpcWp3UjJ5OGdhdkE?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {

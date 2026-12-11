@@ -2529,6 +2529,24 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-11T23:21:38Z",
+   "dir": "in",
+   "mmsi": "229446000",
+   "imo": "9363479",
+   "name": "MINERVA JOY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T23:21:37Z",
+   "dir": "in",
+   "mmsi": "215307000",
+   "imo": "9382750",
+   "name": "MINERVA GLORIA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
