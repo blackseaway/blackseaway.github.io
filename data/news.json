@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T11:47:02Z",
+ "updated": "2026-12-11T13:52:19Z",
  "items": [
+  {
+   "id": "01352ebc8985",
+   "lang": "en",
+   "title": "Barley Prices Steady in Black Sea Region, 11 Dec 2026",
+   "titles": {
+    "en": "Barley Prices Steady in Black Sea Region, 11 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlpBNnFCZWF1LWZZRzVzaEhZdlFvRVdTeGN2MkNMTUh6a2JHUlZ3UHBQcmRrQVBsOHBrTUtTbVJ6bGdqNE1VVkRzR3RNMjJXMDhVVzZuVWI5a3NnZzRfS0NMczhXWDV1R0Q3ZlJyVENzSHRIT0s2dGJ4dW1LSXQxempsUy01Q2c2aWhCVlp5TQ?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-11T13:11:56Z",
+   "fetched": "2026-12-11T13:48:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c837aee2f32c",
+   "lang": "en",
+   "title": "UN ready to establish a mechanism to facilitate grain exports through the Black Sea",
+   "titles": {
+    "en": "UN ready to establish a mechanism to facilitate grain exports through the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjMxaTBXbmQxQkJsaUNxYkg1R3JObzU2cmZGVDBYcF9tbEd1RV8xVUV2bUNpZUFiNXY5d0c1Qm9CVGQ2R09sN2xJX0FrTnlMN3dQeXBGcE1Rb2pPb3RkTXVEOXljTTlXT3lVYmxxUU9CeFl0ZVhaWnhNbnlmV2l1Qjh3X1pMSzJtV2NZM3dUY2p1cTRHQWFzRGl4M0s0cjRfZGZERG1TUnoySExTUkhscHRvNU0tYXlib3JV?oc=5",
+   "source": "УкрАгроКонсалт",
+   "published": "2026-12-11T09:09:49Z",
+   "fetched": "2026-12-11T13:48:48Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "b71d7b00e02e",
    "lang": "en",
@@ -26,6 +68,38 @@
    "img_checked": true
   },
   {
+   "id": "f637a54c11d9",
+   "lang": "en",
+   "title": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub",
+   "titles": {
+    "en": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub"
+   },
+   "summary": "Port of Constanta in Romania has bought four Triton maritime drones from US company Ocean Aero to protect one of the European Union’s biggest grain export hubs on the Black Sea.",
+   "url": "https://www.marineinsight.com/constanta-port-triton-drones-black-sea-romania-constanta-port-us-sea-drones/",
+   "source": "Marine Insight",
+   "published": "2026-12-11T05:10:00Z",
+   "fetched": "2026-12-11T13:48:48Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-terminal.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BpXug5hjbVfoCXttLH9ksQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhDVU1xTklKMDJCa3BhcXpoOEZCS0Z3aTZzZ3NkRzEzdUl0WlJkdFBSUzJSalh2d29tdWFqZFd5SnZleEFDdDJCUWJSVDFlZFNpLS1tQWRJd25aZWNzSzBJZmE4ckJnSWgxZXY5QTdoZ1pTeWMxUTZ2TjJJMkhqT0NIZjhjcVlpdWJ3aXZadHNLbzY1ekNOUDJ4V1hRcnB2bUJGVVlFZDR5UQ?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "914ebbd03322",
    "lang": "ro",
    "title": "Atacurile cu drone se apropie de litoralul României. De ce nu reușește NATO să protejeze navele din Marea Neagră",
@@ -46,6 +120,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c13f1353003d",
+   "lang": "en",
+   "title": "Ukraine war latest: Kyiv attacks Russian port 900km away - as France plans ballistic missile defence meeting",
+   "titles": {
+    "en": "Ukraine war latest: Kyiv attacks Russian port 900km away - as France plans ballistic missile defence meeting"
+   },
+   "summary": "As Ukraine's long-range campaign continues, Kyiv targeted a Russian port on the Baltic Sea, around 900km from its border. Meanwhile, France will host a meeting to boost Ukraine's missile defences - ...",
+   "url": "https://news.sky.com/story/ukraine-news-live-zelenskyy-reveals-pms-promise-to-help-restore-kyiv-when-war-ends-russia-seeks-to-bring-back-forces-discharged-up-to-10-years-ago-12541713",
+   "source": "Sky News",
+   "published": "2026-12-10T23:14:00Z",
+   "fetched": "2026-12-11T13:48:48Z",
+   "image": "https://www.bing.com/th?id=ONUT.kMC_9pzQJBH9iK0ueDLO4g&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.kMC_9pzQJBH9iK0ueDLO4g&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -283,6 +382,28 @@
    "img_checked": true
   },
   {
+   "id": "64b0a891e7bd",
+   "lang": "bg",
+   "title": "Радев и Никулеску ще обсъдят сигурността в Черно море в Гюргево",
+   "titles": {
+    "bg": "Радев и Никулеску ще обсъдят сигурността в Черно море в Гюргево"
+   },
+   "summary": "Румен Радев ще се срещне с румънския премиер Лука Никулеску на 14 декември в Гюргево. Двамата ще обсъдят сигурността и свързаността.",
+   "url": "https://paragraf.bg/radev-i-nikulesku-shte-obsadyat-sigurnostta-v-cherno-more-v-gyurgevo/",
+   "source": "paragraf",
+   "published": "2026-12-10T15:55:00Z",
+   "fetched": "2026-12-11T13:48:48Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796990150180776.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.8zcjvUrqc3D1cc3gEc932Q&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "83bcecde249b",
    "lang": "bg",
    "title": "ООН: Няма политическа воля за зърнен коридор в Черно море",
@@ -307,6 +428,10 @@
     {
      "source": "www.24chasa.bg",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4UkEtQUJBb2lkbzlkYUtrdlJvX0M3cWFMdUtZQmlKcGRtN192bDB6ZGRBMEZuLWdiT3NMaWc3aVJUTFZXZTJnTkppVEJZLVVnallmd3VxYXFhejhXMU5PTldQQQ?oc=5"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24087004"
     }
    ],
    "img_tried": true,
@@ -9571,30 +9696,6 @@
    "img_checked": true
   },
   {
-   "id": "ef6ff59509c7",
-   "lang": "ro",
-   "title": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO",
-   "titles": {
-    "ro": "Avertisment: Atacurile din Marea Neagră ar putea declanșa un război direct între Rusia și NATO"
-   },
-   "summary": "Escaladarea atacurilor asupra navelor comerciale din Marea Neagră ar putea provoca o confruntare militară directă între Rusia și NATO.",
-   "url": "https://www.romaniatv.net/avertisment-atacurile-din-marea-neagra-ar-putea-declansa-un-razboi-direct-intre-rusia-si-nato_9950890.html",
-   "source": "Romania TV",
-   "published": "2026-12-02T01:40:00Z",
-   "fetched": "2026-12-11T11:42:49Z",
-   "image": "https://www.romaniatv.net/wp-content/uploads/2026/11/Marea-Neagra-3311.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.K9xYOz-yZIIKfzJrv6qHiA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "4fe44e6252de",
    "lang": "bg",
    "title": "Нов инцидент с кораб в Черно море",
@@ -11110,111 +11211,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "65461889b3c2",
-   "lang": "en",
-   "title": "Russian Armed Forces Strike Merchant Ship in the Black Sea",
-   "titles": {
-    "en": "Russian Armed Forces Strike Merchant Ship in the Black Sea",
-    "ro": "Forțele armate ruse au atacat o navă comercială în Marea Neagră",
-    "bg": "Руските въоръжени сили нанесоха удар по търговски кораб в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRDhlaTE0alo0MVZWb2ljdlBGTWEzN0VPTU4wWWRRYlpQMlByRDhTa0NzNjIzWW9zZFh0bkItT0o4cnY4SVc4QmkzdVFKQmtMcTVHU0NVVlY0blQxODlfWDl1NmZDSDNGY3ltSmM1azl3Y3RHVGRpNFlEcGdDbGVWVHRNMWVKRmh2dkR4Z0c0WmloUQ?oc=5",
-   "source": "Agenzia Nova",
-   "published": "2026-12-01T05:56:14Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "dbff3a575762",
-   "lang": "ro",
-   "title": "Armata României în 2026, sub asediul războiului hibrid al Rusiei: incidente cu drone, explozii la Marea Neagră și acte de sabotaj în industria militară",
-   "titles": {
-    "ro": "Armata României în 2026, sub asediul războiului hibrid al Rusiei: incidente cu drone, explozii la Marea Neagră și acte de sabotaj în industria militară",
-    "en": "The Romanian Armed Forces in 2026, under siege from Russia’s hybrid warfare: drone incidents, explosions in the Black Sea and acts of sabotage in the defence industry",
-    "bg": "Румънската армия през 2026 г., под обсадата на хибридната война на Русия: инциденти с дронове, експлозии в Черно море и саботажи във военната промишленост"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSnR2MlRVRjZXcXRyTWs4eWxOR3hyU2dGeWxyRHdnQXliUnJlNV80YnoxQnFsMXA0VlRpNzU1WnNlU3pscDh1V1pKYTRWUmlHVkp6OU5LTmN3ZFYwNDU3RmdqTVVEdDhQcThXTzdxeTFiWS1iVVE0eXJmT0tBRndjZTVXdFdnU09wMC1hM0V5R1J0ZDlhWEJ3NlQ5ODU1WnBscFlKZENSN0JfeEhPc05mYUZUbUxha3dPck5iSmNRVG9HdkFjTHFLd2VvczVQVHRraC1HdzhvTk9LNHNrcGdVQVRiX3FvZ3I2UFJKeXFBWXIya1BXREZ3LVRYeFRaNENaU1FXR256N1dBZ2I2SXRWcDBnOEQ?oc=5",
-   "source": "Stirile KANAL D",
-   "published": "2026-12-01T05:45:26Z",
-   "fetched": "2026-12-01T06:28:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6f699c358426",
-   "lang": "bg",
-   "title": "Кая Калас бие тревога за кризата в Черно море",
-   "titles": {
-    "bg": "Кая Калас бие тревога за кризата в Черно море",
-    "en": "Kaya Kalas sounds the alarm over the crisis in the Black Sea",
-    "ro": "Kaya Callas trage un semnal de alarmă cu privire la criza din Marea Neagră"
-   },
-   "summary": "Остър призив за незабавно прекратяване на огъня в Черно море и възстановяване на свободното корабоплаване отправи върховният ...",
-   "url": "https://filternews.bg/kaya-kalas-bie-trevoga-za-krizata-v-cherno-more/",
-   "source": "filternews",
-   "published": "2026-12-01T02:40:00Z",
-   "fetched": "2026-12-01T12:22:43Z",
-   "image": "https://filternews.bg/wp-content/uploads/2026/12/img_5246-1176x655-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.l6qpjiARBrAsYQtmQhMuIw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "13a8712c7dbb",
-   "lang": "bg",
-   "title": "Кораб, изхвърлен край Истанбул, може да е танкер, поразен във войната",
-   "titles": {
-    "bg": "Кораб, изхвърлен край Истанбул, може да е танкер, поразен във войната",
-    "en": "A ship washed up near Istanbul may be a tanker damaged during the war",
-    "ro": "O navă eșuată în largul Istanbulului ar putea fi un petrolier avariat în timpul războiului"
-   },
-   "summary": "Буря в Черно море е изхвърлила преобърнат кораб на брега край Истанбул. Екипите допускат, че плавателният съд може да е танкер, поразен във войната.",
-   "url": "https://paragraf.bg/korab-izhvarlen-kraj-istanbul-mozhe-da-e-tanker-porazen-vav-vojnata/",
-   "source": "paragraf",
-   "published": "2026-12-01T01:37:00Z",
-   "fetched": "2026-12-01T22:00:57Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796161081169993.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.WlldQZkvEi6JePXmnA2piw&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE96QzhmdDJLVmxRUWZqYzBUVEcyQWJYUktqM1FRZFp4aHpzLXE3ZnFlQmU4UktsS3JGZ1NlX2xKVE1aMVZrYWc?oc=5"
-    },
-    {
-     "source": "darik",
-     "url": "https://darik.bg/tanker-e-blokiran-vav-vodite-na-cherno-more-krai-istanbul~554319.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

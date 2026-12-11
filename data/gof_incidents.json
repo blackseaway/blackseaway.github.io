@@ -2603,6 +2603,34 @@
    "lat": 59.9328,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273330620-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T13:53:10Z",
+   "mmsi": "273330620",
+   "imo": "9372561",
+   "name": "TIMOFEY GUZHENKO",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2683,
+   "lat": 59.9375,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273291710-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T13:53:10Z",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.506,
+   "lat": 59.9686,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
