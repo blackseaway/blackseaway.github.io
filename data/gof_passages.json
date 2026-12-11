@@ -2498,6 +2498,37 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-11T21:22:19Z",
+   "dir": "in",
+   "mmsi": "255915979",
+   "imo": "9407988",
+   "name": "STEN BERGEN",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T21:22:21Z",
+   "dir": "in",
+   "mmsi": "538012548",
+   "imo": "9660578",
+   "name": "YU YAN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T21:22:18Z",
+   "dir": "out",
+   "mmsi": "311002209",
+   "imo": "9324605",
+   "name": "LIDA 27",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
