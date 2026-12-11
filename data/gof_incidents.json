@@ -2491,6 +2491,20 @@
    "lat": 59.5187,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~7 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273396150-1796968465",
+   "type": "ENTRY_RED",
+   "t": "2026-12-11T05:55:03Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5046,
+   "lat": 59.5551,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~7 h",
+   "alert": true
   }
  ]
 }

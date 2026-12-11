@@ -2322,6 +2322,37 @@
    "name": "TERN LAND",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-11T05:54:25Z",
+   "dir": "in",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-11T05:54:21Z",
+   "dir": "in",
+   "mmsi": "538010036",
+   "imo": "9458755",
+   "name": "REACHY SUMMER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T05:54:25Z",
+   "dir": "out",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

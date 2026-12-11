@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-11T03:51:28Z",
+ "updated": "2026-12-11T05:54:12Z",
  "items": [
+  {
+   "id": "914ebbd03322",
+   "lang": "ro",
+   "title": "Atacurile cu drone se apropie de litoralul României. De ce nu reușește NATO să protejeze navele din Marea Neagră",
+   "titles": {
+    "ro": "Atacurile cu drone se apropie de litoralul României. De ce nu reușește NATO să protejeze navele din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVBWenJ1ckRrTlVoc3U1NUxIMUc3eGdITzBzUmppZmJJdkRINjRzZFBsWWxwakpPSWpyUHFIX1E1eGZOVmJOdHZYaGVJR01KeC1WV3JQYTJ6TDc3aXQzNUZlUGxJV2lSXzFOb3FtQlRUaHY0RmlmTzJ4LUpfUU14cDlvakMzR245ZXFIbTg2cm9Sa0pNbUR0WjluZnk?oc=5",
+   "source": "Adevărul",
+   "published": "2026-12-11T03:55:25Z",
+   "fetched": "2026-12-11T05:50:05Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "65ab4e0d0edb",
    "lang": "en",
@@ -131,6 +154,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "46d49eb44837",
+   "lang": "en",
+   "title": "UN envoy explores restoring grain export via Black Sea",
+   "titles": {
+    "en": "UN envoy explores restoring grain export via Black Sea"
+   },
+   "summary": "Speaking during a visit to Kyiv, Moreira da Silva said he held talks with Ukrainian Foreign Minister Andrii Sybiha on the Black Sea situation, where attacks on vessels by Russia and Ukraine have ...",
+   "url": "https://www.gdnonline.com/Details/1415578",
+   "source": "Gulf Digital News",
+   "published": "2026-12-10T16:00:00Z",
+   "fetched": "2026-12-11T05:50:05Z",
+   "image": "https://www.gdnonline.com/gdnimages/20261211\\20261211_023742_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OQTUWfm9_7lx3xpCjpg3iQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -351,6 +399,31 @@
    "img_checked": true
   },
   {
+   "id": "637f57a95253",
+   "lang": "en",
+   "title": "Ukraine pounds naval base, grain terminals at Russia’s Black Sea port of Novorossiysk",
+   "titles": {
+    "en": "Ukraine pounds naval base, grain terminals at Russia’s Black Sea port of Novorossiysk"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLUt3NTBuS2VJeVo1c2wxS2E1OGt3djNlZy1DMS1OQWdRV2RFZGNERERrdlB3Q1dHSGNtbGZIOS01aDF0bHN4ZG41cVNvRkRUbjdwVTVJcjZmcFl6Q0ZMQW9EaVJxUGtqYkY5MG1OcGFieDFYZmdjNmdmNmUwdWdQM2lPUWNsLWUzcUVQR1FjQVhOMUc5aHdyOEw0WmJyRkJBcktFTGpkNzVERXJZX2c?oc=5",
+   "source": "DD News",
+   "published": "2026-12-10T09:47:28Z",
+   "fetched": "2026-12-11T05:50:05Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "novorossiysk"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "741112a1e740",
    "lang": "ro",
    "title": "Guvernul cumpără o navă maritimă de patrulare pentru misiunile din Marea Neagră",
@@ -389,6 +462,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.wb2mquLnOmrS48Nn6Jicxw&pid=News",
    "topics": [
     "policy",
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bd24812e5fbb",
+   "lang": "en",
+   "title": "Port of Constanta Buys Four Patrol Drones From Ocean Aero",
+   "titles": {
+    "en": "Port of Constanta Buys Four Patrol Drones From Ocean Aero"
+   },
+   "summary": "The Port of Constanta has purchased four surveillance drones from the American startup Ocean Aero Inc., and says that the system will soon be ...",
+   "url": "https://maritime-executive.com/article/port-of-constanta-buys-four-patrol-drones-from-ocean-aero",
+   "source": "The Maritime Executive",
+   "published": "2026-12-10T08:40:00Z",
+   "fetched": "2026-12-11T05:50:05Z",
+   "image": "https://maritime-executive.com/media/images/article/1796938679_6b1b1bb7d902e.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.D8uikccCpPpIX9Jx5_Zygw&pid=News",
+   "topics": [
     "attacks",
     "ports"
    ],
@@ -448,6 +546,10 @@
     {
      "source": "Al-Monitor",
      "url": "https://www.al-monitor.com/originals/2026/12/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says"
+    },
+    {
+     "source": "AOL",
+     "url": "https://www.aol.com/articles/black-sea-transit-deal-not-211211000.html"
     }
    ],
    "img_checked": true
@@ -6482,6 +6584,10 @@
     {
      "source": "ABP Live English",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVFJyNkJPaU5Dd01qR2l2VGtDU19YMm1BeXVSZkhPakpIZ2RrRUJDT2ZsUUdpWDREUTNxeVNuV2pkX1hOY0p3RURxRGNCcnYyWUJJRDNnN2dJWmtEVExFUWhBcFZKUVoxNFpmMHZTU2g5bmg3NjZmcWNvd2dGWEFHSmRYczVsWWpzMnVQMnRTVThvQm16WGJJV0VYV0J2MU1tbjlnejkxS1dGa092b2ZjcmEzRHZkN3k4TVZVcm5VV3k4aFFTWEZnd3JKX3ZGY1k2Um9Ga0lycnVvXzZoTmdoZ19ZYTZia1dNLVJYd9IB7AFBVV95cUxNVFJyNkJPaU5Dd01qR2l2VGtDU19YMm1BeXVSZkhPakpIZ2RrRUJDT2ZsUUdpWDREUTNxeVNuV2pkX1hOY0p3RURxRGNCcnYyWUJJRDNnN2dJWmtEVExFUWhBcFZKUVoxNFpmMHZTU2g5bmg3NjZmcWNvd2dGWEFHSmRYczVsWWpzMnVQMnRTVThvQm16WGJJV0VYV0J2MU1tbjlnejkxS1dGa092b2ZjcmEzRHZkN3k4TVZVcm5VV3k4aFFTWEZnd3JKX3ZGY1k2Um9Ga0lycnVvXzZoTmdoZ19ZYTZia1dNLVJYdw?oc=5"
+    },
+    {
+     "source": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcm96TUJ4TUYtb0FodEhVSVFRUDNMVk8yY0xUVjB4WGVGbU9SVkJxUWNzdHVYZnZvbS1UeWNlZlVKR1V2Mkx5MFhKeGFsWHNOQmNFVy1fbHRna3NFdWhObHY2ZGlKVmZxckRsTEFKMUxtVEtzS25WcGtBbWE5Z1BrU3kxMzFMNFVQNk1aWjNFS2ZBdzV3N3Jyc0VRUFo?oc=5"
     }
    ],
    "img_checked": true
@@ -11142,107 +11248,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "384c48e00a0b",
-   "lang": "ro",
-   "title": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să ...",
-   "titles": {
-    "ro": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să ...",
-    "en": "Russian Embassy issues strong reaction to Romanian Foreign Minister’s statements on the attacks in the Black Sea: “Political short-sightedness and hypocrisy. It only serves to ...”",
-    "bg": "Руското посолство реагира остро на изявленията на румънския външен министър относно атаките в Черно море: „Политическа късогледство и лицемерие. Това само..."
-   },
-   "summary": "Ambasada Rusiei în România a publicat luni seară o reacție la declarațiile ministrului de externe Dan Neculăescu cu privire la amenințarea rusă în zona Mării ...",
-   "url": "https://hotnews.ro/ambasada-rusiei-reactie-vehementa-la-declaratiile-ministrului-roman-de-externe-privind-atacurile-din-marea-neagra-miopie-politica-si-ipocrizie-nu-face-decat-sa-agraveze-tensiunile-2418577",
-   "source": "HotNews.ro",
-   "published": "2026-11-30T16:23:00Z",
-   "fetched": "2026-12-01T12:22:43Z",
-   "image": "https://hotnews.ro/wp-content/uploads/2026/10/profimedia-1142909864.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.lGO9aFI4uBou_1gZMvRlhA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "31709b604d3c",
-   "lang": "en",
-   "title": "Kerch Bridge Strike Blocks Russian Sea of Azov Ports",
-   "titles": {
-    "en": "Kerch Bridge Strike Blocks Russian Sea of Azov Ports",
-    "ro": "Blocarea podului de la Kerci blochează accesul la porturile rusești de la Marea Azov",
-    "bg": "Стачката на моста в Керч блокира руските пристанища в Азовско море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXNrZG5CdGV1Uks4SVp1X1M5QzdPMDg0N2lPWmU1S2J5ODJrTGlrQnJVd2hLdU1XX3NtZXBCcmU1YzJMMWZCWUhiZXM1aEJObVNHMko4WHBTRENsZlpTWVNtWFk2al9vdW56NkhMOGtuNzdpMTBWdDZNSm4weXBuWEYxTHdsQ2hPSzZV?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-30T16:13:17Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "kerch"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fcaeffc2e6aa",
-   "lang": "en",
-   "title": "European Wheat Prices Rise As Hopes of Black Sea Peace Fade",
-   "titles": {
-    "en": "European Wheat Prices Rise As Hopes of Black Sea Peace Fade",
-    "ro": "Prețurile grâului la nivel european cresc pe măsură ce speranțele privind pacea în regiunea Mării Negre se estompează",
-    "bg": "Цените на пшеницата в Европа се повишават, докато надеждите за мир в Черноморския регион избледняват"
-   },
-   "summary": "Euronext wheat edged higher on Tuesday to hold near a six-week high, supported by a technical bounce in Chicago and continuing ...",
-   "url": "https://www.maritimeprofessional.com/news/european-wheat-prices-rise-hopes-424604",
-   "source": "Maritime Professional",
-   "published": "2026-11-30T16:00:00Z",
-   "fetched": "2026-12-01T20:07:57Z",
-   "image": "https://images.maritimeprofessional.com/images/maritime/w800/adobe-stockedval-175376.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BJAA6sVptesyFtNlVpanWg&pid=News",
-   "topics": [
-    "policy",
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "af2de25807af",
-   "lang": "ro",
-   "title": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră",
-   "titles": {
-    "ro": "Nava portcontainer atacată cu drone maritime s-a scufundat în Marea Neagră",
-    "en": "The container ship attacked by maritime drones has sunk in the Black Sea",
-    "bg": "Контейнеровозът, атакуван с морски дронове, потъна в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0dRcmJpNGxHcmxDeFJKTS1tckY2TF9mVm5FQUdUUWlQc3EwWnVBRUk2R3d4TE5EWTZTR0J4OHhNV21MN2VJWGs1ZEhIbTZrY2lsQ0xqc0l3ZEZod0ZfU2cyS09ZSk45dDZFT1UtSVNBVmFDZ0l0V0pfWjVSWE1wVHlRM3E5cWc4UllnVGxzcWNpZmRD?oc=5",
-   "source": "ipn.md",
-   "published": "2026-11-30T15:30:53Z",
-   "fetched": "2026-12-03T01:05:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
