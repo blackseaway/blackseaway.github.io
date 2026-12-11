@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:36:58Z",
+ "updated": "2026-12-11T01:51:56Z",
  "items": [
   {
    "id": "1af66669d86c",
@@ -423,6 +423,10 @@
     {
      "source": "Yahoo",
      "url": "https://www.yahoo.com/news/politics/articles/black-sea-transit-deal-not-211211382.html"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says"
     }
    ],
    "img_checked": true
@@ -1050,6 +1054,28 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a3ba15d29a37",
+   "lang": "en",
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+   "titles": {
+    "en": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief"
+   },
+   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office ...",
+   "url": "https://www.globalissues.org/news/2026/12/10/44827",
+   "source": "Global Issues",
+   "published": "2026-12-09T16:00:00Z",
+   "fetched": "2026-12-11T01:47:42Z",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/05-05-2026-UNICEF-Power_Cut.jpeg/image1170x530cropped.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4nsxIY4IoW7gn8AxUyak5A&pid=News",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11214,32 +11240,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "26ec95222f6e",
-   "lang": "bg",
-   "title": "site.bta„Възраждане“ - Бургас поиска оставката на директора на „Морска администрация“ заради ...",
-   "titles": {
-    "bg": "site.bta„Възраждане“ - Бургас поиска оставката на директора на „Морска администрация“ заради ...",
-    "en": "site.bta “Vazrazhdane” – Burgas has called for the resignation of the director of the “Maritime Administration” because of ...",
-    "ro": "site.bta „Vazrazhdane” – Burgas a cerut demisia directorului „Administrației Maritime” din cauza..."
-   },
-   "summary": "Оставката на директора на „Морска администрация“ - Бургас Живко Петров поискаха от структурата на партия „Възраждане“ в Бургас заради действията на институцията по случая с авариралия танкер „Кайрос“.",
-   "url": "https://www.bta.bg/bg/news/bulgaria/1257543--vazrazhdane-burgas-poiska-ostavkata-na-direktora-na-morska-administratsiya-",
-   "source": "БТА",
-   "published": "2026-11-30T15:24:00Z",
-   "fetched": "2026-12-02T02:17:04Z",
-   "image": "https://www.bta.bg/upload/14169498/viber_image_2026-11-30_13-49-33-273.jpg?l=750",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [
-    "burgas"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true

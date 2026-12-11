@@ -2449,6 +2449,48 @@
    "lat": 59.5379,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273396150-20798",
+   "type": "COURSE_RU",
+   "t": "2026-12-11T01:52:46Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.7407,
+   "lat": 59.4198,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-352004997-1796953951",
+   "type": "ENTRY_RED",
+   "t": "2026-12-11T01:52:46Z",
+   "mmsi": "352004997",
+   "imo": "9292515",
+   "name": "PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.9084,
+   "lat": 59.6362,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273291710-1796953950",
+   "type": "ENTRY_RED",
+   "t": "2026-12-11T01:52:46Z",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2832,
+   "lat": 59.5187,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~7 h",
+   "alert": true
   }
  ]
 }

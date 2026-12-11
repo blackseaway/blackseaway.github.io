@@ -1,16 +1,16 @@
-[fetch]  26/ 39 kept  Google News en
-[fetch]   6/ 20 kept  Google News en
+[fetch]  27/ 41 kept  Google News en
+[fetch]   6/ 19 kept  Google News en
 [fetch]   8/ 15 kept  Google News en
 [fetch]   6/ 20 kept  Google News en
-[fetch]  18/ 38 kept  Google News en
-[fetch]   8/ 26 kept  Google News en
+[fetch]  18/ 37 kept  Google News en
+[fetch]   7/ 25 kept  Google News en
 [fetch]  13/ 37 kept  Google News en
 [fetch]   8/ 31 kept  Google News ro
-[fetch]   3/  5 kept  Google News ro
+[fetch] FAIL https://news.google.com/rss/search?q=portul%20Constan%C8%9Ba%20transport%20r%C4%83zboi%20w: HTTP Error 429: Too Many Requests
 [fetch]  10/ 16 kept  Google News ro
-[fetch]   2/  5 kept  Google News ro
+[fetch] FAIL https://news.google.com/rss/search?q=%22Marea%20Neagr%C4%83%22%20asigur%C4%83ri%20transpor: HTTP Error 429: Too Many Requests
 [fetch]  16/ 44 kept  Google News bg
-[fetch]   6/ 11 kept  Google News bg
+[fetch]   5/ 10 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
 [fetch]   0/  3 kept  Google News en
 [fetch]   9/  9 kept  Google News en
@@ -41,18 +41,18 @@
 [fetch]  10/ 12 kept  Bing News en
 [fetch]  10/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]   2/  8 kept  Bing News en
-[fetch]   9/ 12 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News ro
+[fetch]   2/  6 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]   8/ 11 kept  Bing News bg
-[fetch]  10/ 12 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News ro
+[fetch]   6/ 10 kept  Bing News bg
+[fetch]  11/ 12 kept  Bing News en
+[fetch]   7/ 11 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
 [fetch]  10/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   9/ 12 kept  Bing News ro
-[fetch]   5/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News ro
+[fetch]   3/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
 [fetch]   8/ 11 kept  Bing News bg
@@ -63,22 +63,22 @@
 [fetch]   7/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News ro
-[fetch]  10/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News bg
-[fetch]   3/ 12 kept  Bing News bg
+[fetch]   3/ 11 kept  Bing News bg
 [fetch]   2/ 10 kept  Bing News en
 [fetch]   7/ 10 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   1/ 11 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
-[fetch]   0/ 11 kept  Bing News en
+[fetch]   0/  8 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]  11/ 12 kept  Bing News en
+[fetch]   5/ 12 kept  Bing News en
+[fetch]  10/ 11 kept  Bing News en
 [fetch]   2/ 11 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
@@ -86,16 +86,17 @@
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   0/  6 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
+[fetch]   0/ 18 kept  GDELT en
+[fetch]   0/  8 kept  GDELT en
 [images] 1/1 pictures found
-[images] verified 4: 2 usable on the site
+[images] verified 1: 1 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +18 new, 400 total, 32 from the last 24 h, newest 2026-12-10T22:22:51Z
+[news] +15 new, 400 total, 31 from the last 24 h, newest 2026-12-10T22:22:51Z
 [weather] 8/8 ports updated
-Ran 13 tests in 0.001s
+Ran 13 tests in 0.000s
 
 OK
-[gof] digitraffic: 833 positions, 758 vessel records
-[gof] tracked 79 vessels in the Gulf now (33 red), 1 new incidents, feed ok=True (median age 3.5 min)
+[gof] gpsjam 2026-12-10: 80 hexes with interference
+[gof] digitraffic: 822 positions, 756 vessel records
+[gof] tracked 72 vessels in the Gulf now (28 red), 3 new incidents, feed ok=True (median age 2.7 min)

@@ -2233,6 +2233,55 @@
    "name": "GRACE VENDAVEL",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-11T01:52:31Z",
+   "dir": "out",
+   "mmsi": "538007403",
+   "imo": "9755646",
+   "name": "ECO ICE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-11T01:52:26Z",
+   "dir": "in",
+   "mmsi": "353738000",
+   "imo": "9424235",
+   "name": "YUNTONG",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T01:52:28Z",
+   "dir": "in",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-11T01:52:31Z",
+   "dir": "in",
+   "mmsi": "352004997",
+   "imo": "9292515",
+   "name": "PELAGOS",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-11T01:52:30Z",
+   "dir": "in",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
