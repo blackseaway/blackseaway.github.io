@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:23:39Z",
+ "updated": "2026-12-12T14:37:17Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -18,6 +18,27 @@
    "topics": [
     "energy",
     "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "063bce00cde6",
+   "lang": "ro",
+   "title": "CPC intenționează să majoreze transporturile petroliere la 71,5 milioane de tone în 2027; Kazahstanul și-a redus ținta de producție pentru 2026, pe fondul perturbărilor exporturilor prin Marea Neagră",
+   "titles": {
+    "ro": "CPC intenționează să majoreze transporturile petroliere la 71,5 milioane de tone în 2027; Kazahstanul și-a redus ținta de producție pentru 2026, pe fondul perturbărilor exporturilor prin Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNM0xrbUg2TEFvZktVdkwxakhHS1U1YUhBaFpGV0RfSDlHWTdxeGYyY3Z5NWlZMzlnOHljUFVqOEtsNUd1VmRTZ1ZUTjAwY0xHZFo2Y0VzUTJQVEF3Q0NiWmxadEN3N2ZUTnduR0lHMGVIaldSdWFubWp2YlhiUWlPRzFhT3NBOXZUNTQ2ZThXamNIUWlwN1Jkd3pCakloZlFpcF9GX1RKelRDakZKU3JWLVFpVk10djJxNVlVOXFJZ19QWE5SMWVzS05kalBMbzF4cjBZblA3TTRNV2lULWl1QjdwQlY4TjJ5bm9HWmxnelVTM0lHUnNPdUx0V1l6UWxuTzZFdmNPX25nTnFmZHJXV1lITlJjdHcyRE1rdDBET0VTMVE5S1NiZWRLZlg5SmViYnBmODFXMUNad1k0dzhDSDh3QVk5UzdvbGdoNENRRQ?oc=5",
+   "source": "Financial Intelligence",
+   "published": "2026-12-12T08:03:19Z",
+   "fetched": "2026-12-12T14:33:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -45,6 +66,28 @@
     "novorossiysk"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "19c3c982c629",
+   "lang": "ro",
+   "title": "ONU este pregătită să creeze un mecanism pentru reluarea transporturilor de cereale și îngrășăminte prin Marea Neagră",
+   "titles": {
+    "ro": "ONU este pregătită să creeze un mecanism pentru reluarea transporturilor de cereale și îngrășăminte prin Marea Neagră"
+   },
+   "summary": "Organizația Națiunilor Unite (ONU) este pregătită să creeze un mecanism pentru reluarea transportului în condiții de siguranță al cerealelor, îngrășămintelor și altor mărfuri de importanță critică pri ...",
+   "url": "https://agrobiznes.ro/66152-onu-este-pregatita-sa-creeze-un-mecanism-pentru-reluarea-transporturilor-de-cereale-si-ingrasaminte-prin-marea-neagra/",
+   "source": "agrobiznes",
+   "published": "2026-12-12T05:59:00Z",
+   "fetched": "2026-12-12T14:33:08Z",
+   "image": "https://agrobiznes.ro/wp-content/uploads/2026/08/transport-cereale.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.qPmr4MRxkHjNEnp9mYi0JA&pid=News",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -118,6 +161,31 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "be0aad6b9952",
+   "lang": "en",
+   "title": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker",
+   "titles": {
+    "en": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkJuenlMWTdLRFkzQlU0cFJqaEpCRWVnZzJlQTdyRFdXZWM2TEYyRnNjMVAyZzdDSFV3VzNqZGo0cVlWYXNfazNncWFKYmk4WmY3aTJsM1I4dEU0emRUX2ZTdTlSMWlCR3d2Y0hkWVVpdGFISzQybGVRelozaXZJaEVCUEo5cFY2V1k1VnJQV3FMS2VQcmxoTDZYXzU1N2NOWEU1UkFheFU4a3lSZjZtejdnOFBoYkJVUzhWVg?oc=5",
+   "source": "DD News",
+   "published": "2026-12-11T18:49:33Z",
+   "fetched": "2026-12-12T14:33:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "tuapse"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -235,7 +303,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Bulgaria ON AIR",
+     "url": "https://www.bgonair.bg/a/2-bulgaria/439423-yotova-sigurnostta-na-cherno-more-e-vapros-za-tsyala-evropa"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -261,7 +334,12 @@
    "places": [
     "chornomorsk"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "pbnovini",
+     "url": "https://www.pbnovini.com/balgariya/2026/jotova-cherno-more-otdavna-ne-e-samo-regionalen-vapros/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -304,6 +382,29 @@
     "prices"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0b8805e31827",
+   "lang": "bg",
+   "title": "РИОСВ – Бургас започна обследване на качеството на атмосферния въздух в района на заседналия кораб \"Кайрос\" край Созопол",
+   "titles": {
+    "bg": "РИОСВ – Бургас започна обследване на качеството на атмосферния въздух в района на заседналия кораб \"Кайрос\" край Созопол"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GOWtBejU2QmdLU1ZIQmo3SGZ0cTd5RjJWYllkVWFmN281WHhwTW02dE45WU9OSnl0SWRzTk9BelAtZzFPdXFRSkZSdExPd9IBSEFVX3lxTFBadU0xNWtyUkZuVTVYeWpLNDc5Uk42WGFFbnZXSTRRQXhjcmJBeFRYelB5RVZIMzZPckRSZHJZUURlblE0UW16OQ?oc=5",
+   "source": "Утро Русе",
+   "published": "2026-12-11T12:41:42Z",
+   "fetched": "2026-12-12T14:33:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "burgas"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -9696,59 +9797,6 @@
    "img_checked": true
   },
   {
-   "id": "78eb09e318ef",
-   "lang": "ro",
-   "title": "Luca Niculescu și președinta Bulgariei, Iliana Iotova, au discutat despre securitatea la Marea Neagră și consolidarea cooperării bilaterale",
-   "titles": {
-    "ro": "Luca Niculescu și președinta Bulgariei, Iliana Iotova, au discutat despre securitatea la Marea Neagră și consolidarea cooperării bilaterale",
-    "en": "Luca Niculescu and the President of Bulgaria, Iliana Iotova, discussed security in the Black Sea and the strengthening of bilateral cooperation",
-    "bg": "Лука Никулеску и президентът на България Илиана Йотова обсъдиха въпросите за сигурността в Черно море и укрепването на двустранното сътрудничество"
-   },
-   "summary": "Prim-ministrul Romaniei, Luca Niculescu, a avut o intrevedere astazi, la Palatul Victoria, cu presedinta Republicii Bulgaria, Iliana Iotova, aflata in vizita oficiala in Romania. Premierul Luca ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/luca-niculescu-si-presedinta-bulgariei-iliana-iotova-au-discutat-despre-securitatea-la-marea-neagra-si-consolidarea-cooperarii-bilaterale-962635.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-02T08:39:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/10/Claudia%20M%C4%82NASE/niculesculuca.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.GdL9m8PN2UI7MQZvn2bBaA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ziarulamprenta",
-     "url": "https://ziarulamprenta.ro/stirile-zilei/live-foto-video-presedintele-nicusor-dan-si-iliana-iotova-sefa-statului-bulgar-declaratii-comune-in-portul-constanta-vezi-aici-ce-spun-despre-securitatea-la-marea-neagra/608147/"
-    },
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-ce-spune-iliana-iotova-despre-cooperarea-cu-nato-si-ue-23853445"
-    },
-    {
-     "source": "agerpres",
-     "url": "https://agerpres.ro/2026/12/02/premierul-niculescu---intrevedere-cu-presedinta-bulgariei-discutii-privind-interconectarea-si-securi--1618607"
-    },
-    {
-     "source": "Ziarul de Iași",
-     "url": "https://www.ziaruldeiasi.ro/stiri/romania-si-bulgaria-in-aceeasi-pozitie-privind-securitatea-la-marea-neagra-nicutor-dan-a-discutat-cu-presedinta-republicii-bulgaria-iliana-iotova-despre-masuri-si-planuri--1915884.html"
-    },
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/politica/2026/12/02/x--1618607"
-    },
-    {
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/politics/romanian-bulgarian-presidents-discuss-bilateral-ties-black-sea-security/4145687"
-    },
-    {
-     "source": "anews",
-     "url": "https://www.anews.com.tr/world/2026/12/02/romanian-bulgarian-presidents-discuss-bilateral-ties-black-sea-security"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "5274d6399537",
    "lang": "ro",
    "title": "Angajații ANR, sub amenințarea dronelor din Marea Neagră. „Se iau măsuri de precauție, dar fiecare își asumă riscul”",
@@ -9845,36 +9893,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8af52b3471d0",
-   "lang": "ro",
-   "title": "România și Bulgaria pregătesc un răspuns comun la amenințările din Marea Neagră. Ce au discutat Nicușor Dan și Iliana Iotova",
-   "titles": {
-    "ro": "România și Bulgaria pregătesc un răspuns comun la amenințările din Marea Neagră. Ce au discutat Nicușor Dan și Iliana Iotova",
-    "en": "Romania and Bulgaria are preparing a joint response to the threats in the Black Sea. What did Nicușor Dan and Iliana Iotova discuss?",
-    "bg": "Румъния и България подготвят съвместен отговор на заплахите в Черно море. За какво са разговаряли Никушор Дан и Илиана Йотова"
-   },
-   "summary": "Securitatea navigației la Marea Neagră, în contextul recentelor atacuri asupra navelor comerciale, a reprezentat una dintre principalele teme ale întâlnirii ...",
-   "url": "https://jurnaluldearges.ro/romania-si-bulgaria-pregatesc-un-raspuns-comun-la-amenintarile-din-marea-neagra-ce-au-discutat-nicusor-dan-si-iliana-iotova-480944/",
-   "source": "Jurnalul de Arges",
-   "published": "2026-12-02T06:07:00Z",
-   "fetched": "2026-12-03T21:59:35Z",
-   "image": "https://jurnaluldearges.ro/wp-content/uploads/2026/02/13/nicusor-dan.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XsfacgkxU7YqaT5sbpT6ig&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "info-sud-est.ro",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTUdDQ2ZfN1Qtcm40cGZNblNiY3l2N3dSUEdWSnJHRW9QckZkZ3NFUXBGVFJTVjlYVkxPTGhvUXNseGRETXVvY2FtNmM4bjh1WGVWekZEWEZ0WDFfNW9RNTdKcFR3YTlRakxlTlVqcnY0VDdVVGg1c25scjhjXzBpNkZXN3VaSzM3aDFEbElPNzRZN3R1eDJOR0pCS2t3SGs1UVNERjdzWTBwZHUyMEZ5UUdWZDBzQVNmVmZ5eW9DcjR0UHo0dWVLQVUxUlNHNHg0LWF6YzdmQld3Q1RpbnM0MUhsaldOM2NMSkRQX0xJZDlWZ0FnOFlCRlE2SDl1cGpLOUtXNlpYSll1cHkwaHhkbk5ESWQ5dGp5NTZGQVFpTElmVFdq?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10124,27 +10142,60 @@
    "img_checked": true
   },
   {
-   "id": "74d90bd7759f",
+   "id": "30fe3b5df427",
    "lang": "ro",
-   "title": "Nicușor Dan o primește la Cotroceni pe președinta Bulgariei. Miza strategică a întâlnirii: securitatea la Marea Neagră și protejarea infrastructurii critice",
+   "title": "Nicușor Dan și președinta Bulgariei, Iliana Iotova, în Portul militar Constanța / Discuții despre atacurile cu drone în Marea Neagră și securitatea regională ...",
    "titles": {
-    "ro": "Nicușor Dan o primește la Cotroceni pe președinta Bulgariei. Miza strategică a întâlnirii: securitatea la Marea Neagră și protejarea infrastructurii critice",
-    "en": "Nicușor Dan welcomes the President of Bulgaria to Cotroceni. The strategic focus of the meeting: security in the Black Sea region and the protection of critical infrastructure",
-    "bg": "Никушор Дан посреща в Котроцени президента на България. Стратегическата цел на срещата: сигурността в Черно море и защитата на критичната инфраструктура"
+    "ro": "Nicușor Dan și președinta Bulgariei, Iliana Iotova, în Portul militar Constanța / Discuții despre atacurile cu drone în Marea Neagră și securitatea regională ..."
    },
-   "summary": "Președintele Nicușor Dan o primește la Palatul Cotroceni pe președinta Bulgariei, Iliana Iotova. Cei doi lideri vor discuta despre securitatea regiunii Mării Negre, cooperarea bilaterală și protejarea ...",
-   "url": "https://www.realitatea.net/stiri/politica/nicusor-dan-o-primeste-la-cotroceni-pe-presedinta-bulgariei-miza-strategica-a-intalnirii-securitatea-la-marea-neagra-si-protejarea-infrastructurii-critice-qnld7p",
-   "source": "Realitatea.NET",
-   "published": "2026-12-02T03:11:00Z",
-   "fetched": "2026-12-02T13:48:40Z",
+   "summary": "Discuții despre atacurile cu drone în Marea Neagră și securitatea regională. Urmărește LIVE pe pagina de Facebook a ISE.",
+   "url": "https://www.info-sud-est.ro/nicusor-dan-si-presedinta-bulgariei-iliana-iotova-in-portul-militar-constanta-discutii-despre-atacurile-cu-drone-in-marea-neagra-si-securitatea-regionala-urmareste-live-pe-ise/",
+   "source": "info-sud-est",
+   "published": "2026-12-02T03:07:00Z",
+   "fetched": "2026-12-12T14:33:08Z",
    "image": "https://www.realitatea.net/storage/media/7/2026/12/presedintele-nicusor-dan-foto-presidencyro-Y0hZym.webp",
-   "fallback_image": "",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.3PlW0IZ_NM6ze0mAqMYHCg&pid=News",
    "topics": [
-    "policy"
+    "attacks",
+    "ports"
    ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Realitatea.NET",
+     "url": "https://www.realitatea.net/stiri/politica/nicusor-dan-o-primeste-la-cotroceni-pe-presedinta-bulgariei-miza-strategica-a-intalnirii-securitatea-la-marea-neagra-si-protejarea-infrastructurii-critice-qnld7p"
+    },
+    {
+     "source": "Jurnalul de Arges",
+     "url": "https://jurnaluldearges.ro/romania-si-bulgaria-pregatesc-un-raspuns-comun-la-amenintarile-din-marea-neagra-ce-au-discutat-nicusor-dan-si-iliana-iotova-480944/"
+    },
+    {
+     "source": "info-sud-est.ro",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTUdDQ2ZfN1Qtcm40cGZNblNiY3l2N3dSUEdWSnJHRW9QckZkZ3NFUXBGVFJTVjlYVkxPTGhvUXNseGRETXVvY2FtNmM4bjh1WGVWekZEWEZ0WDFfNW9RNTdKcFR3YTlRakxlTlVqcnY0VDdVVGg1c25scjhjXzBpNkZXN3VaSzM3aDFEbElPNzRZN3R1eDJOR0pCS2t3SGs1UVNERjdzWTBwZHUyMEZ5UUdWZDBzQVNmVmZ5eW9DcjR0UHo0dWVLQVUxUlNHNHg0LWF6YzdmQld3Q1RpbnM0MUhsaldOM2NMSkRQX0xJZDlWZ0FnOFlCRlE2SDl1cGpLOUtXNlpYSll1cHkwaHhkbk5ESWQ5dGp5NTZGQVFpTElmVFdq?oc=5"
+    },
+    {
+     "source": "Ziua de Constanța",
+     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/luca-niculescu-si-presedinta-bulgariei-iliana-iotova-au-discutat-despre-securitatea-la-marea-neagra-si-consolidarea-cooperarii-bilaterale-962635.html"
+    },
+    {
+     "source": "ziarulamprenta",
+     "url": "https://ziarulamprenta.ro/stirile-zilei/live-foto-video-presedintele-nicusor-dan-si-iliana-iotova-sefa-statului-bulgar-declaratii-comune-in-portul-constanta-vezi-aici-ce-spun-despre-securitatea-la-marea-neagra/608147/"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-ce-spune-iliana-iotova-despre-cooperarea-cu-nato-si-ue-23853445"
+    },
+    {
+     "source": "agerpres",
+     "url": "https://agerpres.ro/2026/12/02/premierul-niculescu---intrevedere-cu-presedinta-bulgariei-discutii-privind-interconectarea-si-securi--1618607"
+    },
+    {
+     "source": "Ziarul de Iași",
+     "url": "https://www.ziaruldeiasi.ro/stiri/romania-si-bulgaria-in-aceeasi-pozitie-privind-securitatea-la-marea-neagra-nicutor-dan-a-discutat-cu-presedinta-republicii-bulgaria-iliana-iotova-despre-masuri-si-planuri--1915884.html"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11086,67 +11137,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b0039f416ed8",
-   "lang": "en",
-   "title": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return",
-   "titles": {
-    "en": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return",
-    "ro": "Prețurile grâului în regiunea Mării Negre, 1 decembrie 2026: reapariția primelor de risc",
-    "bg": "Цени на пшеницата в Черноморието, 1 декември 2026 г.: Връщане на рисковите премии"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0J3ZkpPamhUbnRBYjlMRU05Q3VieUpVT2ZTcmc2OXVsX1pwNzJDTkcyc3Q0WFcwUHR2U3VjZkpOSk9SMDhLYWN0WVUtVDVjQkZULWhLLVlXZUJOeHFwRU51bGtsa1NLaWoxMUpRMFdSUGR3dkx0ODY5Ni1nc2hPQ2djV2hNZG1Sd0RvNGV3V1pGaXFKdGc?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-01T15:35:09Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "insurance",
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVzBBYVBpWE5MdzZnOW01a2VEMmhCc1ZrcU1FNnhOLXFuZGUwQ3dZMTFTbWxOQ0Q4WDloLThLdFp1T29RcWNCdUNuSE1kaldPQUtjcnE0clE5enlXTnVCVERUUmVxVmd4eDJkdERhV0ViUFBXQmc2SzlPajlKODloOGJQb3FydzZoQS12a2RyMHVKamctMk5Wcg?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0wzSm1zeFYzUHl2c25BRDRIRE9VeU5GMlQ3N0Q0dmt4SmFMUlljaldrS1V4WHRSNG9oZjR5NWFPLUxIaWpLZHk1WHhBTUxYcjR4OHpOd1RoXzl4NEcxZnhrM1k5aG9fdUcyQjM2SERzZkJHQkhBNDJYQ0czQkNabHExN0RyUC1uZkN2YjhpQnE?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNS1rS0ZzQk9ObTN4bEpCRU4wcmZ2RXlGTC1Ob0lZUERyNWZxQWdVZ1JaWno0dVBUV3RHZ1lIYVBkY0ZMZDVNUHJtRVhQTnNocXNxS0xTdjM3UE9HWnZiR2F0YzlHWFRlUzE4bV9JT20yVk0tbUJWaUFnckRMOGh1N05XQ2VoeVJZdzU4?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "8fc88e6c8d1f",
-   "lang": "en",
-   "title": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil",
-   "titles": {
-    "en": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil"
-   },
-   "summary": "Western allies will weigh more boardings of Russia’s shadow fleet in Paris on Friday. The talks come after the EU said Tuesday it had boarded a tanker in the Arabian Sea that has carried Iranian, ...",
-   "url": "https://www.iranintl.com/en/202612014990",
-   "source": "Iran International",
-   "published": "2026-12-01T15:14:00Z",
-   "fetched": "2026-12-12T07:43:17Z",
-   "image": "https://i.iranintl.com/images/rdk9umy0/production/2880b5e42e48d4420c43921ce96ff3e33cd5b812-800x533.jpg?rect=0,57,800,420&w=1200&h=630&q=66&fit=max&auto=format",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nUCrfMqKTPhpgT6p6KBZNQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

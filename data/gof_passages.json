@@ -2737,6 +2737,50 @@
    "name": "BIVOLA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-12T14:37:44Z",
+   "dir": "in",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T14:37:41Z",
+   "dir": "out",
+   "mmsi": "636019539",
+   "imo": "9278686",
+   "name": "E PIONEER",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T14:37:44Z",
+   "dir": "out",
+   "mmsi": "273124520",
+   "imo": "9308950",
+   "name": "GELIOS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T14:37:46Z",
+   "dir": "in",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
