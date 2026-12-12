@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:18:19Z",
+ "updated": "2026-12-12T12:23:39Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -71,6 +71,56 @@
    "img_checked": true
   },
   {
+   "id": "6af276aade2f",
+   "lang": "ro",
+   "title": "Terminal petrolier de 130 de milioane de lei, gata să primească prima navă în Portul Constanța",
+   "titles": {
+    "ro": "Terminal petrolier de 130 de milioane de lei, gata să primească prima navă în Portul Constanța"
+   },
+   "summary": "J.T. Grup Oil a obținut ultima autorizație pentru terminalul petrolier din Portul Constanța. Investiția poate asigura operarea unui milion de tone de produse petroliere anual.",
+   "url": "https://www.dcbusiness.ro/terminal-petrolier-de-130-de-milioane-de-lei-gata-sa-primeasca-prima-nava-in-portul-constanta_703536.html",
+   "source": "dcbusiness",
+   "published": "2026-12-12T03:46:00Z",
+   "fetched": "2026-12-12T12:19:11Z",
+   "image": "https://www.dcbusiness.ro/thumbs/amp/2026/12/12/terminal-petrolier-de-130-de-milioane-de-lei-gata-sa-primeasca-prima-nava-in-portul-constanta-312039.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.qzH4TKll_inmLNhnhof1Jg&pid=News",
+   "topics": [
+    "shipping",
+    "insurance",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2bf8cd08b085",
+   "lang": "bg",
+   "title": "Йотова: Сигурността на Черно море трябва да бъде приоритет и на европейско ниво",
+   "titles": {
+    "bg": "Йотова: Сигурността на Черно море трябва да бъде приоритет и на европейско ниво"
+   },
+   "summary": "Темата за сигурността в Черно море, атаките срещу морските коридори, рисковете за корабоплаването, застраховките и икономическите последици трябва да продължи да бъде поставяна с необходимата ...",
+   "url": "https://www.topnovini.com/story/3819785559",
+   "source": "topnovini",
+   "published": "2026-12-12T03:04:00Z",
+   "fetched": "2026-12-12T12:19:11Z",
+   "image": "https://www.topnovini.com/api/v1/images/3819785559?v=0d2f95fa&w=920&h=576",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "insurance"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "85a5665a7919",
    "lang": "en",
    "title": "Drone-Hit Container Ship Sinks Off Bulgaria’s Black Sea Coast",
@@ -135,6 +185,81 @@
    ],
    "places": [
     "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f99cd283a869",
+   "lang": "en",
+   "title": "UK armed forces board Russian shadow fleet oil tanker in English Channel, PM says",
+   "titles": {
+    "en": "UK armed forces board Russian shadow fleet oil tanker in English Channel, PM says"
+   },
+   "summary": "It began its journey on 5 June from Russia's Ust-Luga port, an oil terminal near St. Petersburg, before crossing west into the channel on Saturday, BBC Verify has found. The vessel was sanctioned in ...",
+   "url": "https://www.the-star.co.ke/news/world/2026-06-14-uk-armed-forces-board-russian-shadow-fleet-oil-tanker-in-english-channel-pm-says",
+   "source": "The Star",
+   "published": "2026-12-11T15:59:00Z",
+   "fetched": "2026-12-12T12:19:11Z",
+   "image": "https://cms.eu-central-1.linodeobjects.com/image/2026/06/468e5761-8b8a-4b03-8718-a09cd970c166.jpg?1797078195857",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0a2a5cb5087e",
+   "lang": "bg",
+   "title": "Йотова: Сигурността в Черно море засяга цяла Европа и света",
+   "titles": {
+    "bg": "Йотова: Сигурността в Черно море засяга цяла Европа и света"
+   },
+   "summary": "Президентът Илияна Йотова заяви, че въпросът за сигурността в Черно море вече отдавна не се ограничава до региона. По думите ѝ от него зависи стабилността на ...",
+   "url": "https://town.bg/jotova-sigurnostta-v-cherno-more-zasyaga-czyala-evropa-i-sveta/",
+   "source": "town",
+   "published": "2026-12-11T15:57:00Z",
+   "fetched": "2026-12-12T12:19:11Z",
+   "image": "https://town.bg/wp-content/uploads/2025/12/jotova-predupredi-za-opasnostite-v-cherno-more-nastoya-za-obsthi-dejstviya-na-es-i-nato.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MOBgcYhKFIl2Z6bcF53WNA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "27c2a43c277a",
+   "lang": "bg",
+   "title": "Президентът Йотова: Черно море е повече от регионален въпрос",
+   "titles": {
+    "bg": "Президентът Йотова: Черно море е повече от регионален въпрос"
+   },
+   "summary": "Президентът Илияна Йотова заяви, че темата за черноморската сигурност, атаките, рисковете за морските коридори, застраховките и икономическите последици трябва да бъде продължи да бъде поставяна с нео ...",
+   "url": "https://www.dnes.bg/a/1-bulgaria/745620-prezidentat-yotova-cherno-more-e-poveche-ot-regionalen-vapros",
+   "source": "DNES.BG",
+   "published": "2026-12-11T15:47:00Z",
+   "fetched": "2026-12-12T12:19:11Z",
+   "image": "https://www.dnes.bg/media/files/resized/article/1280x720/37f/f772520ed867d3d15697de77c21af37f-08906c0f-e4f2-45f8-a6f9-5c979855a09b.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xGbEyEM1IaiZifoSfKMUNw&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "insurance"
+   ],
+   "places": [
+    "chornomorsk"
    ],
    "also": [],
    "img_tried": true,
@@ -11022,155 +11147,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1ea008744b09",
-   "lang": "en",
-   "title": "Nordic American Tankers eyes record year as earnings surge",
-   "titles": {
-    "en": "Nordic American Tankers eyes record year as earnings surge",
-    "ro": "Nordic American Tankers se îndreaptă spre un an record, pe fondul creșterii semnificative a profiturilor",
-    "bg": "„Nordic American Tankers“ очаква рекордна година на фона на скока в печалбите"
-   },
-   "summary": "Suezmax earnings double in fourth quarter as NAT forecasts record profits despite financial impact of a Black Sea drone attack.",
-   "url": "https://www.seatrade-maritime.com/tankers/nordic-american-tankers-eyes-record-year-as-earnings-surge",
-   "source": "Seatrade Maritime",
-   "published": "2026-12-01T15:08:00Z",
-   "fetched": "2026-12-01T23:52:32Z",
-   "image": "https://www.bing.com/th?id=ONUT.20brQwhgCb8CbbXv4-6Evg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.20brQwhgCb8CbbXv4-6Evg&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "38f4e507e097",
-   "lang": "en",
-   "title": "Zim restarts Black Sea service suspended by the Contship Jet sinking",
-   "titles": {
-    "en": "Zim restarts Black Sea service suspended by the Contship Jet sinking",
-    "ro": "Zim relansează serviciul pe Marea Neagră, suspendat în urma scufundării navei Contship Jet",
-    "bg": "„Зим“ възобновява линията по Черно море, преустановена след потъването на кораба „Contship Jet“"
-   },
-   "summary": "TradeWinds is the essential source of global shipping business news and commentary. Our subscription service offers the highest quality product to our professional readers, with valued journalism, ...",
-   "url": "https://www.tradewindsnews.com/containers/zim-restarts-black-sea-service-suspended-by-the-contship-jet-sinking/2-1-2082443",
-   "source": "TradeWinds",
-   "published": "2026-12-01T15:01:00Z",
-   "fetched": "2026-12-01T23:52:32Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/964a6890838023a293c13f75ebc767ba?crop=2400%2C1200%2Cx0%2Cy42%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.G-Cc7jcO7WFBe8K7X7my6g&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b5db9ae450df",
-   "lang": "ro",
-   "title": "Președinta Bulgariei, primită la Palatul Cotroceni de Nicușor Dan în prima vizită oficială de la instalarea în funcție. Cei doi merg la Constanța, în portul militar",
-   "titles": {
-    "ro": "Președinta Bulgariei, primită la Palatul Cotroceni de Nicușor Dan în prima vizită oficială de la instalarea în funcție. Cei doi merg la Constanța, în portul militar",
-    "en": "The President of Bulgaria was received at Cotroceni Palace by Nicușor Dan during her first official visit since taking office. The two are travelling to Constanța, to the naval base",
-    "bg": "Президентката на България беше посрещната в двореца „Котроцени“ от Никушор Дан по време на първото си официално посещение след встъпването си в длъжност. Двамата заминават за Констанца, във военното пристанище"
-   },
-   "summary": "Președintele României a primit-o miercuri, la Palatul Cotroceni, pe președinta Bulgariei, Iliana Iotova, aflată în vizită oficială la București, la invitația președintelui Nicușor Dan. Cei doi șefi de ...",
-   "url": "https://www.libertatea.ro/stiri/presedinta-bulgariei-iliana-iotova-vizita-romania-nicusor-dan-dmfche8",
-   "source": "Libertatea",
-   "published": "2026-12-01T14:00:00Z",
-   "fetched": "2026-12-02T10:41:18Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/10/DANIELA/nicusor-dan.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.MBM7R4ov0D9Nzi80G0kfQA&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Ziua de Constanța",
-     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/nicusor-dan-si-presedinta-bulgariei-astazi-la-constanta-vizite-la-scomar-si-portul-militar-962539.html"
-    },
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/presedinta-bulgariei-si-a-inceput-vizita-in-romania-impreuna-cu-presedintele-nicusor-dan-va-vizita-portul-militar-constanta.html"
-    },
-    {
-     "source": "Europa FM",
-     "url": "https://www.europafm.ro/iliana-iotova-vizita-romania-securitate-marea-neagra/"
-    },
-    {
-     "source": "Radio România Actualități",
-     "url": "https://www.romania-actualitati.ro/stiri/politica/siguranta-navelor-comerciale-in-marea-neagra-pe-agenda-intalnirii-presedintilor-romaniei-si-bulgariei-id238437.html"
-    },
-    {
-     "source": "info-sud-est",
-     "url": "https://www.info-sud-est.ro/nicusor-dan-si-presedinta-bulgariei-iliana-iotova-in-portul-militar-constanta-discutii-despre-atacurile-cu-drone-in-marea-neagra-si-securitatea-regionala-urmareste-live-pe-ise/"
-    },
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/conferinta-de-presa-nicusor-dan-si-iliana-iotova.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "7deb42d48a41",
-   "lang": "en",
-   "title": "Hidden costs of Black Sea conflict and how grain trade is being rewired",
-   "titles": {
-    "en": "Hidden costs of Black Sea conflict and how grain trade is being rewired",
-    "ro": "Costurile ascunse ale conflictului din Marea Neagră și modul în care se reorganizează comerțul cu cereale",
-    "bg": "Скритите разходи на конфликта в Черно море и как се преструктурира търговията със зърно"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm9fSmtmV3VucmpMdFRBX0dMOFNpYUx6MzYyWVl6TVZvNjBXUWVVcmVuWGlOUmFGUllyQ1dkZkJSQnY1Z08tRkJtZkhYOG5ScXpoVUNPeHZBT2tRdDhrWWJOYTQ1cWZhdEYwOXJocDBSdHdKeFpGNzUxYWUtbzZIOHVWZTByaGVWT3pxN0VycVZCVVlkWnBkU1E4NHBaZ195bUFudHNWakJndjJGbG1aeUdMUU1oZ1VWa3U0LTRLWUxVYm1pLUFtTlZ5VG1BWlhTN204MXFlVXdqTFRnY0x0Qkt6UXhyYzlfTHc?oc=5",
-   "source": "S&P Global",
-   "published": "2026-12-01T13:33:23Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f9ea170f900d",
-   "lang": "en",
-   "title": "Black Sea shipping under growing threats as drones hit container ships",
-   "titles": {
-    "en": "Black Sea shipping under growing threats as drones hit container ships",
-    "ro": "Transportul maritim pe Marea Neagră se confruntă cu amenințări tot mai mari, pe măsură ce dronele atacă navele de containere",
-    "bg": "Корабоплаването в Черно море е изправено пред нарастващи заплахи, след като дронове атакуват контейнеровози"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNTZQajVKSUUtX0dNemJxRFl6Y3BCT19PVW1WZ21wSVI4Nm0zREU1U2RIS1BjbmROc2VTNVF2SVZHV0xqTGtQTG5WODFiZV8wV3pzN2dWSkVnSWdmNTdxZ0dIRENlYjTSAVxBVV95cUxORXAya0hPMU11TTFuTE5sQjZIN2U1ZE5BcE5Ccmx2QWhNdUVpYjBfcW4zUGxSSGItaGRmTXhsY19MWUhhSVI1NzNzSGgzbi0tbTBZdkVwanNPMTNNWQ?oc=5",
-   "source": "Modern Ghana",
-   "published": "2026-12-01T12:45:28Z",
-   "fetched": "2026-12-01T20:07:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

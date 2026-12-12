@@ -2710,6 +2710,33 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-12T12:23:17Z",
+   "dir": "in",
+   "mmsi": "273120630",
+   "imo": "9319674",
+   "name": "REALGAR",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-12T12:23:17Z",
+   "dir": "in",
+   "mmsi": "538002621",
+   "imo": "9273088",
+   "name": "OKYROE",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-12T12:23:12Z",
+   "dir": "in",
+   "mmsi": "667001237",
+   "imo": "9266865",
+   "name": "BIVOLA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

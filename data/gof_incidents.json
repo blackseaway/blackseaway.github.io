@@ -2743,6 +2743,48 @@
    "lat": 59.9234,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273120630-1797078197",
+   "type": "ENTRY_RED",
+   "t": "2026-12-12T12:24:26Z",
+   "mmsi": "273120630",
+   "imo": "9319674",
+   "name": "REALGAR",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5591,
+   "lat": 59.5842,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-538002621-1797078197",
+   "type": "ENTRY_RED",
+   "t": "2026-12-12T12:24:26Z",
+   "mmsi": "538002621",
+   "imo": "9273088",
+   "name": "OKYROE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2946,
+   "lat": 59.5352,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667001237-1797078192",
+   "type": "ENTRY_RED",
+   "t": "2026-12-12T12:24:26Z",
+   "mmsi": "667001237",
+   "imo": "9266865",
+   "name": "BIVOLA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2647,
+   "lat": 59.5444,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
