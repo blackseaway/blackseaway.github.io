@@ -2658,6 +2658,19 @@
    "name": "MY MIRA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-12T09:34:09Z",
+   "dir": "out",
+   "mmsi": "636016361",
+   "imo": "9705732",
+   "name": "CHEM NEW YORK",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
