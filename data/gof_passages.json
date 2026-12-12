@@ -2781,6 +2781,19 @@
    "name": "STEN NEPTUN",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-12T16:20:05Z",
+   "dir": "out",
+   "mmsi": "636018917",
+   "imo": "9410648",
+   "name": "EUROINTEGRITY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:37:17Z",
+ "updated": "2026-12-12T16:21:03Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -159,6 +159,30 @@
     "insurance"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ba4c77d3b360",
+   "lang": "bg",
+   "title": "Черноморските вълни изхвърлиха тонове нахут от заседнал кораб, плажът побеля",
+   "titles": {
+    "bg": "Черноморските вълни изхвърлиха тонове нахут от заседнал кораб, плажът побеля"
+   },
+   "summary": "От плавателния съд са се разпиляли и картофи, лук и репички. Хората край Истанбул събират каквото могат да използват ...",
+   "url": "https://blitz.bg/regioni/chernomorskite-valni-izhvarliha-tonove-nahut-ot-zasednal-korab-plazhat-pobelya_news1187065.html",
+   "source": "Блиц",
+   "published": "2026-12-11T19:33:00Z",
+   "fetched": "2026-12-12T16:17:29Z",
+   "image": "https://www.bing.com/th?id=ONUT._I0aDtkUEDXnNLZmHjOUjw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._I0aDtkUEDXnNLZmHjOUjw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -1886,7 +1910,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/portul-constanta-achizitioneaza-12-sisteme-maritime-autonome-triton-compania-americana-ocean-aero-va-produce-vehiculele-in-zona-midia/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -5593,6 +5622,10 @@
     {
      "source": "ZIUA de Constanta",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVVRHZnhaX3NsYTlGa0pkenhXV1dBeXVidkZVRC1JNUtwX3ppN3k4ZnBmX25vSVAyOVJ5MERma1NRVmo2YWNmNzZyR0R6R3pJOVkwM1VmdkhobjU4SFRISnhOREZ2ZFBBaXBlLWpLOGpxakVhWmRvYk5GS1RXVUVfRjFucWMyTXBaWTRJWGVUM0N3eFFDTEpDV3RzdjFyUXl1YTJHOHppc256azZIWVdGa3VxazBoMnBuTUdRVzZtQTZCWnhBY0NPQTB2d2F0WWUzbEZhb3g2NEkzcE1BSlpZZEVDNHl4NnRETjFVUk1iZEk3SUFtaFhxelk2Mjc?oc=5"
+    },
+    {
+     "source": "FocusPress",
+     "url": "https://focuspress.ro/interventie-de-urgenta-in-marea-neagra-un-pacient-de-pe-o-nava-sub-pavilion-turcia-preluat-de-arsvom-9cddeb1b5/"
     }
    ],
    "img_tried": true,
@@ -11113,30 +11146,6 @@
      "url": "https://dariknews.bg/novini/bylgariia/nikushor-dan-sled-sreshta-s-iotova-s-bylgariia-shte-izgradim-zaedno-centyr-za-sigurnost-v-cherno-more-na-zhivo-2473622"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "6251259fddb2",
-   "lang": "en",
-   "title": "Russia secured 80% of Black Sea Fleet in 1990s despite agreement to split it equally – Admiral Voronchenko",
-   "titles": {
-    "en": "Russia secured 80% of Black Sea Fleet in 1990s despite agreement to split it equally – Admiral Voronchenko",
-    "ro": "Rusia a preluat 80% din Flota Mării Negre în anii ’90, în ciuda acordului de a o împărți în mod egal – amiralul Voronchenko",
-    "bg": "Русия е запазила 80 % от Черноморския флот през 90-те години, въпреки споразумението за равномерното му разделяне – адмирал Воронченко"
-   },
-   "summary": "The Black Sea Fleet was supposed to be divided equally between Ukraine and Russia in the 1990s. However, due to Russian pressure, gas debts and concessions by Ukraine’s political leadership, the actual split ended up at approximately 20% to 80% in Russia’s favor.",
-   "url": "https://www.ukrinform.net/rubric-ato/4190555-russia-secured-80-of-black-sea-fleet-in-1990s-despite-agreement-to-split-it-equally-admiral-voronchenko.html",
-   "source": "Ukrinform",
-   "published": "2026-12-01T15:50:00Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796100583-567.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
