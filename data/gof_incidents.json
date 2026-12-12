@@ -2813,6 +2813,34 @@
    "lat": 59.8397,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273120630-20799",
+   "type": "COURSE_RU",
+   "t": "2026-12-12T19:26:42Z",
+   "mmsi": "273120630",
+   "imo": "9319674",
+   "name": "REALGAR",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3464,
+   "lat": 59.9497,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-667001237-20799",
+   "type": "COURSE_RU",
+   "t": "2026-12-12T19:26:42Z",
+   "mmsi": "667001237",
+   "imo": "9266865",
+   "name": "BIVOLA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0113,
+   "lat": 59.8862,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
