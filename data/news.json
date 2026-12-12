@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:23:53Z",
+ "updated": "2026-12-12T21:18:06Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -3222,6 +3222,28 @@
    "source": "Howl.Link",
    "published": "2026-12-08T15:03:13Z",
    "fetched": "2026-12-08T16:20:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "15089e190da7",
+   "lang": "ro",
+   "title": "Nava scufundată marți în Marea Neagră ar fi fost atacată de patru drone",
+   "titles": {
+    "ro": "Nava scufundată marți în Marea Neagră ar fi fost atacată de patru drone"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmdQenBKOWtOa0lHaXprcGJSU2tkUkxpeXAtWTViWE8wNGVRZEFHR0IyeGw4SGRta043T1RkcFM4NHBxcGlvQUNnLWlHTW9qcnRqMDltNFBqbGFNVG43SUZGUlpVS1laU3ZkZ1huUEh3cWxkZFJYaVAxUEtTWkdlS24zdXdtZEtZNXV0SVNHN2o?oc=5",
+   "source": "ipn.md",
+   "published": "2026-12-08T14:58:53Z",
+   "fetched": "2026-12-12T21:14:37Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -11118,39 +11140,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e3e02625c60c",
-   "lang": "bg",
-   "title": "Сигурността в Черно море във фокуса на срещата между Йотова и Никушор Дан",
-   "titles": {
-    "bg": "Сигурността в Черно море във фокуса на срещата между Йотова и Никушор Дан",
-    "en": "Security in the Black Sea takes centre stage at the meeting between Yotova and Nicușor Dan",
-    "ro": "Securitatea în Marea Neagră, în centrul atenției la întâlnirea dintre Yotova și Nicușor Dan"
-   },
-   "summary": "Президентите на България и Румъния Илияна Йотова и Никушор Дан обсъдиха в Букурещ как двете страни могат да засилят сътрудничеството си за безопасността на корабоплаването в Черно море след неотдавнаш ...",
-   "url": "https://taralej.bg/politika/sigurnostta-v-cherno-more-vav-fokusa-na-sreshtata-mejdu-yotova-i-nikushor-dan",
-   "source": "taralej",
-   "published": "2026-12-01T16:00:00Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "https://www.bing.com/th?id=ONUT.82sI_eX3jNznfK-mhJpTyw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.82sI_eX3jNznfK-mhJpTyw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Флагман.Бг",
-     "url": "https://www.flagman.bg/article/395364"
-    },
-    {
-     "source": "DarikNews.bg",
-     "url": "https://dariknews.bg/novini/bylgariia/nikushor-dan-sled-sreshta-s-iotova-s-bylgariia-shte-izgradim-zaedno-centyr-za-sigurnost-v-cherno-more-na-zhivo-2473622"
-    }
-   ],
    "img_checked": true
   }
  ]
