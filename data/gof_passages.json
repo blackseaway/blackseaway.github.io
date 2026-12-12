@@ -2842,6 +2842,28 @@
    "name": "WINDAR",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-12T22:31:59Z",
+   "dir": "in",
+   "mmsi": "257206000",
+   "imo": "9279410",
+   "name": "GERDA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T22:31:59Z",
+   "dir": "out",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
