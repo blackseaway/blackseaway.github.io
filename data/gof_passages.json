@@ -2671,6 +2671,45 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-12T11:18:06Z",
+   "dir": "out",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T11:18:09Z",
+   "dir": "out",
+   "mmsi": "477251200",
+   "imo": "9603520",
+   "name": "RC MOON",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T11:18:10Z",
+   "dir": "out",
+   "mmsi": "230690000",
+   "imo": "9797802",
+   "name": "LUNNI",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

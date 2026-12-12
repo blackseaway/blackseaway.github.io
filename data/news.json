@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:35:05Z",
+ "updated": "2026-12-12T11:18:19Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -202,7 +202,12 @@
     "grain"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "КРОСС",
+     "url": "https://www.cross.bg/stoki-more-korabi-1812574.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },

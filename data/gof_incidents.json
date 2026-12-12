@@ -2729,6 +2729,20 @@
    "lat": 59.7781,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273396870-20799",
+   "type": "COURSE_RU",
+   "t": "2026-12-12T11:19:07Z",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1607,
+   "lat": 59.9234,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
