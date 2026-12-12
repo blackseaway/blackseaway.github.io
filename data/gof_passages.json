@@ -2627,6 +2627,28 @@
    "name": "TULU",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-12T05:42:38Z",
+   "dir": "in",
+   "mmsi": "636024304",
+   "imo": "9365374",
+   "name": "APIASTOS",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T05:42:40Z",
+   "dir": "out",
+   "mmsi": "255917333",
+   "imo": "9310355",
+   "name": "ZEA AUGUSTA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
