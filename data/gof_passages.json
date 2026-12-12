@@ -2807,6 +2807,32 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-12T18:12:28Z",
+   "dir": "out",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T18:12:25Z",
+   "dir": "out",
+   "mmsi": "219015298",
+   "imo": "9372652",
+   "name": "TARNBRIS",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

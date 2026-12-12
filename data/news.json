@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:59:43Z",
+ "updated": "2026-12-12T18:13:06Z",
  "items": [
   {
    "id": "299827a7d3bf",
@@ -66,28 +66,6 @@
     "novorossiysk"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "19c3c982c629",
-   "lang": "ro",
-   "title": "ONU este pregătită să creeze un mecanism pentru reluarea transporturilor de cereale și îngrășăminte prin Marea Neagră",
-   "titles": {
-    "ro": "ONU este pregătită să creeze un mecanism pentru reluarea transporturilor de cereale și îngrășăminte prin Marea Neagră"
-   },
-   "summary": "Organizația Națiunilor Unite (ONU) este pregătită să creeze un mecanism pentru reluarea transportului în condiții de siguranță al cerealelor, îngrășămintelor și altor mărfuri de importanță critică pri ...",
-   "url": "https://agrobiznes.ro/66152-onu-este-pregatita-sa-creeze-un-mecanism-pentru-reluarea-transporturilor-de-cereale-si-ingrasaminte-prin-marea-neagra/",
-   "source": "agrobiznes",
-   "published": "2026-12-12T05:59:00Z",
-   "fetched": "2026-12-12T14:33:08Z",
-   "image": "https://agrobiznes.ro/wp-content/uploads/2026/08/transport-cereale.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qPmr4MRxkHjNEnp9mYi0JA&pid=News",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -161,6 +139,33 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d239794b1859",
+   "lang": "ro",
+   "title": "Marea Neagră, la un pas de a redeveni coridorul grânelor: ONU pregătește un mecanism pentru reluarea transporturilor",
+   "titles": {
+    "ro": "Marea Neagră, la un pas de a redeveni coridorul grânelor: ONU pregătește un mecanism pentru reluarea transporturilor"
+   },
+   "summary": "Organizația Națiunilor Unite (ONU) este pregătită să pună pe picioare un mecanism internațional care să permită reluarea în siguranță a transporturilor de cereale, îngrășăminte și alte mărfuri esenția ...",
+   "url": "https://www.stiripesurse.ro/marea-neagra-la-un-pas-de-a-redeveni-coridorul-granelor-onu-pregateste-un-mecanism-pentru-reluarea-transporturilor_3944208",
+   "source": "Stiri pe surse",
+   "published": "2026-12-11T20:45:00Z",
+   "fetched": "2026-12-12T18:09:04Z",
+   "image": "https://agrobiznes.ro/wp-content/uploads/2026/08/transport-cereale.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.85F0Trkt3FFuSpSWEQuCJQ&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "agrobiznes",
+     "url": "https://agrobiznes.ro/66152-onu-este-pregatita-sa-creeze-un-mecanism-pentru-reluarea-transporturilor-de-cereale-si-ingrasaminte-prin-marea-neagra/"
+    }
+   ],
    "img_checked": true
   },
   {
