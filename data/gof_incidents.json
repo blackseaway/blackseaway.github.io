@@ -2701,6 +2701,20 @@
    "lat": 59.584,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-314001020-1797046790",
+   "type": "ENTRY_RED",
+   "t": "2026-12-12T03:40:43Z",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4825,
+   "lat": 59.5804,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

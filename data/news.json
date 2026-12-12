@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:47:38Z",
+ "updated": "2026-12-12T03:39:53Z",
  "items": [
   {
    "id": "85a5665a7919",
@@ -21,6 +21,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8739abf537ab",
+   "lang": "ro",
+   "title": "06 Octombrie 2026 - Replica Ursulei von der Leyen după atacurile asupra navelor civile din Marea Neagră: \"Sunt inacceptabile\"",
+   "titles": {
+    "ro": "06 Octombrie 2026 - Replica Ursulei von der Leyen după atacurile asupra navelor civile din Marea Neagră: \"Sunt inacceptabile\""
+   },
+   "summary": "Primăria Sectorului 4 a început procedura de selecție a \"colegilor\" care vor face parte din \"patrula de Monitorizare Stradală\", a anunțat primarul Daniel Băluță.",
+   "url": "https://ziare.com/cautare/compensatii-gov-md-informatii-ajutor-contor-2026-2027-telefon-pag232",
+   "source": "Ziare.com",
+   "published": "2026-12-11T16:13:00Z",
+   "fetched": "2026-12-12T03:35:54Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -435,6 +458,10 @@
     {
      "source": "Business Upturn",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0YxMlhSc25oWURYWnotZ0tqa0xNZUg2RzhBTjdGOS1aTTRuak8tanhXY2FxLW9KX2hfUTNLVGVNNnVtQUoyVlpyby1oVURIRF9RcGVBcTNnTk90ck5ybUtOZlEzeW10OTlCNVV5T2xyZWtEQm1Eb0JiWHFhQnRxeS04ZU1KTVh0OE9IYmMzR3lCTjFJZ29tTEw2MDZpWnBFeFdMRlZBb21sODY3Vy1fYkdfWUgyWlRubUlzVzdqOGs?oc=5"
+    },
+    {
+     "source": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/ukraine-says-it-hit-russia-s-ust-luga-port-oil-refinery-ce7850d8d089f025"
     }
    ],
    "img_tried": true,
@@ -460,6 +487,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7d50a4f6e3cd",
+   "lang": "en",
+   "title": "Drones attack Ust-Luga port in Russia's Leningrad Oblast, causing fire",
+   "titles": {
+    "en": "Drones attack Ust-Luga port in Russia's Leningrad Oblast, causing fire"
+   },
+   "summary": "Russian authorities have claimed that 69 drones were shot down over Leningrad Oblast and confirmed a hit near the port of Ust-Luga. Flight restrictions were also imposed at Pulkovo Airport.",
+   "url": "https://www.yahoo.com/news/world/articles/drones-attack-ust-luga-port-015600678.html",
+   "source": "Yahoo",
+   "published": "2026-12-10T17:56:00Z",
+   "fetched": "2026-12-12T03:35:54Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/003eb2cc2aa88244b3191d0b8908f36d3d253b64b16c221d299bc7a97df39e27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2Fbbec976fdc855cce96c0ddafad7c1b24.jpg_up.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.sj6YGeIqdOrLCtN4LxlWbA&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "ust-luga"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10823,29 +10875,6 @@
    "img_checked": true
   },
   {
-   "id": "8fc88e6c8d1f",
-   "lang": "en",
-   "title": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil",
-   "titles": {
-    "en": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil"
-   },
-   "summary": "Western allies will weigh more boardings of Russia’s shadow fleet in Paris on Friday. The talks come after the EU said Tuesday it had boarded a tanker in the Arabian Sea that has carried Iranian, ...",
-   "url": "https://www.iranintl.com/en/202612014990",
-   "source": "Iran International",
-   "published": "2026-12-01T15:14:00Z",
-   "fetched": "2026-12-12T01:44:50Z",
-   "image": "https://i.iranintl.com/images/rdk9umy0/production/2880b5e42e48d4420c43921ce96ff3e33cd5b812-800x533.jpg?rect=0,57,800,420&w=1200&h=630&q=66&fit=max&auto=format",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nUCrfMqKTPhpgT6p6KBZNQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1ea008744b09",
    "lang": "en",
    "title": "Nordic American Tankers eyes record year as earnings surge",
@@ -11139,41 +11168,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "740380aacacd",
-   "lang": "bg",
-   "title": "Нощ на удари: Русия и Украйна атакуваха кораби в Черно море",
-   "titles": {
-    "bg": "Нощ на удари: Русия и Украйна атакуваха кораби в Черно море",
-    "en": "A night of strikes: Russia and Ukraine attacked ships in the Black Sea",
-    "ro": "O noapte de atacuri: Rusia și Ucraina au atacat nave în Marea Neagră"
-   },
-   "summary": "Русия и Украйна си размениха удари срещу кораби тази нощ, предадоха Ройтерс и ТАСС. Отломки от дрон са нанесли щети върху два търговски кораба в руското пристанище Азов, написа губернаторът на Ростовс ...",
-   "url": "https://darik.bg/nova-nost-na-udari-rusia-i-ukraina-atakuvaha-korabi-v-cherno-more~554254.html",
-   "source": "darik",
-   "published": "2026-12-01T10:39:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "https://darik.bg/media/831/gettyimages-1595924519~34.og.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Fy_ksvJ7A0RaVF3oZGakJg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Bgonair",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDJFVjg0dXY3UkxlaThHZHhCc01YNGp2TlJvd3dYNzQzNzFSbWlObUhYSFNFbkYzaWZHWWNjMUo1TTN0SEhxM2QxcFBGcjh5SzlDMm9EWHA4Y0xxcFhVOE91ZVQ2ZmM3OF84cFpfYWFWX1ZKcjIyRzc5UWI5RGtoV0E5Q1dlUUx2bHBhbG9lS0ltMUpSQnN2Q2hiTDRjS0h2TU5QR0dmeEVsNUNiYmd2SHhkclBJN3RwYzRsRElvUFM?oc=5"
-    },
-    {
-     "source": "Bulgaria ON AIR",
-     "url": "https://www.bgonair.bg/a/4-world/438457-rusiya-udari-dva-tovarni-koraba-v-cherno-more-ukrayna-atakuva-strategicheski-zavodi"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

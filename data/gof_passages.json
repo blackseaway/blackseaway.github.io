@@ -2600,6 +2600,33 @@
    "name": "DOLUNAY",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-12T03:39:44Z",
+   "dir": "in",
+   "mmsi": "636021603",
+   "imo": "9250945",
+   "name": "TURKAN SAYLAN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T03:39:46Z",
+   "dir": "in",
+   "mmsi": "228505900",
+   "imo": "9825568",
+   "name": "RIAS BAIXAS KNUTSEN",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T03:39:50Z",
+   "dir": "in",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
