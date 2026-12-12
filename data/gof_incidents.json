@@ -2673,6 +2673,34 @@
    "lat": 59.992,
    "detail": "2.0 kn over Estlink 2 (power)",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-314001020-20799",
+   "type": "COURSE_RU",
+   "t": "2026-12-12T01:48:26Z",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.8627,
+   "lat": 59.4638,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273396870-1797040077",
+   "type": "ENTRY_RED",
+   "t": "2026-12-12T01:48:26Z",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5749,
+   "lat": 59.584,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }

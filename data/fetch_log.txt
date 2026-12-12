@@ -1,16 +1,16 @@
-[fetch]  23/ 44 kept  Google News en
+[fetch]  22/ 42 kept  Google News en
 [fetch]   3/ 18 kept  Google News en
-[fetch]   7/ 14 kept  Google News en
-[fetch]   2/ 18 kept  Google News en
-[fetch]  12/ 28 kept  Google News en
-[fetch]   6/ 28 kept  Google News en
-[fetch]  11/ 30 kept  Google News en
-[fetch]  13/ 29 kept  Google News ro
+[fetch]   6/ 14 kept  Google News en
+[fetch]   3/ 19 kept  Google News en
+[fetch]  11/ 27 kept  Google News en
+[fetch]   5/ 26 kept  Google News en
+[fetch]  11/ 28 kept  Google News en
+[fetch]  11/ 27 kept  Google News ro
 [fetch]   2/  3 kept  Google News ro
-[fetch]  12/ 17 kept  Google News ro
-[fetch]   1/  4 kept  Google News ro
+[fetch]   8/ 11 kept  Google News ro
+[fetch]   0/  2 kept  Google News ro
 [fetch]  16/ 43 kept  Google News bg
-[fetch]   6/ 12 kept  Google News bg
+[fetch]   6/ 11 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
 [fetch]   0/  2 kept  Google News en
 [fetch]   6/  6 kept  Google News en
@@ -38,20 +38,20 @@
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
 [fetch]   0/ 16 kept  Helsinki Times
-[fetch]  10/ 12 kept  Bing News en
+[fetch]  11/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]   1/  7 kept  Bing News en
+[fetch]   1/  8 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News ro
 [fetch]  11/ 12 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News bg
 [fetch]  11/ 12 kept  Bing News en
 [fetch]   5/ 12 kept  Bing News en
-[fetch]   9/ 12 kept  Bing News en
-[fetch]  10/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   0/  0 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News ro
 [fetch]   5/ 12 kept  Bing News ro
 [fetch]   8/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News bg
@@ -61,15 +61,15 @@
 [fetch]   3/ 11 kept  Bing News en
 [fetch]   5/ 11 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
-[fetch]   6/ 12 kept  Bing News en
-[fetch]   4/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News bg
+[fetch]   5/ 12 kept  Bing News en
+[fetch]   5/ 12 kept  Bing News ro
+[fetch]  10/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News bg
 [fetch]   6/ 12 kept  Bing News bg
 [fetch]   1/ 10 kept  Bing News en
-[fetch]   7/ 10 kept  Bing News en
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
-[fetch]   1/ 11 kept  Bing News en
+[fetch]   1/ 10 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]   0/  8 kept  Bing News en
@@ -77,25 +77,26 @@
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
-[fetch]   5/ 11 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
 [fetch]  11/ 11 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
-[fetch]   4/ 10 kept  Bing News en
+[fetch]   5/ 11 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   0/  7 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] 0/0 pictures found
-[images] verified 0: 0 usable on the site
+[fetch]   0/ 15 kept  GDELT en
+[fetch]   0/  8 kept  GDELT en
+[images] 2/2 pictures found
+[images] verified 2: 2 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +8 new, 400 total, 10 from the last 24 h, newest 2026-12-11T17:06:27Z
+[news] +10 new, 400 total, 11 from the last 24 h, newest 2026-12-11T17:06:27Z
 [weather] 8/8 ports updated
 Ran 13 tests in 0.001s
 
 OK
-[gof] digitraffic: 766 positions, 736 vessel records
-[gof] tracked 81 vessels in the Gulf now (30 red), 0 new incidents, feed ok=True (median age 3.0 min)
+[gof] gpsjam 2026-12-11: 65 hexes with interference
+[gof] digitraffic: 758 positions, 736 vessel records
+[gof] tracked 79 vessels in the Gulf now (28 red), 2 new incidents, feed ok=True (median age 2.1 min)

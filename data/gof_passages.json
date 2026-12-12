@@ -2547,6 +2547,59 @@
    "name": "MINERVA GLORIA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-12T01:47:55Z",
+   "dir": "out",
+   "mmsi": "215994000",
+   "imo": "9340908",
+   "name": "PLEVNE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T01:47:53Z",
+   "dir": "in",
+   "mmsi": "248020000",
+   "imo": "9724350",
+   "name": "SOLA TS",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-12T01:47:54Z",
+   "dir": "out",
+   "mmsi": "538012387",
+   "imo": "9446374",
+   "name": "DIM",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-12T01:47:57Z",
+   "dir": "in",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-12T01:47:57Z",
+   "dir": "in",
+   "mmsi": "511101602",
+   "imo": "9327463",
+   "name": "DOLUNAY",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

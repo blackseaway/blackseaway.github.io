@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:22:06Z",
+ "updated": "2026-12-12T01:47:38Z",
  "items": [
   {
    "id": "85a5665a7919",
@@ -218,6 +218,30 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhDVU1xTklKMDJCa3BhcXpoOEZCS0Z3aTZzZ3NkRzEzdUl0WlJkdFBSUzJSalh2d29tdWFqZFd5SnZleEFDdDJCUWJSVDFlZFNpLS1tQWRJd25aZWNzSzBJZmE4ckJnSWgxZXY5QTdoZ1pTeWMxUTZ2TjJJMkhqT0NIZjhjcVlpdWJ3aXZadHNLbzY1ekNOUDJ4V1hRcnB2bUJGVVlFZDR5UQ?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1523d1e7b5d0",
+   "lang": "ro",
+   "title": "Analiză De ce sunt interesate India și Egiptul de oprirea atacurilor din Marea Neagră. Ce poate câștiga România",
+   "titles": {
+    "ro": "Analiză De ce sunt interesate India și Egiptul de oprirea atacurilor din Marea Neagră. Ce poate câștiga România"
+   },
+   "summary": "Bulgaria colaborează cu România, Turcia, India și Egiptul pentru a obține oprirea atacurilor asupra navelor comerciale din Marea Neagră, potrivit ministrului bulgar de Externe.",
+   "url": "https://adevarul.ro/politica/de-ce-sunt-interesate-india-si-egiptul-de-oprirea-2577812.html",
+   "source": "Adevărul",
+   "published": "2026-12-11T04:08:00Z",
+   "fetched": "2026-12-12T01:44:50Z",
+   "image": "https://cdn.adh.reperio.news/image-1/1487cfdc-fa28-4b6b-af93-d886d7c017ae/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.N8Rra9oedl_aUxmtMNsxAA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10799,6 +10823,29 @@
    "img_checked": true
   },
   {
+   "id": "8fc88e6c8d1f",
+   "lang": "en",
+   "title": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil",
+   "titles": {
+    "en": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil"
+   },
+   "summary": "Western allies will weigh more boardings of Russia’s shadow fleet in Paris on Friday. The talks come after the EU said Tuesday it had boarded a tanker in the Arabian Sea that has carried Iranian, ...",
+   "url": "https://www.iranintl.com/en/202612014990",
+   "source": "Iran International",
+   "published": "2026-12-01T15:14:00Z",
+   "fetched": "2026-12-12T01:44:50Z",
+   "image": "https://i.iranintl.com/images/rdk9umy0/production/2880b5e42e48d4420c43921ce96ff3e33cd5b812-800x533.jpg?rect=0,57,800,420&w=1200&h=630&q=66&fit=max&auto=format",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.nUCrfMqKTPhpgT6p6KBZNQ&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1ea008744b09",
    "lang": "en",
    "title": "Nordic American Tankers eyes record year as earnings surge",
@@ -11127,75 +11174,6 @@
      "url": "https://www.bgonair.bg/a/4-world/438457-rusiya-udari-dva-tovarni-koraba-v-cherno-more-ukrayna-atakuva-strategicheski-zavodi"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e0cb00863bb7",
-   "lang": "bg",
-   "title": "Отломки повредиха два кораба в Азов, Русия съобщи за удар край Одеса",
-   "titles": {
-    "bg": "Отломки повредиха два кораба в Азов, Русия съобщи за удар край Одеса",
-    "en": "Debris damaged two ships in the Sea of Azov; Russia reported a strike off the coast of Odessa",
-    "ro": "Resturi au avariat două nave în Marea Azov, iar Rusia a anunțat un atac în largul Odessei"
-   },
-   "summary": "Губернаторът на Ростовска област съобщи за щети по два кораба в Азов. Руското министерство на отбраната твърди, че е ударило кораб край Одеса.",
-   "url": "https://paragraf.bg/otlomki-povrediha-dva-koraba-v-azov-rusiya-saobshti-za-udar-kraj-odesa/",
-   "source": "paragraf",
-   "published": "2026-12-01T10:23:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796192653170089.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZL_X-GqGe1xvLj04CRwaaw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1107206-rusia-saobshti-za-udareni-dva-tovarni-koraba-krai-odesa"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzB4c3VnZWZkeTFQMUU3UEpreVhnV3NldV90SXZFWmZadFFDYl9WMkhvMUdrb1pWejlCM05wQy1GUDlPelhLTnVGYkJpZUs0VUZWYk9RSlpXTmlHaXFqdzJ5QmdTQ1J6NVpLd1FHQ3piUFZZQTZ4R1R3Xzhham93S2NpeGVtYi1ibE5hejRsRl9QM2Fl?oc=5"
-    },
-    {
-     "source": "skandal.bg",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzVoTDVOTExyN0pCTEJ6NWFMZVJhR1NHRmhGdTFKRXlDQkZIRnQ0WDJ0cHFESDkxUDg2ZTByZGczTFZ1dDF1Y05jckl2YklFYm44cWVWR2FqWmxqejNRZk1EMHpkcWp3Q2FVTEZoUEl6dW9GdjlHRXM4MWZnQ1lXNWpndi11RENCZlhCdnpjR3RucG1PQlJaUURpUQ?oc=5"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbzRrSDh4QVV1THFKYzBjcW15UmlSWHhMbjFoMzlWaE0xQzYzVXFuOVNfRDVHb09ZNXhkeU1Mc2VXYXkxQXVRVWlRNV9NNUFfWWJHOV9qZlNVMnpkZjlXWnllaTBMRFA4SG83UW1DOGN6SV9WUGloVC1qYk04c0FtOUFsRFl1X0x0NDVGcUF3SQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "babf7bf2fc26",
-   "lang": "bg",
-   "title": "50 млн. евро срещу дроновете в Черно море: Достатъчни ли са за сигурността ни?",
-   "titles": {
-    "bg": "50 млн. евро срещу дроновете в Черно море: Достатъчни ли са за сигурността ни?",
-    "en": "€50 million to counter drones in the Black Sea: Is that enough to ensure our security?",
-    "ro": "50 de milioane de euro pentru combaterea dronelor din Marea Neagră: Sunt suficiente pentru securitatea noastră?"
-   },
-   "summary": "Президентът Илияна Йотова посещава Румъния за разговори с Никушор Дан. Теми: сигурност в Черно море, атаки с дронове и двустранно сътрудничество.",
-   "url": "https://eurocom.bg/2026/12/02/50-mln-evro-sreshtu-dronovete-v-cherno-more-dostatachni-li-sa-za-sigurnostta-ni/",
-   "source": "eurocom",
-   "published": "2026-12-01T10:19:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "https://eurocom.bg/wp-content/uploads/2026/10/bgnes-12926870-1600x900.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tmBnXV8vR1_LKnuaCMvzYA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
