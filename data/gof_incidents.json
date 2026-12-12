@@ -2715,6 +2715,20 @@
    "lat": 59.5804,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-314001020-41598",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-12T07:47:39Z",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9215,
+   "lat": 59.7781,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

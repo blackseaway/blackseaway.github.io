@@ -2649,6 +2649,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-12T07:46:45Z",
+   "dir": "in",
+   "mmsi": "636020945",
+   "imo": "9559690",
+   "name": "MY MIRA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
