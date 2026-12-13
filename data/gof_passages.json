@@ -3019,6 +3019,45 @@
    "name": "JIA YUE",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-13T21:11:44Z",
+   "dir": "out",
+   "mmsi": "248020000",
+   "imo": "9724350",
+   "name": "SOLA TS",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-13T21:11:48Z",
+   "dir": "out",
+   "mmsi": "311002519",
+   "imo": "9290294",
+   "name": "LE HANG",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-13T21:11:51Z",
+   "dir": "out",
+   "mmsi": "538005401",
+   "imo": "9686883",
+   "name": "STI HACKNEY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
