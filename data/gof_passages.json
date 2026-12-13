@@ -3058,6 +3058,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-13T22:21:59Z",
+   "dir": "in",
+   "mmsi": "636023451",
+   "imo": "9358864",
+   "name": "MAUBERT",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-13T22:21:59Z",
+   "dir": "out",
+   "mmsi": "636016149",
+   "imo": "9350898",
+   "name": "CORAL LACERA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

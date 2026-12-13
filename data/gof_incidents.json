@@ -2953,6 +2953,20 @@
    "lat": 59.5882,
    "detail": "no AIS for 98 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-309368000-20800",
+   "type": "COURSE_RU",
+   "t": "2026-12-13T22:23:09Z",
+   "mmsi": "309368000",
+   "imo": "9301029",
+   "name": "AMBROSIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0166,
+   "lat": 59.8956,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

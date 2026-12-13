@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-13T21:11:57Z",
+ "updated": "2026-12-13T22:22:19Z",
  "items": [
+  {
+   "id": "c7e9f86a5c23",
+   "lang": "en",
+   "title": "Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends",
+   "titles": {
+    "en": "Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends"
+   },
+   "summary": "More than half of Russia’s seaborne crude exports in November involved EU-sanctioned vessels. The history of a tanker boarded by European naval forces reveals a shipping network that stretches from Russian oil terminals to Iran and China. On 1 December, Spanish naval personnel boarded SOUFIA 1…",
+   "url": "https://www.hellenicshippingnews.com/europe-is-targeting-russias-shadow-fleet-one-tanker-reveals-how-far-the-network-extends/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-13T22:00:50Z",
+   "fetched": "2026-12-13T22:18:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "f24089fd788e",
    "lang": "en",
@@ -8246,34 +8271,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-13T21:07:56Z",
-   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -9928,29 +9925,6 @@
    "img_checked": true
   },
   {
-   "id": "4b628ab58237",
-   "lang": "en",
-   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
-   "titles": {
-    "en": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea"
-   },
-   "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1…",
-   "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
-   "source": "USNI News",
-   "published": "2026-12-02T17:48:17Z",
-   "fetched": "2026-12-13T21:07:56Z",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "3290e3ac8d23",
    "lang": "ro",
    "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
@@ -10990,6 +10964,46 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a2397af6af18",
+   "lang": "en",
+   "title": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time",
+   "titles": {
+    "en": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time"
+   },
+   "summary": "A suspected Russian shadow fleet tanker was stopped and boarded by European Union naval forces in the Arabian Sea on December 1, 2026, for the very first time. The boarding was carried out under the ...",
+   "url": "https://www.marineinsight.com/eu-boards-russian-shadow-fleet-tanker-arabian-sea/",
+   "source": "Marine Insight",
+   "published": "2026-12-02T04:47:00Z",
+   "fetched": "2026-12-13T22:18:17Z",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.3y3wVHNyQFBeiwaONFzzUw&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Seatrade Maritime",
+     "url": "https://www.seatrade-maritime.com/security/eu-naval-forces-board-shadow-fleet-tanker-in-arabian-sea"
+    },
+    {
+     "source": "USNI News",
+     "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
+    },
+    {
+     "source": "Stéphane Larue",
+     "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/"
+    },
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
    "img_checked": true
   }
  ]
