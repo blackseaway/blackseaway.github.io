@@ -2900,6 +2900,37 @@
    "name": "SGV-FLOT",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-13T03:55:00Z",
+   "dir": "out",
+   "mmsi": "372972000",
+   "imo": "9263332",
+   "name": "MSC BANU III",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-13T03:55:01Z",
+   "dir": "in",
+   "mmsi": "219031111",
+   "imo": "9474450",
+   "name": "BISCAY",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-13T03:55:00Z",
+   "dir": "in",
+   "mmsi": "636023986",
+   "imo": "9590967",
+   "name": "IRMGARD",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

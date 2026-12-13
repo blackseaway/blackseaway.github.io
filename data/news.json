@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:58:40Z",
+ "updated": "2026-12-13T03:56:35Z",
  "items": [
   {
    "id": "fe7141968493",
@@ -20,6 +20,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "65ca88874e0c",
+   "lang": "en",
+   "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+   "titles": {
+    "en": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port"
+   },
+   "summary": "Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities, ...",
+   "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+   "source": "gCaptain",
+   "published": "2026-12-12T17:58:00Z",
+   "fetched": "2026-12-13T03:52:38Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-11T165725Z_1610711892_RC2FIJAETBC9_RTRMADP_3_ROMANIA-BLACKSEA-PORT-800x600.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.92hIGMKu4ukyXozJjXG0sQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -185,6 +212,10 @@
     {
      "source": "agrobiznes",
      "url": "https://agrobiznes.ro/66152-onu-este-pregatita-sa-creeze-un-mecanism-pentru-reluarea-transporturilor-de-cereale-si-ingrasaminte-prin-marea-neagra/"
+    },
+    {
+     "source": "albapesurse",
+     "url": "https://www.albapesurse.ro/onu-pregateste-reluarea-transporturilor-prin-marea-neagra/13/12/2026/130939/"
     }
    ],
    "img_checked": true
@@ -485,6 +516,27 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e1fbf98b64d5",
+   "lang": "en",
+   "title": "UN-backed Black Sea grain transit plan stalled by lack of political will",
+   "titles": {
+    "en": "UN-backed Black Sea grain transit plan stalled by lack of political will"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2RBY3JKeklnSzU2Zi1ma2dTUzJsckN1VHktQm9ndzRuZXBIaWtaQkdiT2lNOE1rak8zVnJCRi1sOFJ6WjhwOVBMQXp3emxPeWxwZ09NbmV3Wjg2Q3ZuSXNOWXg4aDlLb2V4ek8tZ0JIeHYwTGw3b3lydWZLdUp3Skc0cWtJaFh5U241UGowcHM2Q0hob19SRm55UVdDVHA5ZWFydG5ycC1wLW5RdmFuSdIBvgFBVV95cUxPMTQ1X3RxVFV3dWo0elZ5aDRZQkhfSjAyYi1vdFpiNGpvMG8tcjhZVXJHeGQxYVRJM1ZfTXpacFNkZlMtU3U0V2ZpX0Z0Tlo1QXpLRzd6SE00c2poZ245UHlYdXpoWG1fYkd5MUFiRkhLOXktZnYtY1Y2cXVQU1dVb1ZMR2lJV2pkekR4cU9PN1BkYXIzSkxDTVg2UlQ1eUJoRV9xRElnbHg2QmFhNV95YUFmem1ZNS1yb29vcWdB?oc=5",
+   "source": "Baird Maritime",
+   "published": "2026-12-11T10:10:56Z",
+   "fetched": "2026-12-13T03:52:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -2573,6 +2625,29 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d808660a239e",
+   "lang": "en",
+   "title": "World’s First Naval Drone Duel Results In Ukrainian Success",
+   "titles": {
+    "en": "World’s First Naval Drone Duel Results In Ukrainian Success"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMms4TkhZbkU3TlNtMGlkbTB2SDhsM0thN1dBNVhZRTlpR1VxYWdoSE5ucjhZSnJTbkJDbXIza21ILWVXYy1zTEQ0YXBybGRsZ3dJQ2x2V0R3UFF0bnBCQ3djcDRfTzNaZFl0VG9xbnByN3J1c3owNndJTjZhTlF0ZmJOeWltNnNLUzlwdm1tN3MzWTJoOXJTZUpZTHZBZ1l4VkY0amRfUQ?oc=5",
+   "source": "Naval News",
+   "published": "2026-12-09T08:00:00Z",
+   "fetched": "2026-12-13T03:52:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "trusted": true,
    "also": [],
    "img_checked": true
   },
@@ -11046,90 +11121,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9a04f9560505",
-   "lang": "en",
-   "title": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence",
-   "titles": {
-    "en": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence",
-    "ro": "Ucraina testează drone navale echipate cu radare poloneze SKYctrl pentru a consolida apărarea aeriană a Mării Negre",
-    "bg": "Украйна тества военноморски дронове, оборудвани с полски радари SKYctrl, за укрепване на противовъздушната отбрана в Черно море"
-   },
-   "summary": "Ukraine has tested uncrewed naval vessels equipped with Polish APS SKYctrl radar systems to detect aerial threats over the Black Sea at an early stage.",
-   "url": "https://militarnyi.com/en/news/ukraine-tests-naval-drones-equipped-with-polish-skyctrl-radars-to-strengthen-black-sea-air-defence/",
-   "source": "militarnyi",
-   "published": "2026-12-01T16:24:00Z",
-   "fetched": "2026-12-02T13:43:50Z",
-   "image": "https://militarnyi.com/wp-content/uploads/2026/11/SKYctrl-1-scaled-1.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Defence24.com",
-     "url": "https://defence24.com/defence-policy/polish-radars-tested-with-naval-drones-in-ukraine"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e7fcc3e0dc32",
-   "lang": "bg",
-   "title": "Турция съобщи за дрейфащ кораб в Черно море - Maritime.bg",
-   "titles": {
-    "bg": "Турция съобщи за дрейфащ кораб в Черно море - Maritime.bg",
-    "en": "Turkey reports a ship adrift in the Black Sea - Maritime.bg",
-    "ro": "Turcia a anunțat prezența unei nave în derivă în Marea Neagră - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ta09jUEhpY1RlUXJ1bzF3M0tvZ3hYVkFVV29DQVB6S1R1aVQxcUZ5WTRJd3lsSFY3enE0NlVFU2RpT1cxRHc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-01T16:03:00Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ff0ca9a37de0",
-   "lang": "bg",
-   "title": "Бурното море блокира корабоплаването във Варна, \"Кайрос\" остава заседнал край Созопол",
-   "titles": {
-    "bg": "Бурното море блокира корабоплаването във Варна, \"Кайрос\" остава заседнал край Созопол",
-    "en": "Rough seas have brought shipping to a standstill in Varna; the ‘Kairos’ remains stranded off Sozopol",
-    "ro": "Marea agitată a blocat navigația în Varna, nava „Kairos” a rămas blocată lângă Sozopol"
-   },
-   "summary": "Сложна остава обстановката по българското Черноморие в ранните часове на 2 декември. Силният северен и североизточен вятър продължава да затруднява корабоплаването, като най-сериозното ограничение към ...",
-   "url": "https://www.topnovini.com/story/639761479",
-   "source": "topnovini",
-   "published": "2026-12-01T16:00:00Z",
-   "fetched": "2026-12-02T04:34:15Z",
-   "image": "https://www.topnovini.com/api/v1/images/639761479?v=989ca1ac&w=920&h=576",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/bulgaria/1106788-burnoto-more-blokira-koraboplavaneto-vav-varna-kairos-ostava-zasednal-krai-sozopol"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
