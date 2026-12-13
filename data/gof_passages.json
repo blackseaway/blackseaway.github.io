@@ -2957,6 +2957,50 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-13T09:56:42Z",
+   "dir": "in",
+   "mmsi": "636020889",
+   "imo": "9412086",
+   "name": "ANIKITOS STAR",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-13T09:56:38Z",
+   "dir": "out",
+   "mmsi": "461000253",
+   "imo": "9341079",
+   "name": "CAMEL",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-13T09:56:41Z",
+   "dir": "out",
+   "mmsi": "273125530",
+   "imo": "9402471",
+   "name": "NEFRIT",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-13T09:56:43Z",
+   "dir": "in",
+   "mmsi": "275541000",
+   "imo": "9170420",
+   "name": "MERSEY",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

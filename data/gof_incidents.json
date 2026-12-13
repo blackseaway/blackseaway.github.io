@@ -2883,6 +2883,48 @@
    "lat": 59.5897,
    "detail": "no AIS for 106 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273299250-20800",
+   "type": "COURSE_RU",
+   "t": "2026-12-13T09:57:46Z",
+   "mmsi": "273299250",
+   "imo": "9081370",
+   "name": "MIKHAIL BRITNEV",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.8389,
+   "lat": 59.4541,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-631010148-20800",
+   "type": "COURSE_RU",
+   "t": "2026-12-13T09:57:46Z",
+   "mmsi": "631010148",
+   "imo": "9213313",
+   "name": "NOVAM",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.5794,
+   "lat": 59.9825,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273127930-1797149283",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-13T09:57:46Z",
+   "mmsi": "273127930",
+   "imo": "9251456",
+   "name": "BOLTARIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.1471,
+   "lat": 59.5965,
+   "detail": "no AIS for 110 min",
+   "alert": true
   }
  ]
 }

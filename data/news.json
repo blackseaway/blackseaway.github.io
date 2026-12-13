@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-13T08:09:07Z",
+ "updated": "2026-12-13T09:56:56Z",
  "items": [
+  {
+   "id": "09e1fc4015d7",
+   "lang": "ro",
+   "title": "Rusia afirmă că a lovit trei nave de marfă în apropierea portului ucrainean Odesa",
+   "titles": {
+    "ro": "Rusia afirmă că a lovit trei nave de marfă în apropierea portului ucrainean Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXIzbHpCVkl0cXpsWGdybHB6aFNkREg3WVpSc0diaUJET1ZNZE9feklYUVpSeEMyQjlLb1dSWXpkTFRTSU1vbEpUcWlsMkJXUmZKNXhDb2hxYXBMRjQ2NElobXVPcHlidUs1YzE5V3VUZGo0ZnpDVlpLbnhWQ19VS0hkaWlRNFdjemZSR211SHY3MTg1UjBncFlOYTJXV1pyNVVLOWZkR2JZaTYtTjByaXRYazU2cmpONzU4SjhrWTF1RFJK?oc=5",
+   "source": "Epoch Times România",
+   "published": "2026-12-13T09:40:26Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "c0c9ee935b42",
    "lang": "en",
@@ -45,6 +70,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "867c5281506d",
+   "lang": "ro",
+   "title": "Marea Neagră devine infrastructură critică, iar Dobrogea trebuie să afle ce rămâne în comunitate din contractele de la Constanța și Mangalia",
+   "titles": {
+    "ro": "Marea Neagră devine infrastructură critică, iar Dobrogea trebuie să afle ce rămâne în comunitate din contractele de la Constanța și Mangalia"
+   },
+   "summary": "Drone de 150 de milioane de dolari, Rheinmetall și MSC la Mangalia, contracte mari în port: Dobrogea devine strategică. Vestea e bună, dar contează cât rămâne în comunitate și cât explică public inves ...",
+   "url": "https://www.ctnews.ro/marea-neagra-devine-infrastructura-critica-iar-dobrogea-trebuie-sa-afle-ce-ramane-in-comunitate-din-contractele-de-la-constanta-si-mangalia/",
+   "source": "ctnews",
+   "published": "2026-12-13T00:11:00Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2022/04/DSC08393.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.X_uVOm8W-jZere_2VYsMUg&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta",
+    "mangalia"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -116,6 +167,86 @@
     "constanta"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5188745870d1",
+   "lang": "bg",
+   "title": "Русия удари три кораба, завод и енергийната система на Украйна тази нощ",
+   "titles": {
+    "bg": "Русия удари три кораба, завод и енергийната система на Украйна тази нощ"
+   },
+   "summary": "Руските сили са ударили три кораба за сухи товари, превозващи въоръжение и товар с военно предназначение за украинската армия на пристанището в Одеса и в акваторията на Черно море, предаде ТАСС.",
+   "url": "https://www.shum.bg/article/275965/",
+   "source": "ШУМ.БГ",
+   "published": "2026-12-12T16:00:00Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "https://cdn.shum.bg/media/articles/images/original/67356b11-9792-4ffd-bbc2-bfa56ea3d6ff.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0dc95f0007c7",
+   "lang": "bg",
+   "title": "Йотова настоява ЕС да постави Черно море сред приоритетите си",
+   "titles": {
+    "bg": "Йотова настоява ЕС да постави Черно море сред приоритетите си"
+   },
+   "summary": "Президентът Илияна Йотова призова заплахите за сигурността в Черно море непременно да станат тема на обсъждане в Европейския съюз. По думите на държавния ...",
+   "url": "https://town.bg/jotova-nastoyava-es-da-postavi-cherno-more-sred-prioritetite-si/",
+   "source": "town",
+   "published": "2026-12-12T13:15:00Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "https://town.bg/wp-content/uploads/2026/12/jotova-nastoyava-es-da-postavi-cherno-more-sred-prioritetite-si.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rZSu52gxs9ANHpzT8g9LNw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "737917d84333",
+   "lang": "bg",
+   "title": "Русия удари три товарни кораба край Одеса",
+   "titles": {
+    "bg": "Русия удари три товарни кораба край Одеса"
+   },
+   "summary": "Руските сили са нанесли удари по три товарни кораба в района на черноморското пристанище Одеса, както и по украински енергийни и промишлени обекти при атаки с дронове през нощта, съобщава \"Ройтерс\".",
+   "url": "https://news.bg/konflikti/rusiya-udari-tri-tovarni-koraba-kray-odesa.html",
+   "source": "News.bg",
+   "published": "2026-12-12T13:10:00Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "https://webnews.bg/uploads/images/57/2457/782457/1200x675.jpg?_=1795365830",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fF_C5XfF5HsEh9RviPG9fA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa",
+    "chornomorsk"
+   ],
+   "also": [
+    {
+     "source": "Maritime.bg - Морският портал",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVOW5OaENVU2NXc0g5X2pwZ3JjNHhIbFV2N1g4WVVjZjlBdmtJclVsOGk3ZDZ2ZlpFeXpsRzdRSVVNX1NiVVE?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -4126,6 +4257,27 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "81482efef968",
+   "lang": "ro",
+   "title": "Intervenție de urgență în Marea Neagră! Un pacient de pe o navă sub pavilion Turcia, preluat de ARSVOM",
+   "titles": {
+    "ro": "Intervenție de urgență în Marea Neagră! Un pacient de pe o navă sub pavilion Turcia, preluat de ARSVOM"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMzFZRk5YaU5EN3VIR3A2WmlrWUtwSEpxUnRvdkFHUlVveDluajd3Sk9zSWRUSHJ2TjMwenpHY0VxWWpNeVBlZTR1c3A4a0VxbmtTaG91Xy1zZlJBT2VjeHh2OUh1RmxSNV9JakptX0lJNE55QWF2M1pjQkRiaE9mOF9MeWJDTXIxMlBhMUxhU01Ja1MyTE9rWTVsZGM0LVVMcjg3czhMRVBSU09UWnBXYS1ZS08yNS1oeFlrekZZY2Fna0NoelVoTE1nZUZuUQ?oc=5",
+   "source": "FocusPress",
+   "published": "2026-12-07T17:31:43Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -8898,6 +9050,32 @@
    "img_checked": true
   },
   {
+   "id": "f4435e89677a",
+   "lang": "en",
+   "title": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
+   "titles": {
+    "en": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
+   },
+   "summary": "Grain ship Alya Beren went aground near the Sariyer district of Istanbul in Turkey on Wednesday as a severe storm pushed it towards the shore. Turkish authorities said that the high waves also let ...",
+   "url": "https://www.marineinsight.com/alya-beren-grain-ship-aground-istanbul-grain-ship-alya-beren-aground-istanbul-bo/",
+   "source": "Marine Insight",
+   "published": "2026-12-03T04:35:00Z",
+   "fetched": "2026-12-13T09:53:08Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-ship-ran-aground.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.NjeUs-zu2CH4GLXml9ERVw&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "grain"
+   ],
+   "places": [
+    "bosphorus"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "108e70d6a6a7",
    "lang": "ro",
    "title": "Ministrul Apărării și ambasadorul Canadei au discutat despre securitatea la Marea Neagră și cooperarea în industria de apărare",
@@ -10890,214 +11068,6 @@
    "places": [
     "varna"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5577b14ea277",
-   "lang": "en",
-   "title": "Samsung Heavy Wins Two High-Value Ship Orders",
-   "titles": {
-    "en": "Samsung Heavy Wins Two High-Value Ship Orders",
-    "ro": "Samsung Heavy câștigă două comenzi de nave de mare valoare",
-    "bg": "„Samsung Heavy“ спечели две поръчки за кораби с висока стойност"
-   },
-   "summary": "Samsung Heavy Industries is accelerating efforts to strengthen profitability by continuing an order rally centered on high value-added vessels through the end of the year. Samsung Heavy Industries said on Dec. 1 that it had won orders for a total of two ships worth 535.4 billion won ($401.55…",
-   "url": "https://www.hellenicshippingnews.com/samsung-heavy-wins-two-high-value-ship-orders/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-01T22:00:43Z",
-   "fetched": "2026-12-01T22:00:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "samsun"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c48b0d4c3d36",
-   "lang": "ro",
-   "title": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”",
-   "titles": {
-    "ro": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”",
-    "en": "Nicușor Dan, on the investigation into the explosion on the ship in the Black Sea: “We cannot say that nothing has happened in the last six months”",
-    "bg": "Никушор Дан за разследването на експлозията на кораба в Черно море: „Не можем да кажем, че за шест месеца нищо не се е случило“"
-   },
-   "summary": "Întrebat la Constanța de ce nu a fost făcut public raportul preliminar privind explozia care a avariat o navă în urmă cu șase luni, Nicușor Dan a invocat progresele în doborârea dronelor și sprijinul ...",
-   "url": "https://adevarul.ro/politica/nicusor-dan-despre-ancheta-exploziei-navei-din-2576118.html",
-   "source": "Adevărul",
-   "published": "2026-12-01T21:39:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5Njk3NV8zMDk2/OTc1X25pY3Vzb3ItZGFuLTEtY29uc3Rh/bnRhLmpwZyZoYXNoPTA1MmJkZDhjZTYyYmE1YTJmMjRjYWFjZWMwZThmYzNk.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VNg6RC7xHue_4_kU9hf5hw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/social/nicusor-dan-despre-explozia-din-marea-neagra-si-ancheta-care-intarzie-de-sase-luni-nu-putem-sa-spunem-ca-nu-s-a-intamplat-nimic-4062653"
-    },
-    {
-     "source": "Wall-Street.ro",
-     "url": "https://www.wall-street.ro/articol/politica/nicusor-dan-despre-atacurile-cu-drone-de-la-marea-neagra-zeci-atribuite.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "9256a163dc97",
-   "lang": "en",
-   "title": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
-   "titles": {
-    "en": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
-    "ro": "Dolarul australian slab și problemele din regiunea Mării Negre susțin prețurile cerealelor | The Land",
-    "bg": "Слабият австралийски долар и проблемите в Черно море подкрепят цените на зърното | The Land"
-   },
-   "summary": "",
-   "url": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
-   "source": "theland.com.au",
-   "published": "2026-12-01T21:30:00Z",
-   "fetched": "2026-12-01T22:00:57Z",
-   "image": "https://www.theland.com.au/images/transform/v1/crop/frm/5Q2j7ezUfQBfUJsaqK3gfB/71093dd8-8dec-4438-a598-1979a41b7655.JPG/r0_425_6000_3575_w1200_h630_fmax.jpg",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "northqueenslandregister.com.au",
-     "url": "https://www.northqueenslandregister.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "8d8b7e18e7b9",
-   "lang": "en",
-   "title": "EU Wheat Eyes Pakistan Tender Amid Black Sea Disruption",
-   "titles": {
-    "en": "EU Wheat Eyes Pakistan Tender Amid Black Sea Disruption",
-    "ro": "Piața grâului din UE își îndreaptă atenția către licitația din Pakistan, pe fondul perturbărilor din regiunea Mării Negre",
-    "bg": "ЕС проявява интерес към търг за пшеница в Пакистан на фона на прекъсванията в доставките от Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFdvQXhtOWxTQWFJb2NmOXpCT0JFbXdUcTlubHptMGttc0RyVk00VjJNcENQSUZpeGM2VHB1RnZmbF9UMWJvSU5tVGwyaVY1T0M5cXFPMzBUWEJrN0psWERrTDRFdEFiRFRxZ2xPeFRXNnBiaHZKTWxOREloUS05NXBOaEN0eFByMzh1aQ?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-12-01T19:55:31Z",
-   "fetched": "2026-12-01T20:07:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "204431c3dcf3",
-   "lang": "ro",
-   "title": "Florin Mitroi FOTO. Vizita președinților României și Bulgariei la Constanța evidențiază rolul strategic al Dobrogei în securitatea la Marea Neagră",
-   "titles": {
-    "ro": "Florin Mitroi FOTO. Vizita președinților României și Bulgariei la Constanța evidențiază rolul strategic al Dobrogei în securitatea la Marea Neagră",
-    "en": "Florin Mitroi PHOTO. The visit by the presidents of Romania and Bulgaria to Constanța highlights Dobruja’s strategic role in Black Sea security",
-    "bg": "Флорин Митрой, СНИМКА. Посещението на президентите на Румъния и България в Констанца подчертава стратегическата роля на Добруджа за сигурността в Черно море"
-   },
-   "summary": "Presedintele Consiliului Judetean Constanta, Florin Mitroi, a participat la vizita oficiala a presedintei Republicii Bulgaria, Iliana Iotova, in judetul Constanta, alaturi de presedintele Romaniei, ..",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/florin-mitroi-foto-vizita-presedintilor-romaniei-si-bulgariei-la-constanta-evidentiaza-rolul-strategic-al-dobrogei-in-securitatea-la-marea-neagra-962640.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-01T19:31:00Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/02/ANA/mitroi-fb-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.YlCn8VjTlB1dPXtGXU7c2A&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5a445f6a36bf",
-   "lang": "bg",
-   "title": "България и Румъния изграждат общ център за сигурност в Черно море във Варна и Констанца",
-   "titles": {
-    "bg": "България и Румъния изграждат общ център за сигурност в Черно море във Варна и Констанца",
-    "en": "Bulgaria and Romania are establishing a joint Black Sea security centre in Varna and Constanța",
-    "ro": "Bulgaria și România construiesc un centru comun de securitate în Marea Neagră, la Varna și Constanța"
-   },
-   "summary": "България и Румъния ще изградят заедно Център за сигурност в Черно море във Варна и Констанца с подкрепата на Европейския съюз. Това заяви ...",
-   "url": "https://dariknews.bg/novini/bylgariia/bylgariia-i-rumyniia-izgrazhdat-obsht-centyr-za-sigurnost-v-cherno-more-vyv-varna-i-konstanca-2473622",
-   "source": "DarikNews.bg",
-   "published": "2026-12-01T19:31:00Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4987651.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Xwg5I1GmO4RPCdKW-4nAdg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta",
-    "varna"
-   ],
-   "also": [
-    {
-     "source": "Дневник",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/02/4987647_sigurnostta_v_cherno_more_obsudiha_prezidentite_na/?ref=rss"
-    },
-    {
-     "source": "darik",
-     "url": "https://darik.bg/nikushor-dan-rumania-i-balgaria-rabotat-po-memorandum-za-centara-za-morska-sigurnost-v-cherno-more~554363.html"
-    },
-    {
-     "source": "observatornews",
-     "url": "https://observatornews.ro/politic/nicusor-dan-despre-securitatea-la-marea-neagra-pozitiile-romaniei-si-bulgariei-sunt-identice-674218.html"
-    },
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/politica/nicusor-dan-securitate-marea-neagra-pozitii-identice-romania-bulgaria-1051062.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "acbb03718eff",
-   "lang": "ro",
-   "title": "Ambasadorul Dan Neculăescu, discuții la NATO. Comandantul suprem al aliaților confirmă trimiterea de echipamente la Marea Neagră",
-   "titles": {
-    "ro": "Ambasadorul Dan Neculăescu, discuții la NATO. Comandantul suprem al aliaților confirmă trimiterea de echipamente la Marea Neagră",
-    "en": "Ambassador Dan Neculăescu holds talks at NATO. The Supreme Allied Commander confirms that equipment is being sent to the Black Sea",
-    "bg": "Посланикът Дан Некулаеску проведе разговори в НАТО. Върховният главнокомандващ на съюзниците потвърди изпращането на оборудване към Черно море"
-   },
-   "summary": "​Discuțiile dintre oficialul român și conducerea militară a Alianței Nord-Atlantice au vizat postura NATO de descurajare și apărare pe flancul estic, cu un accent deosebit pe securitatea Mării Negre.",
-   "url": "https://www.euronews.ro/articole/ambasadorul-dan-neculaescu-discutii-la-nato-comandantul-suprem-al-aliatilor-confi",
-   "source": "Euronews România",
-   "published": "2026-12-01T19:23:00Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "https://www.datocms-assets.com/43475/1796224957-dan-neculaescu-si-alexus-grynkewich.jpg?auto=format&fit=max&w=1200",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.opNr2e-HdW3plDm-sgWEiw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
