@@ -2925,6 +2925,34 @@
    "lat": 59.5965,
    "detail": "no AIS for 110 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273299250-1797161612",
+   "type": "ENTRY_RED",
+   "t": "2026-12-13T11:34:43Z",
+   "mmsi": "273299250",
+   "imo": "9081370",
+   "name": "MIKHAIL BRITNEV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4015,
+   "lat": 59.5495,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-461000253-1797155798",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-13T11:34:43Z",
+   "mmsi": "461000253",
+   "imo": "9341079",
+   "name": "CAMEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.0089,
+   "lat": 59.5882,
+   "detail": "no AIS for 98 min",
+   "alert": true
   }
  ]
 }

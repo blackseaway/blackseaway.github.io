@@ -3001,6 +3001,24 @@
    "name": "MERSEY",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-13T11:33:32Z",
+   "dir": "in",
+   "mmsi": "273299250",
+   "imo": "9081370",
+   "name": "MIKHAIL BRITNEV",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-13T11:33:33Z",
+   "dir": "in",
+   "mmsi": "477326600",
+   "imo": "9854337",
+   "name": "JIA YUE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

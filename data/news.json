@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-13T09:56:56Z",
+ "updated": "2026-12-13T11:33:55Z",
  "items": [
+  {
+   "id": "6e1dc365e642",
+   "lang": "bg",
+   "title": "Русия атакува с дронове нови три кораба в Черно море",
+   "titles": {
+    "bg": "Русия атакува с дронове нови три кораба в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmtuNzltUkg3bXNqdXlDaDFOZ2FYR0hTd2RCVUVxV0ZNZ0ZmeFFTREp0UWh5bjZ6eWlmd2R6YzZ0S190cWpieXNBalZucVlLRDFISnVYQ1RyNEdPaFVjaUVoR0ExTHY3RW8tMXQ1WkVyMDBCVktBQzVQUTdjQlF6cDNQaXZqSjZhV3JqV0s0WDYyY0hDbmJ6bWtXemNndjg?oc=5",
+   "source": "Chernomore",
+   "published": "2026-12-13T10:45:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "09e1fc4015d7",
    "lang": "ro",
@@ -47,7 +69,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Modern Diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDBfLUlaQ1JDeDA5NUF2WE02Qmk1a1FsbWJNSXRCeFVOdmNVZ0NVZnZjR3lLV1lxVUROZ1diUk5KYzhqSTJMdm9EMGNtWXI4VWlVZ1dvVFZzS190UmtSRXJsWnhWa0NMVnRoTGlmUW1FTlhBNUhZY2FlWHY1cXdZUmlNYnpudVNiaEg0RnN3WG42MHNyaEJpa2NIem5sVFM5NnBz?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -70,6 +97,59 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2b1cb20e702d",
+   "lang": "en",
+   "title": "Kyiv Banned Nothing. War-Risk Insurance Is Shutting Odesa — and the Cost Won't Reset on a Truce",
+   "titles": {
+    "en": "Kyiv Banned Nothing. War-Risk Insurance Is Shutting Odesa — and the Cost Won't Reset on a Truce"
+   },
+   "summary": "Ukraine’s Odesa grain trade is effectively shut by war-risk insurance and logistics costs, not by any Kyiv decree.",
+   "url": "https://www.ainvest.com/news/kyiv-banned-nothing-war-risk-insurance-is-shutting-odesa-and-the-cost-will-not-reset-on-a-truce-2612/",
+   "source": "ainvest",
+   "published": "2026-12-13T03:17:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "https://cdn.ainvest.com/news/visual/visual_components/img_14dda3ce38da10c3-6504cee013fc.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Xw1TtmpDAOkdeClzHSPlsQ&pid=News",
+   "topics": [
+    "policy",
+    "insurance",
+    "grain",
+    "prices"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bb7e17dac959",
+   "lang": "en",
+   "title": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+   "titles": {
+    "en": "Ukraine war threatens Black Sea trade as Russian territorial gains slow"
+   },
+   "summary": "Russia claimed on Sunday that it had struck three cargo ships near Ukraine’s Black Sea port of Odesa, escalating risks to regional trade as its territorial gains slow.",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-war-threatens-black-sea-102202729.html",
+   "source": "Yahoo",
+   "published": "2026-12-13T02:22:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -144,6 +224,33 @@
    "img_checked": true
   },
   {
+   "id": "55fb009dc629",
+   "lang": "bg",
+   "title": "Русия: Поразихме 3 кораба в Черно море",
+   "titles": {
+    "bg": "Русия: Поразихме 3 кораба в Черно море"
+   },
+   "summary": "Булфото Руските сили са нанесли удари по три товарни кораба в района на черноморското пристанище Одеса, както и по украински енергийни и промишлени обекти при атаки с дронове през нощта, съобщава 'Рой ...",
+   "url": "https://petel.bg/Rusiya--Porazihme-3-koraba-v-CHerno-more__682320",
+   "source": "Petel.bg",
+   "published": "2026-12-12T18:53:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "https://static.petel.bg/resources/2026/12/13/medium_FacebookPM.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa",
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "65ca88874e0c",
    "lang": "en",
    "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
@@ -188,6 +295,31 @@
     "attacks",
     "shipping",
     "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "46b942381bd1",
+   "lang": "bg",
+   "title": "Нова руска атака в Черно море: Три товарни кораба и енергийни обекти под удар",
+   "titles": {
+    "bg": "Нова руска атака в Черно море: Три товарни кораба и енергийни обекти под удар"
+   },
+   "summary": "Русия обяви удари с дронове по три товарни кораба край Одеса и атаки срещу енергийни обекти в Украйна. Москва твърди, че съдовете са превозвали военни доставки.",
+   "url": "https://eurocom.bg/2026/12/13/nova-ruska-ataka-v-cherno-more-tri-tovarni-koraba-i-energiyni-obekti-pod-udar/",
+   "source": "eurocom",
+   "published": "2026-12-12T14:48:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "https://eurocom.bg/wp-content/uploads/2026/06/ukraine-russia-flags.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IV7EdRAFjlVb1RlYWIjT_Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
    ],
    "places": [
     "odesa"
@@ -245,6 +377,14 @@
     {
      "source": "Maritime.bg - Морският портал",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVOW5OaENVU2NXc0g5X2pwZ3JjNHhIbFV2N1g4WVVjZjlBdmtJclVsOGk3ZDZ2ZlpFeXpsRzdRSVVNX1NiVVE?oc=5"
+    },
+    {
+     "source": "Bgonair",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXM5NkdFd0ZrRl9acnVfSG5rMFh1MDViOVhLWlg2dDJfZk1wZEplMF9fRFZOdVlsdHU5Yzd3RExpZlcxcUFqSGVpOXVYSzlVT3JFMjh0dGpnN1k3RXR6WXBydm1LUVp2dHNMN1E3eXp2amtidmdkTm5mSEFGdHltVjhfZzZQeXBqZHB0cEpIcmRwaUR5OGtIel8tXzF2a00y?oc=5"
+    },
+    {
+     "source": "bTV Новините",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbW1qOFd5eDdQeVMxakk2Slo4Z0pMTTloSHFSbkNuYUZrdUZyMFVabXFHamV5cHl6YzJkQ2dyZE5FV1BGb1RPTWIwUEJiM3I3ZW9sQms1RXVMSTMtTGdodVJ1NzgtMkI1Z2F2N0ZwbHJ3OEpyekVwRjRrUTM3WEdzSzNYQVRjYTRLSzgzT09rbEVmc3MtR3FRVWhpdDhCeXV5LTdoQkdB?oc=5"
     }
    ],
    "img_tried": true,
@@ -9871,6 +10011,31 @@
    "img_checked": true
   },
   {
+   "id": "c48b0d4c3d36",
+   "lang": "ro",
+   "title": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”",
+   "titles": {
+    "ro": "Nicușor Dan, despre ancheta exploziei navei din Marea Neagră: „Nu putem să spunem că, în șase luni, nu s-a întâmplat nimic”"
+   },
+   "summary": "Întrebat la Constanța de ce nu a fost făcut public raportul preliminar privind explozia care a avariat o navă în urmă cu șase luni, Nicușor Dan a invocat progresele în doborârea dronelor și sprijinul ...",
+   "url": "https://adevarul.ro/politica/nicusor-dan-despre-ancheta-exploziei-navei-din-2576118.html",
+   "source": "Adevărul",
+   "published": "2026-12-02T11:40:00Z",
+   "fetched": "2026-12-13T11:29:40Z",
+   "image": "https://cdn.adh.reperio.news/image-2/23d1a8bc-e2a0-4380-a22e-11c9cb721e03/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VNg6RC7xHue_4_kU9hf5hw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ac0cc6e03040",
    "lang": "en",
    "title": "Russia attacks eight regions overnight, hitting railways, port and civilian infrastructure – Koretskyi",
@@ -10893,182 +11058,6 @@
      "url": "https://www.herefordtimes.com/news/26785692.spanish-special-forces-board-suspected-russian-shadow-fleet-tanker/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "32c75e72d115",
-   "lang": "bg",
-   "title": "Борисов към Радев за ударените кораби в Черно море: Като не искате да кажете, че са руснаците ...",
-   "titles": {
-    "bg": "Борисов към Радев за ударените кораби в Черно море: Като не искате да кажете, че са руснаците ...",
-    "en": "Borisov to Radev on the ships attacked in the Black Sea: Since you don’t want to say it was the Russians...",
-    "ro": "Borisov către Radev, referitor la navele lovite în Marea Neagră: Dacă nu vreți să spuneți că sunt rușii..."
-   },
-   "summary": "Лидерът на ГЕРБ Бойко Борисов посети Пловдив, за да провери работата на новото осветление на стадион „Христо Бонев“. По време на визитата ...",
-   "url": "https://www.actualno.com/politics/borisov-kym-radev-za-udarenite-korabi-v-cherno-more-kato-ne-iskate-da-kajete-che-sa-rusnacite-kajete-che-sa-piratite-video-news_2669952.html",
-   "source": "Actualno",
-   "published": "2026-12-01T23:48:00Z",
-   "fetched": "2026-12-02T21:13:22Z",
-   "image": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/f8a6138e3f4a0d966b7a2e78f22afc8a_2669952_1920x1080.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "124bd93dbbae",
-   "lang": "en",
-   "title": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting.",
-   "titles": {
-    "en": "Crimean Bridge Damage Disrupts Russian Grain Exports, Prompts Arctic Rerouting.",
-    "ro": "Avariile suferite de Podul din Crimeea perturbă exporturile rusești de cereale și determină redirecționarea rutelor către Arctica.",
-    "bg": "Повредата на Кримския мост прекъсва руския износ на зърно и налага промяна на маршрута през Арктика."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3hJZU1UZWdsSURGcnVzalN2UUdpbjU0Z2Y0b2h0d3NiQXNhTExqQ1B4YWRQLUh1LTRxcWVSczZUenc0eFJnMm9nWjdOS2hKY3BwenRkY29lc0pjUHhLQ0VIbHVCTkQyMFdidkMzcUNGMjg1X2VZZ2ZBRHZYcGRVVS1nd2FDc0pwX2R6ODZmbkExODBNUHg2Q21Wc9IBowFBVV95cUxNalZJQUpNQm5Sc2ZOMG1NbWdqaV85RWVIVThJQjQ4QU92ek1HVkExZUw3dXBUQmQwNF9hblBQVHJ6SXA0QlVKbkxoajlwSmFua2V3UDU2YjRXaDBnQ0FtNHk1S25OQzA1RUczSFFIcHVMOW85ZTRCN29scWY1SUxuZG9vR3F1YnVVTTU5QVdYcHVYaDFZbnVScWt3OTEyNHlqZkw0?oc=5",
-   "source": "Ukraine Business News",
-   "published": "2026-12-01T23:19:21Z",
-   "fetched": "2026-12-07T21:05:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "967e88dc87e1",
-   "lang": "ro",
-   "title": "Black Sea Maritime Security Hub va avea sediul la Constanţa, din toamna anului 2028, spune președintele Dan",
-   "titles": {
-    "ro": "Black Sea Maritime Security Hub va avea sediul la Constanţa, din toamna anului 2028, spune președintele Dan",
-    "en": "The Black Sea Maritime Security Hub will be based in Constanța from autumn 2028, says President Dan",
-    "bg": "Центърът за морска сигурност на Черно море ще бъде със седалище в Констанца от есента на 2028 г., заяви президентът Дан"
-   },
-   "summary": "Preşedintele Nicuşor Dan a vorbit la Constanța și despre viitorul Black Sea Maritime Security Hub. Acesta a declarat că sediul definitiv al hub-ului să fie la Constanţa, în toamna anului 2028, scrie N ...",
-   "url": "https://www.ziaruldeiasi.ro/stiri/black-sea-maritime-security-hub-va-avea-sediul-la-constanta-din-toamna-anului-2028-spune-presedintele-dan--1915911.html",
-   "source": "Ziarul de Iași",
-   "published": "2026-12-01T22:32:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://www.bing.com/th?id=ONUT.rW_Zk6Drd9lho7S6IQ-_Vg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rW_Zk6Drd9lho7S6IQ-_Vg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/english/2026/12/02/president-dan-romania-bulgaria-drafting-memorandum-on-sharing-maritime-security-hub-responsibilities--1618649"
-    },
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/english/2026/12/02/president-maritime-security-hub-with-centres-in-constanta-and-varna-will-protect-maritime-coastal-in--1618511"
-    },
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/politica/2026/12/02/x--1618649"
-    },
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/2026/12/02/president-maritime-security-hub-with-centres-in-constanta-and-varna-will-protect-maritime-coastal-in--1618511"
-    },
-    {
-     "source": "AGERPRES",
-     "url": "https://agerpres.ro/politica/2026/12/02/x--1618511"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "92616877555a",
-   "lang": "ro",
-   "title": "Cum a răspuns Nicușor Dan, întrebat despre „cauzele și modul” în care drona ucraineană a ajuns în Portul Constanța acum 6 luni",
-   "titles": {
-    "ro": "Cum a răspuns Nicușor Dan, întrebat despre „cauzele și modul” în care drona ucraineană a ajuns în Portul Constanța acum 6 luni",
-    "en": "How Nicușor Dan responded when asked about “the reasons and the manner” in which the Ukrainian drone ended up in the Port of Constanța six months ago",
-    "bg": "Как отговори Никушор Дан, когато беше попитан за „причините и начина“, по който украинската дрона се е озовала в пристанището на Констанца преди 6 месеца"
-   },
-   "summary": "Preşedintele Nicuşor Dan a fost întrebat miercuri, 2 decembrie, la Constanța, în conferinţa de presă comună cu preşedinta Bulgariei, Iliana Iotova, dacă mai sunt noutăți despre dosarul privind drona u ...",
-   "url": "https://www.libertatea.ro/stiri/cum-a-raspuns-nicusor-dan-intrebat-despre-cauzele-si-modul-in-care-drona-ucraineana-a-ajuns-in-portul-constanta-acum-6-luni-qenj0mr",
-   "source": "Libertatea",
-   "published": "2026-12-01T22:21:00Z",
-   "fetched": "2026-12-02T19:08:15Z",
-   "image": "https://images.libertatea.ro/1/Wmtk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81YjgyYjExOTQwMDExN2E1YmZmZTZhZDRlMjViODBlNi5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FfaDociYEDrHsNG5SIFZwA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4c97ea462afc",
-   "lang": "en",
-   "title": "Black Sea on edge: Two tankers catch fire in Romanian waters, seven sailors missing",
-   "titles": {
-    "en": "Black Sea on edge: Two tankers catch fire in Romanian waters, seven sailors missing",
-    "ro": "Marea Neagră în stare de alertă: două petroliere au luat foc în apele teritoriale române, șapte marinari sunt dați dispăruți",
-    "bg": "Напрежение в Черно море: Два танкера се възпламениха в румънски води, седем моряци са в неизвестност"
-   },
-   "summary": "Two tankers caught fire in Romania’s Black Sea waters, leaving seven sailors missing. The incidents come amid rising threats to commercial shipping linked to the Russia-Ukraine war. Two chemical ...",
-   "url": "https://www.wionews.com/world/black-sea-on-edge-two-tankers-catch-fire-in-romanian-waters-seven-sailors-missing-1792066125337",
-   "source": "wionews",
-   "published": "2026-12-01T22:05:00Z",
-   "fetched": "2026-12-02T21:13:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0cbca9c96aca",
-   "lang": "bg",
-   "title": "Бурното море блокира корабоплаването във Варна, „Кайрос“ остава заседнал край Созопол",
-   "titles": {
-    "bg": "Бурното море блокира корабоплаването във Варна, „Кайрос“ остава заседнал край Созопол"
-   },
-   "summary": "Пристанище Варна продължава да е затворено заради силния вятър, а по Южното Черноморие вълнението достига 5-6 бала. Танкерът „Кайрос“ остава върху скалите край нос Колокита, докато властите търсят реш ...",
-   "url": "https://fakti.bg/bulgaria/1106788-burnoto-more-blokira-koraboplavaneto-vav-varna-kairos-ostava-zasednal-krai-sozopol",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-01T22:03:00Z",
-   "fetched": "2026-12-13T06:11:05Z",
-   "image": "https://www.bing.com/th?id=ONUT.X0ayC6GcBpGUQLM7iyEkkg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.X0ayC6GcBpGUQLM7iyEkkg&pid=News",
-   "topics": [
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
