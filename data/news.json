@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:21:34Z",
+ "updated": "2026-12-13T17:21:27Z",
  "items": [
   {
    "id": "836b63a2a2d3",
@@ -21,7 +21,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "gCaptain",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXpyNVNpb0ZXeXNIbGZGY0drUGRXX1JpTGM4aWdNWk5UQVNsYk5Kc3NtRGFlV0tGSnA4N3F4c1NTdVF1a3YyZU5OM2VaMzlaU0JGWHNFZVJlQWl2Rm1xMWhOTjFMbE5uWVo3RWE4VmJQdEtFSWpkcWFIaE1nM09DY09vS1pleU45?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -132,6 +137,54 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "eb04fcef3a50",
+   "lang": "ro",
+   "title": "România a invitat Portugalia să participe la centrul de securitate maritimă de la Marea Neagră cu ”experiența maritimă pe care dumnealor o au”",
+   "titles": {
+    "ro": "România a invitat Portugalia să participe la centrul de securitate maritimă de la Marea Neagră cu ”experiența maritimă pe care dumnealor o au”"
+   },
+   "summary": "Președintele Nicușor Dan a anunțat duminică, 13 decembrie, la Palatul Cotroceni, că România a invitat Portugalia să participe la viitorul centru de securitate maritimă de la Marea Neagră. Anunțul a fo ...",
+   "url": "https://www.aktual24.ro/romania-a-invitat-portugalia-sa-participe-la-centrul-de-securitate-maritima-de-la-marea-neagra-cu-experienta-maritima-pe-care-dumnealor-o-au/",
+   "source": "Aktual24",
+   "published": "2026-12-13T08:38:00Z",
+   "fetched": "2026-12-13T17:17:12Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEzJTJGMzEyNDczN18zMTI0/NzM3XzIwMjYtMTItMTMtOTQzNy0xLmpw/ZyZoYXNoPTY3MWM3MWNkYmY5OTYxZTlkMTU0N2UzMmI2ZGZmYWNk.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.NLQCu5px8G0FD2haZqi4xw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/presedintele-portugaliei-ajunge-astazi-in-romania-discutii-la-cotroceni-si-vizita-la-trupele-aliate-de-la-caracal-4077275"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "7b714de4a5bd",
+   "lang": "en",
+   "title": "Bulgaria brings Egypt, India into push for Black Sea shipping truce",
+   "titles": {
+    "en": "Bulgaria brings Egypt, India into push for Black Sea shipping truce"
+   },
+   "summary": "Russia rejected Turkey's August moratorium plan and an October safe-passage offer from Turkey, Egypt and IndiaSeven ships were hit in Bulgaria's exclusive economic zone in the ...",
+   "url": "https://www.yahoo.com/news/world/articles/bulgaria-brings-egypt-india-push-153613138.html",
+   "source": "Yahoo",
+   "published": "2026-12-13T07:36:00Z",
+   "fetched": "2026-12-13T17:17:12Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -346,6 +399,10 @@
     {
      "source": "BGNES",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUxucE5ldnVQWXVZV0dnekxCblp1eTZkWVdsTUw0WWhsamd2TldvNlk0MktTZWxsX3pwbDRkSVJWWEV4aEdlZUc2SU9OUmlwUXZLQjdJaWJuOG9aQlFkQnMwT05XbnF0ekxGX3BJSDNxUzc2aFZCODZWaXNLYW85VlhrN0JJOHQtYmwxaVVyeW9vVi1HcmgyeENpclV3Z1Jid256VkhqT05Bckx6MG40?oc=5"
+    },
+    {
+     "source": "Antigua News",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQU9qd08yMVY3WU1Dcm5VSDNjRUZCbTY4RTRvRHUwbDZpY0hKMkVlQkt0clhNU0JVdk9HWnRBSmkzUW16eGd4YU1OT29GQ2tmWkU5azBQVXl1WTJ4dkxORFZod0RMeV9FS1dCXzJFV0tBb2R4Mm1qWUpSeG5PcFItcEVHcHFyQkU?oc=5"
     }
    ],
    "img_tried": true,
@@ -392,6 +449,28 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9de6c7c9e363",
+   "lang": "ro",
+   "title": "Nicușor Dan, discuții cu președintele Portugaliei. România vrea să atragă Portugalia în viitorul hub de securitate de la Marea Neagră",
+   "titles": {
+    "ro": "Nicușor Dan, discuții cu președintele Portugaliei. România vrea să atragă Portugalia în viitorul hub de securitate de la Marea Neagră"
+   },
+   "summary": "Nicușor Dan a discutat cu președintele Portugaliei despre securitatea la Marea Neagră, viitorul hub de securitate, Ucraina și aderarea Republicii Moldova la UE.",
+   "url": "https://www.realitatea.net/stiri/politica/nicusor-dan-discutii-cu-presedintele-portugaliei-romania-vrea-sa-atraga-portugalia-in-viitorul-hub-de-securitate-de-la-marea-neagra-n4ysp9",
+   "source": "Realitatea.NET",
+   "published": "2026-12-12T20:35:00Z",
+   "fetched": "2026-12-13T17:17:12Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/nicusor-dan-profimedia-FTNKW7.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.aTlK6zcOy_mRVT14wbJxwQ&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -593,6 +672,10 @@
     {
      "source": "FROGNEWS",
      "url": "https://frognews.bg/novini/rusiia-atakuva-dronove-tri-tovarni-koraba-cherno-more-krai-odesa.html"
+    },
+    {
+     "source": "Frognews",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmRGUEk4Y1V6aFB4Mmh5OTBQalZRSXZKMW5XSnRnazFYMlAxMFRDWUtKMXhOd21mRFhja196VFFUc3VIeGxfUDRjNmwzekRFSktOQk9uaS1TZTdwbmZTamhKeU9ST090UmQ0ekJPSEFMbVVPdUJRUW9WTkczMl9YN2JuUjhKNXlTVVZ6aHp1NVAwb0lXUHZLVEZURFE?oc=5"
     }
    ],
    "img_tried": true,
@@ -1232,6 +1315,28 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "104cbf4e352f",
+   "lang": "en",
+   "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
+   "titles": {
+    "en": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUZiY3ctX2pCRVZSWlk0TDdSckNBTVlTRTBzcC1FSllsZjU2cE1mdWJfY1dBRUk0UUZMSjNGbldzbmpvOW1yb2xHX1pQWFVXaF92ZzM2d0RnTlVQS2huZEZoQVhXMmlZME1xRl8wd1RNOTNkN2Z1V0lfa05sZTdORDFrOUo1UkVNT0RReDVQRXNGQjRISzhCbU5IdnVRZ0V6Z2k0NUJiREFiSkRh?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-11T08:00:00Z",
+   "fetched": "2026-12-13T17:17:12Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10190,7 +10295,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Wall-Street.ro",
+     "url": "https://www.wall-street.ro/articol/politica/nicusor-dan-despre-atacurile-cu-drone-de-la-marea-neagra-zeci-atribuite.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10890,120 +11000,6 @@
      "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "a00c0518d75d",
-   "lang": "en",
-   "title": "Russian grain exports: Baltic ports handle 65 percent of volumes amid Black Sea restrictions",
-   "titles": {
-    "en": "Russian grain exports: Baltic ports handle 65 percent of volumes amid Black Sea restrictions",
-    "ro": "Exporturile rusești de cereale: porturile baltice gestionează 65% din volume pe fondul restricțiilor din Marea Neagră",
-    "bg": "Руски износ на зърно: Пристанищата в Балтийско море обработват 65 процента от обемите на фона на ограниченията в Черно море"
-   },
-   "summary": "Discover how the shift from Black Sea to Baltic ports created a massive infrastructure bottleneck and why Latvia faces a 1.6 billion euro economic dilemma.",
-   "url": "https://pravdareport.com/news/business/175259-baltic-grain-export-bottleneck-latvia/",
-   "source": "PravdaReport",
-   "published": "2026-12-02T04:36:00Z",
-   "fetched": "2026-12-02T13:43:50Z",
-   "image": "https://pravdareport.com/image/preview/article/2/5/9/175259_amp.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "436b60701c7b",
-   "lang": "en",
-   "title": "Bulgaria rules out covering Black Sea war-risk insurance costs",
-   "titles": {
-    "en": "Bulgaria rules out covering Black Sea war-risk insurance costs",
-    "ro": "Bulgaria exclude acoperirea costurilor asigurării împotriva riscurilor de război din Marea Neagră",
-    "bg": "България изключва възможността да поеме разходите за застраховка срещу военни рискове в Черно море"
-   },
-   "summary": "Since September, the London insurance market’s designated war-risk area has covered almost the entire Black Sea, excluding Bulgarian, Romanian, Turkish and Georgian territorial waters. Ships can reach ...",
-   "url": "https://www.rapporteur.com/news/bulgaria-rules-out-covering-black-sea-war-risk-insurance-costs/",
-   "source": "rapporteur.com",
-   "published": "2026-12-02T04:00:00Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "insurance",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "www.businessinsurance.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWRfUmdFbl96cHFtN2pfcHU0djgwN2xxQm05Q3NuNnpDOFFWN1ppaFdtUjlSSFBaYlVoQkJGQXJickg1YnR2cFVLNEdKWENDR3g4aHNmb0hfaGJfdzhjOXBHc2I2RUY4czR6b0N0STRJRFROakxiN05CTVJ2MmdFQ2pTOVp4QncyU2c5d21qcW5KQ0R2OXp2N3Z3?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9b475860ab99",
-   "lang": "ro",
-   "title": "România cere NATO să mențină Marea Neagră pe agenda de securitate. Patru priorități anunțate de Dan Neculăescu",
-   "titles": {
-    "ro": "România cere NATO să mențină Marea Neagră pe agenda de securitate. Patru priorități anunțate de Dan Neculăescu",
-    "en": "Romania calls on NATO to keep the Black Sea on the security agenda. Four priorities announced by Dan Neculăescu",
-    "bg": "Румъния призовава НАТО да запази Черно море в дневния ред по въпросите на сигурността. Четири приоритета, обявени от Дан Некулаеску"
-   },
-   "summary": "România urmărește consolidarea securității în regiunea Mării Negre și menținerea sprijinului pentru Ucraina, în contextul amenințărilor regionale. Ministrul de Externe, Dan Neculăescu, a prezentat pat ...",
-   "url": "https://www.mediafax.ro/politic/romania-cere-nato-sa-mentina-marea-neagra-pe-agenda-de-securitate-patru-prioritati-anuntate-de-dan-neculaescu-23853095",
-   "source": "Mediafax",
-   "published": "2026-12-02T03:42:00Z",
-   "fetched": "2026-12-02T13:15:58Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169121-mediafax_foto-alexandru_nechez-1-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eu7IRpJCKBrIi63DUZrZuw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://evz.ro/romania-cere-nato-sa-pastreze-marea-neagra-printre-prioritatile-de-securitate-cele-patru-obiective-prezentate-de-dan-neculaescu.html"
-    },
-    {
-     "source": "BURSA",
-     "url": "https://www.bursa.ro/dan-neculaescu-romania-va-beneficia-de-sprijin-aliat-suplimentar-pentru-securitatea-la-marea-neagra-28452166"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f318134ebc8e",
-   "lang": "en",
-   "title": "EU wheat higher on Chicago bounce and fading Black Sea hopes",
-   "titles": {
-    "en": "EU wheat higher on Chicago bounce and fading Black Sea hopes",
-    "ro": "Prețul grâului din UE a crescut pe fondul revenirii pieței de la Chicago și al speranțelor din ce în ce mai slabe legate de regiunea Mării Negre",
-    "bg": "Цените на пшеницата в ЕС се повишиха на фона на възстановяването на пазара в Чикаго и избледняващите надежди за Черноморието"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjV0bFlzUUhsQmZvYWVVNEd2ZlhSZFlmWDEzbk42RWxCWHN0eXM5LUFpZE1GQllobDNkdTc5X3dpdXZnNnFScVdLT2otNm4xN25iV0UzSzd4OE1ZUEZuVkEyVWppTVVUUVhjQnV3REhXUWVObDR3Mi1MMGFfYUhfaHRDT2R0TWRuSWJwX3FfZUtVR0pOVHVmWTBiX2NUdWs1V1VaNThodHo?oc=5",
-   "source": "Marine News Magazine",
-   "published": "2026-12-02T03:28:47Z",
-   "fetched": "2026-12-02T21:13:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
