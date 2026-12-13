@@ -2944,6 +2944,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-13T07:51:16Z",
+   "dir": "out",
+   "mmsi": "636018294",
+   "imo": "9249180",
+   "name": "NEW FRIENDSHIP",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

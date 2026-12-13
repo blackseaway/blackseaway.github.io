@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-13T06:15:19Z",
+ "updated": "2026-12-13T07:51:33Z",
  "items": [
+  {
+   "id": "35b038d2a470",
+   "lang": "bg",
+   "title": "Пет атаки с дронове срещу два кораба в Черно море - Maritime.bg",
+   "titles": {
+    "bg": "Пет атаки с дронове срещу два кораба в Черно море - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2SVp5S0R5cGYwck1SOWgyWkZKa3ZMeG5WdWpUTUsyOGRua3pVbGsyeS1wWndzRGF6VFk5R3FYZGlKMzBTVkE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-13T05:46:27Z",
+   "fetched": "2026-12-13T07:47:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "237de28a2364",
+   "lang": "ro",
+   "title": "Port Constanta",
+   "titles": {
+    "ro": "Port Constanta"
+   },
+   "summary": "Portul Constanța va folosi, începând cu 28 iulie, două sisteme maritime autonome capabile să supravegheze atât suprafața apei, cât și zonele subacvatice. Echipamentele Triton vor fi ...",
+   "url": "https://ziare.com/port-constanta/",
+   "source": "Ziare.com",
+   "published": "2026-12-12T23:47:00Z",
+   "fetched": "2026-12-13T07:47:28Z",
+   "image": "https://www.bing.com/th?id=ONUT.MhitykRE9-WTA9BiPY6fFQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MhitykRE9-WTA9BiPY6fFQ&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "fe7141968493",
    "lang": "en",
@@ -46,6 +92,62 @@
     "constanta"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "830ab20e5f96",
+   "lang": "bg",
+   "title": "Москва твърди, че е поразила три кораба и енергийни обекти в Украйна",
+   "titles": {
+    "bg": "Москва твърди, че е поразила три кораба и енергийни обекти в Украйна"
+   },
+   "summary": "Москва съобщи за удари по три кораба край Одеса, предприятие в Черниговска област и подстанции в две области на Украйна.",
+   "url": "https://paragraf.bg/moskva-tvardi-che-e-porazila-tri-koraba-i-energijni-obekti-v-ukrajna/",
+   "source": "paragraf",
+   "published": "2026-12-12T11:37:00Z",
+   "fetched": "2026-12-13T07:47:28Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1797147547182299.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.a5Nvs0jfXza-xh2gNvRVhQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d84190994e0a",
+   "lang": "bg",
+   "title": "Русия съобщи за удари по украинска ТЕЦ и товарен кораб",
+   "titles": {
+    "bg": "Русия съобщи за удари по украинска ТЕЦ и товарен кораб"
+   },
+   "summary": "Москва твърди, че са поразени и подстанция в Ровенска област и кораб край Одеса. Във Финския залив е атакуван друг товарен кораб, съобщи руски губернатор ...",
+   "url": "https://fakti.bg/world/1110706-rusia-saobshti-za-udari-po-ukrainska-tec-i-tovaren-korab",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-12T10:42:00Z",
+   "fetched": "2026-12-13T07:47:28Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/6e2/rusia-saobshti-za-udari-po-ukrainska-tec-i-tovaren-korab-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.dH-kuweVWpdORSg5N7p8DQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa",
+    "gulf-of-finland"
+   ],
+   "also": [
+    {
+     "source": "Стандарт нюз",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGxPTmlpSnJMR1JwN0lXUTRDMllhZHM0WUkxSnR0OVZKVnpvUE5lNXFJc1VHWEU3WXE5SWFnMllzMldGUnFjbzRFYWgzeXhMcVNWSWpmTTh6a3QyRmZ3WE9jZkxPOGZhOWhzM2FJcUprRkpvbTFud3o4QnA0TmRJLUJWblYwWnZZb0w2RTJwMERUUkVRUjlPMzJZZTRIWnV4a0xwbUQ5S20tMnoyOGh3M0IwOGR5YkhUX0E?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -11007,119 +11109,6 @@
    ],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "62c4b603d237",
-   "lang": "bg",
-   "title": "76 петролни разлива в изключителната икономическа зона на България в Черно море за 1 г.",
-   "titles": {
-    "bg": "76 петролни разлива в изключителната икономическа зона на България в Черно море за 1 г.",
-    "en": "76 oil spills in Bulgaria’s exclusive economic zone in the Black Sea over the course of one year",
-    "ro": "76 de deversări de petrol în zona economică exclusivă a Bulgariei din Marea Neagră într-un an."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX05RZVhTazFOaWZ4aTJla0dxdmNlYXRjZWhfb1ROZWViTnN3WkotT3pUNlkxMDFiLUFGa25QVzhYX0E3MkVwMmVUSkxIeUdsMVc3QnV4c0VpdkswV2hWbnk4d2NEWlY0a1BVODFTT2lhd0lJTjI5QXpvOVc2Zlo0M29fOV9zMmkwQWI5QzBHMWNtVk9wTUVvc1FNN01ycmotRUJNUkFQTWR5bXp3VGlsdWE1RQ?oc=5",
-   "source": "Обективно",
-   "published": "2026-12-01T18:48:10Z",
-   "fetched": "2026-12-01T20:07:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Mediamall",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1lkcVFqR0J2Q0pUaDB6UEw4cFVXU2FKcmFsMHlKRXJkb1N0SFRVT2VRQS10STQwY2lYVVRSM3F1VUJvSWs4b3lVelhBTlJNY1JvM0VVLXhmV05XWWlsWFQxMVk4cG5TTUF3X05hR2JNc0s2YWQ5OW15dTFUZTdiVUVvbFlFbC1mZkJFZDQtWDVveFRSS3hSZ0lBSFFWUmZXQUM3SXduTjBkMnBZbjNDVDJCRnI3dG5xYzJaSDBnR3VCUWhXOHljbm02SFBMdkhsdm92RlRsVQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "f8781078ec00",
-   "lang": "bg",
-   "title": "Екипаж на вертолет „Кугър“ спаси 31 души от два поразени кораба в Черно море",
-   "titles": {
-    "bg": "Екипаж на вертолет „Кугър“ спаси 31 души от два поразени кораба в Черно море",
-    "en": "A crew on a ‘Cougar’ helicopter rescued 31 people from two stricken ships in the Black Sea",
-    "ro": "Echipajul unui elicopter „Cougar” a salvat 31 de persoane de pe două nave avariate în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3RQRi1BRS05cno0NllGWHV0V09CdWprQ0tmZHRtSWlLd3dWcUNIVTVJRUNkY2d5b3h2Tk5WMW1LelE1ZXdfS3BPNE15RUZwRnFMa0lCSVRHcFNkVnJ2NlI3Q19ISUVwRmxRS2xmN3VaMlNyVjJEZ0xRYkl0bjZzMEMtbGhGLWxCUHd6Rk8yVDR4UWozTUVNVHVwdVljUUxpV00tSkpua0x4UdIBrwFBVV95cUxQeUpiUkNRdzZzY3loUXRsS0RrcVBiN1JtbU9MU1RRUnhxMG5OcTlLazZQVHpjOENFTUtEYnZXUVA3UldXSTFrOWNfYTFsS0RadDh6eV80LUlCamI5Y3JPdUt3bHJUeDdtSFJaSG04c0VrY1k2ZDRRcGEyXzcySzBzV29CRWhUS0pBdG5JWjZBRHRUZTJqQkNtTTJBNVdpLTFfZ1NNcVd1WTdNS2dDTno4?oc=5",
-   "source": "BurgasMedia",
-   "published": "2026-12-01T18:39:45Z",
-   "fetched": "2026-12-02T04:34:15Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0a280aef1057",
-   "lang": "en",
-   "title": "Dry cargo vessel ALYA BEREN, carrying Ukrainian grain, ran aground near Istanbul; efforts to rescue crew are ongoing. PHOTO",
-   "titles": {
-    "en": "Dry cargo vessel ALYA BEREN, carrying Ukrainian grain, ran aground near Istanbul; efforts to rescue crew are ongoing. PHOTO",
-    "ro": "Nava de marfă uscată ALYA BEREN, care transporta cereale din Ucraina, s-a eșuat în apropiere de Istanbul; operațiunile de salvare a echipajului sunt în curs de desfășurare. FOTO",
-    "bg": "Корабът за сухи товари „АЛЯ БЕРЕН“, превозващ украинско зърно, се заседна край Истанбул; продължават усилията за спасяване на екипажа. СНИМКА"
-   },
-   "summary": "The dry cargo vessel ALYA BEREN, which was sailing from Izmail to Italy, ran aground due to a storm and is taking on water. There are 10 seafarers on board.",
-   "url": "https://censor.net/en/news/4036663/dry-cargo-vessel-alya-beren-carrying-ukrainian-grain-ran-aground-near-istanbul-efforts-to-rescue",
-   "source": "Censor.NET",
-   "published": "2026-12-01T18:12:00Z",
-   "fetched": "2026-12-02T13:43:50Z",
-   "image": "https://images.cnscdn.com/b/3/3/6/b336b942f5d03a2dabee609f9500f2b8/1200x630.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-Xx2xNmsmEXO_lITz_yF1Q&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "izmail"
-   ],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/alya-beren-grain-ship-aground-istanbul-grain-ship-alya-beren-aground-istanbul-bo/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "37cd8055d40e",
-   "lang": "bg",
-   "title": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
-   "titles": {
-    "bg": "Бурното море изтласка край брега близо до Истанбул все още неидентифициран преобърнат кораб",
-    "en": "Rough seas have washed up an as yet unidentified capsized ship on the shore near Istanbul",
-    "ro": "Marea agitată a împins spre țărm, în apropiere de Istanbul, o navă răsturnată, încă neidentificată"
-   },
-   "summary": "Кораб, за който се предполага, че се е преобърнал в Черно море заради буря, е изхвърлен на брега в района на Караджакьой, община Чаталджа в Истанбул, намиращ се в европейската част на Турция, съобщи агенция ИХА. Предполага се, че плавателният съд може да е някой от танкерите за гориво, поразени по…",
-   "url": "https://www.bta.bg/bg/news/balkans/1258764-burnoto-more-iztlaska-kray-brega-blizo-do-istanbul-vse-oshte-neidentifitsiran-pr",
-   "source": "БТА",
-   "published": "2026-12-01T17:28:12Z",
-   "fetched": "2026-12-01T18:05:23Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "NewsPoint.bg",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2c1bFBTY2tzT21CcHNrSHhVdWhfMHZCeENYaWZfMnd6bmZ1MGZvakJ5XzRtVFpHU2JOTG83ZHk4V0VSMnA2bUo0akg1LVgxNXNKMkg0Q1N4Y2NRLVZBQTVSYzdGc0NCZ0JTalc2S2kzcG5XYUxpZzh3bEtiLWhMWEIybUszREZ2VC1majdjLVVSUEFXVmtr?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
