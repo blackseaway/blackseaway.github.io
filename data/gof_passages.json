@@ -2891,6 +2891,15 @@
    "name": "AMBROSIA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-13T01:58:22Z",
+   "dir": "in",
+   "mmsi": "273458830",
+   "imo": "8033089",
+   "name": "SGV-FLOT",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
