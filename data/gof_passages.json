@@ -2931,6 +2931,19 @@
    "name": "IRMGARD",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-13T06:15:40Z",
+   "dir": "out",
+   "mmsi": "636015291",
+   "imo": "9568225",
+   "name": "RONGHE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
