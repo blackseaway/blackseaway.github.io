@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T07:51:33Z",
+ "updated": "2026-12-13T08:09:07Z",
  "items": [
+  {
+   "id": "c0c9ee935b42",
+   "lang": "en",
+   "title": "Russia says it struck three cargo ships near Ukraine’s Odesa",
+   "titles": {
+    "en": "Russia says it struck three cargo ships near Ukraine’s Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEw2endpSG5XZmZpQVBTV3ZLTTY3ck1DSndTTFdDNWVyaHVBYTR6ZTZHaWY2dmxJZHZoTm9tZ2tya0lKQmZlaExxRXczOUpCcTBwcjJxbWdrdHdCSWxsbHRNMWRHUHlvQnFTWVpRY1RzZVBIT21oYnpac2c0Y3dLM2FkVlZERGg2bzdiRU5qWm1QLXhkUUR4OTBLbXFZVnRWNHpJQWU5LTlZenFmYUN4LTY4UkJsWWF4a1NLUDNjdVRTdw?oc=5",
+   "source": "Internazionale",
+   "published": "2026-12-13T07:38:58Z",
+   "fetched": "2026-12-13T08:05:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "35b038d2a470",
    "lang": "bg",
@@ -146,6 +170,10 @@
     {
      "source": "Стандарт нюз",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGxPTmlpSnJMR1JwN0lXUTRDMllhZHM0WUkxSnR0OVZKVnpvUE5lNXFJc1VHWEU3WXE5SWFnMllzMldGUnFjbzRFYWgzeXhMcVNWSWpmTTh6a3QyRmZ3WE9jZkxPOGZhOWhzM2FJcUprRkpvbTFud3o4QnA0TmRJLUJWblYwWnZZb0w2RTJwMERUUkVRUjlPMzJZZTRIWnV4a0xwbUQ5S20tMnoyOGh3M0IwOGR5YkhUX0E?oc=5"
+    },
+    {
+     "source": "standartnews.com",
+     "url": "https://www.standartnews.com/svyat/noshtna-ataka-kray-odesa-moskva-saobshti-za-udari-po-tri-tovarni-koraba-656220.html"
     }
    ],
    "img_tried": true,
@@ -11071,42 +11099,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6eacb484565e",
-   "lang": "ro",
-   "title": "Moscova refuză armistițiul în Marea Neagră după atacul asupra podului din Crimeea. Propunerea Kievului, „sortită eșecului”",
-   "titles": {
-    "ro": "Moscova refuză armistițiul în Marea Neagră după atacul asupra podului din Crimeea. Propunerea Kievului, „sortită eșecului”",
-    "en": "Moscow rejects a ceasefire in the Black Sea following the attack on the Crimean bridge. Kyiv’s proposal is “doomed to failure”",
-    "bg": "Москва отхвърля примирието в Черно море след атаката срещу моста в Крим. Предложението на Киев е „обречено на провал“"
-   },
-   "summary": "Rusia a respins propunerea Ucrainei privind o încetare a focului în Marea Neagră, inițiativă prin care Kievul urmărește să faciliteze exporturile de produse alimentare. Moscova invocă atacurile ucrain ...",
-   "url": "https://ziare.com/armistitiu-rusia-ucraina/marea-neagra-maria-zaharova-2051243",
-   "source": "Ziare.com",
-   "published": "2026-12-01T19:06:00Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "https://s2.ziareromania.ro/?mmid=f16a056b3e7005bc7b",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tCFNzKGGq_HlqHP9ZceHmw&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGc4dEVuVUFjWXJFZVh5YkpXZnM5Z2Vhakh5RVZOSTdJZk5Jdlg4WWRxS2k1TTJyekFZVXE1ZXBUZ3lqNjdvSEpUc1JTQWxMRVVBQzFCYmJIaHROb0FmcDhhZVg4QTNjNDE5TzdFLWlLa3ExZUIwQlhMeUNTbmJBeHNxMDlidVJZOERrUU5ZUS1SOXJ2eWJJYTcwN1dfV1FRQkEyM3A2NUtGYnUxXzVSckhnUGJObnZpU19nWlgtenFhMTJIcmVpRkJwVmdVcGstNnZJQ3VZTEF5Y05p?oc=5"
-    },
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/sibiha-nu-a-inteles-reactia-moscovei-la-propunerea-ucrainei-pentru-un-armistitiu-in-marea-neagra-4062253"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
