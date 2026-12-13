@@ -2864,6 +2864,33 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-13T00:17:37Z",
+   "dir": "in",
+   "mmsi": "631010148",
+   "imo": "9213313",
+   "name": "NOVAM",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-13T00:17:38Z",
+   "dir": "in",
+   "mmsi": "372781000",
+   "imo": "9250141",
+   "name": "LING DAO",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-13T00:17:41Z",
+   "dir": "in",
+   "mmsi": "309368000",
+   "imo": "9301029",
+   "name": "AMBROSIA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

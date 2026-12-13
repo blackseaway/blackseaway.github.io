@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-12T22:33:23Z",
+ "updated": "2026-12-13T00:17:31Z",
  "items": [
+  {
+   "id": "fe7141968493",
+   "lang": "en",
+   "title": "The end for the 274-meter oil tanker stranded for a year in the Black Sea.",
+   "titles": {
+    "en": "The end for the 274-meter oil tanker stranded for a year in the Black Sea."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHJVM25RZ1REZXh1ZUwzYTRJWG9Da2gtbFRrdHpnVFFzWWp5LWpyLUhvbFdtUFNrdVA5eGU2MFlmUzNOTl9mYXlScXVNVy03eFdMejFsMGJQc1gxZUYyeTI0b1N4M18tN0xnM3lMdy1JbE4walN4eklhQjBQZXVPNGgtQlBOUEZteFdKRXZrMXRJV3gwdmF2dHVnaUtoN2s?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-12T23:31:57Z",
+   "fetched": "2026-12-13T00:13:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "299827a7d3bf",
    "lang": "ro",
@@ -1311,32 +1332,6 @@
    "img_checked": true
   },
   {
-   "id": "3a5f492424d8",
-   "lang": "en",
-   "title": "Over 200 Turkish-linked ships hit in Black Sea: Russian envoy",
-   "titles": {
-    "en": "Over 200 Turkish-linked ships hit in Black Sea: Russian envoy"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXM0UHMwd25GZ1RnMkVIam1zUnlPcnVzYWN0ZzZDSGVTWHJIRi1FbEJ5T2dFSGdWRHpUNm5oZ0tkTnZXUWhxMC11RzRfc2Q1bmFYT3VQOUpHOF9SUHFBM0hIN013VGZDMERrdHJpY0J4RXd2N2ZydFRtZlY4MHVxaFhxOTMxX2xQWElKRTBuYnNRSjd3aTVtd1VMb2hFSmZCTG0w?oc=5",
-   "source": "Hürriyet Daily News",
-   "published": "2026-12-10T10:25:34Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Türkiye Today",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnlvdVJ5azdESFhuakhOczVMdGtLVWFJbG80ckVkUXV2VnRodFFYazY1Y25rX3NoNjh5d0JNQzZBTUNEb1NnY0ZTU2hDZTIyRXdXdkhWUHhuNjVHUnp2b1BEOTVIclBvZ3FoQWhpTi1nRnBCeHplb0xGQUdYd1dYWkNCaVJBUXUwdTNvSEJtRHRYWW04bmxQd0tPMHFTMnYzdFFUNTZ0Z2JoR04zMDI4UU83eWF0QQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "637f57a95253",
    "lang": "en",
    "title": "Ukraine pounds naval base, grain terminals at Russia’s Black Sea port of Novorossiysk",
@@ -1690,6 +1685,38 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9590f389e5ab",
+   "lang": "en",
+   "title": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim",
+   "titles": {
+    "en": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim"
+   },
+   "summary": "Russia's envoy claims that more than 200 Turkish-linked ships were hit in Black Sea attacks, citing the Turkish Chamber of Shipping, and blames Kyiv ...",
+   "url": "https://www.turkiyetoday.com/world/more-than-200-turkish-ships-hit-in-black-sea-attacks-russias-envoy-claim-3234244",
+   "source": "Türkiye Today",
+   "published": "2026-12-10T06:28:00Z",
+   "fetched": "2026-12-13T00:13:25Z",
+   "image": "https://img.turkiyetoday.com/images/2026/12/10/more-than-200-turkish-ships-hit-in-black-sea-attacks-russias-envoy-claim-3234244_20261210141521.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Hürriyet Daily News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXM0UHMwd25GZ1RnMkVIam1zUnlPcnVzYWN0ZzZDSGVTWHJIRi1FbEJ5T2dFSGdWRHpUNm5oZ0tkTnZXUWhxMC11RzRfc2Q1bmFYT3VQOUpHOF9SUHFBM0hIN013VGZDMERrdHJpY0J4RXd2N2ZydFRtZlY4MHVxaFhxOTMxX2xQWElKRTBuYnNRSjd3aTVtd1VMb2hFSmZCTG0w?oc=5"
+    },
+    {
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnlvdVJ5azdESFhuakhOczVMdGtLVWFJbG80ckVkUXV2VnRodFFYazY1Y25rX3NoNjh5d0JNQzZBTUNEb1NnY0ZTU2hDZTIyRXdXdkhWUHhuNjVHUnp2b1BEOTVIclBvZ3FoQWhpTi1nRnBCeHplb0xGQUdYd1dYWkNCaVJBUXUwdTNvSEJtRHRYWW04bmxQd0tPMHFTMnYzdFFUNTZ0Z2JoR04zMDI4UU83eWF0QQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -11101,42 +11128,6 @@
     {
      "source": "ФАКТИ.БГ",
      "url": "https://fakti.bg/bulgaria/1106788-burnoto-more-blokira-koraboplavaneto-vav-varna-kairos-ostava-zasednal-krai-sozopol"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "546be07c73ed",
-   "lang": "bg",
-   "title": "Кораб за генерални товари заседна в Черно море край Истанбул",
-   "titles": {
-    "bg": "Кораб за генерални товари заседна в Черно море край Истанбул",
-    "en": "A general cargo ship has run aground in the Black Sea off the coast of Istanbul",
-    "ro": "O navă de marfă generală s-a împotmolit în Marea Neagră, în apropiere de Istanbul"
-   },
-   "summary": "В България бурното море доведе до засядането на танкера „Кайрос“ край Созопол на 28 ноември. Корабът, който е бил на котва в Бургаския залив, започнал да дрейфува, след като котвата му не успяла да го ...",
-   "url": "https://times.bg/2026/12/02/%d0%ba%d0%be%d1%80%d0%b0%d0%b1-%d0%b7%d0%b0-%d0%b3%d0%b5%d0%bd%d0%b5%d1%80%d0%b0%d0%bb%d0%bd%d0%b8-%d1%82%d0%be%d0%b2%d0%b0%d1%80%d0%b8-%d0%b7%d0%b0%d1%81%d0%b5%d0%b4%d0%bd%d0%b0-%d0%b2-%d1%87%d0%b5/",
-   "source": "times.bg",
-   "published": "2026-12-01T16:00:00Z",
-   "fetched": "2026-12-02T10:41:18Z",
-   "image": "https://times.bg/wp-content/uploads/2026/12/orig-orig-tovaren-korab.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.DNvIGdqTK_kO59JCoKS6tA&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "burgas"
-   ],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wTWpjck12NjU3NzJ0QWtuc3NYeE9CekZuUmZlWkZ2VVplNXVxZEcwU3lPRUE4TFJJbmhPb0FtN1dKamtqRUE?oc=5"
-    },
-    {
-     "source": "marica.bg",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlZnNUcwOTQwZGFkdk55dVNCZFY5a0tMdlgwUS1uVDgyOUx6bEZEQnBlcWVXZlVLSHl2VmJvVWwxZkNJQ0VPWE1zVGNuVlBwamZDRTNUbHRfYkpuOGZ0RU1BSVNXLWVCWkp6UXo0N1B2VlRqblRjLVNlNVA1eUpTaDZuZVRvUnBaQkRxTDJ5Qk9yOVU4V0ZpTFpDalJHWnppX0RaaHRJX3RKNVdxNVFIMldmYjc4TlN0N0HSAb8BQVVfeXFMUG9FbDYzRWk1OUgxVjhjN3hnSEcyblIydHdydEdvUlltaUZBZGNaOTA1clQwN1ZRMXJHYnJZUm5obGhXcHhDUjRjcUFiZThkNktxZklKZVRpTjRMaFpZbWFjNlFObjVXa3hEVGhiYWpaSEFnOWp3UktqYkwtTXhJbThtM0xESno5azJWeEZ2MFhRU3ZwZVZaa05ZSzJNbFFHX3hhYWFSZnZpejNMZC1yWnVRODVHY3k3N2pycnY5NTg?oc=5"
     }
    ],
    "img_tried": true,
