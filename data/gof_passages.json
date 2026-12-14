@@ -3190,6 +3190,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-14T18:33:39Z",
+   "dir": "out",
+   "mmsi": "275541000",
+   "imo": "9170420",
+   "name": "MERSEY",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

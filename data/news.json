@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:50:49Z",
+ "updated": "2026-12-14T18:33:27Z",
  "items": [
   {
    "id": "0682717c8edd",
@@ -183,6 +183,28 @@
    "img_checked": true
   },
   {
+   "id": "4ca950fdd7dc",
+   "lang": "en",
+   "title": "Drones Strike Vessels Mira and Aurelia in Black Sea, Leaving Crew Injured",
+   "titles": {
+    "en": "Drones Strike Vessels Mira and Aurelia in Black Sea, Leaving Crew Injured"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUZiS19pYnhfQlNUc1VJWU91MkN3emdfcm9GeFlkMEFFOEVxYWdrX2J5R01IMUxNcG1zaEtMTlpfQkdSRVJrcWZ6dXllR215aTkxRFFzaUJRSmZsb0d6ZlBHTFJlbFdXelNFTS1rSl9yM2k2aUJGcmxLVHlRQmhBaGZ2bGFDM3dyc1hCbnlwWlRZWWNsZDJlVTkwekZ2Ry1DQTBCQnpCQzZyYkZvc0w0aXlaX3pmcDh2T2hR?oc=5",
+   "source": "Data Portuaria",
+   "published": "2026-12-14T09:35:20Z",
+   "fetched": "2026-12-14T18:29:46Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "ef3cb612c1b4",
    "lang": "bg",
    "title": "Екоминистерството ще следи извънредно за замърсявания по Дунав заради взрива в Сърбия",
@@ -203,6 +225,50 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "bbd15eadeb6a",
+   "lang": "bg",
+   "title": "site.btaТоварен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе",
+   "titles": {
+    "bg": "site.btaТоварен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе"
+   },
+   "summary": "Товарен кораб, за който се съобщава, че е бил поразен от дронове край руското черноморско пристанище Туапсе преди осем дни, е бил отнесен от бурното море и е заседнал в района на градчето Фъндъклъ в с ...",
+   "url": "https://www.bta.bg/bg/news/balkans/1267171-tovaren-korab-udaren-ot-dronove-v-cherno-more-zasedna-kray-iztochniya-turski-o",
+   "source": "БТА",
+   "published": "2026-12-14T08:53:00Z",
+   "fetched": "2026-12-14T18:29:46Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "chornomorsk",
+    "tuapse"
+   ],
+   "also": [
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1111212-dronove-udariha-tovaren-korab-zasednal-krai-rize"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24103805"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.bg/disasters/udaren-ot-dronove-tovaren-korab-zasedna-kray-turskiya-bryag-na-cherno-more.html"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSjFDeHpIT2Y0cFl2eXhLNmp5ZVFJSDhueG1YVVVqeTl0Z0dLdG5YZW9FNG9saUNubG5kNHpCTFc5d3NYSFVYSThWMkNHcjhDZEgzRGowTkVfQWoxRkFBMWVEbkh5b0tsLUxXU0tma2p0SlAyZW9DOUF4ZmNDa1lCUjRBZ0pmUjlpWl9OdUYtdDlsOEhCeG5BVVVsMTNFMVdLX2xYaEdMNTBxWm9RTGNVTGZRU2c3ZjBlYTh1NjVKQ3ZmR3Ux?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -727,7 +793,12 @@
     "constanta",
     "varna"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "eurocom",
+     "url": "https://eurocom.bg/2026/12/14/rumen-radev-balgariya-i-rumaniya-ne-podkrepyat-udarite-v-cherno-more/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1270,6 +1341,14 @@
     {
      "source": "newsquawk",
      "url": "https://www.newsquawk.com/headlines/russia-struck-two-black-sea-cargo-ships-ifx-reports"
+    },
+    {
+     "source": "newsquawk",
+     "url": "https://newsquawk.com/headlines/russia-struck-two-black-sea-cargo-ships-ifx-reports"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGpkTU9SdzNRN2NHSmtnWklNbThBZGZmQkhoOFhxdGxzM09QVTR3S3VCSzREWk51NHNvUFpBRXhIUmpQZWdJWktobk0zdHdEeEtzR1d1VnVrd1ZHbXRNdElZbUVhN2dXNmRDYWN5aVdMeDhlOEZ5aVpMWVQxNWtnWHA1VWQ2UTZMdHdjenlTb1MxV0hlV1VUUldMRVBLRjhVNmpTNUl6Q3E0bnMxUDdUbA?oc=5"
     }
    ],
    "img_tried": true,
@@ -9341,6 +9420,34 @@
    "img_checked": true
   },
   {
+   "id": "7b514799d5c3",
+   "lang": "en",
+   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
+   "titles": {
+    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
+   },
+   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
+   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
+   "source": "Stéphane Larue",
+   "published": "2026-12-04T04:08:00Z",
+   "fetched": "2026-12-14T18:29:46Z",
+   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10759,87 +10866,6 @@
      "url": "https://news.sky.com/story/russia-ukraine-war-latest-kremlin-may-take-formal-control-of-wagner-putin-somewhat-weakened-by-armed-rebellion-says-trump-12541713"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "939f339fedcc",
-   "lang": "en",
-   "title": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
-   "titles": {
-    "en": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
-    "ro": "Ucraina lansează sute de drone asupra Rusiei, în timp ce Moscova atacă nave din Marea Neagră",
-    "bg": "Украйна изстрелва стотици дронове срещу Русия, докато Москва нанася удари по кораби в Черно море"
-   },
-   "summary": "Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to Odesa.",
-   "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-   "source": "France 24",
-   "published": "2026-12-03T00:01:00Z",
-   "fetched": "2026-12-03T08:33:19Z",
-   "image": "https://s.france24.com/media/display/e4d5046c-eee3-11f1-997b-7347ce762d59/w:1280/p:16x9/2026-12-02T192212Z-1533694947-RC2QZOADLAGP-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QyQNVmaVHlQe1JTnN63CgA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b6a5aeb4967b",
-   "lang": "en",
-   "title": "Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and security in the Black Sea",
-   "titles": {
-    "en": "Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and security in the Black Sea",
-    "ro": "Sybiga și Kallas au discutat despre aderarea Ucrainei la UE, asistența militară și securitatea în Marea Neagră",
-    "bg": "Сибига и Калас обсъдиха присъединяването на Украйна към ЕС, военната помощ и сигурността в Черно море"
-   },
-   "summary": "Politics ✎ Sybiga and Kallas discussed Ukraine’s accession to the EU, military assistance, and defense cooperation. The security of shipping was also discussed.",
-   "url": "https://unn.ua/en/news/sybiga-and-kallas-discussed-ukraines-accession-to-the-eu-military-assistance-and-security-in-the-black-sea",
-   "source": "Ukrainian National News",
-   "published": "2026-12-02T23:50:00Z",
-   "fetched": "2026-12-05T10:01:53Z",
-   "image": "https://unn.ua/img/2026/12/03/1796313086-2498-large.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6Vvn-bO2uD_XiedhlYxiDQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "63e594df7634",
-   "lang": "en",
-   "title": "Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says",
-   "titles": {
-    "en": "Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says",
-    "ro": "Condițiile meteorologice de iarnă ar putea reduce cu un sfert exporturile rusești de cereale prin porturile baltice, afirmă Sovecon",
-    "bg": "Зимните метеорологични условия могат да намалят руския износ на зърно през балтийските пристанища с една четвърт, сочи Sovecon"
-   },
-   "summary": "Grain shipments through ​Russia's northwestern ports could fall by between 20% and 25% over the winter months as ice ‌disrupts navigation in the Baltic Sea, according to analysts at Sovecon.",
-   "url": "https://www.reuters.com/business/energy/winter-weather-may-cut-russian-grain-exports-via-baltic-ports-by-quarter-sovecon-2026-12-03/",
-   "source": "Reuters",
-   "published": "2026-12-02T23:30:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
