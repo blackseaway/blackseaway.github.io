@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T14:11:11Z",
+ "updated": "2026-12-14T14:35:19Z",
  "items": [
+  {
+   "id": "fe5d1ffc0ac7",
+   "lang": "en",
+   "title": "Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured",
+   "titles": {
+    "en": "Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PT2ZseDBBbUhHWHcwOGNqWm9pX3NrYmFlM0c0ZkFUMlVWZFI2MFBvNXNHUHVEWHpUYVNrdU9PMlU1N0ZjbUE?oc=5",
+   "source": "NEWS.am",
+   "published": "2026-12-14T14:06:16Z",
+   "fetched": "2026-12-14T14:30:52Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f622c83207ad",
    "lang": "en",
@@ -63,7 +85,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDFzaW9sWXRDMmthb1AzNjlhcEJXNVJ2S18zVEdENUpRejFwOWdjZGRUdFZLZkJmLWl2OXdIWGlGU1NsYzdTM09rS2M3N2hxRnBUU2RsSXZnUld3Y2V1ZzJsbFhXSW83dGd6V2RjdG5tMEdFNGpaS05rclFIU0lXWTlYbU1VNV9MLVNsM1FJUWFkOHVaeGc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -460,6 +487,30 @@
    "img_checked": true
   },
   {
+   "id": "ef9e55b547a3",
+   "lang": "bg",
+   "title": "Радев и Никулеску в Русе: Още три моста над Дунав и обща сигурност в Черно море",
+   "titles": {
+    "bg": "Радев и Никулеску в Русе: Още три моста над Дунав и обща сигурност в Черно море"
+   },
+   "summary": "Министър-председателят Румен Радев посрещна в Русе румънския си колега Лука Никулеску. Само няколко часа по-рано двамата се срещнаха в Гюргево.",
+   "url": "https://dariknews.bg/novini/bylgariia/radev-i-nikulesku-v-ruse-oshte-tri-mosta-nad-dunav-i-obshta-sigurnost-v-cherno-more-2474675",
+   "source": "DarikNews.bg",
+   "published": "2026-12-13T17:25:00Z",
+   "fetched": "2026-12-14T14:30:52Z",
+   "image": "https://mm.netinfo.bg/branding/dbrand.php?p=aDE1UTNyWEtkWWZ3YWRpN09YV25aSGpWOWJTOE5raDFCbXpTWklVM0kyMWdtSEZpMG1zcEZiajdKeUtHa0NUY0lzRXcycFBkVmluWlpiNGxMRjhId0xXbUtsSDhvYlJHMnVNeWhWZzg4clNUUVJKMENBRW5xdTliTk1mMk9uUnY2NmJwZHpVcW5Kb2NPWFF3N2NhQm8zUjd3aWs1VDI0ZHlLTERRQVlnUTZBPQ==",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.W45TVjtZzQKWQd-r786fOw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c3e4dc5775b3",
    "lang": "en",
    "title": "Russia Hit 4 Vessels in Black Sea Used for Ukraine Military Needs, Defence Ministry Says",
@@ -490,6 +541,30 @@
      "url": "https://www.lbc.co.uk/article/russia-black-sea-ukraine-5HjdpNj_2/"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c927df8a8733",
+   "lang": "ro",
+   "title": "Primăria Constanța a emis o autorizație pentru amenajarea unui spațiu industrial în incinta portului. Investiția este realizată pentru Express Center Actual SRL",
+   "titles": {
+    "ro": "Primăria Constanța a emis o autorizație pentru amenajarea unui spațiu industrial în incinta portului. Investiția este realizată pentru Express Center Actual SRL"
+   },
+   "summary": "Primaria Constanta a emis Autorizatia de construire nr. 743 din 14 decembrie 2026, solicitata de Compania Nationala Administratia Porturilor Maritime SA Constanta CNAPMC , pentru realizarea mai ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/imobiliare/primaria-constanta-a-emis-o-autorizatie-pentru-amenajarea-unui-spatiu-industrial-in-incinta-portului-investitia-este-realizata-pentru-express-center-actual-964009.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-13T17:17:00Z",
+   "fetched": "2026-12-14T14:30:52Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/09/22/C%C4%82T%C4%82LINA/afacere33.JPG",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.an8m6Ma624A4k_BP6dnoBg&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -9017,33 +9092,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-14T11:00:07Z",
-   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10827,73 +10875,6 @@
    "places": [
     "constanta"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ad65b1c8150c",
-   "lang": "ro",
-   "title": "Rotterdam a rămas în 2025 cel mai important port maritim din UE, Constanţa se află pe locul 12",
-   "titles": {
-    "ro": "Rotterdam a rămas în 2025 cel mai important port maritim din UE, Constanţa se află pe locul 12",
-    "en": "Rotterdam remained the EU’s most important seaport in 2025, whilst Constanța ranks 12th",
-    "bg": "През 2025 г. Ротердам остава най-важното морско пристанище в ЕС, а Констанца заема 12-то място"
-   },
-   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
-   "url": "https://tvrinfo.ro/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-constanta-se-afla-pe-locul-12/",
-   "source": "TVR Info",
-   "published": "2026-12-02T16:53:00Z",
-   "fetched": "2026-12-03T13:56:03Z",
-   "image": "https://www.bing.com/th?id=ONUT.Pa4axeORJhibahSzABnd8A&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Pa4axeORJhibahSzABnd8A&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Observator News",
-     "url": "https://observatornews.ro/economic/rotterdam-se-mentine-cel-mai-important-port-maritim-al-ue-pe-ce-loc-este-constanta-674299.html"
-    },
-    {
-     "source": "StiriDiaspora",
-     "url": "https://www.stiridiaspora.ro/a-mai-cazut-un-mit-rotterdam-ramane-cel-mai-mare-port-din-ue-constanta-abia-pe-locul-12_546117.html"
-    },
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/rotterdam-a-ramas-in-2025-cel-mai-important-port-maritim-din-ue-cu-cel-mai-mare-volum-de-marfa-390-de-milioane-de-tone-constanta-se-afla-pe-locul-12-cu-522-milioane-de-tone.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "db1f230ef264",
-   "lang": "en",
-   "title": "EU wheat eases after rally on Black Sea risks and export demand",
-   "titles": {
-    "en": "EU wheat eases after rally on Black Sea risks and export demand",
-    "ro": "Prețul grâului din UE scade după o creștere determinată de riscurile din regiunea Mării Negre și de cererea de export",
-    "bg": "Цените на пшеницата в ЕС отбелязват понижение след ръста, предизвикан от рисковете в Черноморския регион и търсенето за износ"
-   },
-   "summary": "Euronext got fresh impetus from Chicago wheat, which climbed more than 2 percent before paring gains. With Russia rejecting a Ukrainian proposal for a Black Sea shipping truce, market attention was ...",
-   "url": "https://www.brecorder.com/news/40451832/eu-wheat-eases-after-rally-on-black-sea-risks-and-export-demand",
-   "source": "Business Recorder",
-   "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-03T01:05:32Z",
-   "image": "https://i.brecorder.com/large/2025/10/68e2d1a5b6da4.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true

@@ -2687,6 +2687,20 @@
    "lat": 59.7782,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273217520-20801",
+   "type": "COURSE_RU",
+   "t": "2026-12-14T14:36:06Z",
+   "mmsi": "273217520",
+   "imo": "9156981",
+   "name": "G ROSSINI",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.4257,
+   "lat": 59.8226,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
