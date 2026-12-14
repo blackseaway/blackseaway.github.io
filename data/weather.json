@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:04:03Z",
+ "updated": "2026-12-14T06:10:25Z",
  "source": "Open-Meteo.com",
  "ports": {
   "odesa": {
@@ -18,7 +18,7 @@
     {
      "date": "2026-12-15",
      "wave_max": 0.78,
-     "gust_max": 20.6,
+     "gust_max": 20.4,
      "wind_max": 12.1
     },
     {
@@ -30,10 +30,10 @@
    ],
    "wind_speed": 8.2,
    "wind_direction": 216,
-   "wind_gusts": 14.0,
+   "wind_gusts": 13.8,
    "air_temp": 3.5,
    "gusts_max_24h": 24.7,
-   "updated": "2026-12-14T06:03:17Z"
+   "updated": "2026-12-14T06:09:39Z"
   },
   "danube": {
    "wave_height": 0.86,
@@ -45,13 +45,13 @@
     {
      "date": "2026-12-14",
      "wave_max": 1.12,
-     "gust_max": 28.6,
+     "gust_max": 27.6,
      "wind_max": 20.9
     },
     {
      "date": "2026-12-15",
      "wave_max": 1.02,
-     "gust_max": 32.7,
+     "gust_max": 31.5,
      "wind_max": 23.4
     },
     {
@@ -63,10 +63,10 @@
    ],
    "wind_speed": 20.2,
    "wind_direction": 224,
-   "wind_gusts": 27.2,
+   "wind_gusts": 26.4,
    "air_temp": 6.2,
-   "gusts_max_24h": 28.6,
-   "updated": "2026-12-14T06:03:18Z"
+   "gusts_max_24h": 27.6,
+   "updated": "2026-12-14T06:09:40Z"
   },
   "constanta": {
    "wave_height": 0.9,
@@ -78,13 +78,13 @@
     {
      "date": "2026-12-14",
      "wave_max": 1.0,
-     "gust_max": 20.6,
+     "gust_max": 20.2,
      "wind_max": 15.4
     },
     {
      "date": "2026-12-15",
      "wave_max": 1.08,
-     "gust_max": 32.9,
+     "gust_max": 31.7,
      "wind_max": 23.7
     },
     {
@@ -96,10 +96,10 @@
    ],
    "wind_speed": 14.4,
    "wind_direction": 217,
-   "wind_gusts": 19.2,
+   "wind_gusts": 18.7,
    "air_temp": 5.8,
-   "gusts_max_24h": 20.6,
-   "updated": "2026-12-14T06:03:19Z"
+   "gusts_max_24h": 20.2,
+   "updated": "2026-12-14T06:09:42Z"
   },
   "varna": {
    "wave_height": 0.66,
@@ -111,13 +111,13 @@
     {
      "date": "2026-12-14",
      "wave_max": 0.66,
-     "gust_max": 16.1,
+     "gust_max": 15.7,
      "wind_max": 12.2
     },
     {
      "date": "2026-12-15",
      "wave_max": 0.66,
-     "gust_max": 24.1,
+     "gust_max": 25.7,
      "wind_max": 18.0
     },
     {
@@ -129,10 +129,10 @@
    ],
    "wind_speed": 11.8,
    "wind_direction": 216,
-   "wind_gusts": 16.1,
+   "wind_gusts": 15.7,
    "air_temp": 5.6,
-   "gusts_max_24h": 16.1,
-   "updated": "2026-12-14T06:03:21Z"
+   "gusts_max_24h": 15.7,
+   "updated": "2026-12-14T06:09:44Z"
   },
   "burgas": {
    "wave_height": 0.48,
@@ -144,7 +144,7 @@
     {
      "date": "2026-12-14",
      "wave_max": 0.48,
-     "gust_max": 13.0,
+     "gust_max": 13.6,
      "wind_max": 6.8
     },
     {
@@ -164,8 +164,8 @@
    "wind_direction": 233,
    "wind_gusts": 5.8,
    "air_temp": 0.9,
-   "gusts_max_24h": 13.0,
-   "updated": "2026-12-14T06:03:57Z"
+   "gusts_max_24h": 13.6,
+   "updated": "2026-12-14T06:09:45Z"
   },
   "bosphorus": {
    "wave_height": 0.62,
@@ -177,7 +177,7 @@
     {
      "date": "2026-12-14",
      "wave_max": 0.78,
-     "gust_max": 14.0,
+     "gust_max": 13.6,
      "wind_max": 7.4
     },
     {
@@ -197,8 +197,8 @@
    "wind_direction": 188,
    "wind_gusts": 7.6,
    "air_temp": 2.6,
-   "gusts_max_24h": 14.0,
-   "updated": "2026-12-14T06:03:59Z"
+   "gusts_max_24h": 13.6,
+   "updated": "2026-12-14T06:09:46Z"
   },
   "georgia": {
    "wave_height": 1.7,
@@ -228,10 +228,10 @@
    ],
    "wind_speed": 7.2,
    "wind_direction": 308,
-   "wind_gusts": 15.6,
+   "wind_gusts": 15.7,
    "air_temp": 9.1,
    "gusts_max_24h": 26.4,
-   "updated": "2026-12-14T06:04:00Z"
+   "updated": "2026-12-14T06:10:23Z"
   },
   "russia": {
    "wave_height": 0.52,
@@ -243,7 +243,7 @@
     {
      "date": "2026-12-14",
      "wave_max": 0.78,
-     "gust_max": 14.2,
+     "gust_max": 12.2,
      "wind_max": 7.6
     },
     {
@@ -261,10 +261,10 @@
    ],
    "wind_speed": 3.5,
    "wind_direction": 90,
-   "wind_gusts": 6.6,
+   "wind_gusts": 6.4,
    "air_temp": 2.3,
-   "gusts_max_24h": 14.2,
-   "updated": "2026-12-14T06:04:02Z"
+   "gusts_max_24h": 12.2,
+   "updated": "2026-12-14T06:10:24Z"
   }
  }
 }

@@ -1,15 +1,15 @@
-[fetch]  23/ 34 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20war%20risk%20insurance%20when%3A7: HTTP Error 429: Too Many Requests
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20shipping%20attack%20when%3A7d&hl=: HTTP Error 429: Too Many Requests
+[fetch]   2/ 18 kept  Google News en
 [fetch]   4/ 11 kept  Google News en
 [fetch]   7/ 25 kept  Google News en
 [fetch]  12/ 26 kept  Google News en
 [fetch]   8/ 36 kept  Google News en
-[fetch]   9/ 19 kept  Google News en
+[fetch]  10/ 20 kept  Google News en
 [fetch]   9/ 23 kept  Google News ro
 [fetch]   1/  2 kept  Google News ro
 [fetch]   4/  8 kept  Google News ro
 [fetch]   4/  5 kept  Google News ro
-[fetch]  15/ 43 kept  Google News bg
+[fetch]  15/ 42 kept  Google News bg
 [fetch]   2/  8 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
 [fetch]   0/  1 kept  Google News en
@@ -30,7 +30,7 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   1/160 kept  Digi24
+[fetch]   1/158 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   1/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
@@ -86,17 +86,16 @@
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   0/  7 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[fetch]   0/ 12 kept  GDELT en
 [fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
 [images] 1/1 pictures found
-[images] verified 3: 2 usable on the site
+[images] verified 1: 1 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +11 new, 400 total, 13 from the last 24 h, newest 2026-12-14T05:51:29Z
+[news] +9 new, 400 total, 13 from the last 24 h, newest 2026-12-14T05:51:29Z
 [weather] 8/8 ports updated
-Ran 13 tests in 0.000s
+Ran 13 tests in 0.001s
 
 OK
-[gof] digitraffic: 762 positions, 726 vessel records
-[gof] tracked 74 vessels in the Gulf now (25 red), 0 new incidents, feed ok=True (median age 2.8 min)
-[weekly] wrote 2026-12-14-gulf-of-finland-shadow-fleet-weekly-2026-w50.md
+[gof] digitraffic: 762 positions, 727 vessel records
+[gof] tracked 74 vessels in the Gulf now (25 red), 1 new incidents, feed ok=True (median age 2.5 min)
