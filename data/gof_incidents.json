@@ -2995,6 +2995,20 @@
    "lat": 59.5361,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273358610-20801",
+   "type": "COURSE_RU",
+   "t": "2026-12-14T12:27:21Z",
+   "mmsi": "273358610",
+   "imo": "8915550",
+   "name": "NOYABRSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.5162,
+   "lat": 59.8977,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

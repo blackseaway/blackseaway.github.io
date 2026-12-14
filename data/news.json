@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T11:04:21Z",
+ "updated": "2026-12-14T12:26:31Z",
  "items": [
+  {
+   "id": "39a64eaad0bc",
+   "lang": "bg",
+   "title": "90 военни удара по кораби в Черно море отразени през 2026 година",
+   "titles": {
+    "bg": "90 военни удара по кораби в Черно море отразени през 2026 година"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkZ3NEdIbUdaY1JUWm9LZFhteExnVmNaZU41R25ncGJSYzRjSTZpdXM0MXhKdUdGVWZ1R3d6SEtURGVENEZEM1pSSFBBcUlZanJ2d2xIOHk0aER3LTZPbzNnRHgxT3hjOUpBWDhqTWV5cEROVnh1c21paFdQRTBwTkRWOUZvMUJ5TVhSY1dOdDhwZktjeTI3eVZn0gGfAUFVX3lxTE43T1c3VUxaSkYxeGRqSG9rQnBnYzY0UzU3YWhDODlXSWJjeWVId2ppcXRfTXdkeEZoUzRMempYcWZzaGY0a25MZzhua0MzejFkUWhLN0hMNkdzbnQ1eE9KWmRDVVY2NS1SRkQ4SDNNdFJyVDJjdUI1QzZHTXBXbENpRlU5WXdnQ2Q5Mjg3SFpURGpXdjlTTk40ektTX0FHcw?oc=5",
+   "source": "BurgasMedia",
+   "published": "2026-12-14T10:56:43Z",
+   "fetched": "2026-12-14T12:22:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0f1a117420c4",
    "lang": "ro",
@@ -136,6 +158,28 @@
    "img_checked": true
   },
   {
+   "id": "ee10111f2f9a",
+   "lang": "en",
+   "title": "Russia says it struck 4 cargo vessels carrying weapons to Ukraine in Black Sea",
+   "titles": {
+    "en": "Russia says it struck 4 cargo vessels carrying weapons to Ukraine in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2pmOG9sRGFRRjBnQ0t0b3BIN2E3LWUtUGc4bjVHdXRzT2hPNXVOM1EtVVhnNVhhSVhxOEZtc1BydEdtZ2Nvc29RMHdock9qMUthNERFYmdCTTRRdkNDcHBXTzlGN3EyQUY0eUVZTGNyZUlsR2VDWkhUdXNrVGlxRVBCMnFMcjNPclFrRHVKY0lHd0VRRnZBdENLY2ROVnVfc0NjWlRzN0ZaM19sMWZhRVhZeWtFM2I0Q2FnVDR3?oc=5",
+   "source": "Türkiye Today",
+   "published": "2026-12-14T07:41:33Z",
+   "fetched": "2026-12-14T12:22:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "3fe379cc6a29",
    "lang": "bg",
    "title": "Удари по кораби в Черно море и по „Нова пошта“ - Русия съобщи за нови атаки",
@@ -221,7 +265,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzA0M3lDSlVBWkMySVluOHRkU043VDJoM1pjUFctbXU5UXRqMU1Nd2JtcGlYX2VWXzZkWm1BeGNITjlublNKLUZMYzktbUc1d01zWlJHY3puUUtZRTFxNURMS0lwYXJERURjZzljdG5kM18tNGhTbjFpdkZFbEliRWo4WDBweDlOdlRQZUxwZnRCd091UlBOMDNYNA?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -534,6 +583,10 @@
     {
      "source": "DarikNews.bg",
      "url": "https://dariknews.bg/novini/sviat/rusiia-obiavi-udari-po-chetiri-tovarni-koraba-v-cherno-more-2474610"
+    },
+    {
+     "source": "Blitz.bg",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczR4OHhsZnE4NDFpVUZ3NnZtb3I1VjNQT2Q2NGhtd2ltT2xveVh5MU5WS1ZnS0NKUzA0ZTQ2aFBlbmZiYlpoT25yQ1QxdURReEc1dllDV2h6eWlBWDJTM1JQNTZ6d3g0ODNIa09MT0ExdDRXZl9pMmc2TDh5SGNLbDBKWHc2eFdnTWtfdGlrMW1TSnBQVmc4M2xBM3lMU1pZSzZYdWc1V3c5N2JhNXhfcmlheVh5UXc?oc=5"
     }
    ],
    "img_tried": true,
@@ -607,6 +660,10 @@
     {
      "source": "Dir.bg",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1lXdF9CbGVfRDA1Ul9idGxVck5SNUdHOGdneTd3dGRhdFhUcVZJWlV3NGRYc0ZrV1A2TE1zaVFnaHN3aXJySlZlSWN2a19pa3NLVjJXYVVEVTFMT2xsT2RsWUJmWUlLSUlzSW5pRUtxX2dSTjl5UmhxTi1mX2lOaHZ3NWFnS1ZEVVE?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://www.bta.bg/bg/news/world/1266702-rusiya-nanese-udari-po-chetiri-tovarni-koraba-v-cherno-more-izpolzvani-za-voenn"
     }
    ],
    "img_tried": true,
@@ -10819,78 +10876,27 @@
    "img_checked": true
   },
   {
-   "id": "73e618712dfa",
-   "lang": "en",
-   "title": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce",
+   "id": "b6f89f0b0094",
+   "lang": "ro",
+   "title": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Nu putem să spunem că nu s-a întâmplat nimic",
    "titles": {
-    "en": "Black Sea Shipping War Tightens World Wheat Trade as Russia Rejects Truce",
-    "ro": "Războiul maritim din Marea Neagră îngreunează comerțul mondial cu grâu, în contextul în care Rusia respinge armistițiul",
-    "bg": "Военните действия в Черно море затрудняват световната търговия с пшеница, след като Русия отхвърля примирието"
+    "ro": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Nu putem să spunem că nu s-a întâmplat nimic"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1NjR1hRUUZGelI0M01paFg0RGxxOThZYl8zSkkxRElFLWxyZW91NTU2VFZQc2ZOWk1jX2NnR2dFWEhvaWdMQ2ZiWXpRZTlNdXpfYjFkaWgwSXp3UUVGNHc4ejVRVERtTjVaXzJhbFRGNEFYaERpa0ktdGEtVWVqR01mdFdkbFQ3bkJRZDJLeWFQZUpiMDk2U0RkVFZ2dw?oc=5",
-   "source": "Ag Bull Trading",
-   "published": "2026-12-02T14:58:11Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "830142ca98fa",
-   "lang": "bg",
-   "title": "Черно море изхвърли танк от „Gas Husky“ - Maritime.bg",
-   "titles": {
-    "bg": "Черно море изхвърли танк от „Gas Husky“ - Maritime.bg",
-    "en": "The Black Sea washed ashore a tank from the ‘Gas Husky’ - Maritime.bg",
-    "ro": "Marea Neagră a scos la țărm un tanc al companiei „Gas Husky“ - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TN1N2UEREdjlnOFpxbXR4SVdVRzZabm9EdHJIUUZSVTVvSXVqbG1wbV9vcFh5cWMybDlOWTdCVHZ0RXBnaEE?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-02T14:23:46Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b57e9a159ab4",
-   "lang": "en",
-   "title": "EU naval force intercepts ships in Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
-   "titles": {
-    "en": "EU naval force intercepts ships in Indian Ocean, ‘tightening the net’ around Russian shadow fleet"
-   },
-   "summary": "Spanish naval commandos, part of a European Union mission in the Indian Ocean, boarded the oil tanker Soufia 1, suspected of being linked to Russia’s shadow fleet, which aims to circumvent sanctions ...",
-   "url": "https://www.europeaninterest.eu/eu-naval-force-intercepts-ships-in-indian-ocean-tightening-the-net-around-russian-shadow-fleet/",
-   "source": "European Interest",
-   "published": "2026-12-02T12:59:00Z",
-   "fetched": "2026-12-14T11:00:07Z",
+   "summary": "Preşedintele Nicuşor Dan a declarat, recent, la Constanţa, că în ceea ce priveşte dronele şi resturile de drone care au ajuns pe teritoriul sau în apele ţării noastre se fac cercetări, iar în foarte m ...",
+   "url": "https://www.wall-street.ro/articol/politica/nicusor-dan-despre-atacurile-cu-drone-de-la-marea-neagra-zeci-atribuite.html",
+   "source": "Wall-Street.ro",
+   "published": "2026-12-02T16:00:00Z",
+   "fetched": "2026-12-14T12:22:26Z",
    "image": "",
    "fallback_image": "",
    "topics": [
     "policy",
-    "shipping",
-    "energy"
+    "attacks"
    ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Idaho Press",
-     "url": "https://www.idahopress.com/news/world/eu-naval-force-boards-vessel-in-the-indian-ocean-tightening-the-net-around-russian-shadow/article_4e1794ab-aa6f-5032-8377-5cd638e1f9ab.html"
-    }
+   "places": [
+    "constanta"
    ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   }
