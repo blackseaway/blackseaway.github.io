@@ -2981,6 +2981,20 @@
    "lat": 60.3325,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-613606102-1797237205",
+   "type": "ENTRY_RED",
+   "t": "2026-12-14T08:35:00Z",
+   "mmsi": "613606102",
+   "imo": "9430272",
+   "name": "JIN HUI",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2536,
+   "lat": 59.5361,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
