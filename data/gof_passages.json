@@ -3102,6 +3102,41 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-14T03:49:31Z",
+   "dir": "out",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-14T03:49:37Z",
+   "dir": "in",
+   "mmsi": "273611350",
+   "imo": "9319583",
+   "name": "NOVIK ANNA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-14T03:49:33Z",
+   "dir": "out",
+   "mmsi": "461001004",
+   "imo": "9630028",
+   "name": "PERLE",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

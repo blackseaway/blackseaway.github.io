@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-14T01:53:10Z",
+ "updated": "2026-12-14T03:50:27Z",
  "items": [
+  {
+   "id": "fb78fc183160",
+   "lang": "en",
+   "title": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats",
+   "titles": {
+    "en": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUnZPd1A3RGJpblhLNjZNZTM0eWwybl9jXzJfdmRYalZMN014cGdkdXlUR0ZzSkJKT2NFVXBPY2xvU2gyanZXUHBMMGZKcUhQa0NkZWR1aGxvQzR2eTIxMl9hdm9wY0hWZ0c5NnVOSEhFLWd5b09TNms0cWs5dmJvSUR3cXp0cW43NWxQbk9LZHdkMGlUcTJTMjdpa3EyVlFXeDVGbTRWQnk4UHlBNHQzWUlxS3dORUJxcHFNejd3MllQRHBxLUxDZEp1eFlKOTNSYndjcjRYUHA?oc=5",
+   "source": "The National",
+   "published": "2026-12-14T03:04:45Z",
+   "fetched": "2026-12-14T03:46:22Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "c7e9f86a5c23",
    "lang": "en",
@@ -6988,30 +7009,6 @@
    "img_checked": true
   },
   {
-   "id": "07b82b9df8b8",
-   "lang": "en",
-   "title": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade",
-   "titles": {
-    "en": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade"
-   },
-   "summary": "Russia’s shadow fleet, the aging and often falsely flagged ships that carry most of Russia’s oil exports. A day earlier, U.S. Central Command said U.S. forces had turned back 163 commercial vessels ...",
-   "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/",
-   "source": "The Gateway Pundit",
-   "published": "2026-12-05T03:20:00Z",
-   "fetched": "2026-12-14T01:49:11Z",
-   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "c2bf9833c0f8",
    "lang": "en",
    "title": "PH: Protect seafarers amid Black Sea attacks",
@@ -8292,6 +8289,33 @@
    "trusted": true,
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7b514799d5c3",
+   "lang": "en",
+   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
+   "titles": {
+    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
+   },
+   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
+   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
+   "source": "Stéphane Larue",
+   "published": "2026-12-04T04:08:00Z",
+   "fetched": "2026-12-14T03:46:22Z",
+   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9949,6 +9973,29 @@
    "img_checked": true
   },
   {
+   "id": "4b628ab58237",
+   "lang": "en",
+   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+   "titles": {
+    "en": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea"
+   },
+   "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1…",
+   "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+   "source": "USNI News",
+   "published": "2026-12-02T17:48:17Z",
+   "fetched": "2026-12-14T03:46:22Z",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "3290e3ac8d23",
    "lang": "ro",
    "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
@@ -10940,54 +10987,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b6563778c352",
-   "lang": "en",
-   "title": "indian died in Black Sea attacks",
-   "titles": {
-    "en": "indian died in Black Sea attacks",
-    "ro": "Un indian a murit în atacurile de la Marea Neagră",
-    "bg": "Индиец загина при атаките в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMUM3bEx6ek1NakFYcm4wLXJTMHlqXzN2N20wOW5xNmR4Q0lDa0hHVzhMblpya2VSeFhqTlpVSjFrVnBubmk4UUlVYUxMOFNsZEptUlhZcUtuZGtXbzFfX25jcEZKSmhVd2tvaWhpUU83aUE?oc=5",
-   "source": "The Statesman",
-   "published": "2026-12-02T05:34:20Z",
-   "fetched": "2026-12-04T07:31:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9f4f4d98e317",
-   "lang": "ro",
-   "title": "Ministrul de Externe, despre atacurile din Marea Neagră și amenințările hibride: ”Este important să vorbim cu NATO”",
-   "titles": {
-    "ro": "Ministrul de Externe, despre atacurile din Marea Neagră și amenințările hibride: ”Este important să vorbim cu NATO”",
-    "en": "Foreign Minister on the attacks in the Black Sea and hybrid threats: “It is important that we talk to NATO”",
-    "bg": "Министърът на външните работи относно атаките в Черно море и хибридните заплахи: „Важно е да обсъдим въпроса с НАТО“"
-   },
-   "summary": "Ministrul de Externe, Dan Neculăescu, participă, miercuri și joi, la reuniunea miniștrilor afacerilor externe din țările NATO ...",
-   "url": "https://www.romaniatv.net/ministrul-de-externe-despre-atacurile-din-marea-neagra-si-amenintarile-hibride-este-important-sa-vorbim-cu-nato_9954016.html",
-   "source": "Romania TV",
-   "published": "2026-12-02T04:55:00Z",
-   "fetched": "2026-12-02T16:27:07Z",
-   "image": "https://www.romaniatv.net/wp-content/uploads/2026/12/Rutte-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.sjd-A-osFSdZu6ZnQBY7kQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
