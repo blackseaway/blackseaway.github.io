@@ -2701,6 +2701,20 @@
    "lat": 59.8226,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-372777000-83206",
+   "type": "SPOOFING",
+   "t": "2026-12-14T14:55:12Z",
+   "mmsi": "372777000",
+   "imo": "9365362",
+   "name": "WINDAR",
+   "score": 15,
+   "tier": "green",
+   "lon": 27.9787,
+   "lat": 60.331,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }

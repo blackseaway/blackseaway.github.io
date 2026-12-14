@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:48:46Z",
+ "updated": "2026-12-14T14:54:23Z",
  "items": [
   {
    "id": "fe5d1ffc0ac7",
@@ -157,6 +157,28 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "fe274e76dcee",
+   "lang": "en",
+   "title": "Russia strikes four vessels in the Black Sea; Moscow claims they were used for Ukraine’s military needs",
+   "titles": {
+    "en": "Russia strikes four vessels in the Black Sea; Moscow claims they were used for Ukraine’s military needs"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFZ1U0RMZnh2VkF0MFFsbTJoOGp1RFlOVFVBMUdNbDN2dDFqb1FzT212bkVHbnE5SzdydTlranhoZ2xDZ0JVOTVFTGhETWs5dFptMXRPNXVxTGltRm0yZmwxaGh0c0xTWW1KVGdYaTR1aWJ3YkIxWDFRenBKWlhyQnFjc3M1OFc3al9HcVBQSFM4bzMzT3plTkFnY3VXWlpaVWVxQQ?oc=5",
+   "source": "dukagjini.com",
+   "published": "2026-12-14T08:44:32Z",
+   "fetched": "2026-12-14T14:50:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -10853,34 +10875,6 @@
      "url": "https://www.arise.tv/eu-naval-force-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "3290e3ac8d23",
-   "lang": "ro",
-   "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
-   "titles": {
-    "ro": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
-    "en": "Top EU ports. Where did the Port of Constanța rank last year?",
-    "bg": "Класация на най-важните пристанища в ЕС. На кое място се е класирало пристанището в Констанца миналата година"
-   },
-   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
-   "url": "https://www.economica.net/top-cele-mai-importante-porturi-din-ue-pe-ce-loc-s-a-aflat-portul-constanta-anul-trecut_1001491.html",
-   "source": "Economica.net",
-   "published": "2026-12-02T17:28:00Z",
-   "fetched": "2026-12-03T13:56:03Z",
-   "image": "https://www.economica.net/wp-content/uploads/2026/12/port-rotterdam-584934857654839485.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.iBehDZq4QHQxdXZnh2riCA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
