@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-14T06:09:38Z",
+ "updated": "2026-12-14T06:32:22Z",
  "items": [
+  {
+   "id": "c967b4e83fbe",
+   "lang": "en",
+   "title": "Wheat Prices Fall in Black Sea and EU, 14 Dec 2026",
+   "titles": {
+    "en": "Wheat Prices Fall in Black Sea and EU, 14 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXVocUtBaWdlMHo5WmxRY3B6U1AtdmlGREZ1WGhTcjEyY0Q3QWx4aVlNaDlxTmRaVmlZb29Ta3pCSnJJNGktdU5kOFVRNUJJdnh3Z212ZWF4eFJmb0FCTkFIaU9VTG82NjhqU21DRFZEVVpHQkMwOXhfbzJoc2tOOHUtdTNlWWpZMnVuNA?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-14T05:54:42Z",
+   "fetched": "2026-12-14T06:28:03Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f6a3aec13141",
    "lang": "bg",
@@ -10953,29 +10976,6 @@
    "places": [
     "constanta"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9a04f9560505",
-   "lang": "en",
-   "title": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence",
-   "titles": {
-    "en": "Ukraine Tests Naval Drones Equipped with Polish SKYctrl Radars to Strengthen Black Sea Air Defence"
-   },
-   "summary": "Ukraine has tested uncrewed naval vessels equipped with Polish APS SKYctrl radar systems to detect aerial threats over the Black Sea at an early stage.",
-   "url": "https://militarnyi.com/en/news/ukraine-tests-naval-drones-equipped-with-polish-skyctrl-radars-to-strengthen-black-sea-air-defence/",
-   "source": "militarnyi",
-   "published": "2026-12-02T06:26:00Z",
-   "fetched": "2026-12-13T06:11:05Z",
-   "image": "https://militarnyi.com/wp-content/uploads/2026/11/SKYctrl-1-scaled-1.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
