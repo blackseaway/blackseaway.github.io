@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:35:19Z",
+ "updated": "2026-12-14T14:40:31Z",
  "items": [
   {
    "id": "fe5d1ffc0ac7",
@@ -9092,6 +9092,34 @@
    "img_checked": true
   },
   {
+   "id": "7b514799d5c3",
+   "lang": "en",
+   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
+   "titles": {
+    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
+   },
+   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
+   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
+   "source": "Stéphane Larue",
+   "published": "2026-12-04T04:08:00Z",
+   "fetched": "2026-12-14T14:36:23Z",
+   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10796,6 +10824,34 @@
    "img_checked": true
   },
   {
+   "id": "4b628ab58237",
+   "lang": "en",
+   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+   "titles": {
+    "en": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea"
+   },
+   "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1…",
+   "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+   "source": "USNI News",
+   "published": "2026-12-02T17:48:17Z",
+   "fetched": "2026-12-14T14:36:23Z",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/videos/suspected-russian-shadow-fleet-tanker-boarded-by-eu-forces-in-arabian-sea"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "3290e3ac8d23",
    "lang": "ro",
    "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
@@ -10811,62 +10867,6 @@
    "fetched": "2026-12-03T13:56:03Z",
    "image": "https://www.economica.net/wp-content/uploads/2026/12/port-rotterdam-584934857654839485.jpg",
    "fallback_image": "http://www.bing.com/th?id=ONUT.iBehDZq4QHQxdXZnh2riCA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f51471bb6302",
-   "lang": "ro",
-   "title": "Cum arată topul celor mai importante porturi din UE? Constanța, pe locul 12",
-   "titles": {
-    "ro": "Cum arată topul celor mai importante porturi din UE? Constanța, pe locul 12",
-    "en": "What does the ranking of the EU’s most important ports look like? Constanța is in 12th place",
-    "bg": "Как изглежда класацията на най-важните пристанища в ЕС? Констанца е на 12-то място"
-   },
-   "summary": "Anul trecut, prin porturile maritime din Uniunea Europeană au trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil (creştere de doar 0,4%) comparativ cu si ...",
-   "url": "https://economedia.ro/cum-arata-topul-celor-mai-importante-porturi-din-ue-constanta-pe-locul-12.html",
-   "source": "Economedia.ro",
-   "published": "2026-12-02T17:19:00Z",
-   "fetched": "2026-12-03T13:56:03Z",
-   "image": "https://www.economedia.ro/wp-content/uploads/2025/08/Portul-Constanta.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1L7WQ6nfzVuD6R1Ij7_RXQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f5b0773334bc",
-   "lang": "ro",
-   "title": "Eurostar: Portul Constanţa s-a situat pe locul 12 în Uniunea Europeană în 2025, cu 52,2 milioane de tone de marfă",
-   "titles": {
-    "ro": "Eurostar: Portul Constanţa s-a situat pe locul 12 în Uniunea Europeană în 2025, cu 52,2 milioane de tone de marfă",
-    "en": "Eurostar: The Port of Constanța ranked 12th in the European Union in 2025, handling 52.2 million tonnes of freight",
-    "bg": "Eurostar: Пристанището в Констанца се е класирало на 12-то място в Европейския съюз през 2025 г. с 52,2 милиона тона товари"
-   },
-   "summary": "Prin porturile maritime din Uniunea Europeană au trecut anul trecut aproximativ 3,4 miliarde de tone de marfă (greutate brută totală), un nivel relativ stabil, cu o creştere de 0,4% comparativ cu anul ...",
-   "url": "https://www.bursa.ro/eurostar-portul-constanta-s-a-situat-pe-locul-12-in-uniunea-europeana-in-2025-cu-52-2-milioane-de-tone-de-marfa-45852167",
-   "source": "BURSA",
-   "published": "2026-12-02T17:08:00Z",
-   "fetched": "2026-12-03T13:56:03Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/612585.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RrdGYwdAVOWcD7x67DT63g&pid=News",
    "topics": [
     "policy",
     "shipping",
