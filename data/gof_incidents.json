@@ -2673,6 +2673,20 @@
    "lat": 60.5183,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "FERRY_CORRIDOR-613606102-41603",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-14T13:18:59Z",
+   "mmsi": "613606102",
+   "imo": "9430272",
+   "name": "JIN HUI",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8719,
+   "lat": 59.7782,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

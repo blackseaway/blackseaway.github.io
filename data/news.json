@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T12:56:06Z",
+ "updated": "2026-12-14T13:18:09Z",
  "items": [
+  {
+   "id": "40de1edacfcb",
+   "lang": "en",
+   "title": "Two Turkish-owned ships hit by drones as Black Sea attacks escalate",
+   "titles": {
+    "en": "Two Turkish-owned ships hit by drones as Black Sea attacks escalate"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXR2M2NLS0lVWEVQVnlWSEpQUW1DR1EtMjh4dWsyTWo1RktoZGIxTlVrUkY4UjdtLUJORFloSkRVYmFKZzdkRVF6dVQtNG1yV1BuZmF2Y282UFdEWnlVWHpWNzBpeXp0RlE5WGZBWFJVUUd2ZXJCVmN4VDlsOW5BNGlFUTVFZ3VNc2djUU9zZ3RndzdqM05yanpoN0lFRXVnR0hDZVFKaw?oc=5",
+   "source": "Lloyd's List",
+   "published": "2026-12-14T13:11:22Z",
+   "fetched": "2026-12-14T13:14:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9dec30d4f0bf",
    "lang": "en",
@@ -785,7 +807,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "БНТ Новини",
+     "url": "https://bntnews.bg/news/sigurnostta-v-cherno-more-sred-akcentite-v-sreshtata-mezhdu-rumen-radev-i-rumanskiya-mu-kolega-luka-nikulesku-v-gyurgevo-1427467news.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -860,7 +887,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/turkiye/cargo-ship-reportedly-hit-by-drone-in-black-sea-drifts-off-turkiye-s-coast/4158376"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10860,33 +10892,6 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "764c7352bc83",
-   "lang": "ro",
-   "title": "Nicușor Dan nu prezintă concluziile anchetei privind drona explodată în portul Constanța | AUDIO",
-   "titles": {
-    "ro": "Nicușor Dan nu prezintă concluziile anchetei privind drona explodată în portul Constanța | AUDIO",
-    "en": "Nicușor Dan does not present the findings of the investigation into the drone that exploded in the port of Constanța | AUDIO",
-    "bg": "Никушор Дан не представя заключенията от разследването относно експлодиралата дрона в пристанището на Констанца | АУДИО"
-   },
-   "summary": "La șase luni de la explozia unei drone în portul Constanța, autoritățile nu au prezentat concluziile anchetei. Nicușor Dan spune că originea unor atacuri a fost identificată, dar nu oferă detalii desp ...",
-   "url": "https://www.europafm.ro/nicusor-dan-nu-prezinta-concluziile-anchetei-privind-drona-explodata-in-portul-constanta/",
-   "source": "Europa FM",
-   "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-03T07:06:27Z",
-   "image": "https://www.europafm.ro/wp-content/uploads/2026/12/FotoJet-2026-12-03T083054.874.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.JxxWKyuNTx0HhycmFr8RtA&pid=News",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
