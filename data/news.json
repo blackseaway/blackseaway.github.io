@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:22:19Z",
+ "updated": "2026-12-14T00:11:13Z",
  "items": [
   {
    "id": "c7e9f86a5c23",
@@ -10967,43 +10967,27 @@
    "img_checked": true
   },
   {
-   "id": "a2397af6af18",
+   "id": "436b60701c7b",
    "lang": "en",
-   "title": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time",
+   "title": "Bulgaria rules out covering Black Sea war-risk insurance costs",
    "titles": {
-    "en": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time"
+    "en": "Bulgaria rules out covering Black Sea war-risk insurance costs"
    },
-   "summary": "A suspected Russian shadow fleet tanker was stopped and boarded by European Union naval forces in the Arabian Sea on December 1, 2026, for the very first time. The boarding was carried out under the ...",
-   "url": "https://www.marineinsight.com/eu-boards-russian-shadow-fleet-tanker-arabian-sea/",
-   "source": "Marine Insight",
-   "published": "2026-12-02T04:47:00Z",
-   "fetched": "2026-12-13T22:18:17Z",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3y3wVHNyQFBeiwaONFzzUw&pid=News",
+   "summary": "Since September, the London insurance market’s designated war-risk area has covered almost the entire Black Sea, excluding Bulgarian, Romanian, Turkish and Georgian territorial waters. Ships can reach ...",
+   "url": "https://www.rapporteur.com/news/bulgaria-rules-out-covering-black-sea-war-risk-insurance-costs/",
+   "source": "rapporteur.com",
+   "published": "2026-12-02T04:00:00Z",
+   "fetched": "2026-12-14T00:07:11Z",
+   "image": "",
+   "fallback_image": "",
    "topics": [
-    "policy",
     "shipping",
-    "energy"
+    "insurance",
+    "prices"
    ],
    "places": [],
-   "also": [
-    {
-     "source": "Seatrade Maritime",
-     "url": "https://www.seatrade-maritime.com/security/eu-naval-forces-board-shadow-fleet-tanker-in-arabian-sea"
-    },
-    {
-     "source": "USNI News",
-     "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-    },
-    {
-     "source": "Stéphane Larue",
-     "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/"
-    },
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]
