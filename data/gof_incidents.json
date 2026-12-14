@@ -2729,6 +2729,20 @@
    "lat": 59.9156,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-636025005-20801",
+   "type": "COURSE_RU",
+   "t": "2026-12-14T22:20:43Z",
+   "mmsi": "636025005",
+   "imo": "9312846",
+   "name": "BOURDA",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.8275,
+   "lat": 59.4577,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

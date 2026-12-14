@@ -3203,6 +3203,54 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-14T22:20:20Z",
+   "dir": "out",
+   "mmsi": "220634000",
+   "imo": "9392470",
+   "name": "TORM LILLY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-14T22:20:19Z",
+   "dir": "out",
+   "mmsi": "538003905",
+   "imo": "9441312",
+   "name": "GREBE BULKER",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-14T22:20:21Z",
+   "dir": "out",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-14T22:20:24Z",
+   "dir": "in",
+   "mmsi": "477297600",
+   "imo": "9441398",
+   "name": "KIRA OCEAN",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
