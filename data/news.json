@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:33:27Z",
+ "updated": "2026-12-14T20:34:09Z",
  "items": [
   {
    "id": "0682717c8edd",
@@ -158,6 +158,51 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "76a90fb5cee9",
+   "lang": "en",
+   "title": "90 military strikes on ships in the Black Sea repelled in 2026",
+   "titles": {
+    "en": "90 military strikes on ships in the Black Sea repelled in 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZS1veFRpNTRjYU8xcFN4TTN1VGo0bzVoNF9rbl9PS29BenVCR29kMmJNWUo0OWRLSGZvVTNmMzl5LWZBMTJwX0s4cjk1ZUZReGs1Zjl2QmxXSHdHMHhuNUJFYXVOQW5EbGM2Sm5jd3lNSGdYVzcxOUFoLVY3TXl3VzczZmUtajZsLWpfWlhNRThLZXRzX0pIcC1nTE0zNnpOZkhhZ9IBqgFBVV95cUxPZ1hURzk4MXRIQXQ2QjBadzhNdm5WcERBOEJGeUpWNjVQcWJ2ZHR4X1c3WWM0WG9nLWZnMDMzd1hHcE1HdzN6aDFwTFhuMDViZzE0NWFQT2k1TWtzM1RpRVA2SFlWeGFBdFdEMWswZ0htMnRVRE9LWkJsVGVqNTd3anRaa1gwcWtyOGFpVUVkLUFad0puU1d3VmR0NWZNVUZqY09LdFh0ZkdPdw?oc=5",
+   "source": "BurgasMedia",
+   "published": "2026-12-14T10:56:43Z",
+   "fetched": "2026-12-14T20:30:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a05b911e943d",
+   "lang": "en",
+   "title": "Ukraine's grain export outlook cut by another 2.3mn tonnes as Black Sea shipping disruption bites - USDA",
+   "titles": {
+    "en": "Ukraine's grain export outlook cut by another 2.3mn tonnes as Black Sea shipping disruption bites - USDA"
+   },
+   "summary": "The US Department of Agriculture (USDA) has cut its forecast for Ukraine's grain exports in the 2026/27 marketing year by a further 2. 3mn tonnes to just under 31mn tonnes, its second downgrade in a ...",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-grain-export-outlook-cut-183624336.html",
+   "source": "Yahoo Finance",
+   "published": "2026-12-14T10:36:00Z",
+   "fetched": "2026-12-14T20:30:31Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -745,7 +790,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "БРЯГ",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWxVRmc4YWVMQ1ZBNjY4Y2JReDlRWjZYNHBNMl9CUmNPbnNwZklzelpzNzZQdHpSazc5VWctRFJ1bEhBa1hBcXlNaGlwUjNLY0QxRkxidlV4V09IUVp0UmU4SUl4Z0NZNFBWWWJBbVc2LTRZUi0ydktVclpoOFpBTUdfQkJPTjdhTHVxSmxxbHY5WlU4VEVxSVRQTU9MQmpWcVgyTEF2VGMxMVlEUDV4VndUUlVVcWk1aERXMGNkUUtVdmR3S2JBNTZ0eGlsRE1i?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10799,74 +10849,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "21f03ddee33f",
-   "lang": "ro",
-   "title": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
-   "titles": {
-    "ro": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa"
-   },
-   "summary": "Forțele ruse au atacat două nave comerciale în Marea Neagră. Moscova susține că acestea transportau arme și echipamente militare pentru Ucraina.",
-   "url": "https://www.realitatea.net/stiri/extern/atac-rusesc-in-marea-neagra-doua-nave-comerciale-lovite-la-sud-si-sud-vest-de-odesa-7ao1mo",
-   "source": "Realitatea.NET",
-   "published": "2026-12-03T01:54:00Z",
-   "fetched": "2026-12-14T12:46:13Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/10/nave-hepta-X83OiU.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.jlozMcrau5ZPt2f3w8qOcg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7f4fdf68d75b",
-   "lang": "en",
-   "title": "Ukraine war latest: At least 24 killed in Russian attacks across the country - as Moscow hits two vessels in Black Sea",
-   "titles": {
-    "en": "Ukraine war latest: At least 24 killed in Russian attacks across the country - as Moscow hits two vessels in Black Sea",
-    "ro": "Ultimele știri despre războiul din Ucraina: Cel puțin 24 de morți în urma atacurilor rusești din întreaga țară – în timp ce Moscova lovește două nave în Marea Neagră",
-    "bg": "Последни новини за войната в Украйна: Най-малко 24 души са загинали при руски атаки в цялата страна – Москва удари два кораба в Черно море"
-   },
-   "summary": "At least eight people have died and dozens more have been injured after Russia launched a drone attack on the Ukrainian capital today. It comes as NATO nations debate whether or not to intervene ...",
-   "url": "https://news.sky.com/story/ukraine-war-trump-putin-zelenskyy-rubio-russia-moscow-kyiv-latest-12541713?gsid=118af569-0076-48d4-acb4-36cd2bf0c557",
-   "source": "Sky News",
-   "published": "2026-12-03T00:21:00Z",
-   "fetched": "2026-12-03T09:37:04Z",
-   "image": "https://www.bing.com/th?id=ONUT._QjHO6KHiJjj7xuNkY7Nlw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._QjHO6KHiJjj7xuNkY7Nlw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Sky News",
-     "url": "https://news.sky.com/story/ukraine-war-russia-news-putin-nuclear-live-updates-kyiv-12541713?gsid=43f9bbfa-42f0-4833-acb5-6e16f21bad0e"
-    },
-    {
-     "source": "Sky News",
-     "url": "https://news.sky.com/story/ukraine-war-latest-estonia-russia-border-closure-europe-12541713"
-    },
-    {
-     "source": "Sky News",
-     "url": "https://news.sky.com/story/ukraine-war-latest-six-people-killed-in-kharkiv-bus-station-attack-as-russias-starlink-targeted-by-uk-sanctions-12541713"
-    },
-    {
-     "source": "Sky News",
-     "url": "https://news.sky.com/story/russia-ukraine-war-latest-kremlin-may-take-formal-control-of-wagner-putin-somewhat-weakened-by-armed-rebellion-says-trump-12541713"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
