@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-14T03:50:27Z",
+ "updated": "2026-12-14T06:03:16Z",
  "items": [
+  {
+   "id": "f6a3aec13141",
+   "lang": "bg",
+   "title": "Москва: Поразихме четири кораба и влекач край Одеса - Maritime.bg",
+   "titles": {
+    "bg": "Москва: Поразихме четири кораба и влекач край Одеса - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE03aG9yMlJUWDZGQW13RWw2Tm55akxBY1VFaDZBcEVBbjFDRFRVanN2eWs1RVkwOFFFU2ZoNmowbHFab3ZtVGc?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-14T05:51:29Z",
+   "fetched": "2026-12-14T05:58:53Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "fcdfacf9085e",
+   "lang": "bg",
+   "title": "Русия обяви, че е атакувала украински кораби в Черно море",
+   "titles": {
+    "bg": "Русия обяви, че е атакувала украински кораби в Черно море"
+   },
+   "summary": "Четири украински кораба са ударени в Черно море. За това съобщиха руските военни в \"Телеграм\". Не се уточнява времето на атаката, а само, че това е станало югозападно от Одеса. Според Москва корабите са пренасяли военни...",
+   "url": "https://www.dnevnik.bg/burzi-novini/2026/12/14/4991539_rusiia_obiavi_che_e_atakuvala_ukrainski_korabi_v/?ref=rss",
+   "source": "Дневник",
+   "published": "2026-12-14T05:49:00Z",
+   "fetched": "2026-12-14T05:58:53Z",
+   "image": "https://img.dnevnik.bg/shimg/zx350c_4991540.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "fb78fc183160",
    "lang": "en",
@@ -176,6 +223,28 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "465b50f77a4d",
+   "lang": "bg",
+   "title": "Сигурността в Черно море е сред водещите теми на срещата между Радев и Никулеску",
+   "titles": {
+    "bg": "Сигурността в Черно море е сред водещите теми на срещата между Радев и Никулеску"
+   },
+   "summary": "Двамата ще проведат среща на „четири очи“ в гр. Гюргево. След това са предвидени и разговори между двете правителствени делегации. Сигурността в Черно море, разширяването на свързанността и развитието ...",
+   "url": "https://darik.bg/sigurnostta-v-cherno-more-e-sred-vodestite-temi-na-srestata-mezdu-radev-i-nikulesku~555775.html",
+   "source": "darik",
+   "published": "2026-12-13T09:22:00Z",
+   "fetched": "2026-12-14T05:58:53Z",
+   "image": "https://darik.bg/media/833/gettyimages-2299743377~8.og.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -8292,33 +8361,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-14T03:46:22Z",
-   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -9973,29 +10015,6 @@
    "img_checked": true
   },
   {
-   "id": "4b628ab58237",
-   "lang": "en",
-   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
-   "titles": {
-    "en": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea"
-   },
-   "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1…",
-   "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
-   "source": "USNI News",
-   "published": "2026-12-02T17:48:17Z",
-   "fetched": "2026-12-14T03:46:22Z",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "3290e3ac8d23",
    "lang": "ro",
    "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
@@ -10962,31 +10981,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d6da4c5b61b2",
-   "lang": "en",
-   "title": "GrainCorp (ASX:GNC): How Are Black Sea Shipping Attacks Shaping CBOT Wheat and Australian Grain Exports?",
-   "titles": {
-    "en": "GrainCorp (ASX:GNC): How Are Black Sea Shipping Attacks Shaping CBOT Wheat and Australian Grain Exports?",
-    "ro": "GrainCorp (ASX:GNC): Cum influențează atacurile asupra transporturilor maritime din Marea Neagră prețul grâului la CBOT și exporturile de cereale din Australia?",
-    "bg": "GrainCorp (ASX:GNC): Как атаките срещу корабите в Черно море се отразяват на цените на пшеницата на CBOT и на австралийския износ на зърно?"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUt6WE1hcndmT0hFa0Z1dTIzaG9BcWQ3X0hnTjNCR2JrRWduZnhYTUtzUWU3MW1DajBzeWJ5LXVDa1htNm9QS1NzZVY5bTV4d1g2UGhHTHVOejV3LU5xb0xEbHlwX1pmbnlzNmR1Y2hIaGRSX1hDRHdmeFNhV1hTQnlWbFpWN1ZEVXhTU1VJWTZZV3YtbzVkdVdqYS1Nc0tIM3RCR1pJR0lWM0dkenVfczNMVGtjcTdXaFphaDNVbi03Ul9hNmp1RzFnRWJURGJlY0tlX3Bn?oc=5",
-   "source": "Kalkine",
-   "published": "2026-12-02T05:38:00Z",
-   "fetched": "2026-12-02T07:28:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
