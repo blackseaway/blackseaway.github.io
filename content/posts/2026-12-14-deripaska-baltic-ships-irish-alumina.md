@@ -3,7 +3,7 @@ title: "How ships from Estonia and Latvia help a Russian oligarch earn billions"
 date: 2026-12-14
 summary: "Oleg Deripaska topped Forbes' 2026 ranking of Russia's fastest-growing fortunes. Part of the route behind his windfall runs through the Baltic Sea, where Estonian- and Latvian-owned ships carry alumina from Rusal's Irish refinery to St Petersburg and Ust-Luga."
 author: Siim Kuusik, special for Black Sea Way
-image: assets/uploads/2026-12-14-deripaska-aughinish-aerial.jpg
+image: assets/uploads/2026-12-14-deripaska-alumina-cartoon.jpg
 kind: analysis
 pin_until: 2026-12-15
 draft: false
@@ -27,6 +27,10 @@ As Black Sea Way [reported](/en/articles/irish-alumina-russia-baltic-ships.html)
 The ships leave the Shannon Estuary, round Denmark, enter the Baltic Sea and unload in the Big Port of St Petersburg and Ust-Luga. Estonia and Latvia are among the strongest supporters of tough EU sanctions against Moscow, yet no sanctions are being broken here, because alumina is still not on the EU sanctions list.
 
 ## An Irish lifeline for Russian metallurgy
+
+![The Aughinish Alumina refinery on the Shannon Estuary, with its red bauxite residue ponds in the foreground](/assets/uploads/2026-12-14-deripaska-aughinish-aerial.jpg)
+
+*The Aughinish Alumina refinery on the Shannon Estuary, County Limerick.*
 
 Aughinish Alumina in County Limerick has an annual capacity of about 1.9 million tonnes and has been owned by Rusal since 2007. Alumina (aluminium oxide) is the raw material for primary aluminium, a metal used in aircraft, missiles, drones and armoured vehicles.
 
@@ -78,6 +82,4 @@ The EU has banned exports of finished aluminium and aluminium products to Russia
 
 Pressure is growing. In November the European Commission confirmed that it had proposed, in the 22nd sanctions package, a reporting mechanism for all aluminium oxide trade with Russia, which would cover Aughinish ([OCCRP](https://www.occrp.org/en/news/the-eu-could-be-tracking-irish-alumina-shipments-to-russia-amid-defense-industry-scrutiny)). Until a decision is made, the sea route through the Baltic Sea and the Gulf of Finland keeps working. Month after month, ships owned in EU member states deliver a strategic raw material to St Petersburg and Ust-Luga for a company whose metal reaches Russian missile makers, and whose founder has backed the Kremlin's war budget.
 
-![Cartoon: Deripaska and Putin move alumina ships across a map of Europe](/assets/uploads/2026-12-14-deripaska-alumina-cartoon.jpg)
-
-*Cartoon: the alumina route from Ireland through the Baltic Sea to Russia (illustration).*
+*Cover: cartoon of the alumina route from Ireland through the Baltic Sea to Russia (illustration).*
