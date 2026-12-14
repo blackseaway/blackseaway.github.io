@@ -50,6 +50,7 @@
       <img src="{{ url('assets/logo-square.png') }}" alt="" width="56" height="56">
       <span class="wordmark">Black <b>Sea</b> Way</span>
     </a>
+    <a class="brand-search" href="{{ url(nav_lang ~ '/search.html') }}" aria-label="{{ t.search_title }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.7-4.7"/></svg></a>
   </div>
   <nav class="wrap main-nav" aria-label="Main">
     <a href="{{ url(nav_lang ~ '/') }}" {% if page_id=='home' %}aria-current="page"{% endif %}>{{ t.nav_home }}</a>
@@ -60,6 +61,7 @@
     <a href="{{ url(nav_lang ~ '/stats.html') }}" {% if page_id=='stats' %}aria-current="page"{% endif %}>{{ t.nav_stats }}</a>
     <a href="{{ url(nav_lang ~ '/about.html') }}" {% if page_id=='about' %}aria-current="page"{% endif %}>{{ t.nav_about }}</a>
     <a href="{{ url(nav_lang ~ '/contact.html') }}" {% if page_id=='contact' %}aria-current="page"{% endif %}>{{ t.nav_contact }}</a>
+    <a class="nav-search" href="{{ url(nav_lang ~ '/search.html') }}" {% if page_id=='search' %}aria-current="page"{% endif %}><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.7-4.7"/></svg>{{ t.search_title }}</a>
   </nav>
 </header>
 <main id="main">

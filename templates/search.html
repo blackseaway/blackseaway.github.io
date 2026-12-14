@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% set page_id = 'search' %}
+{% set title = t.search_title %}
+{% block head %}<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+<div class="wrap search-page">
+  <h1>{{ t.search_title }}</h1>
+  <form class="search-form" role="search" action="{{ url(lang ~ '/search.html') }}" method="get">
+    <input type="search" name="q" id="site-q" placeholder="{{ t.search_site_placeholder }}" aria-label="{{ t.search_site_placeholder }}" autocomplete="off">
+    <button type="submit">{{ t.search_title }}</button>
+  </form>
+  <div class="filters search-kinds" role="group" aria-label="{{ t.search_title }}">
+    <button type="button" class="chip" data-kind="" aria-pressed="true">{{ t.search_all }}</button>
+    <button type="button" class="chip" data-kind="an" aria-pressed="false">{{ t.from_newsroom }}</button>
+    <button type="button" class="chip" data-kind="s" aria-pressed="false">{{ t.nav_statements }}</button>
+    <button type="button" class="chip" data-kind="p" aria-pressed="false">{{ t.nav_topics }}</button>
+    <button type="button" class="chip" data-kind="m" aria-pressed="false">{{ t.search_media }}</button>
+  </div>
+  <p class="search-count muted" id="search-count" aria-live="polite"></p>
+  <ol class="search-results" id="search-results"
+      data-index="{{ url(lang ~ '/search-index.json') }}" data-base="{{ url('') }}" data-lang="{{ lang }}"
+      data-l-a="{{ t.nav_articles }}" data-l-n="{{ t.nav_news }} · Black Sea Way" data-l-s="{{ t.nav_statements }}"
+      data-l-p="{{ t.nav_topics }}" data-l-m="{{ t.search_media }}" data-l-count="{{ t.search_results }}"></ol>
+  <p class="empty" id="search-empty" hidden>{{ t.search_nothing }}</p>
+</div>
+{% endblock %}

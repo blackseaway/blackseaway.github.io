@@ -362,7 +362,13 @@
       "EU": "European Union",
       "NATO": "NATO",
       "INT": "International"
-    }
+    },
+    "search_title": "Search",
+    "search_site_placeholder": "Search articles, statements and news…",
+    "search_all": "All",
+    "search_media": "Media news",
+    "search_results": "results",
+    "search_nothing": "Nothing found. Try another word or fewer words."
   },
   "ro": {
     "lang_name": "Română",
@@ -727,7 +733,13 @@
       "EU": "Uniunea Europeană",
       "NATO": "NATO",
       "INT": "Internațional"
-    }
+    },
+    "search_title": "Căutare",
+    "search_site_placeholder": "Căutați articole, declarații și știri…",
+    "search_all": "Toate",
+    "search_media": "Știri din presă",
+    "search_results": "rezultate",
+    "search_nothing": "Nu s-a găsit nimic. Încercați alt cuvânt sau mai puține cuvinte."
   },
   "bg": {
     "lang_name": "Български",
@@ -1092,7 +1104,13 @@
       "EU": "Европейски съюз",
       "NATO": "НАТО",
       "INT": "Международни"
-    }
+    },
+    "search_title": "Търсене",
+    "search_site_placeholder": "Търсете статии, изявления и новини…",
+    "search_all": "Всички",
+    "search_media": "Новини от медиите",
+    "search_results": "резултата",
+    "search_nothing": "Няма резултати. Опитайте с друга дума или с по-малко думи."
   },
   "fi": {
     "lang_name": "Suomi",
@@ -1457,7 +1475,13 @@
       "EU": "Euroopan unioni",
       "NATO": "Nato",
       "INT": "Kansainvälinen"
-    }
+    },
+    "search_title": "Haku",
+    "search_site_placeholder": "Hae artikkeleita, lausuntoja ja uutisia…",
+    "search_all": "Kaikki",
+    "search_media": "Median uutiset",
+    "search_results": "tulosta",
+    "search_nothing": "Mitään ei löytynyt. Kokeile toista sanaa tai vähemmän sanoja."
   },
   "et": {
     "lang_name": "Eesti",
@@ -1822,7 +1846,13 @@
       "EU": "Euroopa Liit",
       "NATO": "NATO",
       "INT": "Rahvusvaheline"
-    }
+    },
+    "search_title": "Otsing",
+    "search_site_placeholder": "Otsi artikleid, avaldusi ja uudiseid…",
+    "search_all": "Kõik",
+    "search_media": "Meediauudised",
+    "search_results": "tulemust",
+    "search_nothing": "Midagi ei leitud. Proovige teist sõna või vähem sõnu."
   },
   "lt": {
     "lang_name": "Lietuvių",
@@ -2187,6 +2217,12 @@
       "EU": "Europos Sąjunga",
       "NATO": "NATO",
       "INT": "Tarptautinis"
-    }
+    },
+    "search_title": "Paieška",
+    "search_site_placeholder": "Ieškokite straipsnių, pareiškimų ir naujienų…",
+    "search_all": "Visi",
+    "search_media": "Žiniasklaidos naujienos",
+    "search_results": "rezultatai",
+    "search_nothing": "Nieko nerasta. Pabandykite kitą žodį arba mažiau žodžių."
   }
 }

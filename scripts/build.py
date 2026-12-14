@@ -402,6 +402,34 @@ def indicator_view(ind: dict, lang: str) -> dict:
             "note": pick(ind.get("note")), "date": ind.get("date", ""), "source": ind.get("source", {})}
 
 
+
+def _plain(html_text: str, limit: int = 4000) -> str:
+    text = re.sub(r"<[^>]+>", " ", html_text or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()[:limit]
+
+
+def search_index(lang: str, posts: list[dict], nv: list[dict], statements: list[dict], hubs: list[dict]) -> list[dict]:
+    """Search index for one language: newsroom articles, topic pages, official statements and collected news."""
+    out = []
+    for p in posts:
+        v = p["versions"][lang]
+        out.append({"k": "a" if p.get("kind") != "news" else "n", "t": v["title"], "s": v.get("summary", ""),
+                    "x": _plain(v.get("html", "")), "u": f"{lang}/articles/{p['slug']}.html", "d": str(p["date"])})
+    for h in hubs:
+        v = h["versions"][lang]
+        out.append({"k": "p", "t": v["title"], "s": v.get("summary", ""), "x": _plain(v.get("html", ""), 2000),
+                    "u": f"{lang}/topics/{h['slug']}.html", "d": ""})
+    for st in statements:
+        out.append({"k": "s", "t": st["who"], "s": st["summary"].get(lang) or st["summary"].get("en", ""),
+                    "x": " ".join([st["role"].get(lang) or st["role"].get("en", ""), st.get("quote", ""),
+                                   st.get("source", {}).get("name", "")]),
+                    "u": f"{lang}/statements.html#st-{st['id']}", "d": str(st["date"])[:10]})
+    for n in nv:
+        out.append({"k": "m", "t": n["title"], "s": n.get("summary", "")[:300], "x": n["source"], "u": n["url"],
+                    "d": n["published"][:10], "src": n["source"]})
+    return out
+
 def write(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
@@ -557,6 +585,9 @@ def build():
                    related=[r for r in posts if r["slug"] != p["slug"]][:4],
                    og_image=(f"{cfg['base_url']}/{p['image']}" if p.get("image") else None), **common_ctx)
         render("page.html", "about.html", lang, page=load_page("about", lang), **common_ctx)
+        render("search.html", "search.html", lang, **common_ctx)
+        write(OUT / lang / "search-index.json",
+              json.dumps(search_index(lang, posts, nv, statements, hubs), ensure_ascii=False, separators=(",", ":")))
         render("topics.html", "topics/index.html", lang, hubs=hubs, **common_ctx)
         ports_by_id = {p["id"]: p for p in ports}
         for h in hubs:

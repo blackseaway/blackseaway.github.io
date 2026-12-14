@@ -341,3 +341,22 @@ td.nowrap { white-space: nowrap; }
 .st-summary { margin: 0 0 8px; max-width: 760px; }
 .st-quote { border-left: 3px solid var(--gold); margin: 8px 0; padding: 2px 14px; font-style: italic; color: var(--ink-2); max-width: 760px; }
 .st-links { font-size: 13px; color: var(--ink-2); margin: 0; }
+
+/* site search */
+.main-nav a.nav-search { display: inline-flex; align-items: center; gap: 5px; }
+.search-page { padding: 28px 20px 48px; max-width: 860px; }
+.search-page h1 { margin: 0 0 14px; }
+.search-form { display: flex; gap: 8px; margin-bottom: 12px; }
+.search-form input { flex: 1; min-width: 0; font: inherit; font-size: 17px; padding: 10px 12px; border: 1px solid var(--ink-2); border-radius: 4px; }
+.search-form button { font: inherit; font-weight: 600; padding: 10px 18px; border: 0; border-radius: 4px; background: var(--navy); color: #fff; cursor: pointer; }
+.search-kinds { margin-bottom: 8px; }
+.search-count { font-size: 14px; margin: 6px 0 4px; }
+.search-results { list-style: none; margin: 0; padding: 0; }
+.search-results li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.search-results h2 { font-size: 19px; margin: 2px 0 4px; }
+.search-results p { margin: 0; color: var(--ink-2); font-size: 15px; }
+.search-results mark { background: #f9dca4; color: inherit; padding: 0 1px; }
+.search-results .meta { margin-top: 4px; }
+.brand-row { position: relative; }
+.brand-search { display: none; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); color: var(--ink); padding: 8px; }
+@media (max-width: 640px) { .brand-search { display: block; } .main-nav a.nav-search { display: none; } }

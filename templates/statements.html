@@ -27,7 +27,7 @@
 
   <ol class="statements" id="st-list">
     {% for s in statements %}
-    <li class="statement" data-region="{{ s.region }}" data-countries="{{ s.countries|join(' ') }}">
+    <li class="statement" id="st-{{ s.id }}" data-region="{{ s.region }}" data-countries="{{ s.countries|join(' ') }}">
       <div class="st-meta">
         <time datetime="{{ s.date }}">{{ s.day|date(lang) }}</time>
         <span class="st-countries">{% for c in s.countries %}{{ t.countries[c] or c }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
