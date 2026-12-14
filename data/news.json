@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-14T12:26:31Z",
+ "updated": "2026-12-14T12:50:16Z",
  "items": [
+  {
+   "id": "9dec30d4f0bf",
+   "lang": "en",
+   "title": "Barley Prices Rise in Black Sea Region, 14 Dec 2026",
+   "titles": {
+    "en": "Barley Prices Rise in Black Sea Region, 14 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmxnMEtzQmF2NGc1WlJQNUZyeXMzUTZHbHVESklGWFB3MmtNb281OVFxN0xqNGdtNmplTWVKMmZBcTQ4Tm0ycVdMS0tSbW4zVzN3YTZiUDlHQzRFUXdGUWRubmpybU1NZHRfVXJSVnZ6LXVBTGZRZW1PZnRwd0p4Q2pkRG1JVzVSX0t4NVdqVkE3MlBFT1ZJX0xqcVc?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-14T12:12:00Z",
+   "fetched": "2026-12-14T12:46:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "39a64eaad0bc",
    "lang": "bg",
@@ -664,6 +685,10 @@
     {
      "source": "БТА",
      "url": "https://www.bta.bg/bg/news/world/1266702-rusiya-nanese-udari-po-chetiri-tovarni-koraba-v-cherno-more-izpolzvani-za-voenn"
+    },
+    {
+     "source": "Dir.bg",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2x0OV9VRHdiNl9YczdfYjNmNm91TVFMWjFQUktXejA0bVBSalA1d0JsaWJ6ZTdBOTZ6ZFhKN01COWZ5Qm5WbFZ1N1VNSng1cXltNktMODJ3djh1Qk9DcEFEOXNYUlFZOENwTHp3N0hBZFZDSk5jNVN4WFJyUWpMZDFiTWZIUE5LN2k1cFE5eXBOQlU?oc=5"
     }
    ],
    "img_tried": true,
@@ -10286,6 +10311,31 @@
    "img_checked": true
   },
   {
+   "id": "21f03ddee33f",
+   "lang": "ro",
+   "title": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa",
+   "titles": {
+    "ro": "Atac rusesc în Marea Neagră. Două nave comerciale, lovite la sud și sud-vest de Odesa"
+   },
+   "summary": "Forțele ruse au atacat două nave comerciale în Marea Neagră. Moscova susține că acestea transportau arme și echipamente militare pentru Ucraina.",
+   "url": "https://www.realitatea.net/stiri/extern/atac-rusesc-in-marea-neagra-doua-nave-comerciale-lovite-la-sud-si-sud-vest-de-odesa-7ao1mo",
+   "source": "Realitatea.NET",
+   "published": "2026-12-03T01:54:00Z",
+   "fetched": "2026-12-14T12:46:13Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/10/nave-hepta-X83OiU.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.jlozMcrau5ZPt2f3w8qOcg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7f4fdf68d75b",
    "lang": "en",
    "title": "Ukraine war latest: At least 24 killed in Russian attacks across the country - as Moscow hits two vessels in Black Sea",
@@ -10833,65 +10883,6 @@
    "topics": [
     "attacks",
     "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a485a4eb9d16",
-   "lang": "bg",
-   "title": "Министър Стоянов: Прокуратурата трябва да каже какви са дроновете, атакували кораби в Черно море",
-   "titles": {
-    "bg": "Министър Стоянов: Прокуратурата трябва да каже какви са дроновете, атакували кораби в Черно море",
-    "en": "Minister Stoyanov: The Public Prosecutor’s Office must state what type of drones attacked ships in the Black Sea",
-    "ro": "Ministrul Stoyanov: Parchetul trebuie să precizeze ce tip de drone au atacat navele din Marea Neagră"
-   },
-   "summary": "\"Още нямаме информация дали дроновете са руски или не руски. Има досъдебно производство, информацията трябва да се търси от Военна прокуратура. Остава хипотезата, че те са руски\". Това обобщи днес ...",
-   "url": "https://www.dnevnik.bg/bulgaria/2026/12/03/4987801_ministur_stoianov_prokuraturata_triabva_da_kaje_kakvi/",
-   "source": "Дневник",
-   "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-03T07:50:47Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4973676.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._gNWJvjjGo9nKon5beK4Yw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Дневник",
-     "url": "https://www.dnevnik.bg/bulgaria/2026/12/03/4987801_ministur_stoianov_prokuraturata_triabva_da_kaje_kakvi/?ref=rss"
-    },
-    {
-     "source": "Dnevnik.bg",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczF6ZXVvWERsdktfckpvQVM1T0xfZ1NYN1JPZThqajNtQ1dpREFfMkVkYkJNMkluOHBSRnZ4V01yWUlZU2EtNnB6ZWpIY1BON1BOR1hoYWtNdmdhYVd6VmFmVVphendEOVZlM2hvTHdjQ1U2NkdoTHNFRFJrRV9vbVBfbWJlN3Q4YV9hX3NRbHVtTlZqVmZ0ODdzVjREa1NLdERKU0ducGo?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "b6f89f0b0094",
-   "lang": "ro",
-   "title": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Nu putem să spunem că nu s-a întâmplat nimic",
-   "titles": {
-    "ro": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Nu putem să spunem că nu s-a întâmplat nimic"
-   },
-   "summary": "Preşedintele Nicuşor Dan a declarat, recent, la Constanţa, că în ceea ce priveşte dronele şi resturile de drone care au ajuns pe teritoriul sau în apele ţării noastre se fac cercetări, iar în foarte m ...",
-   "url": "https://www.wall-street.ro/articol/politica/nicusor-dan-despre-atacurile-cu-drone-de-la-marea-neagra-zeci-atribuite.html",
-   "source": "Wall-Street.ro",
-   "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-14T12:22:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
    ],
    "places": [
     "constanta"
