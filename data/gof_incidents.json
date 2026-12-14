@@ -2645,6 +2645,34 @@
    "lat": 59.8977,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-461000238-83206",
+   "type": "SPOOFING",
+   "t": "2026-12-14T12:56:22Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.8711,
+   "lat": 60.5015,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
+  },
+  {
+   "id": "SPOOFING-461000234-83206",
+   "type": "SPOOFING",
+   "t": "2026-12-14T12:56:22Z",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.0025,
+   "lat": 60.5183,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }

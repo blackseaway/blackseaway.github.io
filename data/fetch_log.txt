@@ -1,8 +1,8 @@
 [fetch]  26/ 39 kept  Google News en
 [fetch]   5/ 19 kept  Google News en
-[fetch]   7/ 13 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20corridor%20vessels%20when%3A7d&hl: HTTP Error 429: Too Many Requests
 [fetch]   6/ 25 kept  Google News en
-[fetch]  17/ 31 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20grain%20exports%20shipping%20when: HTTP Error 429: Too Many Requests
 [fetch]   8/ 34 kept  Google News en
 [fetch]  13/ 21 kept  Google News en
 [fetch]  10/ 25 kept  Google News ro
@@ -10,17 +10,17 @@
 [fetch]   4/  8 kept  Google News ro
 [fetch]   4/  4 kept  Google News ro
 [fetch]  25/ 41 kept  Google News bg
-[fetch] FAIL https://news.google.com/rss/search?q=%22%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%20%D0%BC%D0%BE%D1%8: HTTP Error 429: Too Many Requests
+[fetch]   7/ 12 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
 [fetch]   0/  1 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Atradewindsnews.com%20%22Black%20Sea%22%20when%: HTTP Error 429: Too Many Requests
+[fetch]   3/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  5 kept  Google News en
 [fetch]   0/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Aimo.org%20%22Black%20Sea%22%20when%3A7d&hl=en-: HTTP Error 429: Too Many Requests
+[fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   2/ 12 kept  gCaptain
 [fetch]   0/ 10 kept  Splash247
@@ -78,24 +78,24 @@
 [fetch]   0/  0 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
-[fetch]  11/ 11 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]  12/ 12 kept  Bing News en
+[fetch]   2/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
-[fetch]   0/  0 kept  Bing News en
-[fetch]   0/  0 kept  Bing News ro
+[fetch]  12/ 12 kept  Bing News en
+[fetch]   0/  7 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[fetch]   0/ 12 kept  GDELT en
 [fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] 1/1 pictures found
-[images] verified 2: 1 usable on the site
+[images] 0/0 pictures found
+[images] verified 0: 0 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +9 new, 400 total, 23 from the last 24 h, newest 2026-12-14T12:12:00Z
+[news] +8 new, 400 total, 22 from the last 24 h, newest 2026-12-14T12:12:00Z
 [weather] 8/8 ports updated
 Ran 13 tests in 0.000s
 
 OK
-[gof] digitraffic: 766 positions, 725 vessel records
-[gof] tracked 79 vessels in the Gulf now (28 red), 0 new incidents, feed ok=True (median age 2.7 min)
+[gof] digitraffic: 765 positions, 726 vessel records
+[gof] tracked 79 vessels in the Gulf now (28 red), 2 new incidents, feed ok=True (median age 2.1 min)
