@@ -2743,6 +2743,20 @@
    "lat": 59.4577,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-538002621-20801",
+   "type": "COURSE_RU",
+   "t": "2026-12-14T23:40:35Z",
+   "mmsi": "538002621",
+   "imo": "9273088",
+   "name": "OKYROE",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0689,
+   "lat": 59.9079,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

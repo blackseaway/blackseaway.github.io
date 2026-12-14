@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:19:54Z",
+ "updated": "2026-12-14T23:39:48Z",
  "items": [
   {
    "id": "4c5bc3e6ea55",
@@ -251,6 +251,28 @@
    "source": "BurgasMedia",
    "published": "2026-12-14T10:56:43Z",
    "fetched": "2026-12-14T20:30:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d02898ae6223",
+   "lang": "en",
+   "title": "The ship that burned in a drone attack drifted off Rize! It drifted around the Black Sea for days",
+   "titles": {
+    "en": "The ship that burned in a drone attack drifted off Rize! It drifted around the Black Sea for days"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRm9LclZmc3Q0X0tiTXJnSi1XLVZuVEdCbE1Ud2dHSGJ3TlFJdm0xTkxNN1psNzUzaDNVQTRMQTh5Z3lCS0ZFc1lSQVVuS0FvNXhZMkdVUndJWUVMSlhWZjd6YlFxVFN0eVFFc3VOMkxBRnFnclpoeUQ4ak95SlJPTnNWNlp6SEc1VDdZ?oc=5",
+   "source": "Haberler.com",
+   "published": "2026-12-14T10:49:47Z",
+   "fetched": "2026-12-14T23:36:24Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -757,6 +779,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW1VeWx1X0ZWbno3LUJRQmhtQlI0VU81U0ZEOTRMZEJOTnpXNExicmgwcXkzX1Z4TDdRczMxZU50aTd5VWRKVFJTM3BVMGlYaWlEVUVIRlp5dko0dXRHZG5nVlVmSVVmUmJ3V0pQMWFxaE52a3RkUVZrU3E4UnBpa2QzUXpkUlhueUVJT2RXb2RSUWNLM0JxOWRncEhPdUs5dV9pOU9nYnU?oc=5"
+    },
+    {
+     "source": "nova.bg",
+     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNX3VjUGFaZTZHcFpTdGF4OV8zWUpHVXFheWQ2YUlRd1doclo1dmk3R3N3RmZDeTVLV0lvaWJsX04yaFN5b2dIX3hhbUFUN3BKWEdSUndPbmxxUGRwelN5cC1sbHpPSzZtTE5jcmtMclQ4dkFGNG1kUHVzSVJ0UWxSVzRUOHAwQ29ZNlE1UjhCT2JoWWEtTE04MXFQZE11NUNpX240QTNDeWFKY29ULXlSdTdBaTVNdHA1eERjX05fWGJGWlBRN0xhRmUzWC12aGU1UGwwMWxXekNKeUg3dld0aVpGcVRXZ3ZyUDFZYTVOOVQxWUZuenZwcnRDV1hQT1ZzNWZBeXViNUdYdEVHTmYtcW9vMGlYZ1lyZThRamQ2TzJQWV9ZREFodjZ2MnBLTFVLY1RyRmpLemNTRUZ4bHo5YmZwY0RLSDJDT3NvVVJ5bUFjaUJhZkVob2dvSjZDN3ZVR1VMck5wWlRlLWdTZ29xSkYyS1RVV0NZLUUyUEhPc3JTZ1RfbW9jM2o5WnJLN0NsemtDdnpickNiT1pXZjdIbjRWelQ3dDhFZk1kajhrZzE2NDgxNFByek9JYV9NN2ZPbi11MnptZk5VNUVSRHF1dzZhNXZfQ3h3UE5kUmlsQjZKSDlWcm1yelpMQTVpUnJGYXdoT2dzQjlSZGdQQW1DQVpSME1xVTJQbFc4dkZteEJ1ZjJzYlJjUVA4elV2ZnVMWTJ0OHE2M291bFBQY3lQUTUtek9idw?oc=5"
     }
    ],
    "img_tried": true,
@@ -1233,7 +1259,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Утро",
+     "url": "https://utroruse.com/article/1347513/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1490,6 +1521,28 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "932efd76a025",
+   "lang": "bg",
+   "title": "Румъния осъди атаките срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "Румъния осъди атаките срещу търговски кораби в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDM2U1drc1JfclJMa0RNU2c1ZkVFcExiV05UM3RxTG5ybmxlOTUtWXdxVFdmYzhWVFVzM2poRDR1di01NnJZR1ZjS2xPRHkwaFN0S0ZmdmxSWFlGLWdTdmdZR0JXNWJVYmdncUlVX01ndGsyTkhQVEZYaWVFdFdKd2N6dTZGOGR3S1RHYnItRDU4UEJadl9odWRsY3c?oc=5",
+   "source": "БТА",
+   "published": "2026-12-13T06:36:24Z",
+   "fetched": "2026-12-14T23:36:24Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -9558,6 +9611,34 @@
    "img_checked": true
   },
   {
+   "id": "7b514799d5c3",
+   "lang": "en",
+   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
+   "titles": {
+    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
+   },
+   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
+   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
+   "source": "Stéphane Larue",
+   "published": "2026-12-04T04:08:00Z",
+   "fetched": "2026-12-14T23:36:24Z",
+   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10766,98 +10847,6 @@
     {
      "source": "Il Foglio",
      "url": "https://www.ilfoglio.it/en/world/2026/12/04/news/la-germania-aiuta-molto-kyiv-ma-nel-contrasto-alla-flotta-ombra-russa-ha-delle-falle-ecco-perche--415623"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e68c6990eb33",
-   "lang": "ro",
-   "title": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
-   "titles": {
-    "ro": "Rusia a atacat două nave cargo în Marea Neagră. România și Bulgaria pregătesc un centru de securitate maritimă",
-    "en": "Russia has attacked two cargo ships in the Black Sea. Romania and Bulgaria are setting up a maritime security centre",
-    "bg": "Русия нападна два товарни кораба в Черно море. Румъния и България подготвят център за морска сигурност"
-   },
-   "summary": "Rusia susține că a lovit cu drone alte două nave comerciale în apropierea portului ucrainean Odesa. Atacurile au fost anunțate la o zi după ce președinții României și Bulgariei au discutat despre cons ...",
-   "url": "https://newsweek.ro/actualitate/rusia-a-atacat-doua-nave-cargo-in-marea-neagra-romania-si-bulgaria-pregatesc-un-centru-de-securitate-maritima",
-   "source": "Newsweek Romania",
-   "published": "2026-12-03T05:51:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://newsweek.ro/resize/jKMdtTQnyF9U76fbr3uSo4LnXV2eYjGJUKwznl7LzeE/rs:fill:1200:630:1/g:ce/aHR0cHM6Ly9uZXdzd2Vlay5yby9zdG9yYWdlL211bHRpbWVkaWEvMjAyNi8xMi9Od3FSTVV4b0t6RTRGdTdlQTNjZk5HMG9yQzRRRmR0VWQ3cEZRWmdQLmpwZw.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QHAICYWVbEtC_F0OMN9EyA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1107784-es-podgotva-morski-centar-v-cherno-more-s-balgaria-i-rumania"
-    },
-    {
-     "source": "BZI.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNPdWxUOWtrWVF4dFA3TjhSMVIwTU42d1hSMVN1VzlYTzNGSDJjUGcyOEpGczdYcGhRYUNjU3NwdTYzNWlqTXpBSlV2R2tEZy1ZaWcxVmR4ckc3TmR4VS13NFZZcjY5SFE3NFNFOHlNNXpLNmFxTjVTZ0dFWlZoQk9nZlpnUUtKbng4M1M4Q3o4YTB1SHJROEo1cnY5bXBYUEUzaXJZOW1WaHdqSHpDOWloekFVdk9BbFNabDk4OU91dHE4b1VCdWlpX0w2d3AtUkp0ajYxOWRHZ19vcGd4Rw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f4435e89677a",
-   "lang": "en",
-   "title": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
-   "titles": {
-    "en": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
-   },
-   "summary": "Grain ship Alya Beren went aground near the Sariyer district of Istanbul in Turkey on Wednesday as a severe storm pushed it towards the shore. Turkish authorities said that the high waves also let ...",
-   "url": "https://www.marineinsight.com/alya-beren-grain-ship-aground-istanbul-grain-ship-alya-beren-aground-istanbul-bo/",
-   "source": "Marine Insight",
-   "published": "2026-12-03T04:35:00Z",
-   "fetched": "2026-12-13T09:53:08Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-ship-ran-aground.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NjeUs-zu2CH4GLXml9ERVw&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [
-    "bosphorus"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "108e70d6a6a7",
-   "lang": "ro",
-   "title": "Ministrul Apărării și ambasadorul Canadei au discutat despre securitatea la Marea Neagră și cooperarea în industria de apărare",
-   "titles": {
-    "ro": "Ministrul Apărării și ambasadorul Canadei au discutat despre securitatea la Marea Neagră și cooperarea în industria de apărare",
-    "en": "The Defence Minister and the Canadian Ambassador discussed security in the Black Sea and cooperation in the defence industry",
-    "bg": "Министърът на отбраната и посланикът на Канада обсъдиха въпросите за сигурността в Черно море и сътрудничеството в отбранителната промишленост"
-   },
-   "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a discutat joi cu ambasadorul Canadei în România, Kevin Rex, despre extinderea cooperării bilaterale în domeniul apărării, securitatea la Marea Neagră ...",
-   "url": "https://www.mediafax.ro/politic/ministrul-apararii-si-ambasadorul-canadei-au-discutat-despre-securitatea-la-marea-neagra-si-cooperarea-in-industria-de-aparare-23853747",
-   "source": "Mediafax",
-   "published": "2026-12-03T04:17:00Z",
-   "fetched": "2026-12-03T12:28:04Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8170457-mediafax_foto-alexandru_dobre-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eJEUNcPa3xBJNo_xWqgdaA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/politic/ministrul-apararii-a-discutat-cu-ambasadoarea-norvegiei-despre-securitatea-la-marea-neagra-si-razboiul-din-ucraina-23854247"
     }
    ],
    "img_tried": true,
