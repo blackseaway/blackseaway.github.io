@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T13:41:06Z",
+ "updated": "2026-12-14T14:11:11Z",
  "items": [
+  {
+   "id": "f622c83207ad",
+   "lang": "en",
+   "title": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast",
+   "titles": {
+    "en": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjkzbC1COTJsT1QyZk55MW1lTHUtXzBQMm1KdVZqVkZUS0lqbV9oZm9ySV8wSE5TMHZTSEo2WW53dmpwaGhlaDFjUzMzNnFIWlhLZTZ6VVUzUk5nMTU0MWJqbGJTSGhoMm9ZOVVoWjFDY294YlFhSFRyVDJFeUFzZUJJWjYxdkh1dVVJQXFHS2ZtVTBqbGFFZzE5LXptTmh1RjlvT2UtUWpHeHZrNjZaN2JETC1kZHBGMlE?oc=5",
+   "source": "Türkiye Today",
+   "published": "2026-12-14T13:39:45Z",
+   "fetched": "2026-12-14T14:07:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "40de1edacfcb",
    "lang": "en",
@@ -108,28 +130,6 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "419c9f51a1ad",
-   "lang": "en",
-   "title": "Russia says it struck four cargo vessels in Black Sea, hits Ukraine logistics hub",
-   "titles": {
-    "en": "Russia says it struck four cargo vessels in Black Sea, hits Ukraine logistics hub"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0ZXVjBaRDZkdkRWQzkzVnhrRTM4bHR3YTVIWDBlVDFGekhYRkJlUDE5ZEQ5R3RZSmZMQU5veGRTM0FsckNFY1B4eHlOYmNwSTR4bVZRZGtGRkFPSXgzOEpqNnVUTFNQWk14TTU4ejBQSkVwckM0cDVVY0x2dEVpdWxtYlhOcjBRZkFXdG8yRjAwRXJveTRidDRhV1hwM2VSQm14R1BjTDEtbkNia2VwWGl0YWNvcjk5TFB0Z1pGdG5jNmZTd1lVSNIBzgFBVV95cUxQMjdYb2RVSHdrdW9lbTdrenJsODZIYWRTb0U4OVlHSE0zbnhpc1JTd1ZDVkxhQlVJMTZPOXhleVdQQzhoMXNHNVpQU0xLTGJEb0lJbUU1UEtMWkl6UGJSS19RWlNZTWtmbHQwcXJfLVlmelhBSmZHQ0I1THRFSmJBSVpmNklMd2hLR196MERlS0MxTHJQdGI5cVJSN003dGdVbDdlMVB6Xy1mdlYzZFJaVTIxQUlEZUNJUjI0U01weDVTMzZzbENDUHNiRm1UQQ?oc=5",
-   "source": "Telegraph India",
-   "published": "2026-12-14T08:25:33Z",
-   "fetched": "2026-12-14T11:00:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -289,6 +289,30 @@
    "img_checked": true
   },
   {
+   "id": "04bb0149696a",
+   "lang": "bg",
+   "title": "Необичайна гледка: Черноморските вълни изхвърлиха тонове нахут от заседнал кораб, плажът побеля",
+   "titles": {
+    "bg": "Необичайна гледка: Черноморските вълни изхвърлиха тонове нахут от заседнал кораб, плажът побеля"
+   },
+   "summary": "Необичайна гледка: Черноморските вълни изхвърлиха тонове нахут от заседнал кораб, плажът побеля. От плавателния съд са се разпиляли и картофи, лук и репички. Хората край Истанбул събират каквото могат ...",
+   "url": "https://www.flashnews.bg/neobichajna-gledka-chernomorskite-valni-izhvarliha-tonove-nahut-ot-zasednal-korab-plazhat-pobelya/",
+   "source": "flashnews",
+   "published": "2026-12-14T06:05:00Z",
+   "fetched": "2026-12-14T14:07:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c967b4e83fbe",
    "lang": "en",
    "title": "Wheat Prices Fall in Black Sea and EU, 14 Dec 2026",
@@ -381,6 +405,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "eca45b678a1b",
+   "lang": "en",
+   "title": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region",
+   "titles": {
+    "en": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region"
+   },
+   "summary": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region.",
+   "url": "https://www.newsquawk.com/headlines/russia-says-it-hit-four-cargo-vessels-in-the-black-sea-and-a-logistics-hub-in-ukraines-dnipropetrovsk-region",
+   "source": "newsquawk",
+   "published": "2026-12-14T01:11:00Z",
+   "fetched": "2026-12-14T14:07:39Z",
+   "image": "https://www.newsquawk.com/assets/placeholder_images_for_news_by_category/Geopolitical/2.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ya5NEw61VbYDu_9cYyNKGQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0ZXVjBaRDZkdkRWQzkzVnhrRTM4bHR3YTVIWDBlVDFGekhYRkJlUDE5ZEQ5R3RZSmZMQU5veGRTM0FsckNFY1B4eHlOYmNwSTR4bVZRZGtGRkFPSXgzOEpqNnVUTFNQWk14TTU4ejBQSkVwckM0cDVVY0x2dEVpdWxtYlhOcjBRZkFXdG8yRjAwRXJveTRidDRhV1hwM2VSQm14R1BjTDEtbkNia2VwWGl0YWNvcjk5TFB0Z1pGdG5jNmZTd1lVSNIBzgFBVV95cUxQMjdYb2RVSHdrdW9lbTdrenJsODZIYWRTb0U4OVlHSE0zbnhpc1JTd1ZDVkxhQlVJMTZPOXhleVdQQzhoMXNHNVpQU0xLTGJEb0lJbUU1UEtMWkl6UGJSS19RWlNZTWtmbHQwcXJfLVlmelhBSmZHQ0I1THRFSmJBSVpmNklMd2hLR196MERlS0MxTHJQdGI5cVJSN003dGdVbDdlMVB6Xy1mdlYzZFJaVTIxQUlEZUNJUjI0U01weDVTMzZzbENDUHNiRm1UQQ?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10697,34 +10748,6 @@
    "img_checked": true
   },
   {
-   "id": "4b628ab58237",
-   "lang": "en",
-   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
-   "titles": {
-    "en": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea"
-   },
-   "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1…",
-   "url": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
-   "source": "USNI News",
-   "published": "2026-12-02T17:48:17Z",
-   "fetched": "2026-12-14T11:00:07Z",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/HYeZzc1WgAAoehl.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Newsweek",
-     "url": "https://www.newsweek.com/videos/suspected-russian-shadow-fleet-tanker-boarded-by-eu-forces-in-arabian-sea"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "3290e3ac8d23",
    "lang": "ro",
    "title": "Top cele mai importante porturi din UE. Pe ce loc s-a aflat Portul Constanţa anul trecut",
@@ -10869,31 +10892,6 @@
     "policy",
     "shipping",
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9a1188e9921f",
-   "lang": "ro",
-   "title": "Agresiunea Rusiei: Ministrul de Externe Neculăescu susține că NATO și-ar crește prezența la Marea Neagră cu sisteme anti-drone, radare și avioane de patrulare maritimă ...",
-   "titles": {
-    "ro": "Agresiunea Rusiei: Ministrul de Externe Neculăescu susține că NATO și-ar crește prezența la Marea Neagră cu sisteme anti-drone, radare și avioane de patrulare maritimă ...",
-    "en": "Russian aggression: Foreign Minister Neculăescu claims that NATO is set to increase its presence in the Black Sea with anti-drone systems, radars and maritime patrol aircraft ...",
-    "bg": "Агресията на Русия: Външният министър Некулаеску твърди, че НАТО ще засили присъствието си в Черно море с системи за противодействие на дронове, радари и самолети за морско патрулиране ..."
-   },
-   "summary": "Dan Neculăescu, ministrul Afacerilor Externe, a declarat miercuri seară la finalul discuțiilor de la NATO că alianța nord-atlantică ar implementa noi ...",
-   "url": "https://www.g4media.ro/agresiunea-rusiei-ministrul-de-externe-neculaescu-sustine-ca-nato-si-ar-creste-prezenta-la-marea-neagra-cu-sisteme-anti-drone-radare-si-avioane-de-patrulare-maritima-nu-exista-consens-pentru-dobor.html",
-   "source": "G4Media.ro",
-   "published": "2026-12-02T16:00:00Z",
-   "fetched": "2026-12-03T06:10:22Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2023/02/326930595_869153120869849_775373244686350266_n-e1675870620750.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7WO5AtljJPOA_e7uinqGKQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
    ],
    "places": [],
    "also": [],
