@@ -14,8 +14,21 @@
 {% endif %}
 
 <div class="wrap">
+  {% if posts %}{% set lead_post = pinned or (posts|selectattr('image')|first) or posts[0] %}
+  {% set side_posts = (posts|reject('equalto', lead_post)|list)[:4] %}
+  <section class="featured newsroom" aria-labelledby="newsroom-title">
+    <h2 class="section-title" id="newsroom-title"><a href="{{ url(lang ~ '/articles/') }}">{{ t.from_newsroom }}</a></h2>
+    <div class="feat-lead">{{ m.newsroom_story(lead_post, t, lang, true) }}</div>
+    <div class="feat-side">
+      {% for p in side_posts %}{{ m.newsroom_story(p, t, lang) }}{% endfor %}
+      <a class="more-link" href="{{ url(lang ~ '/articles/') }}">{{ t.all_articles }} →</a>
+    </div>
+  </section>
+  {% endif %}
+
   {% if featured %}
-  <section class="featured">
+  <section class="featured media-news" aria-labelledby="media-news-title">
+    <h2 class="section-title" id="media-news-title"><a href="{{ url(lang ~ '/news.html') }}">{{ t.nav_news }}</a></h2>
     {% if pin_ext %}{% set pe = pin_ext %}
     <div class="feat-lead">
       <article class="story lead">
@@ -24,27 +37,6 @@
         <h3><a href="{{ pe.url }}" data-goatcounter-click="out: {{ pe.source }}" data-goatcounter-title="{{ pe.title[lang] or pe.title[pe.lang] }}" target="_blank" rel="noopener" lang="{{ lang if pe.title[lang] else pe.lang }}">{{ pe.title[lang] or pe.title[pe.lang] }}</a></h3>
         {% if pe.summary and pe.summary[lang] %}<p class="story-summary">{{ pe.summary[lang] }}</p>{% endif %}
         <div class="meta"><span class="src">{{ pe.source }}</span> · <time datetime="{{ pe.published }}">{{ pe.published|short(lang) }}</time></div>
-      </article>
-    </div>
-    <div class="feat-side">
-      {% if pinned %}{% set v = pinned.versions[lang] %}
-      <article class="story">
-        <a class="story-img" href="{{ url(lang ~ '/articles/' ~ pinned.slug ~ '.html') }}" tabindex="-1" aria-hidden="true"><img src="{{ url(pinned.image) }}" alt="" decoding="async"></a>
-        <span class="kicker">{{ t.from_newsroom }}</span>
-        <h3><a href="{{ url(lang ~ '/articles/' ~ pinned.slug ~ '.html') }}" lang="{{ pinned.lang if v.untranslated else lang }}">{{ v.title }}</a></h3>
-        <div class="meta"><span class="src">Black Sea Way</span> · {{ pinned.date|date(lang) }}</div>
-      </article>
-      {% for n in featured[:2] %}{{ m.story(n, t, lang) }}{% endfor %}
-      {% else %}{% for n in featured[:3] %}{{ m.story(n, t, lang) }}{% endfor %}{% endif %}
-    </div>
-    {% elif pinned %}{% set v = pinned.versions[lang] %}
-    <div class="feat-lead">
-      <article class="story lead">
-        <a class="story-img" href="{{ url(lang ~ '/articles/' ~ pinned.slug ~ '.html') }}" tabindex="-1" aria-hidden="true"><img src="{{ url(pinned.image) }}" alt="" decoding="async"></a>
-        <span class="kicker">{{ t.from_newsroom }}</span>
-        <h3><a href="{{ url(lang ~ '/articles/' ~ pinned.slug ~ '.html') }}" lang="{{ pinned.lang if v.untranslated else lang }}">{{ v.title }}</a></h3>
-        {% if v.summary %}<p class="story-summary" lang="{{ pinned.lang if v.untranslated else lang }}">{{ v.summary }}</p>{% endif %}
-        <div class="meta"><span class="src">Black Sea Way</span> · {{ pinned.date|date(lang) }}</div>
       </article>
     </div>
     <div class="feat-side">{% for n in featured[:3] %}{{ m.story(n, t, lang) }}{% endfor %}</div>
@@ -74,12 +66,6 @@
         <a class="more-link" href="{{ url(lang ~ '/news.html') }}">{{ t.all_news }} →</a>
       </section>
 
-      {% if posts %}
-      <section class="section">
-        <h2 class="section-title"><a href="{{ url(lang ~ '/articles/') }}">{{ t.nav_articles }}</a></h2>
-        {% for p in posts[:2] %}{{ m.post_card(p, t, lang) }}{% endfor %}
-      </section>
-      {% endif %}
     </aside>
   </div>
 

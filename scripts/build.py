@@ -542,7 +542,7 @@ def build():
         pinned = next((p for p in posts if p["pinned"] and p.get("image")), None)
         render("home.html", "index.html", lang, news=nv[:24], pinned=pinned, pin_ext=pin_ext,
                featured=view(hl["featured"]), latest=view(hl["latest"]),
-               sections=[{"key": sct["key"], "items": view(sct["items"])} for sct in hl["sections"]], posts=[p for p in posts][:3],
+               sections=[{"key": sct["key"], "items": view(sct["items"])} for sct in hl["sections"]], posts=posts[:8],
                indicators=[indicator_view(i, lang) for i in indicators][:4], stats=stats,
                ports=[dict(p, latest=[news_view(i, lang) for i in p["latest"]]) for p in ports],
                counters=counters, safety=safety, weather=weather, hubs=hubs, **common_ctx)

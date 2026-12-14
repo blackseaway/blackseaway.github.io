@@ -75,6 +75,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; }
 .feat-side .story-img { grid-column: 2; grid-row: 1 / span 3; margin: 0; }
 .feat-side .story-img img { aspect-ratio: 1 / 1; }
 .feat-side .story h3 { font-size: 18px; }
+.featured > .section-title { grid-column: 1 / -1; margin-bottom: -10px; }
+.newsroom .feat-side .more-link { margin-top: auto; }
 @media (max-width: 860px) { .featured { grid-template-columns: 1fr; } .story.lead h3 { font-size: 26px; } }
 
 /* columns & sections */
