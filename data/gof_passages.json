@@ -3155,6 +3155,41 @@
    "name": "ARISTA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-14T16:50:40Z",
+   "dir": "in",
+   "mmsi": "314001079",
+   "imo": "9291640",
+   "name": "LIMNOS",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-14T16:50:42Z",
+   "dir": "out",
+   "mmsi": "305579000",
+   "imo": "9360996",
+   "name": "SADALSUUD",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-14T16:50:43Z",
+   "dir": "out",
+   "mmsi": "257206000",
+   "imo": "9279410",
+   "name": "GERDA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

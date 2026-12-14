@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-14T15:07:18Z",
+ "updated": "2026-12-14T16:50:49Z",
  "items": [
+  {
+   "id": "0682717c8edd",
+   "lang": "bg",
+   "title": "След атака с дронове: Кораб заседна в Черно море",
+   "titles": {
+    "bg": "След атака с дронове: Кораб заседна в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUxaNGtWZWNJUDZtQk41S18tRWNGYXZFbmRERDBoa2NuYUpwbHRQSXF4RFlvSC1DWVBTYTlJVzRaQlg4ZGktR192ZklQSGVsYnU2ZlFOUkNjY1dzd01nb3pFVVV6eEJCdnBIOVlfVzVDLTkyQ2M5b05XaDF3cHBoUmY0SQ?oc=5",
+   "source": "Darik.bg",
+   "published": "2026-12-14T15:11:29Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ace54f093d5d",
+   "lang": "en",
+   "title": "Bulgarian, Romanian PMs Condemn Attacks on Commercial Vessels in the Black Sea",
+   "titles": {
+    "en": "Bulgarian, Romanian PMs Condemn Attacks on Commercial Vessels in the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRU9VSlFjYlMweXc4SC05VVFkUGVLdkJ2dFViRDVsNFVmTVUwRWk4cHpIMFFRVVZQV0oybXMyQ0RNZ1N1X0NEV3NMRVNVVmpENzRLOTllWkZURllCTXVTQVNXMWdkR3pKTXJFb1ZtV1ZjcGRpcTdNSGV3OFBpY1ltOHdUMDFSUjl6enZCLTloYWpuLTF5cGkyVWtaSzZpM1lKajBYOXdyX2NnZU9PSDhncGliWlB0QV9EWm5Gcg?oc=5",
+   "source": "БТА",
+   "published": "2026-12-14T15:05:12Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "fe5d1ffc0ac7",
    "lang": "en",
@@ -484,6 +529,41 @@
    "img_checked": true
   },
   {
+   "id": "5e91b9dadb15",
+   "lang": "bg",
+   "title": "Товарен кораб, поразен от дронове край руско пристанище, заседна край турско градче",
+   "titles": {
+    "bg": "Товарен кораб, поразен от дронове край руско пристанище, заседна край турско градче"
+   },
+   "summary": "Плавалият под камерунски флаг Lider Ilyas е ударен преди осем дни край Туапсе, а днес е забелязан в плитчините край Фъндъклъ ...",
+   "url": "https://dnes.dir.bg/svyat/tovaren-korab-porazen-ot-dronove-kray-rusko-pristanishte-zasedna-kray-tursko-gradche",
+   "source": "Dnes.dir.bg",
+   "published": "2026-12-13T23:16:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://static.dir.bg/uploads/images/2026/12/14/3057494/800x480.jpg?_=1797264373",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.bXJRK0KW3qA4vhv-qLr-pw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "tuapse"
+   ],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmcxVVNnUGQzdjlXUl9Yck5xUkZ3NWo0OUNaSTA1bjdrM3NlNnRLUTJVR0tmOWFoRUl5cTBBUTNkN1p6MGtPbXp6ZDh1WW1EZW1PUTRNZEViN1BQX01oR1dZVU91aGtCUmVGYkcxYVdYYWFPUGRLVWZjaUd4SmhEekJ3X1d3YXBvMV9tOGhHUFN0NlNZNXdaeXdJd2I3N1J1VmxCaHNJMnpXS2FDTWNkZTVSaGh5eWNCMTRPbnNsdEF1dw?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW1VeWx1X0ZWbno3LUJRQmhtQlI0VU81U0ZEOTRMZEJOTnpXNExicmgwcXkzX1Z4TDdRczMxZU50aTd5VWRKVFJTM3BVMGlYaWlEVUVIRlp5dko0dXRHZG5nVlVmSVVmUmJ3V0pQMWFxaE52a3RkUVZrU3E4UnBpa2QzUXpkUlhueUVJT2RXb2RSUWNLM0JxOWRncEhPdUs5dV9pOU9nYnU?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c7e9f86a5c23",
    "lang": "en",
    "title": "Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends",
@@ -502,6 +582,123 @@
     "shipping",
     "energy",
     "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f75573cb2501",
+   "lang": "bg",
+   "title": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране ...",
+   "titles": {
+    "bg": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране ..."
+   },
+   "summary": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране между Констанца и Варна. Това съобщи премиерът Румен ...",
+   "url": "https://bntnews.bg/news/balgariya-i-rumaniya-uskoryavat-izgrazhdaneto-na-centar-za-morska-sigurnost-sas-spodeleno-bazirane-mezhdu-konstanca-i-varna-1427501news.html",
+   "source": "БНТ Новини",
+   "published": "2026-12-13T20:17:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://bntnews.bg/f/news/b/1427/13b0c386ea673c7d1ad07202165e7415.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IsdRt3hiWQcvZDvHediPbw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "constanta",
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d2bb7504e8b8",
+   "lang": "bg",
+   "title": "България и Румъния планират мостове, ВЕЦ и морски център срещу дроновете в Черно море ОБЗОР",
+   "titles": {
+    "bg": "България и Румъния планират мостове, ВЕЦ и морски център срещу дроновете в Черно море ОБЗОР"
+   },
+   "summary": "До март 2027 г. се очаква договор за проучване на нов мост при Русе–Гюргево. Двете държави координират и общи способности за наблюдение на Черно море ...",
+   "url": "https://fakti.bg/bulgaria/1111234-balgaria-i-rumania-planirat-mostove-vec-i-morski-centar-sreshtu-dronovete-v-cherno-more-obzor",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-13T20:14:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/9f8/balgaria-i-rumania-planirat-mostove-vec-i-morski-centar-sreshtu-dronovete-v-cherno-more-obzor-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MmK_alNJXLWzkaAPMF6mQA&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7e39ae4615bf",
+   "lang": "en",
+   "title": "Bulgaria and Romania Push for New Danube Bridges and Black Sea Security",
+   "titles": {
+    "en": "Bulgaria and Romania Push for New Danube Bridges and Black Sea Security"
+   },
+   "summary": "Bulgarian Prime Minister Rumen Radev and Romanian Prime Minister Luca Niculescu have agreed to accelerate cooperation on Danube crossings and Black Sea security, while expressing differing views on ...",
+   "url": "https://www.novinite.com/articles/242073/Bulgaria+and+Romania+Push+for+New+Danube+Bridges+and+Black+Sea+Security",
+   "source": "Novinite",
+   "published": "2026-12-13T20:07:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://www.novinite.com/media/images/2026-12/photo_verybig_242073.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b292270933fd",
+   "lang": "bg",
+   "title": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно ...",
+   "titles": {
+    "bg": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно ..."
+   },
+   "summary": "Двамата с румънския премиер Лука Никулеску категорично осъждаме ударите по търговски кораби в Черно море. Това не е само заплаха за нашата сигурност. Това е заплаха за нашите икономики, за продоволств ...",
+   "url": "https://www.bta.bg/bg/videos/42050",
+   "source": "БТА",
+   "published": "2026-12-13T19:49:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://www.bing.com/th?id=ONUT.oAYoHi7dazPzQtQs5IF_tw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oAYoHi7dazPzQtQs5IF_tw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b290bd477426",
+   "lang": "bg",
+   "title": "site.btaБългария и Румъния координират придобиването на способности за наблюдение на Черно море ...",
+   "titles": {
+    "bg": "site.btaБългария и Румъния координират придобиването на способности за наблюдение на Черно море ..."
+   },
+   "summary": "България и Румъния координират усилията си за придобиване на способности, които да осигурят необходимото ниво на ситуационна осведоменост за откриване и проследяване на дронове в Черно море. До средат ...",
+   "url": "https://www.bta.bg/bg/news/bulgaria/1267202-balgariya-i-rumaniya-koordinirat-pridobivaneto-na-sposobnosti-za-nablyudenie-na-",
+   "source": "БТА",
+   "published": "2026-12-13T19:31:00Z",
+   "fetched": "2026-12-14T16:46:39Z",
+   "image": "https://www.bing.com/th?id=ONUT.-SmE330Sf6RuoH9TfO-zRg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-SmE330Sf6RuoH9TfO-zRg&pid=News",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -1069,6 +1266,10 @@
     {
      "source": "A News",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORk5oNGVsM1VfX1pnMHphZ1BQeVp3ckdZV3lLOHBRdDA4cVU2cHV0SDlSRHBuejBKVFBvV1pKbHh3NTlLUWdOMkVYWThqUlRJQnR1dk9QbU5wNW4yeUlnUnFuMDdQRmZmMXV4Tm1adFVTNkloWHpEaGx6aFUwWFczZW5DZkFFQVdWb3dYTENvVGZNUFpFYUh5eGFhSHZKQktLQWU4V3JTZWRHQ3hwRTZVZHU4Rk9Ddw?oc=5"
+    },
+    {
+     "source": "newsquawk",
+     "url": "https://www.newsquawk.com/headlines/russia-struck-two-black-sea-cargo-ships-ifx-reports"
     }
    ],
    "img_tried": true,
@@ -9140,34 +9341,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-14T14:36:23Z",
-   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10667,207 +10840,6 @@
     "baltic"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "933edf3fe428",
-   "lang": "en",
-   "title": "A cat-and-mouse game on the high seas: Inside Europe’s efforts to tackle Russia’s ‘shadow fleet’ funding Moscow’s war",
-   "titles": {
-    "en": "A cat-and-mouse game on the high seas: Inside Europe’s efforts to tackle Russia’s ‘shadow fleet’ funding Moscow’s war",
-    "ro": "Un joc de-a șoarecele și pisica în marea liberă: în culisele eforturilor Europei de a combate „flota fantomă” a Rusiei, care finanțează războiul de la Moscova",
-    "bg": "Игра на „котка и мишка“ в открито море: Как Европа се бори срещу „сенчестия флот“ на Русия, който финансира войната на Москва"
-   },
-   "summary": "Greek navy frigate the Navarinon ploughs through the glistening waters of the Mediterranean on the front line of Europe’s cat-and-mouse efforts to counter ...",
-   "url": "https://www.malaymail.com/news/world/2026/12/03/a-cat-and-mouse-game-on-the-high-seas-inside-europes-efforts-to-tackle-russias-shadow-fleet-funding-moscows-war/245608",
-   "source": "Malay Mail",
-   "published": "2026-12-02T23:00:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/02/377481.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3eBlQrqgA4y_BWlMR5Ji5A&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5601bb81ea6b",
-   "lang": "ro",
-   "title": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Zeci, atribuite - Wall-Street.ro",
-   "titles": {
-    "ro": "Nicușor Dan, despre atacurile cu drone de la Marea Neagră: Zeci, atribuite - Wall-Street.ro",
-    "en": "Nicușor Dan on the drone attacks in the Black Sea: Dozens, attributed – Wall-Street.ro",
-    "bg": "Никушор Дан за атаките с дронове в Черно море: Десетки, според оценките - Wall-Street.ro"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY3NQNXFIUHFNYTY2NU9ONG9pTm41QWVETGRoVldPOTh3N3psLXJUTGFzY1ItMHFzR1ZUak1tbVFhZ0l2UEV5UmdyMVdlX0ZJTzRDcUNwN09GYjZjTVVzUW95YlVtZDNHOUJld2t6b2diX2pWZ2J6S19wdk9IZXFzQ1B5ZmtBSjUtamVzcWVic0ZVU2xVc2ppNGtENlRvQzhJNkQwSWVxMVo3SWtYZFd2LVhNZkdvdw?oc=5",
-   "source": "Wall-Street.ro",
-   "published": "2026-12-02T22:20:59Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9b846f2f797e",
-   "lang": "en",
-   "title": "German police chief made secret trip to Moscow to discuss Russia's shadow fleet and actions in Baltic",
-   "titles": {
-    "en": "German police chief made secret trip to Moscow to discuss Russia's shadow fleet and actions in Baltic",
-    "ro": "Șeful poliției germane a efectuat o vizită secretă la Moscova pentru a discuta despre flota secretă a Rusiei și acțiunile acesteia în Marea Baltică",
-    "bg": "Главата на германската полиция е направил тайна визита в Москва, за да обсъди „сенчестия флот“ на Русия и действията ѝ в Балтийско море"
-   },
-   "summary": "Der Spiegel has reported that Federal Police head Dieter Romann made a secret trip to Moscow in March 2025 to meet an FSB general over Baltic shadow fleet tensions, amid German caution against ...",
-   "url": "https://www.yahoo.com/news/world/articles/german-police-chief-made-secret-054300736.html",
-   "source": "Yahoo",
-   "published": "2026-12-02T21:43:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c66e1e06b6fa640e3c8ae2e61e39399ae9e46c5dd717a868388a218d00b5a2d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2F0cc24940509852e62557a0cb1e41927f.jpg_up.jpg",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "hromadske",
-     "url": "https://hromadske.ua/en/europa/275441-german-federal-police-chief-secretly-visited-moscow-for-shadow-fleet-talks-spiegel"
-    },
-    {
-     "source": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/region/german-police-chief-secretly-met-fsb-official-in-moscow-over-shadow-fleet-report-3233754"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cec6b37727a0",
-   "lang": "ro",
-   "title": "Video Nava distrusă de drone în Marea Neagră a ajuns aproape de mal. Operaţiunea de recuperare, prea scumpă",
-   "titles": {
-    "ro": "Video Nava distrusă de drone în Marea Neagră a ajuns aproape de mal. Operaţiunea de recuperare, prea scumpă",
-    "en": "Video: The ship destroyed by drones in the Black Sea has drifted close to the shore. The salvage operation is too costly",
-    "bg": "Видео: Корабът, унищожен от дронове в Черно море, се е приближил до брега. Операцията по изваждането му е твърде скъпа"
-   },
-   "summary": "Nava eșuată la Vadu după un atac cu dronă a ajuns lângă plajă. Furtunile din ultimele zile au împins vasul la mai puțin de 30 de metri de țărm. Toate încercările de remorcare au eșuat până ...",
-   "url": "https://observatornews.ro/eveniment/nava-distrusa-de-drone-in-marea-neagra-a-ajuns-aproape-de-mal-operatiunea-de-recuperare-prea-scumpa-674333.html",
-   "source": "Observator News",
-   "published": "2026-12-02T21:40:00Z",
-   "fetched": "2026-12-03T18:06:10Z",
-   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/03/ofNdFBH1ZRC_4O.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.pUZH5xzFrXCCkBXFeQG3xg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Observator News",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdk1lbUQ2US16QmN1YnhCSU52Y3o5WFdFTlpVSEF2Nno0cFBOODEtX2w3dWtIOXd4ejdGQlRVdHUzUjZ4ZVU5RWNNdlZVRGRhZHNNcEFPMFN4YnlsYVR6R1ZQMk95Uno4dDZVemR3Q0NuYnpnUWs0OGtYWmlfc2ZXeWRzMnRwa2ZBbjBvNGgtdy1qX0ozYTZUR09iZFhZVlhGb0NxeEp6YTJibm1EbW5tbWJ5TEs4T3kycEZTeURFMVEtbnNJMHdNQjE3TFZrNkpQTmV0cUhIOUJPTFowckhhbg?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6191b6f86a55",
-   "lang": "en",
-   "title": "23 Indian nationals have died in West Asia conflict, five during Black Sea attacks: MEA",
-   "titles": {
-    "en": "23 Indian nationals have died in West Asia conflict, five during Black Sea attacks: MEA",
-    "ro": "23 de cetățeni indieni și-au pierdut viața în conflictul din Asia de Vest, dintre care cinci în timpul atacurilor din Marea Neagră: Ministerul Afacerilor Externe",
-    "bg": "23 индийски граждани са загинали в конфликта в Западна Азия, пет от тях – при атаките в Черно море: Министерството на външните работи"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVpKYVJ2a2RCQkU5a0JYeERMaWVpWnlNR0JnUXp5amJpVVY4TTNhX1NpR0NZVkhuNUpVeG5QQS1fSWpDUUxCVk5OOWR2SWFBblRCY1lZdVVkQkIyQzY5Ym9XcGRLN2x5OE50M2ExOFJlZzc4ejE0c0NhemdSQklwMWNidXdOVVdaekV1MENIT1BHYklHU0kySUZnU3NnVTgtTldzeEw2elBzMWJfRUxjdA?oc=5",
-   "source": "DD News",
-   "published": "2026-12-02T19:00:30Z",
-   "fetched": "2026-12-04T08:42:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3da4a175b486",
-   "lang": "bg",
-   "title": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море",
-   "titles": {
-    "bg": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море",
-    "en": "Romania is set to receive greater support from NATO to strengthen security in the Black Sea",
-    "ro": "România va beneficia de un sprijin mai mare din partea NATO pentru consolidarea securității în Marea Neagră"
-   },
-   "summary": "Румъния ще получи по-голяма подкрепа от НАТО за укрепване на сигурността в Черно море, обяви министърът на външните работи Дан Некулаеску в публикация във Facebook.",
-   "url": "https://nova.bg/news/view/2026/12/03/561596/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D1%89%D0%B5-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8-%D0%BF%D0%BE-%D0%B3%D0%BE%D0%BB%D1%8F%D0%BC%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0-%D0%BE%D1%82-%D0%BD%D0%B0%D1%82%D0%BE-%D0%B7%D0%B0-%D1%83%D0%BA%D1%80%D0%B5%D0%BF%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
-   "source": "Нова телевизия",
-   "published": "2026-12-02T18:39:00Z",
-   "fetched": "2026-12-03T15:38:21Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1796308659.JPG",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "138c90e2f972",
-   "lang": "ro",
-   "title": "Cel puțin 13 nave comerciale au fost lovite în Marea Neagră; atacurile cresc riscurile pentru transport și portul Constanța",
-   "titles": {
-    "ro": "Cel puțin 13 nave comerciale au fost lovite în Marea Neagră; atacurile cresc riscurile pentru transport și portul Constanța",
-    "en": "At least 13 commercial vessels have been struck in the Black Sea; the attacks are increasing the risks to shipping and the port of Constanța",
-    "bg": "Най-малко 13 търговски кораба са били ударени в Черно море; атаките увеличават рисковете за транспорта и пристанището в Констанца"
-   },
-   "summary": "Cel puțin 13 nave comerciale au fost lovite în Marea Neagră, iar atacurile cresc riscurile pentru transport, Constanța și asigurări.",
-   "url": "https://www.sfin.ro/atacuri-drone-marea-neagra-6/",
-   "source": "sfin.ro",
-   "published": "2026-12-02T18:07:00Z",
-   "fetched": "2026-12-03T12:28:04Z",
-   "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Black-Sea-drones-illustration-1-alt-color-2400-1024x684.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.PMYnDvuRkOW153yMcmsuqg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "insurance",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Saptamana Financiara",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb2VKc3N6TXdGUG5NVjROWkxCQ2ZJblhfa1FxWVRMMzk3OFUydktaUzRHakJzZEZEb1VBSVUwZEhCb0dKZ1NuTVBSUFBXNzBrQnUzSkllX3NuMGlxRXc?oc=5"
-    },
-    {
-     "source": "Ziare.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnNPYS1zQXlDSzdyWU5icVFqTm9qSzBPN3A5aTlXTDdsOVEtYmNSV2hXaHNkbnVKOHpXVmJrVE10RG1SNFp3eExuelVLTlZfT2F3cTRJOXlEOXJTelc3MEFmMDloRTI1cDhhTHYzV1ptVW1VVG92X0dqdXc5OWVSUzhUTHBEOFRQUTFlVEpleWtxSVZTblkyU3lMY9IBowFBVV95cUxNN3JQdlRrblVNWHZ4TlhkU1FwVHNOT0c2bjdEaGY3bl9CSDFTMEtjNW94cElGV0RjV0FqZ05yQy1wdXptdzJZN0lGNlpwX3pxdVRWTGd2VGl6NWJOX2JjSHptV3BQMFVTSG51dnhXYUlVY2NSa1hRMDlONkstdnJSV0ZIUUZRbDJid1lSUmdMYzV5cjBnSkJsMFpwVFk1ZnRSUVNF?oc=5"
-    },
-    {
-     "source": "Romania TV",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVBudGxVeTVMOWNSdkdSaHZsQW5aUU93RFM0RFJHZk96aUxRNlE2dDdkaXhDdWZaMXN1cjlzNG4wVkhFcGJsUDJuT0pENG1Gczh0ZVFDeWpVRlNaeHVBczB1OXNjR1hBMlhvQjRrZ1RBaDZzdXVUSDVsRGJJU0ZuRXc5ek9qaDhCUjkyeVlRd0hFRGRGdFhfazNYbDlkajJJS21YMERkbGowTXFyMll4dU1la21QYUxiSmJDRGN1ME1JYURLUzlHaFJOaXFkdE1oU3liR2VPeGZnRjJ2Y2c?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

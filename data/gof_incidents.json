@@ -2715,6 +2715,20 @@
    "lat": 60.331,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "COURSE_RU-613606102-20801",
+   "type": "COURSE_RU",
+   "t": "2026-12-14T16:51:36Z",
+   "mmsi": "613606102",
+   "imo": "9430272",
+   "name": "JIN HUI",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0816,
+   "lat": 59.9156,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
