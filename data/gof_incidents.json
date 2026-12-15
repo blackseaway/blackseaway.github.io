@@ -2799,6 +2799,34 @@
    "lat": 59.9592,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273127630-1797314155",
+   "type": "ENTRY_RED",
+   "t": "2026-12-15T05:56:59Z",
+   "mmsi": "273127630",
+   "imo": "9402263",
+   "name": "EVKLAZ",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4225,
+   "lat": 59.5705,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273272260-1797306677",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-15T05:56:59Z",
+   "mmsi": "273272260",
+   "imo": "9436006",
+   "name": "GUSTAV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.1833,
+   "lat": 59.6031,
+   "detail": "no AIS for 126 min",
+   "alert": true
   }
  ]
 }

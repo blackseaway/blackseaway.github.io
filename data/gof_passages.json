@@ -3317,6 +3317,24 @@
    "name": "SOLAR KATHERINE",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-15T05:55:56Z",
+   "dir": "in",
+   "mmsi": "273217120",
+   "imo": "9251509",
+   "name": "CRYSTAL VLADIVOSTOK",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-15T05:55:55Z",
+   "dir": "in",
+   "mmsi": "273127630",
+   "imo": "9402263",
+   "name": "EVKLAZ",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
