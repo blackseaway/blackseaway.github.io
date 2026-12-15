@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-15T12:55:22Z",
+ "updated": "2026-12-15T13:53:40Z",
  "items": [
+  {
+   "id": "13fff691c95d",
+   "lang": "ro",
+   "title": "Forțele Navale Române, furnizor de securitate pe Dunăre și în Marea Neagră",
+   "titles": {
+    "ro": "Forțele Navale Române, furnizor de securitate pe Dunăre și în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHhndnpCNWRXQnQxakJ6dEpQVy1FMnlTSkhfRUxRb1cwdmUzZjN6clFBQjMyRHd6RVZYbGhTNWJwYmo1X3lKZFFWRnVTQWNQTTlrejU5cmdsVU1fOUtzbUlIV1RxQ3dEbEtqRlN1eWxSZzdxaGZIZFRFSTBvTXN5eWxiaGR3SmdmU3FicVYwWjM4OE9wdUZEbTdQOEVoaWpicXh5RFRra0hteW81Nm5yWl80c2JSZVpodjc2R1RB?oc=5",
+   "source": "Ziarul Amprenta",
+   "published": "2026-12-15T12:12:32Z",
+   "fetched": "2026-12-15T13:49:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "677d4d235bdf",
    "lang": "en",
@@ -256,6 +279,29 @@
    "places": [
     "varna"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3f7735bd6dd8",
+   "lang": "en",
+   "title": "Ukraine has seized 56 tankers belonging to Russia's shadow fleet",
+   "titles": {
+    "en": "Ukraine has seized 56 tankers belonging to Russia's shadow fleet"
+   },
+   "summary": "In Ukraine, 56 tankers belonging to the Russian shadow fleet and 42 vessels used to illegally export Ukrainian agricultural products were seized. In addition, as part of investigations into crimes ...",
+   "url": "https://ua.news/en/ukraine/ukrayina-areshtuvala-56-tankeriv-tinovogo-flotu-rf",
+   "source": "UA.NEWS",
+   "published": "2026-12-14T16:59:00Z",
+   "fetched": "2026-12-15T13:49:31Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/680288a77a105/opera_znimok_2026_12_15_145819_censor_net.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10768,90 +10814,6 @@
      "url": "https://www.msn.com/en-us/news/other/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/ar-AA2iP98Q"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "1306f390dab0",
-   "lang": "bg",
-   "title": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот",
-   "titles": {
-    "bg": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот",
-    "en": "European leaders meet in Paris to discuss tougher measures against Russia’s shadow fleet",
-    "ro": "Liderii europeni s-au reunit la Paris pentru a discuta despre măsuri mai stricte împotriva flotei rusești clandestine"
-   },
-   "summary": "Министри и високопоставени дипломати се събраха днес в Париж, за да обсъдят приемането на по-строги санкции срещу руския сенчест флот, предаде БТА по информация на ДПА и Асошиейтед прес. Москва използ ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24052094",
-   "source": "24 Часа",
-   "published": "2026-12-03T16:05:00Z",
-   "fetched": "2026-12-04T13:01:36Z",
-   "image": "https://cache2.24chasa.bg/Images/Cache/150/IMAGE_24052150_1200_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.OQn3QOkp6gBtg3EOe5yWHA&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Newsday",
-     "url": "https://www.newsday.com/news/nation/paris-shadow-fleet-f06004"
-    },
-    {
-     "source": "Associated Press News",
-     "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52"
-    },
-    {
-     "source": "U.S. News & World Report",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-04/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet"
-    },
-    {
-     "source": "Мениджър",
-     "url": "https://manager.bg/ес/v-pariz-podgotvat-novi-sankcii-srestu-ruskia-senchest-flot-"
-    },
-    {
-     "source": "Military.com",
-     "url": "https://www.military.com/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet"
-    },
-    {
-     "source": "New York Daily News",
-     "url": "https://www.nydailynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/"
-    },
-    {
-     "source": "Мениджър",
-     "url": "https://manager.bg/%D0%B5%D1%81/v-pariz-podgotvat-novi-sankcii-srestu-ruskia-senchest-flot-"
-    },
-    {
-     "source": "The Mercury News",
-     "url": "https://www.mercurynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "edf9bc12f839",
-   "lang": "ro",
-   "title": "Portul Constanța, în centrul unui proces pe tema bugetului companiei care-l administrează! Anunțul Curții de Apel",
-   "titles": {
-    "ro": "Portul Constanța, în centrul unui proces pe tema bugetului companiei care-l administrează! Anunțul Curții de Apel",
-    "en": "The Port of Constanța at the centre of a legal case concerning the budget of the company that manages it! Announcement by the Court of Appeal",
-    "bg": "Пристанището в Констанца – в центъра на съдебен процес, свързан с бюджета на компанията, която го управлява! Съобщение на Апелативния съд"
-   },
-   "summary": "Magistrații de la Curtea de Apel Constanța au făcut un anunț de ultim moment într-unul dintre procesele care vizează Portul Constanța.",
-   "url": "https://ziarulamprenta.ro/justitie/portul-constanta-in-centrul-unui-proces-pe-tema-bugetului-companiei-care-l-administreaza-anuntul-curtii-de-apel/608596/",
-   "source": "ziarulamprenta",
-   "published": "2026-12-03T16:00:00Z",
-   "fetched": "2026-12-04T04:25:41Z",
-   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/12/portul-constanta-acvatoriul-portului-constanta-seara-ZA.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3KeeB_V-nmEc11SIdpDd8g&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

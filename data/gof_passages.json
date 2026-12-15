@@ -3441,6 +3441,28 @@
    "name": "DONIA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-15T13:54:09Z",
+   "dir": "out",
+   "mmsi": "636015701",
+   "imo": "9527441",
+   "name": "CHRYSANTHI S",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T13:54:06Z",
+   "dir": "in",
+   "mmsi": "351210000",
+   "imo": "9571636",
+   "name": "AVELLANEDA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
