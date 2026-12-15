@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:43:11Z",
+ "updated": "2026-12-15T06:48:39Z",
  "items": [
   {
    "id": "c625d9f68207",
@@ -102,6 +102,10 @@
     {
      "source": "The Killeen Daily Herald",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa3pidWk0QlZGVTJyRDd6R09sWXVmdlBldUhOZ0xad0NFc0x3VzdjTXVBWVJRbmRXMTdzMVlORmlwcE5ZaEJqc0xLMmVDTXF5b3J5VDNWRGxFSjNJOE5ycFJVcWJJVXZ4RHlNaVdOUkhIb0hsMWxuSWRBVmdUcEFIV21BaEptcnhQZVEwSmpDNkhsOUVudElCRE9rMDY3aEhib1dmTVkyWko2OURESC1XbjU0NFI2XzFtbEJFWlREMmlNbExHc2NtV2hTdU1QMDBBWkhVaFduaUl4d01sYTBIbXJsSW1nN1J6STVZa0VuVVZzbjZNTXRxcVh3?oc=5"
+    },
+    {
+     "source": "Cecil Daily",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPa3RTRndOU1pNOExlamJKeXZvcHRnMXNQaXRsbnZsRVZSTUhSTndtOWZlWDc3NlpwNVRyUFJFRVVWandnUmJhRzd6cGhMSXdicGIwZWg4dnBVRm5lSzQ2R1dZdHN1b3F2czRJZFRGLXF4SzBPWjVody1tdTFubFh4bHlkeXd4cDRCQ0wwRkI0M2dPbkNodnVBbTVmcXQxVjI0SnZUYVBvNWNOc0Y0NHdDQXVObEFJLXVoMXRnS1Q3eTBFUndneTJKclpNN3BoTVUxMDgwS29mSkF6YmRyeWV5X3psdnFHQlNsNHJLaG1ZTDM5NmVqRG9JQmFsY3FndVJp?oc=5"
     }
    ],
    "img_tried": true,
@@ -9788,34 +9792,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-14T23:36:24Z",
-   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10847,6 +10823,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e3bcb81e985b",
+   "lang": "ro",
+   "title": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong",
+   "titles": {
+    "ro": "Alertă pe Marea Neagră: ARSVOM intervine la o navă sub pavilion Hong Kong"
+   },
+   "summary": "ARSVOM a fost solicitată pentru o misiune Medevac la bordul navei XIN HAI TONG 56, aflată în apropierea Constanței. Un marinar are nevoie de ajutor medical.",
+   "url": "https://www.realitatea.net/stiri/social/alerta-pe-marea-neagra-arsvom-intervine-la-o-nava-sub-pavilion-hong-kong-umkkws",
+   "source": "Realitatea.NET",
+   "published": "2026-12-03T06:49:00Z",
+   "fetched": "2026-12-15T06:44:37Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/06/nava-pe-marea-neagra-Zvhaku.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LsksrAqc4FamnOUWQEkgyA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]

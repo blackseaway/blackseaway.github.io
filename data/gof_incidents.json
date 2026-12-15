@@ -2841,6 +2841,62 @@
    "lat": 59.5366,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-372777000-83209",
+   "type": "SPOOFING",
+   "t": "2026-12-15T06:49:27Z",
+   "mmsi": "372777000",
+   "imo": "9365362",
+   "name": "WINDAR",
+   "score": 15,
+   "tier": "green",
+   "lon": 28.3748,
+   "lat": 60.5331,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
+  },
+  {
+   "id": "SPOOFING-461000238-83209",
+   "type": "SPOOFING",
+   "t": "2026-12-15T06:49:27Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.8653,
+   "lat": 60.496,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
+  },
+  {
+   "id": "SPOOFING-461000234-83209",
+   "type": "SPOOFING",
+   "t": "2026-12-15T06:49:27Z",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.0351,
+   "lat": 60.5041,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
+  },
+  {
+   "id": "SPOOFING_SPIKE-all-499254",
+   "type": "SPOOFING_SPIKE",
+   "t": "2026-12-15T06:49:27Z",
+   "mmsi": "all",
+   "imo": "",
+   "name": "",
+   "score": 0,
+   "tier": "green",
+   "lon": 26.0,
+   "lat": 59.9,
+   "detail": "3 impossible position jumps this hour",
+   "alert": true
   }
  ]
 }
