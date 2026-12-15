@@ -32,7 +32,7 @@
     {% if pin_ext %}{% set pe = pin_ext %}
     <div class="feat-lead">
       <article class="story lead">
-        {% if pe.image %}<a class="story-img" href="{{ pe.url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ url(pe.image) if pe.image.startswith('media/') else pe.image }}" alt="" decoding="async" referrerpolicy="no-referrer"></a>{% endif %}
+        {% if pe.image %}<a class="story-img" href="{{ pe.url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ url(pe.image) if pe.image.startswith('media/') else pe.image }}" alt="" decoding="async" referrerpolicy="no-referrer"></a>{% else %}<a class="story-img" href="{{ pe.url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ url('assets/logo-wide.jpg') }}" alt="" decoding="async"></a>{% endif %}
         {% if pe.topic %}<span class="kicker">{{ t.topics[pe.topic] }}</span>{% endif %}
         <h3><a href="{{ pe.url }}" data-goatcounter-click="out: {{ pe.source }}" data-goatcounter-title="{{ pe.title[lang] or pe.title[pe.lang] }}" target="_blank" rel="noopener" lang="{{ lang if pe.title[lang] else pe.lang }}">{{ pe.title[lang] or pe.title[pe.lang] }}</a></h3>
         {% if pe.summary and pe.summary[lang] %}<p class="story-summary">{{ pe.summary[lang] }}</p>{% endif %}
@@ -52,7 +52,7 @@
       {% for sec in sections %}
       <section class="section">
         <h2 class="section-title"><a href="{{ url(lang ~ '/news.html') }}?topic={{ sec.key }}">{{ t.topics[sec.key] }}</a></h2>
-        <ul class="news-list">{% for n in sec['items'] %}{{ m.news_item(n, t, lang, place_names) }}{% endfor %}</ul>
+        <ul class="news-list">{% for n in sec['items'] %}{{ m.news_item(n, t, lang, place_names, true) }}{% endfor %}</ul>
       </section>
       {% endfor %}
     </div>

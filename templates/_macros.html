@@ -7,22 +7,22 @@
 {%- endmacro %}
 
 {# list row: headline + optional square picture on the side #}
-{% macro news_item(n, t, lang, place_names) -%}
-<li class="news-item{% if n.image %} has-img{% endif %}" data-topics="{{ n.topics|join(' ') }}">
+{% macro news_item(n, t, lang, place_names, fallback=false) -%}
+<li class="news-item{% if n.image or fallback %} has-img{% endif %}" data-topics="{{ n.topics|join(' ') }}">
   <div class="news-body">
     {{ kicker(n, t) }}
     <a class="news-title" href="{{ n.url }}" data-goatcounter-click="out: {{ n.source }}" data-goatcounter-title="{{ n.title }}" target="_blank" rel="noopener nofollow" lang="{{ n.shown_lang }}">{{ n.title }}</a>
     {{ meta(n, t, lang) }}
     {% if n.also %}<div class="also">{{ t.also_reported }}: {% for a in n.also[:4] %}<a href="{{ a.url }}" target="_blank" rel="noopener nofollow">{{ a.source }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</div>{% endif %}
   </div>
-  {% if n.image %}<a class="thumb" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url(n.image) if n.image.startswith('media/') else n.image }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('li').classList.remove('has-img');this.parentNode.remove()"></a>{% endif %}
+  {% if n.image %}<a class="thumb" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url(n.image) if n.image.startswith('media/') else n.image }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{{ url('assets/logo-wide.jpg') }}'"></a>{% elif fallback %}<a class="thumb thumb-logo" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url('assets/logo-wide.jpg') }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
 </li>
 {%- endmacro %}
 
 {# featured story: big picture on top #}
 {% macro story(n, t, lang, lead=false) -%}
 <article class="story{% if lead %} lead{% endif %}">
-  {% if n.image %}<a class="story-img" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url(n.image) if n.image.startswith('media/') else n.image }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>{% endif %}
+  {% if n.image %}<a class="story-img" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url(n.image) if n.image.startswith('media/') else n.image }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{{ url('assets/logo-wide.jpg') }}'"></a>{% else %}<a class="story-img" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url('assets/logo-wide.jpg') }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async"></a>{% endif %}
   {{ kicker(n, t) }}
   <h3><a href="{{ n.url }}" data-goatcounter-click="out: {{ n.source }}" data-goatcounter-title="{{ n.title }}" target="_blank" rel="noopener nofollow" lang="{{ n.shown_lang }}">{{ n.title }}</a></h3>
   {{ meta(n, t, lang) }}
@@ -32,7 +32,7 @@
 {% macro newsroom_story(p, t, lang, lead=false) -%}
 {% set v = p.versions[lang] %}{% set href = url(lang ~ '/articles/' ~ p.slug ~ '.html') %}{% set plang = p.lang if v.untranslated else lang %}
 <article class="story{% if lead %} lead{% endif %}">
-  {% if p.image %}<a class="story-img" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ url(p.image) }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async"></a>{% endif %}
+  {% if p.image %}<a class="story-img" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ url(p.image) }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async"></a>{% else %}<a class="story-img" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ url('assets/logo-wide.jpg') }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async"></a>{% endif %}
   <span class="kicker">{{ t.nav_news if p.kind == 'news' else t.nav_articles }}</span>
   <h3><a href="{{ href }}" lang="{{ plang }}">{{ v.title }}</a></h3>
   {% if lead and v.summary %}<p class="story-summary" lang="{{ plang }}">{{ v.summary }}</p>{% endif %}
