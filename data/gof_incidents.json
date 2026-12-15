@@ -2785,6 +2785,20 @@
    "lat": 59.6068,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002323-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T03:52:40Z",
+   "mmsi": "667002323",
+   "imo": "9292838",
+   "name": "LISTIGA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4155,
+   "lat": 59.9592,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
