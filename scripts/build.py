@@ -681,14 +681,17 @@ def rss_feed(cfg, posts, items, lang="en", name=None) -> str:
     built = format_datetime(entries[0][0] if entries else now_utc())
     self_url = f"{base}/{name or f'feed-{lang}.xml'}"
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
-            f'<?xml-stylesheet type="text/xsl" href="{base}/assets/feed.xsl"?>\n'
+            '<?xml-stylesheet type="text/css" href="/assets/feed.css"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
             f"<title>{esc(cfg['name'])} ({lang.upper()})</title><link>{base}/{lang}/</link>"
             f'<atom:link href="{self_url}" rel="self" type="application/rss+xml"/>'
             f"<language>{lang}</language><lastBuildDate>{built}</lastBuildDate><ttl>60</ttl>"
             "<description>Black Sea and Baltic shipping, security and trade monitor</description>"
             f"<image><url>{base}/assets/logo-square.png</url><title>{esc(cfg['name'])} ({lang.upper()})</title><link>{base}/{lang}/</link></image>"
-            f"{body}</channel></rss>\n")
+            f"{body}"
+            # browsers no longer run XSLT; this XHTML script renders a readable page, feed readers ignore it
+            '<script xmlns="http://www.w3.org/1999/xhtml" src="/assets/feed.js" defer="defer"></script>'
+            "</channel></rss>\n")
 
 
 def sitemap_xml(cfg, posts, news_updated, only=None, extra=None) -> str:
