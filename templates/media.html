@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% set page_id = 'media' %}
+{% set title = 'For the media' %}
+{% block content %}
+<div class="wrap article">
+  <h1>For the media</h1>
+  <p class="lead">Newsrooms, journalists and news agencies can follow Black Sea Way automatically via RSS or contact us for interviews, data and corrections.</p>
+
+  <div class="media-grid">
+    <section class="media-card">
+      <h2>RSS feeds</h2>
+      <p>Subscribe to the full feed of our analysis and curated news. Available in all site languages.</p>
+      <ul class="rss-list">
+        {% for l in langs %}
+        <li><a class="button" href="{{ url('feed-' ~ l ~ '.xml') }}">RSS {{ l|upper }}</a></li>
+        {% endfor %}
+        <li><a class="button primary" href="{{ url('feed.xml') }}">RSS (English, main)</a></li>
+      </ul>
+      <p class="note">Feeds update every hour. Use the English feed as the primary source.</p>
+    </section>
+
+    <section class="media-card">
+      <h2>Press contact</h2>
+      <p>For interviews, exclusive data, corrections or partnership requests:</p>
+      <p><a class="button primary" href="mailto:{{ cfg.contact_email }}?subject=Media%20inquiry">{{ cfg.contact_email }}</a></p>
+      <p><a href="{{ url(lang ~ '/contact.html') }}">Or use the contact form</a></p>
+    </section>
+
+    <section class="media-card">
+      <h2>Social media</h2>
+      <p>We also publish selected stories on social platforms.</p>
+      <ul class="plain-links">
+        {% for s in cfg.social %}<li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.name }}</a></li>{% endfor %}
+      </ul>
+    </section>
+  </div>
+
+  <h2>What is in the RSS feed</h2>
+  <ul>
+    <li>Our own analysis and investigations (priority)</li>
+    <li>Curated headlines from trusted sources about Black Sea and Baltic shipping security</li>
+    <li>Official statements and key figures when published</li>
+  </ul>
+
+  <p class="note">Black Sea Way is an independent journalistic project. All external news link to the original publishers.</p>
+</div>
+{% endblock %}
