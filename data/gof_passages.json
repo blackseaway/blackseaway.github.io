@@ -3546,6 +3546,41 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-15T21:24:58Z",
+   "dir": "in",
+   "mmsi": "230690000",
+   "imo": "9797802",
+   "name": "LUNNI",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-15T21:25:05Z",
+   "dir": "out",
+   "mmsi": "219031111",
+   "imo": "9474450",
+   "name": "BISCAY",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T21:25:04Z",
+   "dir": "out",
+   "mmsi": "667002357",
+   "imo": "9260275",
+   "name": "KATRAN",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
