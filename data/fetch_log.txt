@@ -1,19 +1,19 @@
-[fetch]  23/ 24 kept  Google News en
+[fetch]  22/ 23 kept  Google News en
 [fetch]   4/ 10 kept  Google News en
-[fetch]  10/ 20 kept  Google News en
+[fetch]  10/ 19 kept  Google News en
 [fetch]   8/ 31 kept  Google News en
 [fetch]  25/ 35 kept  Google News en
-[fetch]  10/ 36 kept  Google News en
+[fetch]  10/ 35 kept  Google News en
 [fetch]  21/ 35 kept  Google News en
 [fetch]   9/ 18 kept  Google News ro
 [fetch]   1/  3 kept  Google News ro
 [fetch]   3/  4 kept  Google News ro
 [fetch]   3/  4 kept  Google News ro
-[fetch]  24/ 45 kept  Google News bg
-[fetch]   7/ 14 kept  Google News bg
+[fetch]  23/ 46 kept  Google News bg
+[fetch]   7/ 13 kept  Google News bg
 [fetch]   0/  1 kept  Google News bg
 [fetch]   1/  2 kept  Google News en
-[fetch]   3/  4 kept  Google News en
+[fetch]   3/  5 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
@@ -23,7 +23,7 @@
 [fetch]   0/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
-[fetch]   1/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
@@ -37,11 +37,11 @@
 [fetch]   2/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
-[fetch]   0/ 16 kept  Helsinki Times
+[fetch]   0/  0 kept  Helsinki Times
 [fetch]  11/ 11 kept  Bing News en
 [fetch]  10/ 11 kept  Bing News en
 [fetch]   7/ 11 kept  Bing News en
-[fetch]   3/ 11 kept  Bing News en
+[fetch]   4/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
@@ -53,7 +53,7 @@
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
 [fetch]   4/ 12 kept  Bing News ro
-[fetch]  10/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News bg
 [fetch]   8/ 12 kept  Bing News bg
 [fetch]   2/  7 kept  Bing News bg
@@ -87,15 +87,24 @@
 [fetch]   0/  7 kept  Bing News ro
 [fetch]   7/ 11 kept  Bing News bg
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] 1/1 pictures found
-[images] verified 2: 1 usable on the site
+[fetch]   0/  0 kept  GDELT en
+[images] 24 Часа: HTTP Error 403: Forbidden
+[images] 1/2 pictures found
+[images] verified 2: 2 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +14 new, 400 total, 19 from the last 24 h, newest 2026-12-15T12:12:32Z
-[weather] 8/8 ports updated
-Ran 13 tests in 0.001s
+[news] +15 new, 400 total, 17 from the last 24 h, newest 2026-12-15T12:12:32Z
+[weather] odesa: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+[weather] danube: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+[weather] constanta: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+[weather] varna: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+[weather] burgas: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+[weather] bosphorus: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+[weather] georgia: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+[weather] russia: HTTP 429 for https://api.open-meteo.com/v1/forecast: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+[weather] 0/8 ports updated
+Ran 13 tests in 0.000s
 
 OK
-[gof] digitraffic: 868 positions, 798 vessel records
-[gof] tracked 110 vessels in the Gulf now (41 red), 0 new incidents, feed ok=True (median age 2.0 min)
+[gof] digitraffic: 866 positions, 799 vessel records
+[gof] tracked 108 vessels in the Gulf now (40 red), 0 new incidents, feed ok=True (median age 2.7 min)

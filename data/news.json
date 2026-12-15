@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:53:40Z",
+ "updated": "2026-12-15T14:18:45Z",
  "items": [
   {
    "id": "13fff691c95d",
@@ -1942,6 +1942,10 @@
     {
      "source": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGpkTU9SdzNRN2NHSmtnWklNbThBZGZmQkhoOFhxdGxzM09QVTR3S3VCSzREWk51NHNvUFpBRXhIUmpQZWdJWktobk0zdHdEeEtzR1d1VnVrd1ZHbXRNdElZbUVhN2dXNmRDYWN5aVdMeDhlOEZ5aVpMWVQxNWtnWHA1VWQ2UTZMdHdjenlTb1MxV0hlV1VUUldMRVBLRjhVNmpTNUl6Q3E0bnMxUDdUbA?oc=5"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRldOUkl6S09hYUZFWDVkdk95dmJkT1pjdGVKbHZnVVliUkJZMXZrZU9OSDI2djVtMndiRWpwX0xCSGtNWVNCektyYWlIdHQ2UU1maVBOWlg4bHVaTkNXWXpTMGhqcm9VTmQ0QkVtNlZObHpNVzBEQWpyVHZGTFhpRGVWRnpIN1Rydkg1UkhkOENfZV9LT0V3QWJBcWEzblZucjlqOFhzb2lYT3BwN0dBT1RueGtDdw?oc=5"
     }
    ],
    "img_tried": true,
@@ -9983,6 +9987,30 @@
    "img_checked": true
   },
   {
+   "id": "f59dad614013",
+   "lang": "en",
+   "title": "European diplomats vow a tougher clampdown on Russia’s shadow fleet",
+   "titles": {
+    "en": "European diplomats vow a tougher clampdown on Russia’s shadow fleet"
+   },
+   "summary": "PARIS (AP) — Top diplomats from across Europe agreed in Paris to ramp up interceptions of vessels in Russia’s shadow fleet and deepen coordination against attempts to keep oil revenue flowing into a ...",
+   "url": "https://www.nydailynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/",
+   "source": "New York Daily News",
+   "published": "2026-12-04T07:16:00Z",
+   "fetched": "2026-12-15T14:15:20Z",
+   "image": "https://www.nydailynews.com/wp-content/uploads/2026/12/UE-RUSIA-FLOTA_FANTASMA_67189_d5d12a.jpg?w=2000&h=1333",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ONobwhyOeLH9yvxgIuM6hQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "cba77e6a3e8b",
    "lang": "en",
    "title": "IMO tallies 'human cost' of attacks on ships in Middle East and Black Sea in speech at UN",
@@ -10029,6 +10057,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1306f390dab0",
+   "lang": "bg",
+   "title": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот",
+   "titles": {
+    "bg": "Евролидери на среща в Париж за по-строги мерки срещу руския сенчест флот"
+   },
+   "summary": "Министри и високопоставени дипломати се събраха днес в Париж, за да обсъдят приемането на по-строги санкции срещу руския сенчест флот, предаде БТА по информация на ДПА и Асошиейтед прес. Москва използ ...",
+   "url": "https://www.24chasa.bg/mezhdunarodni/article/24052094",
+   "source": "24 Часа",
+   "published": "2026-12-04T06:04:00Z",
+   "fetched": "2026-12-15T14:15:20Z",
+   "image": "https://www.bing.com/th?id=ONUT.OQn3QOkp6gBtg3EOe5yWHA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OQn3QOkp6gBtg3EOe5yWHA&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10728,92 +10779,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8acd0dd70b98",
-   "lang": "bg",
-   "title": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море",
-   "titles": {
-    "bg": "Урсула фон дер Лайен обсъди със Зеленски сигурността на корабоплаването в Черно море",
-    "en": "Ursula von der Leyen discussed the security of shipping in the Black Sea with Zelenskyy",
-    "ro": "Ursula von der Leyen a discutat cu Zelenski despre siguranța navigației în Marea Neagră"
-   },
-   "summary": "Председателят на Европейската комисия Урсула фон дер Лайен е разговаряла с украинския президент Володимир Зеленски за сигурността на корабоплаването в Черно море и заплахите за морския транспорт ...",
-   "url": "https://nova.bg/news/view/2026/12/04/561756/%D1%83%D1%80%D1%81%D1%83%D0%BB%D0%B0-%D1%84%D0%BE%D0%BD-%D0%B4%D0%B5%D1%80-%D0%BB%D0%B0%D0%B9%D0%B5%D0%BD-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8-%D1%81%D1%8A%D1%81-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8-%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5%D1%82%D0%BE-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
-   "source": "Нова телевизия",
-   "published": "2026-12-03T19:39:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1793566590.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-SPAb1P0N63QU4h8ioHVPw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Vesti.bg",
-     "url": "https://www.vesti.bg/sviat/ursula-fon-der-lajen-i-zelenski-obsydiha-sigurnostta-v-cherno-more-6278283"
-    },
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24055296"
-    },
-    {
-     "source": "Дневник",
-     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/04/4988695_fon_der_laien_i_zelenski_obsudili_zaplahata_ot_ruski/?ref=rss"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6d3965163392",
-   "lang": "en",
-   "title": "Britain urges allies to crack down on Russia’s shadow oil fleet",
-   "titles": {
-    "en": "Britain urges allies to crack down on Russia’s shadow oil fleet",
-    "ro": "Marea Britanie îndeamnă aliații să ia măsuri dure împotriva flotei petroliere clandestine a Rusiei",
-    "bg": "Великобритания призовава съюзниците си да предприемат строги мерки срещу „сенчестия“ нефтен флот на Русия"
-   },
-   "summary": "Ed Miliband will press allies to do more against Russia's shadow fleet of tankers at a Coalition of the Willing meeting in Paris. The foreign secretary is expected to tell the gathering that more ...",
-   "url": "https://nz.news.yahoo.com/britain-urges-allies-crack-down-090058217.html",
-   "source": "Yahoo News New Zealand",
-   "published": "2026-12-03T16:59:00Z",
-   "fetched": "2026-12-09T17:40:26Z",
-   "image": "https://images.euronews.com/articles/stories/10/01/98/31/1200x675_cmsv2_c1c621b6-aa01-511a-816d-63337574487c-10019831.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.y70B62Udu36NibVl3PRYyA&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
-    },
-    {
-     "source": "Yahoo News UK",
-     "url": "https://uk.news.yahoo.com/britain-urges-allies-crack-down-090058217.html"
-    },
-    {
-     "source": "rapporteur.com",
-     "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/"
-    },
-    {
-     "source": "Hellenic Shipping News",
-     "url": "https://www.hellenicshippingnews.com/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/russias-shadow-fleet-france-britain-041201390.html"
-    },
-    {
-     "source": "Euronews on MSN",
-     "url": "https://www.msn.com/en-us/news/other/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/ar-AA2iP98Q"
-    }
-   ],
    "img_checked": true
   }
  ]
