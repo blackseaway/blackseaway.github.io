@@ -3,7 +3,7 @@ title: "Sweden checked the flag, not the ship: five days after release, tanker J
 date: 2026-12-15
 summary: "The Swedish Transport Agency told Black Sea Way it held the sanctioned tanker Jin Hui only over its false flag and never inspected its technical condition. Five days after its release, the tanker sailed into the Gulf of Finland under the Cameroonian flag, heading for a Russian oil port."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-15-swedish-transport-agency-reply-jin-hui.jpg
+image: assets/uploads/2026-12-15-swedish-transport-agency-reply-jin-hui-v2.jpg
 kind: news
 pin_until: 2026-12-17
 draft: false
