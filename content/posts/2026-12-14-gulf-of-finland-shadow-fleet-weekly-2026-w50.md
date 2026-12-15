@@ -25,7 +25,7 @@ This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https:
 
 | Ship | IMO | Flag | Sanctions | Heading for |
 |---|---|---|---|---|
-|  |  | PA | US | Ust-Luga |
+| MMSI 352001849 | – | PA | US | Ust-Luga |
 | ABINSK | 9303869 | RU | EU, UA | St Petersburg |
 | AGAPY | 9292979 | MH | UA | Primorsk |
 | ALARA | 9741724 | RU | CA, EU, UA, US | – |
@@ -48,19 +48,19 @@ This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https:
 
 …and 65 more. The full list is on the [monitor](https://blackseaway.github.io/en/gulf-of-finland.html) and can be downloaded as CSV.
 
-Flags of the sanctioned ships: RU 52, SL 8, ? 4, GQ 4, PA 4, MH 3, BB 3, LR 2.
+Flags of the sanctioned ships: RU 52, SL 8, unknown 4, GQ 4, PA 4, MH 3, BB 3, LR 2.
 
 ## Notable incidents
 
-- **12 Dec, 12:24 UTC** – Critical-risk ship entered the Gulf: OKYROE (IMO 9273088). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
-- **12 Dec, 12:24 UTC** – Critical-risk ship entered the Gulf: BIVOLA (IMO 9266865). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
+- **12 Dec, 12:24 UTC** – Critical-risk ship entered the Gulf: OKYROE (IMO 9273088). ETA Helsinki–Tallinn line ~4 h.
+- **12 Dec, 12:24 UTC** – Critical-risk ship entered the Gulf: BIVOLA (IMO 9266865). ETA Helsinki–Tallinn line ~4 h.
 - **12 Dec, 16:21 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: BIVOLA (IMO 9266865). Crossing the Helsinki – Tallinn ferry corridor.
 - **12 Dec, 17:00 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: FLANDRIA (IMO 8414477). Crossing the Helsinki – Tallinn ferry corridor.
-- **13 Dec, 00:18 UTC** – Critical-risk ship entered the Gulf: NOVAM (IMO 9213313). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
-- **13 Dec, 00:18 UTC** – Critical-risk ship entered the Gulf: AMBROSIA (IMO 9301029). Entered the Gulf; ETA Helsinki–Tallinn line ~5 h.
+- **13 Dec, 00:18 UTC** – Critical-risk ship entered the Gulf: NOVAM (IMO 9213313). ETA Helsinki–Tallinn line ~4 h.
+- **13 Dec, 00:18 UTC** – Critical-risk ship entered the Gulf: AMBROSIA (IMO 9301029). ETA Helsinki–Tallinn line ~5 h.
 - **13 Dec, 00:18 UTC** – Dark vessel: AIS signal lost: FLANDRIA (IMO 8414477). No AIS for 106 min.
 - **13 Dec, 09:57 UTC** – Dark vessel: AIS signal lost: BOLTARIS (IMO 9251456). No AIS for 110 min.
-- **13 Dec, 11:34 UTC** – Critical-risk ship entered the Gulf: MIKHAIL BRITNEV (IMO 9081370). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
+- **13 Dec, 11:34 UTC** – Critical-risk ship entered the Gulf: MIKHAIL BRITNEV (IMO 9081370). ETA Helsinki–Tallinn line ~4 h.
 - **13 Dec, 11:34 UTC** – Dark vessel: AIS signal lost: CAMEL (IMO 9341079). No AIS for 98 min.
 
 ## In the news

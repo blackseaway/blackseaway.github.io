@@ -90,6 +90,18 @@ jobs:
           DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
         run: python scripts/build.py
 
+      - name: Check the built site
+        run: |
+          # stops the run (and keeps the last good site online) if build.py was damaged, e.g. cut short in the web editor
+          python -c "import ast; ast.parse(open('scripts/build.py').read())"
+          grep -q "^def main" scripts/build.py || { echo "::error::scripts/build.py has no main() - the file was probably cut short"; exit 1; }
+          n=$(find _site -name '*.html' | wc -l)
+          echo "built $n pages"
+          for f in _site/index.html _site/en/index.html _site/en/gulf-of-finland.html _site/sitemap.xml _site/feed.xml; do
+            test -s "$f" || { echo "::error::$f is missing - the site build is broken"; exit 1; }
+          done
+          test "$n" -gt 100 || { echo "::error::only $n pages were built"; exit 1; }
+
       - name: Save collected data
         run: |
           git config user.name "Black Sea Way bot"

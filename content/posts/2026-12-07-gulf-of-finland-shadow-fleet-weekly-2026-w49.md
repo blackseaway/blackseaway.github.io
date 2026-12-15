@@ -29,9 +29,9 @@ This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https:
 |---|---|---|---|---|
 | ALEKSANDR SOKOLOV | 9889198 | RU | US | – |
 | LAVENDER | 9339337 |  | US | – |
-|  |  | RU | UA | St Petersburg |
-|  |  | RU | UA, US | St Petersburg |
-|  |  | RU | UA | St Petersburg |
+| MMSI 273368990 | – | RU | UA | St Petersburg |
+| MMSI 273398780 | – | RU | UA, US | St Petersburg |
+| MMSI 273272930 | – | RU | UA | St Petersburg |
 | AGAPY | 9292979 | MH | UA | Ust-Luga |
 | ALARA | 9741724 | RU | CA, EU, UA, US | St Petersburg |
 | AMAZON | 9292204 |  | AU, CA, CH, EU, UA, UK | Primorsk |
@@ -55,14 +55,14 @@ Flags of the sanctioned ships: RU 50, SL 6, ? 5, LR 4, MH 3, BB 2, GQ 2, PA 2.
 ## Notable incidents
 
 - **05 Dec, 04:18 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: SPESSARTIN (IMO 9332834). Crossing the Helsinki – Tallinn ferry corridor.
-- **05 Dec, 12:03 UTC** – Critical-risk ship entered the Gulf: TSIRKON (IMO 9337418). Entered the Gulf; ETA Helsinki–Tallinn line ~3 h.
+- **05 Dec, 12:03 UTC** – Critical-risk ship entered the Gulf: TSIRKON (IMO 9337418). ETA Helsinki–Tallinn line ~3 h.
 - **05 Dec, 12:03 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: PAROS (IMO 9296195). Crossing the Helsinki – Tallinn ferry corridor.
-- **05 Dec, 14:22 UTC** – Critical-risk ship entered the Gulf: GUSTAV (IMO 9436006). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
-- **06 Dec, 04:08 UTC** – Critical-risk ship entered the Gulf: MARINE PEARL (IMO 9229350). Entered the Gulf; ETA Helsinki–Tallinn line ~3 h.
+- **05 Dec, 14:22 UTC** – Critical-risk ship entered the Gulf: GUSTAV (IMO 9436006). ETA Helsinki–Tallinn line ~4 h.
+- **06 Dec, 04:08 UTC** – Critical-risk ship entered the Gulf: MARINE PEARL (IMO 9229350). ETA Helsinki–Tallinn line ~3 h.
 - **06 Dec, 07:24 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: MARINE PEARL (IMO 9229350). Crossing the Helsinki – Tallinn ferry corridor.
-- **06 Dec, 09:04 UTC** – Critical-risk ship entered the Gulf: RZK CONSTANTA (IMO 8711289). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
+- **06 Dec, 09:04 UTC** – Critical-risk ship entered the Gulf: RZK CONSTANTA (IMO 8711289). ETA Helsinki–Tallinn line ~4 h.
 - **06 Dec, 09:04 UTC** – Dark vessel: AIS signal lost: GEFEST (IMO 9319882). No AIS for 101 min.
-- **06 Dec, 13:11 UTC** – Critical-risk ship entered the Gulf: AGAPY (IMO 9292979). Entered the Gulf; ETA Helsinki–Tallinn line ~4 h.
+- **06 Dec, 13:11 UTC** – Critical-risk ship entered the Gulf: AGAPY (IMO 9292979). ETA Helsinki–Tallinn line ~4 h.
 - **06 Dec, 17:01 UTC** – Risk ship in the Helsinki–Tallinn ferry corridor: AGAPY (IMO 9292979). Crossing the Helsinki – Tallinn ferry corridor.
 
 ## In the news

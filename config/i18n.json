@@ -305,8 +305,7 @@
         "JP": "Japan sanctions"
       },
       "weights_title": "Exact scoring table",
-      "floor_red": "A ship under EU, US or UK sanctions is always Critical (at least 60), because these sanctions have direct legal effect in the region.",
-      "floor_yellow": "A ship listed only in the Ukrainian register or on other lists is at least Elevated (30); it becomes Critical only together with other risk factors.",
+      "floor_red": "A ship that is or ever was on a sanctions list (EU, UK, US, Canada, Switzerland, Australia, New Zealand, Japan or Ukraine) gets +40 points and is always Critical (at least 60), even after delisting.",
       "live_on": "Live AIS (Fintraffic)",
       "live_off": "Hourly snapshot",
       "copy_link": "Copy link to this ship",
@@ -368,7 +367,28 @@
     "search_all": "All",
     "search_media": "Media news",
     "search_results": "results",
-    "search_nothing": "Nothing found. Try another word or fewer words."
+    "search_nothing": "Nothing found. Try another word or fewer words.",
+    "media_title": "For the media",
+    "media_lead": "Newsrooms, journalists and news agencies can follow Black Sea Way automatically via RSS or contact us for interviews, data and corrections.",
+    "media_rss_h": "RSS feeds",
+    "media_rss_p": "Subscribe to our analysis and curated news. One feed per site language.",
+    "media_rss_main": "RSS in English (main)",
+    "media_rss_gof": "Gulf of Finland monitor alerts",
+    "media_rss_note": "Feeds update every hour.",
+    "media_contact_h": "Press contact",
+    "media_contact_p": "Interviews, exclusive data, corrections or partnerships:",
+    "media_form": "Or use the contact form",
+    "media_social_h": "Social media",
+    "media_social_p": "We also publish selected stories on social platforms.",
+    "media_what_h": "What is in the RSS feed",
+    "media_what": [
+      "Our own analysis and investigations",
+      "Curated headlines from trusted sources on Black Sea and Baltic shipping security",
+      "Official statements and key figures"
+    ],
+    "media_note": "Black Sea Way is an independent journalistic project. All external news link to the original publishers.",
+    "media_use_h": "Using our material",
+    "media_use_p": "You may quote our articles and data with a link to the source page. For the Gulf of Finland monitor, cite “Black Sea Way, Gulf of Finland Maritime Risk Monitor” and the date of the data."
   },
   "ro": {
     "lang_name": "Română",
@@ -676,8 +696,7 @@
         "JP": "Sancțiuni Japonia"
       },
       "weights_title": "Tabelul exact al punctajului",
-      "floor_red": "O navă sub sancțiuni UE, SUA sau britanice este mereu Critică (cel puțin 60), deoarece aceste sancțiuni au efect juridic direct în regiune.",
-      "floor_yellow": "O navă aflată doar în registrul ucrainean sau pe alte liste este cel puțin Ridicată (30); devine Critică doar împreună cu alți factori de risc.",
+      "floor_red": "O navă care este sau a fost vreodată pe o listă de sancțiuni (UE, Marea Britanie, SUA, Canada, Elveția, Australia, Noua Zeelandă, Japonia sau Ucraina) primește +40 de puncte și este mereu Critică (cel puțin 60), chiar și după radiere.",
       "live_on": "AIS live (Fintraffic)",
       "live_off": "Instantaneu orar",
       "copy_link": "Copiază linkul navei",
@@ -739,7 +758,28 @@
     "search_all": "Toate",
     "search_media": "Știri din presă",
     "search_results": "rezultate",
-    "search_nothing": "Nu s-a găsit nimic. Încercați alt cuvânt sau mai puține cuvinte."
+    "search_nothing": "Nu s-a găsit nimic. Încercați alt cuvânt sau mai puține cuvinte.",
+    "media_title": "Pentru presă",
+    "media_lead": "Redacțiile, jurnaliștii și agențiile de știri pot urmări Black Sea Way automat prin RSS sau ne pot contacta pentru interviuri, date și corecturi.",
+    "media_rss_h": "Fluxuri RSS",
+    "media_rss_p": "Abonează-te la analizele noastre și la știrile selectate. Câte un flux pentru fiecare limbă a site-ului.",
+    "media_rss_main": "RSS în engleză (principal)",
+    "media_rss_gof": "Alertele monitorului Golfului Finic",
+    "media_rss_note": "Fluxurile se actualizează în fiecare oră.",
+    "media_contact_h": "Contact pentru presă",
+    "media_contact_p": "Interviuri, date exclusive, corecturi sau parteneriate:",
+    "media_form": "Sau folosește formularul de contact",
+    "media_social_h": "Rețele sociale",
+    "media_social_p": "Publicăm materiale selectate și pe rețelele sociale.",
+    "media_what_h": "Ce conține fluxul RSS",
+    "media_what": [
+      "Analizele și investigațiile noastre",
+      "Titluri selectate din surse de încredere despre securitatea transportului maritim în Marea Neagră și Baltica",
+      "Declarații oficiale și cifre-cheie"
+    ],
+    "media_note": "Black Sea Way este un proiect jurnalistic independent. Toate știrile externe trimit la publicațiile originale.",
+    "media_use_h": "Folosirea materialelor noastre",
+    "media_use_p": "Puteți cita articolele și datele noastre cu link către pagina sursă. Pentru monitorul Golfului Finic, citați „Black Sea Way, Gulf of Finland Maritime Risk Monitor” și data datelor."
   },
   "bg": {
     "lang_name": "Български",
@@ -1047,8 +1087,7 @@
         "JP": "Санкции на Япония"
       },
       "weights_title": "Точна таблица с точките",
-      "floor_red": "Кораб под санкции на ЕС, САЩ или Великобритания винаги е Критичен (поне 60), защото тези санкции имат пряко правно действие в региона.",
-      "floor_yellow": "Кораб само в украинския регистър или в други списъци е поне Повишен (30); става Критичен само заедно с други рискови фактори.",
+      "floor_red": "Кораб, който е или някога е бил в санкционен списък (ЕС, Великобритания, САЩ, Канада, Швейцария, Австралия, Нова Зеландия, Япония или Украйна), получава +40 точки и винаги е Критичен (поне 60), дори след отписване.",
       "live_on": "AIS на живо (Fintraffic)",
       "live_off": "Почасова снимка",
       "copy_link": "Копирай връзката към кораба",
@@ -1110,7 +1149,28 @@
     "search_all": "Всички",
     "search_media": "Новини от медиите",
     "search_results": "резултата",
-    "search_nothing": "Няма резултати. Опитайте с друга дума или с по-малко думи."
+    "search_nothing": "Няма резултати. Опитайте с друга дума или с по-малко думи.",
+    "media_title": "За медиите",
+    "media_lead": "Редакции, журналисти и информационни агенции могат да следят Black Sea Way автоматично чрез RSS или да се свържат с нас за интервюта, данни и корекции.",
+    "media_rss_h": "RSS потоци",
+    "media_rss_p": "Абонирайте се за нашите анализи и подбрани новини. По един поток за всеки език на сайта.",
+    "media_rss_main": "RSS на английски (основен)",
+    "media_rss_gof": "Сигнали от монитора на Финския залив",
+    "media_rss_note": "Потоците се обновяват всеки час.",
+    "media_contact_h": "Контакт за медии",
+    "media_contact_p": "Интервюта, ексклузивни данни, корекции или партньорства:",
+    "media_form": "Или използвайте формата за контакт",
+    "media_social_h": "Социални мрежи",
+    "media_social_p": "Публикуваме избрани материали и в социалните мрежи.",
+    "media_what_h": "Какво съдържа RSS потокът",
+    "media_what": [
+      "Нашите анализи и разследвания",
+      "Подбрани заглавия от надеждни източници за сигурността на корабоплаването в Черно море и Балтика",
+      "Официални изявления и ключови данни"
+    ],
+    "media_note": "Black Sea Way е независим журналистически проект. Всички външни новини водят към оригиналните издания.",
+    "media_use_h": "Използване на нашите материали",
+    "media_use_p": "Можете да цитирате нашите статии и данни с връзка към страницата източник. За монитора на Финския залив цитирайте „Black Sea Way, Gulf of Finland Maritime Risk Monitor“ и датата на данните."
   },
   "fi": {
     "lang_name": "Suomi",
@@ -1283,8 +1343,7 @@
         "JP": "Japanin pakotteet"
       },
       "weights_title": "Tarkka pisteytystaulukko",
-      "floor_red": "EU:n, USA:n tai Ison-Britannian pakotteiden alainen alus on aina Kriittinen (vähintään 60), koska näillä pakotteilla on suora oikeusvaikutus alueella.",
-      "floor_yellow": "Vain Ukrainan rekisterissä tai muilla listoilla oleva alus on vähintään Kohonnut (30); Kriittiseksi se nousee vain muiden riskitekijöiden kanssa.",
+      "floor_red": "Alus, joka on tai on joskus ollut pakotelistalla (EU, Iso-Britannia, USA, Kanada, Sveitsi, Australia, Uusi-Seelanti, Japani tai Ukraina), saa +40 pistettä ja on aina Kriittinen (vähintään 60), myös listalta poistamisen jälkeen.",
       "live_on": "Live AIS (Fintraffic)",
       "live_off": "Tuntikohtainen tilannekuva",
       "copy_link": "Kopioi linkki alukseen",
@@ -1481,7 +1540,28 @@
     "search_all": "Kaikki",
     "search_media": "Median uutiset",
     "search_results": "tulosta",
-    "search_nothing": "Mitään ei löytynyt. Kokeile toista sanaa tai vähemmän sanoja."
+    "search_nothing": "Mitään ei löytynyt. Kokeile toista sanaa tai vähemmän sanoja.",
+    "media_title": "Medialle",
+    "media_lead": "Toimitukset, toimittajat ja uutistoimistot voivat seurata Black Sea Waytä automaattisesti RSS:n kautta tai ottaa meihin yhteyttä haastatteluja, dataa ja korjauksia varten.",
+    "media_rss_h": "RSS-syötteet",
+    "media_rss_p": "Tilaa analyysimme ja valikoidut uutiset. Oma syöte jokaiselle sivuston kielelle.",
+    "media_rss_main": "RSS englanniksi (pääsyöte)",
+    "media_rss_gof": "Suomenlahden monitorin hälytykset",
+    "media_rss_note": "Syötteet päivittyvät tunneittain.",
+    "media_contact_h": "Mediayhteydet",
+    "media_contact_p": "Haastattelut, eksklusiivinen data, korjaukset tai yhteistyö:",
+    "media_form": "Tai käytä yhteydenottolomaketta",
+    "media_social_h": "Sosiaalinen media",
+    "media_social_p": "Julkaisemme valittuja juttuja myös sosiaalisessa mediassa.",
+    "media_what_h": "Mitä RSS-syöte sisältää",
+    "media_what": [
+      "Omat analyysimme ja selvityksemme",
+      "Valikoituja otsikoita luotettavista lähteistä Mustanmeren ja Itämeren merenkulun turvallisuudesta",
+      "Viralliset lausunnot ja keskeiset luvut"
+    ],
+    "media_note": "Black Sea Way on riippumaton journalistinen hanke. Kaikki ulkoiset uutiset linkittävät alkuperäisiin julkaisijoihin.",
+    "media_use_h": "Aineistomme käyttö",
+    "media_use_p": "Voit lainata artikkeleitamme ja dataamme linkillä lähdesivulle. Suomenlahden monitorin osalta mainitse ”Black Sea Way, Gulf of Finland Maritime Risk Monitor” ja tietojen päivämäärä."
   },
   "et": {
     "lang_name": "Eesti",
@@ -1654,8 +1734,7 @@
         "JP": "Jaapani sanktsioonid"
       },
       "weights_title": "Täpne punktitabel",
-      "floor_red": "ELi, USA või Ühendkuningriigi sanktsioonide all olev laev on alati Kriitiline (vähemalt 60), sest neil sanktsioonidel on piirkonnas otsene õiguslik mõju.",
-      "floor_yellow": "Ainult Ukraina registris või muudes nimekirjades olev laev on vähemalt Kõrgenenud (30); Kriitiliseks tõuseb see ainult koos teiste riskiteguritega.",
+      "floor_red": "Laev, mis on või on kunagi olnud sanktsiooninimekirjas (EL, Ühendkuningriik, USA, Kanada, Šveits, Austraalia, Uus-Meremaa, Jaapan või Ukraina), saab +40 punkti ja on alati Kriitiline (vähemalt 60), ka pärast nimekirjast eemaldamist.",
       "live_on": "Live AIS (Fintraffic)",
       "live_off": "Tunnine hetktõmmis",
       "copy_link": "Kopeeri laeva link",
@@ -1852,7 +1931,28 @@
     "search_all": "Kõik",
     "search_media": "Meediauudised",
     "search_results": "tulemust",
-    "search_nothing": "Midagi ei leitud. Proovige teist sõna või vähem sõnu."
+    "search_nothing": "Midagi ei leitud. Proovige teist sõna või vähem sõnu.",
+    "media_title": "Meediale",
+    "media_lead": "Toimetused, ajakirjanikud ja uudisteagentuurid saavad Black Sea Wayd jälgida automaatselt RSS-i kaudu või võtta meiega ühendust intervjuude, andmete ja paranduste asjus.",
+    "media_rss_h": "RSS-vood",
+    "media_rss_p": "Telli meie analüüsid ja valitud uudised. Iga saidi keele jaoks oma voog.",
+    "media_rss_main": "RSS inglise keeles (peamine)",
+    "media_rss_gof": "Soome lahe monitori hoiatused",
+    "media_rss_note": "Vood uuenevad kord tunnis.",
+    "media_contact_h": "Meediakontakt",
+    "media_contact_p": "Intervjuud, eksklusiivsed andmed, parandused või koostöö:",
+    "media_form": "Või kasuta kontaktivormi",
+    "media_social_h": "Sotsiaalmeedia",
+    "media_social_p": "Avaldame valitud lugusid ka sotsiaalmeedias.",
+    "media_what_h": "Mis on RSS-voos",
+    "media_what": [
+      "Meie enda analüüsid ja uurimused",
+      "Valitud pealkirjad usaldusväärsetest allikatest Musta mere ja Läänemere laevanduse julgeoleku kohta",
+      "Ametlikud avaldused ja põhinäitajad"
+    ],
+    "media_note": "Black Sea Way on sõltumatu ajakirjandusprojekt. Kõik välised uudised viitavad algsetele väljaandjatele.",
+    "media_use_h": "Meie materjalide kasutamine",
+    "media_use_p": "Võite tsiteerida meie artikleid ja andmeid koos lingiga allikalehele. Soome lahe monitori puhul viidake „Black Sea Way, Gulf of Finland Maritime Risk Monitor“ ja andmete kuupäevale."
   },
   "lt": {
     "lang_name": "Lietuvių",
@@ -2163,8 +2263,7 @@
         "JP": "Japonijos sankcijos"
       },
       "weights_title": "Tiksli balų lentelė",
-      "floor_red": "Laivas, kuriam taikomos ES, JAV ar JK sankcijos, visada yra kritinės rizikos (bent 60), nes šios sankcijos regione turi tiesioginį teisinį poveikį.",
-      "floor_yellow": "Laivas, įtrauktas tik į Ukrainos registrą ar kitus sąrašus, yra bent padidėjusios rizikos (30); kritine rizika jis tampa tik kartu su kitais rizikos veiksniais.",
+      "floor_red": "Laivas, kuris yra arba kada nors buvo sankcijų sąraše (ES, JK, JAV, Kanada, Šveicarija, Australija, Naujoji Zelandija, Japonija ar Ukraina), gauna +40 taškų ir visada yra Kritinis (bent 60), net ir išbrauktas iš sąrašo.",
       "live_on": "AIS realiuoju laiku (Fintraffic)",
       "live_off": "Valandinis momentinis vaizdas",
       "copy_link": "Kopijuoti nuorodą į šį laivą",
@@ -2223,6 +2322,27 @@
     "search_all": "Visi",
     "search_media": "Žiniasklaidos naujienos",
     "search_results": "rezultatai",
-    "search_nothing": "Nieko nerasta. Pabandykite kitą žodį arba mažiau žodžių."
+    "search_nothing": "Nieko nerasta. Pabandykite kitą žodį arba mažiau žodžių.",
+    "media_title": "Žiniasklaidai",
+    "media_lead": "Redakcijos, žurnalistai ir naujienų agentūros gali automatiškai sekti Black Sea Way per RSS arba susisiekti su mumis dėl interviu, duomenų ir pataisymų.",
+    "media_rss_h": "RSS srautai",
+    "media_rss_p": "Prenumeruokite mūsų analizes ir atrinktas naujienas. Atskiras srautas kiekvienai svetainės kalbai.",
+    "media_rss_main": "RSS anglų kalba (pagrindinis)",
+    "media_rss_gof": "Suomijos įlankos monitoriaus įspėjimai",
+    "media_rss_note": "Srautai atnaujinami kas valandą.",
+    "media_contact_h": "Kontaktai žiniasklaidai",
+    "media_contact_p": "Interviu, išskirtiniai duomenys, pataisymai ar partnerystė:",
+    "media_form": "Arba naudokite kontaktų formą",
+    "media_social_h": "Socialiniai tinklai",
+    "media_social_p": "Atrinktas istorijas skelbiame ir socialiniuose tinkluose.",
+    "media_what_h": "Kas yra RSS sraute",
+    "media_what": [
+      "Mūsų analizės ir tyrimai",
+      "Atrinktos antraštės iš patikimų šaltinių apie laivybos saugumą Juodojoje ir Baltijos jūrose",
+      "Oficialūs pareiškimai ir pagrindiniai skaičiai"
+    ],
+    "media_note": "Black Sea Way yra nepriklausomas žurnalistinis projektas. Visos išorinės naujienos nukreipia į originalius leidėjus.",
+    "media_use_h": "Mūsų medžiagos naudojimas",
+    "media_use_p": "Galite cituoti mūsų straipsnius ir duomenis su nuoroda į šaltinio puslapį. Suomijos įlankos monitoriaus atveju nurodykite „Black Sea Way, Gulf of Finland Maritime Risk Monitor“ ir duomenų datą."
   }
 }

@@ -78,6 +78,16 @@ def news(start, end) -> list[dict]:
     return out[:8]
 
 
+def detail(i) -> str:
+    """Incident detail as a sentence, without repeating what the label already says."""
+    d = md_escape(i.get("detail"))
+    for dup in ("entered the Gulf; ", "entered the Gulf", "crossing the "):
+        if d.lower().startswith(dup.lower()) and (dup != "crossing the " or i["type"] == "FERRY_CORRIDOR"):
+            d = d[len(dup):] if dup != "crossing the " else ""
+    d = d.strip(" ;")
+    return (d[:1].upper() + d[1:] + ".") if d else ""
+
+
 def pl(n, one, many=None) -> str:
     return one if n == 1 else (many or one + "s")
 
@@ -100,10 +110,12 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
     first_seen = min(r.get("first", hi) for w in weeks.values() for r in w.values())
     partial = first_seen > lo
 
+    for m, r in ships.items():
+        r.setdefault("mmsi", m)
     sanctioned = {m: r for m, r in ships.items() if r.get("sanctions")}
     prev_sanc = sum(1 for r in prev.values() if r.get("sanctions"))
     to_ru = Counter(r["dest"] for r in ships.values() if r.get("dest") in PORTS)
-    flags = Counter(r.get("flag") or "?" for r in sanctioned.values())
+    flags = Counter(r.get("flag") or "unknown" for r in sanctioned.values())
     by_type = Counter(i["type"] for i in inc)
     entries = [p for p in pas if p["dir"] == "in"]
     exits = [p for p in pas if p["dir"] == "out"]
@@ -133,7 +145,7 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
         diff = n_s - prev_sanc
         trend = f" ({'+' if diff >= 0 else ''}{diff} compared with the previous week)"
     L += [f"- **{len(ships)}** tankers and watchlisted ships tracked in the Gulf",
-          f"- **{n_s}** of them under sanctions{trend} – all marked critical on the map",
+          f"- **{n_s}** of them on a sanctions list now or in the past{trend} – all marked critical on the map",
           f"- **{shadow}** listed in shadow fleet registers",
           f"- **{len(entries)}** {pl(len(entries), 'entry', 'entries')} through the Hanko – Osmussaar line, **{sum(1 for p in entries if p['tier'] == 'red')}** of them by critical-risk ships",
           f"- **{n_ru}** ships heading for Russian ports: " + (", ".join(f"{k} {v}" for k, v in to_ru.most_common()) or "none"),
@@ -147,8 +159,8 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
     if sanctioned:
         L.append("\n## Sanctioned ships seen this week\n")
         L.append("| Ship | IMO | Flag | Sanctions | Heading for |\n|---|---|---|---|---|")
-        for r in sorted(sanctioned.values(), key=lambda r: (-(r.get("score") or 0), r.get("name") or ""))[:20]:
-            L.append(f"| {md_escape(r.get('name'))} | {md_escape(r.get('imo'))} | {md_escape(r.get('flag'))} | "
+        for r in sorted(sanctioned.values(), key=lambda r: (-(r.get("score") or 0), not r.get("name"), r.get("name") or ""))[:20]:
+            L.append(f"| {md_escape(r.get('name') or 'MMSI ' + str(r['mmsi']))} | {md_escape(r.get('imo') or '–')} | {md_escape(r.get('flag') or '–')} | "
                      f"{md_escape(', '.join(r.get('sanctions') or []))} | {md_escape(r.get('dest') or '–')} |")
         if len(sanctioned) > 20:
             L.append(f"\n…and {len(sanctioned) - 20} more. The full list is on the [monitor]({PAGE}) and can be downloaded as CSV.")
@@ -163,7 +175,7 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
             t = dt.datetime.strptime(i["t"], "%Y-%m-%dT%H:%M:%SZ")
             who = i.get("name") or ("MMSI " + str(i["mmsi"]) if i["mmsi"] != "all" else "")
             L.append(f"- **{t:%d %b, %H:%M} UTC** – {labels.get(i['type'], i['type'])}: {md_escape(who)}"
-                     f"{' (IMO ' + i['imo'] + ')' if i.get('imo') else ''}. {md_escape(i.get('detail'))[:1].upper() + md_escape(i.get('detail'))[1:]}.")
+                     f"{' (IMO ' + i['imo'] + ')' if i.get('imo') else ''}. {detail(i)}")
 
     if items:
         L.append("\n## In the news\n")

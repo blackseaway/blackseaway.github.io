@@ -360,3 +360,11 @@ td.nowrap { white-space: nowrap; }
 .brand-row { position: relative; }
 .brand-search { display: none; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); color: var(--ink); padding: 8px; }
 @media (max-width: 640px) { .brand-search { display: block; } .main-nav a.nav-search { display: none; } }
+
+/* ---------- For the media ---------- */
+.media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 18px 0 28px; }
+.media-card { border: 1px solid var(--line); background: var(--soft); padding: 14px 16px; }
+.media-card h2 { font-size: 19px; margin: 0 0 6px; }
+.rss-list, .plain-links { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.media-card a.chip { text-decoration: none; display: inline-block; }
+@media (max-width: 860px) { .media-grid { grid-template-columns: 1fr; } }
