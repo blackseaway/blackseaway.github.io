@@ -3370,6 +3370,19 @@
    "name": "SPARTA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-15T06:53:12Z",
+   "dir": "out",
+   "mmsi": "352004264",
+   "imo": "9432048",
+   "name": "GRACE VENDAVEL",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
