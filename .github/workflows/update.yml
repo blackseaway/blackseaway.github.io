@@ -94,7 +94,7 @@ jobs:
         run: |
           # stops the run (and keeps the last good site online) if build.py was damaged, e.g. cut short in the web editor
           python -c "import ast; ast.parse(open('scripts/build.py').read())"
-          grep -q "^def main" scripts/build.py || { echo "::error::scripts/build.py has no main() - the file was probably cut short"; exit 1; }
+          grep -q "^def build" scripts/build.py && grep -q "__main__" scripts/build.py || { echo "::error::scripts/build.py is incomplete - the file was probably cut short"; exit 1; }
           n=$(find _site -name '*.html' | wc -l)
           echo "built $n pages"
           for f in _site/index.html _site/en/index.html _site/en/gulf-of-finland.html _site/sitemap.xml _site/feed.xml; do
