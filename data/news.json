@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:38:33Z",
+ "updated": "2026-12-15T12:47:24Z",
  "items": [
   {
    "id": "677d4d235bdf",
@@ -10057,6 +10057,33 @@
    "img_checked": true
   },
   {
+   "id": "1f5e0f782723",
+   "lang": "ro",
+   "title": "Ministrul Apărării a discutat cu ambasadoarea Norvegiei despre securitatea la Marea Neagră și războiul din Ucraina",
+   "titles": {
+    "ro": "Ministrul Apărării a discutat cu ambasadoarea Norvegiei despre securitatea la Marea Neagră și războiul din Ucraina"
+   },
+   "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a discutat vineri cu ambasadoarea Norvegiei în România, Hilde Svartdal Lunde, despre dezvoltarea cooperării bilaterale în domeniul apărării și securita ...",
+   "url": "https://www.mediafax.ro/politic/ministrul-apararii-a-discutat-cu-ambasadoarea-norvegiei-despre-securitatea-la-marea-neagra-si-razboiul-din-ucraina-23854247",
+   "source": "Mediafax",
+   "published": "2026-12-04T04:15:00Z",
+   "fetched": "2026-12-15T12:43:19Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/595d71b6ce4c0337ef1b733fc0e7760f-scaled.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IJcSf70gJWfTSEHLzOldUA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Economedia.ro",
+     "url": "https://economedia.ro/romania-si-norvegia-isi-consolideaza-parteneriatul-in-domeniul-apararii-hubul-de-securitate-maritima-la-marea-neagra-pe-agenda-discutiilor-de-la-mapn.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7b514799d5c3",
    "lang": "en",
    "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
@@ -10818,33 +10845,6 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b97fdee3f6b1",
-   "lang": "bg",
-   "title": "Руските сили удариха подстанции в Киевска област и Днепропетровск и кораб в Черно море",
-   "titles": {
-    "bg": "Руските сили удариха подстанции в Киевска област и Днепропетровск и кораб в Черно море",
-    "en": "Russian forces struck power stations in the Kyiv region and Dnipropetrovsk, and a ship in the Black Sea",
-    "ro": "Forțele ruse au lovit substații electrice din regiunea Kiev și din Dnipropetrovsk, precum și o navă în Marea Neagră"
-   },
-   "summary": "Новинарски сайт за всичко случващо се във Варна и цяла България. Политика, световни новини, наука, спорт, хороскопи, криминални.",
-   "url": "https://dnesplus.bg/es-i-svyat/ruskite-sili-udariha-podstantsii-v-kievska-oblast-i-dnepropetrovsk-i-korab-v-cherno-more_1241688",
-   "source": "dnesplus",
-   "published": "2026-12-03T16:00:00Z",
-   "fetched": "2026-12-04T10:49:23Z",
-   "image": "https://dnesplus.bg/uploads/news/images/1241688/l-2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.YOyUX2F1I-6lAQ9B8NgX1Q&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "varna"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
