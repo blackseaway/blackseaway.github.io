@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:47:24Z",
+ "updated": "2026-12-15T12:55:22Z",
  "items": [
   {
    "id": "677d4d235bdf",
@@ -200,6 +200,10 @@
     {
      "source": "The Independent",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjFyeTE3U2lIN1hUOGMxT3ByWEl6TmV4TkRRUlI5bXoyangzdjZuSFNkS3JVelM2YjNiSDhQUHR3eTM1cnlBd2RHVjhmVFFST2s4dS00ZUpCcTBqWXl0M1hBQWdLTVM0b2kybTBLN3oyWXhPcDBzbl9sZ3JpQTQ1ZlQ0NnhmcEtNYmRwbE1vMnhDb2VYcUozS3Brei1zWFNUajh5NFFfRQ?oc=5"
+    },
+    {
+     "source": "Yahoo News New Zealand",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzUVZuaHN5dC1CNU5lT1FjMEgzUUtNS2cyWV9QNFJOTzNVUDh4TzBfRWwybTduMFJyWUlPR1lLb2tNNWFvMkhLUWxwVFZ0RGhxd1NxNGdReXViMHNSVVZaVGxMZUx6ODV5cTJlUTFvYlFJYk1YVElz?oc=5"
     }
    ],
    "img_tried": true,
@@ -10031,6 +10035,31 @@
    "img_checked": true
   },
   {
+   "id": "c362a37feb04",
+   "lang": "ro",
+   "title": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
+   "titles": {
+    "ro": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament"
+   },
+   "summary": "În noul clasament al celor mai importante porturi europene, Constanța a ieșit din top 10 al porturilor maritime din Uniunea Europeană. România ocupă acum locul 12 în timp ce Rotterdam rămâne lider det ...",
+   "url": "https://www.money.ro/stiri/rotterdam-ramane-regele-porturilor-europene-romania-pierde-doua-pozitii-in-clasa-mx8tngcc",
+   "source": "Money.ro",
+   "published": "2026-12-04T04:30:00Z",
+   "fetched": "2026-12-15T12:51:40Z",
+   "image": "https://money-ro-cdn.sorin-freciu.workers.dev/storage/v1/object/public/media/articles/1796378748409-xiuo24vvrh.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZBYBYEIn8lq8B0B2vCQJDg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ad8b720bc684",
    "lang": "en",
    "title": "Ship holed after hitting tanker anchored in Black Sea",
@@ -10821,30 +10850,6 @@
    "places": [
     "constanta"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "684f14524760",
-   "lang": "bg",
-   "title": "Франция и Великобритания обединяват международните усилия срещу руския сенчест флот",
-   "titles": {
-    "bg": "Франция и Великобритания обединяват международните усилия срещу руския сенчест флот",
-    "en": "France and the UK are joining forces in the international effort against Russia’s shadow fleet",
-    "ro": "Franța și Marea Britanie își unesc eforturile internaționale împotriva flotei ruse clandestine"
-   },
-   "summary": "Представители на около 40 държави се събират в Париж, за да обсъдят мерки за ограничаване на петролните приходи на Москва, без да се стига до военна ескалация ...",
-   "url": "https://profit.bg/article/2026120406360726082",
-   "source": "profit",
-   "published": "2026-12-03T16:00:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://sportal365images.com/process/smp-images-production/profit.bg/04122026/abb9f963-01cf-4f95-9ed3-5ac65cc115a0.jpg?operations=crop(0:0:1024:576),fit(1920:897)&format=webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kj4bTFS8MbJE5y9E1YrKIA&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
