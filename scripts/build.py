@@ -620,7 +620,7 @@ def build():
         write(OUT / lang / "news-sitemap.xml", news_sitemap_xml(cfg, posts, only=lang))
     for lang in cfg["languages"]:
         write(OUT / f"feed-{lang}.xml", rss_feed(cfg, posts, items, lang))
-    write(OUT / "feed.xml", rss_feed(cfg, posts, items, "en"))
+    write(OUT / "feed.xml", rss_feed(cfg, posts, items, "en", name="feed.xml"))
 
     # social cards for the queued item(s)
     for c in queue.get("cards", []):
@@ -659,23 +659,35 @@ def gof_build(cfg, i18n):
           + "".join(rows) + "</channel></rss>")
 
 
-def rss_feed(cfg, posts, items, lang="en") -> str:
+def rss_feed(cfg, posts, items, lang="en", name=None) -> str:
+    """RSS 2.0 feed for one language: our articles plus external news whose headline is in that language."""
+    base = cfg["base_url"]
     entries = []
     for p in posts[:20]:
         v = p["versions"][lang]
         d = dt.datetime.combine(p["date"], dt.time(8, 0), tzinfo=dt.timezone.utc)
-        entries.append((d, v["title"], f"{cfg['base_url']}/{lang}/articles/{p['slug']}.html", v["summary"]))
-    for i in items[:40]:
-        entries.append((parse_iso(i["published"]), i["titles"].get(lang, i["title"]), i["url"], i["source"]))
+        entries.append((d, v["title"], f"{base}/{lang}/articles/{p['slug']}.html", v["summary"], cfg["name"]))
+    news = [i for i in items if i.get("lang") == lang or i.get("titles", {}).get(lang)]
+    for i in news[:40]:
+        title = i["titles"].get(lang) or i["title"]
+        title = re.sub(r"^site\.[a-z0-9-]+(?=\S)", "", title.strip())  # scraped "site.bta…" prefixes
+        entries.append((parse_iso(i["published"]), title, i["url"], i["source"], i["source"]))
     entries.sort(key=lambda e: e[0], reverse=True)
+    esc = html.escape
     body = "".join(
-        f"<item><title>{html.escape(t)}</title><link>{html.escape(u)}</link><guid>{html.escape(u)}</guid>"
-        f"<pubDate>{format_datetime(d)}</pubDate><description>{html.escape(s)}</description></item>"
-        for d, t, u, s in entries)
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-            f"<title>{cfg['name']} ({lang.upper()})</title><link>{cfg['base_url']}/{lang}/</link>"
-            f"<language>{lang}</language>"
-            "<description>Black Sea shipping, security and trade monitor</description>"
+        f"<item><title>{esc(t)}</title><link>{esc(u)}</link><guid isPermaLink=\"true\">{esc(u)}</guid>"
+        f"<pubDate>{format_datetime(d)}</pubDate><description>{esc(s)}</description></item>"
+        for d, t, u, s, src in entries)
+    built = format_datetime(entries[0][0] if entries else now_utc())
+    self_url = f"{base}/{name or f'feed-{lang}.xml'}"
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            f'<?xml-stylesheet type="text/xsl" href="{base}/assets/feed.xsl"?>\n'
+            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+            f"<title>{esc(cfg['name'])} ({lang.upper()})</title><link>{base}/{lang}/</link>"
+            f'<atom:link href="{self_url}" rel="self" type="application/rss+xml"/>'
+            f"<language>{lang}</language><lastBuildDate>{built}</lastBuildDate><ttl>60</ttl>"
+            "<description>Black Sea and Baltic shipping, security and trade monitor</description>"
+            f"<image><url>{base}/assets/logo-square.png</url><title>{esc(cfg['name'])} ({lang.upper()})</title><link>{base}/{lang}/</link></image>"
             f"{body}</channel></rss>\n")
 
 
