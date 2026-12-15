@@ -2953,6 +2953,20 @@
    "lat": 59.8395,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273148510-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T14:50:24Z",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0282,
+   "lat": 59.9049,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
