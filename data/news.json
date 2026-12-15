@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:39:48Z",
+ "updated": "2026-12-15T01:51:48Z",
  "items": [
   {
    "id": "4c5bc3e6ea55",
@@ -48,6 +48,30 @@
    "places": [
     "varna"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d1e8b6f17e50",
+   "lang": "en",
+   "title": "The hunt for Russia’s shadow fleet",
+   "titles": {
+    "en": "The hunt for Russia’s shadow fleet"
+   },
+   "summary": "THE Greek navy frigate Navarinon ploughs through the glistening waters of the Mediterranean on the front line of Europe's cat-and-mouse efforts to counter the murky \"shadow fleet\" of tankers used to ...",
+   "url": "https://www.thestar.com.my/news/focus/2026/12/15/the-hunt-for-russias-shadow-fleet",
+   "source": "The Star",
+   "published": "2026-12-14T16:00:00Z",
+   "fetched": "2026-12-15T01:48:22Z",
+   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/15/4263235.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10427,6 +10451,10 @@
     {
      "source": "Fakti.bg",
      "url": "https://fakti.bg/en/world/1107784-eu-preparing-black-sea-maritime-hub-with-bulgaria-and-romania"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/ministrul-apararii-a-discutat-cu-ambasadoarea-norvegiei-despre-securitatea-la-marea-neagra-si-razboiul-din-ucraina-23854247"
     }
    ],
    "img_tried": true,
@@ -10819,36 +10847,6 @@
     "odesa"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cb9c5df00a11",
-   "lang": "en",
-   "title": "Russia bombards Kyiv with 40+ missiles as Ukraine strikes Russian shadow fleet in Black Sea",
-   "titles": {
-    "en": "Russia bombards Kyiv with 40+ missiles as Ukraine strikes Russian shadow fleet in Black Sea",
-    "ro": "Rusia bombardează Kievul cu peste 40 de rachete, în timp ce Ucraina lovește flota „fantomă” rusă din Marea Neagră",
-    "bg": "Русия обстрелва Киев с над 40 ракети, докато Украйна нанася удари по руския „сенчест флот“ в Черно море"
-   },
-   "summary": "Russia launched one of its largest overnight attacks on Kyiv, firing over 40 missiles and 120 drones. At least one person was killed as Ukraine intensified strikes inside Russia. Russia launched one ...",
-   "url": "https://www.wionews.com/world/russia-massive-overnight-missile-drone-attack-kyiv-zelensky-july-2026-1784456449176",
-   "source": "wionews",
-   "published": "2026-12-03T06:10:00Z",
-   "fetched": "2026-12-04T04:25:41Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Il Foglio",
-     "url": "https://www.ilfoglio.it/en/world/2026/12/04/news/la-germania-aiuta-molto-kyiv-ma-nel-contrasto-alla-flotta-ombra-russa-ha-delle-falle-ecco-perche--415623"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

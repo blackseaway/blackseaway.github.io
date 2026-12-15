@@ -3277,6 +3277,37 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-15T01:51:24Z",
+   "dir": "in",
+   "mmsi": "636025005",
+   "imo": "9312846",
+   "name": "BOURDA",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-15T01:51:22Z",
+   "dir": "in",
+   "mmsi": "311000851",
+   "imo": "9765873",
+   "name": "BALTIC SPIRIT",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-15T01:51:20Z",
+   "dir": "out",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
