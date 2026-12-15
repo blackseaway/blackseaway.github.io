@@ -2925,6 +2925,20 @@
    "lat": 59.8544,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "COURSE_RU-667002372-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T10:06:29Z",
+   "mmsi": "667002372",
+   "imo": "9252967",
+   "name": "YVIKA",
+   "score": 60,
+   "tier": "red",
+   "lon": 25.8519,
+   "lat": 59.8723,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

@@ -3401,6 +3401,19 @@
    "name": "STAV VIKING",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-15T10:05:54Z",
+   "dir": "out",
+   "mmsi": "341806002",
+   "imo": "9292943",
+   "name": "ZEYNEP",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
