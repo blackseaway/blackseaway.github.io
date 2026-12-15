@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15T11:51:48Z",
+ "updated": "2026-12-15T12:38:33Z",
  "items": [
+  {
+   "id": "677d4d235bdf",
+   "lang": "en",
+   "title": "UK-built attack boats to strengthen Ukraine's Black Sea defences",
+   "titles": {
+    "en": "UK-built attack boats to strengthen Ukraine's Black Sea defences"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NczloaVpTYkFNOEZEd2JHTXp4S2JQNHozWmk5UF9vWXk3ZUJnQ3FCWFhLdDcxUnNvNzNUeW9vRjdmc0E0enZFMWh3QUJTbU9lZlBFVkN6eUVSSmFuRjFXWVB2YUlxdGluOFpscUFPSngtUzA?oc=5",
+   "source": "ADS Advance",
+   "published": "2026-12-15T12:11:00Z",
+   "fetched": "2026-12-15T12:35:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9abbc9ac668a",
    "lang": "en",
@@ -134,6 +155,29 @@
    "img_checked": true
   },
   {
+   "id": "66052fdb293b",
+   "lang": "ro",
+   "title": "Furtună pe Marea Neagră. Toate porturile românești au fost închise, iar manevrele navale au fost suspendate",
+   "titles": {
+    "ro": "Furtună pe Marea Neagră. Toate porturile românești au fost închise, iar manevrele navale au fost suspendate"
+   },
+   "summary": "Condițiile meteo grele la Marea Neagră blochează porturile. Nave ancorate și valuri de 4m. Îmbunătățire meteo așteptată mâine.",
+   "url": "https://romanialibera.ro/la-zi/furtuna-pe-marea-neagra-toate-porturile-romanesti-au-fost-inchise-iar-manevrele-navale-au-fost-suspendate/",
+   "source": "România Liberă",
+   "published": "2026-12-15T03:49:00Z",
+   "fetched": "2026-12-15T12:35:01Z",
+   "image": "https://www.bing.com/th?id=ONUT.0E1Ip6fSX_6I7_0lg-UJ4Q&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.0E1Ip6fSX_6I7_0lg-UJ4Q&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "143080527bd2",
    "lang": "en",
    "title": "Crew killed in Black Sea drone attacks near Ukraine’s neighbours",
@@ -232,6 +276,30 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6d535f813fc2",
+   "lang": "ro",
+   "title": "„Moș Crăciun Scafandru” va ajunge în Portul Militar Constanța. Copiii îl vor întâmpina cu colinde și voie bună",
+   "titles": {
+    "ro": "„Moș Crăciun Scafandru” va ajunge în Portul Militar Constanța. Copiii îl vor întâmpina cu colinde și voie bună"
+   },
+   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan va organiza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/mos-craciun-scafandru-va-ajunge-in-portul-militar-constanta-copiii-il-vor-intampina-cu-colinde-si-voie-buna-964140.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-14T15:38:00Z",
+   "fetched": "2026-12-15T12:35:01Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2025/12/22/603785397-1252378147068645-4981413562139564130-n.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.NxLWSaJkxnJIvnlMKJ34TA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10776,91 +10844,6 @@
    ],
    "places": [
     "varna"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cc5579e49e4c",
-   "lang": "ro",
-   "title": "Acasă • Defense • România și Norvegia își consolidează parteneriatul în domeniul apărării / Hubul de securitate maritimă la Marea Neagră, pe agenda discuțiilor ...",
-   "titles": {
-    "ro": "Acasă • Defense • România și Norvegia își consolidează parteneriatul în domeniul apărării / Hubul de securitate maritimă la Marea Neagră, pe agenda discuțiilor ...",
-    "en": "Home • Defence • Romania and Norway strengthen their defence partnership / The Black Sea maritime security hub on the agenda for discussions ...",
-    "bg": "Начало • Отбрана • Румъния и Норвегия укрепват партньорството си в областта на отбраната / Центърът за морска сигурност в Черно море е сред темите на обсъждане ..."
-   },
-   "summary": "Ministrul Apărării Naționale a discutat cu ambasadoarea Norvegiei în România despre dezvoltarea cooperării bilaterale la Marea Neagră.",
-   "url": "https://economedia.ro/romania-si-norvegia-isi-consolideaza-parteneriatul-in-domeniul-apararii-hubul-de-securitate-maritima-la-marea-neagra-pe-agenda-discutiilor-de-la-mapn.html",
-   "source": "Economedia.ro",
-   "published": "2026-12-03T14:51:00Z",
-   "fetched": "2026-12-04T11:07:56Z",
-   "image": "https://www.economedia.ro/wp-content/uploads/2025/07/Marea-Neagra-e1782393610826.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ruZbsbEy_faWtC7RLQWcVQ&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/world/1107784-eu-preparing-black-sea-maritime-hub-with-bulgaria-and-romania"
-    },
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/politic/ministrul-apararii-a-discutat-cu-ambasadoarea-norvegiei-despre-securitatea-la-marea-neagra-si-razboiul-din-ucraina-23854247"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b8a65da82108",
-   "lang": "en",
-   "title": "Estonia finds 10 new shipwrecks in the Juminda minefield area",
-   "titles": {
-    "en": "Estonia finds 10 new shipwrecks in the Juminda minefield area",
-    "ro": "Estonia a descoperit 10 noi epave în zona câmpului de mine de la Juminda",
-    "bg": "Естония открива 10 нови корабокрушения в района на минното поле „Юминда“"
-   },
-   "summary": "Hydrographers from the Estonian Transport Administration discovered 10 previously unknown shipwrecks during survey work this year. All 10 wrecks are located in the Gulf of Finland.",
-   "url": "https://news.err.ee/1610213995/estonia-finds-10-new-shipwrecks-in-the-juminda-minefield-area",
-   "source": "ERR News",
-   "published": "2026-12-03T14:41:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://s.err.ee/photo/crop/2026/10/21/3852376h8025t4.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "gulf-of-finland"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c362a37feb04",
-   "lang": "ro",
-   "title": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
-   "titles": {
-    "ro": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
-    "en": "Rotterdam remains the leading European port. Romania drops two places in the rankings",
-    "bg": "Ротердам остава кралят на европейските пристанища. Румъния губи две места в класацията"
-   },
-   "summary": "În noul clasament al celor mai importante porturi europene, Constanța a ieșit din top 10 al porturilor maritime din Uniunea Europeană. România ocupă acum locul 12 în timp ce Rotterdam rămâne lider det ...",
-   "url": "https://www.money.ro/stiri/rotterdam-ramane-regele-porturilor-europene-romania-pierde-doua-pozitii-in-clasa-mx8tngcc",
-   "source": "Money.ro",
-   "published": "2026-12-03T14:31:00Z",
-   "fetched": "2026-12-04T11:07:56Z",
-   "image": "https://money-ro-cdn.sorin-freciu.workers.dev/storage/v1/object/public/media/articles/1796378748409-xiuo24vvrh.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZBYBYEIn8lq8B0B2vCQJDg&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
    ],
    "also": [],
    "img_tried": true,
