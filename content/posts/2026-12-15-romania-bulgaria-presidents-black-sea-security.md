@@ -4,7 +4,7 @@ date: 2026-12-15
 summary: "Romanian President Nicușor Dan hosted Bulgaria's Iliana Yotova for talks on Black Sea security after drone attacks on merchant ships left at least 40 sailors dead or missing. The focus: the EU-funded maritime security hub in Constanța and Varna, and counter-drone money under the SAFE programme."
 author: Black Sea Way newsroom
 kind: news
-draft: true
+draft: false
 ---
 Romanian President Nicușor Dan hosted his Bulgarian counterpart Iliana Yotova on 2 December for talks on security in the Black Sea. The meeting followed a series of aerial and naval drone attacks on commercial vessels off the coasts of the two NATO and EU members that have left at least 40 sailors dead or missing, the Associated Press reported ([AP via NY1](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/02/romania-and-bulgaria-discuss-black-sea-security-following-a-series-of-deadly-drone-attacks)).
 
