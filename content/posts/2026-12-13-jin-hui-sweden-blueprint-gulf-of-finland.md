@@ -10,6 +10,8 @@ draft: false
 ---
 Sweden has allowed the sanctioned tanker **JIN HUI** (IMO 9430272) to leave its waters after keeping it at anchor south of Trelleborg for more than seven months. On 9 December 2026 the Swedish Transport Agency lifted the prohibition on use imposed on the vessel, after the tanker changed its flag to Cameroon ([Swedish Coast Guard](https://www.kustbevakningen.se/en/latest/news/the-tanker-jin-hui-is-allowed-to-leave-sweden)).
 
+**Update, 15 December 2026:** The Swedish Transport Agency told Black Sea Way that the prohibition was based solely on the false flag and that it carried out no technical inspection of Jin Hui before releasing it. On 14 December the tanker entered the Gulf of Finland under the Cameroonian flag, heading for Primorsk. [Read more](/en/articles/jin-hui-back-in-gulf-of-finland-sweden-checked-flag-not-ship.html).
+
 ## Seven months off the route
 
 The Swedish Coast Guard and police boarded Jin Hui in Swedish territorial waters on 3 May 2026. The tanker was then sailing under the Syrian flag, which the authorities suspected was false. Prosecutors opened a preliminary investigation into inadequate seaworthiness, an offence under the Swedish Maritime Code, and the master was remanded in custody on suspicion of aggravated use of a false document. The suspicions against the master were later dropped, but the ship remained under a prohibition on use at the designated anchorage.
