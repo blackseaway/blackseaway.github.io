@@ -3335,6 +3335,41 @@
    "name": "EVKLAZ",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-15T06:42:01Z",
+   "dir": "out",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T06:42:05Z",
+   "dir": "out",
+   "mmsi": "273279660",
+   "imo": "9297371",
+   "name": "VULKAN",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T06:42:03Z",
+   "dir": "in",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:56:12Z",
+ "updated": "2026-12-15T06:43:11Z",
  "items": [
   {
    "id": "c625d9f68207",
@@ -98,6 +98,10 @@
     {
      "source": "Bozeman Daily Chronicle",
      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObEZKTmJjTE1KSm9OV3k2QjB6b3JEdlNnWVctZHNDR1RjdlNzZkdMc08zT1BBN3d5UHJLNWZLOFh1UUstc2plNUZqdVpwOXRWdzY3SGh3WF95RnNBR0VjRGhMd08tSkhTNWVOLVVyUC03VVM1d2tvODB1OVFiMVpjbFRCbnQ1MlBXb05PdUZrdHpyb2VtV0QwT1NTZUdyZU10UmIySFVsSVlzd3dic2I1OWU0U3JQTGl0dDFYaWFaMXhRWjFCRER4a2NYSU9SRngyV3Z3SkJ2MjhIRzRKaDF1OFMxV3l6NXB2YWJXTzB4dnNwQlZDd3VIQ3hOZVlHS0M3Wl9qZ2RZanYyRVotWUJNUHRzRkMwbmplUkFZcg?oc=5"
+    },
+    {
+     "source": "The Killeen Daily Herald",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa3pidWk0QlZGVTJyRDd6R09sWXVmdlBldUhOZ0xad0NFc0x3VzdjTXVBWVJRbmRXMTdzMVlORmlwcE5ZaEJqc0xLMmVDTXF5b3J5VDNWRGxFSjNJOE5ycFJVcWJJVXZ4RHlNaVdOUkhIb0hsMWxuSWRBVmdUcEFIV21BaEptcnhQZVEwSmpDNkhsOUVudElCRE9rMDY3aEhib1dmTVkyWko2OURESC1XbjU0NFI2XzFtbEJFWlREMmlNbExHc2NtV2hTdU1QMDBBWkhVaFduaUl4d01sYTBIbXJsSW1nN1J6STVZa0VuVVZzbjZNTXRxcVh3?oc=5"
     }
    ],
    "img_tried": true,
@@ -2865,6 +2869,27 @@
     "policy",
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b6482345c346",
+   "lang": "en",
+   "title": "Russia rules out new Black Sea grain deal at UN meeting",
+   "titles": {
+    "en": "Russia rules out new Black Sea grain deal at UN meeting"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGNwRUl4ZXcwUloyUkpSWEZnTWhZVjY5bEJpZ1cwdGhYaGw2cDFsY1ZoZ0NPQnN1WGYwTHpVaGFNNGlaVnpKNFRQSWlJakZXMHNucVFCYXZqSFlET1c1RnJqQXozT0tUYWlCT0psVUFDN0NES3JDTUh6Q1pTejc0aS1zbVdOc0lnZExVOHR3dlJnQTlJZjhIdXlQQXhIdDZ6V3Ita1Jn?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-11T08:00:00Z",
+   "fetched": "2026-12-15T06:39:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -10822,34 +10847,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7088d804a7b4",
-   "lang": "ro",
-   "title": "Rusia a lovit două vase la Marea Neagră",
-   "titles": {
-    "ro": "Rusia a lovit două vase la Marea Neagră",
-    "en": "Russia has struck two ships in the Black Sea",
-    "bg": "Русия порази два кораба в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGJVbHdhUVZnSlJtb3dra282WFVUX2xwNmZfbUtUU0hSR1Nhd1M2ZjFlM2V6b09rTmJBdG1pTVpVbmRGNmVPMlo1cnBicEp2dXpjVkZLVWQyem1ReWIzc1lrby0tMjZQS0pJaWNxTXJsdlJXNmhFRUtFWTk1RWY1Z2lYOWtoNzhleUFwaTN2cTJ2WDh2elE?oc=5",
-   "source": "Stirile KANAL D",
-   "published": "2026-12-03T08:14:21Z",
-   "fetched": "2026-12-04T08:33:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Kanal D Romania",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNiTWQwZ1lsOU5JTVhfeHNGUGtDNlgwOTYwa0RPenlRYUVvM1pGNHFmekdNSWprUjRxU04yNTJrc3JaazUyMGFUNndrdl9NdTVTRElrMjhqWVM0Zkp5NVBEMWRkSW9jdS1Vd2psTWo5SVZRZ3V5emlKb0RoNHNnemNuQWxQX2w3Wk5YdU5WcTk3SkY0ZmR5RGtiZUNXNWRHdjBwLWp4b3FxenA2aXRDVVk0YjN3ZkFlbVkyd3dldktVME5USjVuVWRYcU1McDdWdXl3aDFsTEgzdjTSAeABQVVfeXFMT2swU2NkdTNudm9mTnZqNnZ5VTZONFB5M2xXamZ6MWxvTHc0cVoteWxTZTRlMnRQZVdhUTJtNm5NbzdhQTlPalFzTUl4cV9zak1SY1ZJM0ZlbHZXNmp4dWVZTWMtaWs2X2lpSmF3SEQyVFVzRUh1TXZjUEdReGxvQUVEU0VJb2Z2UlBMY1VaVDJXa1RPZ0lWZE40MVhINVVyOXNpNzNFRWhXZEoxa3FhZ2MxRHlRd292YmFqeFlJS0I4X2FFdGNRTXNvaGV6OUxUQTRGcjN3VTdjTmZqdVpRU3U?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]

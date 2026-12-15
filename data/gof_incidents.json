@@ -2827,6 +2827,20 @@
    "lat": 59.6031,
    "detail": "no AIS for 126 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273389870-1797316923",
+   "type": "ENTRY_RED",
+   "t": "2026-12-15T06:43:59Z",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3791,
+   "lat": 59.5366,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }
