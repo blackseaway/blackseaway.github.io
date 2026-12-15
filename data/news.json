@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:25:14Z",
+ "updated": "2026-12-15T23:30:48Z",
  "items": [
   {
    "id": "7ec7c740acd1",
@@ -3952,34 +3952,6 @@
    "img_checked": true
   },
   {
-   "id": "1b3f3ab47bfd",
-   "lang": "en",
-   "title": "Russia threatens response to Ukrainian attacks on shipping, says Putin",
-   "titles": {
-    "en": "Russia threatens response to Ukrainian attacks on shipping, says Putin"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmd4MEdZSmx6cllNcDdGYUVwQXFreTJTaTZUdE1OMGJGeU1EUVJheF9SM1J0MkJpM3dadk9TVzVQWVpDeUh2dVlqNjhEdk1hWUR1UXJqS05jRDZMZ3dIX2ctZGJxWWE4S2I4X3dJdVdCb1VnWjRuX3lsblB5WVZsVThEb1J2MXg4RW0wUjJ5cjBXV3dEam1SRDJiOW8zOEJlLXZwYnZndzZhOUVzZWNwNFNLZXBkUUFxU3ctQW91ZEM?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-10T14:28:41Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDJuV3pLOGRON3JtRERLdzFPTHotYnk3WTdSZGppUzNkMmRvNVk4RHNtQjhmYzdQclVNYnFscFBVcGZhc0hNRkZxcDBfQXZVYUZrOFB0UGpIcm9iTXEtWFdKRHJCWjIybEF2cWRuQ19hbjdWUVRXRDBTU20xbE9UNVR2eEd6UDlIZ09RVmNZRFZISHJMa3dCd3pLRU0xczZWVTZlaC14RWwtTGN1ZDlJbw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "59db7f755c49",
    "lang": "ro",
    "title": "Motorina se întoarce în porturile României, în ciuda dificultăților din Marea Neagră. Importurile au crescut cu 23% în 11 luni",
@@ -4820,6 +4792,40 @@
      "url": "https://www.mediafax.ro/economic/americanii-vor-sa-produca-roboti-maritimi-in-romania-investitie-de-peste-68-de-milioane-de-lei-in-portul-constanta-23857568"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "d585f2363c83",
+   "lang": "en",
+   "title": "Putin threatens response to Ukrainian attacks on shipping",
+   "titles": {
+    "en": "Putin threatens response to Ukrainian attacks on shipping"
+   },
+   "summary": "My Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts. A fresh round of attacks on merchant shipping could be looming after Russian President Vladimir Putin vowed ...",
+   "url": "https://www.tradewindsnews.com/casualties/putin-threatens-response-to-ukrainian-attacks-on-shipping/2-1-2087296",
+   "source": "TradeWinds",
+   "published": "2026-12-09T22:23:00Z",
+   "fetched": "2026-12-15T23:26:42Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/75c6b275c5debb171af04ea58e23db74?crop=1951%2C976%2Cx0%2Cy202%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmd4MEdZSmx6cllNcDdGYUVwQXFreTJTaTZUdE1OMGJGeU1EUVJheF9SM1J0MkJpM3dadk9TVzVQWVpDeUh2dVlqNjhEdk1hWUR1UXJqS05jRDZMZ3dIX2ctZGJxWWE4S2I4X3dJdVdCb1VnWjRuX3lsblB5WVZsVThEb1J2MXg4RW0wUjJ5cjBXV3dEam1SRDJiOW8zOEJlLXZwYnZndzZhOUVzZWNwNFNLZXBkUUFxU3ctQW91ZEM?oc=5"
+    },
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDJuV3pLOGRON3JtRERLdzFPTHotYnk3WTdSZGppUzNkMmRvNVk4RHNtQjhmYzdQclVNYnFscFBVcGZhc0hNRkZxcDBfQXZVYUZrOFB0UGpIcm9iTXEtWFdKRHJCWjIybEF2cWRuQ19hbjdWUVRXRDBTU20xbE9UNVR2eEd6UDlIZ09RVmNZRFZISHJMa3dCd3pLRU0xczZWVTZlaC14RWwtTGN1ZDlJbw?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {

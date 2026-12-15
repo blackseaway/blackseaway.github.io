@@ -3023,6 +3023,34 @@
    "lat": 59.6153,
    "detail": "no AIS for 111 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-352004563-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T23:32:26Z",
+   "mmsi": "352004563",
+   "imo": "9397456",
+   "name": "HANNA",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.7024,
+   "lat": 59.422,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-352005520-1797377476",
+   "type": "ENTRY_RED",
+   "t": "2026-12-15T23:32:26Z",
+   "mmsi": "352005520",
+   "imo": "9290361",
+   "name": "KAI 1",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.7724,
+   "lat": 59.6192,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }
