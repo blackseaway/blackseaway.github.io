@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:23:51Z",
+ "updated": "2026-12-15T11:03:13Z",
  "items": [
   {
    "id": "9abbc9ac668a",
@@ -279,6 +279,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1339c504f97a",
+   "lang": "ro",
+   "title": "FOTO+VIDEO. Vânt puternic în Marea Neagră Manevrele navale în porturile Constanța și Midia au fost suspendate",
+   "titles": {
+    "ro": "FOTO+VIDEO. Vânt puternic în Marea Neagră Manevrele navale în porturile Constanța și Midia au fost suspendate"
+   },
+   "summary": "Activitatea maritima din porturile Constanta si Midia a fost afectata de conditiile meteorologice nefavorabile. Manevrele de intrare si iesire a navelor au fost suspendate din cauza vantului ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-video-vant-puternic-in-marea-neagra-manevrele-navale-in-porturile-constanta-si-midia-au-fost-suspendate-964123.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-14T14:08:00Z",
+   "fetched": "2026-12-15T10:58:39Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/15/Gabriela/anr-2.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.CpIwOdbaarNNB3FSsXftNg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1237,6 +1262,10 @@
     {
      "source": "newsquawk",
      "url": "https://www.newsquawk.com/headlines/russias-defence-ministry-said-russia-hit-a-cargo-vessel-in-the-black-sea-used-for-ukraines-military-purposes-and-hit-dnipro-river-bridge-in-ukraines-zaporizhzhia-as-well-as-power-substations-in-vinnytsia-and-sumy-regions"
+    },
+    {
+     "source": "newsquawk",
+     "url": "https://newsquawk.com/headlines/russias-defence-ministry-said-russia-hit-a-cargo-vessel-in-the-black-sea-used-for-ukraines-military-purposes-and-hit-dnipro-river-bridge-in-ukraines-zaporizhzhia-as-well-as-power-substations-in-vinnytsia-and-sumy-regions"
     }
    ],
    "img_tried": true,
@@ -10834,38 +10863,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f5ae828ddea5",
-   "lang": "bg",
-   "title": "site.btaГермания предприема мерки срещу „сенчестия флот“ на Русия, заяви вътрешният министър ...",
-   "titles": {
-    "bg": "site.btaГермания предприема мерки срещу „сенчестия флот“ на Русия, заяви вътрешният министър ...",
-    "en": "site.btaGermany is taking measures against Russia’s ‘shadow fleet’, the interior minister said ...",
-    "ro": "site.bta Germania ia măsuri împotriva „flotei fantomă” a Rusiei, a declarat ministrul de interne ..."
-   },
-   "summary": "Германия предприема мерки срещу корабите от „сенчестия флот“ на Русия в Балтийско море, доколкото това е позволено от закона, заяви днес германският министър на вътрешните работи Александер Добринт, ц ...",
-   "url": "https://www.bta.bg/bg/news/world/1260625-germaniya-predpriema-merki-sreshtu-senchestiya-flot-na-rusiya-zayavi-vatreshn",
-   "source": "БТА",
-   "published": "2026-12-03T14:24:00Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [
-    {
-     "source": "Блиц",
-     "url": "https://blitz.bg/voinite/germaniya-predpriema-merki-sreshtu-senchestiya-flot-na-rusiya_news1185614.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
