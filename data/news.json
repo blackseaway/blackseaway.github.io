@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:41:51Z",
+ "updated": "2026-12-15T19:38:05Z",
  "items": [
   {
    "id": "7ec7c740acd1",
@@ -85,6 +85,30 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d0b062a47a0d",
+   "lang": "en",
+   "title": "PODCAST | War risk insurance soars as Black Sea and Hormuz attacks push grain shipping onto rail",
+   "titles": {
+    "en": "PODCAST | War risk insurance soars as Black Sea and Hormuz attacks push grain shipping onto rail"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZFYzY29zQzdBYlhjdGM2cVR0RGVVeUc2ZVhMelVlNEZYNi0tM3VjaWQ1NWYyaHlMdGJ4cmR6ZjdxY2JCWTdEdDlUOExGLWZoZFdOQ3U5ejRMWkdGQlpiSzh4dC12eGlteHY1Uy1uY1FVc0UxZTZ0V1Roc1dodXZ6dG4yOFZQcER5SFl0aFRsckxuaXllcDBDdnhXcVlUbkdMc1JJWGt0U3Zva0swU0ozNVNiRWVyUnpSMXk1OUlmQXlpWElNMTBCcXI0Vm1VUzFDVHc?oc=5",
+   "source": "Trade Finance Global",
+   "published": "2026-12-15T11:46:54Z",
+   "fetched": "2026-12-15T19:33:54Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "insurance",
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -10033,6 +10057,34 @@
    "img_checked": true
   },
   {
+   "id": "4ad59a43b230",
+   "lang": "en",
+   "title": "Von der Leyen assures Zelenskyy of support for Ukrainian grain exports",
+   "titles": {
+    "en": "Von der Leyen assures Zelenskyy of support for Ukrainian grain exports"
+   },
+   "summary": "Ursula von der Leyen has said she discussed protection for Black Sea navigation and support for alternative grain routes with Volodymyr Zelenskyy, noting plans for a Black Sea Maritime Security Hub ...",
+   "url": "https://www.yahoo.com/news/world/articles/von-der-leyen-assures-zelenskyy-163500956.html",
+   "source": "Yahoo",
+   "published": "2026-12-04T08:35:00Z",
+   "fetched": "2026-12-15T19:33:54Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1bdbdcc6e6e082f706ff67e18917c6bd656d65e63e714934dc1bdbb087fbe045/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2F959de996a2b7a0ffd894978cc9928e77.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/ursula-von-der-leyen-a-discutat-cu-zelenski-despre-atacurile-rusiei-din-marea-neagra-ucraina-va-primi-inca-18-miliarde-de-euro-romania-si-bulgaria-pregatesc-masuri/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7b718b0bd4d2",
    "lang": "en",
    "title": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
@@ -10655,62 +10707,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "748d0641ae8b",
-   "lang": "en",
-   "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
-   "titles": {
-    "en": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
-    "ro": "Tankerele din „Flota din Umbră” ocolesc Marea Britanie pentru a evita Canalul Mânecii",
-    "bg": "Танкерите от „Сенчестия флот“ променят курса си около Великобритания, за да избегнат Ламанша"
-   },
-   "summary": "Two in every five shadow fleet tankers diverted around Great Britain over November to avoid the English Channel and greater regulatory and naval scrutiny as they sailed to and from Russian Baltic ports to load oil. Windward tracked 76 sanctioned ships sailing through the English Channel in…",
-   "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-03T22:00:57Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "77ed8d879109",
-   "lang": "bg",
-   "title": "ЕС работи с България и Румъния по център за сигурност в Черно море",
-   "titles": {
-    "bg": "ЕС работи с България и Румъния по център за сигурност в Черно море",
-    "en": "The EU is working with Bulgaria and Romania on a Black Sea security centre",
-    "ro": "UE colaborează cu Bulgaria și România în vederea înființării unui centru de securitate în Marea Neagră"
-   },
-   "summary": "Фон дер Лайен и Зеленски обсъдиха заплахите за корабоплаването в Черно море. ЕС работи с България и Румъния по център за морска сигурност.",
-   "url": "https://paragraf.bg/es-raboti-s-balgariya-i-rumaniya-po-tsentar-za-sigurnost-v-cherno-more/",
-   "source": "paragraf",
-   "published": "2026-12-03T21:45:00Z",
-   "fetched": "2026-12-04T18:08:35Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796406345173752.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.WzpE-DaZt_MSj8AIXUV-Vg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "FROGNEWS",
-     "url": "https://frognews.bg/novini/fon-der-laien-zelenski-obsadiha-sigurnostta-cherno-more-roliata-balgariia-rumaniia.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
