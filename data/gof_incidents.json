@@ -2911,6 +2911,20 @@
    "lat": 59.5318,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-273358610-83209",
+   "type": "SPOOFING",
+   "t": "2026-12-15T08:04:00Z",
+   "mmsi": "273358610",
+   "imo": "8915550",
+   "name": "NOYABRSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.1937,
+   "lat": 59.8544,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
