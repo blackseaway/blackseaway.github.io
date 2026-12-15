@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:49:36Z",
+ "updated": "2026-12-15T15:51:53Z",
  "items": [
   {
    "id": "36b9f88af1ba",
@@ -8919,6 +8919,30 @@
    "img_checked": true
   },
   {
+   "id": "07b82b9df8b8",
+   "lang": "en",
+   "title": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade",
+   "titles": {
+    "en": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade"
+   },
+   "summary": "Russia’s shadow fleet, the aging and often falsely flagged ships that carry most of Russia’s oil exports. A day earlier, U.S. Central Command said U.S. forces had turned back 163 commercial vessels ...",
+   "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/",
+   "source": "The Gateway Pundit",
+   "published": "2026-12-05T03:20:00Z",
+   "fetched": "2026-12-15T15:47:47Z",
+   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c2bf9833c0f8",
    "lang": "en",
    "title": "PH: Protect seafarers amid Black Sea attacks",
@@ -10729,31 +10753,6 @@
      "url": "https://www.europesays.com/3422013/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d9a1c51fcd06",
-   "lang": "en",
-   "title": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
-   "titles": {
-    "en": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
-    "ro": "Președintele Comisiei Europene discută cu Zelenskyy despre securitatea maritimă în Marea Neagră",
-    "bg": "Председателят на Европейската комисия обсъди с Зеленски въпросите на морската сигурност в Черно море"
-   },
-   "summary": "European Commission President Ursula von der Leyen discussed Black Sea maritime security with Ukrainian President Volodymyr Zelenskyy, warning that Russian attacks continue to threaten a vital route ...",
-   "url": "https://www.anews.com.tr/world/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy",
-   "source": "anews",
-   "published": "2026-12-03T21:09:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "https://ia.tmgrup.com.tr/9834e5/806/378/0/0/703/329?u=https://i.tmgrup.com.tr/anews/v1/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy-1796400496588.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tMCv32YjGqD5FZ4pvdADpg&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }

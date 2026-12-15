@@ -3463,6 +3463,54 @@
    "name": "AVELLANEDA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-15T15:51:39Z",
+   "dir": "out",
+   "mmsi": "667001451",
+   "imo": "9308821",
+   "name": "BERRA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T15:51:46Z",
+   "dir": "out",
+   "mmsi": "255806226",
+   "imo": "9485368",
+   "name": "KATELINA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T15:51:44Z",
+   "dir": "out",
+   "mmsi": "370734000",
+   "imo": "9197662",
+   "name": "ATA-M",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-15T15:51:42Z",
+   "dir": "in",
+   "mmsi": "255916024",
+   "imo": "9660657",
+   "name": "OCEAN VENTURE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

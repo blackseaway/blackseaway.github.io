@@ -2967,6 +2967,20 @@
    "lat": 59.9049,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-511101398-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T15:53:20Z",
+   "mmsi": "511101398",
+   "imo": "9587831",
+   "name": "ZAPHIRA",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.6019,
+   "lat": 59.4173,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }
