@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:17:34Z",
+ "updated": "2026-12-15T08:53:04Z",
  "items": [
   {
    "id": "ae31fe5f2af8",
@@ -88,6 +88,29 @@
     "baltic"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "143080527bd2",
+   "lang": "en",
+   "title": "Crew killed in Black Sea drone attacks near Ukraine’s neighbours",
+   "titles": {
+    "en": "Crew killed in Black Sea drone attacks near Ukraine’s neighbours"
+   },
+   "summary": "Crew killed in Black Sea drone attacks off the coast of Ukraine’s neighbours - Russia’s war on Ukraine has turned the Black Sea into a perilous zone for commercial shipping ...",
+   "url": "https://www.msn.com/en-us/news/other/crew-killed-in-black-sea-drone-attacks-near-ukraine-s-neighbours/ar-AA2jzvqF",
+   "source": "The Independent on MSN",
+   "published": "2026-12-15T00:08:08Z",
+   "fetched": "2026-12-15T08:49:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10837,34 +10860,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9717768ccee5",
-   "lang": "en",
-   "title": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
-   "titles": {
-    "en": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
-    "ro": "Riscurile legate de securitatea maritimă se intensifică în principalele regiuni de transport maritim, pe fondul escaladării tensiunilor geopolitice și al perturbărilor operaționale",
-    "bg": "Рисковете за морската сигурност се засилват в ключови региони за корабоплаването на фона на ескалация на геополитическото напрежение и оперативни смущения"
-   },
-   "summary": "Europe & Mediterranean Across Europe and the Mediterranean, the operating environment remains under increasing pressure from the Russia–Ukraine conflict, maritime safety incidents, and evolving sanctions enforcement. Russian strikes against two Greek-managed bulk carriers near Odesa reinforce the…",
-   "url": "https://www.hellenicshippingnews.com/maritime-security-risks-intensify-across-key-shipping-regions-amid-geopolitical-escalation-and-operational-disruptions/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-03T11:00:59Z",
-   "fetched": "2026-12-03T12:28:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
