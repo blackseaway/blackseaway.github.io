@@ -22,6 +22,8 @@ This matters because the Swedish Coast Guard boarded Jin Hui in May also on susp
 
 The Agency also said it has no verified information on where Jin Hui went after leaving Swedish waters. Black Sea Way's tracking data answer that question.
 
+**Update, 15 December 2026:** in a second reply, the Swedish Transport Agency said Jin Hui is insured by Russia's Balance Insurance, which the UK sanctioned in June, and that it did not notify Finland or Estonia when it released the ship. [Read more](/en/articles/jin-hui-insured-by-uk-sanctioned-russian-insurer.html).
+
 ## Three ships, one legal tool
 
 According to the Swedish Transport Agency, three ships received a prohibition on use in 2026 on similar grounds: Caffa, Sea Owl 1 and Jin Hui. The legal basis is Chapter 6 of the Swedish Ship Safety Act (2003:364), which under Chapter 1, Section 1 also applies to foreign vessels in Swedish territorial waters, together with Articles 91, 92 and 94 of the UN Convention on the Law of the Sea on the nationality of ships and the duties of flag states. The Agency said questions about the legal basis for boarding a ship should go to the Swedish Coast Guard. It also said it shares experience on false-flag vessels with Finland and Estonia in international and regional forums.
