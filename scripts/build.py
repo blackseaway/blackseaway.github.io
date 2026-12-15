@@ -667,9 +667,20 @@ def rss_feed(cfg, posts, items, lang="en", name=None) -> str:
         v = p["versions"][lang]
         d = dt.datetime.combine(p["date"], dt.time(8, 0), tzinfo=dt.timezone.utc)
         entries.append((d, v["title"], f"{base}/{lang}/articles/{p['slug']}.html", v["summary"], cfg["name"]))
-    news = [i for i in items if i.get("lang") == lang or i.get("titles", {}).get(lang)]
-    for i in news[:40]:
-        title = i["titles"].get(lang) or i["title"]
+    # FI/ET/LT have almost no native news, so their feeds fall back to English headlines
+    fallback = lang not in cfg.get("core_languages", ["en"])
+
+    def headline(i):
+        t = i.get("titles", {})
+        if i.get("lang") == lang or t.get(lang):
+            return t.get(lang) or i["title"]
+        if fallback and (i.get("lang") == "en" or t.get("en")):
+            return t.get("en") or i["title"]
+        return None
+
+    news = [(i, headline(i)) for i in items]
+    news = [(i, t) for i, t in news if t]
+    for i, title in news[:40]:
         title = re.sub(r"^site\.[a-z0-9-]+(?=\S)", "", title.strip())  # scraped "site.bta…" prefixes
         entries.append((parse_iso(i["published"]), title, i["url"], i["source"], i["source"]))
     entries.sort(key=lambda e: e[0], reverse=True)
