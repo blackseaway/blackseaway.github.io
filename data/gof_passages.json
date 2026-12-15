@@ -3414,6 +3414,24 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-15T11:51:03Z",
+   "dir": "in",
+   "mmsi": "341806002",
+   "imo": "9292943",
+   "name": "ZEYNEP",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-15T11:51:05Z",
+   "dir": "in",
+   "mmsi": "273251360",
+   "imo": "9244207",
+   "name": "ALISA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
