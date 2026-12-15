@@ -2981,6 +2981,48 @@
    "lat": 59.4173,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-511101398-1797356522",
+   "type": "ENTRY_RED",
+   "t": "2026-12-15T17:42:41Z",
+   "mmsi": "511101398",
+   "imo": "9587831",
+   "name": "ZAPHIRA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2434,
+   "lat": 59.5274,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273389870-20802",
+   "type": "COURSE_RU",
+   "t": "2026-12-15T17:42:41Z",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4396,
+   "lat": 59.9596,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-667001451-1797349899",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-15T17:42:41Z",
+   "mmsi": "667001451",
+   "imo": "9308821",
+   "name": "BERRA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.1111,
+   "lat": 59.6153,
+   "detail": "no AIS for 111 min",
+   "alert": true
   }
  ]
 }

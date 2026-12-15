@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T15:51:53Z",
+ "updated": "2026-12-15T17:41:51Z",
  "items": [
+  {
+   "id": "7ec7c740acd1",
+   "lang": "en",
+   "title": "Corn Prices Steady in Black Sea, 15 Dec 2026",
+   "titles": {
+    "en": "Corn Prices Steady in Black Sea, 15 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDFPWVNzeUlrZldNMVh2UVV6bkRibDdSWXV6VnFldlJrSlk5QjZ3LTZaOXVfaE1XRk9sTHppSHJ0UFFFOG5wWEIzWGI0cjYyNEdBcnRabTdrUUttRVlWWUw2MGpubXRxT21faTdGRW9xWHVFcF90UndXWUVfd3JWai1VTVVXTnJoN1g1NW5SZVNua1Y3OHhR?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-15T17:12:10Z",
+   "fetched": "2026-12-15T17:37:33Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "36b9f88af1ba",
    "lang": "ro",
@@ -108,6 +130,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d1440bef4e44",
+   "lang": "ro",
+   "title": "Guvernul a lansat platforma dedicată reconstrucției Ucrainei pentru companii. Ce priorități a stabilit Executivul și legătura cu portul Constanța",
+   "titles": {
+    "ro": "Guvernul a lansat platforma dedicată reconstrucției Ucrainei pentru companii. Ce priorități a stabilit Executivul și legătura cu portul Constanța"
+   },
+   "summary": "Guvernul condus de Luca Niculescu a lansat marți, 15 decembrie, site-ul reconstructieucraina.gov.ro, definit drept „o platformă dedicată reconstrucției Ucrainei, care va juca rol de unic punct de info ...",
+   "url": "https://www.libertatea.ro/stiri/guvernul-a-lansat-platforma-dedicata-reconstructiei-ucrainei-pentru-companii-ce-prioritati-a-stabilit-executivul-si-legatura-cu-portul-constanta-y35gvgb",
+   "source": "Libertatea",
+   "published": "2026-12-15T08:06:00Z",
+   "fetched": "2026-12-15T17:37:33Z",
+   "image": "https://images.libertatea.ro/1/2Qmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZDU4ZTEwYjZmNGI1ODQzNmExMDM3YmY1MzhlMzFiMy5qcGeRkwXNBLDNAqPeAAGhMQQ",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.mpvDIHPa3zoEfNSa8Mw1fA&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -9780,6 +9827,29 @@
    "img_checked": true
   },
   {
+   "id": "d9a1c51fcd06",
+   "lang": "en",
+   "title": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
+   "titles": {
+    "en": "EU Commission chief discusses Black Sea maritime security with Zelenskyy"
+   },
+   "summary": "European Commission President Ursula von der Leyen discussed Black Sea maritime security with Ukrainian President Volodymyr Zelenskyy, warning that Russian attacks continue to threaten a vital route ...",
+   "url": "https://www.anews.com.tr/world/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy",
+   "source": "anews",
+   "published": "2026-12-04T11:10:00Z",
+   "fetched": "2026-12-15T17:37:33Z",
+   "image": "https://ia.tmgrup.com.tr/9834e5/806/378/0/0/703/329?u=https://i.tmgrup.com.tr/anews/v1/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy-1796400496588.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tMCv32YjGqD5FZ4pvdADpg&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "eeb8547ecdb1",
    "lang": "en",
    "title": "Russia’s Temryuk port hit, Ukraine says—the second Sea of Azov port this week",
@@ -10639,118 +10709,6 @@
     {
      "source": "FROGNEWS",
      "url": "https://frognews.bg/novini/fon-der-laien-zelenski-obsadiha-sigurnostta-cherno-more-roliata-balgariia-rumaniia.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4c50d1b00f01",
-   "lang": "en",
-   "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
-   "titles": {
-    "en": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
-    "ro": "Franța și Marea Britanie conduc negocierile menite să pună sub presiune „flota fantomă” a Rusiei",
-    "bg": "Франция и Великобритания ръководят преговорите за ограничаване на „сенчестия флот“ на Русия"
-   },
-   "summary": "France and Britain today were co-hosting talks in Paris to step up sanctions and close remaining loopholes over Russia’s use of a so-called “shadow fleet” ...",
-   "url": "https://www.malaymail.com/news/world/2026/12/04/france-uk-lead-talks-to-squeeze-russias-shadow-fleet/245984",
-   "source": "Malay Mail",
-   "published": "2026-12-03T21:41:00Z",
-   "fetched": "2026-12-04T13:01:36Z",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/04/378005.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.iDOWCvPsedIBVQaJSBkA7A&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Agence France-Presse on MSN",
-     "url": "https://www.msn.com/en-us/news/world/france-uk-lead-talks-to-squeeze-russias-shadow-fleet/ar-AA2iROjZ"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/france-uk-lead-talks-squeeze-135732185.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261204-france-uk-lead-talks-to-squeeze-russia-s-shadow-fleet"
-    },
-    {
-     "source": "Yahoo News UK",
-     "url": "https://uk.news.yahoo.com/france-uk-lead-talks-squeeze-135732703.html"
-    },
-    {
-     "source": "Radio France Internationale",
-     "url": "https://www.rfi.fr/en/international-news/20261204-france-uk-lead-talks-to-squeeze-russia-s-shadow-fleet"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ce1424cf5b8b",
-   "lang": "ro",
-   "title": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ...",
-   "titles": {
-    "ro": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ...",
-    "en": "Ursula von der Leyen discussed Russia’s attacks in the Black Sea with Zelensky. Ukraine is to receive a further 1.8 billion euros, whilst Romania and Bulgaria are preparing measures ...",
-    "bg": "Урсула фон дер Лайен обсъди с Зеленски руските атаки в Черно море. Украйна ще получи още 1,8 милиарда евро, Румъния и България подготвят мерки..."
-   },
-   "summary": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro ...",
-   "url": "https://alephnews.ro/guvern/ursula-von-der-leyen-a-discutat-cu-zelenski-despre-atacurile-rusiei-din-marea-neagra-ucraina-va-primi-inca-18-miliarde-de-euro-romania-si-bulgaria-pregatesc-masuri/",
-   "source": "Aleph News",
-   "published": "2026-12-03T21:13:00Z",
-   "fetched": "2026-12-04T18:08:35Z",
-   "image": "https://media.alephnews.ro/2026/12/eyJrZXkiOiJzdGF0aWMvbWVkaWEvaW1hZ2VzL0dldHR5SW1hZ2VzLTIyMDg1OTEwMDQgQ1JPUC5qcGcifQ.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2CgqvOhuQPVJpxCR9KYRNA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Ukrainska Pravda on MSN",
-     "url": "https://www.msn.com/en-us/news/other/von-der-leyen-assures-zelenskyy-of-support-for-ukrainian-grain-exports/ar-AA2iSVFH"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/von-der-leyen-assures-zelenskyy-163500956.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "59f528bf2741",
-   "lang": "en",
-   "title": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
-   "titles": {
-    "en": "Von der Leyen Warns Russian Black Sea Attacks Could Have \"Dire\" Consequences for World Hunger",
-    "ro": "Von der Leyen avertizează că atacurile rusești din Marea Neagră ar putea avea consecințe „grave” asupra foametei la nivel mondial",
-    "bg": "Фон дер Лайен предупреждава, че руските атаки в Черно море могат да имат „катастрофални“ последствия за глада в света"
-   },
-   "summary": "The EU is bolstering Black Sea security and supporting alternative routes for Ukrainian grain amid ongoing Russian threats to shipping, von der Leyen stated.",
-   "url": "https://united24media.com/world/von-der-leyen-warns-russian-black-sea-attacks-could-have-dire-consequences-for-world-hunger-24962",
-   "source": "UNITED24 Media",
-   "published": "2026-12-03T21:11:00Z",
-   "fetched": "2026-12-04T18:08:35Z",
-   "image": "https://storage.united24media.com/og/5/32/6f9f80d56ede08262d0fdc7646120325.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4nkwBBzJjfCdBHrpIPoDGQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3422013/"
     }
    ],
    "img_tried": true,
