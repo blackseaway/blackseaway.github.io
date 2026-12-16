@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:42:21Z",
+ "updated": "2026-12-16T14:05:33Z",
  "items": [
   {
    "id": "ee1b79a2fb23",
@@ -279,6 +279,35 @@
     "constanta"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5130e4a4aaf5",
+   "lang": "ro",
+   "title": "Sindicatele cer explicații urgente: Se pregătește o tranzacție uriașă la Marea Neagră: Americanii și arabii ar putea lua 49% din compania care administrează Portul ...",
+   "titles": {
+    "ro": "Sindicatele cer explicații urgente: Se pregătește o tranzacție uriașă la Marea Neagră: Americanii și arabii ar putea lua 49% din compania care administrează Portul ..."
+   },
+   "summary": "Disputa privind viitorul administrației portuare apare într-un moment în care traficul de mărfuri prin Portul Constanța a înregistrat o scădere de 31% în ultimii doi ani, una dintre explicații fiind ...",
+   "url": "https://www.ziuanews.ro/stiri/sindicatele-cer-explica-ii-urgente-se-pregate-te-o-tranzac-ie-uria-a-la-marea-neagra-americanii-i-arabii-ar-putea-lua-49-din-compania-care-administreaza-portul-constan-a-1598298",
+   "source": "ZiuaNews.ro",
+   "published": "2026-12-15T16:00:00Z",
+   "fetched": "2026-12-16T14:01:39Z",
+   "image": "https://www.ziuanews.ro/static/i/imagini-articole/sindicatele-cer-explica-ii-urgente-se-preg-te-te-o-tranzac-ie-uria-la-marea-neagr-americanii-i-arabii-ar-putea-lua-49-din-compania-care-adminis-main.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ROckBdx8bDED_b9oBEmJDA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/sunt-semne-ca-se-pregateste-o-tranzactie-uriasa-la-marea-neagra-americanii-si-arabii-ar-putea-lua-49-din-compania-care-administreaza-portul-constanta-sindicatele-cer-explicatii-urgente_3945146"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10642,32 +10671,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7b718b0bd4d2",
-   "lang": "en",
-   "title": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
-   "titles": {
-    "en": "Russian port used to supply occupied Crimea attacked in Krasnodar region – media",
-    "ro": "Un port rus folosit pentru aprovizionarea Crimeei ocupate a fost atacat în regiunea Krasnodar – presă",
-    "bg": "Руско пристанище, използвано за снабдяване на окупирания Крим, е било атакувано в Краснодарския край – съобщават медиите"
-   },
-   "summary": "The Temryuk seaport in Russia's Krasnodar region, which Russian forces use to supply goods to temporarily occupied Crimea, was attacked overnight on December 4.",
-   "url": "https://www.ukrinform.net/rubric-ato/4191605-russian-port-used-to-supply-occupied-crimea-attacked-in-krasnodar-region-media.html",
-   "source": "Ukrinform",
-   "published": "2026-12-04T08:26:00Z",
-   "fetched": "2026-12-04T08:28:40Z",
-   "image": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782560364-359.png",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]
