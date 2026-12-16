@@ -3775,6 +3775,19 @@
    "name": "ANDREI TITOV",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-16T09:27:57Z",
+   "dir": "out",
+   "mmsi": "631010151",
+   "imo": "9282493",
+   "name": "ASTERI",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
