@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:01:23Z",
+ "updated": "2026-12-16T10:59:59Z",
  "items": [
   {
    "id": "320030312d23",
@@ -43,6 +43,30 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "af918f1cab73",
+   "lang": "en",
+   "title": "Ukraine’s farm minister urges grain output cut to 50mn tonnes as ports stay shut",
+   "titles": {
+    "en": "Ukraine’s farm minister urges grain output cut to 50mn tonnes as ports stay shut"
+   },
+   "summary": "Ukraine's farmers should cut grain and oilseed output by about two-fifths to 50mn tonnes a year to break even while Black Sea ports stay shut, Agriculture Minister Taras Vysotskyi said.",
+   "url": "https://www.intellinews.com/ukraines-farm-minister-urges-grain-output-cut-to-50mn-tonnes-as-ports-stay-shut/",
+   "source": "bne IntelliNews",
+   "published": "2026-12-16T02:12:00Z",
+   "fetched": "2026-12-16T10:56:32Z",
+   "image": "https://www.intellinews.com/wp-content/uploads/mig/2026/10/bneGeneric_bneCompany_Moldova_Trans-Oil_Group_field_of_grain_wheat.jpg_4_Cropped_8.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.8YFE4Eq8Kk64KqD_qFcPaA&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -159,6 +183,29 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0fa370ef2bea",
+   "lang": "bg",
+   "title": "Ударен от дрон кораб заседна край Турция след повреда в двигателя",
+   "titles": {
+    "bg": "Ударен от дрон кораб заседна край Турция след повреда в двигателя"
+   },
+   "summary": "Товарен кораб под панамски флаг, повреден при атака с дрон в Черно море, заседна край североизточната турска провинция Трабзон в сряда сутринта след повреда в двигателя. Всичките 21 души от екипажа са ...",
+   "url": "https://www.24chasa.bg/mezhdunarodni/article/24114225",
+   "source": "24 Часа",
+   "published": "2026-12-15T14:36:00Z",
+   "fetched": "2026-12-16T10:56:32Z",
+   "image": "https://cache1.24chasa.bg/Images/Cache/257/IMAGE_24114257_1200_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ltUflxAdYbQ3TvvrxIPsTg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -760,7 +807,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "ctnews",
+     "url": "https://www.ctnews.ro/centrul-39-scafandri-organizeaza-pe-17-decembrie-in-portul-militar-constanta-sosirea-lui-mos-craciun-scafandru-pentru-copii/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -818,6 +870,28 @@
     "policy",
     "shipping",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "da7425e1920c",
+   "lang": "en",
+   "title": "Black Sea Wheat Outlook: Diverging Crop Prospects",
+   "titles": {
+    "en": "Black Sea Wheat Outlook: Diverging Crop Prospects"
+   },
+   "summary": "Black Sea wheat production is diverging in 2027-28 as farmers favour more profitable oilseeds, with lower Ukrainian output and resilient Romanian crops.",
+   "url": "https://www.argusmedia.com/en/news-and-insights/market-opinion-and-analysis-blog/black-sea-wheat-outlook",
+   "source": "Argus Media",
+   "published": "2026-12-14T16:00:00Z",
+   "fetched": "2026-12-16T10:56:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -981,7 +1055,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM21EZVNCSm9za2N0djVZMFd5Z1RzdnY0WFo5MU1LU0hoUE1OZW94eDNobVpReUxYc2dHMHBydjhiV2dmWFMyTmF0dWV1U2YyamNYZXg3aFBieUhoQ2RPV1JlYmdSSXJzT3JwM3c2dEtxbHBabjBOb0VyRXFMbUk4U2tzOHU4Mlc3aGs3bTl6OGJTTmFrdG1WaWp2UmxyNXBCQWxoWHZrX1dBa0ZCa3pNUS1FdjB0RzZlQURHUWRmUXlrMWRUVXc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10586,79 +10665,6 @@
    "topics": [
     "shipping",
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f59dad614013",
-   "lang": "en",
-   "title": "European diplomats vow a tougher clampdown on Russia’s shadow fleet",
-   "titles": {
-    "en": "European diplomats vow a tougher clampdown on Russia’s shadow fleet"
-   },
-   "summary": "PARIS (AP) — Top diplomats from across Europe agreed in Paris to ramp up interceptions of vessels in Russia’s shadow fleet and deepen coordination against attempts to keep oil revenue flowing into a ...",
-   "url": "https://www.nydailynews.com/2026/12/04/european-diplomats-russia-shadow-fleet/",
-   "source": "New York Daily News",
-   "published": "2026-12-04T07:16:00Z",
-   "fetched": "2026-12-15T14:15:20Z",
-   "image": "https://www.nydailynews.com/wp-content/uploads/2026/12/UE-RUSIA-FLOTA_FANTASMA_67189_d5d12a.jpg?w=2000&h=1333",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ONobwhyOeLH9yvxgIuM6hQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cba77e6a3e8b",
-   "lang": "en",
-   "title": "IMO tallies 'human cost' of attacks on ships in Middle East and Black Sea in speech at UN",
-   "titles": {
-    "en": "IMO tallies 'human cost' of attacks on ships in Middle East and Black Sea in speech at UN",
-    "ro": "În cadrul unui discurs ținut la ONU, Organizația Maritimă Internațională (OMI) a prezentat bilanțul „costului uman” al atacurilor asupra navelor din Orientul Mijlociu și din Marea Neagră",
-    "bg": "В реч пред ООН IMO изчислява „човешките жертви“ от нападенията срещу кораби в Близкия Изток и Черно море"
-   },
-   "summary": "At least 26 seafarers have been killed in Iran war-related attacks since February, with 53 dead and 23 unaccounted for in attacks around the Black Sea since July ...",
-   "url": "https://www.rivieramm.com/news-content-hub/imo-tallies-human-cost-of-attacks-on-ships-in-middle-east-and-black-sea-in-speech-at-un-90787",
-   "source": "Riviera Maritime Media",
-   "published": "2026-12-04T07:01:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "https://dvzpv6x5302g1.cloudfront.net/AcuCustom/Sitename/DAM/158/United_Nations_Security_Council_meets_to_draft_declaration_o_Thumb.png",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9e4382ed2004",
-   "lang": "bg",
-   "title": "Русия обяви удари по енергийни обекти в Киев и Днепропетровск и по кораб в Черно море",
-   "titles": {
-    "bg": "Русия обяви удари по енергийни обекти в Киев и Днепропетровск и по кораб в Черно море",
-    "en": "Russia announced strikes on energy facilities in Kyiv and Dnipropetrovsk and on a ship in the Black Sea",
-    "ro": "Rusia a anunțat că a lansat atacuri asupra unor obiective energetice din Kiev și Dnipropetrovsk, precum și asupra unei nave din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR25tTzZ2V2ZSdlBBUXlzUEV4ZW5wYUFoNW1GMjE5aUd1UVRkX1B0cWhsVjlvdUF4RF9IRVdnTDRwTWJJTUJ4QVhHOXMtc3FzYmM3dC02SXozd2RiMkRka1owbTVwLUNsNnpLb2M2OXhmZGRKbUlOV1pXRkdSLWZjRTVxREFmMWR5NWVsazExSm43b1hRQmVXWDViRTVvN3VfS3BuOGhaZnFUSGZlMnFpc3pUSXFLdEo0Y2Vv?oc=5",
-   "source": "Евроком",
-   "published": "2026-12-04T06:26:00Z",
-   "fetched": "2026-12-04T13:01:36Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "also": [],
