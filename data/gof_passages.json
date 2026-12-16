@@ -3652,6 +3652,41 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-16T03:56:26Z",
+   "dir": "out",
+   "mmsi": "422031200",
+   "imo": "9349588",
+   "name": "SHABDIS",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-16T03:56:19Z",
+   "dir": "out",
+   "mmsi": "241406000",
+   "imo": "9370850",
+   "name": "SYROS WARRIOR",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-16T03:56:19Z",
+   "dir": "in",
+   "mmsi": "563108900",
+   "imo": "9882982",
+   "name": "NORD SOUND",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

@@ -3135,6 +3135,20 @@
    "lat": 59.3746,
    "detail": "AIS back after 117.0 h",
    "alert": false
+  },
+  {
+   "id": "COURSE_RU-273127630-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T03:57:31Z",
+   "mmsi": "273127630",
+   "imo": "9402263",
+   "name": "EVKLAZ",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1805,
+   "lat": 59.9238,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
