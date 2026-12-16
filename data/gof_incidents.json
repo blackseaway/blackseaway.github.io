@@ -3107,6 +3107,34 @@
    "lat": 59.5565,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273127520-1797389658",
+   "type": "ENTRY_RED",
+   "t": "2026-12-16T02:55:17Z",
+   "mmsi": "273127520",
+   "imo": "9332781",
+   "name": "YANTAR",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4092,
+   "lat": 59.5595,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "AIS_RESTORED-273343810-1797389708",
+   "type": "AIS_RESTORED",
+   "t": "2026-12-16T02:55:17Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.5287,
+   "lat": 59.3746,
+   "detail": "AIS back after 117.0 h",
+   "alert": false
   }
  ]
 }

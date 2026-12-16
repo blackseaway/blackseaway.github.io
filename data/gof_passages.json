@@ -3617,6 +3617,41 @@
    "name": "HANNA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-16T02:54:18Z",
+   "dir": "in",
+   "mmsi": "273127520",
+   "imo": "9332781",
+   "name": "YANTAR",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-16T02:55:09Z",
+   "dir": "out",
+   "mmsi": "219008000",
+   "imo": "9747986",
+   "name": "TERN OCEAN",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-16T02:55:06Z",
+   "dir": "out",
+   "mmsi": "273298320",
+   "imo": "9398046",
+   "name": "SMP NOVODVINSK",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

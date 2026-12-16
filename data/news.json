@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:25:45Z",
+ "updated": "2026-12-16T02:54:28Z",
  "items": [
   {
    "id": "7ec7c740acd1",
@@ -267,6 +267,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0fb091283c5c",
+   "lang": "bg",
+   "title": "Ташева определи свободата на корабоплаване в Черно море като приоритет за ЕС",
+   "titles": {
+    "bg": "Ташева определи свободата на корабоплаване в Черно море като приоритет за ЕС"
+   },
+   "summary": "Иванка Ташева постави свободата на корабоплаване в Черно море сред приоритетите на ЕС. България и Румъния подготвят общи способности за наблюдение.",
+   "url": "https://paragraf.bg/tasheva-opredeli-svobodata-na-koraboplavane-v-cherno-more-kato-prioritet-za-es/",
+   "source": "paragraf",
+   "published": "2026-12-15T05:23:00Z",
+   "fetched": "2026-12-16T02:50:24Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1797384253185218.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.x0Uu8KEz6OnuTX82eglf8g&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10598,50 +10620,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "737d4c3df7dd",
-   "lang": "en",
-   "title": "EU Naval Force Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea",
-   "titles": {
-    "en": "EU Naval Force Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea"
-   },
-   "summary": "European naval forces have intercepted a tanker suspected of transporting Russian oil in breach of international sanctions.",
-   "url": "https://www.arise.tv/eu-naval-force-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/",
-   "source": "Arise News",
-   "published": "2026-12-04T01:20:00Z",
-   "fetched": "2026-12-16T01:21:41Z",
-   "image": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tRD5Wr6H0U3T4n2ivGXcSA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/"
-    },
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
-    },
-    {
-     "source": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/05/france-uk-allies-agree-to-step-up-shadow-fleet-boardings/"
-    },
-    {
-     "source": "Latin Times on MSN",
-     "url": "https://www.msn.com/en-us/news/other/france-uk-and-allies-pledge-tougher-tanker-boardings-and-new-eu-sanctions-on-russia-s-shadow-fleet/ar-AA2iVE6U"
-    },
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
    "img_checked": true
   },
   {
