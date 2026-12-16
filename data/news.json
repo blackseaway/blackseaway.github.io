@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:21:10Z",
+ "updated": "2026-12-16T13:36:56Z",
  "items": [
   {
    "id": "ee1b79a2fb23",
@@ -138,6 +138,29 @@
      "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a42611c1a596",
+   "lang": "ro",
+   "title": "EFE: Rusia neagă existenţa unor acorduri pentru siguranţa navigaţiei în Marea Neagră",
+   "titles": {
+    "ro": "EFE: Rusia neagă existenţa unor acorduri pentru siguranţa navigaţiei în Marea Neagră"
+   },
+   "summary": "Kremlinul a negat miercuri că ar exista înţelegeri preliminare cu alte state privind asigurarea navigaţiei în siguranţă în Marea Neagră, după ce acest subiect a fost menţionat în declaraţia comună ado ...",
+   "url": "https://www.bursa.ro/efe-rusia-neaga-existenta-unor-acorduri-pentru-siguranta-navigatiei-in-marea-neagra-89954164",
+   "source": "BURSA",
+   "published": "2026-12-15T17:13:00Z",
+   "fetched": "2026-12-16T13:32:41Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/614599.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MCIzKEvYqOiSQAvY2Ltb4w&pid=News",
+   "topics": [
+    "policy",
+    "insurance"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10645,39 +10668,6 @@
     "crimea"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0f874098991d",
-   "lang": "en",
-   "title": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara",
-   "titles": {
-    "en": "Turkey hosts Black Sea security meeting with Bulgaria, Romania and NATO commander in Ankara",
-    "ro": "Turcia găzduiește la Ankara o reuniune privind securitatea în regiunea Mării Negre, la care participă Bulgaria, România și comandantul NATO",
-    "bg": "Турция е домакин на среща по въпросите на сигурността в Черно море с участието на България, Румъния и командващия на НАТО в Анкара"
-   },
-   "summary": "Turkey’s Chief of General Staff met with Bulgarian and Romanian military chiefs and NATO’s Naples commander to discuss ...",
-   "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-hosts-black-sea-security-meeting-with-bulgaria-romania-and-nato-commander-in-ankara--32009",
-   "source": "ssbulten",
-   "published": "2026-12-04T08:25:00Z",
-   "fetched": "2026-12-04T17:13:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ssbulten",
-     "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-romania-bulgaria-chiefs-of-staff-meet-in-ankara-on-black-sea-security-and-mine-clearance-cooperation--32159"
-    },
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3423384/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
