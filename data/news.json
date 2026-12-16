@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:28:10Z",
+ "updated": "2026-12-16T15:00:45Z",
  "items": [
   {
    "id": "ee1b79a2fb23",
@@ -259,7 +259,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "tomis news",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk1tNTVVSkplVXd6dzFTTkxMMVV6VmN4MFM1WEdyWFdQOWY0U2JFSkRKUlV4dXVJRWtFZEt6SW0wc3U0NEYxcS1iblhvdktiVHlRSXMxdUtSaExwRUdMek5yT00yY09OX0VFR3BqcEh5b0tpcU01d3JVal91bDlPcllvVlhXdk53TEpNM0paN1l4UzFzSVBRUjFhZDZ6V0N2aVc5WmxrelFYeHI3TXJYeWhzRmJuU0RvbUdaXzNNQ25nNnJZa3RsM3Y0YTN5aWcwLW5jNFNocFczTm4yM1NmRjB1b195c1ByX2RseGJGZVNrckJxZnNxS2FUcmdld2R4bXFkaHRCYmJySDV0aTNvX0prZ2YwOFdmdXh3TFZMTdIBpwJBVV95cUxOd3p5X1dPdEVyRW5LczdCTWZ5SFBMV1ZYQlNpNkktVlhFNU0zbGVtU0UzRE1wcERSSHJZNnQyLTNSZmxkcWhaZVRMTS1zVFhWemMxc3pMX0hrMmpyeDJPU0R5MVJkU05WUnlfRm1TTHlsaXk0NkJaQkYyeFpLSjk3d2pIMEF0TmI0ZGFOeHBJX2JTck1BNHRfNFo5R05UZWFMRTVkU1dKUlpZQl9za3hna25lbzdDV2tnbDgtMkxSNU5PcndQVFNvQjg5WUVweE5VZEtIVC1xVzhvcE51aVg5VkdxMTdTVVhmNjM4MU9GMnh6R01QZTB2LXZfM3ZpZ2VVZnlfbkRnOUpBYnRHcmVJbU5VTmtWZlNOWjJOY0VEUXZNVU9UbjNF?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },

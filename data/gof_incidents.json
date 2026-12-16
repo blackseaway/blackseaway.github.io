@@ -3289,6 +3289,20 @@
    "lat": 59.7807,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002360-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T15:01:34Z",
+   "mmsi": "667002360",
+   "imo": "9299771",
+   "name": "MIRES",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.5586,
+   "lat": 59.4056,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
