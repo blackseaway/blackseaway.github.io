@@ -3854,6 +3854,19 @@
    "name": "ALASEHIR",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-16T19:48:46Z",
+   "dir": "out",
+   "mmsi": "636025354",
+   "imo": "9273351",
+   "name": "ETERNAL",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

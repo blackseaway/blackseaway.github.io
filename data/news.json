@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:55:51Z",
+ "updated": "2026-12-16T19:49:51Z",
  "items": [
   {
    "id": "d64b863e910e",
@@ -18,6 +18,27 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c7538225e054",
+   "lang": "en",
+   "title": "Why Black Sea Wheat Risk Runs Deeper Than the Ceasefire Headlines",
+   "titles": {
+    "en": "Why Black Sea Wheat Risk Runs Deeper Than the Ceasefire Headlines"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkp5TVdzSG1sNl9hVDk5aEZ5blpGVUt0bUthMU4xM2tzdkVGcmd3UUxCd1NVcUJZVzYtNTJ1NXUtaTFnRDVrT094UFFrVVFyY2pnbmVhMC1TRDRFbjRmVmtYUjRfNGtWYkwtN3BNSVdNM0dPVmFNRXd5RmhmelQyQWhvLUJzMG1TRXB6anpESzhsdG5SOS11VUZ2RS0zMXl6NFg0OGlJZw?oc=5",
+   "source": "www.stonex.com",
+   "published": "2026-12-16T16:53:00Z",
+   "fetched": "2026-12-16T19:45:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -143,6 +164,10 @@
     {
      "source": "dobrogealive",
      "url": "https://dobrogealive.ro/peste-721-de-milioane-de-lei-vor-fi-investiti-in-modernizarea-portului-constanta/"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/portul-constanta-contract-721-milioane-lei-modernizare-infrastructura-rutiera-j3fp81b"
     }
    ],
    "img_tried": true,
@@ -10664,44 +10689,6 @@
     "gulf-of-finland"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0f44060d3507",
-   "lang": "en",
-   "title": "EU promotes plan to establish Black Sea Maritime Security Center with Ukraine",
-   "titles": {
-    "en": "EU promotes plan to establish Black Sea Maritime Security Center with Ukraine",
-    "ro": "UE promovează un plan de înființare a Centrului de Securitate Maritimă a Mării Negre împreună cu Ucraina",
-    "bg": "ЕС подкрепя плана за създаване на Център за морска сигурност в Черно море съвместно с Украйна"
-   },
-   "summary": "In addition to the plan to establish a maritime security center, the EU continues to support grain exports and disburse an additional 1.79 billion euros in defense aid to Ukraine.",
-   "url": "https://news.laodong.vn/the-gioi/eu-xuc-tien-ke-hoach-thanh-lap-trung-tam-an-ninh-hang-hai-bien-den-voi-ukraina-1811687.ldo",
-   "source": "news.laodong",
-   "published": "2026-12-04T11:45:00Z",
-   "fetched": "2026-12-05T03:07:40Z",
-   "image": "https://www.bing.com/th?id=ONUT.eoMd4e3UtFl8Pk_r-6hr5A&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eoMd4e3UtFl8Pk_r-6hr5A&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "LIGA.net",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHpJQnlMODdyWmE2bTlZb2tTbnBFTV9vNWxqYUVWVjd0em40bkZjcTdvSnV0SnNpVndiYWRpNGlpdWtrYUdlX2RzUDBVY00yTEJQZk9XdFFFNWh5UjhoSHJTRDlESDFQTnBIOUppYkdWdVBRU3dJRlF4cHhjOEI1MzYzSU15N2hRYm84QWwyQnJWcmUzb3hRdzBfSXJpT0EyR3RwTnM3azbSAa4BQVVfeXFMT2pBYmc2U05YOXFkQklJbDM3NHhkTzZtOEpGZ3VRSFVDQVIzZnVDYm1lNW9SYklHcTdtVmhkUzUtS1RmaC1MQk90RldmVms2QmNRMFVYR0hxZTAyMU0xbmV4T1BXSFVaX0czd0ZscGJwVERGSjgxNV9EeVZ0Rm9XNk53MzF0d3QtZ1FyUm9SbmhDcnN3MC1YbWdYTkRlMmVTdlZnQnBVNDg5bVpvSkJB?oc=5"
-    },
-    {
-     "source": "LIGA.net",
-     "url": "https://news.liga.net/en/politics/news/the-eu-plans-to-launch-a-maritime-security-center-in-the-black-sea"
-    },
-    {
-     "source": "LIGA.net",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMUxXQzZlU2dVMnpqZzEtZnhJUmJZeXJnQmc2YlJxYTNvUlkyeUp6My1hWVVSNVRyVzBVLTZRVjRmTFV2bVNNUXY1S01pcjJKd0d0Z2hQanZxSXg4NWR0VnZlQkxpeV8xd0RwOWp4QVJ3endkSlVXR2xMZmc0OUtsclFHYUJfM0pkelJ3NklGTXZaNHJxRGltaHVTWWFfZnhIeEFJTmdrZVHSAagBQVVfeXFMTzFMV0M2ZVNnVTJ6amcxLWZ4SVJiWXlyZ0JnNmJScWEzb1JZMnlKejMtYVlVUjVUclcwVS02UVY0ZkxVdm1TTVF2NUtNaXIySndHdGdoUGp2cUl4ODVkdFZ2ZUJMaXlfMXdEcDlqeEFSd3p3ZEpVV0dsTGZnNDlLbHJRR2FCXzNKZHpSdzZJRk12WjRycURpbWh1U1lhX2Z4SHhBSU5na2VR?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
