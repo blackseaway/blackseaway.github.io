@@ -3823,6 +3823,19 @@
    "name": "SAROS B",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-16T16:53:11Z",
+   "dir": "out",
+   "mmsi": "630001207",
+   "imo": "9194995",
+   "name": "VALIDE",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
