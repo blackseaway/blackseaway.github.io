@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:45:53Z",
+ "updated": "2026-12-16T07:06:30Z",
  "items": [
   {
    "id": "320030312d23",
@@ -177,6 +177,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "42360870439d",
+   "lang": "bg",
+   "title": "Олеся Илашчук: Киев ще помага на София срещу атаките по кораби",
+   "titles": {
+    "bg": "Олеся Илашчук: Киев ще помага на София срещу атаките по кораби"
+   },
+   "summary": "Украйна предлага на България съдействие при разследването и общи мерки за защита на търговското корабоплаване в Черно море ...",
+   "url": "https://fakti.bg/bulgaria/1111787-olesa-ilashchuk-kiev-shte-pomaga-na-sofia-sreshtu-atakite-po-korabi",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-15T10:04:00Z",
+   "fetched": "2026-12-16T07:02:15Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/800/olesa-ilashchuk-kiev-shte-pomaga-na-sofia-sreshtu-atakite-po-korabi-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.i9AOgh9NmhTf8xl08zWyZA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -576,7 +598,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Responsible Statecraft on MSN",
+     "url": "https://www.msn.com/en-us/money/general/the-war-on-russian-shadow-fleet-has-been-pointless/ar-AA2jEj7v"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -4248,6 +4275,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d77dce7c9319",
+   "lang": "ro",
+   "title": "România, Bulgaria și Turcia plănuiesc consolidarea cooperării militare în Marea Neagră, inclusiv prin exerciții comune",
+   "titles": {
+    "ro": "România, Bulgaria și Turcia plănuiesc consolidarea cooperării militare în Marea Neagră, inclusiv prin exerciții comune"
+   },
+   "summary": "Consolidarea cooperării militare dintre Bulgaria, România și Turcia, inclusiv prin organizarea mai multor exerciții comune, pentru asigurarea securității în Marea Neagră a fost discutată joi, 10 decem ...",
+   "url": "https://ziare.com/securitate-marea-neagra/bulgaria-turcia-cooperare-militara-lazura-2052852",
+   "source": "Ziare.com",
+   "published": "2026-12-10T10:03:00Z",
+   "fetched": "2026-12-16T07:02:15Z",
+   "image": "https://s1.ziareromania.ro/?mmid=034bf56b40a30a55d5",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zUfWjovbLhe4t88F5XUMYA&pid=News",
+   "topics": [
+    "insurance"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10525,34 +10574,6 @@
    "img_checked": true
   },
   {
-   "id": "7b514799d5c3",
-   "lang": "en",
-   "title": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings",
-   "titles": {
-    "en": "Shadow fleet: Paris talks with some 40 nations weigh more tanker boardings"
-   },
-   "summary": "France and the UK hosted ministers from about 40 countries in Paris on Dec. 4, 2026, to curb Russia's shadow fleet of oil tankers. What was proposed.",
-   "url": "https://stephanelarue.com/en/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings/",
-   "source": "Stéphane Larue",
-   "published": "2026-12-04T04:08:00Z",
-   "fetched": "2026-12-16T06:41:43Z",
-   "image": "https://stephanelarue.com/wp-content/uploads/2026/12/shadow-fleet-paris-talks-with-some-40-nations-weigh-more-tanker-boardings-1536x864.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fg1U7UeynUXau2ASU-cJgg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Gateway Pundit",
-     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "382992caae9b",
    "lang": "en",
    "title": "Black Sea Security Hub risks treading water without NATO input, general says",
@@ -10638,30 +10659,6 @@
    "fetched": "2026-12-04T12:13:16Z",
    "image": "https://www.bing.com/th?id=ONUT.Nx5T2zPgY6le1DM7oEislg&pid=News",
    "fallback_image": "http://www.bing.com/th?id=ONUT.Nx5T2zPgY6le1DM7oEislg&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bb8770191dbb",
-   "lang": "en",
-   "title": "'Ridiculous nonsense': Ed Miliband slams fake call claims as UK and France target Russia's shadow fleet",
-   "titles": {
-    "en": "'Ridiculous nonsense': Ed Miliband slams fake call claims as UK and France target Russia's shadow fleet",
-    "ro": "„Prostii ridicole”: Ed Miliband respinge acuzațiile privind apelurile false, în timp ce Marea Britanie și Franța vizează flota fantomă a Rusiei",
-    "bg": "„Абсурдна глупост“: Ед Милибанд отхвърля твърденията за фалшиви обаждания, докато Великобритания и Франция се насочват към „сенчестия флот“ на Русия"
-   },
-   "summary": "Ed Miliband dismissed Russian allegations of a secret plot involving Britain and France as 'ridiculous nonsense' on Friday, December 4, as the two countries hosted a conference in Paris on tackling ...",
-   "url": "https://www.msn.com/en-gb/news/other/ridiculous-nonsense-ed-miliband-slams-fake-call-claims-as-uk-and-france-target-russia-s-shadow-fleet/ar-AA2iQui9",
-   "source": "International Business Times UK on MSN",
-   "published": "2026-12-04T02:19:07Z",
-   "fetched": "2026-12-04T20:18:03Z",
-   "image": "",
-   "fallback_image": "",
    "topics": [
     "energy"
    ],
