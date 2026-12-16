@@ -30,4 +30,4 @@ Every week 30 to 40 laden shadow fleet tankers pass between Helsinki and Tallinn
 
 The Jin Hui case shows that a coastal state does not need new sanctions to act. Checks on the flag, seaworthiness, certificates and crew documents rest on existing maritime law, and a ship that fails them can be kept off the route for months. Finland and Estonia have the same legal tools in their own waters. Using them more systematically could reduce the risk of an accident in one of the busiest and most vulnerable parts of the Baltic Sea.
 
-*Cover: a coast guard vessel escorting a tanker at sea (illustration).*
+*Cover photo: Swedish Coast Guard (Kustbevakningen).*

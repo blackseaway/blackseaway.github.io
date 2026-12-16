@@ -24,6 +24,20 @@ The Agency also said it has no verified information on where Jin Hui went after 
 
 **Update, 15 December 2026:** in a second reply, the Swedish Transport Agency said Jin Hui is insured by Russia's Balance Insurance, which the UK sanctioned in June, and that it did not notify Finland or Estonia when it released the ship. [Read more](/en/articles/jin-hui-insured-by-uk-sanctioned-russian-insurer.html).
 
+## What the Swedish Coast Guard says
+
+*Added on 16 December 2026.*
+
+In a reply to Black Sea Way on 16 December, the Swedish Coast Guard said the main reasons for boarding Jin Hui were its apparently false flag and the suspicion that it was not seaworthy. The ship evidently carried false documents, which is a crime, the Coast Guard said. It referred questions about the ship's release to the Swedish Transport Agency.
+
+The Coast Guard also said:
+
+- **Five boardings this spring.** It boarded five vessels: three because of false flags, which meant they did not comply with international safety standards, and two on suspicion of environmental crimes, the discharge of oil and of carbon residues.
+- **Ships now avoid Swedish waters.** Since April, a larger share of sanctioned vessels that could belong to the shadow fleet has sailed south of Bornholm instead of using the northern fairway between Bornholm and the Swedish coast, avoiding Swedish territorial waters. The change coincided with the boardings in March and April and may be a consequence of them, the Coast Guard said. It sees no tendency for sanctioned vessels to be escorted.
+- **AIS switched off.** Interference with satellite navigation is frequent in the Baltic Sea, and the Coast Guard has seen a number of vessels that appear to switch off their AIS transmitters. It declined to identify them.
+
+The two Swedish agencies therefore describe the case differently. The Coast Guard boarded Jin Hui over its flag and its seaworthiness; the Transport Agency, which released it, based its decision on the flag alone. The shift south of Bornholm also suggests that checks change how these ships sail: they steer clear of waters where they risk being boarded.
+
 ## Three ships, one legal tool
 
 According to the Swedish Transport Agency, three ships received a prohibition on use in 2026 on similar grounds: Caffa, Sea Owl 1 and Jin Hui. The legal basis is Chapter 6 of the Swedish Ship Safety Act (2003:364), which under Chapter 1, Section 1 also applies to foreign vessels in Swedish territorial waters, together with Articles 91, 92 and 94 of the UN Convention on the Law of the Sea on the nationality of ships and the duties of flag states. The Agency said questions about the legal basis for boarding a ship should go to the Swedish Coast Guard. It also said it shares experience on false-flag vessels with Finland and Estonia in international and regional forums.
