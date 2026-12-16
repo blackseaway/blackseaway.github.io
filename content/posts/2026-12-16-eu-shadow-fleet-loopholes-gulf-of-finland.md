@@ -4,7 +4,7 @@ date: 2026-12-16
 summary: "On 15 December the Council of the EU called on the Union and its member states to use all instruments to close loopholes exploited by Russia's shadow fleet. The text names no measures and no deadlines. The Jin Hui case shows which loopholes matter most in the Gulf of Finland, and why the law of the sea limits what coastal states can do."
 author: Black Sea Way newsroom
 kind: analysis
-draft: true
+draft: false
 ---
 On 15 December 2026 the Council of the EU approved conclusions on how the EU Maritime Security Strategy is being implemented ([Council of the EU, doc. 17280/26](https://data.consilium.europa.eu/doc/document/ST-17280-2026-INIT/en/pdf)). The text describes Russia's shadow fleet as a risk to security, to maritime safety and to the environment, and calls on the EU and its member states to use all available instruments to close loopholes and to increase pressure on these ships.
 
