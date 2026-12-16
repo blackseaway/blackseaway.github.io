@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:49:54Z",
+ "updated": "2026-12-16T22:45:54Z",
  "items": [
   {
    "id": "dfe95cc6d8be",
@@ -69,6 +69,28 @@
    "img_checked": true
   },
   {
+   "id": "7cacc8436c9a",
+   "lang": "en",
+   "title": "Russian Black Sea Attacks Disrupt Ukrainian Grain Exports, Threatening Global Food Security",
+   "titles": {
+    "en": "Russian Black Sea Attacks Disrupt Ukrainian Grain Exports, Threatening Global Food Security"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmpvVTNMWVhqZzlfbUJwQ0xZTUY5M1BLd1ZUalY0clNoaFhzLW9UQjkzWkppZVNsVENCbm5wYlNoVDhYeGxfdFlVVmduRFhnUUdXeWkzU3FlLWs4SXpUbzZ6aC1YbnlOQU5aMFM5ZVVrTElPMWQzalU4U2JmaGUzNlotcmF4d1JsaGROdzFUZEJaNlNhMjI0T1RWbS1KSmtpcjhCN2tZRzV2OVE?oc=5",
+   "source": "Sada Elbalad English",
+   "published": "2026-12-16T17:48:58Z",
+   "fetched": "2026-12-16T22:42:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "c7538225e054",
    "lang": "en",
    "title": "Why Black Sea Wheat Risk Runs Deeper Than the Ceasefire Headlines",
@@ -109,6 +131,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9291d856ec9d",
+   "lang": "ro",
+   "title": "Marea Neagră, din albastru în „zona gri”. Cum transformă Rusia insecuritatea în șantaj politic",
+   "titles": {
+    "ro": "Marea Neagră, din albastru în „zona gri”. Cum transformă Rusia insecuritatea în șantaj politic"
+   },
+   "summary": "Ocuparea teritoriilor, atacurile asupra navigației de la Marea Neagră și ingerința politică fac parte din aceeași problemă de securitate ...",
+   "url": "https://www.presshub.ro/marea-neagra-din-albastru-in-zona-gri-cum-transforma-rusia-insecuritatea-in-santaj-politic-426762/",
+   "source": "PRESShub",
+   "published": "2026-12-16T13:00:00Z",
+   "fetched": "2026-12-16T22:42:30Z",
+   "image": "https://www.presshub.ro/wp-content/uploads/2026/12/Marea-Neagra-Fortele-Navale-Romane-INQUAM-PHOTOS-GEORGE-CALIN.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UtYcd0zg9MFCEoqwnEuBag&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -229,7 +273,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/investitie-de-peste-721-de-milioane-de-lei-pentru-modernizarea-infrastructurii-rutiere-a-portului-constanta/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -434,7 +483,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziare.com",
+     "url": "https://ziare.com/portul-constanta/securitate-drone-2054167"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10092,6 +10146,29 @@
    "img_checked": true
   },
   {
+   "id": "4e8480e3de26",
+   "lang": "ro",
+   "title": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei",
+   "titles": {
+    "ro": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei"
+   },
+   "summary": "Sprijinul anunțat include radare care pot detecta dronele de la distanțe mai mari și echipe specializate care vor sprijini autoritățile române. Turcia urmează să trimită sisteme antidronă și a preluat ...",
+   "url": "https://www.stiripesurse.ro/gabriel-oprea-marea-neagra-a-intrat-pe-agenda-nato-urmeaza-prezenta-americana-si-protectia-deltei_3942256",
+   "source": "Stiri pe surse",
+   "published": "2026-12-05T02:56:00Z",
+   "fetched": "2026-12-16T22:42:30Z",
+   "image": "https://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c2bf9833c0f8",
    "lang": "en",
    "title": "PH: Protect seafarers amid Black Sea attacks",
@@ -10590,81 +10667,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9f0c00ac999c",
-   "lang": "ro",
-   "title": "În ajutorul Ucrainei. ”Poziționarea portului Constanța ca principal hub regional pentru reconstrucția Ucrainei”. Luca Niculescu înființează un comitet ...",
-   "titles": {
-    "ro": "În ajutorul Ucrainei. ”Poziționarea portului Constanța ca principal hub regional pentru reconstrucția Ucrainei”. Luca Niculescu înființează un comitet ...",
-    "en": "In support of Ukraine. “Positioning the Port of Constanța as the main regional hub for Ukraine’s reconstruction”. Luca Niculescu sets up a committee ...",
-    "bg": "В подкрепа на Украйна. „Позиционирането на пристанището в Констанца като основен регионален център за възстановяването на Украйна“. Лука Никулеску създава комитет..."
-   },
-   "summary": "Un comitet interinstituțional pentru dezvoltarea portului Constanța, înființat acum de premierul Niculescu, va căuta să atragă potențiali investitori strategic pentru dezvoltarea, modernizarea și pozi ...",
-   "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/ajutorul-ucrainei-pozitionarea-portului-constanta-principal-hub-regional-reconstructia-ucrainei-luca-niculescu-infiinteaza-comitet-interinstitutional-dezvoltarea-portului-romanesc-marea-neagra-23030016",
-   "source": "PROFIT.ro",
-   "published": "2026-12-04T15:22:00Z",
-   "fetched": "2026-12-05T04:13:19Z",
-   "image": "https://i0.1616.ro/media/2/2621/33217/23030016/1/socp.jpg?width=640",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gSxhFfiXvUdcIgUp_eQ91g&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8a81038c6948",
-   "lang": "en",
-   "title": "Rival suppliers cover most of Black Sea wheat export gap",
-   "titles": {
-    "en": "Rival suppliers cover most of Black Sea wheat export gap",
-    "ro": "Furnizorii concurenți acoperă cea mai mare parte a deficitului de exporturi de grâu din regiunea Mării Negre",
-    "bg": "Конкурентните доставчици покриват по-голямата част от недостига в износа на пшеница от Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1FZUVV1TXFSclBHTUVnLVhGUFpPakJXOFBjeEFVdHRNdkhkblcxUElTSHpYTGpxMndGOExic2hFOU9sS2VGQXNlWTdpSmxGYV9keWx5T0JfQ3BZVjkxLUp4c0RuYlA3MTRuVmMtUTJHU2ZwaGNuQUZaNy1yMTdPNlpKLXFhV1kwMkg1bnlwUlNJaFF0TmdwMw?oc=5",
-   "source": "Miller Magazine",
-   "published": "2026-12-04T14:24:24Z",
-   "fetched": "2026-12-04T15:17:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "474f4f51c99d",
-   "lang": "bg",
-   "title": "Два търговски кораба се сблъскаха в река Дунав край Тулча",
-   "titles": {
-    "bg": "Два търговски кораба се сблъскаха в река Дунав край Тулча",
-    "en": "Two merchant ships collided on the River Danube near Tulcea",
-    "ro": "Două nave comerciale s-au ciocnit pe Dunăre, în apropiere de Tulcea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0kzTGVyWnRaa3VTUFJVenBLQkNFXzBtUkdoZUhXUXFIR2xTa3FqVWNSSjVKa3AxLV9YMkRfT05VMkRjWGtUZDJxcVRGSFk2aElDLUU2bVJIb0FDeXRqSWJZSGRtY2FLWEozV3c1X0hxLUdHekFfclNMV1JrTGlGYTd5aVhzQjEzVktnMGRPTURDdkt1UVhIcw?oc=5",
-   "source": "Vesti.bg",
-   "published": "2026-12-04T14:08:00Z",
-   "fetched": "2026-12-06T21:56:11Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
    "also": [],
    "img_checked": true
   }
