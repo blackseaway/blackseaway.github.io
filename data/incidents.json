@@ -2,28 +2,134 @@
   "_comment": "Трекер інцидентів: підтверджені випадки атак на судна та порти. Заповнює редакція. Кожен запис: date (РРРР-ММ-ДД), vessel (назва судна або порт), type (attack/mine/drone_found/port), place (id місця з config/sources.json), description (en; ro і bg за бажанням, інакше перекладаються автоматично), source (назва + посилання).",
   "incidents": [
     {
+      "date": "2026-11-26",
+      "vessel": "Gladiator (bulk carrier)",
+      "type": "attack",
+      "place": "pivdennyi",
+      "description": {
+        "en": "Hit near Odesa after loading about 50,000 t of corn at Pivdennyi; superstructure and hull above the waterline damaged. Ukraine's prime minister confirmed the attack."
+      },
+      "source": {
+        "name": "S&P Global",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "vessel": "Virtuous Striker (bulk carrier)",
+      "type": "attack",
+      "place": "pivdennyi",
+      "description": {
+        "en": "Hit on deck near Odesa while carrying about 54,000 t of wheat from Pivdennyi; no significant damage."
+      },
+      "source": {
+        "name": "S&P Global",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery"
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "vessel": "Gas Husky (LPG carrier, Liberian flag)",
+      "type": "attack",
+      "place": "varna",
+      "description": {
+        "en": "Attacked about 50 nm east of Byala in Bulgaria's EEZ; all 19 crew rescued. Reported sunk, though some reports say it is still afloat. Bulgaria says the cause is under investigation."
+      },
+      "source": {
+        "name": "SAFETY4SEA",
+        "url": "https://safety4sea.com/two-ships-sink-off-bulgaria-amid-reports-of-black-sea-drone-attacks/"
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "vessel": "Betul 8 (general cargo, Somali flag)",
+      "type": "attack",
+      "place": "varna",
+      "description": {
+        "en": "Capsized and sank about 40 nm southeast of Cape Kaliakra in Bulgaria's EEZ, carrying about 3,000 t of wheat from Romania to Egypt; all 12 crew rescued. Reuters cited maritime security sources on a sea-drone strike; Bulgaria says the cause is under investigation."
+      },
+      "source": {
+        "name": "SAFETY4SEA",
+        "url": "https://safety4sea.com/two-ships-sink-off-bulgaria-amid-reports-of-black-sea-drone-attacks/"
+      }
+    },
+    {
       "date": "2026-11-15",
-      "vessel": "Three merchant ships",
+      "vessel": "Ali Najafov (product tanker, Saint Kitts and Nevis flag)",
       "type": "attack",
       "place": "danube",
-      "description": {"en": "Romania's prime minister said drones struck three commercial ships near the Sulina canal; Romanian fighter jets were scrambled twice."},
-      "source": {"name": "Reuters via BusinessDay", "url": "https://www.businessday.co.za/world/europe/2026-11-15-three-more-merchant-ships-struck-by-drones-in-black-sea/"}
+      "description": {
+        "en": "Damaged in a drone attack off Sulina, outside Romanian territorial waters. Romania's maritime authority then declared the waters near the canal entrance unsafe."
+      },
+      "source": {
+        "name": "Reuters via gCaptain",
+        "url": "https://gcaptain.com/three-ships-struck-by-drones-in-black-sea-near-romanian-shipping-canal/"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "vessel": "Evia Petrol V (oil and chemical tanker, Greek flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Struck by a drone about 4 nm southeast of Sulina, inside Romanian territorial waters; the crew put out the fire, no casualties."
+      },
+      "source": {
+        "name": "Seatrade Maritime",
+        "url": "https://www.seatrade-maritime.com/security/black-sea-drone-strikes-hit-four-ships-near-romanian-coast"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "vessel": "Marsol (bulk carrier, Saint Kitts and Nevis flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Struck by a drone about 5 nm southeast of the Sulina canal, inside Romanian territorial waters, about 35 minutes after Evia Petrol V; fire put out, no casualties."
+      },
+      "source": {
+        "name": "Seatrade Maritime",
+        "url": "https://www.seatrade-maritime.com/security/black-sea-drone-strikes-hit-four-ships-near-romanian-coast"
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "vessel": "Larissa 1 (general cargo, Palau flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Damaged by a drone near the entrance to the Sulina canal."
+      },
+      "source": {
+        "name": "OSW (Centre for Eastern Studies)",
+        "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+      }
     },
     {
       "date": "2026-10-28",
       "vessel": "Contship Jet (container ship)",
       "type": "attack",
       "place": "varna",
-      "description": {"en": "Struck by three sea drones off the Bulgarian coast; crew members were evacuated to Varna."},
-      "source": {"name": "AP via The National Herald", "url": "https://www.thenationalherald.com/drones-strike-a-container-ship-off-bulgarias-black-sea-coast-and-its-crew-members-are-rescued/"}
+      "description": {
+        "en": "Struck by three sea drones off the Bulgarian coast; crew members were evacuated to Varna."
+      },
+      "source": {
+        "name": "AP via The National Herald",
+        "url": "https://www.thenationalherald.com/drones-strike-a-container-ship-off-bulgarias-black-sea-coast-and-its-crew-members-are-rescued/"
+      }
     },
     {
       "date": "2026-09-23",
       "vessel": "Cargo ship (Antigua and Barbuda flag)",
       "type": "attack",
       "place": "odesa",
-      "description": {"en": "Hit while approaching Odesa; the Ukrainian master was killed."},
-      "source": {"name": "SAFETY4SEA / Ambrey", "url": "https://safety4sea.com/ambrey-whole-black-sea-now-a-contested-operating-environment/"}
+      "description": {
+        "en": "Hit while approaching Odesa; the Ukrainian master was killed."
+      },
+      "source": {
+        "name": "SAFETY4SEA / Ambrey",
+        "url": "https://safety4sea.com/ambrey-whole-black-sea-now-a-contested-operating-environment/"
+      }
     }
   ]
 }

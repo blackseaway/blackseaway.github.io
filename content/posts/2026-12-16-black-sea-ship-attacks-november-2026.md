@@ -4,7 +4,7 @@ date: 2026-12-16
 summary: "Our monthly tally of attacks on merchant ships in the Black Sea. In November drones hit at least eight merchant ships: four off Romania's Sulina canal, two off Bulgaria and two grain carriers leaving Odesa. One ship sank, the fate of another is disputed, and no seafarers were reported killed."
 author: Black Sea Way newsroom
 kind: analysis
-draft: true
+draft: false
 ---
 In November 2026 drones struck at least eight merchant ships in the Black Sea, according to government statements and reports collected by Black Sea Way: four off the entrance to Romania's Sulina canal, two in Bulgaria's exclusive economic zone (EEZ) and two grain carriers near Odesa. Russia's defence ministry claims a ninth, unnamed ship. One ship sank, and the fate of a second is disputed. No seafarers were reported killed in these attacks, unlike in October, when drone strikes off Bulgaria left about two dozen sailors dead or missing.
 
