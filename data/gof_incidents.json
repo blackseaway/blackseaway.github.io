@@ -3303,6 +3303,20 @@
    "lat": 59.4056,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002360-1797443267",
+   "type": "ENTRY_RED",
+   "t": "2026-12-16T17:48:01Z",
+   "mmsi": "667002360",
+   "imo": "9299771",
+   "name": "MIRES",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3394,
+   "lat": 59.547,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~8 h",
+   "alert": true
   }
  ]
 }

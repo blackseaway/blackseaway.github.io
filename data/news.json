@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:53:15Z",
+ "updated": "2026-12-16T17:47:12Z",
  "items": [
   {
    "id": "7c906ca86ba6",
@@ -64,7 +64,42 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Агенция ПИК",
+     "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQUVVKbjBESGtJTGpYV3VyV0djdkxWZV9JaUVTNEVxcFNtNFJPS3ZkbTFFWndET2dQdTNNdk9sUkstaU00eGhZd1FDN2NWR0FMckpwT2cta1B5OEgzQmc1Qzc1dzI0N204d3VGbllnOTVWUWpHU2lzZklNSkxaRGV3TkRtcVJUd3ZSM1hFLVlvdkxFWEtZdHNjaHFtdV9TSUU1bDZuN3VQcWM3Q1ZIM0ZwRzRwREJINEhRLW9qRXhxX0FXMzJsQmlrVndWZEMzNWVnNTUzNFJXdmlzOEZmSE5uS3JBSE9BMVdoS243WWY3cU5RbG9fRmZfejZYZXNNcUZaenAtalVsR005akV5NFVCa3hHazZielpNc0h5a1JUcElib3RwTWo5UG1MVWlzLUpUcm41MVBfZkU4dGd0dGIwYmh0YlN3VTJKNDYyZmNGazJqdVJVNUdqbU5RVGJwRGZkSE4wMjRIc1E3cFpNZnZtdnUtam05dVJkRlNRUVBabHIyRjZBWTBEM252NklzTlk5V3dkd3F1WlhkSzYyODZqRFFsMnlYZXJpUEd1WGlwaHFPQW8?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "092f8c2b3edc",
+   "lang": "ro",
+   "title": "Portul Constanța își modernizează infrastructura rutieră printr-un proiect de peste 140 de milioane de euro",
+   "titles": {
+    "ro": "Portul Constanța își modernizează infrastructura rutieră printr-un proiect de peste 140 de milioane de euro"
+   },
+   "summary": "Portul Constanța va beneficia de una dintre cele mai importante investiții în modernizarea infrastructurii rutiere din ultimii ani. Ministrul Transporturilor și Infrastructurii, Ștefan Ovidiu Popa, a ...",
+   "url": "https://atacdeconstanta.com/portul-constanta-isi-modernizeaza-infrastructura-rutiera-printr-un-proiect-de-peste-140-de-milioane-de-euro/",
+   "source": "atacdeconstanta",
+   "published": "2026-12-16T09:08:00Z",
+   "fetched": "2026-12-16T17:42:55Z",
+   "image": "https://atacdeconstanta.com/wp-content/uploads/2026/09/Port-of-Constanta.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.bXDqOE-cWcVqp8NYRTNDEw&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "dobrogealive",
+     "url": "https://dobrogealive.ro/peste-721-de-milioane-de-lei-vor-fi-investiti-in-modernizarea-portului-constanta/"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -228,6 +263,30 @@
      "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "57888a0efbba",
+   "lang": "en",
+   "title": "The Daily View: EU sanctions struggle to contain Russia’s parallel fleet",
+   "titles": {
+    "en": "The Daily View: EU sanctions struggle to contain Russia’s parallel fleet"
+   },
+   "summary": "THE European Union’s decision to target Russian-insured tankers marks a significant expansion of its shadow fleet sanctions. It also reflects the growing independence of Russia’s shipping network from ...",
+   "url": "https://www.lloydslist.com/LL1159630/The-Daily-View-EU-sanctions-struggle-to-contain-Russias-parallel-fleet",
+   "source": "Lloyd's List",
+   "published": "2026-12-15T23:40:00Z",
+   "fetched": "2026-12-16T17:42:55Z",
+   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/daily-view/daily-view-wednesday.jpg?rev=e89643142c124a328c8cbb1f5311c5ac",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.iaNCFcNsLHHFk6lOgmlC0w&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -516,6 +575,30 @@
      "url": "https://www.stiripesurse.ro/sunt-semne-ca-se-pregateste-o-tranzactie-uriasa-la-marea-neagra-americanii-si-arabii-ar-putea-lua-49-din-compania-care-administreaza-portul-constanta-sindicatele-cer-explicatii-urgente_3945146"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9236020e9c2e",
+   "lang": "en",
+   "title": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela",
+   "titles": {
+    "en": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela"
+   },
+   "summary": "A groundbreaking new analysis of satellite and ship tracking data by the nonprofit environmental watchdog SkyTruth identified 245 commercial tankers that have been “spoofing” location data, obscuring ...",
+   "url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
+   "source": "Organized Crime and Corruption Reporting Project",
+   "published": "2026-12-15T16:00:00Z",
+   "fetched": "2026-12-16T17:42:55Z",
+   "image": "https://www.occrp.org/processed/containers/assets/investigations/ship-spoofing-shadow-fleet/ship-spoofing-shadow-fleet-banner.jpg/bf42a1be04c03ccda2a8f57b372336bd/ship-spoofing-shadow-fleet-banner.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IFGRrc6-2ERjNBXIiG2JZQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10623,79 +10706,6 @@
    ],
    "places": [
     "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ce1424cf5b8b",
-   "lang": "ro",
-   "title": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ...",
-   "titles": {
-    "ro": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro, România și Bulgaria pregătesc măsuri ..."
-   },
-   "summary": "Ursula von der Leyen a discutat cu Zelenski despre atacurile Rusiei din Marea Neagră. Ucraina va primi încă 1,8 miliarde de euro ...",
-   "url": "https://alephnews.ro/guvern/ursula-von-der-leyen-a-discutat-cu-zelenski-despre-atacurile-rusiei-din-marea-neagra-ucraina-va-primi-inca-18-miliarde-de-euro-romania-si-bulgaria-pregatesc-masuri/",
-   "source": "Aleph News",
-   "published": "2026-12-04T11:14:00Z",
-   "fetched": "2026-12-16T16:49:03Z",
-   "image": "https://media.alephnews.ro/2026/12/eyJrZXkiOiJzdGF0aWMvbWVkaWEvaW1hZ2VzL0dldHR5SW1hZ2VzLTIyMDg1OTEwMDQgQ1JPUC5qcGcifQ.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2CgqvOhuQPVJpxCR9KYRNA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d9a1c51fcd06",
-   "lang": "en",
-   "title": "EU Commission chief discusses Black Sea maritime security with Zelenskyy",
-   "titles": {
-    "en": "EU Commission chief discusses Black Sea maritime security with Zelenskyy"
-   },
-   "summary": "European Commission President Ursula von der Leyen discussed Black Sea maritime security with Ukrainian President Volodymyr Zelenskyy, warning that Russian attacks continue to threaten a vital route ...",
-   "url": "https://www.anews.com.tr/world/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy",
-   "source": "anews",
-   "published": "2026-12-04T11:10:00Z",
-   "fetched": "2026-12-15T17:37:33Z",
-   "image": "https://ia.tmgrup.com.tr/9834e5/806/378/0/0/703/329?u=https://i.tmgrup.com.tr/anews/v1/2026/12/04/eu-commission-chief-discusses-black-sea-maritime-security-with-zelenskyy-1796400496588.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tMCv32YjGqD5FZ4pvdADpg&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "eeb8547ecdb1",
-   "lang": "en",
-   "title": "Russia’s Temryuk port hit, Ukraine says—the second Sea of Azov port this week",
-   "titles": {
-    "en": "Russia’s Temryuk port hit, Ukraine says—the second Sea of Azov port this week",
-    "ro": "Portul rus Temryuk a fost lovit, afirmă Ucraina — este al doilea port din Marea Azov atacat în această săptămână",
-    "bg": "Украйна съобщава, че руското пристанище Темрюк е било ударено — това е второто пристанище в Азовско море тази седмица"
-   },
-   "summary": "An oil-loading terminal and a fuel depot were hit, Ukraine's General Staff says, at a port whose role in supplying Russian troops in Crimea grew after the Kerch Bridge's road span fell",
-   "url": "https://euromaidanpress.com/2026/12/04/russias-temryuk-port-hit-ukraine-says-the-second-sea-of-azov-port-this-week/",
-   "source": "Euromaidan Press",
-   "published": "2026-12-04T10:56:58Z",
-   "fetched": "2026-12-04T11:07:56Z",
-   "image": "https://euromaidanpress.com/wp-content/uploads/2026/12/HYpidJcb0AAeNp3.jpg",
-   "fallback_image": "",
-   "topics": [
-    "energy",
-    "ports"
-   ],
-   "places": [
-    "kerch",
-    "crimea"
    ],
    "also": [],
    "img_checked": true
