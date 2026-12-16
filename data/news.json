@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:07:42Z",
+ "updated": "2026-12-16T09:06:19Z",
  "items": [
   {
    "id": "320030312d23",
@@ -252,6 +252,44 @@
    "img_checked": true
   },
   {
+   "id": "4d70821e0050",
+   "lang": "ro",
+   "title": "BNS anunță PROTESTE în cazul privatizării Portului Constanța fără consultarea sindicatelor: Solicitările adresate Guvernului",
+   "titles": {
+    "ro": "BNS anunță PROTESTE în cazul privatizării Portului Constanța fără consultarea sindicatelor: Solicitările adresate Guvernului"
+   },
+   "summary": "BNS și Federația Națională a Sindicatelor Portuare cer Guvernului transparență privind viitorul Portului Constanța.",
+   "url": "https://ziarulamprenta.ro/economie/bns-anunta-proteste-in-cazul-privatizarii-portului-constanta-fara-consultarea-sindicatelor-solicitarile-adresate-guvernului/612061/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-15T11:48:00Z",
+   "fetched": "2026-12-16T09:02:01Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/03/Untitled-4.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hbBewm3JuD1g4cLrYSK3Mw&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Antena 3 CNN",
+     "url": "https://www.antena3.ro/economic/bns-ameninta-cu-proteste-daca-se-incearca-privatizarea-mascata-a-portului-constanta-815124.html"
+    },
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/sindicatele-ameninta-cu-proteste-in-cazul-unei-privatizari-mascate-a-portului-constanta-sase-solicitari-catre-guvern/"
+    },
+    {
+     "source": "ziarulamprenta",
+     "url": "https://ziarulamprenta.ro/economie/bns-anunta-proteste-in-cazul-privatizarii-mascate-a-portului-constanta-solicitarile-sindicalistilor/612061/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "d0b062a47a0d",
    "lang": "en",
    "title": "PODCAST | War risk insurance soars as Black Sea and Hormuz attacks push grain shipping onto rail",
@@ -295,7 +333,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziare.com",
+     "url": "https://ziare.com/portul-constanta/blocul-national-sindical-nicusor-dan-avertisment-privatizare-mascata-2053970"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -726,6 +769,10 @@
     {
      "source": "Responsible Statecraft",
      "url": "https://responsiblestatecraft.org/interdictions-russia-shadow-fleet/"
+    },
+    {
+     "source": "Responsible Statecraft on MSN",
+     "url": "https://www.msn.com/en-us/news/other/the-war-on-russian-shadow-fleet-has-been-pointless/ar-AA2jEj7v"
     }
    ],
    "img_tried": true,
@@ -8128,6 +8175,29 @@
    "img_checked": true
   },
   {
+   "id": "382992caae9b",
+   "lang": "en",
+   "title": "Black Sea Security Hub risks treading water without NATO input, general says",
+   "titles": {
+    "en": "Black Sea Security Hub risks treading water without NATO input, general says"
+   },
+   "summary": "The Romanian-Bulgarian initiative has been part of the EU’s Black Sea security strategy since 2025, but it gained momentum this autumn, as Russian drone attacks off the coasts of Romania and Bulgaria ...",
+   "url": "https://www.rapporteur.com/news/black-sea-security-hub-risks-treading-water-without-nato-input-general-says/",
+   "source": "rapporteur.com",
+   "published": "2026-12-06T20:00:00Z",
+   "fetched": "2026-12-16T09:02:01Z",
+   "image": "https://www.bing.com/th?id=ONUT.7wBoRZ7vdVolyCzPb5G-7g&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7wBoRZ7vdVolyCzPb5G-7g&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e6f9c2683ade",
    "lang": "bg",
    "title": "Риболовният бранш алармира: Войната е в Черно море, натъкваме се на части от дронове, а корабите ни са като черупки",
@@ -10179,6 +10249,31 @@
    "img_checked": true
   },
   {
+   "id": "a70a0883d3b6",
+   "lang": "ro",
+   "title": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente",
+   "titles": {
+    "ro": "Atacurile din Marea Neagră pun în pericol rezervele globale de alimente"
+   },
+   "summary": "Peste 600 de atacuri asupra navelor și porturilor din Marea Neagră blochează exporturile de cereale și amenință securitatea alimentară.",
+   "url": "https://www.cotidianul.ro/atacurile-din-marea-neagra-pun-in-pericol-rezervele-globale-de-alimente/",
+   "source": "Cotidianul",
+   "published": "2026-12-04T10:02:00Z",
+   "fetched": "2026-12-16T09:02:01Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/atac-nave-marea-neagra.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zazUwjVen-bmOUnhx1FH4g&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "557685f091ed",
    "lang": "bg",
    "title": "Отлив на туристи преди сезона: Десетки резервации падат заради атаките в Черно море",
@@ -10566,80 +10661,6 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ab5b60bdbca2",
-   "lang": "en",
-   "title": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
-   "titles": {
-    "en": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
-    "ro": "Marina turcă efectuează exerciții de tragere de calificare SIPER-1D de pe nava TCG İstanbul",
-    "bg": "Турският военноморски флот провежда квалификационни стрелби по програмата „SIPER-1D“ от кораба „TCG İstanbul“"
-   },
-   "summary": "The Turkish Navy has conducted a test and qualification firing of the SIPER-1D long-range surface-to-air missile from TCG İstanbul ...",
-   "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
-   "source": "Naval News",
-   "published": "2026-12-04T06:02:00Z",
-   "fetched": "2026-12-04T18:08:35Z",
-   "image": "https://www.navalnews.com/wp-content/uploads/2026/12/Turkish-Navy-Conducts-SIPER-1D-Qualification-Firing-from-TCG-Istanbul.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "60dad97b8c41",
-   "lang": "en",
-   "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria",
-   "titles": {
-    "en": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria",
-    "ro": "Petrolierul „Kairos” a rămas fără echipaj după ce un elicopter a evacuat ultimii doi marinari în largul Bulgariei",
-    "bg": "Петролен танкерът „Кайрос“ остана без екипаж, след като хеликоптер евакуира последните двама моряци край бреговете на България"
-   },
-   "summary": "Oil tanker Kairos was left without crew after a Bulgarian Air Force helicopter evacuated its last two seafarers on December 3 near Sozopol on the Black Sea coast of Bulgaria. The two Chinese seafarers ...",
-   "url": "https://www.marineinsight.com/tanker-kairos-last-seafarers-evacuated-bulgaria/",
-   "source": "Marine Insight",
-   "published": "2026-12-04T04:55:00Z",
-   "fetched": "2026-12-04T15:17:54Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Tanker-Kairos-ran-aground.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.b5lFLSFuq_YJ-Mf57iljhg&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c362a37feb04",
-   "lang": "ro",
-   "title": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament",
-   "titles": {
-    "ro": "Rotterdam rămâne regele porturilor europene. România pierde două poziții în clasament"
-   },
-   "summary": "În noul clasament al celor mai importante porturi europene, Constanța a ieșit din top 10 al porturilor maritime din Uniunea Europeană. România ocupă acum locul 12 în timp ce Rotterdam rămâne lider det ...",
-   "url": "https://www.money.ro/stiri/rotterdam-ramane-regele-porturilor-europene-romania-pierde-doua-pozitii-in-clasa-mx8tngcc",
-   "source": "Money.ro",
-   "published": "2026-12-04T04:30:00Z",
-   "fetched": "2026-12-15T12:51:40Z",
-   "image": "https://money-ro-cdn.sorin-freciu.workers.dev/storage/v1/object/public/media/articles/1796378748409-xiuo24vvrh.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZBYBYEIn8lq8B0B2vCQJDg&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true

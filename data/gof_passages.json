@@ -3753,6 +3753,28 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-16T09:06:14Z",
+   "dir": "out",
+   "mmsi": "273126730",
+   "imo": "9319870",
+   "name": "IZUMRUD",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-16T09:06:11Z",
+   "dir": "in",
+   "mmsi": "636023143",
+   "imo": "9744661",
+   "name": "ANDREI TITOV",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

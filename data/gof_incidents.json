@@ -3233,6 +3233,20 @@
    "lat": 59.7629,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273129510-41606",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-16T09:07:09Z",
+   "mmsi": "273129510",
+   "imo": "9314894",
+   "name": "PINEGA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.889,
+   "lat": 59.7788,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
