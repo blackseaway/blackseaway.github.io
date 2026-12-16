@@ -3709,6 +3709,24 @@
    "name": "PINEGA",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-16T05:52:25Z",
+   "dir": "in",
+   "mmsi": "352002508",
+   "imo": "9442548",
+   "name": "PVT CLARA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-16T05:52:28Z",
+   "dir": "in",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

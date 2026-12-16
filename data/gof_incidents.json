@@ -3177,6 +3177,48 @@
    "lat": 59.5435,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273343810-1797400348",
+   "type": "ENTRY_RED",
+   "t": "2026-12-16T05:53:22Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3282,
+   "lat": 59.5259,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273343810-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T05:53:22Z",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3282,
+   "lat": 59.5259,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352005520-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T05:53:22Z",
+   "mmsi": "352005520",
+   "imo": "9290361",
+   "name": "KAI 1",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3483,
+   "lat": 59.9514,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
