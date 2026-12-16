@@ -5,7 +5,7 @@ summary: "Asked by Black Sea Way, HELCOM pointed to its new BRISK II risk study.
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-16-helcom-brisk-map.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 Finland's oil spill response in the Gulf of Finland is designed for a spill of up to 30,000 tonnes, as the Finnish Border Guard [told Black Sea Way](/en/articles/gulf-of-finland-oil-spill-30000-tonnes.html) earlier this month. A single Aframax tanker, the type that loads at Primorsk and Ust-Luga, carries about three times that.
 
