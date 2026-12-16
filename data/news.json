@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-16T19:49:51Z",
+ "updated": "2026-12-16T20:54:13Z",
  "items": [
+  {
+   "id": "693876f814dd",
+   "lang": "bg",
+   "title": "Русия и Украйна продължават атаките срещу кораби в Черно море - Maritime.bg",
+   "titles": {
+    "bg": "Русия и Украйна продължават атаките срещу кораби в Черно море - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yVTVEdmxUUnl2RWNXVDV2bE16U3MwUnhobnhfT3p6aGpYdmo3dHhQWV95bjl6UC1PMmp2dGpJeWI0U0FqS2c?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-16T20:36:33Z",
+   "fetched": "2026-12-16T20:49:27Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "d64b863e910e",
    "lang": "ro",
@@ -64,6 +85,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e70299ddb7bd",
+   "lang": "ro",
+   "title": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase",
+   "titles": {
+    "ro": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase"
+   },
+   "summary": "Jucării contrafăcute în valoare de un milion de euro au fost confiscate anul acesta în Portul Constanța. Multe sunt periculoase. Au piese mici care se desprind, sunt din plastic neconform sau au bater ...",
+   "url": "https://observatornews.ro/economic/jucarii-contrafacute-de-1-mil-euro-confiscate-in-portul-constanta-anul-acesta-de-ce-sunt-periculoase-675865.html",
+   "source": "Observator News",
+   "published": "2026-12-16T12:24:00Z",
+   "fetched": "2026-12-16T20:49:27Z",
+   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/16/wGlenSnzVdM_3O.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Oq5ADHfUxSa1XjmjOPU9eQ&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -136,40 +182,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "092f8c2b3edc",
-   "lang": "ro",
-   "title": "Portul Constanța își modernizează infrastructura rutieră printr-un proiect de peste 140 de milioane de euro",
-   "titles": {
-    "ro": "Portul Constanța își modernizează infrastructura rutieră printr-un proiect de peste 140 de milioane de euro"
-   },
-   "summary": "Portul Constanța va beneficia de una dintre cele mai importante investiții în modernizarea infrastructurii rutiere din ultimii ani. Ministrul Transporturilor și Infrastructurii, Ștefan Ovidiu Popa, a ...",
-   "url": "https://atacdeconstanta.com/portul-constanta-isi-modernizeaza-infrastructura-rutiera-printr-un-proiect-de-peste-140-de-milioane-de-euro/",
-   "source": "atacdeconstanta",
-   "published": "2026-12-16T09:08:00Z",
-   "fetched": "2026-12-16T17:42:55Z",
-   "image": "https://atacdeconstanta.com/wp-content/uploads/2026/09/Port-of-Constanta.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.bXDqOE-cWcVqp8NYRTNDEw&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "dobrogealive",
-     "url": "https://dobrogealive.ro/peste-721-de-milioane-de-lei-vor-fi-investiti-in-modernizarea-portului-constanta/"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/portul-constanta-contract-721-milioane-lei-modernizare-infrastructura-rutiera-j3fp81b"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -334,6 +346,71 @@
      "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1ee37584bc2e",
+   "lang": "ro",
+   "title": "Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei",
+   "titles": {
+    "ro": "Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei"
+   },
+   "summary": "Citeste despre ➜ Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei in Forbes Romania ✅ Afla cele mai noi informatii din sfera ...",
+   "url": "https://www.forbes.ro/portul-constanta-va-avea-11-kilometri-de-drumuri-noi-si-doua-pasaje-rutiere-intr-un-proiect-de-peste-721-de-milioane-de-lei-537535",
+   "source": "Forbes România",
+   "published": "2026-12-15T23:46:00Z",
+   "fetched": "2026-12-16T20:49:27Z",
+   "image": "https://www.bing.com/th?id=ONUT.uJIAmcxsIc7U1AmIeK2PLw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uJIAmcxsIc7U1AmIeK2PLw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "agrobiznes",
+     "url": "https://agrobiznes.ro/66221-investitie-de-peste-721-de-milioane-de-lei-in-portul-constanta/"
+    },
+    {
+     "source": "atacdeconstanta",
+     "url": "https://atacdeconstanta.com/portul-constanta-isi-modernizeaza-infrastructura-rutiera-printr-un-proiect-de-peste-140-de-milioane-de-euro/"
+    },
+    {
+     "source": "dobrogealive",
+     "url": "https://dobrogealive.ro/peste-721-de-milioane-de-lei-vor-fi-investiti-in-modernizarea-portului-constanta/"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/portul-constanta-contract-721-milioane-lei-modernizare-infrastructura-rutiera-j3fp81b"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "461f76866028",
+   "lang": "ro",
+   "title": "Şeful Statului Major al Forţelor Navale: Am îmbunătăţit măsurile de securitate pentru Portul Constanţa, din punct de vedere militar / Ce măsuri au fost luate",
+   "titles": {
+    "ro": "Şeful Statului Major al Forţelor Navale: Am îmbunătăţit măsurile de securitate pentru Portul Constanţa, din punct de vedere militar / Ce măsuri au fost luate"
+   },
+   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, anunţă că au fost îmunătăţitemăsurile de securitate pentru Portul Constanţa, din punct de vedere militar, menţionând sisteme de obse ...",
+   "url": "https://www.news.ro/social/seful-statului-major-al-fortelor-navale-am-imbunatatit-masurile-de-securitate-pentru-portul-constanta-din-punct-de-vedere-militar-ce-masuri-au-fost-luate-1922404216512026122123060466",
+   "source": "News.ro",
+   "published": "2026-12-15T23:43:00Z",
+   "fetched": "2026-12-16T20:49:27Z",
+   "image": "https://i0.1616.ro/media/2/2701/33586/23060466/1/panait1.png?width=640",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rPLuYV77vAE5Z0neTSCeEg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10580,114 +10657,6 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "828d7a6cfefa",
-   "lang": "en",
-   "title": "War in the Black Sea disrupts grain trade",
-   "titles": {
-    "en": "War in the Black Sea disrupts grain trade",
-    "ro": "Războiul din Marea Neagră perturbă comerțul cu cereale",
-    "bg": "Войната в Черно море прекъсва търговията със зърно"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyMklUSF9QdVY4aHczNVdjN19fMXFidXExM0xsU3RFRkVLWGpraDlYWjB4VXozNTg5NjBQV1YzekhpYVRqMUU5M0R2cmYxMWFUNi1uSDJWUjhWWmt4OEFZVW41aVowMlhLUlE?oc=5",
-   "source": "www.bofit.fi",
-   "published": "2026-12-04T12:24:14Z",
-   "fetched": "2026-12-05T20:56:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ae03269814a4",
-   "lang": "bg",
-   "title": "Русия е поразила кораб в Черно море с товар за украинската армия",
-   "titles": {
-    "bg": "Русия е поразила кораб в Черно море с товар за украинската армия",
-    "en": "Russia has struck a ship in the Black Sea carrying supplies for the Ukrainian army",
-    "ro": "Rusia a lovit o navă în Marea Neagră care transporta mărfuri destinate armatei ucrainene"
-   },
-   "summary": "Министерството на отбраната на Русия съобщи, че силите му са нанесли удар в Черно море по кораб, превозващ стоки за украинската армия, като това е станала югозападно от украинския пристанищен град ...",
-   "url": "https://btvnovinite.bg/svetut/rusija-e-porazila-korab-v-cherno-more-s-tovar-za-ukrainskata-armija.html",
-   "source": "bTV Новините",
-   "published": "2026-12-04T11:49:00Z",
-   "fetched": "2026-12-05T09:07:51Z",
-   "image": "https://www.bing.com/th?id=ONUT.SCKFzXkGlWShqMRQckO1iw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SCKFzXkGlWShqMRQckO1iw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Флагман.Бг",
-     "url": "https://www.flagman.bg/article/395610"
-    },
-    {
-     "source": "Марица",
-     "url": "https://www.marica.bg/svqt/rusiq-udari-korab-v-cherno-more-bil-s-tovar-za-ukrainskata-armiq"
-    },
-    {
-     "source": "www.24chasa.bg",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nOXMxdm5Gb3N1cHB4WGJBeEs1RkNOUkV0Znc4OU9PYXNiOF9Rb1FkQ0NmMUl2OEhqNFR6ckozR0s5OEFxQjI1VWlrLW8tZ2RxcnZKYlFyTVFIZGVhWWVtRF9MOA?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZzX0ZzbXdJZms5dU1PSnAxV0hZd2lRZFdaVnFyMDdHWjZuNWtyOTdQM0lQWXFUMmpxb2R4V19GR2lPUlF2dEFxU3MwdGdCcm1BUXRqa0JLdmp3Tnhxek80Rm1SbEs2MlpnRGtabGhYNkkyOTd4QUQzbUFHN0xMalNTeWp0OURxaFl5em1YREd4bnZHT2FTT3ViYmFqdTVxdHZtTVZ6OGRBQQ?oc=5"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWdhOVF0d2JJNXBfdGttUlFfYWpUaWhoajd6dkJHejZ3N3dobC03SWR5dmZIM09kNnBlTXFoQUpZR3VoMllsdU13dG8tMy0zbXY2NHlDTFlnajhPRXNoSnVySXQzeVhicnJKaktfRHhVbk5qWEpaVTNqN2l5LUVpZkR1bGtaOGl3S2NmOHIzY0NNU3VGMU9yaXI3ekpoYzVaTEUtaHVhZzhxcVlQM1ZzaWlJY2R6eUNqSnB1b1E0c0VHUDZWUHc?oc=5"
-    },
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24056364"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.bg/konflikti/naprezhenie-v-cherno-more-rusiya-udari-korab-s-pratka-za-ukrainskata-armiya.html"
-    },
-    {
-     "source": "marica.bg",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MNIBmwFBVV95cUxNTkUwQ2l0Vkp5VXJZY1hLODhaeGRPN3k2dFVGeU1DZXhja29DZ2pkQkhpZ2JDU1VaWkcxclpkU1MzWVA4MU8tTDdTZzVOeGtBdGVPVUljSjU5bVphQ3ZiMDhlS2UwM0N4MUpReEhxR2RORFlyM19NaUFPT0xkRHdGblU0Z0FZYjZTZ0ZuR2IwZjBYNkNycW43UTd6MA?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3cb59a8056bb",
-   "lang": "en",
-   "title": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
-   "titles": {
-    "en": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
-    "ro": "Epavele descoperite în Golful Finlandei ar putea fi un convoi mortal din cel de-al Doilea Război Mondial",
-    "bg": "Откритите в Финския залив корабни останки може да са от фатален конвой от Втората световна война"
-   },
-   "summary": "Marine archaeologists in Estonia will be seeking to establish whether 10 shipwrecks discovered in the Gulf of Finland by hydrographers could have ...",
-   "url": "https://maritime-executive.com/article/shipwrecks-discovered-in-the-gulf-of-finland-could-be-deadly-wwii-convoy",
-   "source": "The Maritime Executive",
-   "published": "2026-12-04T11:47:00Z",
-   "fetched": "2026-12-05T01:33:28Z",
-   "image": "https://maritime-executive.com/media/images/article/Photos/Historical/Talinn-1941.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.mMi3BuoWkPJnlq-YP4gFLw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "gulf-of-finland"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
