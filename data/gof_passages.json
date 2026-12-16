@@ -3740,6 +3740,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-16T08:06:23Z",
+   "dir": "out",
+   "mmsi": "636021459",
+   "imo": "9360972",
+   "name": "ADMIRAL STAR",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
