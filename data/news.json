@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T20:54:13Z",
+ "updated": "2026-12-16T21:49:54Z",
  "items": [
+  {
+   "id": "dfe95cc6d8be",
+   "lang": "ro",
+   "title": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei",
+   "titles": {
+    "ro": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEIyZ3pOV3NTbThQdS1md3JoN0ZRUHZHZGRMSGlVXy1FWG9zcXYyTHdFWkRnb3R6WldtVGhVZWZtNkNYckhrekRISTFTSHQzeUpzdlNNNHloQTczeWI3V3gxcDFTU2d5ejdLcW1TVUpINE9FNTMzQ3RPWG5MVGMzc05MMFhsZEFxX0dQZXV6alJibnY2RHM1ZkFIZTdIVlhzTVp1RVZfWjVTVnpLTUtWdHdPdW05NUFSR1RyNnNHY3FPUGl4UjdRZk1ob2RHTzlPaFhBMA?oc=5",
+   "source": "Atac de Constanta",
+   "published": "2026-12-16T21:20:02Z",
+   "fetched": "2026-12-16T21:46:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "693876f814dd",
    "lang": "bg",
@@ -847,25 +871,33 @@
   {
    "id": "13fff691c95d",
    "lang": "ro",
-   "title": "Forțele Navale Române, furnizor de securitate pe Dunăre și în Marea Neagră",
+   "title": "Comandantul Forţelor Navale spune că România a învățat trei lecții importante după atacurile rusești la Dunăre",
    "titles": {
-    "ro": "Forțele Navale Române, furnizor de securitate pe Dunăre și în Marea Neagră"
+    "ro": "Comandantul Forţelor Navale spune că România a învățat trei lecții importante după atacurile rusești la Dunăre"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHhndnpCNWRXQnQxakJ6dEpQVy1FMnlTSkhfRUxRb1cwdmUzZjN6clFBQjMyRHd6RVZYbGhTNWJwYmo1X3lKZFFWRnVTQWNQTTlrejU5cmdsVU1fOUtzbUlIV1RxQ3dEbEtqRlN1eWxSZzdxaGZIZFRFSTBvTXN5eWxiaGR3SmdmU3FicVYwWjM4OE9wdUZEbTdQOEVoaWpicXh5RFRra0hteW81Nm5yWl80c2JSZVpodjc2R1RB?oc=5",
-   "source": "Ziarul Amprenta",
+   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, a vorbit, într-un interviu pentru Libertatea, despre lecţiile învățate după atacurile ruseşti asupra porturilor ucrainene de la Dunăre, de pe braţul Chilia. Potrivit acestuia, Forţele Navale şi-au refăcut stocul de mine și în…",
+   "url": "https://www.digi24.ro/stiri/comandantul-fortelor-navale-spune-ca-romania-a-invatat-trei-lectii-importante-dupa-atacurile-rusesti-la-dunare-4083217",
+   "source": "Digi24",
    "published": "2026-12-15T12:12:32Z",
    "fetched": "2026-12-15T13:49:31Z",
-   "image": "",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMjMzN18zMTMy/MzM3X0lEMjU2MTk5LUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZoYXNo/PTZkMDYyOTQ4ZDhkMGNiNDI4YzE1Mzc0NWNkNDlkNDhi.jpg",
    "fallback_image": "",
    "topics": [
-    "shipping"
+    "attacks",
+    "shipping",
+    "ports"
    ],
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
+   "also": [
+    {
+     "source": "Ziarul Amprenta",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHhndnpCNWRXQnQxakJ6dEpQVy1FMnlTSkhfRUxRb1cwdmUzZjN6clFBQjMyRHd6RVZYbGhTNWJwYmo1X3lKZFFWRnVTQWNQTTlrejU5cmdsVU1fOUtzbUlIV1RxQ3dEbEtqRlN1eWxSZzdxaGZIZFRFSTBvTXN5eWxiaGR3SmdmU3FicVYwWjM4OE9wdUZEbTdQOEVoaWpicXh5RFRra0hteW81Nm5yWl80c2JSZVpodjc2R1RB?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": null
   },
   {
    "id": "677d4d235bdf",
@@ -10634,31 +10666,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4e8480e3de26",
-   "lang": "ro",
-   "title": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei",
-   "titles": {
-    "ro": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei",
-    "en": "Gabriel Oprea: The Black Sea has been put on NATO’s agenda. Next comes the US presence and the protection of the Delta",
-    "bg": "Габриел Опреа: Черно море вече е част от дневния ред на НАТО. Следва американското присъствие и защитата на делтата"
-   },
-   "summary": "Sprijinul anunțat include radare care pot detecta dronele de la distanțe mai mari și echipe specializate care vor sprijini autoritățile române. Turcia urmează să trimită sisteme antidronă și a preluat ...",
-   "url": "https://www.stiripesurse.ro/gabriel-oprea-marea-neagra-a-intrat-pe-agenda-nato-urmeaza-prezenta-americana-si-protectia-deltei_3942256",
-   "source": "Stiri pe surse",
-   "published": "2026-12-04T12:56:00Z",
-   "fetched": "2026-12-05T09:07:51Z",
-   "image": "https://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
