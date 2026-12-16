@@ -608,6 +608,8 @@ def build():
     # root: language redirect + 404
     write(OUT / "index.html", env.get_template("root_index.html").render(t=i18n["en"], lang="en", path=""))
     write(OUT / "404.html", env.get_template("404.html").render(t=i18n["en"], lang="en", path=""))
+    if cfg.get("indexnow_key"):  # IndexNow checks the key at the site root
+        write(OUT / f"{cfg['indexnow_key']}.txt", cfg["indexnow_key"])
     write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/thanks.html\n"
                               f"Sitemap: {cfg['base_url']}/sitemap.xml\nSitemap: {cfg['base_url']}/news-sitemap.xml\n")
     gof_build(cfg, i18n)

@@ -126,6 +126,26 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Tell search engines about new and changed pages
+        run: python -u scripts/indexnow.py
+      - name: Save IndexNow log
+        run: |
+          git config user.name "Black Sea Way bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/indexnow_state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "IndexNow log"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
+
   social:
     needs: [update, deploy]
     if: needs.update.outputs.has_post == 'true'
