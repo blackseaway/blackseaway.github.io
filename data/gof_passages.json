@@ -3590,6 +3590,33 @@
    "name": "KAI 1",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-16T01:26:08Z",
+   "dir": "in",
+   "mmsi": "477856900",
+   "imo": "9952361",
+   "name": "AAI PRELUDE",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-16T01:26:10Z",
+   "dir": "in",
+   "mmsi": "255806192",
+   "imo": "9327047",
+   "name": "AGNES ESSBERGER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-16T01:26:14Z",
+   "dir": "in",
+   "mmsi": "352004563",
+   "imo": "9397456",
+   "name": "HANNA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

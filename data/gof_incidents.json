@@ -3051,6 +3051,62 @@
    "lat": 59.6192,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-477856900-1797384368",
+   "type": "ENTRY_RED",
+   "t": "2026-12-16T01:26:33Z",
+   "mmsi": "477856900",
+   "imo": "9952361",
+   "name": "AAI PRELUDE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.7416,
+   "lat": 59.6102,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273127520-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T01:26:33Z",
+   "mmsi": "273127520",
+   "imo": "9332781",
+   "name": "YANTAR",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.8169,
+   "lat": 59.4574,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-352004563-1797384374",
+   "type": "ENTRY_RED",
+   "t": "2026-12-16T01:26:33Z",
+   "mmsi": "352004563",
+   "imo": "9397456",
+   "name": "HANNA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4852,
+   "lat": 59.5565,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352004563-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T01:26:33Z",
+   "mmsi": "352004563",
+   "imo": "9397456",
+   "name": "HANNA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4852,
+   "lat": 59.5565,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

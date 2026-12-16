@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:30:48Z",
+ "updated": "2026-12-16T01:25:45Z",
  "items": [
   {
    "id": "7ec7c740acd1",
@@ -270,6 +270,31 @@
    "img_checked": true
   },
   {
+   "id": "79e1757efae9",
+   "lang": "bg",
+   "title": "Свободата на корабоплаване в Черно море остава приоритет за ЕС",
+   "titles": {
+    "bg": "Свободата на корабоплаване в Черно море остава приоритет за ЕС"
+   },
+   "summary": "Свободата на корабоплаване в Черноморския регион трябва да остане приоритет за Европейския съюз. Това заяви заместник-министърът на външните работи Иванка Ташева по време на заседанието на Съвета ...",
+   "url": "https://fakti.bg/bulgaria/1111684-svobodata-na-koraboplavane-v-cherno-more-ostava-prioritet-za-es",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-15T05:06:00Z",
+   "fetched": "2026-12-16T01:21:41Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/aa4/svobodata-na-koraboplavane-v-cherno-more-ostava-prioritet-za-es-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.wEs4MO8_zDVnOhxpm5B4vg&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c625d9f68207",
    "lang": "en",
    "title": "The oil tanker was allowed to leave after being detained in the Baltic Sea for seven months.",
@@ -535,6 +560,28 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "96f152a6182e",
+   "lang": "bg",
+   "title": "Черно море: Опасност за търговията – Историята на ударения кораб Lider Ilyas - NetNews",
+   "titles": {
+    "bg": "Черно море: Опасност за търговията – Историята на ударения кораб Lider Ilyas - NetNews"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSGJhMGJYWGJYYnhNMTJjY0E4UmRZbUZibFE0TTdtR19mX3I0b2xOYmJaTDR5eEF6VXNsdjBOYVpnV2hGVXB5azNpWWtvaFY1SVk1UHhmd0czcTR5Y2FWenVxSUZuVjRUT0UxM3dKQUsxeC0wc2laWmNGeGM0Mk5vR1RlMkhXdTQ0WldrMzM3ZklQOUpfaWIzNjdIYzdzcTFLa2J6VnVUaUVuZTVRQnpWeGFscXhFbTFBc3ljLXVJSGl6YjJQTW9kMWhQWkp6Ym5nMnRWR3BhWk5iWG1xMTlHRnpHUG92MmJSWEtLalZVLWg5U3hISUllQ1dHN000R2xLSlVweVYtR2s5UDJ4MHVVUnM4S0ZWTzVWUEVxcGZLSXBUMTc0cTc5ekxxeXd4QQ?oc=5",
+   "source": "NetNews – Новините на Ямбол",
+   "published": "2026-12-14T15:22:15Z",
+   "fetched": "2026-12-16T01:21:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -9017,30 +9064,6 @@
    "img_checked": true
   },
   {
-   "id": "07b82b9df8b8",
-   "lang": "en",
-   "title": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade",
-   "titles": {
-    "en": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade"
-   },
-   "summary": "Russia’s shadow fleet, the aging and often falsely flagged ships that carry most of Russia’s oil exports. A day earlier, U.S. Central Command said U.S. forces had turned back 163 commercial vessels ...",
-   "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/",
-   "source": "The Gateway Pundit",
-   "published": "2026-12-05T03:20:00Z",
-   "fetched": "2026-12-15T15:47:47Z",
-   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/paco-naval-1200x630.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "c2bf9833c0f8",
    "lang": "en",
    "title": "PH: Protect seafarers amid Black Sea attacks",
@@ -9567,44 +9590,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0241c6ff9189",
-   "lang": "en",
-   "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
-   "titles": {
-    "en": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
-    "ro": "Franța, Regatul Unit și 17 țări partenere se angajează să intensifice operațiunile de inspecție navală împotriva „flotei fantomă” a Rusiei",
-    "bg": "Франция, Обединеното кралство и 17 партньорски държави се ангажират да засилят проверките на борда на кораби срещу „сенчестия флот“ на Русия"
-   },
-   "summary": "France, the UK, and 17 partner nations agreed in Paris to step up naval boardings, UNCLOS inspections, and insurance checks on Russia’s shadow fleet. The post France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet appeared first on Naval News .",
-   "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
-   "source": "Naval News",
-   "published": "2026-12-04T14:49:52Z",
-   "fetched": "2026-12-04T15:17:54Z",
-   "image": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "insurance",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
-    },
-    {
-     "source": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/05/france-uk-allies-agree-to-step-up-shadow-fleet-boardings/"
-    },
-    {
-     "source": "Latin Times on MSN",
-     "url": "https://www.msn.com/en-us/news/other/france-uk-and-allies-pledge-tougher-tanker-boardings-and-new-eu-sanctions-on-russia-s-shadow-fleet/ar-AA2iVE6U"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -10616,6 +10601,50 @@
    "img_checked": true
   },
   {
+   "id": "737d4c3df7dd",
+   "lang": "en",
+   "title": "EU Naval Force Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea",
+   "titles": {
+    "en": "EU Naval Force Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea"
+   },
+   "summary": "European naval forces have intercepted a tanker suspected of transporting Russian oil in breach of international sanctions.",
+   "url": "https://www.arise.tv/eu-naval-force-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/",
+   "source": "Arise News",
+   "published": "2026-12-04T01:20:00Z",
+   "fetched": "2026-12-16T01:21:41Z",
+   "image": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tRD5Wr6H0U3T4n2ivGXcSA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/"
+    },
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
+    },
+    {
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/05/france-uk-allies-agree-to-step-up-shadow-fleet-boardings/"
+    },
+    {
+     "source": "Latin Times on MSN",
+     "url": "https://www.msn.com/en-us/news/other/france-uk-and-allies-pledge-tougher-tanker-boardings-and-new-eu-sanctions-on-russia-s-shadow-fleet/ar-AA2iVE6U"
+    },
+    {
+     "source": "The Gateway Pundit",
+     "url": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "ba4a840f7052",
    "lang": "en",
    "title": "India urges global cooperation for maritime security amid rising attacks on seafarers",
@@ -10663,53 +10692,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "44929d58b1d8",
-   "lang": "en",
-   "title": "India flags 20 seafarer deaths in West Asia, Black Sea attacks this year at UN: 'Paid a heavy price'",
-   "titles": {
-    "en": "India flags 20 seafarer deaths in West Asia, Black Sea attacks this year at UN: 'Paid a heavy price'",
-    "ro": "India semnalează la ONU moartea a 20 de marinari în urma atacurilor din Asia de Vest și de la Marea Neagră din acest an: „Am plătit un preț greu”",
-    "bg": "Индия съобщи пред ООН за 20 загинали моряци при нападения в Западна Азия и Черно море през тази година: „Платихме тежка цена“"
-   },
-   "summary": "India has said it has paid a \"heavy price\" amid escalating maritime conflicts, revealing that 20 Indian seafarers have been killed in attacks on commercial vessels in West Asia and the Black Sea this ...",
-   "url": "https://www.msn.com/en-in/news/other/india-flags-20-seafarer-deaths-in-west-asia-black-sea-attacks-this-year-at-un-paid-a-heavy-price/ar-AA2iQmPI",
-   "source": "ABP News on MSN",
-   "published": "2026-12-03T22:26:45Z",
-   "fetched": "2026-12-04T07:31:25Z",
-   "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/05/21/e1826b0321963f86665dcc91e3ebca611779330717656240_original.png?impolicy=abp_cdn&imwidth=1200",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india-flags-20-seafarer-deaths-in-west-asia-black-sea-attacks-this-year-at-un-paid-heavy-price-harish-parvathaneni-1878760"
-    },
-    {
-     "source": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemk5ZDZjVjJOLWxLRkNaM0FOX2l0RU1lb0twb1J0N1loTm5rNFplVU9remdZMXdIOWJfU1Z0Wml6aEhuRFlGTlpxNU5kUTNtdE5TakNTNDd0UjFhNV82RC1YTl9PV29vNWxyTW5Qa3FXa3k0YnFQWkNtOU9mdC12Qm1zUGtST3JzS0h0TWFPQW50dnlBT2xUNXVZaVFTbUxKa3JKMDRja2JxWFhsUEZ6bE83UlE0Y1BxNjZUb1pPNHZMd0UtMFFFNGdGOFNiRjNielhEMzJB0gHjAUFVX3lxTE5sdmVyRmtSZjQyY19aM0I3aDBiMkxFQUF3X1ozSlVmNTFYSHBIelVGLTZrcy1PT1VsVWpHQWFvTXIwRXF1LWZsVElUc2NXM1ZkSXdTVmxPTkZRZjZ4NXUtRlJuZWxnVjZoMUlpM2ZJbURoVGZkTU56YlJ0aVhzVU9oMzNldDdvUmJNQmhWYWlkZy1XUzZicVJhaklhaVBTUVBqbnBZcTVMdl9MT2JjREwzMnUxWE5xdFFiSzlJLXJwLXNPclVRUFhMQXFtU3p3VDFvN1Nod2ZtQ1ZBUGszS2JPMGZn?oc=5"
-    },
-    {
-     "source": "ABP Live English",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU1Y4ekxDUnNVQ1l6WVFtaHdpclhwbGhVUXMzb1JSd2U0cFYyQU1qUTlqRmxrMHBSZ3hrLTVuemdlaDJRZDZlYTBzUldDcEw0X0wyNUc4VTR4RGlyNndycjVrMTgwOFh3SHdHUWlSeVozOTVYQU5HT1BKZ2pxRGV1YmM0bWVzcjZIakpjS0JXYTVmM3FFbGlNdWJPcXdSclJUZ1BkMDFjck0tRUlRYk5FdEd1dzJKRWh6OFNiUktkcmNyT0Q0aUVad3kxcGRIR05IRF9xeGw2Zm5NaW5RYWU0d3ppMXZwdkXSAewBQVVfeXFMTVRScjZCT2lOQ3dNakdpdlRrQ1NfWDJtQXl1UmZIT2pKSGdka0VCQ09mbFFHaVg0RFEzcXlTbldqZF9YTmNKd0VEcURjQnJ2MllCSUQzZzdnSVprRFRMRVFoQXBWSlFaMTRaZjB2U1NoOW5oNzY2ZnFjb3dnRlhBR0pkWHM1bFlqczJ1UDJ0U1U4b0JtelhiSVdFWFdCdjFNbW45Z3o5MUtXRmtPdm9mY3JhM0R2ZDd5OE1WVXJuVVd5OGhRU1hGZ3dySl92RmNZNlJvRmtJcnJ1b182aE5naGdfWWE2YmtXTS1SWHc?oc=5"
-    },
-    {
-     "source": "ABP Live English",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVFJyNkJPaU5Dd01qR2l2VGtDU19YMm1BeXVSZkhPakpIZ2RrRUJDT2ZsUUdpWDREUTNxeVNuV2pkX1hOY0p3RURxRGNCcnYyWUJJRDNnN2dJWmtEVExFUWhBcFZKUVoxNFpmMHZTU2g5bmg3NjZmcWNvd2dGWEFHSmRYczVsWWpzMnVQMnRTVThvQm16WGJJV0VYV0J2MU1tbjlnejkxS1dGa092b2ZjcmEzRHZkN3k4TVZVcm5VV3k4aFFTWEZnd3JKX3ZGY1k2Um9Ga0lycnVvXzZoTmdoZ19ZYTZia1dNLVJYd9IB7AFBVV95cUxNVFJyNkJPaU5Dd01qR2l2VGtDU19YMm1BeXVSZkhPakpIZ2RrRUJDT2ZsUUdpWDREUTNxeVNuV2pkX1hOY0p3RURxRGNCcnYyWUJJRDNnN2dJWmtEVExFUWhBcFZKUVoxNFpmMHZTU2g5bmg3NjZmcWNvd2dGWEFHSmRYczVsWWpzMnVQMnRTVThvQm16WGJJV0VYV0J2MU1tbjlnejkxS1dGa092b2ZjcmEzRHZkN3k4TVZVcm5VV3k4aFFTWEZnd3JKX3ZGY1k2Um9Ga0lycnVvXzZoTmdoZ19ZYTZia1dNLVJYdw?oc=5"
-    },
-    {
-     "source": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcm96TUJ4TUYtb0FodEhVSVFRUDNMVk8yY0xUVjB4WGVGbU9SVkJxUWNzdHVYZnZvbS1UeWNlZlVKR1V2Mkx5MFhKeGFsWHNOQmNFVy1fbHRna3NFdWhObHY2ZGlKVmZxckRsTEFKMUxtVEtzS25WcGtBbWE5Z1BrU3kxMzFMNFVQNk1aWjNFS2ZBdzV3N3Jyc0VRUFo?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]
