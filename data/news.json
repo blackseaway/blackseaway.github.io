@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:05:33Z",
+ "updated": "2026-12-16T14:28:10Z",
  "items": [
   {
    "id": "ee1b79a2fb23",
@@ -160,7 +160,12 @@
     "insurance"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "DCNews",
+     "url": "https://www.dcnews.ro/rusia-neaga-existenta-acorduri-navigatia-marea-neagra_1103171.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
