@@ -3727,6 +3727,19 @@
    "name": "MIKHAIL LOMONOSOV",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-16T06:13:58Z",
+   "dir": "out",
+   "mmsi": "273398780",
+   "imo": "9752096",
+   "name": "SHTURMAN MALYGIN",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
