@@ -5,6 +5,7 @@ summary: "The same Telegram account has placed ads in Russian-language groups in
 author: Black Sea Way OSINT Desk
 image: assets/uploads/2026-12-16-telegram-ship-spotters-cartoon.jpg
 kind: analysis
+pin_until: 2026-12-17
 draft: false
 ---
 At first glance the ads look like a routine side job on the coast: watch passing ships, note "emergencies and abnormal situations" and report them promptly. But Black Sea Way found that the same Telegram account has been posting identical offers in Russian-language community groups in two NATO countries on the Black Sea, Bulgaria and Romania. Together, the towns it lists cover almost the entire Bulgarian coast, Romania's main seaports and the Danube Delta.
