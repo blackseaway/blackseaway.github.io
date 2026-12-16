@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:59:59Z",
+ "updated": "2026-12-16T11:57:04Z",
  "items": [
   {
    "id": "320030312d23",
@@ -21,6 +21,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c0293762e570",
+   "lang": "en",
+   "title": "The night Ukrainian drones reached Russian Black Sea ships",
+   "titles": {
+    "en": "The night Ukrainian drones reached Russian Black Sea ships"
+   },
+   "summary": "The night Ukrainian drones reached Russian Black Sea ships ...",
+   "url": "https://www.msn.com/en-us/news/other/the-night-ukrainian-drones-reached-russian-black-sea-ships/vi-AA2jFuUi",
+   "source": "Navy Media on MSN",
+   "published": "2026-12-16T03:00:00Z",
+   "fetched": "2026-12-16T11:52:57Z",
+   "image": "https://www.bing.com/th?id=ONUT.gEltfPYc5VP-JJ2RZ9pqxg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.gEltfPYc5VP-JJ2RZ9pqxg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -65,7 +88,12 @@
     "ports"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -251,7 +279,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "spotmedia.ro",
+     "url": "https://spotmedia.ro/stiri/eveniment/marea-neagra-in-declaratia-finala-a-summitului-g20-apel-la-navigatie-sigura-fara-mentionarea-razboiului-din-ucraina-si-fara-semnatura-braziliei"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1039,17 +1072,17 @@
   {
    "id": "f622c83207ad",
    "lang": "en",
-   "title": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast",
+   "title": "Drone-hit cargo ship runs aground off Türkiye's Black Sea coast after engine failure",
    "titles": {
-    "en": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast"
+    "en": "Drone-hit cargo ship runs aground off Türkiye's Black Sea coast after engine failure"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjkzbC1COTJsT1QyZk55MW1lTHUtXzBQMm1KdVZqVkZUS0lqbV9oZm9ySV8wSE5TMHZTSEo2WW53dmpwaGhlaDFjUzMzNnFIWlhLZTZ6VVUzUk5nMTU0MWJqbGJTSGhoMm9ZOVVoWjFDY294YlFhSFRyVDJFeUFzZUJJWjYxdkh1dVVJQXFHS2ZtVTBqbGFFZzE5LXptTmh1RjlvT2UtUWpHeHZrNjZaN2JETC1kZHBGMlE?oc=5",
+   "summary": "A drone-hit cargo ship ran aground off Trabzon, Türkiye, Wednesday after engine failure and a failed anchor; all 21 crew members were safe ...",
+   "url": "https://www.turkiyetoday.com/nation/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651",
    "source": "Türkiye Today",
    "published": "2026-12-14T13:39:45Z",
    "fetched": "2026-12-14T14:07:39Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://img.turkiyetoday.com/images/2026/12/16/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651_20261216131828.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IB6gIuQkg1cWsc98If-wZA&pid=News",
    "topics": [
     "attacks",
     "shipping"
@@ -1059,9 +1092,14 @@
     {
      "source": "Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM21EZVNCSm9za2N0djVZMFd5Z1RzdnY0WFo5MU1LU0hoUE1OZW94eDNobVpReUxYc2dHMHBydjhiV2dmWFMyTmF0dWV1U2YyamNYZXg3aFBieUhoQ2RPV1JlYmdSSXJzT3JwM3c2dEtxbHBabjBOb0VyRXFMbUk4U2tzOHU4Mlc3aGs3bTl6OGJTTmFrdG1WaWp2UmxyNXBCQWxoWHZrX1dBa0ZCa3pNUS1FdjB0RzZlQURHUWRmUXlrMWRUVXc?oc=5"
+    },
+    {
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjkzbC1COTJsT1QyZk55MW1lTHUtXzBQMm1KdVZqVkZUS0lqbV9oZm9ySV8wSE5TMHZTSEo2WW53dmpwaGhlaDFjUzMzNnFIWlhLZTZ6VVUzUk5nMTU0MWJqbGJTSGhoMm9ZOVVoWjFDY294YlFhSFRyVDJFeUFzZUJJWjYxdkh1dVVJQXFHS2ZtVTBqbGFFZzE5LXptTmh1RjlvT2UtUWpHeHZrNjZaN2JETC1kZHBGMlE?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "29abc7f2d044",
@@ -1731,6 +1769,10 @@
     {
      "source": "Нова телевизия",
      "url": "https://nova.bg/news/view/2026/12/14/562879/%D0%BF%D0%BE%D1%80%D0%B0%D0%B7%D0%B5%D0%BD-%D0%BE%D1%82-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1-%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%BD%D0%B0-%D0%BA%D1%80%D0%B0%D0%B9-%D0%B1%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%B5%D1%82%D0%B5-%D0%BD%D0%B0-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8"
+    },
+    {
+     "source": "Марица",
+     "url": "https://www.marica.bg/svqt/porazen-ot-dron-korab-zasedna-kray-trabzon-v-cherno-more"
     }
    ],
    "img_tried": true,
@@ -10643,30 +10685,6 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f9501b0d87fe",
-   "lang": "en",
-   "title": "Black Sea grain shipments: several countries consider roles as guarantors",
-   "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors",
-    "ro": "Transporturile de cereale din regiunea Mării Negre: mai multe țări iau în considerare posibilitatea de a-și asuma rolul de garanți",
-    "bg": "Доставки на зърно от Черно море: няколко държави обмислят да поемат ролята на гаранти"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-04T08:00:00Z",
-   "fetched": "2026-12-10T02:00:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }

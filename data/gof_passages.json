@@ -3788,6 +3788,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-16T11:56:48Z",
+   "dir": "out",
+   "mmsi": "538009926",
+   "imo": "9933468",
+   "name": "ECO SORCERER",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

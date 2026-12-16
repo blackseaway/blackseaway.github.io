@@ -3261,6 +3261,34 @@
    "lat": 59.8387,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273129510-20803",
+   "type": "COURSE_RU",
+   "t": "2026-12-16T11:57:54Z",
+   "mmsi": "273129510",
+   "imo": "9314894",
+   "name": "PINEGA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0621,
+   "lat": 59.9072,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-636025005-41606",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-16T11:57:54Z",
+   "mmsi": "636025005",
+   "imo": "9312846",
+   "name": "BOURDA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8902,
+   "lat": 59.7807,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
