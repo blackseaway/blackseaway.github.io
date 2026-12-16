@@ -76,6 +76,20 @@ By early December, "non-repayable receipts" from organisations into Russia's fed
 
 *Vladimir Putin and Oleg Deripaska at a Kremlin awards ceremony (archive photo).*
 
+## What Latvia's financial intelligence unit says
+
+*Added on 16 December 2026.*
+
+Black Sea Way asked the Financial Intelligence Unit of Latvia (FIU Latvia), which oversees sanctions compliance, whether it had assessed the alumina shipments carried by Latvian-managed ships. The FIU said the law on preventing money laundering does not allow it to comment on specific cases, companies or people, and would not say whether it had received any reports about these cargoes. It added that it monitors such developments, including public information, and works closely with its partners.
+
+The FIU did, however, explain how the law applies to trade like this:
+
+- **A product that is not sanctioned can still be part of sanctions circumvention.** Concern about possible military use is not enough on its own: there has to be a link to a specific EU prohibition, and knowledge and intent to get around it.
+- **Asset freezes cover goods as well as money.** Many companies and people linked to Russia's defence industry are under EU asset freezes, and it is prohibited to make funds or economic resources, including goods, available to them directly or indirectly, whether or not the goods themselves are banned from export.
+- **Latvian criminal law goes further.** Under Section 77² of Latvia's Criminal Law, providing financial or material support to Russia's armed forces in the war against Ukraine may, depending on the circumstances, amount to the crime of financing an armed conflict. According to the FIU, this can apply to goods that are not under EU sanctions.
+
+The FIU's advice to companies is to check not only whether a product is sanctioned, but also its final destination, end user, intended use and the ownership of everyone involved, and to apply enhanced due diligence to any direct or indirect dealings with Russian or Belarusian counterparties ([FIU Latvia, FAQ](https://sankcijas.fid.gov.lv/en/faq)).
+
 ## Deadlock in Brussels
 
 The EU has banned exports of finished aluminium and aluminium products to Russia, but alumina is still not sanctioned. The main obstacle has been Dublin. The Irish government has warned that more than 700 direct and contract jobs and about 1,000 support jobs could be at risk, and argues that the plant is important for supplies to European industry. It has not explained why protecting deliveries to European customers would prevent a ban on exports to Russia only.
