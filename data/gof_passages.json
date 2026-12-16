@@ -3814,6 +3814,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-16T15:51:12Z",
+   "dir": "in",
+   "mmsi": "356477000",
+   "imo": "9282338",
+   "name": "SAROS B",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

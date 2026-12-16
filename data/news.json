@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:00:45Z",
+ "updated": "2026-12-16T15:51:47Z",
  "items": [
   {
    "id": "ee1b79a2fb23",
@@ -43,6 +43,50 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "733fffe1f23e",
+   "lang": "ro",
+   "title": "10 Noiembrie 2026 - UE urgentează nașterea hubului de securitate la Marea Neagră",
+   "titles": {
+    "ro": "10 Noiembrie 2026 - UE urgentează nașterea hubului de securitate la Marea Neagră"
+   },
+   "summary": "Ursula von der Leyen promite, la București, un răspuns european mai puternic la Marea Neagră și transformă hubul româno-bulgar de securitate într-un proiect finanțat de UE.",
+   "url": "https://ziare.com/cautare/norme-incheiere-exercitiului-bugetar-2026-trezoreria-statului-ordin-pag146",
+   "source": "Ziare.com",
+   "published": "2026-12-16T07:33:00Z",
+   "fetched": "2026-12-16T15:48:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3d0bf881ac86",
+   "lang": "ro",
+   "title": "Declarația G20 vorbește despre Marea Neagră, dar nu numește războiul din Ucraina",
+   "titles": {
+    "ro": "Declarația G20 vorbește despre Marea Neagră, dar nu numește războiul din Ucraina"
+   },
+   "summary": "Declarația adoptată la încheierea summitului G20 de la Miami introduce securitatea navigației în Marea Neagră printre preocupările economice comune ale marilor puteri, fără a menționa explicit Ucraina ...",
+   "url": "https://www.ziuaveche.ro/international/externe/declaratia-g20-vorbeste-despre-marea-neagra-dar-nu-numeste-razboiul-din-ucraina-354627.html/",
+   "source": "Ziua Veche",
+   "published": "2026-12-16T06:43:00Z",
+   "fetched": "2026-12-16T15:48:01Z",
+   "image": "https://www.ziuaveche.ro/wp-content/uploads/2026/12/Declaratia-G20.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.r_N5mRKo1W428RYUXjdnuQ&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -138,6 +182,98 @@
      "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "129a14c46897",
+   "lang": "ro",
+   "title": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste",
+   "titles": {
+    "ro": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste"
+   },
+   "summary": "Portul Constanța ar putea avea investitori străini cu o participație de 49% în compania care îl administrează. Sindicatele cer explicații Guvernului și amenință cu proteste de amploare.",
+   "url": "https://www.realitatea.net/stiri/social/portul-constanta-ar-putea-ajunge-sa-fie-administrat-de-investitori-din-sua-si-emiratele-arabe-unite-sindicatele-cer-explicatii-si-ameninta-cu-proteste-q0wivw",
+   "source": "Realitatea.NET",
+   "published": "2026-12-15T19:12:00Z",
+   "fetched": "2026-12-16T15:48:01Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/portul-constanta-NpBbor.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XBjzbnmrtKCiXCqJxzb6Ag&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6383b800d7f5",
+   "lang": "ro",
+   "title": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei",
+   "titles": {
+    "ro": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei"
+   },
+   "summary": "Ministrul Transporturilor Ștefan Ovidiu Popa a anunțat miercuri că a semnat contractul pentru implementarea Master Planului infrastructurii rutiere și de acces a Portului Constanța, unul dintre cele m ...",
+   "url": "https://www.economica.net/portul-constanta-ministrul-transporturilor-anunta-o-noua-investitie-strategica-de-peste-721-de-milioane-de-lei_1005613.html",
+   "source": "Economica.net",
+   "published": "2026-12-15T19:09:00Z",
+   "fetched": "2026-12-16T15:48:01Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/popa_port-630x420.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.JKxq24D3udKQBP0tlGDAdg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Economedia.ro",
+     "url": "https://economedia.ro/portul-constanta-contract-semnat-pentru-modernizarea-infrastructurii-rutiere-investitie-de-peste-721-de-milioane-de-lei-patru-asocieri-au-depus-oferte-la-licitatie.html"
+    },
+    {
+     "source": "Gândul",
+     "url": "https://www.gandul.ro/politica/investitie-portul-constanta-700-milioane-lei-21092478"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/transport/portul-constanta-investitie-de-peste-721-de-milioane-de-lei-a-fost-semnat-contractul-pentru-modernizarea-infrastructurii-rutiere-23861032"
+    },
+    {
+     "source": "Ziua de Constanța",
+     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/investitie-de-peste-721-de-milioane-de-lei-pentru-infrastructura-rutiera-si-de-acces-a-portului-constanta-contractul-a-fost-semnat-astazi-16-decembrie-2026-964330.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7aa572837bc0",
+   "lang": "bg",
+   "title": "Русия съобщи за удар по кораб край Одеса и мост в Запорожие",
+   "titles": {
+    "bg": "Русия съобщи за удар по кораб край Одеса и мост в Запорожие"
+   },
+   "summary": "Москва твърди, че сухотоварният кораб е превозвал военен товар, а Вантовият мост е използван за доставки към украинските сили ...",
+   "url": "https://fakti.bg/world/1111977-rusia-saobshti-za-udar-po-korab-krai-odesa-i-most-v-zaporojie",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-15T19:08:00Z",
+   "fetched": "2026-12-16T15:48:01Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/7fb/rusia-saobshti-za-udar-po-korab-krai-odesa-i-most-v-zaporojie-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9vIcMibE2nV2FDTUCAu4Tg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10547,139 +10683,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "dd50ebc078ba",
-   "lang": "ro",
-   "title": "Confiscarea navei Eventin și o întâlnire: Der Spiegel dezvăluie că șeful Poliției germane a mers într-o vizită secretă la Moscova",
-   "titles": {
-    "ro": "Confiscarea navei Eventin și o întâlnire: Der Spiegel dezvăluie că șeful Poliției germane a mers într-o vizită secretă la Moscova",
-    "en": "The seizure of the Eventin and a meeting: Der Spiegel reveals that the head of the German police made a secret visit to Moscow",
-    "bg": "Конфискацията на кораба „Eventin“ и една среща: списание „Der Spiegel“ разкрива, че шефът на германската полиция е отишъл на тайна визита в Москва"
-   },
-   "summary": "Șeful Poliției Federale germane, Dieter Romann, a efectuat o vizită secretă la Moscova în martie 2025 pentru a-i asigura pe oficialii de frontieră legați de FSB că Germania nu va intensifica tensiunile legate de flota fantomă rusă din Marea Baltică, notează Der Spiegel, conform The New Voice of…",
-   "url": "https://www.digi24.ro/stiri/externe/ue/confiscarea-navei-eventin-si-o-intalnire-der-spiegel-dezvaluie-ca-seful-politiei-germane-a-mers-intr-o-vizita-secreta-la-moscova-4063979",
-   "source": "Digi24",
-   "published": "2026-12-04T09:34:18Z",
-   "fetched": "2026-12-04T10:42:33Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzA5Nzk3NF8zMDk3/OTc0X0RpZXRlci1Sb21hbm4uanBnJmhh/c2g9NTI0ZDgzMDA3Y2Y2MzJkNmQ2ODJiYTM4YzFiMmM0ZTU=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "insurance"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "de5bf4b6cbe8",
-   "lang": "ro",
-   "title": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
-   "titles": {
-    "ro": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
-    "en": "Another ship attacked by drones in the Black Sea! The vessel was heading for the port of Constanța",
-    "bg": "Още един кораб, атакуван с дронове, в Черно море! Корабът се е насочвал към пристанището в Констанца"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEpjWkhkM0l6Y0J2NDhjbFNsS09SUlIySmQ3ekNCbHN0eU40RkphUXFCY0hXRG1GZWx1TXkycTdnWER2bUFXRkhhRUpkVXg3cEREaFFLY19JeUM3UjFCTjlZOHVBYWFNMnNMV0tpaHRJcWNFZWFUQlN2WXY0Nk1keHNrdkg3Q0llU1llWnBVazk2aDZmeGhucHQ2YzZzRUtpZE5qUmRwRlNaUUpTcVhkNTVOR3ZfZ9IBuwFBVV95cUxPMUJCdHh0X1Q0ci0zNHRXd09oWlRtZWN1a2F0UjlRZjVpaElLb3FYb20wOFhwODR4WW1Yckt5VFQ3d3hoektpbkN3RkFWbUM4TGY2TjR6UGd4cEdPNFF3amIzR1hYYktJNUdrWkZncnRTcVpzSzFkRm03bUNoQXJodFNKbHc0cWdQR1dYdGJCQ3dYY1J2QXQwZV9sT0R5akx1RWNEbVd6RUxpaGpZQ29ESU02UDUyam9NaE1B?oc=5",
-   "source": "Kanal D Romania",
-   "published": "2026-12-04T09:17:18Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "627fd43812fa",
-   "lang": "en",
-   "title": "Black Sea Drone Attacks Cost Varna Shipyards €15 Million in Canceled Contracts",
-   "titles": {
-    "en": "Black Sea Drone Attacks Cost Varna Shipyards €15 Million in Canceled Contracts",
-    "ro": "Atacurile cu drone din Marea Neagră au costat șantierele navale din Varna 15 milioane de euro în contracte anulate",
-    "bg": "Атаките с дронове в Черно море струват на корабостроителниците във Варна 15 милиона евро от отменени договори"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQWlWX01UZi0xOVNUdlZ4SHdLMDNyd3lQNVVOQVQ4UzlMTF9ZSGFkcFZxM1VMeTdMQnNOa2xsY3I3cFJDTkZLMUhoaGpfTGxLeURwazZlUk8xcm1FVGx1X19CSjVXY1ozczVkbTc5amFaRVRmSjVDSEJSQXMyYW9zY3luWHcyUzB6TGRzQmFwZUd5cTVCNXhMdzZVTHBlZDFmLVBINU9uYkM3cFh4TkY3Ti1hTTJoQTcwWENyaktDRmxZLXFvTXc?oc=5",
-   "source": "Novinite.com",
-   "published": "2026-12-04T09:07:59Z",
-   "fetched": "2026-12-04T09:20:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8f8cfe7ed55e",
-   "lang": "ro",
-   "title": "Russia, the word missing from the speeches of the Romanian and Bulgarian presidents in the Port of Constanța / How Nicușor Dan and Iliana Iotova addressed the war - info-sud-est.ro",
-   "titles": {
-    "ro": "Russia, the word missing from the speeches of the Romanian and Bulgarian presidents in the Port of Constanța / How Nicușor Dan and Iliana Iotova addressed the war - info-sud-est.ro",
-    "en": "Russia, the word missing from the speeches by the Romanian and Bulgarian presidents at the Port of Constanța / How Nicușor Dan and Iliana Iotova addressed the war - info-sud-est.ro",
-    "bg": "Русия – думата, която липсваше в речите на румънския и българския президенти в пристанището на Констанца / Как Никушор Дан и Илиана Йотова коментираха войната – info-sud-est.ro"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWFBKUG9ldHpBQlhBb1RTYnZMT24tTUhpTUVhT0g4OUZWV0ltTXZaOHhaNHhCanJfeUIwVVlPUzVpT1JzbTRFbEU4U2RwVXQxWHcyVzl5WXpZM0t4YVVfMHJtWG10TjJNV2Q2NTdScmJ5RFJTSzdrMGVLUGRXRmJ4SFR6V09mUVBXNzdBa2l3RDdRbkpwclczR3Azb09WeW5rdmRvTFByOUVSQVJEUHoxczViV1JLbUFJT1V3M2NudDBxSUdkOXg2Zk94OGoxUTRXWVFLaW9XYXY1dnZQZ2toU1hrODNuZlRLdmhNWXdNVS1YWENqU201NEF1M2xzbDVTYVdCMkwzdnNPbFI0T0x0RjgxWEtCVU0?oc=5",
-   "source": "info-sud-est.ro",
-   "published": "2026-12-04T08:48:40Z",
-   "fetched": "2026-12-04T09:20:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4ad59a43b230",
-   "lang": "en",
-   "title": "Von der Leyen assures Zelenskyy of support for Ukrainian grain exports",
-   "titles": {
-    "en": "Von der Leyen assures Zelenskyy of support for Ukrainian grain exports"
-   },
-   "summary": "Ursula von der Leyen has said she discussed protection for Black Sea navigation and support for alternative grain routes with Volodymyr Zelenskyy, noting plans for a Black Sea Maritime Security Hub ...",
-   "url": "https://www.yahoo.com/news/world/articles/von-der-leyen-assures-zelenskyy-163500956.html",
-   "source": "Yahoo",
-   "published": "2026-12-04T08:35:00Z",
-   "fetched": "2026-12-15T19:33:54Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1bdbdcc6e6e082f706ff67e18917c6bd656d65e63e714934dc1bdbb087fbe045/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2F959de996a2b7a0ffd894978cc9928e77.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Aleph News",
-     "url": "https://alephnews.ro/guvern/ursula-von-der-leyen-a-discutat-cu-zelenski-despre-atacurile-rusiei-din-marea-neagra-ucraina-va-primi-inca-18-miliarde-de-euro-romania-si-bulgaria-pregatesc-masuri/"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
