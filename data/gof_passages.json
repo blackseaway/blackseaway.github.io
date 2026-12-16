@@ -3687,6 +3687,28 @@
    "name": "NORD SOUND",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-16T04:55:56Z",
+   "dir": "out",
+   "mmsi": "461000234",
+   "imo": "9422457",
+   "name": "BOBCAT",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-16T04:55:56Z",
+   "dir": "in",
+   "mmsi": "273129510",
+   "imo": "9314894",
+   "name": "PINEGA",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
