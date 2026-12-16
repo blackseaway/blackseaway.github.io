@@ -17,7 +17,7 @@
   "datePublished": post.date.isoformat() ~ "T08:00:00Z", "dateModified": post.modified,
   "image": [og_image or (cfg.base_url ~ "/assets/og-default.png")],
   "author": {"@type": "Organization", "name": post.author, "url": cfg.base_url ~ "/" ~ lang ~ "/about.html"},
-  "publisher": {"@type": "NewsMediaOrganization", "name": cfg.name, "logo": {"@type": "ImageObject", "url": cfg.base_url ~ "/assets/logo.jpg", "width": 600, "height": 600}},
+  "publisher": {"@type": "NewsMediaOrganization", "@id": cfg.base_url ~ "/#org", "name": cfg.name, "logo": {"@type": "ImageObject", "url": cfg.base_url ~ "/assets/logo.jpg", "width": 600, "height": 600}},
   "mainEntityOfPage": cfg.base_url ~ "/" ~ lang ~ "/articles/" ~ post.slug ~ ".html"
 }|tojson }}</script>
 <script type="application/ld+json">{{ {
