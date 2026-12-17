@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:09:44Z",
+ "updated": "2026-12-17T08:17:27Z",
  "items": [
   {
    "id": "773da383e5eb",
@@ -656,6 +656,30 @@
     "policy",
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d9a2a09e0e22",
+   "lang": "en",
+   "title": "Russia-Linked Shadow Fleet Tanker to Remain in UK Detention",
+   "titles": {
+    "en": "Russia-Linked Shadow Fleet Tanker to Remain in UK Detention"
+   },
+   "summary": "The United Kingdom government is making it clear that it has no intention of releasing a detained, Russia-linked shadow fleet vessel, despite ...",
+   "url": "https://maritime-executive.com/article/russias-shadow-fleet-tanker-to-remain-in-uk-detention-despite-concerns",
+   "source": "The Maritime Executive",
+   "published": "2026-12-16T05:35:00Z",
+   "fetched": "2026-12-17T08:13:16Z",
+   "image": "https://maritime-executive.com/media/images/article/1797445258_6b22d68a02fb0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9jC_H4ceHxXiNUQ15UiQnQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -10604,30 +10628,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c8196d166b3",
-   "lang": "en",
-   "title": "Black Sea Attacks Curb Ukraine Grain Exports and Raise Recession Risk",
-   "titles": {
-    "en": "Black Sea Attacks Curb Ukraine Grain Exports and Raise Recession Risk",
-    "ro": "Atacurile din Marea Neagră limitează exporturile de cereale ale Ucrainei și sporesc riscul de recesiune",
-    "bg": "Атаките в Черно море ограничават износа на зърно от Украйна и повишават риска от рецесия"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUpWQ05EUTVhM1NueEJfRDg0V2d1dWF2Y0xFa3hiaWp3d2FqRzREQTFTWUZnUVhDUFpEbURFWTlSdGZ4SmhVekp0RHJvZlhGZzdkdDh4bWY5bG5pVHFKT0xkc0k2T1VMTy1qM0EyMGF3elBlYUVuSTEtTnJ5UjFxUjFvSkRqaWdJeHFheW5xMW4zMjdE?oc=5",
-   "source": "gadget.qoo10.co.id",
-   "published": "2026-12-04T22:12:31Z",
-   "fetched": "2026-12-04T23:01:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
