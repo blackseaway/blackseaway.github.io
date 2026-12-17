@@ -3443,6 +3443,20 @@
    "lat": 59.8597,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "AIS_RESTORED-273350220-1797544237",
+   "type": "AIS_RESTORED",
+   "t": "2026-12-17T21:51:02Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.6916,
+   "lat": 59.4223,
+   "detail": "AIS back after 119.3 h",
+   "alert": false
   }
  ]
 }
