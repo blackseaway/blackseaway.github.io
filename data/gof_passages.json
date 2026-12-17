@@ -4077,6 +4077,19 @@
    "name": "NIREAS",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-17T16:54:22Z",
+   "dir": "out",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-17T15:50:53Z",
+ "updated": "2026-12-17T16:54:34Z",
  "items": [
+  {
+   "id": "104cd4fa52ba",
+   "lang": "en",
+   "title": "Russia leaves Black Sea shipping out of Ukraine holiday truces",
+   "titles": {
+    "en": "Russia leaves Black Sea shipping out of Ukraine holiday truces"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZGVENUpBZGVCclJwYzNVRFdDYXg5WlBNSUdOTzBVeGVrb3pGNVpRN2UtRk14SXJraldLUkkzcWM2Q2pxcldZNm1OcEw5VGlFbW16UWgwWXR4NU9IS2E3REc0SzlIRS0wRkVqT196eUpVeDBMdDA0MlJxZndKeVZ0cGM0YWI3UmhkcGo4MnlVcW1LODRPNUE?oc=5",
+   "source": "IntelliNews",
+   "published": "2026-12-17T16:24:31Z",
+   "fetched": "2026-12-17T16:50:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9254a24fac9f",
+   "lang": "en",
+   "title": "Thyme Prices Firm in Black Sea Region, 17 Dec 2026",
+   "titles": {
+    "en": "Thyme Prices Firm in Black Sea Region, 17 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcllVOU9UeGZUQzM4Y2RWVHFmd21hMnhDR05adjY3ZEVTZW1HOG54NUJxU1ZPLUVleVR6VUZEVW9ZakVad01fQUFmYnU4VzhHUEhORWZaZmg2dFdXVFJ5RW5oOEpQaVU5eVJnbnFTOVhTTldMMUNYeWFhLU9fOTZJSzZNSXpUZVBmcFJpaVRuR0VoTlUxSlQtTGp4LTJPWldmYUM2eFgweEQ?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-17T16:11:46Z",
+   "fetched": "2026-12-17T16:50:30Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFFNcTc1Qk5ISjQzSlQ4a3hSZVoxMDl6NFhzaDBqOXUzNlktTXZoM0Y5Z2o5V3R4MzBSQzFkWjJVU0UzVUtpeXBSU1VtN29JeU51NkhkdFFuTnlxSGRCUTBTUlNjeHE5blFaNWotTVIxR0VVRmFzZGJEZ2RTLXdSeFdIX3FzSDdiSFdYMUUtRThtRjdUbW1pY3ZHd0x4bkhCWjlUX1NJWjF0eGVy?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
   {
    "id": "e50bd854ae6b",
    "lang": "en",
@@ -163,6 +210,31 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXRoUHBtaExhb3BBV0tUUzdpRnNhcEVqTkdzMEFqNktkV2pXWFh2Y053eko4NE9ncUluOVVQR2UxOXVjN3BYNm9fYkI1TXVuaGRzT1hZNThTekFJbjRhZ2xSOVJrcllYVUdpZXAxQWxmMjY1UU56MzlOLWd3QjlEVGxzSXIzbVVhdlpkaE5qZ3cwQk1NV3c?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "1772f1a5a7cc",
+   "lang": "bg",
+   "title": "Още един повреден от дрон кораб заседна на турския бряг на Черно море ВИДЕО",
+   "titles": {
+    "bg": "Още един повреден от дрон кораб заседна на турския бряг на Черно море ВИДЕО"
+   },
+   "summary": "Морският съд „Сема М“ е ударен край Новоросийск и след повреда в двигателната система е изхвърлен на брега край Трабзон. Това е пореден случай на ...",
+   "url": "https://www.marica.bg/svqt/oshte-edin-povreden-ot-dron-korab-zasedna-na-turskiq-brqg-na-cherno-more-video",
+   "source": "Марица",
+   "published": "2026-12-17T08:45:00Z",
+   "fetched": "2026-12-17T16:50:30Z",
+   "image": "https://www.bing.com/th?id=ONUT.Zi4Glrgnb-aOaTKnd9SBPQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Zi4Glrgnb-aOaTKnd9SBPQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "novorossiysk"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -510,7 +582,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "FROGNEWS",
+     "url": "https://frognews.bg/novini/rusiya-izklyuchi-cherno-more-praznichnite-primiriya-riskat-korabite-ostava.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -557,6 +634,54 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2548309155fb",
+   "lang": "en",
+   "title": "Germany calls for tighter control over Russia’s shadow fleet — Der Spiegel",
+   "titles": {
+    "en": "Germany calls for tighter control over Russia’s shadow fleet — Der Spiegel"
+   },
+   "summary": "The Union and SPD parliamentary groups in Germany called for stricter government oversight of Russian oil tankers in the Baltic Sea.",
+   "url": "https://ua.news/en/dovkolo-svitu/u-nimechchini-zaklikali-posiliti-kontrol-za-tinovim-flotom-rf-der-spiegel",
+   "source": "UA.NEWS",
+   "published": "2026-12-16T20:33:00Z",
+   "fetched": "2026-12-17T16:50:30Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/germany_calls_for_tighter_control_of_rus_1797525213250.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-G5AefDKSD_vfaVpzTVgxQ&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "701738abbec5",
+   "lang": "en",
+   "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked",
+   "titles": {
+    "en": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked"
+   },
+   "summary": "\"This is particularly important now, as Russia systematically attacks our transport infrastructure. Last year, road transport accounted for 40% of the value of Ukrainian exports and 73% of imports,\" ...",
+   "url": "https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/",
+   "source": "The Kyiv Independent",
+   "published": "2026-12-16T20:02:00Z",
+   "fetched": "2026-12-17T16:50:30Z",
+   "image": "https://assets.kyivindependent.com/content/images/2026/12/P-071280_00-06_01-ORIGINAL-457659_20261217-160014_20261217-160135-16x9.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ji98T-SjU0jW5OLaxte67w&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10403,154 +10528,6 @@
     "attacks",
     "shipping",
     "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "42f42f92f187",
-   "lang": "bg",
-   "title": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
-   "titles": {
-    "bg": "ДСБ пита кабинета „Радев“ защо България не подписа декларация срещу руския сенчест флот",
-    "en": "The Democratic Forces for Bulgaria (DSB) asks the Radev government why Bulgaria did not sign a declaration against Russia’s shadow fleet",
-    "ro": "Partidul DSB întreabă guvernul „Radev” de ce Bulgaria nu a semnat declarația împotriva flotei rusești clandestine"
-   },
-   "summary": "Румъния и Хърватия подкрепиха документа в Париж, а българското правителство трябва да обясни отсъствието на страната ни, настояват от партията ...",
-   "url": "https://bgvoice.com/dsb-pita-kabineta-radev-zashto-bulgariia-ne-podpisa-deklaraciia-sreshtu-ruskiia-senchest-flot",
-   "source": "bgvoice",
-   "published": "2026-12-06T05:01:00Z",
-   "fetched": "2026-12-06T18:59:39Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4988900.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.h8dDRayxkK2cXcUX0mMbyQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Дневник",
-     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/06/4988899_dsb_nastoiava_bulgariia_da_se_prisuedini_kum/?ref=rss"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "8089b55d569c",
-   "lang": "en",
-   "title": "Russia’s shadow fleet, sabotage and cable attacks expose Baltic Sea vulnerabilities",
-   "titles": {
-    "en": "Russia’s shadow fleet, sabotage and cable attacks expose Baltic Sea vulnerabilities",
-    "ro": "Flota ascunsă a Rusiei, actele de sabotaj și atacurile asupra cablurilor scot la iveală vulnerabilitățile Mării Baltice",
-    "bg": "Скритият флот на Русия, саботажите и атаките срещу кабелите разкриват уязвимите места в Балтийско море"
-   },
-   "summary": "The Baltic Sea is becoming one of the key areas for the energy security of Poland and the entire region. Undersea pipelines and power cables, fuel terminals, ports, and raw material transport routes ...",
-   "url": "https://defence24.com/geopolitics/russias-shadow-fleet-sabotage-and-cable-attacks-expose-baltic-sea-vulnerabilities",
-   "source": "Defence24.com",
-   "published": "2026-12-06T01:00:00Z",
-   "fetched": "2026-12-06T09:59:43Z",
-   "image": "https://cdn.defence24.pl/2026/10/02/1920x1080px/Ghw79lOndtAU8ejrkezGS73q9ECasx9cHUlHS4Yp.ctwd.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VelYUGZKNpxopzzt9o_trQ&pid=News",
-   "topics": [
-    "attacks",
-    "energy",
-    "ports"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1b4a5a4bc2df",
-   "lang": "en",
-   "title": "Local fishermen limit their trips because of drones and mines in the Black Sea",
-   "titles": {
-    "en": "Local fishermen limit their trips because of drones and mines in the Black Sea",
-    "ro": "Pescarii locali își reduc numărul de ieșiri în larg din cauza dronelor și a minelor din Marea Neagră",
-    "bg": "Местните рибари ограничават излизанията си в морето заради дроновете и мините в Черно море"
-   },
-   "summary": "Some vessels are now fishing just 2–3 miles from the shore. The industry reports a 50% drop in catches and is calling for assistance ...",
-   "url": "https://fakti.bg/en/bulgaria/1108276-local-fishermen-limit-their-trips-because-of-drones-and-mines-in-the-black-sea",
-   "source": "Fakti.bg",
-   "published": "2026-12-05T23:37:00Z",
-   "fetched": "2026-12-06T08:59:05Z",
-   "image": "https://www.bing.com/th?id=ONUT.MclSsLhdITmWQhCSzHg2GA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.MclSsLhdITmWQhCSzHg2GA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW56RFZWTWM0dW8zT3pzVERDU01FUnRfVGFZNEw4RkJBS3h0clhLMXZ4Y0dRQ0pFMjFtZnRrVnAwSm5yT0J0UFdCTnR5UzcxOVl4S2t0QWlpVEFDMVVWMjFmWG9Zd0lobE8yeTBfRjlGLUxFN2NQZnJKUE5oM0hpYlh0M0JLN3dIR2xheWNfMm9OakxRRGpKWTJYaXJGZHA0c0ljYk16aEI1V09YLWIwbDB5MUI1TDFySk04?oc=5"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnhHdWQwT3g4eUZhTFY1ZGptU1JxalhsT1dVb1hmVmYyWkZrZjJMVzUtV2gtdUliLVVuNFpmRENJZlV0a3djamlqQUJTSmJUdjQtaVVZUjk2OXJCQm1CemdnLUpjTE1sZDB3MWxPMWg5elZvSFZYeS1JRGszYms1NTdhaldkbzNHTWV3bnA3NXUwQW14eU5GMHZEY1FrT19tRzc0c2JkbTR2dDdqZU1SSDNR?oc=5"
-    },
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/bulgaria/1108276-rodnite-ribari-ogranichavat-izlizaniata-si-zaradi-dronove-i-mini-v-cherno-more"
-    },
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZqa2MwbGp6bmdNNnRMUDhEUzJZcjJ2d1A2NVNadHFRYUtrcUljMUw2eW1LZjVFSlZ1X0xsMEdfZVlmdS1DSmItZzByR1psb25GMmZzZHpRVjdwSFNVUk1CWHUyV0UwakJtSTJ5SzdCTlczMDFGT0hxTnE0YTc5SmE0SVZKUlpJakVYbWVNcFVVT3dGVjFOZEx1N3lNMkRiaUNvYVRGbWpKcDVPNi05aU5aVlYyVEE?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "06dc72483622",
-   "lang": "ro",
-   "title": "În Marea Neagră a fost atacată nava transportoare de gaze „Gas Husky”. Echipajul a fost salvat",
-   "titles": {
-    "ro": "În Marea Neagră a fost atacată nava transportoare de gaze „Gas Husky”. Echipajul a fost salvat",
-    "en": "The gas tanker ‘Gas Husky’ was attacked in the Black Sea. The crew were rescued",
-    "bg": "В Черно море беше нападнат газовозът „Gas Husky“. Екипажът беше спасен"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPV2lBNTYwaC0ydTFJMmR6UVhNTld5V0hjRUVQZHUyWWlMOFlFRlRRbVVBTkc0aTY3MTlrTFlXeFE3c0k4ZHNVemNPbXFtN0R3ZFhpRUdDdU9WdTVTaWc2aUhQTHVpVi1nLW5zZkgyQVN5VnE3eWdITmFzdnVwbEhPYjVxcmlCcDhtcjMtRFF4cGlYaTlYcm9pcGJ0T000RzlyTl9RRDBteVpJNWpoaEJ1MV91blNSUDFlc1Z6dXRSeTdLR2pXenlNclpsbVJBTkFLYjI4al9LSzVIN2IxVHdwTEdfQXJWZm5GX21TX2NUNzFUZEpBMm5qa0R4aHZVbC1weXY2UDNvTGE1SmEtWGIwRFR6U0x2Vzh2N1ZzcHU1a211d0ZNem5ianN1QWJoazIwc1pHQUJleUF4NVFYdWNKMjFKaWlHdTNsd2dWUXNYWFVMWHRNaVVwWmdUc1VhM21xS1hCbk1xYkRlYXVpRWtLREgyajdNR28xS0lCazlFeTdfZm9IdnMwZ2NVTThEUTBPLTFIekFkX3BUZ1ZMY0pHR040cDJYWDNBNzJiUjRLU1ZiZzZib09heGFIRWo0LVBOSE1nNC1LajFSd3Q1c1BkMWN3ckV4ZGs4dFgwTEFwMWQyTkZHYW9NcnZpT0Q5VHNRQUtvel9ZUHhxejNtbGxCbzZYUlBsUkU0TzB3?oc=5",
-   "source": "noi.md",
-   "published": "2026-12-05T18:12:38Z",
-   "fetched": "2026-12-05T22:52:49Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fc8a001bb2f8",
-   "lang": "bg",
-   "title": "Рибарите отчитат спад на улова с 50% заради войната в Черно море",
-   "titles": {
-    "bg": "Рибарите отчитат спад на улова с 50% заради войната в Черно море",
-    "en": "Fishermen report a 50 per cent drop in catches due to the war in the Black Sea",
-    "ro": "Pescarii semnalează o scădere a capturilor cu 50% din cauza războiului din Marea Neagră"
-   },
-   "summary": "Българските рибари избягват открито море заради опасността от атаки с дронове, плаващи мини и военни инциденти в Черно море. Все повече плавателни съдове се придържат близо до брега и извършват риболо ...",
-   "url": "https://www.eranova.bg/ribarite-otchitat-spad-na-ulova-s-50-zaradi-voynata-v-cherno-more-33792",
-   "source": "eranova",
-   "published": "2026-12-05T16:01:00Z",
-   "fetched": "2026-12-06T07:20:17Z",
-   "image": "https://www.eranova.bg/files/179239784176435.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zEyylDlGdZ-EbIeEqCBmwQ&pid=News",
-   "topics": [
-    "attacks"
    ],
    "places": [],
    "also": [],
