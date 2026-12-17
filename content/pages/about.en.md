@@ -15,8 +15,6 @@ Black Sea Way is an independent journalism project that monitors shipping securi
 
 ### Editor-in-chief: Roman Bobeshto
 
-<img class="editor-photo" src="/assets/uploads/editor-roman-bobeshto.jpg" alt="Roman Bobeshto, editor-in-chief of Black Sea Way" width="300" height="300" loading="lazy">
-
 Roman Bobeshto was born in 1987 in Constanța, Romania, and grew up in the port city watching tankers, bulk carriers and changing flags in the roadstead. He graduated from the Faculty of Journalism at the University of Bucharest and holds a master's degree in international relations, specialising in Black Sea security.
 
 He began his career in local Romanian media as a maritime correspondent. Since 2014 he has investigated smuggling, the shadow fleet and sanctions violations, gradually mastering OSINT methods: AIS data analysis, satellite imagery, shipowner registries and open sanctions lists. His work has appeared in Romanian and regional outlets, and he has collaborated with journalists from Ukraine, Bulgaria and Türkiye.

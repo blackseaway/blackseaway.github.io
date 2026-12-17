@@ -15,8 +15,6 @@ Black Sea Way este un proiect jurnalistic independent care monitorizează securi
 
 ### Redactor-șef: Roman Bobeshto
 
-<img class="editor-photo" src="/assets/uploads/editor-roman-bobeshto.jpg" alt="Roman Bobeshto, redactor-șef Black Sea Way" width="300" height="300" loading="lazy">
-
 Roman Bobeshto s-a născut în 1987 la Constanța și a crescut în orașul-port, privind de mic petrolierele, vrachierele și schimbările de pavilion din radă. A absolvit Facultatea de Jurnalism a Universității din București, apoi un master în relații internaționale, cu specializare în securitatea Mării Negre.
 
 Și-a început cariera în presa locală din România, ca reporter pe teme maritime. Din 2014 a investigat contrabanda, flota din umbră și încălcările sancțiunilor, stăpânind treptat metodele OSINT: analiza datelor AIS, imagini satelitare, registre ale armatorilor și liste publice de sancțiuni. A publicat în presa română și regională și a colaborat cu jurnaliști din Ucraina, Bulgaria și Turcia.
