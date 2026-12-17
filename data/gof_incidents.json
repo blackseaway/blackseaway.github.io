@@ -3359,6 +3359,34 @@
    "lat": 59.5405,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273216620-41608",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-17T06:29:44Z",
+   "mmsi": "273216620",
+   "imo": "9889198",
+   "name": "ALEKSANDR SOKOLOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8322,
+   "lat": 59.7653,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "SPOOFING-461000238-83217",
+   "type": "SPOOFING",
+   "t": "2026-12-17T06:29:44Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.0102,
+   "lat": 60.3395,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }

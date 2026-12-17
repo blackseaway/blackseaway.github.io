@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T06:17:54Z",
+ "updated": "2026-12-17T06:28:54Z",
  "items": [
+  {
+   "id": "9af910f7be10",
+   "lang": "en",
+   "title": "ShipVet: AI, human judgement and the shadow fleet",
+   "titles": {
+    "en": "ShipVet: AI, human judgement and the shadow fleet"
+   },
+   "summary": "James Stairmand, the new CEO of ShipVet, discusses the changing demands of vessel vetting, the challenges posed by the shadow fleet and why artificial intelligence will never entirely replace experienced marine assurance specialists. Vessel vetting is becoming increasingly complex as charterers…",
+   "url": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet/",
+   "source": "Splash247",
+   "published": "2026-12-17T06:19:55Z",
+   "fetched": "2026-12-17T06:24:45Z",
+   "image": "https://splash247.com/wp-content/uploads/2026/12/ShipVet_CEO_James_Stairmand_1920x1080-copy.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "00e5861965ac",
    "lang": "bg",
@@ -347,33 +369,6 @@
    "img_checked": true
   },
   {
-   "id": "718e14dbd575",
-   "lang": "bg",
-   "title": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море",
-   "titles": {
-    "bg": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море"
-   },
-   "summary": "Дарик радио - предаване на живо! Европейският съвет прие заключения, в които осъжда продължаващите руски нападения срещу търговското корабоплаване в Черно море, включително в близост до румънските и б ...",
-   "url": "https://darik.bg/evropeiskiat-savet-osazda-napadeniata-srestu-targovski-korabi-v-cherno-more~556219.html",
-   "source": "darik",
-   "published": "2026-12-16T09:42:00Z",
-   "fetched": "2026-12-17T06:13:43Z",
-   "image": "https://darik.bg/media/834/gettyimages-2299743443-1~1.og.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fvdD-jmGPjU1C0bhNSKxmg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzdoOVNFQ2ltaVNQcTZfMFVkdVdfaFVsNG9venl6X2Z4a0NaUkJQamdOY0Jvc1NXMFQzQ2o0enl3NksxeEw1VXpTOTBYTk5hQi10OERycFZXSS1FZnh1REhMeFVpMHFMdEJQa09EczZQMk1IaVJrNDF1OWxEYUdXSHd4WTNsWERLUURvTkVVRUdibUxZaFE4WW1TWTVIazBNQ2hDV3N1RG5tb29FYmlBZGYyX0puVFZ4RThIUUZn?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "9251e3e7d274",
    "lang": "ro",
    "title": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România",
@@ -396,6 +391,36 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "4a3b7fef71cb",
+   "lang": "bg",
+   "title": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море и призовава Русия да ...",
+   "titles": {
+    "bg": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море и призовава Русия да ..."
+   },
+   "summary": "Европейският съвет прие тази вечер заключения, в които осъжда продължаващите руски нападения срещу търговското корабоплаване в Черно море, включително в ...",
+   "url": "https://armymedia.bg/2026/12/17/%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D1%81%D1%8A%D0%B2%D0%B5%D1%82-%D0%BE%D1%81%D1%8A%D0%B6%D0%B4%D0%B0-%D0%BD%D0%B0%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F/",
+   "source": "armymedia",
+   "published": "2026-12-16T09:14:00Z",
+   "fetched": "2026-12-17T06:24:45Z",
+   "image": "https://darik.bg/media/834/gettyimages-2299743443-1~1.og.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4z2axtr0ZUokR9Vhzj72YQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "darik",
+     "url": "https://darik.bg/evropeiskiat-savet-osazda-napadeniata-srestu-targovski-korabi-v-cherno-more~556219.html"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzdoOVNFQ2ltaVNQcTZfMFVkdVdfaFVsNG9venl6X2Z4a0NaUkJQamdOY0Jvc1NXMFQzQ2o0enl3NksxeEw1VXpTOTBYTk5hQi10OERycFZXSS1FZnh1REhMeFVpMHFMdEJQa09EczZQMk1IaVJrNDF1OWxEYUdXSHd4WTNsWERLUURvTkVVRUdibUxZaFE4WW1TWTVIazBNQ2hDV3N1RG5tb29FYmlBZGYyX0puVFZ4RThIUUZn?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10612,31 +10637,6 @@
      "url": "https://www.mediapool.bg/bulgaria/borisov-cherno-more-e-kato-karibski-pirati-pravitelstvoto-ne-kazva-koi-sa-piratite/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b8a7e5359103",
-   "lang": "bg",
-   "title": "Велислава Петрова: Търговските кораби не бива да стават жертви на военната ескалация",
-   "titles": {
-    "bg": "Велислава Петрова: Търговските кораби не бива да стават жертви на военната ескалация",
-    "en": "Velislava Petrova: Merchant ships must not fall victim to military escalation",
-    "ro": "Velislava Petrova: Navele comerciale nu trebuie să devină victime ale escaladării conflictului militar"
-   },
-   "summary": "Търговските кораби и техните екипажи не трябва да се превръщат в жертви на военната ескалация. Черно море е неразделна част от европейската и международната сигурност. Това заяви външният министър Вел ...",
-   "url": "https://news.bg/politics/velislava-petrova-targovskite-korabi-ne-biva-da-stavat-zhertvi-na-voennata-eskalatsiya.html",
-   "source": "News.bg",
-   "published": "2026-12-04T20:23:00Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "https://webnews.bg/uploads/images/19/9319/789319/1200x675.jpg?_=1796487985",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.0Q_veSVHs_CXSzMPNzXvMg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
