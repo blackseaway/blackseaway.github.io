@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:02:04Z",
+ "updated": "2026-12-17T02:56:27Z",
  "items": [
   {
    "id": "4a3b7fef71cb",
@@ -385,6 +385,30 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e4defd74d826",
+   "lang": "en",
+   "title": "EU condemns attacks on commercial vessels in the Black Sea",
+   "titles": {
+    "en": "EU condemns attacks on commercial vessels in the Black Sea"
+   },
+   "summary": "The European Council called on Russia to accept an “energy truce” and guarantee the safe passage of civilian vessels ...",
+   "url": "https://fakti.bg/en/world/1112077-eu-condemns-attacks-on-commercial-vessels-in-the-black-sea",
+   "source": "Fakti.bg",
+   "published": "2026-12-16T05:52:00Z",
+   "fetched": "2026-12-17T02:52:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -10630,29 +10654,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "994d613d2cf1",
-   "lang": "en",
-   "title": "The Black Sea moves to the centre of Europe’s security agenda",
-   "titles": {
-    "en": "The Black Sea moves to the centre of Europe’s security agenda",
-    "ro": "Marea Neagră ocupă un loc central pe agenda de securitate a Europei",
-    "bg": "Черно море заема централно място в дневния ред на Европа по въпросите на сигурността"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlZ2VnoyVE10TGhWUFBaSUhFZVN6dlBpQXRpZDMweWM4cDFZLVlRQnV4LTBQTzc3ei1YRnhRVTNhY1ZXSXJGSHQ1NG1seWlfeFJBcWtJUFFsM2FWZGJRSWRQb0NzZTY2OVZUeGlhT1RYSDAxRmx0S2hCT0hoeVFFZEZYeXJKT1dITS1MY1l1MTJQU3NxeWc?oc=5",
-   "source": "BGNES",
-   "published": "2026-12-04T17:27:17Z",
-   "fetched": "2026-12-04T20:18:03Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

@@ -3933,6 +3933,32 @@
    "name": "ALEKSANDR SOKOLOV",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-17T02:55:59Z",
+   "dir": "out",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-17T02:56:00Z",
+   "dir": "out",
+   "mmsi": "255915984",
+   "imo": "9318565",
+   "name": "STEN AURORA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
