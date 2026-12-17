@@ -3415,6 +3415,20 @@
    "lat": 59.9072,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002338-20804",
+   "type": "COURSE_RU",
+   "t": "2026-12-17T11:50:51Z",
+   "mmsi": "667002338",
+   "imo": "9248849",
+   "name": "SILVERA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0085,
+   "lat": 59.9033,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

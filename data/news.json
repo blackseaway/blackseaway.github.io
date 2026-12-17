@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:54:07Z",
+ "updated": "2026-12-17T11:50:39Z",
  "items": [
   {
    "id": "c80934fc8e3d",
@@ -238,6 +238,28 @@
    "img_checked": true
   },
   {
+   "id": "7f5b43f3f5d9",
+   "lang": "bg",
+   "title": "Кремъл изключи Черно море от празничното примирие, заплахата за корабите остава",
+   "titles": {
+    "bg": "Кремъл изключи Черно море от празничното примирие, заплахата за корабите остава"
+   },
+   "summary": "Москва обещава временно спиране на огъня по Коледа и Нова година, но оставя отворена възможността за военни действия в акваторията край България ...",
+   "url": "https://bgvoice.com/kremul-izkluchi-cherno-more-ot-praznichnoto-primirie-zaplahata-za-korabite-ostava",
+   "source": "bgvoice",
+   "published": "2026-12-16T21:45:00Z",
+   "fetched": "2026-12-17T11:46:09Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/11/official-portrait-with-kremlin-clocktower_179467140568-1200w.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UvfNJ3OdfOvswiJhygk5oQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "dfe95cc6d8be",
    "lang": "ro",
    "title": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei",
@@ -457,6 +479,31 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9411dc242d9e",
+   "lang": "ro",
+   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
+   "titles": {
+    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
+   },
+   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
+   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
+   "source": "BURSA",
+   "published": "2026-12-16T15:19:00Z",
+   "fetched": "2026-12-17T11:46:09Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10572,53 +10619,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3935245e21c5",
-   "lang": "en",
-   "title": "Georgia Fines Liberia-Flagged Ship $37,000 for Black Sea Pollution",
-   "titles": {
-    "en": "Georgia Fines Liberia-Flagged Ship $37,000 for Black Sea Pollution"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblhWTGhaTHNrLWxfWU5mS2FNOVY1bl9pb1BKMjRhT3F1amtuc05oc0VzSExOamtsRjdOZG1lYVduWW9RX01idmU0cnVyU3ZkRjg2dDFnVkxfdlBsRVRPVXY1T21tY1ZobS01Qzd2V0dXbFZlcElvdXNQVnBJNW95VUNhUEV1N2c0a21NeWNJUGFueEtmUnFkTW1ONG1VZw?oc=5",
-   "source": "Caspian Post",
-   "published": "2026-12-05T09:29:37Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "52419e98082e",
-   "lang": "bg",
-   "title": "Румъния иска връзка между пристанищата Констанца и Варна - Maritime.bg",
-   "titles": {
-    "bg": "Румъния иска връзка между пристанищата Констанца и Варна - Maritime.bg",
-    "en": "Romania wants a link between the ports of Constanța and Varna - Maritime.bg",
-    "ro": "România dorește o legătură între porturile Constanța și Varna - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SZTV6T2lMWVgtTkVJWnBFZFJxY19ENDg1VWNid1dBOWdNOEEtamt6cU80Z1hhUTRGQ01GbVFmNEdUcmhac2c?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-05T09:25:57Z",
-   "fetched": "2026-12-06T15:54:58Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta",
-    "varna"
-   ],
    "also": [],
    "img_checked": true
   }
