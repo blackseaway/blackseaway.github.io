@@ -3345,6 +3345,20 @@
    "lat": 59.5579,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~6 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-636017134-1797486767",
+   "type": "ENTRY_RED",
+   "t": "2026-12-17T05:54:06Z",
+   "mmsi": "636017134",
+   "imo": "9437684",
+   "name": "CHRYSALIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2987,
+   "lat": 59.5405,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

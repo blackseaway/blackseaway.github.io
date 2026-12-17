@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-17T04:56:37Z",
+ "updated": "2026-12-17T05:53:19Z",
  "items": [
+  {
+   "id": "9f38819ed544",
+   "lang": "bg",
+   "title": "Евросъветът осъди руските атаки срещу кораби в Черно море - Maritime.bg",
+   "titles": {
+    "bg": "Евросъветът осъди руските атаки срещу кораби в Черно море - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ZSGxTOEt1WUJQU2hkd2dydmtRRFAzOWtOT0xybWktamxHV2hVZWt1WVIzMGxWSU9CN3I4cklfQnY5MzRUcEE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-17T05:08:47Z",
+   "fetched": "2026-12-17T05:49:55Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b833c23e7890",
+   "lang": "ro",
+   "title": "Portul Constanța își consolidează apărarea în fața amenințărilor cu drone. Anunțul șefului Forțelor Navale",
+   "titles": {
+    "ro": "Portul Constanța își consolidează apărarea în fața amenințărilor cu drone. Anunțul șefului Forțelor Navale"
+   },
+   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, a anunţat că au fost consolidate măsurile de securitate militară în Portul Constanţa. Printre echipamentele instalate se numără sisteme de supraveghere pe timp de zi şi de noapte, cu detecţie în infraroşu, sisteme de identificare a…",
+   "url": "https://www.digi24.ro/stiri/actualitate/portul-constanta-isi-consolideaza-apararea-in-fata-amenintarilor-cu-drone-anuntul-sefului-fortelor-navale-4083239",
+   "source": "Digi24",
+   "published": "2026-12-17T05:00:03Z",
+   "fetched": "2026-12-17T05:49:55Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjEyJTJGMjkwNDE5M18yOTA0/MTkzX01paGFpLXBhbmFpdC1JTlFVQU0t/UEhPVE9TLUNPU1RJTi1ESU5DQS5qcGcm/aGFzaD0zMzNmMWM5NTljOGRhOWQ2NzdjZDZmNzVkZmIzZWJiOQ==.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "4a3b7fef71cb",
    "lang": "bg",
@@ -4628,38 +4675,6 @@
    "img_checked": true
   },
   {
-   "id": "f637a54c11d9",
-   "lang": "en",
-   "title": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub",
-   "titles": {
-    "en": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub"
-   },
-   "summary": "Port of Constanta in Romania has bought four Triton maritime drones from US company Ocean Aero to protect one of the European Union’s biggest grain export hubs on the Black Sea.",
-   "url": "https://www.marineinsight.com/constanta-port-triton-drones-black-sea-romania-constanta-port-us-sea-drones/",
-   "source": "Marine Insight",
-   "published": "2026-12-11T05:10:00Z",
-   "fetched": "2026-12-11T13:48:48Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-terminal.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BpXug5hjbVfoCXttLH9ksQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhDVU1xTklKMDJCa3BhcXpoOEZCS0Z3aTZzZ3NkRzEzdUl0WlJkdFBSUzJSalh2d29tdWFqZFd5SnZleEFDdDJCUWJSVDFlZFNpLS1tQWRJd25aZWNzSzBJZmE4ckJnSWgxZXY5QTdoZ1pTeWMxUTZ2TjJJMkhqT0NIZjhjcVlpdWJ3aXZadHNLbzY1ekNOUDJ4V1hRcnB2bUJGVVlFZDR5UQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1523d1e7b5d0",
    "lang": "ro",
    "title": "Analiză De ce sunt interesate India și Egiptul de oprirea atacurilor din Marea Neagră. Ce poate câștiga România",
@@ -4815,29 +4830,6 @@
    "topics": [
     "policy",
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "076cbbfb3f17",
-   "lang": "en",
-   "title": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance",
-   "titles": {
-    "en": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yeUUwc1hLdV9vYjNOZjBMQ0ZJRFJmandqZmtDbnEwWW5XM0RiS005QmxVaWpIQ0Z5WlVhZ05LaE5VbDJQVlpwUkNMM1RJVEM5UEtOQkJlaUNGRGlyWFZBcnpCWmhmdmdxOTJsU3d3ZVBjSTJVVjNtUHB2R3pMQjA?oc=5",
-   "source": "Marine News Magazine",
-   "published": "2026-12-10T19:11:30Z",
-   "fetched": "2026-12-10T19:35:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain",
-    "ports"
    ],
    "places": [],
    "also": [],
@@ -5804,6 +5796,44 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8dc3348de032",
+   "lang": "en",
+   "title": "Romania's Constanta port buys four US Triton drones to guard Black Sea grain hub",
+   "titles": {
+    "en": "Romania's Constanta port buys four US Triton drones to guard Black Sea grain hub"
+   },
+   "summary": "Read more about Romania's Constanta port buys four US Triton drones to guard Black Sea grain hub on Devdiscourse ...",
+   "url": "https://www.devdiscourse.com/article/international/4019432-romanias-constanta-port-buys-four-us-triton-drones-to-guard-black-sea-grain-hub",
+   "source": "Devdiscourse",
+   "published": "2026-12-10T05:01:00Z",
+   "fetched": "2026-12-17T05:49:55Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-terminal.png",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Marine News Magazine",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yeUUwc1hLdV9vYjNOZjBMQ0ZJRFJmandqZmtDbnEwWW5XM0RiS005QmxVaWpIQ0Z5WlVhZ05LaE5VbDJQVlpwUkNMM1RJVEM5UEtOQkJlaUNGRGlyWFZBcnpCWmhmdmdxOTJsU3d3ZVBjSTJVVjNtUHB2R3pMQjA?oc=5"
+    },
+    {
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/constanta-port-triton-drones-black-sea-romania-constanta-port-us-sea-drones/"
+    },
+    {
+     "source": "Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhDVU1xTklKMDJCa3BhcXpoOEZCS0Z3aTZzZ3NkRzEzdUl0WlJkdFBSUzJSalh2d29tdWFqZFd5SnZleEFDdDJCUWJSVDFlZFNpLS1tQWRJd25aZWNzSzBJZmE4ckJnSWgxZXY5QTdoZ1pTeWMxUTZ2TjJJMkhqT0NIZjhjcVlpdWJ3aXZadHNLbzY1ekNOUDJ4V1hRcnB2bUJGVVlFZDR5UQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10600,64 +10630,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "359d4770d718",
-   "lang": "bg",
-   "title": "Борисов: Ако бях премиер, нямаше да има потопени кораби в Черно море, щях да се разбера с Путин ...",
-   "titles": {
-    "bg": "Борисов: Ако бях премиер, нямаше да има потопени кораби в Черно море, щях да се разбера с Путин ...",
-    "en": "Borisov: If I were Prime Minister, there would be no sunken ships in the Black Sea; I would have come to an understanding with Putin ...",
-    "ro": "Borisov: Dacă aș fi fost prim-ministru, nu ar fi existat nave scufundate în Marea Neagră, m-aș fi înțeles cu Putin..."
-   },
-   "summary": "Ако ГЕРБ управляваше и той беше премиер, в Черно море нямаше да има потопени кораби. Това заяви пред журналисти лидерът на партията ...",
-   "url": "https://dariknews.bg/novini/bylgariia/borisov-ako-biah-premier-niamashe-da-ima-potopeni-korabi-v-cherno-more-shtiah-da-se-razbera-s-putin-video-2473900",
-   "source": "DarikNews.bg",
-   "published": "2026-12-04T19:43:00Z",
-   "fetched": "2026-12-05T15:54:40Z",
-   "image": "https://mm.netinfo.bg/branding/dbrand.php?p=aDE1UTNyWEtkWWZ3YWRpN09YV25aSGpWOWJTOE5raDFCbXpTWklVM0kyMWdtSEZpMG1zcEZiajdKeUtHa0NUY0lzRXcycFBkVmluWlpiNGxMRjhId0xXbUtsSDhvYlJHMnVNeWhWZzg4clFwaitpaWF4Tmh6VSt6MXhnLytWUzk4VDV5RytjM1FZSEpFdFptY3g3NitsalV6a2VlNnZFcjBEZVRtV0ZnSXFMbHV2RDRwR0R6Z3EyNVlDT3ppWGNi",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7QoYyOyvVPPrT8g9JWcxpw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Vesti.bg",
-     "url": "https://www.vesti.bg/bulgaria/bojko-borisov-ako-biah-premier-shtiah-da-se-razbera-s-putin-i-niamashe-da-ima-potopeni-korabi-v-cherno-more-6278337"
-    },
-    {
-     "source": "Марица",
-     "url": "https://www.marica.bg/balgariq/vlast/boyko-borisov-pri-men-nqmashe-da-ima-potopeni-korabi-v-cherno-more-video"
-    },
-    {
-     "source": "Petel.bg",
-     "url": "https://petel.bg/Borisov--Ako-az-byah-premier--nyamashe-da-ima-nito-edin-potopen-korab--SHHyah-da-se-razbera-s-Putin__681219"
-    },
-    {
-     "source": "DNES.BG",
-     "url": "https://www.dnes.bg/a/598-novini/744848-borisov-ako-byah-premier-nyamashe-da-ima-potopeni-korabi-v-cherno-more"
-    },
-    {
-     "source": "Флагман.Бг",
-     "url": "https://www.flagman.bg/article/395648"
-    },
-    {
-     "source": "plovdiv-press",
-     "url": "https://www.plovdiv-press.bg/2026/12/05/%d0%b1%d0%be%d1%80%d0%b8%d1%81%d0%be%d0%b2-%d0%b0%d0%ba%d0%be-%d0%b3%d0%b5%d1%80%d0%b1-%d1%83%d0%bf%d1%80%d0%b0%d0%b2%d0%bb%d1%8f%d0%b2%d0%b0%d1%88%d0%b5-%d0%b8-%d0%b1%d1%8f%d1%85-%d0%bf%d1%80%d0%b5/569493/"
-    },
-    {
-     "source": "town",
-     "url": "https://town.bg/borisov-ako-byah-premier-nyamashe-da-ima-potopeni-korabi-v-cherno-more/"
-    },
-    {
-     "source": "Plovdiv24.bg",
-     "url": "https://www.plovdiv24.bg/novini/Bylgaria/Borisov-Ako-byah-premier-nyamashe-da-ima-potapyane-na-korabi-v-Cherno-more-3067638"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
