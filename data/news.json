@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T09:01:40Z",
+ "updated": "2026-12-17T09:36:48Z",
  "items": [
+  {
+   "id": "86723def42fa",
+   "lang": "bg",
+   "title": "Петима души пострадаха при украинска атака срещу Рязан; Русия атакува кораб край Одеса и два моста в Запорожие",
+   "titles": {
+    "bg": "Петима души пострадаха при украинска атака срещу Рязан; Русия атакува кораб край Одеса и два моста в Запорожие"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemowd3hDZXo0blp3SERDd3VpbHNPMkJad3lhejJZLWV4aUJuNXk4ZENOc3dxa0J3cHBVRE9LdHdzMGNXM3hUREdIU1h6TVJ5aFE1S0VrX0hPVnNxeGpjcW9LcThkLTdQV0JYZ3NyWlFSNHIzb2NBZ1FXWlR4a3k2bDk3alNiUktZS09id1N6YnM2THc0UFpxWC1BUU8wc0tRaTVlMHNiS1diX3Njc2M3c0ZmSUwwdW5weVM1MA?oc=5",
+   "source": "БТА",
+   "published": "2026-12-17T09:12:14Z",
+   "fetched": "2026-12-17T09:32:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "773da383e5eb",
    "lang": "en",
@@ -333,6 +357,53 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.3kLKofpeZb9Op-IE7jjzSw&pid=News",
    "topics": [
     "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c69e3e806f8e",
+   "lang": "ro",
+   "title": "Şeful Marinei, amiralul Panait, ne spune cât de apărat eşti la Marea Neagră",
+   "titles": {
+    "ro": "Şeful Marinei, amiralul Panait, ne spune cât de apărat eşti la Marea Neagră"
+   },
+   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, explică, la Interviurile Libertatea, provocările acestei categorii de forţe în cinci ani de război la graniţă.",
+   "url": "https://monitorulapararii.ro/seful-marinei-amiralul-panait-ne-spune-cat-de-aparat-esti-la-marea-neagra-1-64500",
+   "source": "monitorulapararii",
+   "published": "2026-12-16T16:00:00Z",
+   "fetched": "2026-12-17T09:32:41Z",
+   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23308096/1/925737514-987325414161710-633450224798515617-n-1.jpg?width=620",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BqEl-2BkBTPUQ-E0OeWMQQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "10e10bad9c0f",
+   "lang": "bg",
+   "title": "Румъния превъоръжава защитата на пристанище Констанца",
+   "titles": {
+    "bg": "Румъния превъоръжава защитата на пристанище Констанца"
+   },
+   "summary": "Румъния засили мерките за военна сигурност в пристанище Констанца на фона на нарастващите рискове за корабоплаването в Черно море. Това съобщи началникът на Щаба на Военноморските сили на Румъния вице ...",
+   "url": "https://www.24chasa.bg/mezhdunarodni/article/24119933",
+   "source": "24 Часа",
+   "published": "2026-12-16T13:19:00Z",
+   "fetched": "2026-12-17T09:32:41Z",
+   "image": "https://cache1.24chasa.bg/Images/Cache/941/IMAGE_24119941_0_0.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hVvp0lkZw_Wy89b7KZZGcg&pid=News",
+   "topics": [
+    "shipping",
     "ports"
    ],
    "places": [
@@ -1041,7 +1112,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVBudVVaM0gyTG5FMWtMMXU5S1B0Y0gtZXdjSFJJMHlvc2EyYkRNREo4ZGQxWFJOZWJPa0xxX3NvQVBPVHlDRl9OV0RXQ3FBbTF1X3ZxOTE0MDJzMTFfQ0pjblRvRFRzbkJQdTZyWlp0c0hVbXBpYmtNN1ZrUUJNQ2pCTnd2a2ljLWVYQV80bGd6b28?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10227,6 +10303,28 @@
    "img_checked": true
   },
   {
+   "id": "44e95d60e58c",
+   "lang": "en",
+   "title": "Velislava Petrova: Maritime trade security begins with crews",
+   "titles": {
+    "en": "Velislava Petrova: Maritime trade security begins with crews"
+   },
+   "summary": "In Doha, Bulgaria’s foreign minister presented the initiative for a Black Sea Maritime Security Centre and the planned connectivity summit ...",
+   "url": "https://fakti.bg/en/bulgaria/1108145-velislava-petrova-maritime-trade-security-begins-with-crews",
+   "source": "Fakti.bg",
+   "published": "2026-12-05T10:57:00Z",
+   "fetched": "2026-12-17T09:32:41Z",
+   "image": "https://www.bing.com/th?id=ONUT.BNWYctv5icPSs9sw6OaCVg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BNWYctv5icPSs9sw6OaCVg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "faa6a4a04f52",
    "lang": "en",
    "title": "BTA :: Bulgarian Foreign Minister Highlights Black Sea Security, Maritime Trade and Connectivity at Doha Forum",
@@ -10525,103 +10623,6 @@
    ],
    "places": [
     "kerch"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0088d18dcd39",
-   "lang": "en",
-   "title": "BTA :: Bulgaria Expresses Solidarity with Romania After Fire Aboard Tanker in Black Sea",
-   "titles": {
-    "en": "BTA :: Bulgaria Expresses Solidarity with Romania After Fire Aboard Tanker in Black Sea",
-    "ro": "BTA :: Bulgaria își exprimă solidaritatea cu România în urma incendiului de la bordul unui petrolier din Marea Neagră",
-    "bg": "BTA :: България изразява солидарност с Румъния след пожар на борда на танкер в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TOWsxSVVJZFc2WEhHajZ4YVR4VS14Wm9LczJzQlRaM1BrbVhTWXNLM3hWc1pwM09IU1l6eHBBMXVnWlFrZ19oMVlBWmd3MmUzRnNSeTkteWEzbEljbDdmcERDQQ?oc=5",
-   "source": "БТА",
-   "published": "2026-12-05T03:42:31Z",
-   "fetched": "2026-12-06T01:20:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4e8480e3de26",
-   "lang": "ro",
-   "title": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei",
-   "titles": {
-    "ro": "Gabriel Oprea: Marea Neagră a intrat pe agenda NATO. Urmează prezența americană și protecția Deltei"
-   },
-   "summary": "Sprijinul anunțat include radare care pot detecta dronele de la distanțe mai mari și echipe specializate care vor sprijini autoritățile române. Turcia urmează să trimită sisteme antidronă și a preluat ...",
-   "url": "https://www.stiripesurse.ro/gabriel-oprea-marea-neagra-a-intrat-pe-agenda-nato-urmeaza-prezenta-americana-si-protectia-deltei_3942256",
-   "source": "Stiri pe surse",
-   "published": "2026-12-05T02:56:00Z",
-   "fetched": "2026-12-16T22:42:30Z",
-   "image": "https://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5cQhWxKP3PtzCdVCVGKXsQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c2bf9833c0f8",
-   "lang": "en",
-   "title": "PH: Protect seafarers amid Black Sea attacks",
-   "titles": {
-    "en": "PH: Protect seafarers amid Black Sea attacks",
-    "ro": "PH: Protejarea marinarilor în contextul atacurilor din Marea Neagră",
-    "bg": "PH: Защита на моряците в условията на нападенията в Черно море"
-   },
-   "summary": "THE Philippines has called on the international community to take stronger action to protect civilian seafarers, safeguard commercial shipping, and keep global food supply chains open amid persistent ...",
-   "url": "https://www.manilatimes.net/2026/12/06/news/national/ph-protect-seafarers-amid-black-sea-attacks/2484308",
-   "source": "The Manila Times",
-   "published": "2026-12-05T01:59:00Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337907.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "02eb74c301ed",
-   "lang": "bg",
-   "title": "Борисов с обрат за ОИК-Варна и критики към властта: \"Черно море се е превърна в пиратско\"",
-   "titles": {
-    "bg": "Борисов с обрат за ОИК-Варна и критики към властта: \"Черно море се е превърна в пиратско\"",
-    "en": "Borisov makes a U-turn on the Varna Electoral Commission and criticises the authorities: “The Black Sea has turned into a pirate’s den”",
-    "ro": "Borisov revine cu o declarație privind Comisia Electorală Interregională din Varna și critică autoritățile: „Marea Neagră s-a transformat într-o zonă de piraterie”"
-   },
-   "summary": "Лидерът на ГЕРБ заяви, че избирателната комисия е изпълнила закона при отстраняването на Благомир Коцев, и разкритикува управляващите за действията им по отношение на морската сигурност.",
-   "url": "https://dnes.dir.bg/politika/borisov-nyama-da-iska-ostavki-v-oik-varna-kato-premier-ne-bih-dopusnal-potapyane-na-korabi",
-   "source": "Dnes.dir.bg",
-   "published": "2026-12-05T01:47:00Z",
-   "fetched": "2026-12-05T18:59:56Z",
-   "image": "https://static.dir.bg/uploads/images/2026/12/05/3054908/800x480.jpg?_=1796495666",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hIn5xhPPrF_KEOmzLf5-mA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "varna"
    ],
    "also": [],
    "img_tried": true,
