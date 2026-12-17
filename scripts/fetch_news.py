@@ -474,7 +474,7 @@ def enrich_images(items: list[dict], limit: int = IMAGES_PER_RUN) -> None:
     print(f"[images] {got}/{len(todo)} pictures found")
 
 
-def translate_missing(items: list[dict], langs: list[str], per_run: int) -> int:
+def translate_missing(items: list[dict], langs: list[str], per_run: int, per_run_core: int | None = None) -> int:
     tr = Translator()
     if tr.disabled_reason:
         print(f"[deepl] translation skipped: {tr.disabled_reason}")
@@ -488,7 +488,9 @@ def translate_missing(items: list[dict], langs: list[str], per_run: int) -> int:
     for group_langs in (core, extra):
         if not group_langs:
             continue
-        todo = [i for i in ranked if any(lang not in i["titles"] for lang in group_langs)][:per_run]
+        limit = (per_run_core or per_run) if group_langs is core else per_run
+        todo = [i for i in ranked if any(lang not in i["titles"] and i["lang"] != lang
+                                         for lang in group_langs)][:limit]
         for target in group_langs:
             batch = [i for i in todo if target not in i["titles"] and i["lang"] != target]
             for src in {i["lang"] for i in batch}:
@@ -534,7 +536,8 @@ def main():
     if "--no-images" not in sys.argv:
         enrich_images(items)
         verify_images(items)
-    translate_missing(items, cfg["languages"], cfg["news"]["translate_per_run"])
+    translate_missing(items, cfg["languages"], cfg["news"]["translate_per_run"],
+                      cfg["news"].get("translate_per_run_core"))
     store = {"updated": iso(now_utc()), "items": items}
     save_json(NEWS_FILE, store)
     last24 = sum(1 for i in items if now_utc() - parse_iso(i["published"]) <= dt.timedelta(hours=24))

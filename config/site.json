@@ -39,6 +39,7 @@
     "max_items": 400,
     "max_age_days": 120,
     "translate_per_run": 4,
+    "translate_per_run_core": 25,
     "deepl_monthly_limit": 450000,
     "deepl_stop_at_share": 0.85,
     "deepl_extra_stop_at_share": 0.7,
