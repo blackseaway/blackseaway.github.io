@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:58:37Z",
+ "updated": "2026-12-17T15:50:53Z",
  "items": [
   {
    "id": "e50bd854ae6b",
@@ -421,6 +421,30 @@
    "img_checked": true
   },
   {
+   "id": "ec8d3d76e6cc",
+   "lang": "bg",
+   "title": "Новата геополитика на коридорите минава през Варна",
+   "titles": {
+    "bg": "Новата геополитика на коридорите минава през Варна"
+   },
+   "summary": "Средният коридор (известен още под името Транскаспийски), който свързва Китай и Югоизточна Азия с Европа ще има в бъдеще стратегическо значение. Неговото развитие ще бъде обект на специални дискусии п ...",
+   "url": "https://3e-news.net/bg/a/view/75430/novata-geopolitika-na-koridorite-minava-prez-varna",
+   "source": "3e-news",
+   "published": "2026-12-16T23:39:00Z",
+   "fetched": "2026-12-17T15:47:23Z",
+   "image": "https://3e-news.net/web/files/articles/75430/main_image/screenshot-2026-12-17-094438.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4FEphmpVJp0m2JHTct0Kvw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "f793a1b600e1",
    "lang": "en",
    "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
@@ -804,7 +828,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "PS News",
+     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -2932,6 +2961,29 @@
    "topics": [
     "shipping",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d21aa19c3d16",
+   "lang": "en",
+   "title": "Bulgaria and Romania plan bridges, hydropower plants and a maritime anti-drone center in the Black Sea OVERVIEW",
+   "titles": {
+    "en": "Bulgaria and Romania plan bridges, hydropower plants and a maritime anti-drone center in the Black Sea OVERVIEW"
+   },
+   "summary": "An agreement for a feasibility study for a new bridge near Ruse–Giurgiu is expected by March 2027. The two countries are also coordinating joint capabilities for monitoring the Black Sea ...",
+   "url": "https://fakti.bg/en/bulgaria/1111234-bulgaria-and-romania-plan-bridges-hydropower-plants-and-a-maritime-anti-drone-center-in-the-black-sea-overview",
+   "source": "Fakti.bg",
+   "published": "2026-12-14T10:14:00Z",
+   "fetched": "2026-12-17T15:47:23Z",
+   "image": "https://www.bing.com/th?id=ONUT.MmK_alNJXLWzkaAPMF6mQA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MmK_alNJXLWzkaAPMF6mQA&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -10502,62 +10554,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b6ab2bea33f8",
-   "lang": "bg",
-   "title": "Атаките в Черно море: Как може да се гарантира безопасността в териториални води?",
-   "titles": {
-    "bg": "Атаките в Черно море: Как може да се гарантира безопасността в териториални води?",
-    "en": "Attacks in the Black Sea: How can safety be ensured in territorial waters?",
-    "ro": "Atacurile din Marea Neagră: Cum se poate asigura securitatea în apele teritoriale?"
-   },
-   "summary": "Бившият министър на отбраната Атанас Запрянов коментира съвместните усилия на България и Румъния за изграждане на център за наблюдение на сигурността в Черно море. Той посочи, че новите заплахи от ...",
-   "url": "https://www.btv.bg/shows/tazi-nedelia/videos-nedelia/atakite-v-cherno-more-kak-mozhe-da-se-garantira-bezopasnostta-v-teritorialni-vodi.html",
-   "source": "bTV",
-   "published": "2026-12-05T16:01:00Z",
-   "fetched": "2026-12-06T07:20:17Z",
-   "image": "https://www.bing.com/th?id=ONUT.jskB54cavCzV8zTbT9IWQA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.jskB54cavCzV8zTbT9IWQA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1aa2e094c7c2",
-   "lang": "ro",
-   "title": "ARSVOM, misiune de urgență în Portul Constanța! Iată ce s-a întâmplat",
-   "titles": {
-    "ro": "ARSVOM, misiune de urgență în Portul Constanța! Iată ce s-a întâmplat",
-    "en": "ARSVOM, emergency mission at the Port of Constanța! Here’s what happened",
-    "bg": "ARSVOM, спешна мисия в пристанището на Констанца! Ето какво се случи"
-   },
-   "summary": "Intervenția are loc la nava KING ISKAND sub pavilion Panama, aflată în zona de ancoraj nr.1 a portului Constanța.",
-   "url": "https://ziarulamprenta.ro/stirile-zilei/arsvom-misiune-de-urgenta-in-portul-constanta-iata-ce-s-a-intamplat/609329/",
-   "source": "ziarulamprenta",
-   "published": "2026-12-05T16:01:00Z",
-   "fetched": "2026-12-06T08:59:05Z",
-   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/11/arsvom-foto.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FXMgVz1TYHVLKSXDyvDxBg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "ziarulamprenta",
-     "url": "https://ziarulamprenta.ro/stirile-zilei/foto-arsvom-misiune-de-urgenta-in-portul-constanta-iata-ce-s-a-intamplat/609329/"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
