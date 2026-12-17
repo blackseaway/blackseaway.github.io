@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T10:09:22Z",
+ "updated": "2026-12-17T10:54:07Z",
  "items": [
+  {
+   "id": "c80934fc8e3d",
+   "lang": "en",
+   "title": "EU leaders condemn Russia’s hybrid threats to EU, attacks on shipping in Black Sea",
+   "titles": {
+    "en": "EU leaders condemn Russia’s hybrid threats to EU, attacks on shipping in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTZIRmZCVGJHRTZHbVpZS2xaNDByMW15Ny1TWnFPT2RveEUwZ01iVTBRN1IwcWJmbDdpMVd2VlZlRnZ4dFVJMVJ5MHAwaHQyQnl4OVZvVnlvX3kzUGpweGoyRHpFczdKZHhZZnl0X3Q5aG11X2x1UlpsNzBuc2pMTDQtYVlCOEk4ZXVTRGxRZnAtaW9tWFdGSjJ1YkswMElNV3VlNjVEOEdSbThPaGZuZlhYTmtqZw?oc=5",
+   "source": "The Sofia Globe",
+   "published": "2026-12-17T10:33:39Z",
+   "fetched": "2026-12-17T10:51:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "86723def42fa",
    "lang": "bg",
@@ -22,7 +45,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "bTV Новините",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXRoUHBtaExhb3BBV0tUUzdpRnNhcEVqTkdzMEFqNktkV2pXWFh2Y053eko4NE9ncUluOVVQR2UxOXVjN3BYNm9fYkI1TXVuaGRzT1hZNThTekFJbjRhZ2xSOVJrcllYVUdpZXAxQWxmMjY1UU56MzlOLWd3QjlEVGxzSXIzbVVhdlpkaE5qZ3cwQk1NV3c?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -434,6 +462,52 @@
    "img_checked": true
   },
   {
+   "id": "b22a6f68d1e4",
+   "lang": "bg",
+   "title": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година",
+   "titles": {
+    "bg": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година"
+   },
+   "summary": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година ✔️ Вижте подробности на Offnews.bg от автор OFFNews ...",
+   "url": "https://offnews.bg/sviat/rusia-shte-potapia-korabi-v-cherno-more-i-po-vreme-na-primirieto-za-ko-880682.html",
+   "source": "OFFNews",
+   "published": "2026-12-16T14:37:00Z",
+   "fetched": "2026-12-17T10:51:19Z",
+   "image": "https://i2.offnews.bg/events/2026/12/17/880682/phppbhkao.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.01p_yzph2EIXWQpeBSMq7g&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c9546a48dbfe",
+   "lang": "ro",
+   "title": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța",
+   "titles": {
+    "ro": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța"
+   },
+   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan organizeaza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-spectacol-de-colinde-si-o-aparitie-spectaculoasa-in-portul-militar-constanta-964416.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-16T14:23:00Z",
+   "fetched": "2026-12-17T10:51:19Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/17/C%C4%82T%C4%82/colindatori(1).jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._3sIPXSVu0e6Km1i4sJ3xA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "10e10bad9c0f",
    "lang": "bg",
    "title": "Румъния превъоръжава защитата на пристанище Констанца",
@@ -629,6 +703,29 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "4522c8babfed",
+   "lang": "bg",
+   "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
+   "titles": {
+    "bg": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHAwaUs3ZzJMbGtPTlM4aUxVZy1QclU5UGFVWmE4U25uU1BHZTQwdEM2ZWdQUmNLOURzV0h2ajllazV4OFNYYnlELVZpZFZUdmZoNlVLb3dzd1RsZ25IbGJsNmpqR1gyZldoSTFQLWNXUkVBZDMtc0VyTUx4c3c1Ync3RkE3TjIxY2NoQ3VYMl9jUU1yZk1PcWxFSF9DX2ZWdkYwY3dMd2FBY1d1MkQyVnJYaGtGUHNf?oc=5",
+   "source": "БТА",
+   "published": "2026-12-16T09:27:00Z",
+   "fetched": "2026-12-17T10:51:19Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -978,6 +1075,10 @@
     {
      "source": "Ziarul de Iași",
      "url": "https://www.ziaruldeiasi.ro/stiri/securitate-militara-sporita-pentru-portul-constanta-seful-fortelor-navale-a-explicat-ce-masuri-au-fost-aplicate--1920028.html"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUtNQ015dTJGLWY4cFNQU3kzZ1dZdzJRVEcxTVFaRmtmWUFXTXJuM0dod0Jwd2FWTWRQeUxuejM5R2pieC1ZZkFBNjU3Sk1saExjcHNlVVZlWnZnZXZ3QnJHWEpVZktYb2N2eEItUFgzQnB2QW85LW9GNXhTQ1I2d3dkcnVGUEdvTWJYMWwxNm5TMk0zV01kVzRwRnUtUFU?oc=5"
     }
    ],
    "img_tried": true,
@@ -10519,106 +10620,6 @@
     "varna"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fadead76d201",
-   "lang": "ro",
-   "title": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
-   "titles": {
-    "ro": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
-    "en": "Update: Ship in danger of sinking after being struck by drones in the Black Sea, off the coast of Constanța",
-    "bg": "Актуализация: Кораб е в опасност от потъване, след като беше ударен от дронове в Черно море, в открито море край пристанището на Констанца"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRm5MNGhUMEVSelMzRkJULTdUSmxwNlIta3hZM0hMSGZZZ2cyd3NsNm1QOTVIOGx0aTJqRzZWVDBOZGVCaXhhSktQRWI2RTVjdm05dG1UejZoNlQ2ZE02U3B4MGhmeHplRmJWbjdNa1lQZnRmLVBWMWYtd1NaRFhVRXNfQTFhanJ2S0kzNzBKSzlFREtLd09PMS0tSlhaWFFkamZQNGlJV0pNZ25nekwzek5WWHp1NXp0RHVpcUFUY0hTa3k0Ykc3OTVLRXZuUQ?oc=5",
-   "source": "ipn.md",
-   "published": "2026-12-05T08:50:16Z",
-   "fetched": "2026-12-08T18:00:17Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "35ae74329d42",
-   "lang": "bg",
-   "title": "Руски дронове поразиха пореден кораб в Черно море",
-   "titles": {
-    "bg": "Руски дронове поразиха пореден кораб в Черно море",
-    "en": "Russian drones have struck yet another ship in the Black Sea",
-    "ro": "Dronele rusești au lovit încă o navă în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2FHcU5uNy1fVmhnZUVQVk5kbzJIc051V0xKM3UtQlhNM2lWeklNUnpDZ3VHem02ZTMwdEd0TlJEcnBEV3g4ckVSM0EyUzVlVlBpb2lFTGR2UlI5QW10Q0taSnVMOFJoYzhUTWlENldIZzBTWlpoVUtOS2Fkanl3WGwwZ0NIeHVuaWtxV3VVaXo?oc=5",
-   "source": "Lupa BG",
-   "published": "2026-12-05T08:43:39Z",
-   "fetched": "2026-12-05T09:00:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1e4d811dc9a0",
-   "lang": "en",
-   "title": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy",
-   "titles": {
-    "en": "Russia Says It Hit Another Cargo Ship Off Odesa as Strikes Rock Kyiv and Cherkasy",
-    "ro": "Rusia afirmă că a lovit o altă navă de marfă în largul Odesei, în timp ce atacurile zguduie Kievul și Cerkasy",
-    "bg": "Русия твърди, че е поразила още един товарен кораб край Одеса, докато удари разтърсват Киев и Черкаси"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkhld3k5akdQdy1oNDQ4VDlNcmhYcmRiemtJYUF5TGpMcVh5QXFYZ3FIYVE4QWJnSGd2cElyMkpDaWpYaDVlaW5VbHdsR3U2SU1EeTgzcjQwUzdhR1RNZUoxQ3k2TDBhQlRpak9paFZTSkVuV1J5MHZ3S3NPakRTaUk4NFJjTndnOUhFdzgtNHlUR1k?oc=5",
-   "source": "The Eastern Herald",
-   "published": "2026-12-05T08:22:12Z",
-   "fetched": "2026-12-05T09:00:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c2bf9833c0f8",
-   "lang": "en",
-   "title": "PH: Protect seafarers amid Black Sea attacks",
-   "titles": {
-    "en": "PH: Protect seafarers amid Black Sea attacks"
-   },
-   "summary": "THE Philippines has called on the international community to take stronger action to protect civilian seafarers, safeguard commercial shipping, and keep global food supply chains open amid persistent ...",
-   "url": "https://www.manilatimes.net/2026/12/06/news/national/ph-protect-seafarers-amid-black-sea-attacks/2484308",
-   "source": "The Manila Times",
-   "published": "2026-12-05T08:11:00Z",
-   "fetched": "2026-12-17T09:54:27Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337907.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
