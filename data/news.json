@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:35:07Z",
+ "updated": "2026-12-17T08:41:42Z",
  "items": [
   {
    "id": "773da383e5eb",
@@ -155,6 +155,30 @@
     "policy",
     "attacks",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "47ab2c3ca7c4",
+   "lang": "bg",
+   "title": "Брюксел потвърди подкрепата си за Украйна и осъди руските атаки в Черно море",
+   "titles": {
+    "bg": "Брюксел потвърди подкрепата си за Украйна и осъди руските атаки в Черно море"
+   },
+   "summary": "Подкрепата за Украйна, продължаващите мирни преговори и руските удари по търговското корабоплаване в Черно море бяха основните теми на последното за годината ...",
+   "url": "https://euronews.bg/news/es-potvardi-podkrepata-si-za-ukrayna-i/",
+   "source": "euronews",
+   "published": "2026-12-16T22:53:00Z",
+   "fetched": "2026-12-17T08:37:28Z",
+   "image": "https://euronews.bg/wp-content/uploads/2026/09/Ursula-von-der-Leyen_AP.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FDb7CrgebrtQkJy-YOYhMQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -1895,6 +1919,31 @@
     "grain"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2c597d634375",
+   "lang": "en",
+   "title": "Maritime security",
+   "titles": {
+    "en": "Maritime security"
+   },
+   "summary": "The EU protects its interests, citizens and values, while addressing security challenges such as attacks on underwater infrastructure, cyberthreats and risks posed by the shadow fleet. The EU is ...",
+   "url": "https://www.consilium.europa.eu/en/policies/maritime-security/",
+   "source": "consilium.europa",
+   "published": "2026-12-14T16:00:00Z",
+   "fetched": "2026-12-17T08:37:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10571,62 +10620,6 @@
     "varna"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0b9322c1e884",
-   "lang": "en",
-   "title": "Ukraine farm exports at half the needed level amid Black Sea attacks",
-   "titles": {
-    "en": "Ukraine farm exports at half the needed level amid Black Sea attacks",
-    "ro": "Exporturile agricole ale Ucrainei se situează la jumătate din nivelul necesar, pe fondul atacurilor din Marea Neagră",
-    "bg": "Износът на селскостопанска продукция от Украйна е наполовина по-малък от необходимото на фона на атаките в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajBQM2lhb0QtajBtbXBJQWt0V2FRMVo2Y1RxUlBzN0Q2b3ctWEdoWDk0YXRMdHNwME03Y0hsbkl0Z3pHQ3hrbXU5dm9HYlJZVXNDenJwem5aMjR4ZE9FeFJ1amJhcldpbjFOYVhyREFoWl9HZjZiZDlMZERLempsN19lV0dvOWl6WkpZYXhxNXM2Z3M?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-04T23:27:02Z",
-   "fetched": "2026-12-05T00:00:05Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ffdf193ae034",
-   "lang": "en",
-   "title": "Romania has proposed establishing a transport corridor to Odesa",
-   "titles": {
-    "en": "Romania has proposed establishing a transport corridor to Odesa",
-    "ro": "România a propus crearea unui coridor de transport către Odesa",
-    "bg": "Румъния предложи създаването на транспортен коридор до Одеса"
-   },
-   "summary": "Romania is considering the possibility of establishing a Constanta–Tulcea–Odessa transport corridor, which is intended to strengthen logistical links between Black Sea ports.",
-   "url": "https://intent.press/en/news/world/2026/romania-has-proposed-establishing-a-transport-corridor-to-odesa/",
-   "source": "Intent",
-   "published": "2026-12-04T23:27:00Z",
-   "fetched": "2026-12-05T17:55:11Z",
-   "image": "https://cdn.intent.press/cache/a4/6a/a46ad66894e47c86c001eee4877ba16e.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.93TU3ESMRWXIaRzgmBAWVg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa",
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3424844/"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
