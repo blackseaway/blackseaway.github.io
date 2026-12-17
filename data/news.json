@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:47:01Z",
+ "updated": "2026-12-17T18:55:28Z",
  "items": [
   {
    "id": "9729328aa3df",
@@ -19,7 +19,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTdrY2ZtdmtNbElJc2FRbHdpb0RLY0EyRkt1Tnpqd0h3VWVmR0xaSTNkUE9GQVVNMFZnQU82eDdfUWJtYlZENEhsdjJLT2lfN1NSSG1VZktpZ19Qa1lXZ25KMzBCQkJzU1JtZVNwQVlLeGViMGFKMzI4ajBfSUFLc0IxN1RwbUM5dEE2bzRwcHIyanN1NktSazRn?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -42,6 +47,29 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a4bdd058a89c",
+   "lang": "ro",
+   "title": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român",
+   "titles": {
+    "ro": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY0NFaFlDakMwWVFFTk9YTWxQMzVwc0h3dVlhVjhJNVZtSF9wRVFIN2tZeEZIYjhUOVJFWFQtNHpla281ZzRsWTJMR2tiLTRMdC15SjgxWVpGdDBsLVM2bkFpdE5aTU9BNVVfS05DU3p2LUZwbTdmMW9EdjBLS2VPdGRjTUhvM191Yk84MVJKcTc3VUZFMk1qalV5bzZ5SGhMeGwxYmplSm96cl9tS2Nnc0tPWE4zMFRqcG5iaG9wUzZHa0JVN3NCeHpZZ2RDVTdTS1NSVWFHRQ?oc=5",
+   "source": "Partid AUR",
+   "published": "2026-12-17T16:29:27Z",
+   "fetched": "2026-12-17T18:51:50Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -671,6 +699,60 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "cda5281a27da",
+   "lang": "en",
+   "title": "Estonia warns Russia of risk of shipping shutdown",
+   "titles": {
+    "en": "Estonia warns Russia of risk of shipping shutdown"
+   },
+   "summary": "Tallinn said that in the event of a Russian attack on an EU or NATO member state, the Baltic Sea and the Gulf of Finland could be closed to Russian ships ...",
+   "url": "https://fakti.bg/en/world/1112412-estonia-warns-russia-of-risk-of-shipping-shutdown",
+   "source": "Fakti.bg",
+   "published": "2026-12-16T21:56:00Z",
+   "fetched": "2026-12-17T18:51:50Z",
+   "image": "https://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland",
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1a29a308acac",
+   "lang": "bg",
+   "title": "Естония предупреди Русия за риск от спиране на корабоплаването",
+   "titles": {
+    "bg": "Естония предупреди Русия за риск от спиране на корабоплаването"
+   },
+   "summary": "Талин заяви, че при руска атака срещу държава от ЕС или НАТО Балтийско море и Финският залив могат да бъдат затворени за руски кораби ...",
+   "url": "https://fakti.bg/world/1112412-estonia-predupredi-rusia-za-risk-ot-spirane-na-koraboplavaneto",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-16T21:56:00Z",
+   "fetched": "2026-12-17T18:51:50Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/abd/estonia-predupredi-rusia-za-risk-ot-spirane-na-koraboplavaneto-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland",
+    "baltic"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -2108,7 +2190,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10409,89 +10496,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f21e9a3d47a3",
-   "lang": "ro",
-   "title": "Acasă • Economie • România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Portul Constanța, în centrul oportunităților comerciale",
-   "titles": {
-    "ro": "Acasă • Economie • România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Portul Constanța, în centrul oportunităților comerciale",
-    "en": "Home • Economy • Romania could become a key gateway for the Middle Corridor in Europe. The Port of Constanța: at the heart of commercial opportunities",
-    "bg": "Начало • Икономика • Румъния може да се превърне във важен пункт за достъп на „Средния коридор“ към Европа. Пристанището в Констанца – център на търговските възможности"
-   },
-   "summary": "România ar putea deveni un punct important de acces al Coridorului Mijlociu în Europa. Clara Volintiru indică Portul Constanța drept o oportunitate pentru comerț și investiții.",
-   "url": "https://economedia.ro/romania-ar-putea-deveni-un-punct-important-de-acces-al-coridorului-mijlociu-in-europa-portul-constanta-in-centrul-oportunitatilor-comerciale.html",
-   "source": "Economedia.ro",
-   "published": "2026-12-06T16:57:00Z",
-   "fetched": "2026-12-07T13:30:00Z",
-   "image": "https://www.economedia.ro/wp-content/uploads/2025/02/portul-constanta.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TPrUrK08Nclmm4J8oa2CHg&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/digieconomic/financiar/romania-pozitie-strategica-pe-coridorul-mijlociu-portul-constanta-poate-deveni-poarta-de-acces-a-rutei-in-europa-130179"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "eb6e218e5218",
-   "lang": "ro",
-   "title": "Rusia atacă un transport de arme ucrainene în Marea Neagră; centrala nucleară din Zaporijia a fost restabilită.",
-   "titles": {
-    "ro": "Rusia atacă un transport de arme ucrainene în Marea Neagră; centrala nucleară din Zaporijia a fost restabilită.",
-    "en": "Russia attacks a Ukrainian arms convoy in the Black Sea; power has been restored to the Zaporizhzhia nuclear power station.",
-    "bg": "Русия атакува украински транспортен кораб с оръжие в Черно море; работата на атомната електроцентрала в Запорожие е възстановена."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3F3ZU1KNFVUeWE4ak8xMHkyZHFUT01tODNubS13bzlWTDlQYnEtRnZpT0FjQnVWQm5Na1lIdEZPVWd5QVdMRDI1T2g4Y3E1Mmhod3JjZHNTbGhUMEJuZ2NIb0JId2FtS2plcHI3M3NmdExxMWY2aGZDSVAzTmNHN0pkclpWN2x0NlpUODhzbUtSeFY1MGZJZ2l6cWlETWEwUG5uam03UloyQnREdXM0NFRBdERYYkd0QUpjN2xLZlowNnZVSDNfcndPS2JQbjhhWUlqNDBmNTQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-06T16:01:31Z",
-   "fetched": "2026-12-06T16:56:27Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4b0d46abb0a5",
-   "lang": "ro",
-   "title": "Dezvoltarea Portului Constanța intră în coordonarea Cancelariei Prim-Ministrului. Cine face parte din organism și care sunt obiectivele (DOCUMENT)",
-   "titles": {
-    "ro": "Dezvoltarea Portului Constanța intră în coordonarea Cancelariei Prim-Ministrului. Cine face parte din organism și care sunt obiectivele (DOCUMENT)",
-    "en": "The development of the Port of Constanța is now being co-ordinated by the Prime Minister’s Office. Who are the members of the body and what are its objectives? (DOCUMENT)",
-    "bg": "Развитието на пристанището в Констанца се координира от канцеларията на министър-председателя. Кои са членовете на този орган и какви са целите му (ДОКУМЕНТ)"
-   },
-   "summary": "Un nou organism consultativ la nivel inalt, coordonat direct de la nivelul Cancelariei Prim-Ministrului, a fost constituit oficial pentru a gestiona strategia de extindere si modernizare a Portului ..",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/dezvoltarea-portului-constanta-intra-in-coordonarea-cancelariei-prim-ministrului-cine-face-parte-din-organism-si-care-sunt-obiectivele-document-963136.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-06T15:52:00Z",
-   "fetched": "2026-12-07T13:30:00Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/11/28/port.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.n5MIcTOY85Mo1WGvDCdKuw&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
