@@ -377,3 +377,4 @@ td.nowrap { white-space: nowrap; }
 
 /* a few lines of text under the lead news headline */
 .story-summary.lead-text { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.editor-photo { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block; margin: 8px 0 16px; }
