@@ -374,3 +374,6 @@ td.nowrap { white-space: nowrap; }
 .columns.solo ol.latest { columns: 2; column-gap: 40px; }
 .columns.solo ol.latest li { break-inside: avoid; }
 @media (max-width: 700px) { .columns.solo ol.latest { columns: 1; } }
+
+/* a few lines of text under the lead news headline */
+.story-summary.lead-text { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

@@ -25,6 +25,7 @@
   {% if n.image %}<a class="story-img" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url(n.image) if n.image.startswith('media/') else n.image }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{{ url('assets/logo-wide.jpg') }}'"></a>{% else %}<a class="story-img" href="{{ n.url }}" target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true"><img src="{{ url('assets/logo-wide.jpg') }}" alt="" {% if not lead %}loading="lazy"{% endif %} decoding="async"></a>{% endif %}
   {{ kicker(n, t) }}
   <h3><a href="{{ n.url }}" data-goatcounter-click="out: {{ n.source }}" data-goatcounter-title="{{ n.title }}" target="_blank" rel="noopener nofollow" lang="{{ n.shown_lang }}">{{ n.title }}</a></h3>
+  {% if lead and n.summary %}<p class="story-summary lead-text" lang="{{ n.orig_lang }}">{{ n.summary }}</p>{% endif %}
   {{ meta(n, t, lang) }}
 </article>
 {%- endmacro %}
