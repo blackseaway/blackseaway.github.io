@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:28:52Z",
+ "updated": "2026-12-17T14:58:37Z",
  "items": [
   {
    "id": "e50bd854ae6b",
@@ -210,6 +210,53 @@
    "img_checked": true
   },
   {
+   "id": "a89dbdb6ab41",
+   "lang": "en",
+   "title": "Germany could board uncooperative vessels in Russian shadow fleet crackdown, minister says",
+   "titles": {
+    "en": "Germany could board uncooperative vessels in Russian shadow fleet crackdown, minister says"
+   },
+   "summary": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to ​step up action against Russia's shadow fleet, ‌Interior Minister Alexander Dobrindt said on Thursday.",
+   "url": "https://www.reuters.com/world/germany-could-board-uncooperative-vessels-russian-shadow-fleet-crackdown-2026-12-17/",
+   "source": "Reuters",
+   "published": "2026-12-17T06:33:00Z",
+   "fetched": "2026-12-17T14:54:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7b4b07aea477",
+   "lang": "ro",
+   "title": "Kremlinul anunță că nu oprește atacurile la Marea Neagră în perioada armistițiilor de Crăciun și Anul Nou. Putin și Zelenski ar fi fost de acord cu încetarea focului",
+   "titles": {
+    "ro": "Kremlinul anunță că nu oprește atacurile la Marea Neagră în perioada armistițiilor de Crăciun și Anul Nou. Putin și Zelenski ar fi fost de acord cu încetarea focului"
+   },
+   "summary": "Rusia precizează că armistițiile de Crăciun și Anul Nou convenite cu Ucraina nu vizează și Marea Neagră, iar Kremlinul susține că nu au avut loc discuții concrete privind încetarea ostilităților în ac ...",
+   "url": "https://ziare.com/razboi-ucraina/atacuri-marea-neagra-armistitii-craciun-anul-nou-2054285",
+   "source": "Ziare.com",
+   "published": "2026-12-17T06:27:00Z",
+   "fetched": "2026-12-17T14:54:32Z",
+   "image": "https://s1.ziareromania.ro/?mmid=5e48556b33d009cc1d",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-8fOkAVDkdmbdB5dHpBsTg&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "9af910f7be10",
    "lang": "en",
    "title": "ShipVet: AI, human judgement and the shadow fleet",
@@ -346,6 +393,29 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a025f24f575e",
+   "lang": "bg",
+   "title": "Армията получи право да стреля по опасни дронове, но не и в икономическата зона на Черно море",
+   "titles": {
+    "bg": "Армията получи право да стреля по опасни дронове, но не и в икономическата зона на Черно море"
+   },
+   "summary": "Парламентът промени правилата за военната служба, увеличи прага за оръжейни сделки и разреши строителство върху имоти на Министерството на отбраната ...",
+   "url": "https://bgvoice.com/armiiata-poluchi-pravo-da-strelia-po-opasni-dronove-no-ne-i-v-ikonomicheskata-zona-na-cherno-more",
+   "source": "bgvoice",
+   "published": "2026-12-17T01:23:00Z",
+   "fetched": "2026-12-17T14:54:32Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/bulphoto702207693bda683fdc1img20251212110318_179701809291-1200w.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.aJaFjr3E36LxPBn3Z0qmZQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10489,98 +10559,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3ede578bfa89",
-   "lang": "ro",
-   "title": "Misiune de evacuare medicală în rada Portului Constanța. Nava SAR ARTEMIS intervine pentru preluarea unui pacient de la bordul unei nave",
-   "titles": {
-    "ro": "Misiune de evacuare medicală în rada Portului Constanța. Nava SAR ARTEMIS intervine pentru preluarea unui pacient de la bordul unei nave",
-    "en": "Medical evacuation mission in the harbour of Constanța. The SAR ARTEMIS vessel is responding to pick up a patient from aboard a ship",
-    "bg": "Медицинска евакуационна мисия в акваторията на пристанището в Констанца. Корабът SAR ARTEMIS се намесва, за да поеме пациент от борда на друг кораб"
-   },
-   "summary": "Agenția Română de Salvare a Vieții Omenești pe Mare (ARSVOM) desfășoară, duminică dimineață, 6 decembrie, o misiune de evacuare medicală (Medevac) pentru preluarea unui pacient aflat la bordul navei K ...",
-   "url": "https://www.ctnews.ro/misiune-de-evacuare-medicala-in-rada-portului-constanta-nava-sar-artemis-intervine-pentru-preluarea-unui-pacient-de-la-bordul-unei-nave/",
-   "source": "ctnews",
-   "published": "2026-12-05T16:01:00Z",
-   "fetched": "2026-12-06T10:59:07Z",
-   "image": "https://www.ctnews.ro/wp-content/uploads/2026/12/SAR-Artemis.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "radioconstanta",
-     "url": "https://www.radioconstanta.ro/2026/12/06/misiune-medevac-pe-marea-neagra-nava-sar-artemis-a-plecat-in-larg-pentru-a-prelua-un-pacient-de-pe-o-nava-ancorata-in-portul-constanta/"
-    },
-    {
-     "source": "FocusPress",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzJVWHJZWk85VURyV1U3ZlJkSUlIUGRyZ1lZLUxNNUNEbWMtRUJpWlFUXzNlaW5sM2NUSUJIMzg2dF9WZVRPc1VCQ09fWGZQMTRRTks3QmVySE9Ib3U3MUFJeTF5ZW9tdmVIWk13dkZBODNXTXE5cEREeFpTNVBPQmVMRnBMaGxfSFZicjRPUmZVdjZkbnY5OElVb1Z5SjJTaEFtU3NOa3BIS2J2X3lIMm1KQXBoT01UZ1B0al90WXBKcDQ0amRuU3ZEdnZHVzZCSUJqeGRudGhGSWctOUtF?oc=5"
-    },
-    {
-     "source": "Radio Constanța",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcGxsMGxjZFJYQ2lsRUFWNW8xRzJTemhEc0tBaEl3dktFWHp1M3FfSENlS01sREFEMkE2NFpqbGdwYUFQOVAzeUpfa2FzUEtXMHRDSm44Wm15dUwyb2RSR3F2M1VuUkRVV2xVQ3VQYUljVzJhU0ZmUjltOXQ5WjBzQ0lfc2UxRDBTNHV3ajhkVXNkQ3lDV2NKQnJUaFVzNE1hRERDXzFsM1RpUFc5NnhzMXA5cFZiYTFFOFZQaFRxN0tUUk5UUG9RZFF3a1Z2cnRjbDRQeEhDbnVJSHgtdWk5VnVRWXdtemhZbjVEamlrQlU0dnlUdFppZGNVX3ppVDRfRUdkSFc0WQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a759019970c7",
-   "lang": "ro",
-   "title": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
-   "titles": {
-    "ro": "15 Noiembrie 2026 - Pericol de securitate în Marea Neagră. Luca Niculescu: „A fost încălcat dreptul internațional”",
-    "en": "15 November 2026 – Security threat in the Black Sea. Luca Niculescu: “International law has been breached”",
-    "bg": "15 ноември 2026 г. – Заплаха за сигурността в Черно море. Лука Никулеску: „Беше нарушено международното право“"
-   },
-   "summary": "Premierul Luca Niculescu afirmă că securitatea maritimă în Marea Neagră a fost pusă în pericol încă o dată, după ce trei nave comerciale au fost lovite de drone, în largul localității ...",
-   "url": "https://ziare.com/cautare/discutie-cu-dania-2026-pag302",
-   "source": "Ziare.com",
-   "published": "2026-12-05T15:50:00Z",
-   "fetched": "2026-12-06T10:59:07Z",
-   "image": "https://www.bing.com/th?id=ONUT.XqKxMYLcvackvVOLUgMflA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XqKxMYLcvackvVOLUgMflA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d11518fb7e3e",
-   "lang": "en",
-   "title": "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million",
-   "titles": {
-    "en": "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million",
-    "ro": "Întârzierile petrolierelor din strâmtorile turcești au ajuns la 12 zile, iar costurile de așteptare se ridică la 3 milioane de dolari",
-    "bg": "Забавянията на танкерите в турските проливи достигнаха 12 дни, като разходите за изчакване възлизат на 3 милиона долара"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSEQybDd5THZjZU5KcE9KdC1EWmxjZzJaWkI5UzB1MnoxOUpOeVhNbDFpSnFnOVhHNXRyM2VHcV9SM2ZaQnFMbUVDcDlzZnhfdi1QVHlnQUZkSHI5TENINURnUjNQSkQxbHMxRWpTR1pHU1Fzd05kdXo4TEQ2NjBrNXN0ZlE2WHBNX1E?oc=5",
-   "source": "The Eastern Herald",
-   "published": "2026-12-05T15:28:44Z",
-   "fetched": "2026-12-05T15:54:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy",
-    "prices"
-   ],
-   "places": [
-    "bosphorus"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]

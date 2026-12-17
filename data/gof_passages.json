@@ -4068,6 +4068,15 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-17T14:57:55Z",
+   "dir": "in",
+   "mmsi": "636015498",
+   "imo": "9611905",
+   "name": "NIREAS",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
