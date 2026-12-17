@@ -308,6 +308,31 @@ def home_layout(items: list[dict], lang: str | None = None) -> dict:
     return {"featured": featured, "sections": sections, "latest": latest}
 
 
+def curated_news(items: list[dict], lang: str, core: list[str], per_day: int = 3) -> list[dict]:
+    """Editor's cut: only the few most important external stories of each day (Kyiv time).
+
+    A story qualifies for a language page only if its headline exists in that language
+    (FI/ET/LT fall back to English), so pages no longer mix languages."""
+    def has_title(i):
+        if i["lang"] == lang or lang in i["titles"]:
+            return True
+        return lang not in core and (i["lang"] == "en" or "en" in i["titles"])
+
+    def weight(i):
+        return (max([PRIORITY.get(t, 0) for t in i["topics"]] or [0]) + 0.5 * len(i["places"][:2])
+                + 1.0 * min(len(i.get("also", [])), 3) + (1 if i.get("image") else 0))
+    kyiv = dt.timezone(dt.timedelta(hours=2))
+    by_day: dict = {}
+    for i in items:
+        if has_title(i):
+            by_day.setdefault(parse_iso(i["published"]).astimezone(kyiv).date(), []).append(i)
+    out = []
+    for day in sorted(by_day, reverse=True):
+        out += sorted(sorted(by_day[day], key=weight, reverse=True)[:per_day],
+                      key=lambda i: i["published"], reverse=True)
+    return out
+
+
 def compute_counters(items: list[dict]) -> dict:
     now = now_utc()
 
@@ -563,18 +588,22 @@ def build():
 
     for lang in cfg["languages"]:
         nv = [news_view(i, lang) for i in items]
+        per_day = int(cfg["news"].get("curated_per_day", 3))
+        cut = curated_news(items, lang, cfg.get("core_languages", ["en"]), per_day)
+        cut_v = [news_view(i, lang) for i in cut]
         common_ctx = dict(news_updated=news.get("updated"), place_names={p["id"]: p["names"][lang]
                                                                          for p in sources["places"]})
-        hl = home_layout(items, lang)
+        # home page: our articles first, then only the editor's cut of external news
+        hl = {"featured": cut[:per_day], "sections": [], "latest": cut[per_day:per_day + 9]}
         view = lambda lst: [news_view(i, lang) for i in lst]  # noqa: E731
         pinned = next((p for p in posts if p["pinned"] and p.get("image")), None)
-        render("home.html", "index.html", lang, news=nv[:24], pinned=pinned, pin_ext=pin_ext,
+        render("home.html", "index.html", lang, news=cut_v[:24], pinned=pinned, pin_ext=pin_ext,
                featured=view(hl["featured"]), latest=view(hl["latest"]),
                sections=[{"key": sct["key"], "items": view(sct["items"])} for sct in hl["sections"]], posts=posts[:8],
                indicators=[indicator_view(i, lang) for i in indicators][:4], stats=stats,
                ports=[dict(p, latest=[news_view(i, lang) for i in p["latest"]]) for p in ports],
                counters=counters, safety=safety, weather=weather, hubs=hubs, **common_ctx)
-        render("news.html", "news.html", lang, news=nv, topics=list(sources["topics"].keys()), **common_ctx)
+        render("news.html", "news.html", lang, news=cut_v, topics=list(sources["topics"].keys()), **common_ctx)
         render("contact.html", "contact.html", lang, **common_ctx)
         render("thanks.html", "thanks.html", lang, **common_ctx)
         render("stats.html", "stats.html", lang, stats=stats, ports=ports, safety=safety,

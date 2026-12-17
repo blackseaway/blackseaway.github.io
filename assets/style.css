@@ -368,3 +368,9 @@ td.nowrap { white-space: nowrap; }
 .rss-list, .plain-links { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .media-card a.chip { text-decoration: none; display: inline-block; }
 @media (max-width: 860px) { .media-grid { grid-template-columns: 1fr; } }
+
+/* home page without topic sections: the latest-news list runs full width in two columns */
+.columns.solo { grid-template-columns: 1fr; }
+.columns.solo ol.latest { columns: 2; column-gap: 40px; }
+.columns.solo ol.latest li { break-inside: avoid; }
+@media (max-width: 700px) { .columns.solo ol.latest { columns: 1; } }

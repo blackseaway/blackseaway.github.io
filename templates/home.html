@@ -47,15 +47,15 @@
   </section>
   {% endif %}
 
-  <div class="columns">
-    <div class="col-main">
+  <div class="columns{% if not sections %} solo{% endif %}">
+    {% if sections %}<div class="col-main">
       {% for sec in sections %}
       <section class="section">
         <h2 class="section-title"><a href="{{ url(lang ~ '/news.html') }}?topic={{ sec.key }}">{{ t.topics[sec.key] }}</a></h2>
         <ul class="news-list">{% for n in sec['items'] %}{{ m.news_item(n, t, lang, place_names, true) }}{% endfor %}</ul>
       </section>
       {% endfor %}
-    </div>
+    </div>{% endif %}
 
     <aside class="col-side">
       <section class="section">
