@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T05:53:19Z",
+ "updated": "2026-12-17T06:17:54Z",
  "items": [
+  {
+   "id": "00e5861965ac",
+   "lang": "bg",
+   "title": "Москва: Поразихме кораб край Одеса - Maritime.bg",
+   "titles": {
+    "bg": "Москва: Поразихме кораб край Одеса - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85cnRRcWZmMm1oOVNXS2ZNOEFlUDhfQVFjTUlWMW1fcFFQUnpBUHFKcFVPYmFfQ1p6SUhlT09lNTQwNndlcnc?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-17T06:00:05Z",
+   "fetched": "2026-12-17T06:13:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9f38819ed544",
    "lang": "bg",
@@ -45,27 +68,6 @@
    "places": [
     "constanta"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4a3b7fef71cb",
-   "lang": "bg",
-   "title": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море и призовава Русия да осигури безопасно преминаване",
-   "titles": {
-    "bg": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море и призовава Русия да осигури безопасно преминаване"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzdoOVNFQ2ltaVNQcTZfMFVkdVdfaFVsNG9venl6X2Z4a0NaUkJQamdOY0Jvc1NXMFQzQ2o0enl3NksxeEw1VXpTOTBYTk5hQi10OERycFZXSS1FZnh1REhMeFVpMHFMdEJQa09EczZQMk1IaVJrNDF1OWxEYUdXSHd4WTNsWERLUURvTkVVRUdibUxZaFE4WW1TWTVIazBNQ2hDV3N1RG5tb29FYmlBZGYyX0puVFZ4RThIUUZn?oc=5",
-   "source": "БТА",
-   "published": "2026-12-16T23:03:28Z",
-   "fetched": "2026-12-16T23:40:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -224,6 +226,29 @@
    "img_checked": true
   },
   {
+   "id": "34b6e68b7363",
+   "lang": "en",
+   "title": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores",
+   "titles": {
+    "en": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores"
+   },
+   "summary": "A bulker that was seriously damaged by a drone strike in the Black Sea has drifted aground off the coast of Turkey, the latest in a string of ...",
+   "url": "https://maritime-executive.com/article/another-drone-damaged-cargo-ship-drifts-aground-on-turkish-shores",
+   "source": "The Maritime Executive",
+   "published": "2026-12-16T12:41:00Z",
+   "fetched": "2026-12-17T06:13:43Z",
+   "image": "https://maritime-executive.com/media/images/article/1797486606_6b23780e7113d.jfif",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e70299ddb7bd",
    "lang": "ro",
    "title": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase",
@@ -317,6 +342,58 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "718e14dbd575",
+   "lang": "bg",
+   "title": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "Европейският съвет осъжда нападенията срещу търговски кораби в Черно море"
+   },
+   "summary": "Дарик радио - предаване на живо! Европейският съвет прие заключения, в които осъжда продължаващите руски нападения срещу търговското корабоплаване в Черно море, включително в близост до румънските и б ...",
+   "url": "https://darik.bg/evropeiskiat-savet-osazda-napadeniata-srestu-targovski-korabi-v-cherno-more~556219.html",
+   "source": "darik",
+   "published": "2026-12-16T09:42:00Z",
+   "fetched": "2026-12-17T06:13:43Z",
+   "image": "https://darik.bg/media/834/gettyimages-2299743443-1~1.og.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fvdD-jmGPjU1C0bhNSKxmg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzdoOVNFQ2ltaVNQcTZfMFVkdVdfaFVsNG9venl6X2Z4a0NaUkJQamdOY0Jvc1NXMFQzQ2o0enl3NksxeEw1VXpTOTBYTk5hQi10OERycFZXSS1FZnh1REhMeFVpMHFMdEJQa09EczZQMk1IaVJrNDF1OWxEYUdXSHd4WTNsWERLUURvTkVVRUdibUxZaFE4WW1TWTVIazBNQ2hDV3N1RG5tb29FYmlBZGYyX0puVFZ4RThIUUZn?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9251e3e7d274",
+   "lang": "ro",
+   "title": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România",
+   "titles": {
+    "ro": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România"
+   },
+   "summary": "Ucrainenii caută tot mai multe variante pentru transportul cerealelor: Vor să transporte masiv prin România, dar există o problemă tehnică (deocamdată) ...",
+   "url": "https://www.stiripesurse.ro/dupa-ce-au-provocat-o-scadere-abrupta-in-portul-constanta-acum-ucrainenii-au-pus-ochii-pe-calea-ferata-din-romania_3945377",
+   "source": "Stiri pe surse",
+   "published": "2026-12-16T09:40:00Z",
+   "fetched": "2026-12-17T06:13:43Z",
+   "image": "https://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
+   "topics": [
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -5832,6 +5909,10 @@
     {
      "source": "Marine Insight",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhDVU1xTklKMDJCa3BhcXpoOEZCS0Z3aTZzZ3NkRzEzdUl0WlJkdFBSUzJSalh2d29tdWFqZFd5SnZleEFDdDJCUWJSVDFlZFNpLS1tQWRJd25aZWNzSzBJZmE4ckJnSWgxZXY5QTdoZ1pTeWMxUTZ2TjJJMkhqT0NIZjhjcVlpdWJ3aXZadHNLbzY1ekNOUDJ4V1hRcnB2bUJGVVlFZDR5UQ?oc=5"
+    },
+    {
+     "source": "MarineLink",
+     "url": "https://www.marinelink.com/news/romanian-port-purchases-four-triton-544972"
     }
    ],
    "img_checked": true
@@ -10555,80 +10636,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fefdf27d633f",
-   "lang": "bg",
-   "title": "Външният министър с ключови послания в Катар за корабите в Черно море",
-   "titles": {
-    "bg": "Външният министър с ключови послания в Катар за корабите в Черно море",
-    "en": "Foreign Minister delivers key messages in Qatar regarding the ships in the Black Sea",
-    "ro": "Ministrul de externe a transmis mesaje importante în Qatar cu privire la navele din Marea Neagră"
-   },
-   "summary": "Сигурността на морската търговия започва със защитата на цивилните екипажи и свободата на корабоплаването, каза Велислава Петрова ...",
-   "url": "https://www.standartnews.com/balgariya-politika/vanshniyat-ministar-s-klyuchovi-poslaniya-v-katar-za-korabite-v-cherno-more-655455.html",
-   "source": "Стандарт Нюз",
-   "published": "2026-12-04T20:20:00Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "https://cdn.standartnews.com/media/496631/conversions/katar2-og.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.HPGjQ-qfw9Obf0kWWRagyA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "18ea7b1987b7",
-   "lang": "bg",
-   "title": "Русия е поразила в Черно море товарен кораб",
-   "titles": {
-    "bg": "Русия е поразила в Черно море товарен кораб"
-   },
-   "summary": "Булфото, илюстративна Министерството на отбраната на Русия съобщи днес, че силите му са нанесли удар в Черно море по кораб, за който твърди, че превозва стоки за украинската армия, като това е станала ...",
-   "url": "https://petel.bg/Rusiya-e-porazila-v-CHerno-more-tovaren-korab__681166",
-   "source": "Petel.bg",
-   "published": "2026-12-04T20:05:00Z",
-   "fetched": "2026-12-10T10:13:01Z",
-   "image": "https://static.petel.bg/resources/2026/12/05/medium_strelba_korab_Bulfoto.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._tRn-TMWqLjIVH5ojjNPpA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ae52dbbff09a",
-   "lang": "ro",
-   "title": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
-   "titles": {
-    "ro": "Povești din Dobrogea | De la investigațiile din Portul Constanța, la romane polițiste și cărți pentru copii: parcursul scriitorului constănțean Florin Alexandru",
-    "en": "Stories from Dobrogea | From investigations in the Port of Constanța to crime novels and children’s books: the journey of Constanța-based writer Florin Alexandru",
-    "bg": "Истории от Добруджа | От разследванията в пристанището на Констанца до криминални романи и детски книги: творческият път на писателя от Констанца Флорин Александру"
-   },
-   "summary": "De la investigațiile din Portul Constanța la literatura polițistă și pentru copii: parcursul scriitorului constănțean Florin Alexandru, cel care în preajma Crăciunului va lansa o nouă carte! Despre ac ...",
-   "url": "https://www.radioconstanta.ro/2026/12/05/povesti-din-dobrogea-de-la-investigatiile-din-portul-constanta-la-romane-politiste-si-carti-pentru-copii-parcursul-scriitorului-constantean-florin-alexandru/",
-   "source": "radioconstanta",
-   "published": "2026-12-04T20:04:00Z",
-   "fetched": "2026-12-05T16:57:27Z",
-   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-18.23.54.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5JdSyObmUxsEr65NQ6gFIw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
