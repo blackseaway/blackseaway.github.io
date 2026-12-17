@@ -3,6 +3,7 @@ title: "EU's 22nd sanctions package hits Russia's shadow fleet: 74 new ships, ma
 date: 2026-12-17
 summary: "The EU's 22nd sanctions package adds 74 vessels to the shadow fleet blacklist, bringing the total to 735, and for the first time lists five Russian tanker captains by name, together with ship managers, a Dubai charterer and two insurers. From 19 March 2027 the port and services ban also covers any oil or LNG tanker insured in Russia."
 author: Black Sea Way newsroom
+image: assets/uploads/2026-12-17-eu-22nd-sanctions-shadow-fleet-cartoon.jpg
 kind: news
 draft: false
 ---
