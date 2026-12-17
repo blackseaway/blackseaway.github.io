@@ -3331,6 +3331,20 @@
    "lat": 59.5573,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002338-1797483359",
+   "type": "ENTRY_RED",
+   "t": "2026-12-17T04:56:53Z",
+   "mmsi": "667002338",
+   "imo": "9248849",
+   "name": "SILVERA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2399,
+   "lat": 59.5579,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~6 h",
+   "alert": true
   }
  ]
 }
