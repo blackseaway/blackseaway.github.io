@@ -1,13 +1,13 @@
 ---
 title: "EU's 22nd sanctions package hits Russia's shadow fleet: 74 new ships, managers, insurers and five captains"
 date: 2026-12-17
-summary: "The EU's 22nd sanctions package adds 74 vessels to the shadow fleet blacklist, bringing the total to 735, and for the first time lists five Russian tanker captains by name, together with ship managers, a Dubai charterer and two insurers. From 19 March 2027 the port and services ban also covers any oil or LNG tanker insured in Russia."
+summary: "The EU's 22nd sanctions package adds 74 vessels to the shadow fleet blacklist, bringing the total to 735, and lists five Russian tanker captains by name, together with ship managers, a Dubai charterer and two insurers. From 19 March 2027 the port and services ban also covers any oil or LNG tanker insured in Russia."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-17-eu-22nd-sanctions-shadow-fleet-cartoon.jpg
 kind: news
 draft: false
 ---
-The European Union has adopted and published its 22nd package of sanctions against Russia. It widens the pressure on the whole infrastructure of the shadow fleet: the tankers themselves, the companies that manage them, their insurers and, for the first time, their captains. The measures are set out in Council Regulation (EU) [2026/2846](https://eur-lex.europa.eu/eli/reg/2026/2846/oj) and Implementing Regulation (EU) [2026/2829](https://eur-lex.europa.eu/eli/reg_impl/2026/2829/oj) of 17 December 2026.
+The European Union has adopted and published its 22nd package of sanctions against Russia. It widens the pressure on the whole infrastructure of the shadow fleet: the tankers themselves, the companies that manage them, their insurers and their captains. The measures are set out in Council Regulation (EU) [2026/2846](https://eur-lex.europa.eu/eli/reg/2026/2846/oj) and Implementing Regulation (EU) [2026/2829](https://eur-lex.europa.eu/eli/reg_impl/2026/2829/oj) of 17 December 2026.
 
 Another 74 ships have been added to the blacklist, while 11 have been removed. This brings the number of shadow fleet vessels under EU sanctions to 735. The new shipping bans apply from 18 December 2026. Sanctions against companies and individuals took effect on the day of publication, 17 December.
 
