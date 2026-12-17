@@ -3429,6 +3429,20 @@
    "lat": 59.9033,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-636017134-20804",
+   "type": "COURSE_RU",
+   "t": "2026-12-17T13:03:16Z",
+   "mmsi": "636017134",
+   "imo": "9437684",
+   "name": "CHRYSALIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0071,
+   "lat": 59.8597,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

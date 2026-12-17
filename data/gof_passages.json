@@ -4029,6 +4029,32 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-17T13:01:39Z",
+   "dir": "out",
+   "mmsi": "538008785",
+   "imo": "9302592",
+   "name": "NEROLI",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-17T13:01:43Z",
+   "dir": "out",
+   "mmsi": "273611350",
+   "imo": "9319583",
+   "name": "NOVIK ANNA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
