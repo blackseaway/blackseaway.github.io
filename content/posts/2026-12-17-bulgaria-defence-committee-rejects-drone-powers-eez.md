@@ -5,7 +5,7 @@ summary: "Bulgaria's parliamentary defence committee has rejected opposition pro
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-16-telegram-ship-spotters-map.jpg
 kind: news
-draft: true
+draft: false
 ---
 Bulgaria's parliamentary defence committee on 15 December rejected proposals to allow the armed forces to neutralise air and sea drones in the country's exclusive economic zone (EEZ) in the Black Sea ([DUNAVMOST, citing BTA and BNR](https://www.dunavmost.com/novini/komisiyata-po-otbrana-ne-razreshi-na-voennite-da-porazyavat-dronove-v-cherno-more)). Under current law, the military cannot strike targets outside Bulgaria's territorial waters.
 
