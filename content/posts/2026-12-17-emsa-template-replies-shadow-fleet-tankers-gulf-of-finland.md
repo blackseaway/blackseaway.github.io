@@ -3,6 +3,7 @@ title: "\"Contact the port of call\": why EMSA answers with templates while high
 date: 2026-12-17
 summary: "Activists sent the European Maritime Safety Agency three documented alerts about ageing, poorly insured shadow fleet tankers in the Gulf of Finland. Each time EMSA replied with the same template, telling them to contact port state control in a port these ships never visit. Black Sea Way has asked the agency to explain."
 author: Marina Valdi
+image: assets/uploads/2026-12-17-emsa-shadow-fleet-tankers-ais.jpg
 kind: analysis
 draft: false
 ---
@@ -17,6 +18,8 @@ On 15 and 16 December 2026 alone, activists sent EMSA three detailed operational
 - **BOURDA (IMO 9312846).** A 20-year-old Aframax tanker managed by IMS SA of Greece. On 15 December it was recorded at a complete stop (0.0 knots) in the Gulf of Finland, directly next to the subsea power and telecommunications cables between Finland and Estonia. An expanded inspection in Taman had earlier found 8 technical deficiencies on board.
 - **KATRAN (IMO 9260275).** A 22-year-old tanker under the flag of Sierra Leone, on the EU sanctions list since July 2025. It left St Petersburg laden, broadcasting an outdated destination (OPL PORT SAID) with an expired arrival date. It has no confirmed P&I insurance, has lost its class with recognised societies (Korean Register and RINA) and has not been inspected in any EU port for more than five years.
 - **AMBROSIA (IMO 9301029).** A 20-year-old tanker with Greek management (Alberta Shipmanagement Ltd). On 16 December it left Primorsk fully laden (draught 14.9 m, about 100,000 tonnes of oil) with the open destination "FOR ORDERS". It has not passed through a European port inspection for more than six years, since September 2020, and its insurance record dates back to 2019.
+
+![KATRAN, BOURDA and AMBROSIA in ship-tracking data on 15–16 December 2026](/assets/uploads/2026-12-17-emsa-shadow-fleet-tankers-ais.jpg)
 
 ## A bureaucratic loop instead of monitoring
 
