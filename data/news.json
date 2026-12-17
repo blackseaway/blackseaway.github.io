@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:36:48Z",
+ "updated": "2026-12-17T09:57:46Z",
  "items": [
   {
    "id": "86723def42fa",
@@ -296,6 +296,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b15cba94c123",
+   "lang": "en",
+   "title": "Year of the Seafarer: Lost lives, family grief and failed pledges",
+   "titles": {
+    "en": "Year of the Seafarer: Lost lives, family grief and failed pledges"
+   },
+   "summary": "Nearly 100 seafarers have been killed in the Middle East Gulf and Black Sea as commercial ships become targets ...",
+   "url": "https://www.tradewindsnews.com/people/year-of-the-seafarer-lost-lives-family-grief-and-failed-pledges/2-1-2089125",
+   "source": "TradeWinds",
+   "published": "2026-12-16T17:40:00Z",
+   "fetched": "2026-12-17T09:54:27Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/0d0d0959b2c3887fd6525f5c7237cb48?crop=1200%3A600%2Csmart&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QasXNVWGR04cT5cfO-INhA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10549,6 +10571,29 @@
    "img_checked": true
   },
   {
+   "id": "c2bf9833c0f8",
+   "lang": "en",
+   "title": "PH: Protect seafarers amid Black Sea attacks",
+   "titles": {
+    "en": "PH: Protect seafarers amid Black Sea attacks"
+   },
+   "summary": "THE Philippines has called on the international community to take stronger action to protect civilian seafarers, safeguard commercial shipping, and keep global food supply chains open amid persistent ...",
+   "url": "https://www.manilatimes.net/2026/12/06/news/national/ph-protect-seafarers-amid-black-sea-attacks/2484308",
+   "source": "The Manila Times",
+   "published": "2026-12-05T08:11:00Z",
+   "fetched": "2026-12-17T09:54:27Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337907.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4522c8babfed",
    "lang": "bg",
    "title": "Русия каза, че е поразила в Черно море кораб с товар за украинската армия югозападно от Одеса и газоразпределителна станция в Одеска област",
@@ -10569,63 +10614,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d4e197fd4263",
-   "lang": "en",
-   "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
-   "titles": {
-    "en": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State",
-    "ro": "Estonia avertizează că va închide Marea Baltică pentru navele rusești în cazul în care Rusia ar ataca un stat membru al NATO sau al UE",
-    "bg": "Естония предупреждава, че ще затвори Балтийско море за руски кораби, ако Русия атакува държава от НАТО или ЕС"
-   },
-   "summary": "Estonia has warned that it would shut the Baltic Sea to Russian vessels in the event of an open Russian war against a NATO or European Union country.",
-   "url": "https://www.marineinsight.com/estonia-warns-close-baltic-sea-russian-ships/",
-   "source": "Marine Insight",
-   "published": "2026-12-05T04:49:00Z",
-   "fetched": "2026-12-05T13:45:31Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Estonia-warns-Baltic-Sea-Closure.png",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3d16f7139dd3",
-   "lang": "en",
-   "title": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat",
-   "titles": {
-    "en": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat",
-    "ro": "Explozii zguduie portul Temryuk din Rusia, în timp ce Ucraina anunță un atac asupra unui terminal petrolier și a unei nave de patrulare",
-    "bg": "Експлозии разтърсват руското пристанище Темрюк, докато Украйна съобщава за удари по нефтен терминал и патрулен катер"
-   },
-   "summary": "Temryuk is a major cargo port in southern Russia, on the Taman Peninsula by the Sea of Azov and close to the Kerch Strait. Its terminals handle coal, coke, iron ore concentrate, metallurgical products ...",
-   "url": "https://www.marineinsight.com/temryuk-port-explosions-ukraine-strike-temryuk-port-oil-terminal-patrol-boat-hit/",
-   "source": "Marine Insight",
-   "published": "2026-12-05T04:30:00Z",
-   "fetched": "2026-12-05T14:17:17Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Explosions-heard-near-Temryuk-port.png",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [
-    "kerch"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
