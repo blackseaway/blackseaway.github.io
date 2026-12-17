@@ -4055,6 +4055,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-17T13:47:00Z",
+   "dir": "out",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

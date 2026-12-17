@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:07:37Z",
+ "updated": "2026-12-17T13:47:35Z",
  "items": [
   {
    "id": "670d16e8ac4f",
@@ -481,6 +481,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0b57abacb4aa",
+   "lang": "ro",
+   "title": "Război fără armistițiu în Marea Neagră. Kremlinul, anunț de ultimă oră despre atacurile care s-au apropiat de România și au îngrijorat NATO",
+   "titles": {
+    "ro": "Război fără armistițiu în Marea Neagră. Kremlinul, anunț de ultimă oră despre atacurile care s-au apropiat de România și au îngrijorat NATO"
+   },
+   "summary": "O serie de atacuri cu drone asupra navelor comerciale în apropierea României și Bulgariei a stârnit îngrijorări că războiul s-ar putea extinde în apele ...",
+   "url": "https://hotnews.ro/razboi-fara-armistitiu-in-marea-neagra-kremlinul-anunt-de-ultima-ora-despre-atacurile-care-s-au-apropiat-de-romania-si-au-ingrijorat-nato-2435256",
+   "source": "HotNews.ro",
+   "published": "2026-12-16T16:49:00Z",
+   "fetched": "2026-12-17T13:43:59Z",
+   "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1153945282.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.g47bYmtV-6rGb7O4SMZ8wQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10588,31 +10612,6 @@
    "places": [
     "bosphorus"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2400ae7b49aa",
-   "lang": "bg",
-   "title": "Дронове и мини в Черно море пречат на риболова",
-   "titles": {
-    "bg": "Дронове и мини в Черно море пречат на риболова",
-    "en": "Drones and mines in the Black Sea are hampering fishing",
-    "ro": "Dronele și minele din Marea Neagră împiedică pescuitul"
-   },
-   "summary": "Част от корабите вече работят само на 2-3 мили от брега, въпреки че обичайно риболовът им се извършва по-навътре.",
-   "url": "https://meduzata.com/article/dronove-i-mini-v-cherno-more-prechat-na-ribolova",
-   "source": "meduzata",
-   "published": "2026-12-05T11:23:00Z",
-   "fetched": "2026-12-06T08:59:05Z",
-   "image": "https://meduzata.com/api/media/file/Rib_Car1.JPG?v=1789171940354",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.x5dgpeJot6WbXp-0aWT0wQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
