@@ -594,7 +594,7 @@ def build():
         common_ctx = dict(news_updated=news.get("updated"), place_names={p["id"]: p["names"][lang]
                                                                          for p in sources["places"]})
         # home page: our articles first, then only the editor's cut of external news
-        hl = {"featured": cut[:per_day], "sections": [], "latest": cut[per_day:per_day + 9]}
+        hl = {"featured": cut[:5], "sections": [], "latest": cut[5:14]}  # lead + 4 side stories
         view = lambda lst: [news_view(i, lang) for i in lst]  # noqa: E731
         pinned = next((p for p in posts if p["pinned"] and p.get("image")), None)
         render("home.html", "index.html", lang, news=cut_v[:24], pinned=pinned, pin_ext=pin_ext,

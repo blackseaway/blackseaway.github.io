@@ -39,7 +39,7 @@
         <div class="meta"><span class="src">{{ pe.source }}</span> · <time datetime="{{ pe.published }}">{{ pe.published|short(lang) }}</time></div>
       </article>
     </div>
-    <div class="feat-side">{% for n in featured[:3] %}{{ m.story(n, t, lang) }}{% endfor %}</div>
+    <div class="feat-side">{% for n in featured[:4] %}{{ m.story(n, t, lang) }}{% endfor %}</div>
     {% else %}
     <div class="feat-lead">{{ m.story(featured[0], t, lang, true) }}</div>
     <div class="feat-side">{% for n in featured[1:] %}{{ m.story(n, t, lang) }}{% endfor %}</div>
