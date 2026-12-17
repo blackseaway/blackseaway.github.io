@@ -4099,6 +4099,46 @@
    "name": "TERN DAL",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-17T23:42:42Z",
+   "dir": "in",
+   "mmsi": "538011984",
+   "imo": "9625798",
+   "name": "ERSOZ KAYE",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-17T23:42:36Z",
+   "dir": "in",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-17T23:42:36Z",
+   "dir": "in",
+   "mmsi": "373834000",
+   "imo": "9773947",
+   "name": "SEA SHELL",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-17T23:42:43Z",
+   "dir": "out",
+   "mmsi": "230687000",
+   "imo": "9892432",
+   "name": "JAARLI",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

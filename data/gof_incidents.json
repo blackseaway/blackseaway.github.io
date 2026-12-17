@@ -3457,6 +3457,48 @@
    "lat": 59.4223,
    "detail": "AIS back after 119.3 h",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-273350220-1797550956",
+   "type": "ENTRY_RED",
+   "t": "2026-12-17T23:44:16Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3506,
+   "lat": 59.5303,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273350220-20804",
+   "type": "COURSE_RU",
+   "t": "2026-12-17T23:44:16Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3506,
+   "lat": 59.5303,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273127420-20804",
+   "type": "COURSE_RU",
+   "t": "2026-12-17T23:44:16Z",
+   "mmsi": "273127420",
+   "imo": "9383869",
+   "name": "KEY",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.56,
+   "lat": 59.3859,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
