@@ -652,6 +652,7 @@ def build():
     for lang in cfg["languages"]:
         write(OUT / f"feed-{lang}.xml", rss_feed(cfg, posts, items, lang))
     write(OUT / "feed.xml", rss_feed(cfg, posts, items, "en", name="feed.xml"))
+    retired_redirects(cfg)
 
     # social cards for the queued item(s)
     for c in queue.get("cards", []):
@@ -688,6 +689,25 @@ def gof_build(cfg, i18n):
           f"<title>Gulf of Finland Maritime Risk Monitor – alerts</title><link>{page}</link>"
           "<description>Shadow fleet and high-risk ship alerts in the Gulf of Finland (Black Sea Way OSINT)</description>"
           + "".join(rows) + "</channel></rss>")
+
+
+def retired_redirects(cfg: dict) -> None:
+    """FI/ET/LT versions were dropped: every old page forwards readers to the English one."""
+    base = cfg["base_url"]
+    en_dir = OUT / cfg["default_language"]
+    for old in cfg.get("retired_languages", []):
+        for f in en_dir.rglob("*.html"):
+            rel = f.relative_to(en_dir).as_posix()
+            target = f"{base}/{cfg['default_language']}/{rel.replace('index.html', '')}"
+            write(OUT / old / rel, (
+                '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+                f'<title>{html.escape(cfg["name"])}</title><meta name="robots" content="noindex">'
+                f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}">'
+                f'<script>location.replace("{target}" + location.hash)</script></head>'
+                f'<body><p><a href="{target}">{html.escape(cfg["name"])} (English)</a></p></body></html>'))
+        en_feed = OUT / f"feed-{cfg['default_language']}.xml"
+        if en_feed.exists():  # old feed subscribers keep receiving news, now in English
+            shutil.copy2(en_feed, OUT / f"feed-{old}.xml")
 
 
 def rss_feed(cfg, posts, items, lang="en", name=None) -> str:
