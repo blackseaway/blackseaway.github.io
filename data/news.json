@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:07:32Z",
+ "updated": "2026-12-17T02:02:04Z",
  "items": [
   {
    "id": "4a3b7fef71cb",
@@ -367,6 +367,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "12161ac6c07b",
+   "lang": "bg",
+   "title": "ЕС осъди атаките срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "ЕС осъди атаките срещу търговски кораби в Черно море"
+   },
+   "summary": "Европейският съвет осъди продължаващите руски нападения срещу търговското корабоплаване в Черно море, включително в близост до румънските и ...",
+   "url": "https://fakti.bg/world/1112077-es-osadi-atakite-sreshtu-targovski-korabi-v-cherno-more",
+   "source": "Fakti",
+   "published": "2026-12-16T05:52:00Z",
+   "fetched": "2026-12-17T01:57:24Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/763/es-osadi-atakite-sreshtu-targovski-korabi-v-cherno-more-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10630,30 +10653,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b0f562b12a14",
-   "lang": "en",
-   "title": "Britain to Build Two Heavily Armed Fast Attack Boats for Ukraine’s Black Sea Fleet",
-   "titles": {
-    "en": "Britain to Build Two Heavily Armed Fast Attack Boats for Ukraine’s Black Sea Fleet",
-    "ro": "Marea Britanie va construi două nave de atac rapide, puternic înarmate, pentru Flota Ucrainei din Marea Neagră",
-    "bg": "Великобритания ще построи две тежко въоръжени бързи атакуващи лодки за украинския Черноморски флот"
-   },
-   "summary": "Britain signed a contract to design and build two new fast attack boats for Ukraine, part of the Maritime Capability Coalition formed in December 2023.",
-   "url": "https://united24media.com/war-in-ukraine/britain-to-build-two-heavily-armed-fast-attack-boats-for-ukraines-black-sea-fleet-24980",
-   "source": "UNITED24 Media",
-   "published": "2026-12-04T17:26:00Z",
-   "fetched": "2026-12-05T13:45:31Z",
-   "image": "https://storage.united24media.com/og/0/8f/222373ddea630eb088ad5ad61115e8f0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EyGFGOkejyqq9Bjtw1Mkkw&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

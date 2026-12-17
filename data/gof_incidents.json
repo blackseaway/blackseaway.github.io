@@ -3317,6 +3317,20 @@
    "lat": 59.547,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~8 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273216620-1797472910",
+   "type": "ENTRY_RED",
+   "t": "2026-12-17T02:02:52Z",
+   "mmsi": "273216620",
+   "imo": "9889198",
+   "name": "ALEKSANDR SOKOLOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4709,
+   "lat": 59.5573,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
