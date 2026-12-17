@@ -1,42 +1,42 @@
-[fetch]  15/ 15 kept  Google News en
+[fetch]  16/ 16 kept  Google News en
 [fetch]   5/  9 kept  Google News en
 [fetch]  14/ 26 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=Odesa%20port%20strike%20when%3A7d&hl=en-US&gl=US&ceid: HTTP Error 429: Too Many Requests
-[fetch]  26/ 43 kept  Google News en
-[fetch]  11/ 42 kept  Google News en
+[fetch]  11/ 33 kept  Google News en
+[fetch]  25/ 42 kept  Google News en
+[fetch]  10/ 42 kept  Google News en
 [fetch]  14/ 27 kept  Google News en
-[fetch]   9/ 14 kept  Google News ro
+[fetch]   8/ 14 kept  Google News ro
 [fetch]   4/  6 kept  Google News ro
 [fetch]   3/  5 kept  Google News ro
 [fetch]   4/  6 kept  Google News ro
-[fetch]  26/ 51 kept  Google News bg
-[fetch]   6/ 12 kept  Google News bg
+[fetch]  27/ 52 kept  Google News bg
+[fetch] FAIL https://news.google.com/rss/search?q=%22%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%20%D0%BC%D0%BE%D1%8: HTTP Error 429: Too Many Requests
 [fetch]   0/  1 kept  Google News bg
 [fetch]   1/  2 kept  Google News en
-[fetch]   2/  7 kept  Google News en
+[fetch]   2/  8 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
-[fetch]   0/  6 kept  Google News en
+[fetch]   0/  4 kept  Google News en
 [fetch]   0/  8 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
-[fetch]   1/ 10 kept  Splash247
+[fetch]   0/ 10 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   2/325 kept  Digi24
+[fetch]   2/324 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   1/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
-[fetch] FAIL https://news.err.ee/rss: HTTP Error 403: Forbidden
+[fetch]   0/ 50 kept  ERR News
 [fetch]   0/ 16 kept  Helsinki Times
 [fetch]  12/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
@@ -87,16 +87,15 @@
 [fetch]   0/  7 kept  Bing News ro
 [fetch]   7/ 12 kept  Bing News bg
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
-[images] Ziarul de Iași: HTTP Error 403: Forbidden
-[images] 2/3 pictures found
-[images] verified 6: 3 usable on the site
+[fetch]   0/  1 kept  GDELT en
+[images] 0/0 pictures found
+[images] verified 0: 0 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +23 new, 400 total, 30 from the last 24 h, newest 2026-12-17T11:50:04Z
+[news] +18 new, 400 total, 30 from the last 24 h, newest 2026-12-17T11:50:04Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 871 positions, 791 vessel records
-[gof] tracked 92 vessels in the Gulf now (36 red), 1 new incidents, feed ok=True (median age 3.0 min)
+[gof] digitraffic: 870 positions, 790 vessel records
+[gof] tracked 92 vessels in the Gulf now (36 red), 0 new incidents, feed ok=True (median age 2.7 min)
