@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T07:07:16Z",
+ "updated": "2026-12-17T07:56:43Z",
  "items": [
+  {
+   "id": "773da383e5eb",
+   "lang": "en",
+   "title": "EU appreciates India’s efforts to ease tensions over Black Sea shipping routes and ensure food supplies",
+   "titles": {
+    "en": "EU appreciates India’s efforts to ease tensions over Black Sea shipping routes and ensure food supplies"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlNGSXRlaGlvdjlqanFLRFFJQUI4MnRvem9XQ2o4QURqWHFOSkRmU0hpTThiXzJyblFNNjBzcWxDdVpoNGlBU3M3QlUtVTA3djl3T2FPcUhWUmcxUVNlMzZuNTRwdnQxX2lSQ3l1cU9ha0JYQTR5TXgwdnN0Sm9wb2VEbUg5SDYwY3FURlVXalRkV0d0LUxpcW5KcHZsandNWEVybE9Eb0JkWjc0Q0JZTkJlaEdWaFZsLTZQWGctY0ZHc2FoMm1J?oc=5",
+   "source": "News On AIR",
+   "published": "2026-12-17T07:32:00Z",
+   "fetched": "2026-12-17T07:53:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0f22c170a477",
    "lang": "en",
@@ -113,6 +135,30 @@
     "constanta"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "f793a1b600e1",
+   "lang": "en",
+   "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
+   "titles": {
+    "en": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war"
+   },
+   "summary": "BRUSSELS: The European Union praised India's efforts to ease Black Sea grain blockades and halt attacks on critical infrastructure, with Foreign Policy Chief Ka ...",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/17/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war",
+   "source": "The New Indian Express",
+   "published": "2026-12-16T23:27:00Z",
+   "fetched": "2026-12-17T07:53:11Z",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-17%2F6gw1hgr0%2FHZrET80XUAAdb.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.APRfdngQSjwOROCXqGO0RA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10582,59 +10628,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9ecc304fbedb",
-   "lang": "en",
-   "title": "Black Sea Attacks Disrupt Ukraine Grain Exports and Threaten Economy",
-   "titles": {
-    "en": "Black Sea Attacks Disrupt Ukraine Grain Exports and Threaten Economy",
-    "ro": "Atacurile din Marea Neagră perturbă exporturile de cereale ale Ucrainei și amenință economia",
-    "bg": "Атаките в Черно море прекъсват износа на зърно от Украйна и заплашват икономиката"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSVBwbEdtZ2RVamc4TUFYV0FBWl9JNHNKSWhOSTV1bi1MR1ViRnhrZDhtbHJpbnhUOWxGaDMxbVREUU55TUV3QVlwam5IbVZQaGgzLVBfMUF5OVdNRDQ0TURqSkFuWHd5alU0d3VQbw?oc=5",
-   "source": "cwibc.co.id",
-   "published": "2026-12-04T21:57:00Z",
-   "fetched": "2026-12-04T23:01:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b30513ad141c",
-   "lang": "en",
-   "title": "Black Sea Attacks Disrupt Barley Trade as NATO Strengthens Defenses",
-   "titles": {
-    "en": "Black Sea Attacks Disrupt Barley Trade as NATO Strengthens Defenses",
-    "ro": "Atacurile din Marea Neagră perturbă comerțul cu orz, în timp ce NATO își consolidează apărarea",
-    "bg": "Атаките в Черно море прекъсват търговията с ечемик, докато НАТО укрепва отбранителните си позиции"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tTm9KdmExcnZCNU5rTXkyTnR2SVZvcGJvMk9rZ0RYYmk4bkQ5TFhDSy10czJZTHJ3NVJKelM2b0ZNWlBRdG9VSmx1U3RScHExTHJISlQ3Ql9TVGFra3o5Z0lRTTlmUXliUl95Tmo2dw?oc=5",
-   "source": "Demokratis.co.id",
-   "published": "2026-12-04T21:55:00Z",
-   "fetched": "2026-12-04T23:01:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Peradaban.id",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZmxhR1NKbm5nUkt1aHJsZklDd2xSSWtBWWJZdTdqZjUwdlRsYy1LSEpMLUxVZkhXMjRZTHFiSFE0VjluczFBMHpvR0t5azlESnZVeXNGTHFRbEo5T1Q2ODZxSHNYNkVp?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]
