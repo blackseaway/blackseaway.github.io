@@ -1,16 +1,16 @@
-[fetch]  19/ 19 kept  Google News en
+[fetch]  18/ 18 kept  Google News en
 [fetch]   5/  8 kept  Google News en
 [fetch]  14/ 26 kept  Google News en
 [fetch]  11/ 33 kept  Google News en
 [fetch]  27/ 41 kept  Google News en
 [fetch]  10/ 40 kept  Google News en
-[fetch]  15/ 26 kept  Google News en
+[fetch]  15/ 27 kept  Google News en
 [fetch]  10/ 14 kept  Google News ro
 [fetch]   4/  6 kept  Google News ro
 [fetch]   3/  4 kept  Google News ro
 [fetch]   4/  6 kept  Google News ro
 [fetch]  28/ 51 kept  Google News bg
-[fetch]   6/  8 kept  Google News bg
+[fetch]   6/  9 kept  Google News bg
 [fetch]   0/  1 kept  Google News bg
 [fetch]   1/  1 kept  Google News en
 [fetch]   2/  6 kept  Google News en
@@ -23,21 +23,21 @@
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/ 12 kept  gCaptain
-[fetch]   2/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   2/317 kept  Digi24
+[fetch]   2/318 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
 [fetch]   1/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
-[fetch]   0/ 16 kept  Helsinki Times
+[fetch]   0/  0 kept  Helsinki Times
 [fetch]  12/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
@@ -97,5 +97,5 @@
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 892 positions, 814 vessel records
-[gof] tracked 96 vessels in the Gulf now (38 red), 0 new incidents, feed ok=True (median age 2.3 min)
+[gof] digitraffic: 891 positions, 811 vessel records
+[gof] tracked 96 vessels in the Gulf now (38 red), 0 new incidents, feed ok=True (median age 2.9 min)
