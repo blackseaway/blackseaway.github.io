@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:55:28Z",
+ "updated": "2026-12-17T19:50:15Z",
  "items": [
   {
    "id": "9729328aa3df",
@@ -70,7 +70,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Stiripesurse",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXBzSmxNUTlvSHBiejIxS3k0ZnZyOGN6RUFINDNJV2MtVEszUVhVcE1GYlNjT0o3ZXU1N0U3T2hjUi1jWTRvZ1NXcnZUdllWN3NNbmo4N196bEJOTDNiYjRxRWp1emo5Nmgwd3JqdUh1Z2lSNHlac0ZXcGxZaW1ZNGw3VDQzNER1ckRxb0pjNU4xZUF4SVh6MnFHZkt5T29XeXd0bS1PdEdQb3lkVWFOMUNVUmNYT3BRY0VaX0FVVGNmUVpmMzdfNUZlTU04NHludHRRdVlmeWUweDlFdmo0VHNoNmpMR3M?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -140,6 +145,28 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFFNcTc1Qk5ISjQzSlQ4a3hSZVoxMDl6NFhzaDBqOXUzNlktTXZoM0Y5Z2o5V3R4MzBSQzFkWjJVU0UzVUtpeXBSU1VtN29JeU51NkhkdFFuTnlxSGRCUTBTUlNjeHE5blFaNWotTVIxR0VVRmFzZGJEZ2RTLXdSeFdIX3FzSDdiSFdYMUUtRThtRjdUbW1pY3ZHd0x4bkhCWjlUX1NJWjF0eGVy?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "1e3338b2a057",
+   "lang": "en",
+   "title": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea",
+   "titles": {
+    "en": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTVHU0lURXJXZmFFUkJpMkFGZG1kZHhOTlR3UXRPX2hJMXlackJRS25mUkJYU1hyOTdjQUNITkpYbXFoNTh6cTNqSGxTRDk3TS1aQlg5ejNDTkkzb0JDU2lKdkNTeWFlcEdRc0dGNmdlMVJsUWlGbkxtcTFCVkMteDByc3phaGQxamtCbDFidlZfWF90dk1kb0lmOTZhbHNHTDh0Rnh3YlZpWDExTjZULW5FS1JralFqSkd5b296Rk13aDg?oc=5",
+   "source": "Data Portuaria",
+   "published": "2026-12-17T14:25:20Z",
+   "fetched": "2026-12-17T19:46:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -1220,6 +1247,10 @@
     {
      "source": "PS News",
      "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
+    },
+    {
+     "source": "Economica.net",
+     "url": "https://www.economica.net/uti-cfm-anunta-ca-o-asociere-pe-care-o-conduce-a-castigat-un-contract-de-115-milioane-de-euro-cu-portul-constanta_1006140.html"
     }
    ],
    "img_tried": true,
@@ -10473,29 +10504,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8c69fde31502",
-   "lang": "bg",
-   "title": "НЯМА ПИРАТИ В ЧЕРНО МОРЕ: Атанас Запрянов обвини Русия за атаките срещу търговски кораби!",
-   "titles": {
-    "bg": "НЯМА ПИРАТИ В ЧЕРНО МОРЕ: Атанас Запрянов обвини Русия за атаките срещу търговски кораби!",
-    "en": "NO PIRATES IN THE BLACK SEA: Atanas Zapryanov has accused Russia of the attacks on merchant ships!",
-    "ro": "NU EXISTĂ PIRATI ÎN MAREA NEAGRĂ: Atanas Zapryanov a acuzat Rusia de atacurile împotriva navelor comerciale!"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTlZU29IRUsybmhfbGlOaWZlRFllVkpIeV9fYk0zUnFTMURXX3lxS0J3RTZCeEY2dkFqMnhLblFzVHFQanB3WXVRTmVzRUJ6a0cybEQ0XzBCZ0dNRzhtV3pCM2pBZHRTSUpDOXp4cEl3RVVEbUZ6OW9JNFZMT0R4N1NWQmlqaTItVU1Nc2FXQ3c2N0N4RkNZQkphdmRaMGZFbUdaOThCRDZFUQ?oc=5",
-   "source": "News24sofia.eu",
-   "published": "2026-12-06T17:02:57Z",
-   "fetched": "2026-12-08T09:19:03Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
