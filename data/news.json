@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:56:27Z",
+ "updated": "2026-12-17T03:52:25Z",
  "items": [
   {
    "id": "4a3b7fef71cb",
@@ -789,7 +789,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "ziarulamprenta",
+     "url": "https://ziarulamprenta.ro/economie/bns-si-federatia-nationala-a-sindicatelor-portuare-cer-guvernului-transparenta-privind-viitorul-portului-constanta/612061/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
