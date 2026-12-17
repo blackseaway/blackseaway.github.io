@@ -3990,6 +3990,19 @@
    "name": "CHRYSALIS",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-17T07:06:55Z",
+   "dir": "out",
+   "mmsi": "636016900",
+   "imo": "9708318",
+   "name": "CAROLA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
