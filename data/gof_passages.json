@@ -4003,6 +4003,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-17T09:01:54Z",
+   "dir": "out",
+   "mmsi": "631010115",
+   "imo": "9236016",
+   "name": "ZEVEN",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
