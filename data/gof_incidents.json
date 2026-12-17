@@ -3401,6 +3401,20 @@
    "lat": 59.775,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273216620-20804",
+   "type": "COURSE_RU",
+   "t": "2026-12-17T10:10:11Z",
+   "mmsi": "273216620",
+   "imo": "9889198",
+   "name": "ALEKSANDR SOKOLOV",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0348,
+   "lat": 59.9072,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

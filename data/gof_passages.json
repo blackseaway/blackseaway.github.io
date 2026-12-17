@@ -4016,6 +4016,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-17T10:09:16Z",
+   "dir": "out",
+   "mmsi": "314001078",
+   "imo": "9289518",
+   "name": "PASIPHAE",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
