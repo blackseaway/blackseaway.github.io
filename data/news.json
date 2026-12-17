@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:50:15Z",
+ "updated": "2026-12-17T20:51:32Z",
  "items": [
   {
    "id": "9729328aa3df",
@@ -422,7 +422,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "MarineLink",
+     "url": "https://www.marinelink.com/news/germany-board-uncooperative-russian-545189"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
