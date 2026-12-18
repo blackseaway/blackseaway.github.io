@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T14:08:11Z",
+ "updated": "2026-12-18T14:56:31Z",
  "items": [
+  {
+   "id": "cd2afe1e08c7",
+   "lang": "bg",
+   "title": "Капитан на танкер е в неизвестност след поредна атака с дрон в Черно море (ВИДЕО)",
+   "titles": {
+    "bg": "Капитан на танкер е в неизвестност след поредна атака с дрон в Черно море (ВИДЕО)"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWdaU1oxYnJpZlIzY1RKb0RDSno3dzU3cTVVZ2tleC11VlpUMUh2NnRRRGpnUTJGTVlLalFzTnV6Y09hVWNOODhwX3dVYXVGWTFMVDBaYnMzRXEzRmN6RzNZdWIzQzA0bVpUOWdNVjlzbXBZeUpVTHBBVGZUTE96SmpBcS1NS1VGVkE1U2pMMHJDbjFLWkpXUmVPQUFNTUJlWTdZZ3hEb1VtTThMMEE?oc=5",
+   "source": "bTV Новините",
+   "published": "2026-12-18T14:12:28Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "a7c38dcb39ed",
    "lang": "en",
@@ -224,6 +246,30 @@
    "img_checked": true
   },
   {
+   "id": "17da0cf414de",
+   "lang": "ro",
+   "title": "Alertă în Marea Neagră. Incendiu la bordul unei nave comerciale care se îndrepta spre Ismail. Autoritățile nu au reușit să ia legătura cu echipajul",
+   "titles": {
+    "ro": "Alertă în Marea Neagră. Incendiu la bordul unei nave comerciale care se îndrepta spre Ismail. Autoritățile nu au reușit să ia legătura cu echipajul"
+   },
+   "summary": "Autoritatea Navală Română (ANR) a fost alertată, vineri, 18 decembrie 2026, cu privire la izbucnirea unui incendiu la bordul navei comerciale ORIS SOFI, sub pavilion Panama, aflată în Marea Neagră, la ...",
+   "url": "https://www.ctnews.ro/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-comerciale-care-se-indrepta-spre-ismail-autoritatile-nu-au-reusit-sa-ia-legatura-cu-echipajul/",
+   "source": "ctnews",
+   "published": "2026-12-18T04:40:00Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-18-at-18.03.03.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.lv1473-V5-P9MJRg_ejreQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "izmail"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "9e6059ddcb5d",
    "lang": "en",
    "title": "EU wheat slips on Black Sea ceasefire plan and euro bounce",
@@ -310,6 +356,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "11a60a14cec0",
+   "lang": "en",
+   "title": "Romania searching for missing captain of cargo ship",
+   "titles": {
+    "en": "Romania searching for missing captain of cargo ship"
+   },
+   "summary": "Romanian authorities were searching on Friday for the missing captain of an oil and chemical tanker that caught fire in the Black Sea near the country's coast, the Romanian Naval Authority said.",
+   "url": "https://www.kansascity.com/news/nation-world/world/article318622228.html",
+   "source": "The Kansas City Star",
+   "published": "2026-12-18T00:42:00Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -403,6 +473,92 @@
    "img_checked": true
   },
   {
+   "id": "361fe2ab29e1",
+   "lang": "ro",
+   "title": "Citește mai multe despre: foc navă Marea Neagră",
+   "titles": {
+    "ro": "Citește mai multe despre: foc navă Marea Neagră"
+   },
+   "summary": "O intervenţie de urgenţă are loc, vineri, în Marea Neagră, după ce un incendiu a izbucnit la bordul petrolierului ORIS SOFI, sub pavilion Panama, aflat la aproximativ 6 mile marine… ...",
+   "url": "https://spotmedia.ro/tag/foc-nava-marea-neagra",
+   "source": "spotmedia.ro",
+   "published": "2026-12-17T18:02:00Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "https://spotmedia.ro/wp-content/uploads/2021/04/cropped-spotmediaro-logo-1.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Y7cO_8k6yZm8dxfPKlZpyQ&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8a9f1eee69f4",
+   "lang": "ro",
+   "title": "VIDEO Comandant dispărut în Marea Neagră. Un petrolier cu 14 oameni la bord a luat foc lângă Sulina",
+   "titles": {
+    "ro": "VIDEO Comandant dispărut în Marea Neagră. Un petrolier cu 14 oameni la bord a luat foc lângă Sulina"
+   },
+   "summary": "Un incendiu a izbucnit vineri, pe petrolierul ORIS SOFI, în Marea Neagră, în apropiere de Sulina. Din cei 14 membri ai echipajului, 13 sunt teferi, iar comandantul este căutat în continuare.",
+   "url": "https://www.cotidianul.ro/comandant-disparut-in-marea-neagra-un-petrolier-cu-14-oameni-la-bord-a-luat-foc-langa-sulina/",
+   "source": "Cotidianul",
+   "published": "2026-12-17T17:54:00Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/Naval.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fkhj_7e8NvlRUz4CCS-3ww&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "tvrinfo.ro",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalJwS2RqRXNQYWZhN1F6cFFWak9PbERWbllrNWJHaExzS1hvYWV3dDVkdElqRFhKaTVLd05jbWdMME96Mm5waWEwSUptQnVoMXFiVUVIWWtwUm12TWoxb1JudF9NX2hQZmVnNnpES0UtZkNYTUFIT2FpdG81SmJDVHZoSThTbk1nRFd4T29VX2xVTExTVFpjLThfWC1oanFSeExyODdHMXFoVGxMQ2VFQVhSNXFGVUc5N1FzZFNKNmNuaGJ1c05JNTJOUjFiUmNSMWsyVGZR?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ac7b9ce67ac0",
+   "lang": "ro",
+   "title": "Incendiu la bordul unui petrolier în Marea Neagră. Comandantul navei este dat dispărut",
+   "titles": {
+    "ro": "Incendiu la bordul unui petrolier în Marea Neagră. Comandantul navei este dat dispărut"
+   },
+   "summary": "Un petrolier a luat foc în Marea Neagră, în apropiere de Sulina. Comandantul navei este dat dispărut, iar echipajele de salvare intervin de urgență.",
+   "url": "https://www.realitatea.net/stiri/locale/incendiu-la-bordul-unui-petrolier-in-marea-neagra-comandantul-navei-este-dat-disparut-bnp0rj",
+   "source": "Realitatea.NET",
+   "published": "2026-12-17T17:45:00Z",
+   "fetched": "2026-12-18T14:53:28Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/incendiu-marea-neagra-tsG4uj.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.wqc5HRU2ExkB1x8Spoe0gw&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Aktual24",
+     "url": "https://www.aktual24.ro/capitanul-paraseste-ultimul-nava-comandantul-petrolierului-oris-sofi-cuprins-de-flacari-in-apele-teritoriale-ale-romaniei-este-dat-disparut-ceilalti-13-membri-ai-echipajului-sunt-teferi/"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNV2pBT0lFQVpicjRiczB3Qno0NTFYZDhqN052MmhvTWFIOHlCUlZKTFNfM1hZV3RGQks2S3pGMTlONnY2NEltRXNCN0hrdkxVTFNLVnlnZEtUV1hHMElacDRoYlBOMWxsVUZlemI2YmpJQ3JVS2pWZUhsSmRhTGZhamJYcmNvU1JVaFZudWRPNEJ2RmNBRk1XNXQ1b28zMXh5YUx6OXdUZDJid2xmZ19qRFdHMHVDWjhzV1BNRnN2d3diMlVTYlN5VzctdXE5aFFOQ2RxaEhNTzBhLS04NDV1ckMxcU9WekRPRF9xRHY0eXJ0TXJuR0RLQXF6YlRfZ2NoNHhUeWllbVR5REVxWUk3X05WdTFGbUtYekg3S0R4VGU3dS12NF9zNTA0dmFVeXVVT3VIbDZHbGJpRllVbW9sR0lhcWZwVHhuTnBGekdIMUUzMHlSMGJqMFRR?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7a38ea8048f5",
    "lang": "bg",
    "title": "Нова атака срещу танкер в териториалните води на Румъния (ВИДЕО)",
@@ -443,7 +599,16 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1112712-pojar-izbuhna-na-targovski-korab-krai-rumania"
+    },
+    {
+     "source": "DNES.BG",
+     "url": "https://www.dnes.bg/a/2-svyat/746395-pozhar-e-izbuhnal-na-targovski-korab-v-rumanski-vodi-v-cherno-more"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -558,6 +723,10 @@
     {
      "source": "Libertatea",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzlTaHFJdGJWVWlkNnlJVXN2UWpKeXJHNk5hTHlzOWc5OVRka2FrZ3FHS2tYREttUnE4dUhNNkVzY1pvUTBRYXRneV8zLVR0VmhzcDBVUTdJaWk4TE1CRXVGR0tSSjNQVXMwWFZVNjBJOE4tVTdnaldiQXUxQ0hyR0hmUzJzdGI4elpvb2k0d1dTQUpOSWItQ01YbGN0RlhPd3Bac1BSeUpGQlFvTU1kRTJlWWE4ZXpqeHplUVBiR2s?oc=5"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/interventie-in-apropiere-de-sulina-nava-flacari-comandantul-navei-este-dat-disparut-7revzbz"
     }
    ],
    "img_tried": true,
@@ -628,6 +797,10 @@
     {
      "source": "tvrinfo.ro",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYl9ZeTdIaUcxcEhnRkFqYU15RzhvMUpTTHVsMzdqekhPMExfZGlJX1NvT0FQVHN0Nlg0YjhPR3B2ZjlpT2tDY09iN0VweWtOMEFOR3k2MjNVMHBSb1dlY0JUYjNlRzBueW81bFh1a2FNSDFhMDlZU1hoZUlMU2E3dE5Ybng2X0tsbW81NjAyMjR2NXZyMHBzMTAxRXdORm5JVUxoTDlZSFY0eDByLTZSTXNOU09ueE5SVGtFZjR1UEZpUmRvS213dEROQkpEY3owZjhIdnd0SE41VUdmU1JfNGZHdENhdDZwY1F0ZFRGNGM?oc=5"
+    },
+    {
+     "source": "tvrinfo.ro",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnpWOVZwWGdxZVlsazdKcHlsdmdBZmpCbDVMazFER2JKNUJ1cjJtRkxlNmdzV2J4TmNMWmk2Y2ZaNndQRi1DQVd5YWNXWmJOdEZGMENIXzJSTEtfWVA1cVdPYnlRaUZ1czFhanJMWjBZbFYzLWtuZkZjQ2NUS0Z6UnpwcGJNbGdsUDRMbjJ5d0pKRnRDMHN5eW1nc0sydGJabU5vNjVvenpvUGoycjFXNF9RbjZvc29MTk43SjhidFR3VVc1Vld4TE00NU5ZRU1EZy1TdlBFbDc5UQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -10170,181 +10343,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "166a90354ee5",
-   "lang": "ro",
-   "title": "Forțele Navale Române, misiuni în Marea Neagră și pe Dunăre pentru identificarea dronelor și minelor marine",
-   "titles": {
-    "ro": "Forțele Navale Române, misiuni în Marea Neagră și pe Dunăre pentru identificarea dronelor și minelor marine"
-   },
-   "summary": "Forțele Navale Române au mobilizat mai multe nave militare și un elicopter IAR-330 Puma Naval pentru misiuni de supraveghere în Marea Neagră și pe Dunăre. Operațiunile vizează identificarea și neutral ...",
-   "url": "https://newsweek.ro/aparare/fortele-navale-romane-misiuni-in-marea-neagra-si-pe-dunare-pentru-identificarea-dronelor-si-minelor-marine",
-   "source": "Newsweek Romania",
-   "published": "2026-12-08T06:40:00Z",
-   "fetched": "2026-12-18T13:58:04Z",
-   "image": "https://s1.ziareromania.ro/?mmid=332fb56b3ff3800964",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4LMc0agUOWzFf2xil2HvPw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Ziare.com",
-     "url": "https://ziare.com/razboi-ucraina/forte-navale-romane-mobilizat-nave-militare-marea-neagra-drone-mine-marine-2052307"
-    },
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUFocGplbldJSWpzakstakZCeGFNLXFYNG1QV3RwTHhaOXRTUXRVRnR6TG5VZU9Ycm5zU3ppYnkxSlo3WVRQWUtDUXhqZmQ2MGNOV0hpenZnLTh4cnF4b2FlUFhnWUd5anUyYmVTb1FGUmI3dzVlc25sZHZNR3NySkZjRHcweU5yeG9BVng3RWdqUnRramJOcHBibVBGbDFERjdlb0hkZVlUalo2V1dZdlJha2RJUXp0OEhwczJaei1iSkF0aEl1NjZfX0F4X1Q1QzA2aDVlUmExem9NR0ZzS3lFbzZGcThVcTZHczhVWWlfRVhUVTBaNTV3?oc=5"
-    },
-    {
-     "source": "Ziarul Amprenta",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSkJzQWhKQldUbjBadl94RVJqcXpvdUtzNXM3eVpEeFI5SXZTbDFOZUQyZC1qb0h5WEJTN3JTcXFOYnRLeUFfVGJITERIZUFmSnhRLS1NZmZtbVBtVUI2TVJOQWM5cGxrN3ZFamFZWkpvZUZ1ZHJuRm5qd0NhbzRuallfVWJxbS13RGNzRm9SaWVpcDRuQXpKOUJPSHE1S29HWHl3SVVkODJWX0hKZGtUUDF6Y1hja3BNeU92Tmo3Yk1aTVpxQmp2X1BtLS1XYzN4UmNXdVdjanJueFE5c3NjcnNpREx2dWRyV05DWmVlems4VFpwTmtQY3Vvdjg?oc=5"
-    },
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://evz.ro/fortele-navale-romane-intensifica-supravegherea-in-marea-neagra-si-pe-dunare-nave-militare-si-un-elicopter-cauta-fragmente-de-drone-si-mine-marine.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "65454c609f5f",
-   "lang": "en",
-   "title": "Sanctions against Russia's shadow fleet are working",
-   "titles": {
-    "en": "Sanctions against Russia's shadow fleet are working",
-    "ro": "Sancțiunile împotriva flotei paralele a Rusiei dau roade",
-    "bg": "Санкциите срещу „сенчестия флот“ на Русия дават резултат"
-   },
-   "summary": "Since Russia's invasion of Ukraine, Western countries have imposed thousands of sanctions, including against entities linked to the so-called shadow fleet. Nevertheless, Russia has continued to export ...",
-   "url": "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
-   "source": "Phys.org",
-   "published": "2026-12-08T05:20:00Z",
-   "fetched": "2026-12-08T15:15:03Z",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/oil-ships.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.L-8__UB6nrZk6IhiBZyFrA&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/merz-promises-tougher-action-against-170339825.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "92ba17591d88",
-   "lang": "ro",
-   "title": "Articole despre \"nave-militare-de-atac-construite-din-otel\"",
-   "titles": {
-    "ro": "Articole despre \"nave-militare-de-atac-construite-din-otel\"",
-    "en": "Articles about \"steel-built-military-attack-vessels\"",
-    "bg": "Статии за „военни кораби за атака, изработени от стомана“"
-   },
-   "summary": "Forțele ruse au atacat în timpul nopții două nave de marfă în Marea Neagră, în apropiere de Odesa, susținând că acestea transportau arme și echipamente militare destinate armatei ...",
-   "url": "https://ziare.com/cautare/nave-militare-de-atac-construite-din-otel",
-   "source": "Ziare.com",
-   "published": "2026-12-08T03:38:00Z",
-   "fetched": "2026-12-09T07:56:28Z",
-   "image": "https://www.bing.com/th?id=ONUT.TU3yKifiLUM_tp6kO9Gihw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TU3yKifiLUM_tp6kO9Gihw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "05599699e5b1",
-   "lang": "en",
-   "title": "Germany steps up monitoring of Russia’s “shadow fleet” for signs of espionage and sabotage, Interior Ministry tells The Insider",
-   "titles": {
-    "en": "Germany steps up monitoring of Russia’s “shadow fleet” for signs of espionage and sabotage, Interior Ministry tells The Insider",
-    "ro": "Germania intensifică monitorizarea „flotei fantomă” a Rusiei în căutarea unor indicii de spionaj și sabotaj, a declarat Ministerul de Interne pentru The Insider",
-    "bg": "Германия засилва наблюдението над руския „сенчест флот“ за признаци на шпионаж и саботаж, съобщи Министерството на вътрешните работи пред The Insider"
-   },
-   "summary": "Germany is stepping up maritime surveillance and monitoring suspicious movements of vessels belonging to Russia’s “shadow fleet,” including those showing ...",
-   "url": "https://theins.press/en/news/300414",
-   "source": "theins",
-   "published": "2026-12-08T02:41:00Z",
-   "fetched": "2026-12-08T19:09:34Z",
-   "image": "https://theins.press/storage/share/300/300414/47e3b9d951b7.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.55QsqTarOJgbaV0Ih8_v9g&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "61cb79a33496",
-   "lang": "ro",
-   "title": "Două nave noi pentru salvări pe Dunăre și în Marea Neagră. Câte ambarcațiuni mai primesc Forțele Navale în 2027",
-   "titles": {
-    "ro": "Două nave noi pentru salvări pe Dunăre și în Marea Neagră. Câte ambarcațiuni mai primesc Forțele Navale în 2027",
-    "en": "Two new rescue vessels for the Danube and the Black Sea. How many more vessels will the Naval Forces receive in 2027?",
-    "bg": "Два нови кораба за спасителни операции по река Дунав и в Черно море. Колко още плавателни съда ще получат Военноморските сили през 2027 г."
-   },
-   "summary": "Navele „Ștefan Bucurenciu” și „Constantin Buceleanu” au ajuns la Regimentul 307 Infanterie Marină, iar achiziția a fost plătită.",
-   "url": "https://www.cotidianul.ro/doua-nave-noi-pentru-salvari-pe-dunare-si-in-marea-neagra-cate-ambarcatiuni-mai-primesc-fortele-navale-in-2027/",
-   "source": "Cotidianul",
-   "published": "2026-12-08T02:39:00Z",
-   "fetched": "2026-12-08T12:13:04Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/937279061_1722863626174952_5579324587382991160_n.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "340b40d59618",
-   "lang": "en",
-   "title": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada",
-   "titles": {
-    "en": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada",
-    "ro": "În căutarea flotei ascunse a Rusiei: inteligența artificială scoate la lumină armada secretă a lui Putin",
-    "bg": "В търсене на руския „сенчест флот“: изкуственият интелект хвърля светлина върху тайната армада на Путин"
-   },
-   "summary": "Since Russia's 2022 invasion of Ukraine, a shadow fleet of tankers has defied Western sanctions. Artificial intelligence is now on the hunt for them.",
-   "url": "https://www.yahoo.com/news/world/articles/hunt-russias-shadow-fleet-ai-100000487.html",
-   "source": "Yahoo",
-   "published": "2026-12-08T02:00:00Z",
-   "fetched": "2026-12-08T11:07:07Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e5d92d01a00dccee71f56eb8409d4587a94a6c13718857fcb1135b761515c039/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F6fc8feb21fbdc00773f0b1947996f61d.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5qdZVjKJqwss08wpIVPk-A&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
