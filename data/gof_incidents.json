@@ -3583,6 +3583,20 @@
    "lat": 59.761,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273128330-41610",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-18T05:54:32Z",
+   "mmsi": "273128330",
+   "imo": "9337418",
+   "name": "TSIRKON",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9493,
+   "lat": 59.8459,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
