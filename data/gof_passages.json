@@ -4193,6 +4193,32 @@
    "name": "GLOBAL NOVA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-18T05:48:59Z",
+   "dir": "out",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-18T05:49:03Z",
+   "dir": "out",
+   "mmsi": "273277840",
+   "imo": "9389095",
+   "name": "TRIUMF",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
