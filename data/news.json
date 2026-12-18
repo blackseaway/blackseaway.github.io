@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:06:41Z",
+ "updated": "2026-12-18T02:02:25Z",
  "items": [
   {
    "id": "ae2b3dd67298",
@@ -5034,6 +5034,29 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "32a071d5255e",
+   "lang": "en",
+   "title": "EU urges Russia to agree energy ceasefire and safe passage for Black Sea shipping",
+   "titles": {
+    "en": "EU urges Russia to agree energy ceasefire and safe passage for Black Sea shipping"
+   },
+   "summary": "Russia will send its foreign minister to Florida, where Donald Trump is due to host China’s Xi Jinping for dinner on Tuesday.",
+   "url": "https://antigua.news/2026/12/13/putin-miami-g20-video-zelensky-trump-xi",
+   "source": "antigua",
+   "published": "2026-12-12T21:25:00Z",
+   "fetched": "2026-12-18T01:57:46Z",
+   "image": "https://cdn.sanity.io/images/83r2m4ky/production/f151554e7a7987d9f11cac1af4e1aa2586608fda-1200x800.jpg?w=1200&fit=max&fm=jpg&q=65",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Yar-hykkxQaaX-n4Ouj9jA&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10491,30 +10514,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "970fe14a4f08",
-   "lang": "en",
-   "title": "Shadow fleet crackdown turns to Russian oil imports",
-   "titles": {
-    "en": "Shadow fleet crackdown turns to Russian oil imports",
-    "ro": "Măsurile de combatere a „flotei fantomă” vizează acum importurile de petrol din Rusia",
-    "bg": "Мерките срещу „сенчестия флот“ се насочват към вноса на руски петрол"
-   },
-   "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declaration issued following…",
-   "url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
-   "source": "Splash247",
-   "published": "2026-12-06T21:00:00Z",
-   "fetched": "2026-12-06T21:56:11Z",
-   "image": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

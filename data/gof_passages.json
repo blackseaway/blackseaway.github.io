@@ -4139,6 +4139,33 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-18T02:02:19Z",
+   "dir": "in",
+   "mmsi": "230687000",
+   "imo": "9892432",
+   "name": "JAARLI",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-18T02:02:03Z",
+   "dir": "in",
+   "mmsi": "273127420",
+   "imo": "9383869",
+   "name": "KEY",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-18T02:02:20Z",
+   "dir": "in",
+   "mmsi": "636019392",
+   "imo": "9398280",
+   "name": "TIGERLILY",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
