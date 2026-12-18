@@ -3625,6 +3625,20 @@
    "lat": 59.5481,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-461000238-83222",
+   "type": "SPOOFING",
+   "t": "2026-12-18T12:54:46Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.3664,
+   "lat": 60.34,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }

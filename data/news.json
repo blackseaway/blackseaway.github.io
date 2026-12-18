@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:48:04Z",
+ "updated": "2026-12-18T12:53:56Z",
  "items": [
   {
    "id": "ad868ffe8af5",
@@ -21,7 +21,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Stiripesurse",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08xMDN3VnphRmtSc09WemlxeEhBWTB3TXJyMktyZ0VmM2pmTjdjMVpGa0pScXVPMGJNMlFTSFd0NjRkcjBJa2cxR1RjMTV4M1ZpcnlOZll0cjU3QXd0LThDV2phckdYZV9XZ2txS3F6d3FzNW9wZDk3OHlaZFFvNGx2djZyeENQZEcwM2VxVDIwMDhjRi1VRUZZMWtvWXNZWTJocXpjOG94blQwX2pCTmNWQQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -359,6 +364,35 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6236513b42e1",
+   "lang": "ro",
+   "title": "ANR Incendiu la bordul navei ORIS SOFI, în Marea Neagră. SAR Apollo a plecat din Sulina pentru intervenție",
+   "titles": {
+    "ro": "ANR Incendiu la bordul navei ORIS SOFI, în Marea Neagră. SAR Apollo a plecat din Sulina pentru intervenție"
+   },
+   "summary": "Interventie de urgenta in Marea Neagra, dupa izbucnirea unui incendiu la bordul navei comerciale ORIS SOFI, sub pavilion Panama, aflata la aproximativ 6 mile marine sud de Bara Sulina.",
+   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/anr-incendiu-la-bordul-navei-oris-sofi-in-marea-neagra-sar-apollo-a-plecat-din-sulina-pentru-interventie-964602.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-17T16:42:00Z",
+   "fetched": "2026-12-18T12:49:47Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/10/23/DANIELA/arsvom.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.1ESzxONLyL8TzlntDHlUxw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "ZIUA de Constanta",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTlpoZThUYnZ4ODA0T0ZVQWlWOEE3SUxkdndrMkxScEhGSGRzMHFmMUh3RlFldV9RWWg2d0FzWm9nT3FSSUpQUlhDZnU5bWdDVmpFUW9Ld2s5NFJIdGJIczU3TXVhVXRETGQ3dV9NUk1sYU81SkZKMF9WcHo4alpDY2lFbmpmU0xyZTQzdkhCOWcyWnRrU19FYTJCRFdheVFmaEd5MWpUZlhLR1lLREZwZ3k5M2l2b3RwT2ZGR3BZWnNCSlppYnkycWZPZFFJNXR2UWZCTjRYOXlpZ3RKY2RwM1BDYkhDRUQ0bFlIcTQ0Q1pPSWc?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10375,42 +10409,6 @@
    ],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "b00f44620f68",
-   "lang": "bg",
-   "title": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
-   "titles": {
-    "bg": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
-    "en": "Russian attacks on Chernomorsk: Moscow reports strikes on two ships carrying military cargo",
-    "ro": "Atacuri rusești împotriva orașului Chernomorsk: Moscova a anunțat că a lovit două nave care transportau încărcătură militară"
-   },
-   "summary": "Москва твърди, че плавателните съдове са превозвали доставки за украинската армия. Ройтерс не е успяла да потвърди информацията независимо ...",
-   "url": "https://fakti.bg/world/1109638-ruski-ataki-sreshtu-chernomorsk-moskva-saobshti-za-udari-po-dva-koraba-s-voenen-tovar",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-07T11:32:27Z",
-   "fetched": "2026-12-07T13:30:00Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/197/ruski-ataki-sreshtu-chernomorsk-moskva-saobshti-za-udari-po-dva-koraba-s-voenen-tovar-2.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "chornomorsk"
-   ],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
-    },
-    {
-     "source": "Bulgaria ON AIR",
-     "url": "https://www.bgonair.bg/a/4-world/439176-rusiya-udari-dva-koraba-s-voenen-tovar-v-cherno-more"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
