@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T18:21:03Z",
+ "updated": "2026-12-18T18:59:22Z",
  "source": "Open-Meteo.com",
  "ports": {
   "odesa": {
-   "wave_height": 1.12,
-   "wave_direction": 178,
-   "wave_period": 4.45,
+   "wave_height": 1.14,
+   "wave_direction": 177,
+   "wave_period": 4.5,
    "sea_temp": 6.5,
    "wave_max_24h": 1.2,
    "days": [
@@ -33,12 +33,12 @@
    "wind_gusts": 22.0,
    "air_temp": 7.6,
    "gusts_max_24h": 23.1,
-   "updated": "2026-12-18T18:20:15Z"
+   "updated": "2026-12-18T18:58:35Z"
   },
   "danube": {
    "wave_height": 1.2,
-   "wave_direction": 168,
-   "wave_period": 4.4,
+   "wave_direction": 167,
+   "wave_period": 4.45,
    "sea_temp": 7.7,
    "wave_max_24h": 1.2,
    "days": [
@@ -61,16 +61,16 @@
      "wind_max": 12.9
     }
    ],
-   "wind_speed": 18.1,
-   "wind_direction": 168,
+   "wind_speed": 18.2,
+   "wind_direction": 166,
    "wind_gusts": 23.9,
    "air_temp": 8.4,
    "gusts_max_24h": 23.9,
-   "updated": "2026-12-18T18:20:17Z"
+   "updated": "2026-12-18T18:58:37Z"
   },
   "constanta": {
    "wave_height": 0.96,
-   "wave_direction": 161,
+   "wave_direction": 160,
    "wave_period": 3.95,
    "sea_temp": 7.9,
    "wave_max_24h": 1.0,
@@ -94,17 +94,17 @@
      "wind_max": 11.4
     }
    ],
-   "wind_speed": 16.4,
-   "wind_direction": 173,
+   "wind_speed": 16.3,
+   "wind_direction": 172,
    "wind_gusts": 21.4,
-   "air_temp": 9.1,
+   "air_temp": 9.2,
    "gusts_max_24h": 23.3,
-   "updated": "2026-12-18T18:20:19Z"
+   "updated": "2026-12-18T18:58:38Z"
   },
   "varna": {
-   "wave_height": 0.38,
-   "wave_direction": 136,
-   "wave_period": 3.15,
+   "wave_height": 0.4,
+   "wave_direction": 135,
+   "wave_period": 3.2,
    "sea_temp": 6.9,
    "wave_max_24h": 0.4,
    "days": [
@@ -127,15 +127,15 @@
      "wind_max": 8.5
     }
    ],
-   "wind_speed": 7.2,
-   "wind_direction": 182,
+   "wind_speed": 6.4,
+   "wind_direction": 185,
    "wind_gusts": 10.1,
    "air_temp": 8.5,
    "gusts_max_24h": 15.4,
-   "updated": "2026-12-18T18:20:20Z"
+   "updated": "2026-12-18T18:58:40Z"
   },
   "burgas": {
-   "wave_height": 0.18,
+   "wave_height": 0.2,
    "wave_direction": 119,
    "wave_period": 3.2,
    "sea_temp": 7.7,
@@ -160,17 +160,17 @@
      "wind_max": 3.8
     }
    ],
-   "wind_speed": 3.2,
-   "wind_direction": 245,
+   "wind_speed": 3.3,
+   "wind_direction": 249,
    "wind_gusts": 5.6,
-   "air_temp": 4.2,
+   "air_temp": 4.5,
    "gusts_max_24h": 6.0,
-   "updated": "2026-12-18T18:20:57Z"
+   "updated": "2026-12-18T18:58:41Z"
   },
   "bosphorus": {
    "wave_height": 0.1,
    "wave_direction": 61,
-   "wave_period": 3.55,
+   "wave_period": 3.5,
    "sea_temp": 9.7,
    "wave_max_24h": 0.2,
    "days": [
@@ -193,17 +193,17 @@
      "wind_max": 12.4
     }
    ],
-   "wind_speed": 3.4,
-   "wind_direction": 196,
+   "wind_speed": 3.6,
+   "wind_direction": 193,
    "wind_gusts": 6.6,
-   "air_temp": 5.7,
+   "air_temp": 5.9,
    "gusts_max_24h": 7.0,
-   "updated": "2026-12-18T18:20:59Z"
+   "updated": "2026-12-18T18:59:18Z"
   },
   "georgia": {
    "wave_height": 0.38,
    "wave_direction": 288,
-   "wave_period": 6.15,
+   "wave_period": 6.1,
    "sea_temp": 13.3,
    "wave_max_24h": 0.5,
    "days": [
@@ -226,17 +226,17 @@
      "wind_max": 7.5
     }
    ],
-   "wind_speed": 5.8,
-   "wind_direction": 70,
+   "wind_speed": 6.2,
+   "wind_direction": 66,
    "wind_gusts": 8.6,
    "air_temp": 8.1,
    "gusts_max_24h": 8.7,
-   "updated": "2026-12-18T18:21:00Z"
+   "updated": "2026-12-18T18:59:19Z"
   },
   "russia": {
-   "wave_height": 0.28,
-   "wave_direction": 247,
-   "wave_period": 4.8,
+   "wave_height": 0.3,
+   "wave_direction": 241,
+   "wave_period": 4.55,
    "sea_temp": 12.5,
    "wave_max_24h": 0.4,
    "days": [
@@ -259,12 +259,12 @@
      "wind_max": 8.5
     }
    ],
-   "wind_speed": 4.3,
-   "wind_direction": 82,
+   "wind_speed": 4.5,
+   "wind_direction": 90,
    "wind_gusts": 8.7,
-   "air_temp": 2.8,
+   "air_temp": 3.2,
    "gusts_max_24h": 11.1,
-   "updated": "2026-12-18T18:21:02Z"
+   "updated": "2026-12-18T18:59:21Z"
   }
  }
 }
