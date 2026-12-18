@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-18T07:09:43Z",
+ "updated": "2026-12-18T08:14:51Z",
  "items": [
+  {
+   "id": "04559494805e",
+   "lang": "en",
+   "title": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi",
+   "titles": {
+    "en": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5",
+   "source": "The Independent",
+   "published": "2026-12-18T06:46:00Z",
+   "fetched": "2026-12-18T08:11:14Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "a9b48ad99100",
    "lang": "bg",
@@ -87,6 +108,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8a1d7e5619ef",
+   "lang": "en",
+   "title": "Can India help end the Russia-Ukraine war and restore security in the Black Sea?",
+   "titles": {
+    "en": "Can India help end the Russia-Ukraine war and restore security in the Black Sea?"
+   },
+   "summary": "India’s potential mediation role, particularly in restoring Black Sea shipping and ensuring global food security, could open new avenues for ...",
+   "url": "https://news.az/news/can-india-help-end-the-russia-ukraine-war-and-restore-security-in-the-black-sea",
+   "source": "News.az",
+   "published": "2026-12-17T21:02:00Z",
+   "fetched": "2026-12-18T08:11:14Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -280,6 +323,31 @@
    "img_checked": true
   },
   {
+   "id": "258d834df4c3",
+   "lang": "ro",
+   "title": "Raport: Dronele pierdute au depășit minele marine și au devenit principala amenințare explozivă din Marea Neagră. Incidente majore în apropierea portului Constanța și ...",
+   "titles": {
+    "ro": "Raport: Dronele pierdute au depășit minele marine și au devenit principala amenințare explozivă din Marea Neagră. Incidente majore în apropierea portului Constanța și ..."
+   },
+   "summary": "Dronele pierdute reprezintă 73% din incidentele explozive din M. Neagră în 2026. Incidente grave au avut loc lângă Constanța și Neptun Deep.",
+   "url": "https://www.go4it.ro/tehnologie-militara/raport-dronele-pierdute-au-depasit-minele-marine-si-au-devenit-principala-amenintare-exploziva-din-marea-neagra-incidente-majore-in-apropierea-portului-constanta-si-a-proiectului-neptun-deep-19291660/",
+   "source": "Go4IT",
+   "published": "2026-12-17T16:00:00Z",
+   "fetched": "2026-12-18T08:11:14Z",
+   "image": "https://www.go4it.ro/wp-content/uploads/2026/12/drona-maritima-usv-sistem-comunicatii-antene-scaled.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.gj6USWxJEBDr2I_gB4LwlQ&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1e3338b2a057",
    "lang": "en",
    "title": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea",
@@ -387,7 +455,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Splash247",
+     "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -410,6 +483,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0ef970924758",
+   "lang": "ro",
+   "title": "Compania Națională Administrația Porturilor Maritime SA Constanța organizează concurs pentru diverse posturi vacante",
+   "titles": {
+    "ro": "Compania Națională Administrația Porturilor Maritime SA Constanța organizează concurs pentru diverse posturi vacante"
+   },
+   "summary": "Compania Nationala Administratia Porturilor Maritime SA Constanta organizeaza procedura de recrutare si selectie din sursa externa pentru ocuparea a unui post vacant de lacatus mecanic ...",
+   "url": "https://www.ziuaconstanta.ro/informatii/anunturi-speciale/compania-nationala-administratia-porturilor-maritime-sa-constanta-organizeaza-concurs-pentru-diverse-posturi-vacante-964487.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-17T11:01:00Z",
+   "fetched": "2026-12-18T08:11:14Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/17/giselle/cnapmc-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zf3XWWKw5eIPIT41ToQSEw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2240,6 +2337,27 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e498fd49e9e3",
+   "lang": "en",
+   "title": "Watch: Syrian Sailors Face Rising Peril As Drone Strikes Expand Across The Black Sea",
+   "titles": {
+    "en": "Watch: Syrian Sailors Face Rising Peril As Drone Strikes Expand Across The Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmpPUGVJVVFaMURDVXZSQjBOSDNQWm5RUTAwenRPZjJCc2NnaVJqdW5tYjJxY05ab1AxUDN0UTROQzBiNHhacFJ3MHNYZWE0UUhlUWFkSXItMHJaMHlJb2g3QWxxUUlRU3RLT2s3UmFMMURLRHFNalMzNUExUEhjY2p2clN6c3ZIZi1lV3BYTTVTdXRvdHRWN3VTbk9SUnh0MHItWGUybUUxQjRZa2c?oc=5",
+   "source": "tippinsights",
+   "published": "2026-12-15T18:58:01Z",
+   "fetched": "2026-12-18T08:11:14Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10351,143 +10469,6 @@
     "burgas"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9730b06ed685",
-   "lang": "en",
-   "title": "Multiple drones strike Turkish ship in the Black Sea",
-   "titles": {
-    "en": "Multiple drones strike Turkish ship in the Black Sea",
-    "ro": "Mai multe drone au lovit o navă turcă în Marea Neagră",
-    "bg": "Няколко дрона атакуват турски кораб в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnpEbzdzQkd5dmJ4VUJ5azViWnZCbmlfR0twSU11Rm9RTDZmenM0dGNBcVhkQTVDdndkTWxzWDhvWFFqM01TSmdkM2pjVmItQjgxdnZTNGU0MTBzbER3WmQ5Zy05VkQyVXdIUFVhdy1mU1Zfcjd6LXR0T0tZc2NZQVFSQVFxQ3RoY0M0S0tzdGJpYTNlT0tldDZHWG5DaVBWNXlnYkxmOFZhdw?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-07T07:16:29Z",
-   "fetched": "2026-12-07T08:52:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "816223a6b92d",
-   "lang": "bg",
-   "title": "Втори кораб заседна в Черно море край Турция за пет дни - Maritime.bg",
-   "titles": {
-    "bg": "Втори кораб заседна в Черно море край Турция за пет дни - Maritime.bg",
-    "en": "Second ship runs aground in the Black Sea off the coast of Turkey in five days - Maritime.bg",
-    "ro": "A doua navă a eșuat în Marea Neagră, în largul Turciei, în decurs de cinci zile - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IX3gtT1V3Z29Za21PRnpMci1jN0E0S1pLaHBXWFVTX09CdjRxb0F3RUVCTEd4OFM3WmFBTXkxVTNRY2c4Rnc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-07T06:55:00Z",
-   "fetched": "2026-12-07T18:10:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSckN3R0pNenotMDZGS0F4dUhBakJISGFXQnBMM0xmRFc2dFVrUFQ0RzI5TUt3S3FINVVFTmpDbEl4VV9BYXc?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "94cefab38be6",
-   "lang": "en",
-   "title": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-   "titles": {
-    "en": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-    "ro": "Marea Neagră este acum „un teatru de operațiuni militare”, a declarat ministrul bulgar de externe pentru Euronews",
-    "bg": "„Черно море в момента е «театър на военни действия»“, заяви българският външен министър пред Euronews"
-   },
-   "summary": "Bulgaria is working with allies and partners beyond Europe to secure a halt to attacks in the Black Sea, Foreign Minister Velislava Petrova-Chamova told Euronews, warning that the toll on commercial ...",
-   "url": "https://www.aol.co.uk/articles/black-sea-now-theatre-military-135837000.html",
-   "source": "AOL.co.uk",
-   "published": "2026-12-07T05:58:00Z",
-   "fetched": "2026-12-07T15:16:11Z",
-   "image": "https://hermes.media.static.aol.com/media/2026/12/07/0d0efb7b-ae23-30c6-a96c-1995bfc60a70/7cb26bbd-a38b-4a99-91cb-e1341c4bc094.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.bUWoNIF0wtyn5UuM2vag0Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/ue/sefa-diplomatiei-bulgare-considera-ca-marea-neagra-a-devenit-un-teatru-de-activitate-militara-acest-lucru-este-inacceptabil-4069189"
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "48bc57184f75",
-   "lang": "en",
-   "title": "Romania, Bulgaria Discuss Black Sea Shipping Security After Deadly Drone Attacks",
-   "titles": {
-    "en": "Romania, Bulgaria Discuss Black Sea Shipping Security After Deadly Drone Attacks",
-    "ro": "România și Bulgaria discută despre securitatea transportului maritim pe Marea Neagră în urma unor atacuri mortale cu drone",
-    "bg": "Румъния и България обсъждат сигурността на корабоплаването в Черно море след смъртоносни атаки с дронове"
-   },
-   "summary": "Romania and Bulgaria are looking to improve how they monitor Black Sea shipping after drone attacks on commercial vessels.",
-   "url": "https://thedefensepost.com/2026/12/07/romania-bulgaria-black-sea-security/",
-   "source": "The Defense Post",
-   "published": "2026-12-07T03:58:00Z",
-   "fetched": "2026-12-07T13:30:00Z",
-   "image": "https://thedefensepost.com/wp-content/uploads/2023/08/ships-black-sea.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vp2KnDDB66PTaj19XgREYw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6f0e8aaa791e",
-   "lang": "en",
-   "title": "Athens-based Ukrainian owner moves into product tankers with Odfjell and Hafnia buys",
-   "titles": {
-    "en": "Athens-based Ukrainian owner moves into product tankers with Odfjell and Hafnia buys",
-    "ro": "Un proprietar ucrainean cu sediul în Atena intră pe piața navelor-cisternă pentru produse petroliere prin achiziții de la Odfjell și Hafnia",
-    "bg": "Украински собственик със седалище в Атина навлиза в сектора на танкерите за превоз на продукти чрез сделки с Odfjell и Hafnia"
-   },
-   "summary": "TradeWinds depends on being able to display ads on our services in order to finance our journalism. Sergey Nazarenko-led Oris Maritime spends more than $100m to break into the MR2 carrier market ...",
-   "url": "https://www.tradewindsnews.com/tankers/athens-based-ukrainian-owner-moves-into-product-tankers-with-odfjell-and-hafnia-buys/2-1-2084850",
-   "source": "TradeWinds",
-   "published": "2026-12-07T02:02:00Z",
-   "fetched": "2026-12-07T10:28:03Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/82f47c8508e05fefcee803d7c270ae3c?crop=1800%2C900%2Cx0%2Cy447%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.N45xUD_x-f664F3G7MWK2A&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
