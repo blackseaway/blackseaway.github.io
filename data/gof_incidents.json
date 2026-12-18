@@ -3597,6 +3597,20 @@
    "lat": 59.8459,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-461000238-83221",
+   "type": "SPOOFING",
+   "t": "2026-12-18T10:00:35Z",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.9504,
+   "lat": 60.5241,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
