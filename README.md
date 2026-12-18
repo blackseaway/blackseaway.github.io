@@ -1,6 +1,6 @@
 # Black Sea Way
 
-Сайт: https://blackseaway.github.io/ (EN / RO / BG / FI / ET / LT)
+Сайт: https://blackseaway.media/ (EN / RO / BG)
 
 Незалежний моніторинг обстрілів у Чорному морі, морської логістики, страхування та цін. Сайт сам збирає новини щогодини, перекладає заголовки через DeepL, рахує статистику (теми, гарячі точки, карта) і публікує пости у Facebook, Instagram і Threads.
 

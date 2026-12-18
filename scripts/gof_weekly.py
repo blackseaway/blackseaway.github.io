@@ -20,7 +20,7 @@ from common import CONFIG, DATA, ROOT, http_request, load_json, normalize  # noq
 from fetch_news import bing_url, google_news_url, is_blocked, parse_feed  # noqa: E402
 
 POSTS = ROOT / "content" / "posts"
-PAGE = "https://blackseaway.github.io/en/gulf-of-finland.html"
+PAGE = "https://blackseaway.media/en/gulf-of-finland.html"
 PLACE = re.compile(r"baltic|gulf of finland|finland|finnish|estonia|primorsk|ust-luga|ust luga|vysotsk|estlink|balticconnector|"
                    r"kilpilahti|porvoo|helsinki|tallinn|kotka|hanko|kaliningrad|danish straits|skagen", re.I)
 TOPIC = re.compile(r"shadow fleet|tanker|oil|sanction|cable|pipeline|vessel|ship|seiz|detain|navy|coast guard|insur|gps|jamming|spoof", re.I)

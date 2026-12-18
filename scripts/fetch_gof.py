@@ -28,7 +28,7 @@ import gof_score as g  # noqa: E402
 
 CACHE = ROOT / "gof_cache"
 DT = "https://meri.digitraffic.fi/api/ais/v1"
-UA = "BlackSeaWay/1.0 (+https://blackseaway.github.io/)"
+UA = "BlackSeaWay/1.0 (+https://blackseaway.media/)"
 DAY = 86400
 
 
@@ -649,7 +649,7 @@ LABEL = {"ENTRY_RED": "🔴 Critical-risk vessel entered the Gulf of Finland", "
 def notify(items, cfg):
     if not items:
         return
-    page = "https://blackseaway.github.io/en/gulf-of-finland.html"
+    page = "https://blackseaway.media/en/gulf-of-finland.html"
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if tok and chat:
         for i in items[:10]:

@@ -6,7 +6,7 @@ author: Black Sea Way monitoring desk
 kind: analysis
 draft: false
 ---
-This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https://blackseaway.github.io/en/gulf-of-finland.html), which tracks Russian “shadow fleet” tankers and other high-risk ships between the Hanko – Osmussaar line and the Russian oil ports. It covers 30 Nov–6 Dec 2026.
+This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https://blackseaway.media/en/gulf-of-finland.html), which tracks Russian “shadow fleet” tankers and other high-risk ships between the Hanko – Osmussaar line and the Russian oil ports. It covers 30 Nov–6 Dec 2026.
 
 *The monitor started collecting data on 2026-12-03, so this first report covers only part of the week.*
 
@@ -48,7 +48,7 @@ This is the weekly summary of the [Gulf of Finland Maritime Risk Monitor](https:
 | CAMEL | 9341079 |  | AU, CA, EU, UA, UK, US | Ust-Luga |
 | CORE AXIS | 9379210 | LR | UA | St Petersburg |
 
-…and 58 more. The full list is on the [monitor](https://blackseaway.github.io/en/gulf-of-finland.html) and can be downloaded as CSV.
+…and 58 more. The full list is on the [monitor](https://blackseaway.media/en/gulf-of-finland.html) and can be downloaded as CSV.
 
 Flags of the sanctioned ships: RU 50, SL 6, ? 5, LR 4, MH 3, BB 2, GQ 2, PA 2.
 
