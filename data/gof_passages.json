@@ -4175,6 +4175,24 @@
    "name": "AFRAPEARL II",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-18T04:58:54Z",
+   "dir": "in",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-18T04:58:59Z",
+   "dir": "in",
+   "mmsi": "538005019",
+   "imo": "9618630",
+   "name": "GLOBAL NOVA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
