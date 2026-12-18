@@ -3639,6 +3639,20 @@
    "lat": 60.34,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-667002413-1797601576",
+   "type": "ENTRY_RED",
+   "t": "2026-12-18T13:47:06Z",
+   "mmsi": "667002413",
+   "imo": "9278064",
+   "name": "SOFOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3677,
+   "lat": 59.5687,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }

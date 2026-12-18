@@ -4333,6 +4333,28 @@
    "name": "BLACK SUNRISE",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-18T13:46:18Z",
+   "dir": "out",
+   "mmsi": "273432110",
+   "imo": "9202053",
+   "name": "SEVERNIY PROECT",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-18T13:46:16Z",
+   "dir": "in",
+   "mmsi": "667002413",
+   "imo": "9278064",
+   "name": "SOFOS",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
