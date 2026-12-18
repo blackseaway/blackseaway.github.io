@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:46:19Z",
+ "updated": "2026-12-18T14:02:35Z",
  "items": [
   {
    "id": "a7c38dcb39ed",
@@ -153,6 +153,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "350b451d89b1",
+   "lang": "en",
+   "title": "Peskov: the festive ‘ceasefire’ applies to the Black Sea",
+   "titles": {
+    "en": "Peskov: the festive ‘ceasefire’ applies to the Black Sea"
+   },
+   "summary": "After initially saying the maritime area was excluded, the Kremlin spokesman clarified that the ceasefire would cover the Black Sea if Ukraine refrains from strikes.",
+   "url": "https://logos-pres.md/en/news/peskov-the-festive-ceasefire-applies-to-the-black-sea/",
+   "source": "logos-pres",
+   "published": "2026-12-18T05:42:00Z",
+   "fetched": "2026-12-18T13:58:04Z",
+   "image": "https://logos-pres.md/wp-content/uploads/2026/12/peskov.webp",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -381,6 +403,29 @@
    "img_checked": true
   },
   {
+   "id": "7a38ea8048f5",
+   "lang": "bg",
+   "title": "Нова атака срещу танкер в териториалните води на Румъния (ВИДЕО)",
+   "titles": {
+    "bg": "Нова атака срещу танкер в териториалните води на Румъния (ВИДЕО)"
+   },
+   "summary": "Танкерът „Oris Sofi“ е бил поразен от безпилотен летателен апарат в Черно море, в териториалните води на Румъния. Ударът е засегнал надстройката на плавателния съд и е предизвикал пожар на борда, ...",
+   "url": "https://nova.bg/news/view/2026/12/18/563404/%D0%BD%D0%BE%D0%B2%D0%B0-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D1%81%D1%80%D0%B5%D1%89%D1%83-%D1%82%D0%B0%D0%BD%D0%BA%D0%B5%D1%80-%D0%B2-%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%D1%82%D0%B5-%D0%B2%D0%BE%D0%B4%D0%B8-%D0%BD%D0%B0-%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/",
+   "source": "Нова телевизия",
+   "published": "2026-12-17T17:36:00Z",
+   "fetched": "2026-12-18T13:58:04Z",
+   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1791381593.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0be4163015cd",
    "lang": "bg",
    "title": "site.btaПожар е избухнал на борда на търговски кораб в румънските териториални води в Черно море",
@@ -472,7 +517,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWIyejFBT2c0OEJ6cU94aGpFVGtCNzV2QzJSaGJpeERBbGU0endVTldZZnhxbUppeXJjams3YV9DcTFGSXdhaG16YlhVUlRBbWFyaVlxRlE1bGRrWVg4bFVyOHZzNVJMMV9TV28xdXlDVjN2dmZxbWJaZnNkYUNwV2VXeXZNcVNUelNHSmRRQTlhN3B4d0ttTHNKRE9xWUNRTUI4VlloRGxfcTFGY2RKWXV4TEZBVHExOVh4eHduSTZXVl9FbnpwUU5JSWk2WWJQWjN2UE5vMEVUSnpPeHNtTzhyaw?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -562,6 +612,18 @@
     {
      "source": "Evenimentul Zilei",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmJQXzIxZllxTDBVaVo3cnQxUEhva1VDRXREcjBLVUE5ZEtmN1EzNllqRGY3Uy1QdWVDYU50Smdhb1kxb0hlaVpBalA5RnVGYU8waGRpUHdvZDdKbzJ5X3IyMUhTT1dOZ0tWSG5vSGhkakgyN3dhc2ZvcFdoVVZvTDE1R2ZVallCeGdNU3VJWDhwRTczS2xSbHR1cVFzYUJDLXUwWWQzWEh1WnM?oc=5"
+    },
+    {
+     "source": "Știrile PRO TV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-in-apropiere-de-bara-sulina-intervin-echipajele-de-urgenta.html"
+    },
+    {
+     "source": "Euronews România",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3ZLT0kwTEktNGRyZWZDQVE1eUhCMEtlY2UwNWxfT09zbE1ULW9MOGZqSEVMVlNGUXBwQ2lHNm5Hd1hDRU5lckNmZ3BTeHkzenVWbDBabjhJRVRZRnBHZE1rYkV1R1I5SXZBNDRSNlo4M2tCS1VPVncwS0FtQlkwUW9sMzRjX0hkMGZlb3l1dnRKM3ZJUlB1SWtsSkNnMkhxZUNxYnVRWmlPOFJfX3hFdnF4Ung?oc=5"
+    },
+    {
+     "source": "Ziarul de Iaşi",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZndTVFo1aWlPbF9hNzZ5elp0MTNCMmhxSUQ2Z19jTzQ1ZWR3cE1KeEswUmRON25qTWNCV19ndi1NRTd1OUFab05CR1N1d3VJNlVzcndpTnN0SV9LUEl4OGFWWGNwczNMTm5nWWxCQlQtc0ItVy12V0JlLWxuRTlZWFRscVczVUlWRE5yMmdwLVZkTlZWODFGUjJfdUh1MWlnOWtSbU5SMkItamdpSDYxbm9OcnRnRnNZWmFYSjBRYVBDVmx1bmNuWEVjNHdLSlpncmFRVWotcTFvcWpsUnNSYmdRZw?oc=5"
     }
    ],
    "img_tried": true,
@@ -670,6 +732,10 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/actualitate/evenimente/interventie-de-urgenta-in-marea-neagra-un-incendiu-a-izbucnit-la-bordul-unei-nave-in-zona-sulina-4086475"
+    },
+    {
+     "source": "ZIUA de Constanta",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQnAzN2RRYmVKUFVZQjYxeDdtQ2pPTHJsUzUzWkIyX1ZEbk42NXZKazF1SFVFZ19VNXdsT2tzTUg2NkNrWjVyMHBOUWpuR1dpcnVLeHhnQzlqcnplU00tT25EQjNTSEV2X290VExBWnZaeE8teDdqaHdzSlo5ZWZmZWlhQXcxMHFNY3lYeFFkX0NCenJHcWhYWldIYm9lNkxuWHhaT0UyUWtIZDhaNzRLX2xmVWl0TG9fRU5WeWRNdDJUTmRRLU1EeXB5ZmdhVTlzSldzaFctQmh0aTlZSFI4WnVFdlNFbUJzNExMUjhMQmZMTkpXRDlxYzEyZllXakdsLXVQaEhIdnhzMjQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -812,6 +878,30 @@
    "img_checked": true
   },
   {
+   "id": "79eb7a957363",
+   "lang": "en",
+   "title": "Russia Says Christmas Ceasefire With Ukraine Will Also Cover Black Sea",
+   "titles": {
+    "en": "Russia Says Christmas Ceasefire With Ukraine Will Also Cover Black Sea"
+   },
+   "summary": "Moscow says the maritime truce depends on Kyiv refraining from attacks, amid continuing threats to commercial shipping. Russia has said that a series of temporary holiday ceasefires agreed with ...",
+   "url": "https://www.arise.tv/russia-says-christmas-ceasefire-with-ukraine-will-also-cover-black-sea/",
+   "source": "Arise",
+   "published": "2026-12-17T16:29:00Z",
+   "fetched": "2026-12-18T13:58:04Z",
+   "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2023/09/Ukraine-Missile-Hits-Russias-Black-Sea-Fleet-Headquarters-In-Crimea.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "104cd4fa52ba",
    "lang": "en",
    "title": "Russia leaves Black Sea shipping out of Ukraine holiday truces",
@@ -945,6 +1035,33 @@
    ],
    "places": [
     "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3d57cd4c53aa",
+   "lang": "en",
+   "title": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities",
+   "titles": {
+    "en": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities"
+   },
+   "summary": "KYIV, Ukraine, Sept 23, 2026 (BSS/AFP) - A Russian attack on a commercial cargo ship in Ukraine's southern Black Sea port of Odesa killed its captain, Ukrainian authorities said on Wednesday. Attacks ...",
+   "url": "https://www.bssnews.net/international/427416",
+   "source": "Bangladesh Sangsbad Sangstha",
+   "published": "2026-12-17T16:00:00Z",
+   "fetched": "2026-12-18T13:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
    ],
    "also": [],
    "img_tried": true,
@@ -10052,21 +10169,19 @@
    "img_checked": true
   },
   {
-   "id": "eb2d8fba1eaa",
+   "id": "166a90354ee5",
    "lang": "ro",
-   "title": "Forțele Navale Române au mobilizat mai multe nave și un elicopter pe Marea Neagră. Sunt căutate drone și mine marine",
+   "title": "Forțele Navale Române, misiuni în Marea Neagră și pe Dunăre pentru identificarea dronelor și minelor marine",
    "titles": {
-    "ro": "Forțele Navale Române au mobilizat mai multe nave și un elicopter pe Marea Neagră. Sunt căutate drone și mine marine",
-    "en": "The Romanian Navy has deployed several ships and a helicopter to the Black Sea. They are searching for drones and sea mines.",
-    "bg": "Румънските военноморски сили са мобилизирали няколко кораба и един хеликоптер в Черно море. Търсят се дронове и морски мини"
+    "ro": "Forțele Navale Române, misiuni în Marea Neagră și pe Dunăre pentru identificarea dronelor și minelor marine"
    },
-   "summary": "Forțele Navale Române au mobilizat mai multe nave militare și un elicopter pentru misiuni de supraveghere în Marea Neagră și pe Dunăre, în contextul riscurilor generate de posibile fragmente de drone ...",
-   "url": "https://ziare.com/razboi-ucraina/forte-navale-romane-mobilizat-nave-militare-marea-neagra-drone-mine-marine-2052307",
-   "source": "Ziare.com",
-   "published": "2026-12-08T06:42:00Z",
-   "fetched": "2026-12-08T15:15:03Z",
+   "summary": "Forțele Navale Române au mobilizat mai multe nave militare și un elicopter IAR-330 Puma Naval pentru misiuni de supraveghere în Marea Neagră și pe Dunăre. Operațiunile vizează identificarea și neutral ...",
+   "url": "https://newsweek.ro/aparare/fortele-navale-romane-misiuni-in-marea-neagra-si-pe-dunare-pentru-identificarea-dronelor-si-minelor-marine",
+   "source": "Newsweek Romania",
+   "published": "2026-12-08T06:40:00Z",
+   "fetched": "2026-12-18T13:58:04Z",
    "image": "https://s1.ziareromania.ro/?mmid=332fb56b3ff3800964",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tpi7slVE-Xk8OwTd8P1kTg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4LMc0agUOWzFf2xil2HvPw&pid=News",
    "topics": [
     "attacks",
     "shipping"
@@ -10075,6 +10190,10 @@
     "danube"
    ],
    "also": [
+    {
+     "source": "Ziare.com",
+     "url": "https://ziare.com/razboi-ucraina/forte-navale-romane-mobilizat-nave-militare-marea-neagra-drone-mine-marine-2052307"
+    },
     {
      "source": "Evenimentul Zilei",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUFocGplbldJSWpzakstakZCeGFNLXFYNG1QV3RwTHhaOXRTUXRVRnR6TG5VZU9Ycm5zU3ppYnkxSlo3WVRQWUtDUXhqZmQ2MGNOV0hpenZnLTh4cnF4b2FlUFhnWUd5anUyYmVTb1FGUmI3dzVlc25sZHZNR3NySkZjRHcweU5yeG9BVng3RWdqUnRramJOcHBibVBGbDFERjdlb0hkZVlUalo2V1dZdlJha2RJUXp0OEhwczJaei1iSkF0aEl1NjZfX0F4X1Q1QzA2aDVlUmExem9NR0ZzS3lFbzZGcThVcTZHczhVWWlfRVhUVTBaNTV3?oc=5"
@@ -10088,7 +10207,6 @@
      "url": "https://evz.ro/fortele-navale-romane-intensifica-supravegherea-in-marea-neagra-si-pe-dunare-nave-militare-si-un-elicopter-cauta-fragmente-de-drone-si-mine-marine.html"
     }
    ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10223,104 +10341,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3b3352a839f9",
-   "lang": "en",
-   "title": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
-   "titles": {
-    "en": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
-    "ro": "Nava de marfă „Omaya” s-a eșuat în Marea Neagră, în apele teritoriale turce; toți cei 15 membri ai echipajului au fost salvați",
-    "bg": "Търговският кораб „Омая“ се е засял в турската част на Черно море, всички 15 члена на екипажа са спасени"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclZvV2ZpQ3pFNlQ5M2NybzZXejZPZ1JYWW1NSHBSRFFHa1ltWGJzSEJ6SEMzT1RNSG5hTEZTT0xxc2w3N1hwcE8wcXlHalB1TDlyVmlLZlM2NVJiU19wOEMyNjlLSUpnV3BTSkRaOVdVTnNfelR6X2E0MUxrbndUWkljSGtEcDZydFF0RjAteXdFYWVncWszd0NfekM0OGNxSXJnWG5qZjk2dExVNHR3bHFSdmlTNEJ5LUpybGxZZXllczA?oc=5",
-   "source": "Data Portuaria",
-   "published": "2026-12-08T01:05:25Z",
-   "fetched": "2026-12-08T04:15:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "87f3a0b4d0ac",
-   "lang": "en",
-   "title": "Drones Strike Turkish Ro/Ro Vessel in Black Sea off Tuapse",
-   "titles": {
-    "en": "Drones Strike Turkish Ro/Ro Vessel in Black Sea off Tuapse",
-    "ro": "Dronele au lovit o navă turcă de tip Ro/Ro în Marea Neagră, în largul orașului Tuapse",
-    "bg": "Дронове атакуват турски ро-ро кораб в Черно море край Туапсе"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDF4SU5Xb1RtREc3NXhGOTY4SGxPRzIzWUV2ZE92M1JBVEpLOExJUDJIczdPQjdody10ZnFhR1dLQU5hZE1UQzFtVW93RTcwbVd0WFlNV1BISHloU2RmVGItQ29NSS1PYzVkM3U0aFNEdGRRZ2s0eWNteTE2cU1wZ1NxSk1uU3dpWXpQWk00QjFuOUNWUUlLUXhoU3FTQ1JGTlV0S1lsNWQ?oc=5",
-   "source": "Data Portuaria",
-   "published": "2026-12-08T00:35:23Z",
-   "fetched": "2026-12-08T04:15:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "tuapse"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3979f2d9ca2c",
-   "lang": "bg",
-   "title": "Когато Дунав пресъхва: Икономически щети, екологична криза и фалшиви новини",
-   "titles": {
-    "bg": "Когато Дунав пресъхва: Икономически щети, екологична криза и фалшиви новини",
-    "en": "When the Danube Runs Dry: Economic Damage, an Environmental Crisis and Fake News",
-    "ro": "Când Dunărea seacă: Pierderi economice, criză ecologică și știri false"
-   },
-   "summary": "На Дунав вече е спокойно и корабоплаването днес върви нормално, но доскоро цялата река беше един голям праг. През лятото и есента на 2026 г. втората най-дълга река в Европа на места заприлича на пясъч ...",
-   "url": "https://www.mediapool.bg/pulse/kogato-dunav-presahva-ikonomicheski-shteti-ekologichna-kriza-i-falshivi-novini/",
-   "source": "Mediapool.bg",
-   "published": "2026-12-08T00:01:00Z",
-   "fetched": "2026-12-09T22:21:09Z",
-   "image": "https://www.bing.com/th?id=ONUT.RcuQpNTEM_mOutT057RTEw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RcuQpNTEM_mOutT057RTEw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8effd8d31028",
-   "lang": "en",
-   "title": "Black Sea drone strike and South China Sea standoff | Maritime Intelligence Update",
-   "titles": {
-    "en": "Black Sea drone strike and South China Sea standoff | Maritime Intelligence Update",
-    "ro": "Atac cu drone în Marea Neagră și confruntarea din Marea Chinei de Sud | Actualizare privind informațiile maritime",
-    "bg": "Удар с дрон в Черно море и конфликтна ситуация в Южнокитайско море | Актуална информация за морската обстановка"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFE3eG9YdFdNYlhPaTFsSkEzTTBsRUtMOFNwblNWekpkV0labWNsWmM5c2hYRVN2TlVWVlh6MHJra3NjLU5oaFRzaFR6RkJVVFhmWFhFVUo2QVY5RFQtd0Z6V1pPNG9iOGpKME5WZVowQUZRbjhZYnpkRnBwdUV3VmV6bm1kY05DUlQ0M0Fnbm1fMlhaZG9IbUVZZHpUNGU5SjZWYXhoN1FsRzl6MXcteEFMcjFKaS0wNVZYbzZFSTdObFF30gHEAUFVX3lxTFBQUTd4b1h0V01iWE9pMWxKQTNNMGxFS0w4U3BuU1Z6SmRXSVptY2xaYzlzaFhFU3ZOVVZWWHowcmtrc2MtTmhoVHNoVHpGQlVUWGZYWEVVSjZBVjlEVC13RnpXWk80b2I4akowTlZlWjBBRlFuOFliemRGcHB1RXdWZXpubWRjTkNSVDQzQWdubV8yWFpkb0htRVlkelQ0ZTlKNlZheGg3UWxHOXoxdy14QUxyMUppLTA1VlhvNkVJN05sUXc?oc=5",
-   "source": "Channel 16 Maritime Risk Intelligence",
-   "published": "2026-12-07T23:58:01Z",
-   "fetched": "2026-12-08T03:06:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
