@@ -4219,6 +4219,41 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-18T09:53:29Z",
+   "dir": "out",
+   "mmsi": "273128540",
+   "imo": "9298595",
+   "name": "DORRY",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-18T09:53:36Z",
+   "dir": "in",
+   "mmsi": "538010053",
+   "imo": "9574028",
+   "name": "AGIA MONI",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-18T09:53:38Z",
+   "dir": "out",
+   "mmsi": "273250410",
+   "imo": "8920579",
+   "name": "NAVIK",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
