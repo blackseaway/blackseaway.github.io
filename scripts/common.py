@@ -53,6 +53,20 @@ def parse_iso(s: str) -> dt.datetime:
     return dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
 
 
+def not_yet_published(meta: dict) -> bool:
+    """True while a post's `publish_at` (e.g. 2026-12-19T12:00:00Z, UTC) is still in the future."""
+    when = meta.get("publish_at")
+    if not when:
+        return False
+    if isinstance(when, dt.date) and not isinstance(when, dt.datetime):
+        when = dt.datetime.combine(when, dt.time(), dt.timezone.utc)
+    elif not isinstance(when, dt.datetime):
+        when = dt.datetime.fromisoformat(str(when).strip().replace("Z", "+00:00"))
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=dt.timezone.utc)
+    return now_utc() < when
+
+
 def normalize(text: str) -> str:
     """Lowercase, strip diacritics (ș→s, ă→a, й→и), collapse spaces."""
     text = unicodedata.normalize("NFKD", text or "")

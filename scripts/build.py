@@ -21,7 +21,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from cards import news_card, og_card
-from common import CONFIG, CONTENT, DATA, ROOT, iso, load_json, now_utc, parse_iso, save_json, site_config
+from common import CONFIG, CONTENT, DATA, ROOT, iso, load_json, not_yet_published, now_utc, parse_iso, save_json, site_config
 
 OUT = ROOT / "_site"
 POST_TR_FILE = DATA / "post_translations.json"
@@ -60,7 +60,7 @@ def load_posts(cfg: dict) -> list[dict]:
     posts = []
     for f in originals:
         meta, body = read_md(f)
-        if meta.get("draft"):
+        if meta.get("draft") or not_yet_published(meta):
             continue
         slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f.stem)
         date = meta.get("date") or dt.date.today()
