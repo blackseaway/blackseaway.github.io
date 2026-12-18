@@ -7,7 +7,7 @@ image: assets/uploads/2026-12-18-romania-telegram-recruitment-cover.jpg
 kind: news
 draft: true
 ---
-On 17 December, a day after Black Sea Way published its investigation into a Telegram account recruiting Russian-speaking "ship spotters" on the Romanian and Bulgarian coast, Romania's security agencies went public with a warning that describes the same method.
+On 17 December, a day after Black Sea Way [published its investigation](/en/articles/telegram-recruiters-ship-spotters-romania-bulgaria.html) into a Telegram account recruiting Russian-speaking "ship spotters" on the Romanian and Bulgarian coast, Romania's security agencies went public with a warning that describes the same method.
 
 In a statement released by the Romanian Intelligence Service (SRI) and the Ministry of National Defence (MApN), the authorities said they had documented and prevented several sabotage attempts "coordinated by the Russian Federation" over recent months ([SRI](https://www.sri.ro/articole/comunicat-de-presa-17-12-2026.html); [MApN via Agerpres](https://agerpres.ro/comunicate/2026/12/17/comunicat-de-presa---ministerul-apararii-nationale--1623526)). The Ministry of Internal Affairs (MAI), the anti-terrorism prosecutors of DIICOT and military intelligence (DGIA) took part.
 
