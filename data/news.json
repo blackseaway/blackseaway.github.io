@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:58:49Z",
+ "updated": "2026-12-18T18:20:15Z",
  "items": [
   {
    "id": "67e7f3299839",
@@ -240,6 +240,31 @@
    "img_checked": true
   },
   {
+   "id": "f169fb06271d",
+   "lang": "ro",
+   "title": "Noi atacuri ale Rusiei în Marea Neagră, aproape de Sulina. Trei nave comerciale au semnalat că se află în pericol",
+   "titles": {
+    "ro": "Noi atacuri ale Rusiei în Marea Neagră, aproape de Sulina. Trei nave comerciale au semnalat că se află în pericol"
+   },
+   "summary": "Autoritatea Navală Română (ANR) a fost notificată, vineri seară, că alte două nave comerciale se află în pericol în apropierea Barei Sulina, numărul total al navelor pentru care au fost semnalate situ ...",
+   "url": "https://www.aktual24.ro/noi-atacuri-ale-rusiei-in-marea-neagra-aproape-de-sulina-trei-nave-comerciale-au-semnalat-ca-se-afla-in-pericol/",
+   "source": "Aktual24",
+   "published": "2026-12-18T10:00:00Z",
+   "fetched": "2026-12-18T18:16:03Z",
+   "image": "https://cdn.aktual24.ro/wp-content/uploads/2026/12/atacata.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vAym5ZGYQkOEG52beMGu9Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "74a7ffc29b7d",
    "lang": "en",
    "title": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026",
@@ -291,27 +316,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "04559494805e",
-   "lang": "en",
-   "title": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi",
-   "titles": {
-    "en": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5",
-   "source": "The Independent",
-   "published": "2026-12-18T06:46:00Z",
-   "fetched": "2026-12-18T08:11:14Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   },
   {
@@ -378,6 +382,37 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "cb76a64735e3",
+   "lang": "en",
+   "title": "Tanker Anchored Off Romania is Struck by Drone",
+   "titles": {
+    "en": "Tanker Anchored Off Romania is Struck by Drone"
+   },
+   "summary": "Romania’s emergency services and border police were responding to a tanker that was on fire off the coast near the Sulina Canal. The vessel was ...",
+   "url": "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone",
+   "source": "The Maritime Executive",
+   "published": "2026-12-18T05:01:00Z",
+   "fetched": "2026-12-18T18:16:03Z",
+   "image": "https://maritime-executive.com/media/images/article/Photos/Navy_Govt_CoastGuard/Oris-Sofi-damage.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4jEoWLGcqOoc0mvi4UIs1A&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "X",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3bUstZkwzZUxnaklHNGhtRnNOMWZrWmhST1NwY0hkM1ZCN1ZjYkFJTVpqY1RsMDBvczMyaW42RHEyVldXVTFkTEJUUHJibmhudXpFT3AxZVVKVU9WTnRoa05sMjRWT3JMQ2ZzcA?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -581,8 +616,34 @@
     {
      "source": "Reuters on MSN",
      "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "09b2d111951d",
+   "lang": "ro",
+   "title": "Nouă alertă în Marea Neagră: O altă navă a cerut ajutor de urgență. Localnicii au auzit bubuituri",
+   "titles": {
+    "ro": "Nouă alertă în Marea Neagră: O altă navă a cerut ajutor de urgență. Localnicii au auzit bubuituri"
+   },
+   "summary": "Salvatorii români intervin din nou, vineri seară, în Marea Neagră, după ce nava GMA Sultan a transmis un semnal de urgență Mayday. Este a doua misiune de ...",
+   "url": "https://spotmedia.ro/stiri/eveniment/noua-alerta-in-marea-neagra-o-alta-nava-a-cerut-ajutor-de-urgenta-localnicii-au-auzit-bubuituri",
+   "source": "spotmedia.ro",
+   "published": "2026-12-17T21:51:00Z",
+   "fetched": "2026-12-18T18:16:03Z",
+   "image": "https://spotmedia.ro/wp-content/uploads/2026/12/nave-marea-neagra-foto-gp-spotmedia-scaled.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -652,6 +713,14 @@
     {
      "source": "qwer.ro",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFJWNmZNTXdOUGZfTjZZblBEU2plNkxaNW43MEpyaHpfeGo4QjFlYmFndURBNzBiNEJ5dUM5OE9sV1VtWlRNS3l6Z19WX3QwZ3pUdzQ0ZkRhUXJSVHFnS2lwVnlGMWdQTXctWnppM2VxN0E4eG5Jb2VPaTJRcWR6cGhpM3BITGZmVG5pVl9fQWVfYV82SUJnSUl3?oc=5"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://observatornews.ro/eveniment/o-noua-misiune-de-salvare-in-marea-neagra-dupa-un-apel-mayday-2-nave-in-pericol-langa-sulina-676124.html"
+    },
+    {
+     "source": "Gândul",
+     "url": "https://www.gandul.ro/actualitate/alerta-maritima-sulina-nava-apel-de-urgenta-21094618"
     }
    ],
    "img_checked": true
@@ -697,7 +766,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "topnovini",
+     "url": "https://www.topnovini.com/story/172902115"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1016,6 +1090,10 @@
     {
      "source": "News.ro",
      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTmZKTXd0QjBaeTNmclRDV090VjJ1b3RQTTRHZmp2c25VaHptNFA4dTAxQjl3X1dwT2pZU1luT2lPX0xUUG5YOHJtOWFCS1lNUmtuMFEwTldkRV85TlZJV0EwM1EteVBoVkJnY0JPQzMxSktJSWtkd0FPVW9Gdlp1bVdNRmhmZ1haT3NJVzBpMFQ2VHgxU0FvTVMtN3U4M2RwZ3pkNW8tRHAtNm9raFFxSG5rR3lpVmRZR1pGS1Z0WTFXY1J6NWR6Zm9YNHNXOXVROFViX2JmNGxUZmFwYlR3azRYLUN2VGtEalhUREt5dmN1UHExb1ZHMnZxRXZSUVZDSklyWGtmeHhyN1hwZlo2Z01PaUp5aUw3dFVkRnFscGsybDE5eTZqOEs0bTZqcTlhdndibWRiZVdva2NMSGRWVEphcWlHTkRyZVVhekczcmJxaGxuVnVNbnhFa3dSRWxjNFBkQnhhZU55NGpoY0VNSQ?oc=5"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPS05CUEVJSUZZRUZzdFJobkJjbk5FWEwyUy0zYlJsdGJqRHRnMTU1ei1EdFh1anpzblBSUEQyMGtjU3FNMU9EMWJucDRRVDJTRU5ndFl5d2NndW9MNTEzOG5Wb1YxZ2Z2SXFWWmgyUzhjSXFMODNBUEJJSklVSGhmaUVhb1B1Y043RlNOSlBzUzEzRDJVT0NfZ1Fyb3JoR0xfM1ZVS252TXNZenJZU1Z6MlhXdWdBOWVpeVFjZGx4bmxkS2pOWmlxdTBPdHRSQzZGM1VyT2VrTEJNYVRpcWVvRWVOTG5wN2xULWE5emNfX05DdWEyTGNTVWFfeHFNT0RXcVJZS2REZmlFdTU2Q0t6cVNzZzlzX1hmYXZrSlI0YUx5N3o3c3hneDRhTXFabWZmRUFqc0lhWGNZN3RpV0RCTHVZX2hIMFFCcWxVSU5vR1dOU2lkdWlSSkhkNndSUDdZQ3k1UjM2VjBZejFp?oc=5"
     }
    ],
    "img_tried": true,
@@ -1272,6 +1350,10 @@
     {
      "source": "tvrinfo.ro",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnpWOVZwWGdxZVlsazdKcHlsdmdBZmpCbDVMazFER2JKNUJ1cjJtRkxlNmdzV2J4TmNMWmk2Y2ZaNndQRi1DQVd5YWNXWmJOdEZGMENIXzJSTEtfWVA1cVdPYnlRaUZ1czFhanJMWjBZbFYzLWtuZkZjQ2NUS0Z6UnpwcGJNbGdsUDRMbjJ5d0pKRnRDMHN5eW1nc0sydGJabU5vNjVvenpvUGoycjFXNF9RbjZvc29MTk43SjhidFR3VVc1Vld4TE00NU5ZRU1EZy1TdlBFbDc5UQ?oc=5"
+    },
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-comerciale_3945877"
     }
    ],
    "img_tried": true,
@@ -2230,6 +2312,33 @@
     "constanta"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "6cbbda294a1c",
+   "lang": "en",
+   "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
+   "titles": {
+    "en": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties"
+   },
+   "summary": "Ukrainian President Volodymyr Zelenskyy thanked PM Narendra Modi for inviting him to India after their meeting in Brussels. The two leaders discussed the Ukraine conflict, safe food exports through ...",
+   "url": "https://www.freepressjournal.in/world/ukrainian-president-volodymyr-zelenskyy-thanks-pm-modi-for-india-visit-invitation-discusses-black-sea-food-exports-ukraine-conflict-security-ties",
+   "source": "Free Press Journal",
+   "published": "2026-12-17T05:09:00Z",
+   "fetched": "2026-12-18T18:16:03Z",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-17/hpj3mcci/Untitled-Design-2026-12-17T183739.678.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10331,81 +10440,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2e7bf416f3a6",
-   "lang": "ro",
-   "title": "Portul Constanța, nod strategic pentru cerealele din regiunea Mării Negre. Avertismentul unui analist: „Poate deveni motiv de război”",
-   "titles": {
-    "ro": "Portul Constanța, nod strategic pentru cerealele din regiunea Mării Negre. Avertismentul unui analist: „Poate deveni motiv de război”",
-    "en": "The Port of Constanța, a strategic hub for grain from the Black Sea region. An analyst’s warning: “It could become a cause for war”",
-    "bg": "Пристанището в Констанца – стратегически възел за зърнените култури от Черноморския регион. Предупреждение от анализатор: „Може да се превърне в повод за война“"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVh6ZlEtbWJTblhKM2Y2TWV1bkZ3RXlpSEtPaXVaWWFEdzROU1ctajVERkRLWDRfRXhCS2l3dGtKcF8tV0xsV0xKRkoyVmJBd2VnTVpoaHRiTzktN1NiYzhkTjZFWC1sSzlGNldRN3k5Ri1IVzhsUkZmd09WNjUzYXJXaHpLanZMR1NyQ2xTbFNEQkU?oc=5",
-   "source": "Adevărul",
-   "published": "2026-12-08T19:37:21Z",
-   "fetched": "2026-12-09T12:51:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "cc4933257925",
-   "lang": "bg",
-   "title": "Стрелба по всеки дрон. ДБ иска законова промяна срещу дроновете в Черно море",
-   "titles": {
-    "bg": "Стрелба по всеки дрон. ДБ иска законова промяна срещу дроновете в Черно море",
-    "en": "Shoot down every drone. The DB is calling for a change in the law to tackle drones in the Black Sea",
-    "ro": "Tragerea asupra oricărei drone. DB solicită o modificare legislativă împotriva dronelor din Marea Neagră"
-   },
-   "summary": "„Демократична България“ предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в изключителната икономическа зона на България в Черно море, съобщ ...",
-   "url": "https://www.mediapool.bg/bulgaria/strelba-po-vseki-dron-db-iska-zakonova-promyana-sreshtu-dronovete-v-cherno-more/",
-   "source": "Mediapool.bg",
-   "published": "2026-12-08T18:56:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "https://www.mediapool.bg/bulgaria/strelba-po-vseki-dron-db-iska-zakonova-promyana-sreshtu-dronovete-v-cherno-more/social-image.jpg/",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QGzsrqeDkBTGPWUeueoooA&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "97202e939b6c",
-   "lang": "en",
-   "title": "India condemns attack on vessel in Black Sea; three Indian crew members safe",
-   "titles": {
-    "en": "India condemns attack on vessel in Black Sea; three Indian crew members safe",
-    "ro": "India condamnă atacul asupra unei nave din Marea Neagră; cei trei membri ai echipajului indieni sunt în siguranță",
-    "bg": "Индия осъжда нападението над кораб в Черно море; трима индийски членове на екипажа са в безопасност"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHRzR01SNzNRWkh1U1R5Vlh3NlFEeDhHcGdjYmRQN3hXRjh4V2lPMVNKZzBrWTdrYlVKNGZ0QXpOSEdQS3FRZ1QyZ2R5a19yZkpMWDlTVkFUT2NaRDNYdXRHYnNiR0FtX2ZvdTcyVjRUS3pST1dmdF9iY0lvdGI3MWNKX1VDZm80YWxRclh3UWtBeENoOU03YUwzMnUxMEJUQlpn?oc=5",
-   "source": "DD News",
-   "published": "2026-12-08T18:40:08Z",
-   "fetched": "2026-12-09T05:44:16Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
