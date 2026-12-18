@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:48:03Z",
+ "updated": "2026-12-18T16:47:44Z",
  "items": [
   {
    "id": "e636007422d8",
@@ -68,7 +68,12 @@
    ],
    "places": [],
    "trusted": true,
-   "also": [],
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -90,7 +95,16 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Флагман.Бг",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyUUFTQ0Q1LU9OZWZoM05HaUxBUHBuR2FPT19SaDBTUGlfR1NNUGpJRDF5bm9FbDVqa0s0M1RKLUdPc044SmwySzhyaXdGUdIBXEFVX3lxTFBuTXVwa0xoSmtxMXZzNUpNOGwzU3JIT3RpZmsybTR4NTdKSjVsc2FHMmYtNG9EX2JOV0E0QVVMcHowTnZCTkVZSE1tLXNkZ2UwTmZYV0VxOU8xRFF3?oc=5"
+    },
+    {
+     "source": "Епицентър",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExFeUI0bDBEazlKMnFxUVZtQVQ4YzdLX1ZYMmZlTGJ3QmZFTVIyallRTEoyZFFvLXdDWDFTdE82UFB4ekp3bDRIVWtEV1htdjBlekF1MVRYMWRFTEZrY1ZOVFB4ZmFidUdjVTQtVXM5eEZEeE5KZktPc3gwTU1fV0lqTFBtc05qQTBHNExXUVcxNUo5ejBIZ2JvUQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -403,7 +417,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "SAFETY4SEA",
+     "url": "https://safety4sea.com/germany-considers-boarding-russian-shadow-fleet-vessels/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -429,6 +448,29 @@
    "img_checked": true
   },
   {
+   "id": "1fb3bdcc5738",
+   "lang": "en",
+   "title": "Germany hosts talks on security of key shipping routes",
+   "titles": {
+    "en": "Germany hosts talks on security of key shipping routes"
+   },
+   "summary": "Wadephul said the talks would explore what the countries could do to help end fighting between Russia and Ukraine in the Black Sea and build trust in the Strait of Hormuz. He invited the foreign ...",
+   "url": "https://www.dw.com/en/germany-hosts-talks-on-security-of-key-shipping-routes/liveblog-post-80260839",
+   "source": "DW",
+   "published": "2026-12-18T01:13:00Z",
+   "fetched": "2026-12-18T16:44:11Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "11a60a14cec0",
    "lang": "en",
    "title": "Romania searching for missing captain of cargo ship",
@@ -448,7 +490,12 @@
     "energy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "The Sofia Globe",
+     "url": "https://sofiaglobe.com/2026/12/18/captain-missing-fire-aboard-ship-in-romanian-waters-after-suspected-drone-strike/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -497,6 +544,31 @@
    "img_checked": true
   },
   {
+   "id": "02472b4b9066",
+   "lang": "bg",
+   "title": "Москва съобщи за удар по кораб и подстанция в Украйна",
+   "titles": {
+    "bg": "Москва съобщи за удар по кораб и подстанция в Украйна"
+   },
+   "summary": "Руското военно ведомство твърди, че е поразен сухотоварен кораб югоизточно от Одеса и подстанция край Луцк. Независимо потвърждение на данните няма ...",
+   "url": "https://fakti.bg/world/1112743-moskva-saobshti-za-udar-po-korab-i-podstancia-v-ukraina",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-17T20:31:00Z",
+   "fetched": "2026-12-18T16:44:11Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/d8b/moskva-saobshti-za-udar-po-korab-i-podstancia-v-ukraina-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LkYxcgter7-3QQd9NeqviA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1f891c8da783",
    "lang": "en",
    "title": "Eight nations, including Saudi Arabia, discuss shipping security in Berlin",
@@ -521,6 +593,31 @@
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/eight-nations-discuss-shipping-security-in-berlin"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "31f9963addd8",
+   "lang": "ro",
+   "title": "Citește mai multe despre: atac dronă Marea Neagră",
+   "titles": {
+    "ro": "Citește mai multe despre: atac dronă Marea Neagră"
+   },
+   "summary": "Petrolierul ORIS SOFI, care a luat foc vineri în Marea Neagră, în apropiere de Sulina, ar fi fost lovit de o dronă, potrivit presei bulgare. Autoritățile române nu au confirmat… ...",
+   "url": "https://spotmedia.ro/tag/atac-drona-marea-neagra",
+   "source": "spotmedia.ro",
+   "published": "2026-12-17T19:59:00Z",
+   "fetched": "2026-12-18T16:44:11Z",
+   "image": "https://spotmedia.ro/wp-content/uploads/2021/04/cropped-spotmediaro-logo-1.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SMOj5QocRvfnXx4zM_26Lw&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -639,6 +736,10 @@
     {
      "source": "tvrinfo.ro",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalJwS2RqRXNQYWZhN1F6cFFWak9PbERWbllrNWJHaExzS1hvYWV3dDVkdElqRFhKaTVLd05jbWdMME96Mm5waWEwSUptQnVoMXFiVUVIWWtwUm12TWoxb1JudF9NX2hQZmVnNnpES0UtZkNYTUFIT2FpdG81SmJDVHZoSThTbk1nRFd4T29VX2xVTExTVFpjLThfWC1oanFSeExyODdHMXFoVGxMQ2VFQVhSNXFGVUc5N1FzZFNKNmNuaGJ1c05JNTJOUjFiUmNSMWsyVGZR?oc=5"
+    },
+    {
+     "source": "Romania TV",
+     "url": "https://www.romaniatv.net/o-nava-a-luat-foc-in-marea-neagra-aproape-de-bara-sulina-nu-s-a-putut-stabili-contactul-radio-cu-echipajul-navei_9985771.html"
     }
    ],
    "img_tried": true,
@@ -677,6 +778,10 @@
     {
      "source": "News.ro",
      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMGRuS191NEl3U0hHczFNNDlFYlUxRlJPQmUtVmVDOGxBeEZoWXBBWkZiYmd2QWhVUlhQbUk3Z19JWGdicGdCV2NDTVcySFYxUmFMSk0tZTREOVM3TVhYNVB6NGI4M2FmbWl3YU5EOVRaem90VE1RVks2VEpBN25Pa2Nib2lZWXNLSmt4MDctb29xT0pTU3dfa20ydHlId080U1BfdXFoWF9Ydkl2S0V0TE1fT082NXhxZVV6ZUpuUW1paS1mZG5qWXVvdFNtSmh6SXRBekRCWnk5dHZhZnQ4TGhBTnZMTGN3SFVwLXRRWFlONFpnUTY1ZzVEaUJSMWM5cHBQSzR3UUsyS1R5N19mMHhxbzk4VHlXSXloTTQ0MFFVa3dDSXRUYVZWaXdwcjEzZ3V3SzlsWmNIcDFpQlRwTS1WVExLa0FiRTFB?oc=5"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPVVNXcldVaEc1QklRZkhYcFpiZEZLZld3eEpRUWRuMHFGSTVld3BGVmFwdDRyVVIzcjB3Z05LV2MwRERoZVBzLVVIeUQ4cnJoWFZsSVd1eXBLMHpJU2d4Wk1DTEF0eG5TRlJFTlQzSHUtbWdhMk1xcFpXTW8zOWF6ejBvWThqUjk3eXN2RkZDYzRPZ0Z2N3lZYU1WQnBvR0hoWFhBd29YS2Y4UmJtRHdvR3BJYnhiX2ZZcWVTNVZONGhLbTlYVDB4TUp4Q1pCaG1zRHJ3M1hUeFNVRnhHZk81cU9vdjBBclV4eDhjUzFaWjR6THAxNnUtMGhrcXNQN3p5dG5fbHBvbTlWVDExNF81YXcxaUpIZ0FIN1VrNkF1ZGw4emx3dUhMMl83MWhHQ192dG9EM1VIbmdDODA1RXdNR2FSNXpnQmZHcmxISFFwUkVFSFJRR0p5am9sd01BdEc1ZzI5OGFIVmdFU1N5aURj?oc=5"
     }
    ],
    "img_tried": true,
@@ -735,6 +840,10 @@
     {
      "source": "БТА",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUpyaGw5eEd1dklfN3lOQy1yWmhvTU9mRjZrZFpHN3R3cUVTdGZ3ekd6cXhDVDlaUU1NcnphcFNjbElqYjZhdmRlNHVrU3JGUHpjemh4Zm5KenVBWno4dTNFY09Kd2RnVl9GWUtoYlMwTHZFTy1lUkRmX1czTkVDVzd5MldINVdzNGJqd0o1eThYS25adTFGZWNZa0kzNm52RVFEYklRUXVQanc5Tjh5aGtva2k0cU1NWTNscHNrcldWemha?oc=5"
+    },
+    {
+     "source": "Dnes.bg",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalZrWGdLdFdPRmJQMl9YbFNqdVZTdGxnQnhKTWRQdG1Qd3lfZWp5dS1HTElYR0ZIQkVhVi1LZWZzTUJFZVEyYmY4aTJ0cUdyb3NGMWJpWGZEQU1xdEVUUXdTZEJZWnhDc2JmRTZoLU5XWXN6V1FQV2xZYzZLUkk1RDdjeUdPZkcwTXZnSmZnUnRvbWlRSml3ZzBkYlVpNnBJcnpzc0NB?oc=5"
     }
    ],
    "img_tried": true,
@@ -10272,92 +10381,6 @@
     {
      "source": "Limapagi",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1saHJ3VFJYeEdoS3JlRTA4dXBUaTlhQkNaMGRTU05yVFNfOXRiSzRyZ0lyd3dLVEc0QW1QanVocUpYckI1OGJZMW9fak9lckJETkJGRFQ3OWdib3hDTGpyN0F5TVk?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "6310e472b7f3",
-   "lang": "ro",
-   "title": "Apărare, Marea Neagră și minerale critice în discuția Dan Neculăescu - Marco Rubio: Ce arată dialogul de la vârful diplomației despre starea reală a Parteneriatului ...",
-   "titles": {
-    "ro": "Apărare, Marea Neagră și minerale critice în discuția Dan Neculăescu - Marco Rubio: Ce arată dialogul de la vârful diplomației despre starea reală a Parteneriatului ...",
-    "en": "Defence, the Black Sea and critical minerals in the discussion between Dan Neculăescu and Marco Rubio: What does this high-level diplomatic dialogue reveal about the true state of the Partnership ...",
-    "bg": "Отбраната, Черно море и критичните минерали в разговора между Дан Некулаеску и Марко Рубио: Какво разкрива диалогът на най-високо дипломатическо ниво за реалното състояние на партньорството..."
-   },
-   "summary": "De la declarații la bugete de apărare și materii prime strategice: de ce intră mineralele critice pe aceeași agendă cu securitatea militară în relația României cu Statele Unite ...",
-   "url": "https://www.defenseromania.ro/aparare-marea-neagra-si-minerale-critice-in-discutia-dan-neculaescu-marco-rubio-ce-arata-dialogul-de-la-varful-diplomatiei-despre-starea-reala-a-parteneriatului-strategic-romania-sua_652998.html",
-   "source": "DefenseRomania.ro",
-   "published": "2026-12-08T12:07:00Z",
-   "fetched": "2026-12-08T21:03:47Z",
-   "image": "https://www.defenseromania.ro/thumbs/amp/2026/12/08/aparare-marea-neagra-si-minerale-critice-in-discutia-dan-neculaescu-marco-rubio-ce-arata-dialogul-de-la-varful-diplomatiei-despre-starea-reala-a-parteneriatului-strategic-romania-sua-239574.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8F_WzRantBVr1ci3ykR6Wg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "010aad216030",
-   "lang": "en",
-   "title": "Russian Baltic ports record highest container traffic since 2021",
-   "titles": {
-    "en": "Russian Baltic ports record highest container traffic since 2021",
-    "ro": "Porturile rusești din regiunea Baltică înregistrează cel mai mare trafic de containere din 2021",
-    "bg": "Руските пристанища в Балтийско море отбелязват най-високия обем на контейнерния трафик от 2021 г. насам"
-   },
-   "summary": "Container cargo traffic at Russian Baltic ports reached its highest monthly level since December 2021 in October, as maritime security risks prompted shipments to be diverted from Novorossiysk to St. Petersburg. According to the Economic Forecasting Center of Gazprombank, container throughput at…",
-   "url": "https://www.hellenicshippingnews.com/russian-baltic-ports-record-highest-container-traffic-since-2021/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-08T11:00:37Z",
-   "fetched": "2026-12-08T11:07:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "novorossiysk"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ee0806420ab5",
-   "lang": "ro",
-   "title": "Zelenski reproşează aliaţilor din NATO că, de teama unei escaladări, nu au reacţionat la acţiunile Rusiei în Marea Neagră: „Ruşii au distrus nave în România ...",
-   "titles": {
-    "ro": "Zelenski reproşează aliaţilor din NATO că, de teama unei escaladări, nu au reacţionat la acţiunile Rusiei în Marea Neagră: „Ruşii au distrus nave în România ..."
-   },
-   "summary": "Preşedintele ucrainean Volodimir Zelenski a criticat marţi reticenţa ţărilor NATO de a reacţiona la acţiunile Rusiei în Marea Neagră de teama unei escaladări a conflictului şi aduce chiar exemplul nav ...",
-   "url": "https://www.news.ro/externe/zelenski-reproseaza-aliatilor-din-nato-ca-de-teama-unei-escaladari-nu-au-reactionat-la-actiunile-rusiei-in-marea-neagra-rusii-au-distrus-nave-in-romania-nu-mai-exista-linii-rosii-1922403308132026121823039746",
-   "source": "News.ro",
-   "published": "2026-12-08T10:33:00Z",
-   "fetched": "2026-12-13T18:13:46Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzYzM18zMTE3/NjMzX3ZvbG9kaW1pci16ZWxlbnNraS1w/cm9maW1lZGlhLTExNTg1NTQ5NzkuanBn/Jmhhc2g9YTZkZjg1NWExYjg5YzZlYWMwYjg5Y2I5NmQ5NDI0Nzc=.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.A-l7ByZm83VMDcffR7QHdA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/zelenski-rusii-au-distrus-nave-in-romania-dar-nato-nu-a-vrut-sa-reactioneze-nu-mai-exista-nicio-linie-rosie-4070541"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbl8wMEV1T0J0akJna21RUEE5eHlubVVFWEFKNWFTMWNRSUFhMEt4QUIzRzNpUnFtSjdYenBiNW5JMS1SYnZNXzlMVldtSnVSWW4tZktUOFljeHJOakxUOElSN3FLLU90a1JhcEFYbTQ3LTFoTzJTRWpGamc4ZFFERkFmUTFNODE0NGdwa3FBZVdxb1BETFp3Z1RvSUpKcTNqVE04MXA0aE5oRmVlM05SSDAwSnRHUGxDYUpJeWtPc19pb2RfWV9NOFpoQUtIWFlvX3VYVTByaFlaZ0lJTWZhQmxGdFgtUjBQbWt0YXlMczc5SzNGRE1GN2loNHRaSTNpaXFJUVY2c3N6WnYwTVM5a1VNU1hodnNaQnZDZTdNeDBrMmJrSlB3b3dGSDVrVXFMYWZwdmdla2p2eVJXOEFIbW8wNEpsd1JwRlhVUWU5M0FHR2E0UVE?oc=5"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/volodimir-zelenski-critica-nato-marea-neagra-nave-romania-nu-mai-exista-linii-rosii-fmg48x6"
     }
    ],
    "img_checked": true
