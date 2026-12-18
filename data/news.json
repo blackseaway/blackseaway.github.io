@@ -1,32 +1,27 @@
 {
- "updated": "2026-12-18T12:53:56Z",
+ "updated": "2026-12-18T13:03:13Z",
  "items": [
   {
-   "id": "ad868ffe8af5",
-   "lang": "ro",
-   "title": "UPDATE - Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina",
+   "id": "ed07c2034044",
+   "lang": "bg",
+   "title": "Пожар на борда на танкера ORIS SOFI край Сулина - Maritime.bg",
    "titles": {
-    "ro": "UPDATE - Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina"
+    "bg": "Пожар на борда на танкера ORIS SOFI край Сулина - Maritime.bg"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUW1CYy1DVGFoMlNEeVhid3VJVFVSVUhwZ3pta1RoMXpnbEpUSjh1Y3pXSFNpMTFpOTQxdGc2TTNucnFIV1J2SFRkWHNrSWkybWFTelNEMEg1TW81YnFPX3hnLVNPU3FYdURKOG5fMnh0OElMOEtRLVRRWEhTTVUzeTlWU0VwMURnMDJpdnh0RGlfU0ZjdjZQMHltVlJKanRUNWtLRGs4dkxmU1hvZXVCSGpaWHRYWlZPZnRveUNuVTFUeHQxVW5jYVVjWWNzN2w3OUVaRlRDWEEzQ05lNktJZlY5VmdyR2R4OEJiN3I2U2s3X3NDTDE0SlFIeHB4VnM2TzNJc3JPOEw?oc=5",
-   "source": "News.ro",
-   "published": "2026-12-18T12:34:00Z",
-   "fetched": "2026-12-18T12:43:29Z",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9qN3J2MDgyOXBRYjNDU1lJZEJlUjlqR2J2OHBrekhGMzJtelNORzVacl9XeXpQM3JOT1JvcVkya3I4anNiNFE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-18T12:52:05Z",
+   "fetched": "2026-12-18T12:58:47Z",
    "image": "",
    "fallback_image": "",
    "topics": [
-    "shipping"
+    "energy"
    ],
    "places": [
     "danube"
    ],
-   "also": [
-    {
-     "source": "Stiripesurse",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08xMDN3VnphRmtSc09WemlxeEhBWTB3TXJyMktyZ0VmM2pmTjdjMVpGa0pScXVPMGJNMlFTSFd0NjRkcjBJa2cxR1RjMTV4M1ZpcnlOZll0cjU3QXd0LThDV2phckdYZV9XZ2txS3F6d3FzNW9wZDk3OHlaZFFvNGx2djZyeENQZEcwM2VxVDIwMDhjRi1VRUZZMWtvWXNZWTJocXpjOG94blQwX2pCTmNWQQ?oc=5"
-    }
-   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -417,6 +412,61 @@
     "constanta"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "fcf77cbdabbd",
+   "lang": "bg",
+   "title": "Ангел Найденов: Имаме средства, но капацитетът ни не стига да пазим Черно море",
+   "titles": {
+    "bg": "Ангел Найденов: Имаме средства, но капацитетът ни не стига да пазим Черно море"
+   },
+   "summary": "Има две нови опции, при които използването на оръжието може да бъде по преценка на командира на екипажа или на командира на кораба, коментира той ...",
+   "url": "https://blitz.bg/analizi-i-komentari/angel-naydenov-imame-sredstva-no-kapacitetat-ni-ne-stiga-da-pazim-cherno-more_news1187998.html",
+   "source": "Блиц",
+   "published": "2026-12-17T16:39:00Z",
+   "fetched": "2026-12-18T12:58:47Z",
+   "image": "https://www.bing.com/th?id=ONUT.C0WA-YLUpRFumsPtejxsFw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.C0WA-YLUpRFumsPtejxsFw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0800966c1e51",
+   "lang": "ro",
+   "title": "Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina",
+   "titles": {
+    "ro": "Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina"
+   },
+   "summary": "O intervenţie de urgenţă are loc, vineri, în Marea Neagră, după ce un incendiu a izbucnit la bordul unei nave aflate în zona Bara Sulina, au transmis reprezentanţii Autorităţii Navale Române.",
+   "url": "https://www.news.ro/eveniment/interventie-de-urgenta-in-marea-neagra-dupa-un-incendiu-izbucnit-la-bordul-unei-nave-aflate-in-zona-bara-sulina-1922403418252026121423066503",
+   "source": "News.ro",
+   "published": "2026-12-17T16:34:00Z",
+   "fetched": "2026-12-18T12:58:47Z",
+   "image": "https://www.news.ro/images/news-logo-big.png?width=640",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUW1CYy1DVGFoMlNEeVhid3VJVFVSVUhwZ3pta1RoMXpnbEpUSjh1Y3pXSFNpMTFpOTQxdGc2TTNucnFIV1J2SFRkWHNrSWkybWFTelNEMEg1TW81YnFPX3hnLVNPU3FYdURKOG5fMnh0OElMOEtRLVRRWEhTTVUzeTlWU0VwMURnMDJpdnh0RGlfU0ZjdjZQMHltVlJKanRUNWtLRGs4dkxmU1hvZXVCSGpaWHRYWlZPZnRveUNuVTFUeHQxVW5jYVVjWWNzN2w3OUVaRlRDWEEzQ05lNktJZlY5VmdyR2R4OEJiN3I2U2s3X3NDTDE0SlFIeHB4VnM2TzNJc3JPOEw?oc=5"
+    },
+    {
+     "source": "Stiripesurse",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08xMDN3VnphRmtSc09WemlxeEhBWTB3TXJyMktyZ0VmM2pmTjdjMVpGa0pScXVPMGJNMlFTSFd0NjRkcjBJa2cxR1RjMTV4M1ZpcnlOZll0cjU3QXd0LThDV2phckdYZV9XZ2txS3F6d3FzNW9wZDk3OHlaZFFvNGx2djZyeENQZEcwM2VxVDIwMDhjRi1VRUZZMWtvWXNZWTJocXpjOG94blQwX2pCTmNWQQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10346,65 +10396,6 @@
     {
      "source": "Fakti.bg",
      "url": "https://fakti.bg/en/world/1109051-five-countries-seek-a-moratorium-on-attacks-in-the-black-sea"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9d9047bfc684",
-   "lang": "ro",
-   "title": "INSCOP: 70.5% dintre români cred că exploatarea gazelor naturale din Marea Neagră va contribui la scăderea prețurilor",
-   "titles": {
-    "ro": "INSCOP: 70.5% dintre români cred că exploatarea gazelor naturale din Marea Neagră va contribui la scăderea prețurilor",
-    "en": "INSCOP: 70.5 per cent of Romanians believe that the extraction of natural gas from the Black Sea will help to bring prices down",
-    "bg": "INSCOP: 70,5 % от румънците смятат, че добивът на природен газ от Черно море ще допринесе за понижаване на цените"
-   },
-   "summary": "70.5% dintre români cred că exploatarea gazelor naturale din Marea Neagră va contribui la scăderea prețurilor la gaze pentru populația României, conform datelor celei de-a șasea ediții a Barometrului ...",
-   "url": "https://tvrinfo.ro/inscop-70-5-dintre-romani-cred-ca-exploatarea-gazelor-naturale-din-marea-neagra-va-contribui-la-scaderea-preturilor/",
-   "source": "TVR Info",
-   "published": "2026-12-07T13:47:00Z",
-   "fetched": "2026-12-08T11:07:07Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjIxJTJGMjQwMDkzM18yNDAw/OTMzX0RhdGEtc2NhZGVudGEtYS1mYWN0/dXJpaS1kZS1lbmVyZ2llLWVsZWN0cmlj/YV8tRm90by1HZXR0eS1JbWFnZXMuanBn/Jmhhc2g9MzQzNzNiNGM5OWM3M2JmY2Q5Y2Y5Y2FkMjQ3ZDQ0OWI=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/social/sondaj-inscop-705-dintre-romani-cred-ca-gazele-din-marea-neagra-vor-reduce-facturile-ce-asteptari-au-de-la-neptun-deep-4070411"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "8221aaff64d1",
-   "lang": "ro",
-   "title": "FOTO-VIDEO. Intervenții de amploare în Portul Constanța!",
-   "titles": {
-    "ro": "FOTO-VIDEO. Intervenții de amploare în Portul Constanța!",
-    "en": "PHOTOS AND VIDEO. Major operations at the Port of Constanța!",
-    "bg": "ФОТО-ВИДЕО. Мащабни спасителни операции в пристанището на Констанца!"
-   },
-   "summary": "In Portul Constanta au loc, in aceasta dimineata, interventii ale foetelor de ordine. In zona Dana 0, s-au adunat mai multe echipaje de politie, jandarmerie si pompieri.",
-   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-interventii-de-amploare-in-portul-constanta-963245.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-07T13:23:00Z",
-   "fetched": "2026-12-08T11:07:07Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/08/C%C4%82T%C4%82LINA/port.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rCjxWyWJ97Zrj3wjCh2qzQ&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "ZIUA de Constanta",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcUtQdGJ3MnA2QlZRc3A5eTZSSXByWjgwSTFra2Q4amdoRmhfOEZyX0k1UnNMR0pIYVJtcm9pYzNSeURMd0RmSzRjNEdmSG5QUTlYem4yQzVDQWhCYWxGUmFMdHJVRWJabF91QzhTOUxNVS12NTl2dTFLRWpEN0w2RWFrVXFWYzJPZFRDbmtHZTlPYkNqcXVpeVF0V0RwUlBtaVBnVmhWWG9tUEN2WkJxU3Q3OS1NaGx1M3gwd2c2eVlUSVpyS2hwQ291SjIxY0Nzd3ZYenpvU2g?oc=5"
     }
    ],
    "img_tried": true,
