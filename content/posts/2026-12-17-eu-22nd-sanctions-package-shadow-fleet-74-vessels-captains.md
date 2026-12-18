@@ -6,6 +6,7 @@ author: Black Sea Way newsroom
 image: assets/uploads/2026-12-17-eu-22nd-sanctions-shadow-fleet-cartoon.jpg
 kind: news
 draft: false
+pin_until: 2026-12-20
 ---
 The European Union has adopted and published its 22nd package of sanctions against Russia. It widens the pressure on the whole infrastructure of the shadow fleet: the tankers themselves, the companies that manage them, their insurers and their captains. The measures are set out in Council Regulation (EU) [2026/2846](https://eur-lex.europa.eu/eli/reg/2026/2846/oj) and Implementing Regulation (EU) [2026/2829](https://eur-lex.europa.eu/eli/reg_impl/2026/2829/oj) of 17 December 2026.
 
