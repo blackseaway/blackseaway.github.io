@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:04:52Z",
+ "updated": "2026-12-18T10:50:45Z",
  "items": [
   {
    "id": "74a7ffc29b7d",
@@ -912,6 +912,29 @@
     "constanta"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "25d5dced13a3",
+   "lang": "ro",
+   "title": "Moscova stabilește limitele armistițiului de iarnă: Atacurile în Marea Neagră ar putea continua",
+   "titles": {
+    "ro": "Moscova stabilește limitele armistițiului de iarnă: Atacurile în Marea Neagră ar putea continua"
+   },
+   "summary": "Armistițiul anunțat de Rusia pentru perioada sărbătorilor de iarnă nu va include și Marea Neagră. Precizarea a fost făcută de purtătorul de cuvânt al Kremlinului, Dmitri Peskov, care a declarat că ...",
+   "url": "https://tv8.md/2026/12/17/moscova-stabileste-limitele-armistitiului-de-iarna-atacurile-in-marea-neagra-ar-putea-continua/314651",
+   "source": "tv8",
+   "published": "2026-12-17T04:56:00Z",
+   "fetched": "2026-12-18T10:47:07Z",
+   "image": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F17%2F101f5323-b752-4460-8fa9-50c0d3df60a1_sabrina-2026-12-17T164407.102.webp&width=1200&height=630",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FN62pvSwAEeBCcoYUiEPNQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2928,6 +2951,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8e96ce397a1f",
+   "lang": "en",
+   "title": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul",
+   "titles": {
+    "en": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul"
+   },
+   "summary": "Naval commanders from Turkey, Bulgaria, and Romania met at the Northern Sea Area Command in Istanbul to strengthen Black Sea ...",
+   "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-bulgaria-romania-hold-black-sea-security-coordination-meeting-in-istanbul--33396",
+   "source": "ssbulten",
+   "published": "2026-12-15T08:50:00Z",
+   "fetched": "2026-12-18T10:47:07Z",
+   "image": "https://www.bing.com/th?id=ONUT.YDlGGdaRTryyMs588RMRGw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.YDlGGdaRTryyMs588RMRGw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7032,6 +7077,31 @@
    "img_checked": true
   },
   {
+   "id": "97631b82a97f",
+   "lang": "en",
+   "title": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure",
+   "titles": {
+    "en": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure"
+   },
+   "summary": "The Maritime Security Hub, with centres in Constanta and Varna, will strengthen Romania's and Bulgaria's capacity to monitor threats and protect maritime and coastal infrastructure, President Nicusor ...",
+   "url": "https://agerpres.ro/politica/2026/12/10/x--1618511",
+   "source": "AGERPRES",
+   "published": "2026-12-10T12:47:00Z",
+   "fetched": "2026-12-18T10:47:07Z",
+   "image": "https://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "constanta",
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7a9cc3c02988",
    "lang": "en",
    "title": "Bulgaria Pushes Black Sea Shipping Moratorium as Drone Attacks Rise",
@@ -10362,83 +10432,6 @@
    ],
    "places": [
     "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b988803baf8e",
-   "lang": "bg",
-   "title": "Министър Петрова би тревога за Черно море, корабните атаки надминаха тези в Ормузкия проток",
-   "titles": {
-    "bg": "Министър Петрова би тревога за Черно море, корабните атаки надминаха тези в Ормузкия проток",
-    "en": "Minister Petrova has sounded the alarm over the Black Sea; attacks on ships there have surpassed those in the Strait of Hormuz",
-    "ro": "Ministra Petrova a tras un semnal de alarmă cu privire la Marea Neagră; atacurile asupra navelor au depășit numărul celor din Strâmtoarea Ormuz"
-   },
-   "summary": "България работи със съюзници извън Европа за прекратяване на нападенията, които поставят под риск търговското корабоплаване и националната сигурност ...",
-   "url": "https://blitz.bg/politika/ministar-petrova-bi-trevoga-za-cherno-more-korabnite-ataki-nadminaha-tezi-v-ormuzkiya-protok_news1186251.html",
-   "source": "Блиц",
-   "published": "2026-12-07T09:58:00Z",
-   "fetched": "2026-12-08T07:29:30Z",
-   "image": "https://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TIx2t0NcMbgj5HziWzCYDA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7c75f1f30345",
-   "lang": "ro",
-   "title": "Oficiul pentru Concurenţă din Germania analizează preluarea Şantierului Naval Mangalia de către Rheinmetall şi MSC",
-   "titles": {
-    "ro": "Oficiul pentru Concurenţă din Germania analizează preluarea Şantierului Naval Mangalia de către Rheinmetall şi MSC",
-    "en": "The German Competition Authority is investigating the takeover of Mangalia Shipyard by Rheinmetall and MSC",
-    "bg": "Германската служба за защита на конкуренцията разглежда придобиването на корабостроителницата „Мангалия“ от Rheinmetall и MSC"
-   },
-   "summary": "Oficiul Federal pentru Concurenţă (echivalentul Consiliului Concurenţei din România) din Germania analizează preluarea Şantierului Naval Damen Mangalia de către Rheinmetall şi MSC. Nu este o simplă formalitate, au existat şi tranzacţii importante care nu au mai fost finalizate în urma deciziilor…",
-   "url": "https://www.digi24.ro/stiri/economie/companii/oficiul-pentru-concurenta-din-germania-analizeaza-preluarea-santierului-naval-mangalia-de-catre-rheinmetall-si-msc-4068385",
-   "source": "Digi24",
-   "published": "2026-12-07T09:31:21Z",
-   "fetched": "2026-12-07T10:28:03Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjA3JTJGMjk0OTAxOF8yOTQ5/MDE4X05EQW1hR0Z6YUQwNU5qY3paVE16/WVdKbU16ZzFPV00xTVdObE5UUXlOMkps/TW1WbFpqQTJaUV90aHVtYl8uanBnJmhh/c2g9MDFhOGI3ZmJiNTRlNGY4MDkwNTdjZTM1Yjg2Yjg5Mzc=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "mangalia"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f48b293cc571",
-   "lang": "ro",
-   "title": "Un marinar de pe o navă turcească, preluat de ARSVOM în Portul Constanța. Salvatorii au salarii de 3.200 de lei",
-   "titles": {
-    "ro": "Un marinar de pe o navă turcească, preluat de ARSVOM în Portul Constanța. Salvatorii au salarii de 3.200 de lei",
-    "en": "A seaman from a Turkish ship was taken in by ARSVOM at the Port of Constanța. The rescuers earn 3,200 lei",
-    "bg": "Моряк от турски кораб, спасен от ARSVOM в пристанището на Констанца. Спасителите получават заплати от 3 200 леи"
-   },
-   "summary": "Un pacient aflat la bordul navei DARMIK, sub pavilion turcesc, a fost evacuat luni, 7 decembrie 2026, de echipajul navei de salvare SAR ARTEMIS. Pacientul a fost adus în Portul Constanța și predat unu ...",
-   "url": "https://www.ct100.ro/un-marinar-de-pe-o-nava-turceasca-preluat-de-arsvom-in-portul-constanta-salvatorii-au-salarii-de-3-200-de-lei/",
-   "source": "ct100.ro",
-   "published": "2026-12-07T08:50:00Z",
-   "fetched": "2026-12-07T18:10:42Z",
-   "image": "https://www.bing.com/th?id=ONUT.ogir82QZ4rfyffp2M9266Q&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ogir82QZ4rfyffp2M9266Q&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
    ],
    "also": [],
    "img_tried": true,

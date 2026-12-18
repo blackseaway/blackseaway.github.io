@@ -4254,6 +4254,28 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-18T10:50:36Z",
+   "dir": "out",
+   "mmsi": "273458830",
+   "imo": "8033089",
+   "name": "SGV-FLOT",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-18T10:50:34Z",
+   "dir": "in",
+   "mmsi": "352004840",
+   "imo": "9391402",
+   "name": "MESTRAL",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

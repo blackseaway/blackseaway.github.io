@@ -3611,6 +3611,20 @@
    "lat": 60.5241,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-352004840-1797591034",
+   "type": "ENTRY_RED",
+   "t": "2026-12-18T10:51:35Z",
+   "mmsi": "352004840",
+   "imo": "9391402",
+   "name": "MESTRAL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3774,
+   "lat": 59.5481,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
