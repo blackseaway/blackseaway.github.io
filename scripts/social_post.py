@@ -18,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 
-from common import (CONFIG, CONTENT, DATA, USER_AGENT, env, http_json, iso, load_json, now_utc,
+from common import (CONFIG, CONTENT, DATA, USER_AGENT, env, http_json, iso, load_json, not_yet_published, now_utc,
                     parse_iso, save_json, site_config)
 
 QUEUE = DATA / "social_queue.json"
@@ -57,7 +57,7 @@ def editorial_candidates(cfg, posted_ids) -> list[dict]:
         meta = yaml.safe_load(text.split("---", 2)[1]) or {}
         slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f.stem)
         pid = f"post:{slug}"
-        if meta.get("draft") or pid in posted_ids or meta.get("social") is False:
+        if meta.get("draft") or not_yet_published(meta) or pid in posted_ids or meta.get("social") is False:
             continue
         date = meta.get("date")
         if isinstance(date, str):

@@ -1,6 +1,7 @@
 ---
 title: "The Baltic from orbit: ICEYE's radar satellites track Russia's build-up, escorted shadow fleet ships and a dark vessel by a wind farm"
 date: 2026-12-19
+publish_at: 2026-12-19T12:00:00Z   # 14:00 Kyiv; the site skips the post until then
 summary: "Finnish satellite operator ICEYE has published Baltic Sea Overwatch, a radar-imagery assessment of Russian activity around the Baltic. It shows a revived garrison in Karelia, more than 20 signals intelligence and electronic warfare sites in Kaliningrad, new aircraft shelters, a sanctioned cargo ship sailing under destroyer escort and an unidentified 130-metre vessel next to a Polish offshore wind farm."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-19-iceye-hero-kronstadt-sar.jpg
