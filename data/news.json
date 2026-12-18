@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:33:25Z",
+ "updated": "2026-12-18T19:54:10Z",
  "items": [
   {
    "id": "b0230aee9e69",
@@ -591,6 +591,10 @@
     {
      "source": "Українська правда",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/drone-strikes-tanker-black-sea-185200034.html"
     }
    ],
    "img_tried": true,
@@ -693,49 +697,6 @@
    "img_checked": true
   },
   {
-   "id": "72172fe26871",
-   "lang": "ro",
-   "title": "Raed Arafat: Trei nave comerciale, lovite de drone în Marea Neagră. Comandantul uneia dintre ele este dat dispărut",
-   "titles": {
-    "ro": "Raed Arafat: Trei nave comerciale, lovite de drone în Marea Neagră. Comandantul uneia dintre ele este dat dispărut"
-   },
-   "summary": "Raed Arafat a oferit detalii despre cele două nave lovite de drone în apropiere de Sulina. Una dintre ele nu a luat foc, însă autorităţile române încearcă să acorde asistenţă echipajului celei de-a do ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/raed-arafat-trei-nave-comerciale-lovite-de-drone-in-marea-neagra-comandantul-uneia-dintre-ele-este-dat-disparut.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-18T03:07:00Z",
-   "fetched": "2026-12-18T19:29:04Z",
-   "image": "https://stirileprotv.ro/img/2026/02/22/100106/raed-arafat-inquam-norocea.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kiigARbRwy91OMRNgodG1Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Adevarul.ro",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZE1RVFJPUnFTdmNxeFRSeklpaWxwR2Z4RFYwaDdNdmxFa19oMVRDRGt4VXJqZ1dtbnRJNTlCY2lIZ2NKSHA5Ukk5VjVGVVFsM3puXzMtSHo3SUY5aGh0ZHRCbVVRUlFtMVU2S3Z0UTR4UU5rdFhHVEtuSzRubnZvTDNmY0VoMmVHWHpGWUdXaGpCY1N6YzR2ci1ZYXY4WG1CLThv?oc=5"
-    },
-    {
-     "source": ": Europa FM",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmdOVGc3clRBUDNJWFFIS190Ql9CNWhLdDNWbmIwTzlwQlBrellCalM5R19fTm9HQ0VFSFRyOUNNTUFTa3hfQW40S1VLMmVNSGxTb0RnNC1ZcGFwV3EzY0o0M1hLNl9YcEsyLVNvV3FYY0xFQlJoTW9iM1pRMUZKY25zRlZ3MTNsRXJLMDNUcDNHNC12RFNaNkliLUoweEVRUnk0cGJQaDBSazRNTG5NMXliM1BIY0xRYTBibWpWXzBPTEVKLVE?oc=5"
-    },
-    {
-     "source": "Puterea.ro",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmhYZHgyUWppVVJKRE4wSDFXM1llTVBkME9jRGxyTjcwc3k3azhnUUM5V3hDbVJkWC14OEdfdlI0R05JQlhRMWdGZ2VMV0JfWTE2ZHhmN3luQW5aTVJ2ZkpmWFpQMktYRklQNmUxME04NEYyUDNUZmlQZFpUMTFFYmNUb0ZoSm4yZ0tHZGtacE94SWVOM05nNERYUFBZSzM5S3Q1ZVZaYnZTOGxFYmUyVHkySlk0T1NidlRicVhqRVNiTEI4Ylh4UGJn?oc=5"
-    },
-    {
-     "source": "Tion",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFlSNHRzSl9nQVFkd0xWVlBBdHpjeHV4dlhlTHkxbGFITXgzXzdCOC1QZVdISWo4blJSQV9JcnJCZ2ZlLVphQ0tkYzZLVC1BZWRlbUhhTGoxbHZ3anBnVFdaOVBGV2hUclN2MDVOa2Q0OXFXeW1wLUhZSl82VEhfdm13N2p0YmtqZkJGaFc4bnNVMzNpOG1sN0VGUDViNnJWVzd6X2dWQklyVDkzV0dzOGFYVHA1emVNdnIzUzM3dHpoaTR3LUNpajltMVFUN0U?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "d62ed75f33ff",
    "lang": "en",
    "title": "Two merchant vessels struck by drones in Romania’s Black Sea waters, minister says",
@@ -789,30 +750,6 @@
      "url": "https://www.yahoo.com/news/world/articles/eu-forces-board-russian-shadow-173238382.html"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "909afcd9a877",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră. Încă două nave maritime, în pericol, în apele teritoriale româneşti",
-   "titles": {
-    "ro": "Alertă în Marea Neagră. Încă două nave maritime, în pericol, în apele teritoriale româneşti"
-   },
-   "summary": "Două nave maritime aflate la ancoră, în apropiere de bara Sulina, locul în care Dunărea se varsă în mare pe canalul maritim Sulina, se află în pericol, după ce echipajul unei alte nave a fost salvat d ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/alerta-in-marea-neagra-inca-doua-nave-maritime-in-pericol-in-apele-teritoriale-romanesti.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-18T02:27:00Z",
-   "fetched": "2026-12-18T18:54:18Z",
-   "image": "https://stirileprotv.ro/img/2026/12/18/182728/nave-in-marea-neagra-gettyimages.jpg?fm=jpg&q=80&fit=crop&crop=592%2C334%2C0%2C12&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vEfRO6tITD9sBJyBkSadaw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -906,6 +843,32 @@
    "img_checked": true
   },
   {
+   "id": "3fd09491e82f",
+   "lang": "ro",
+   "title": "Guvernul notifică de urgență NATO și UE și pregătește o reacție oficială după ce trei nave au fost lovite de drone lângă Sulina",
+   "titles": {
+    "ro": "Guvernul notifică de urgență NATO și UE și pregătește o reacție oficială după ce trei nave au fost lovite de drone lângă Sulina"
+   },
+   "summary": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a anunțat că România își notifică partenerii din NATO și statele membre UE despre atacurile cu drone din Marea Neagră. Totodată, oficialul a precizat ...",
+   "url": "https://jurnalul.ro/stiri/observator/trei-nave-lovite-drone-marea-neagra-romania-notifica-aliatii-nato-ue-1052542.html",
+   "source": "Jurnalul",
+   "published": "2026-12-17T23:30:00Z",
+   "fetched": "2026-12-18T19:50:06Z",
+   "image": "https://jurnalul.ro/thumbs/amp/2026/12/18/trei-nave-lovite-drone-marea-neagra-romania-notifica-aliatii-nato-ue-19040795.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SjavXgk3jNRVKWVnrcNKNQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "2036586150af",
    "lang": "ro",
    "title": "Trei nave lovite de drone în Marea Neagră, autorităţile intervin pentru salvarea unui echipaj",
@@ -952,6 +915,82 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ab36393b4cd3",
+   "lang": "ro",
+   "title": "Două nave comerciale au fost lovite de drone în apele teritoriale ale României din Marea Neagră, anunță Ministerul de Interne",
+   "titles": {
+    "ro": "Două nave comerciale au fost lovite de drone în apele teritoriale ale României din Marea Neagră, anunță Ministerul de Interne"
+   },
+   "summary": "Două nave comerciale au fost lovite de drone în apele teritoriale ale României din Marea Neagră, vineri seara, a declarat secretarul de stat în Ministerul de Interne, Raed Arafat, în timp ce căpitanul ...",
+   "url": "https://www.rador.ro/2026/12/18/doua-nave-comerciale-au-fost-lovite-de-drone-in-apele-teritoriale-ale-romaniei-din-marea-neagra-anunta-ministerul-de-interne/",
+   "source": "Agenția de presă Rador",
+   "published": "2026-12-17T23:15:00Z",
+   "fetched": "2026-12-18T19:50:06Z",
+   "image": "https://stirileprotv.ro/img/2026/12/18/182728/nave-in-marea-neagra-gettyimages.jpg?fm=jpg&q=80&fit=crop&crop=592%2C334%2C0%2C12&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XUF7tX6COtgD8-rioJSWrQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Știrile PRO TV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/alerta-in-marea-neagra-inca-doua-nave-maritime-in-pericol-in-apele-teritoriale-romanesti.html"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "51f8ab97d631",
+   "lang": "ro",
+   "title": "Marea Neagră, sub amenințarea dronelor: trei nave au fost lovite, iar un comandant este dat dispărut",
+   "titles": {
+    "ro": "Marea Neagră, sub amenințarea dronelor: trei nave au fost lovite, iar un comandant este dat dispărut"
+   },
+   "summary": "Trei nave comerciale au fost lovite de drone, vineri, 18 decembrie, în apele teritoriale românești din Marea Neagră. În urma unuia dintre atacuri, un petrolier a fost cuprins de flăcări, iar comandant ...",
+   "url": "https://www.tion.ro/romania/marea-neagra-sub-amenintarea-dronelor-trei-nave-au-fost-lovite-iar-un-comandant-este-dat-disparut-2409036/",
+   "source": "tion.ro",
+   "published": "2026-12-17T23:00:00Z",
+   "fetched": "2026-12-18T19:50:06Z",
+   "image": "https://stirileprotv.ro/img/2026/02/22/100106/raed-arafat-inquam-norocea.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.8L32Ng3DYG1BhWaqrFaaOA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Știrile PRO TV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/raed-arafat-trei-nave-comerciale-lovite-de-drone-in-marea-neagra-comandantul-uneia-dintre-ele-este-dat-disparut.html"
+    },
+    {
+     "source": "Adevarul.ro",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZE1RVFJPUnFTdmNxeFRSeklpaWxwR2Z4RFYwaDdNdmxFa19oMVRDRGt4VXJqZ1dtbnRJNTlCY2lIZ2NKSHA5Ukk5VjVGVVFsM3puXzMtSHo3SUY5aGh0ZHRCbVVRUlFtMVU2S3Z0UTR4UU5rdFhHVEtuSzRubnZvTDNmY0VoMmVHWHpGWUdXaGpCY1N6YzR2ci1ZYXY4WG1CLThv?oc=5"
+    },
+    {
+     "source": ": Europa FM",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmdOVGc3clRBUDNJWFFIS190Ql9CNWhLdDNWbmIwTzlwQlBrellCalM5R19fTm9HQ0VFSFRyOUNNTUFTa3hfQW40S1VLMmVNSGxTb0RnNC1ZcGFwV3EzY0o0M1hLNl9YcEsyLVNvV3FYY0xFQlJoTW9iM1pRMUZKY25zRlZ3MTNsRXJLMDNUcDNHNC12RFNaNkliLUoweEVRUnk0cGJQaDBSazRNTG5NMXliM1BIY0xRYTBibWpWXzBPTEVKLVE?oc=5"
+    },
+    {
+     "source": "Puterea.ro",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmhYZHgyUWppVVJKRE4wSDFXM1llTVBkME9jRGxyTjcwc3k3azhnUUM5V3hDbVJkWC14OEdfdlI0R05JQlhRMWdGZ2VMV0JfWTE2ZHhmN3luQW5aTVJ2ZkpmWFpQMktYRklQNmUxME04NEYyUDNUZmlQZFpUMTFFYmNUb0ZoSm4yZ0tHZGtacE94SWVOM05nNERYUFBZSzM5S3Q1ZVZaYnZTOGxFYmUyVHkySlk0T1NidlRicVhqRVNiTEI4Ylh4UGJn?oc=5"
+    },
+    {
+     "source": "Tion",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFlSNHRzSl9nQVFkd0xWVlBBdHpjeHV4dlhlTHkxbGFITXgzXzdCOC1QZVdISWo4blJSQV9JcnJCZ2ZlLVphQ0tkYzZLVC1BZWRlbUhhTGoxbHZ3anBnVFdaOVBGV2hUclN2MDVOa2Q0OXFXeW1wLUhZSl82VEhfdm13N2p0YmtqZkJGaFc4bnNVMzNpOG1sN0VGUDViNnJWVzd6X2dWQklyVDkzV0dzOGFYVHA1emVNdnIzUzM3dHpoaTR3LUNpajltMVFUN0U?oc=5"
+    },
+    {
+     "source": "Europa FM",
+     "url": "https://www.europafm.ro/raed-arafat-trei-nave-comerciale-lovite-de-drone-in-apropiere-de-sulina-un-comandant-este-dat-disparut/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1010,7 +1049,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Таралеж: Истината има значение",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDFVMVQ0SDl0aDlDM0s0Yk9uMFRFT1dIa0xCRFpaYjdUQkN6VTJ1Y2RIQ0RGcjVHVU5IVXNxR3Q5ejV1OEVKbFRXOWUxNFhGajAwaG5xai02Q2tvQmxsYXdETUpwMjYxY2NGQnJzZVB2M2pZNS1QZ2dyWUFwSFp5TGQtaVRYZUpvTHVlWkluQU9tMkk1QlZCNWQxdkhGNGtjUlNKck5ucW1od2pBcW9IVW1UZTgxM3c?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -6069,6 +6113,28 @@
    "img_checked": true
   },
   {
+   "id": "1466ca757676",
+   "lang": "en",
+   "title": "European Parliament calls for EU naval mission in Black Sea",
+   "titles": {
+    "en": "European Parliament calls for EU naval mission in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1c1eVRHOFpCT1djc0JGZXIyejJ2SkhlVURmeS1CUFA1Ym4yYjJnTFNXTW1hYzQ5SERDOTlSYnpOSjRXWmY2Tjcwc1F2aHJFQW9POEM0QUN1M3YwV3p2ZTRmV1NvcTNZZjg4bkgxY1hZRkZNaDdVU0NNdnZfV3dzSmdLV2cwM1RQQmpma0d0SEhTRWI3bVpPamd5OGNmRUp0MmUwZUpfOA?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-14T08:00:00Z",
+   "fetched": "2026-12-18T19:50:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "29d63f3a1219",
    "lang": "ro",
    "title": "Noi atacuri în Marea Neagră. Rusia susține că a lovit patru nave folosite de Ucraina",
@@ -10381,56 +10447,6 @@
     "policy",
     "shipping",
     "energy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a5a90621b9fb",
-   "lang": "ro",
-   "title": "FOTO Pericolele epavelor și ale navelor în derivă din Marea Neagră, semnalate de România la sesiunea Consiliului IALA din China",
-   "titles": {
-    "ro": "FOTO Pericolele epavelor și ale navelor în derivă din Marea Neagră, semnalate de România la sesiunea Consiliului IALA din China",
-    "en": "PHOTO: The dangers posed by wrecks and adrift vessels in the Black Sea, highlighted by Romania at the IALA Council session in China",
-    "bg": "СНИМКА: Опасностите, свързани с корабокрушенията и плаващите без направление кораби в Черно море, посочени от Румъния по време на сесията на Съвета на IALA в Китай"
-   },
-   "summary": "In perioada 30 noiembrie 4 decembrie 2026, o delegatie a Romaniei, condusa de comandorul Lucian Grigorescu, seful Directiei Hidrografice Maritime Comandor Alexandru Catuneanu , a participat la cea ...",
-   "url": "https://www.ziuaconstanta.ro/informatii/meteo/foto-pericolele-epavelor-si-ale-navelor-in-deriva-din-marea-neagra-semnalate-de-romania-la-sesiunea-consiliului-iala-din-china-963529.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-09T12:49:00Z",
-   "fetched": "2026-12-10T09:02:48Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/10/Claudia%20M%C4%82NASE/1(2).jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.o5oBk3ETI1flPbjPzBGQCg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "399baeb90673",
-   "lang": "bg",
-   "title": "Украйна удря руски кораби по целия свят: нарушава ли международното право?",
-   "titles": {
-    "bg": "Украйна удря руски кораби по целия свят: нарушава ли международното право?",
-    "en": "Ukraine is attacking Russian ships all over the world: is it breaching international law?",
-    "ro": "Ucraina atacă nave rusești în întreaga lume: încalcă oare dreptul internațional?"
-   },
-   "summary": "Пиер Тевенен разглежда атаките в Либия, Балтийско море и край Египет през правилата на международното морско право ...",
-   "url": "https://fakti.bg/world/1109640-ukraina-udra-ruski-korabi-po-celia-svat-narushava-li-mejdunarodnoto-pravo",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-09T11:40:00Z",
-   "fetched": "2026-12-10T07:22:30Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/797/ukraina-udra-ruski-korabi-po-celia-svat-narushava-li-mejdunarodnoto-pravo-2.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
    ],
    "places": [
     "baltic"
