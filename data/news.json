@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T06:42:03Z",
+ "updated": "2026-12-18T07:09:43Z",
  "items": [
+  {
+   "id": "a9b48ad99100",
+   "lang": "bg",
+   "title": "Нова размяна на удари по кораби в Черно море - Maritime.bg",
+   "titles": {
+    "bg": "Нова размяна на удари по кораби в Черно море - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIQ21MS2VrQ1pvR25NbHpPZzBlTXE2Rlg3cGpXcEppUjR1ZTBrUG1vcjNCdXlyNS1DRGZHNUVKTmtIYzJianc?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-18T06:35:50Z",
+   "fetched": "2026-12-18T07:06:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "cfbd7f7e25c8",
    "lang": "ro",
@@ -411,6 +433,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7bf06d2c8a43",
+   "lang": "bg",
+   "title": "Пшеницата се стабилизира след съобщение за празнично примирие и в Черно море",
+   "titles": {
+    "bg": "Пшеницата се стабилизира след съобщение за празнично примирие и в Черно море"
+   },
+   "summary": "Цената на пшеницата в Чикаго остана близо до най-ниските си стойности от февруари, след като Русия обяви, че временните празнични примирия ще обхванат и Черно море, ако Киев се въздържа от удари. Това ...",
+   "url": "https://www.bloombergtv.bg/a/2-novini/168416-pshenitsata-se-stabilizira-sled-saobshtenie-za-praznichno-primirie-i-v-cherno-more",
+   "source": "Bloomberg TV Bulgaria",
+   "published": "2026-12-17T10:19:00Z",
+   "fetched": "2026-12-18T07:06:04Z",
+   "image": "https://www.bloombergtv.bg/media/files/resized/article/1280x720/d0c/3d09dc71dd72169fce0f797976a64d0c-409281471.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2ivvDaP60TJz19GZ8zewvQ&pid=News",
+   "topics": [
+    "attacks",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10441,60 +10487,6 @@
    "places": [],
    "trusted": true,
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a58658e576bc",
-   "lang": "ro",
-   "title": "Ministrul de externe Dan Neculăescu a dat asigurări că Marea Neagră și regiunea noastră vor rămâne pe agenda NATO",
-   "titles": {
-    "ro": "Ministrul de externe Dan Neculăescu a dat asigurări că Marea Neagră și regiunea noastră vor rămâne pe agenda NATO",
-    "en": "Foreign Minister Dan Neculăescu gave assurances that the Black Sea and our region would remain on NATO’s agenda",
-    "bg": "Външният министър Дан Некулаеску даде уверения, че Черно море и нашият регион ще останат в дневния ред на НАТО"
-   },
-   "summary": "„În lipsa unui acord scris cu RADOR, puteţi prelua maxim 500 de caractere dintr-un text, fără a depăşi jumătate din articolul sau ştirea respectivă. În acest caz, obligatoriu, trebuie citată sursa ...",
-   "url": "https://www.rador.ro/2026/12/07/ministrul-de-externe-dan-neculaescu-a-dat-asigurari-ca-marea-neagra-si-regiunea-noastra-vor-ramane-pe-agenda-nato/",
-   "source": "Agenția de presă Rador",
-   "published": "2026-12-07T01:25:00Z",
-   "fetched": "2026-12-07T22:10:22Z",
-   "image": "https://www.rador.ro/wp-content/uploads/2026/11/Dan-Neculaescu_foto-MAE.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Lw1GckGDFM06DtIXdO6-iw&pid=News",
-   "topics": [
-    "policy",
-    "insurance"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ce79d481c0c9",
-   "lang": "en",
-   "title": "Petar Vitanov: Russia is probably behind the attacks in the Black Sea",
-   "titles": {
-    "en": "Petar Vitanov: Russia is probably behind the attacks in the Black Sea",
-    "ro": "Petar Vitanov: Probabil că Rusia se află în spatele atacurilor din Marea Neagră",
-    "bg": "Петър Витанов: Вероятно Русия стои зад атаките в Черно море"
-   },
-   "summary": "The Foreign Affairs Committee chairman expects the results of the investigation, which also involves partner agencies, soon ...",
-   "url": "https://fakti.bg/en/bulgaria/1108849-petar-vitanov-russia-is-probably-behind-the-attacks-in-the-black-sea",
-   "source": "Fakti.bg",
-   "published": "2026-12-07T00:51:00Z",
-   "fetched": "2026-12-07T21:05:47Z",
-   "image": "https://www.bing.com/th?id=ONUT.r7dG-vTRPzK09SEPk4ZKxQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.r7dG-vTRPzK09SEPk4ZKxQ&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY3ZVWG92aG0wSUVXWXhScVAtOFFmblVsaW90S2dBYUM4UmhGQUVSRDhSc0NXSDYwNjFWd19qRGhsbU1LX3ZaMk1nbVRNRGhWeFk5YnItTm9oT3hnVlVHRFJkQmg0aTBEdjZHUkNBcGZiMzN4MF9QVllHZDJuaFJFSmx5THA3RHN1ekdWc3E3VjRWYm9lR1lhSjIwR01BR1NaalFfbjRmR04zWjVBS2c?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
