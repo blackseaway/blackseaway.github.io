@@ -22,7 +22,7 @@
     <section class="media-card">
       <h2>{{ t.media_contact_h }}</h2>
       <p>{{ t.media_contact_p }}</p>
-      <p><a class="chip" href="mailto:{{ cfg.contact_email }}?subject=Media%20inquiry">✉️ {{ cfg.contact_email }}</a></p>
+      <p><a class="chip" href="mailto:{{ cfg.contact_email }}?subject=Media%20inquiry">✉️ {{ cfg.contact_email }}</a>{% if cfg.contact_email_alt %} <a class="chip" href="mailto:{{ cfg.contact_email_alt }}?subject=Media%20inquiry">✉️ {{ cfg.contact_email_alt }}</a>{% endif %}</p>
       <p><a href="{{ url(lang ~ '/contact.html') }}">{{ t.media_form }}</a></p>
     </section>
 

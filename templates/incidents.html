@@ -27,7 +27,7 @@
     </tbody>
   </table>
   </div>
-  <p class="note"><a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a></p>
+  <p class="note"><a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>{% if cfg.contact_email_alt %} · <a href="mailto:{{ cfg.contact_email_alt }}">{{ cfg.contact_email_alt }}</a>{% endif %}</p>
   <section class="section">
     <h2 class="section-title">{{ t.latest_attack_reports }}</h2>
     <ul class="news-list">{% for n in news %}{{ m.news_item(n, t, lang, place_names) }}{% endfor %}</ul>

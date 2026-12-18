@@ -47,7 +47,7 @@
     {% endfor %}
   </ol>
   <p class="empty" id="st-empty" hidden>{{ t.no_results }}</p>
-  <p class="notice narrow-box">{{ t.st_note }} {{ t.st_send }} <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a></p>
+  <p class="notice narrow-box">{{ t.st_note }} {{ t.st_send }} <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>{% if cfg.contact_email_alt %} · <a href="mailto:{{ cfg.contact_email_alt }}">{{ cfg.contact_email_alt }}</a>{% endif %}</p>
 
   {% if news %}
   <section class="section">

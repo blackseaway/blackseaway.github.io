@@ -19,6 +19,6 @@
     <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
     <p class="note">{{ t.f_privacy }}</p>
   </form>
-  <p>{{ t.or_email }} <a class="mail" href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a></p>
+  <p>{{ t.or_email }} <a class="mail" href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>{% if cfg.contact_email_alt %} · <a class="mail" href="mailto:{{ cfg.contact_email_alt }}">{{ cfg.contact_email_alt }}</a>{% endif %}</p>
 </div>
 {% endblock %}

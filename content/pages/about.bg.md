@@ -29,4 +29,4 @@ Black Sea Way е независим журналистически проект,
 
 ## Контакт
 
-Имейл: [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). Можете да ни пишете и чрез страниците ни в социалните мрежи. Сигнали, корекции и данни са добре дошли.
+Имейл: [editor@blackseaway.media](mailto:editor@blackseaway.media) или [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). Можете да ни пишете и чрез страниците ни в социалните мрежи. Сигнали, корекции и данни са добре дошли.

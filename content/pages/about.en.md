@@ -29,4 +29,4 @@ We name our sources and link to them. We separate facts from opinion. We correct
 
 ## Contact
 
-Email: [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). You can also reach us through our social media pages. Tips, corrections and data are welcome.
+Email: [editor@blackseaway.media](mailto:editor@blackseaway.media) or [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). You can also reach us through our social media pages. Tips, corrections and data are welcome.

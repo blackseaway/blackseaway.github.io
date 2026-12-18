@@ -29,4 +29,4 @@ Ne numim sursele și le indicăm prin link. Separăm faptele de opinii. Corectă
 
 ## Contact
 
-E-mail: [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). Ne puteți scrie și prin paginile noastre de social media. Ponturile, corecturile și datele sunt binevenite.
+E-mail: [editor@blackseaway.media](mailto:editor@blackseaway.media) sau [blackseaway@atomicmail.io](mailto:blackseaway@atomicmail.io). Ne puteți scrie și prin paginile noastre de social media. Ponturile, corecturile și datele sunt binevenite.
