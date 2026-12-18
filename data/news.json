@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:53:42Z",
+ "updated": "2026-12-18T06:20:12Z",
  "items": [
   {
    "id": "cfbd7f7e25c8",
@@ -1030,7 +1030,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/kremlinul-sugereaza-ca-armistitiile-de-sarbatori-din-ucraina-nu-vizeaza-si-marea-neagra/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
