@@ -4421,6 +4421,15 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-18T21:46:10Z",
+   "dir": "in",
+   "mmsi": "370751000",
+   "imo": "9206140",
+   "name": "ISKENDERUN-M",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
