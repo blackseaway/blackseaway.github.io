@@ -4315,6 +4315,24 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-18T12:48:08Z",
+   "dir": "in",
+   "mmsi": "273354680",
+   "imo": "9645059",
+   "name": "SOFIA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-18T12:48:04Z",
+   "dir": "in",
+   "mmsi": "248180000",
+   "imo": "9546162",
+   "name": "BLACK SUNRISE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
