@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-18T17:46:21Z",
+ "updated": "2026-12-18T17:58:49Z",
  "items": [
+  {
+   "id": "67e7f3299839",
+   "lang": "ro",
+   "title": "Cod de urgență pe Marea Neagră. O navă a cerut ajutor, iar salvatorii au plecat din Sulina",
+   "titles": {
+    "ro": "Cod de urgență pe Marea Neagră. O navă a cerut ajutor, iar salvatorii au plecat din Sulina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0wwRG9NczRqWGoxSmQzT2lXOTFWWV9ud1lDUi1SaHBLZkhRNVphOWtCTk1LRGM0Y1JOWUxaWlM5dWxYMzBQbWYtV2FIYWxIOGt3SzdEYmFrTDhGMUhYQXFKbU83Y0h5RnpxRUR2TmtwZXBXUnJVLUZTUWsyUW9faUlTckwtRHMwOXRIVUNQV3NabkhBbXZ0WHRWWkxzWUhXcXRQMEttN0VzZ3U5?oc=5",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-18T17:41:14Z",
+   "fetched": "2026-12-18T17:54:52Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6f58f8b43b3e",
+   "lang": "ro",
+   "title": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina după apelul „MAYDAY” transmis de o navă",
+   "titles": {
+    "ro": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina după apelul „MAYDAY” transmis de o navă"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmlQZEFyNEtLQ1d2bjZRazFDSDZyYXo2R0hUX196VXpSNkZVTlNFZUZQSnhEQldLcFYwWTl4VHlDa1NXSlR3M09oUnZoMGo1MGhTSDJxRzVfMjVDaUplbTZUc2R6MU9Pa05hVEJtZ180TVlXeXVxem5aTDBrVEdTZFk5WFoxdTc5dV9PM1dIQThhWHJONno4Y1VjUEoxVHpvUHdmWE0yT3YyUkd5YnFPS2djaHRoT0R4SUpiaVU4R3Vta0MxS2ZqZ0c4N25jM0JJSDdn?oc=5",
+   "source": "Libertatea",
+   "published": "2026-12-18T17:39:06Z",
+   "fetched": "2026-12-18T17:54:52Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9ce1490060ea",
    "lang": "en",
@@ -450,6 +496,10 @@
     {
      "source": "SAFETY4SEA",
      "url": "https://safety4sea.com/germany-considers-boarding-russian-shadow-fleet-vessels/"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/eu-forces-board-russian-shadow-173238382.html"
     }
    ],
    "img_tried": true,
@@ -527,8 +577,34 @@
     {
      "source": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUZwa3hEdHJGaTlzNXl3WGMyaS1CQUFDNzdtQTQxNmxYNDFSbHFPQlRwX1JyaVI1aDVFNVJQT1JMTDdCeXNWTEdwX0ctekEwcmF5TTR4cWdieW51SmY4R0RMcThDellLcUxaUVNCSmF6ZWkxYnF4LVJ5WUFYbm1fbWJKRHN1YWNGSy0wYTNRT284TkJLTVJvcQ?oc=5"
+    },
+    {
+     "source": "Reuters on MSN",
+     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "376b36002da2",
+   "lang": "ro",
+   "title": "Un nou apel de urgență în Marea Neagră. Mesajul Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare",
+   "titles": {
+    "ro": "Un nou apel de urgență în Marea Neagră. Mesajul Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare"
+   },
+   "summary": "Reprezentanţii ARSVOM desfăşoară o nouă misiune, vineri seara, după primirea unui apel Mayday de la o navă aflată în Marea Neagră.",
+   "url": "https://adevarul.ro/stiri-interne/evenimente/un-nou-apel-de-urgenta-in-marea-neagra-mesajul-2580305.html",
+   "source": "Adevărul",
+   "published": "2026-12-17T21:30:00Z",
+   "fetched": "2026-12-18T17:54:52Z",
+   "image": "https://cdn.adh.reperio.news/image-f/f0a8d73c-1446-4fd5-b2da-b534586b30bc/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.DP9qeAAFbmXJwbK9NUeXhA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -564,6 +640,18 @@
     {
      "source": "FocusPress",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0kwcWMtZU5tem5jczc0bGhpVTNiamxkMFVxUmZjRi1PZmxSYndkNFE3S2Y5SWVxWmw2RDdqZUk1aFpPcmNWTmFINjZza0d0VXJqSmFqY1l6UE9EN0QyM2otUVBnZ3I1NEFUdFN3WlNtclVJQW54alFLRGFYd0JvQWhpemZLWVVHTndzUnVyMWVJUk1mbWRQWnZLNGVUaDEwdkhKWlJkMGZlWi1FN2V2dXczUWl3Q0NFWUJJUG0yUUhLS3pH?oc=5"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDY4Z0FrektoX0daTk9tR3VRTnlpZDR3aTdvc3ZIYzhSdmNEM2FrT2Q2OS1vblZZNGxybDdUdXlGRU80eW0tZVk2eUtEcXVXcnJybDdJLXo4QVZCeGZ2Y0dEQ1dUcGYyZDFCUUtXRjJTVGxwWVJINW9oVFYxYVFuLUl2VU9HMGZJeDFzV2hhNm9vSWRBZGNTUjZ1V1FSZ0dQMEhfWEJmdXBKQ1pYU1lpcFYtWWZHVkZpendHcVFOLVk2Qi04REkwYm5mdWpCOVdWZV8yVjM5cw?oc=5"
+    },
+    {
+     "source": "Romania TV",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNUdXVUhranptOW5IZG9NTnJzOHY3ZV9pcmhmOFZSMGEtNUoyMjM1S2VHWXIwckRrVUJvcWpJMHFyLVllbUlFNE80VC15cVF3LVJWNzBQcF9fWmMwUmNZWk5PT1pOaHdjUEFLTndNVVJfdFhwcm43bXdyYjNXeVAyNHNOT0xqZGc4aGNRbTVvTWhXWVVWQ3ZvSG4xTU8wdGZSWTdMMTJldWlMbVM1LWk5N1hmU3hwaThkVmR4bVMtZmJ1dWsxeWpmdzFEODQtN0FqMWk0R0FDRkxXV3RnNEstNmVJcjRVNzFQWWd4MVZKZGpBMUFDQVdjZ3hUZw?oc=5"
+    },
+    {
+     "source": "qwer.ro",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFJWNmZNTXdOUGZfTjZZblBEU2plNkxaNW43MEpyaHpfeGo4QjFlYmFndURBNzBiNEJ5dUM5OE9sV1VtWlRNS3l6Z19WX3QwZ3pUdzQ0ZkRhUXJSVHFnS2lwVnlGMWdQTXctWnppM2VxN0E4eG5Jb2VPaTJRcWR6cGhpM3BITGZmVG5pVl9fQWVfYV82SUJnSUl3?oc=5"
     }
    ],
    "img_checked": true
@@ -1642,6 +1730,30 @@
    "img_checked": true
   },
   {
+   "id": "14b0f3100c7b",
+   "lang": "en",
+   "title": "EU Wheat Prices Rise as Euro Weakens, Black Sea Seasefire Remains Hesitant",
+   "titles": {
+    "en": "EU Wheat Prices Rise as Euro Weakens, Black Sea Seasefire Remains Hesitant"
+   },
+   "summary": "Euronext wheat rose on Friday to recover from a one-week low, as a weaker euro reinforced EU export prospects while fresh ...",
+   "url": "https://www.maritimeprofessional.com/news/wheat-prices-rise-euro-weakens-425172",
+   "source": "Maritime Professional",
+   "published": "2026-12-17T16:00:00Z",
+   "fetched": "2026-12-18T17:54:52Z",
+   "image": "https://images.maritimeprofessional.com/images/maritime/w800/adobe-stockganna-zelinska-175748.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1e3338b2a057",
    "lang": "en",
    "title": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea",
@@ -2088,7 +2200,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Maritime.bg - Морският портал",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1leHE1TVVpNzZrU0JlQVFvbEtkblg4Z2FmN1o1ejIxaGEzX3NtbGVuU2pXTktpc3NDTTctN2tWQUlyLWtOS2c?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9822,6 +9939,30 @@
    "img_checked": true
   },
   {
+   "id": "07d050b6802d",
+   "lang": "bg",
+   "title": "Гимназията по корабоплаване и риболов „Св. Никола“ в Бургас отбеляза патронния си празник с ...",
+   "titles": {
+    "bg": "Гимназията по корабоплаване и риболов „Св. Никола“ в Бургас отбеляза патронния си празник с ..."
+   },
+   "summary": "Професионалната гимназия по морско корабоплаване и риболов „Св. Никола“ в Бургас отбеляза своя патронен празник с представяне на нов STEM центъра и модерните компютърни симулатори. Това съобщиха от уч ...",
+   "url": "https://www.bta.bg/bg/news/lik/1263957-gimnaziyata-po-koraboplavane-i-ribolov-sv-nikola-v-burgas-otbelyaza-patronniy",
+   "source": "БТА",
+   "published": "2026-12-09T05:10:00Z",
+   "fetched": "2026-12-18T17:54:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.gEhafh0LT4wOahugc3PiMg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.gEhafh0LT4wOahugc3PiMg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "burgas"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c96c3a7030d4",
    "lang": "bg",
    "title": "ДБ предлага законови промени, за да може армията да предотвратява атаки с дронове в Черно море",
@@ -10265,145 +10406,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a2b730ddc73d",
-   "lang": "bg",
-   "title": "ДБ предлага знакова промяна, която ще спре атаките с дронове срещу кораби в Черно море",
-   "titles": {
-    "bg": "ДБ предлага знакова промяна, която ще спре атаките с дронове срещу кораби в Черно море",
-    "en": "The DB is proposing a landmark change that will put a stop to drone attacks on ships in the Black Sea",
-    "ro": "DB propune o schimbare semnificativă care va pune capăt atacurilor cu drone împotriva navelor din Marea Neagră"
-   },
-   "summary": "Снимка Булфото „Демократична България“ предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в изключителната икономическа зона на България в Че ...",
-   "url": "https://petel.bg/DB-predlaga-znakova-promyana--koyato-shhe-spre-atakite-s-dronove-sreshhu-korabi-v-CHerno-more__681741",
-   "source": "Petel.bg",
-   "published": "2026-12-08T17:59:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "https://static.petel.bg/resources/2026/12/09/medium_mam.png",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "КРОСС",
-     "url": "https://www.cross.bg/dronove-bulgariya-edinstveno-1812345.html"
-    },
-    {
-     "source": "Cross.bg",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zR0d0RXlUSHF4eERoNWlZX0pTa1hiMFlFUE9YMm1IaW1sa0FLQkxZckY1RHRCazVER2E3Vk9vMzJ0ZTRFVzVaSllRaXZjQXFkVlhsZ3BRSFpCSTQ1YUlFaVlOajFvYzR5Z0NES0w4OA?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "40b7696039b0",
-   "lang": "bg",
-   "title": "ДБ: След седем атаки с дронове в Черно Море предлагаме български военни да спират дроновете в ИИЗ",
-   "titles": {
-    "bg": "ДБ: След седем атаки с дронове в Черно Море предлагаме български военни да спират дроновете в ИИЗ",
-    "en": "DB: Following seven drone attacks in the Black Sea, we propose that the Bulgarian armed forces intercept the drones in the EEZ",
-    "ro": "DB: După șapte atacuri cu drone în Marea Neagră, propunem ca militarii bulgari să oprească dronele în zona de interes strategic"
-   },
-   "summary": "„Демократична България“ предлага законова промяна, която да позволи на българските военни да спират опасни дронове и безпилотни лодки в изключителната икономическа зона на България в Черно море. Само ...",
-   "url": "https://taralej.bg/politika/db-sled-sedem-ataki-s-dronove-v-cherno-more-predlagame-balgarski-voenni-da-spirat-dronovete-v-iiz",
-   "source": "taralej",
-   "published": "2026-12-08T17:58:00Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "https://taralej.bg/static/images/articles/2026/12/09/70081/1280-720-ac5213a0-9cac-48f4-a500-b0ed529fcfb1.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.o-IILTXI3RK95Ioym8N6vg&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "21c5ef44f958",
-   "lang": "ro",
-   "title": "Alarmă pentru gazul din Marea Neagră! Experții cer un pact energetic și militar al UE: o lună fără gaz din larg ar costa România sute de milioane de euro",
-   "titles": {
-    "ro": "Alarmă pentru gazul din Marea Neagră! Experții cer un pact energetic și militar al UE: o lună fără gaz din larg ar costa România sute de milioane de euro",
-    "en": "Black Sea gas alert! Experts call for an EU energy and military pact: a month without offshore gas would cost Romania hundreds of millions of euros",
-    "bg": "Тревога за газа от Черно море! Експертите призовават за енергиен и военен пакт на ЕС: един месец без газ от морските находища би струвал на Румъния стотици милиони евро"
-   },
-   "summary": "România ar trebui să propună Uniunii Europene un pact energetic și militar pentru Marea Neagră, cere ASPES. Asociația vrea ca protecția platformelor offshore să fie plătită din bani europeni, nu de la ...",
-   "url": "https://www.stiridecluj.ro/national/alarma-pentru-gazul-din-marea-neagra-expertii-cer-un-pact-energetic-si-militar-al-ue-o-luna-fara-gaz-din-larg-ar-costa-romania-sute-de-milioane-de-euro",
-   "source": "Ştiri de Cluj",
-   "published": "2026-12-08T16:38:00Z",
-   "fetched": "2026-12-09T12:56:41Z",
-   "image": "https://www.stiridecluj.ro/files/images/310/f810f3b84a79f78663b95c84960b09c1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QntqNHqPH92ti6uQM53Zqg&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fe3e9bfafae8",
-   "lang": "ro",
-   "title": "Tehnologie americană pentru securitatea maritimă: Sistemele Triton, prezentate în Portul Constanța",
-   "titles": {
-    "ro": "Tehnologie americană pentru securitatea maritimă: Sistemele Triton, prezentate în Portul Constanța",
-    "en": "American maritime security technology: Triton systems showcased at the Port of Constanța",
-    "bg": "Американска технология за морска сигурност: Системите „Тритон“, представени в пристанището на Констанца"
-   },
-   "summary": "Compania Națională Administrația Porturilor Maritime (CN APM) Constanța organizează joi, 10 decembrie, de la ora 11.00, la Terminalul de Pasageri, un eveniment dedicat achițitiei sistemelor autonome T ...",
-   "url": "https://www.radioconstanta.ro/2026/12/09/tehnologie-americana-pentru-securitatea-maritima-sistemele-triton-prezentate-in-portul-constanta/",
-   "source": "radioconstanta",
-   "published": "2026-12-08T16:31:00Z",
-   "fetched": "2026-12-09T12:56:41Z",
-   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/12/triton-screenshot.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.InDPY4SKm2a9g3475zzH7w&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/evenimente/tehnologie-de-ultima-ora-la-constanta-patru-sisteme-autonome-de-supraveghere-maritima-vor-asigura-securitatea-portuara-4074259"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "766cf86aa012",
-   "lang": "bg",
-   "title": "NYT: Черно море вече е най-смъртоностният морски маршрут, ударите секват приходите на Украйна",
-   "titles": {
-    "bg": "NYT: Черно море вече е най-смъртоностният морски маршрут, ударите секват приходите на Украйна",
-    "en": "NYT: The Black Sea is now the deadliest maritime route; the attacks are cutting into Ukraine’s revenue",
-    "ro": "NYT: Marea Neagră este deja cea mai mortală rută maritimă, iar atacurile afectează veniturile Ucrainei"
-   },
-   "summary": "Заради бойните действия 10 милиона тона пшеница, достатъчни за изхранването на 44 милиона души, може да не достигнат до световните пазари ...",
-   "url": "https://blitz.bg/voinite/nyt-cherno-more-veche-e-nay-smartonostniyat-morski-marshrut-udarite-sekvat-prihodite-na-ukrayna_news1186428.html",
-   "source": "Блиц",
-   "published": "2026-12-08T15:23:00Z",
-   "fetched": "2026-12-09T11:48:54Z",
-   "image": "https://www.bing.com/th?id=ONUT.6trYihWXIz7tk2w3uT52WA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6trYihWXIz7tk2w3uT52WA&pid=News",
-   "topics": [
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
