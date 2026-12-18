@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-18T19:22:43Z",
+ "updated": "2026-12-18T19:33:25Z",
  "items": [
+  {
+   "id": "b0230aee9e69",
+   "lang": "ro",
+   "title": "Alertă în Marea Neagră! Alte două nave comerciale, în pericol în apropiere de Sulina. Autoritățile au pierdut legătura cu una dintre ele",
+   "titles": {
+    "ro": "Alertă în Marea Neagră! Alte două nave comerciale, în pericol în apropiere de Sulina. Autoritățile au pierdut legătura cu una dintre ele"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORzhZWjNMMVJ1REYyTmxMcDR0QnVvUmJtamlLeWpNNnVRVUo3aW9QRjV5V3NQSjJSc2VsSnpQTEJQWFctN3UyUzNCQjVha1JCLWY5ZHBPVDR1UXd1STFYOUttZ3hwdzRLTTRtVGFYV2VBRlFwbV9LdVJ1M1RBZmZPM3phckRIRWN1ODQ0ZHE4SXQ1MXV5WG1IdktkZkhDNmNld3pmb2dDZEU2aDVZS3JqQUQwNVQ5Ylc5X1U3MjlJZDB2MkFpZnBDc3Ita0s1bHVqYnZBQjdlc3p2eG0yMmZObEgwcWJWX29MQUlJWHVDRXl2UQ?oc=5",
+   "source": "BZI.ro",
+   "published": "2026-12-18T18:53:29Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "53f511701af4",
    "lang": "ro",
@@ -20,30 +43,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "37c9b4c42d91",
-   "lang": "ro",
-   "title": "Raed Arafat: Trei nave comerciale, lovite de drone în apropiere de Sulina. Un comandant este dat dispărut",
-   "titles": {
-    "ro": "Raed Arafat: Trei nave comerciale, lovite de drone în apropiere de Sulina. Un comandant este dat dispărut"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmdOVGc3clRBUDNJWFFIS190Ql9CNWhLdDNWbmIwTzlwQlBrellCalM5R19fTm9HQ0VFSFRyOUNNTUFTa3hfQW40S1VLMmVNSGxTb0RnNC1ZcGFwV3EzY0o0M1hLNl9YcEsyLVNvV3FYY0xFQlJoTW9iM1pRMUZKY25zRlZ3MTNsRXJLMDNUcDNHNC12RFNaNkliLUoweEVRUnk0cGJQaDBSazRNTG5NMXliM1BIY0xRYTBibWpWXzBPTEVKLVE?oc=5",
-   "source": ": Europa FM",
-   "published": "2026-12-18T18:31:37Z",
-   "fetched": "2026-12-18T18:54:18Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
    "also": [],
    "img_checked": true
   },
@@ -307,6 +306,29 @@
    "img_checked": true
   },
   {
+   "id": "1e7973929847",
+   "lang": "en",
+   "title": "CMA CGM sets US$500 per 40ft PSS from Türkiye and Black Sea to US East Coast",
+   "titles": {
+    "en": "CMA CGM sets US$500 per 40ft PSS from Türkiye and Black Sea to US East Coast"
+   },
+   "summary": "CMA CGM will apply a peak season surcharge (PSS) on cargo from Türkiye, Greece and the Black Sea to the US East Coast from 15 January 2027, until further notice ...",
+   "url": "https://container-mag.com/update/cma-cgm-sets-us-500-per-40ft-pss-from-t-rkiye-and-black-sea--mxtd77k4",
+   "source": "Container Management",
+   "published": "2026-12-18T11:11:00Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "47f2751f06ca",
    "lang": "en",
    "title": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea",
@@ -354,6 +376,10 @@
     {
      "source": "News.ro",
      "url": "https://www.news.ro/social/update-noua-misiune-a-arsvom-in-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-in-pericol-in-zona-barei-sulina-nava-care-a-transmis-apelul-mayday-are-un-incendiu-la-bord-1922400518002026121923067325"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-video-1922400518002026121923067325"
     }
    ],
    "img_tried": true,
@@ -561,6 +587,10 @@
     {
      "source": "Ukrainska Pravda on MSN",
      "url": "https://www.msn.com/en-us/news/other/drone-strikes-tanker-in-black-sea-off-coast-of-romania/ar-AA2jSXtq"
+    },
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
     }
    ],
    "img_tried": true,
@@ -659,6 +689,49 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "72172fe26871",
+   "lang": "ro",
+   "title": "Raed Arafat: Trei nave comerciale, lovite de drone în Marea Neagră. Comandantul uneia dintre ele este dat dispărut",
+   "titles": {
+    "ro": "Raed Arafat: Trei nave comerciale, lovite de drone în Marea Neagră. Comandantul uneia dintre ele este dat dispărut"
+   },
+   "summary": "Raed Arafat a oferit detalii despre cele două nave lovite de drone în apropiere de Sulina. Una dintre ele nu a luat foc, însă autorităţile române încearcă să acorde asistenţă echipajului celei de-a do ...",
+   "url": "https://stirileprotv.ro/stiri/actualitate/raed-arafat-trei-nave-comerciale-lovite-de-drone-in-marea-neagra-comandantul-uneia-dintre-ele-este-dat-disparut.html",
+   "source": "Știrile PRO TV",
+   "published": "2026-12-18T03:07:00Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "https://stirileprotv.ro/img/2026/02/22/100106/raed-arafat-inquam-norocea.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.kiigARbRwy91OMRNgodG1Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Adevarul.ro",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZE1RVFJPUnFTdmNxeFRSeklpaWxwR2Z4RFYwaDdNdmxFa19oMVRDRGt4VXJqZ1dtbnRJNTlCY2lIZ2NKSHA5Ukk5VjVGVVFsM3puXzMtSHo3SUY5aGh0ZHRCbVVRUlFtMVU2S3Z0UTR4UU5rdFhHVEtuSzRubnZvTDNmY0VoMmVHWHpGWUdXaGpCY1N6YzR2ci1ZYXY4WG1CLThv?oc=5"
+    },
+    {
+     "source": ": Europa FM",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmdOVGc3clRBUDNJWFFIS190Ql9CNWhLdDNWbmIwTzlwQlBrellCalM5R19fTm9HQ0VFSFRyOUNNTUFTa3hfQW40S1VLMmVNSGxTb0RnNC1ZcGFwV3EzY0o0M1hLNl9YcEsyLVNvV3FYY0xFQlJoTW9iM1pRMUZKY25zRlZ3MTNsRXJLMDNUcDNHNC12RFNaNkliLUoweEVRUnk0cGJQaDBSazRNTG5NMXliM1BIY0xRYTBibWpWXzBPTEVKLVE?oc=5"
+    },
+    {
+     "source": "Puterea.ro",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmhYZHgyUWppVVJKRE4wSDFXM1llTVBkME9jRGxyTjcwc3k3azhnUUM5V3hDbVJkWC14OEdfdlI0R05JQlhRMWdGZ2VMV0JfWTE2ZHhmN3luQW5aTVJ2ZkpmWFpQMktYRklQNmUxME04NEYyUDNUZmlQZFpUMTFFYmNUb0ZoSm4yZ0tHZGtacE94SWVOM05nNERYUFBZSzM5S3Q1ZVZaYnZTOGxFYmUyVHkySlk0T1NidlRicVhqRVNiTEI4Ylh4UGJn?oc=5"
+    },
+    {
+     "source": "Tion",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFlSNHRzSl9nQVFkd0xWVlBBdHpjeHV4dlhlTHkxbGFITXgzXzdCOC1QZVdISWo4blJSQV9JcnJCZ2ZlLVphQ0tkYzZLVC1BZWRlbUhhTGoxbHZ3anBnVFdaOVBGV2hUclN2MDVOa2Q0OXFXeW1wLUhZSl82VEhfdm13N2p0YmtqZkJGaFc4bnNVMzNpOG1sN0VGUDViNnJWVzd6X2dWQklyVDkzV0dzOGFYVHA1emVNdnIzUzM3dHpoaTR3LUNpajltMVFUN0U?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -823,8 +896,61 @@
     {
      "source": "Al-Monitor",
      "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2036586150af",
+   "lang": "ro",
+   "title": "Trei nave lovite de drone în Marea Neagră, autorităţile intervin pentru salvarea unui echipaj",
+   "titles": {
+    "ro": "Trei nave lovite de drone în Marea Neagră, autorităţile intervin pentru salvarea unui echipaj"
+   },
+   "summary": "Şeful Departamentului pentru Situaţii de Urgenţă, Raed Arafat, a anunţat că vineri au avut loc două incidente separate în Marea Neagră, în care au fost lovite de drone trei nave, în cazul uneia dintre ...",
+   "url": "https://www.bursa.ro/trei-nave-lovite-de-drone-in-marea-neagra-autoritatile-intervin-pentru-salvarea-unui-echipaj-23105166",
+   "source": "BURSA",
+   "published": "2026-12-17T23:23:00Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/615013.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.z91UAhIcREQr7FWh5MMWQQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bd9e28765160",
+   "lang": "ro",
+   "title": "Reacţia ministrului Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România",
+   "titles": {
+    "ro": "Reacţia ministrului Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România"
+   },
+   "summary": "Trei nave comerciale au fost lovite de drone vineri, 18 decembrie, în Marea Neagră, în apropiere de Sulina, iar comandantul uneia dintre acestea este dat dispărut. Șeful Departamentului pentru Situați ...",
+   "url": "https://observatornews.ro/politic/reactia-ministrului-apararii-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-aproape-de-romania-676134.html",
+   "source": "Observator News",
+   "published": "2026-12-17T23:21:00Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F18%2F676134%2Fradu-oprea-254465a5.jpg&w=1200&h=630&c=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2WOfmhxlZhDlNWrq7tjTRg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -1613,6 +1739,10 @@
     {
      "source": "Observator News",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWIyejFBT2c0OEJ6cU94aGpFVGtCNzV2QzJSaGJpeERBbGU0endVTldZZnhxbUppeXJjams3YV9DcTFGSXdhaG16YlhVUlRBbWFyaVlxRlE1bGRrWVg4bFVyOHZzNVJMMV9TV28xdXlDVjN2dmZxbWJaZnNkYUNwV2VXeXZNcVNUelNHSmRRQTlhN3B4d0ttTHNKRE9xWUNRTUI4VlloRGxfcTFGY2RKWXV4TEZBVHExOVh4eHduSTZXVl9FbnpwUU5JSWk2WWJQWjN2UE5vMEVUSnpPeHNtTzhyaw?oc=5"
+    },
+    {
+     "source": "Veridica.ro",
+     "url": "https://www.veridica.ro/stiri/alerta-in-apele-teritoriale-ale-romaniei-din-marea-neagra"
     }
    ],
    "img_tried": true,
@@ -3899,6 +4029,29 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "495c96f72535",
+   "lang": "en",
+   "title": "Black Sea ports shut down as Crimea’s blackout deepens",
+   "titles": {
+    "en": "Black Sea ports shut down as Crimea’s blackout deepens"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1BuZWIxcEwwSlFkWm5GRWtMTnlGamxSdFpNWjExLVlJd0Nod2Z6aER6T29SRFZnZ2pZUHptTTd1VXRGX3FKVXdNb1BZMEpiWGQ5N2x3STFFSGV2RWhKRFNVVU5ReVFzVjBqWkRsVzNzaXZOYjJ1NmU1Y1UxNnE1ZUlWUDBsRURSRF9OTkIxVHlvZ00?oc=5",
+   "source": "IntelliNews",
+   "published": "2026-12-16T06:24:23Z",
+   "fetched": "2026-12-18T19:29:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "crimea"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -9582,36 +9735,6 @@
    "img_checked": true
   },
   {
-   "id": "cd317bba4772",
-   "lang": "en",
-   "title": "Sweden releases suspected shadow fleet tanker after seven months",
-   "titles": {
-    "en": "Sweden releases suspected shadow fleet tanker after seven months"
-   },
-   "summary": "Swedish authorities have cleared a suspected shadow fleet tanker to leave the country more than seven months after its initial boarding.",
-   "url": "https://safety4sea.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-months/",
-   "source": "SAFETY4SEA",
-   "published": "2026-12-10T03:20:00Z",
-   "fetched": "2026-12-10T11:55:13Z",
-   "image": "https://splash247.com/wp-content/uploads/2026/12/jin-hui-Kustbevakningsflyget.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._gM-agKoytQIVQgIjgMm5g&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Splash247",
-     "url": "https://splash247.com/shadow-fleet-tanker-cleared-to-leave-sweden/"
-    },
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/sweden-releases-shadow-fleet-tanker-jin-hui/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "5cadbd06f1d0",
    "lang": "ro",
    "title": "Premierul Niculescu - întrevedere cu președinta Bulgariei; discuții privind interconectarea și securitatea la Marea Neagră",
@@ -10314,118 +10437,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5350cf0e318d",
-   "lang": "bg",
-   "title": "Van Oord драгира новото турско пристанище на Черно море - Maritime.bg",
-   "titles": {
-    "bg": "Van Oord драгира новото турско пристанище на Черно море - Maritime.bg",
-    "en": "Van Oord is dredging the new Turkish port on the Black Sea - Maritime.bg",
-    "ro": "Van Oord realizează lucrările de dragare la noul port turc de la Marea Neagră - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNODNXcFFuaFVjcmcxLTNCdVhmcXdvbmFYeGItYkZWS1hnRjBvVTRnbmhpZFJHYUtEcGdQY2NSd2J2SXJDWWc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-09T11:39:56Z",
-   "fetched": "2026-12-09T15:49:35Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2be95c62dc77",
-   "lang": "en",
-   "title": "Abandoned ships litter Black Sea as deadly targeting is on the rise",
-   "titles": {
-    "en": "Abandoned ships litter Black Sea as deadly targeting is on the rise",
-    "ro": "Navele abandonate împânzesc Marea Neagră, pe fondul creșterii numărului de atacuri mortale",
-    "bg": "Изоставени кораби са разпръснати из Черно море, а броят на смъртоносните нападения нараства"
-   },
-   "summary": "The surge in attacks in the Black Sea during the Russia-Ukraine war has left dozens of damaged vessels abandoned, posing navigational hazards to commercial shipping, a conference heard on Wednesday.",
-   "url": "https://www.tradewindsnews.com/tankers/abandoned-ships-litter-black-sea-as-deadly-targeting-is-on-the-rise/2-1-2086752",
-   "source": "TradeWinds",
-   "published": "2026-12-09T08:18:00Z",
-   "fetched": "2026-12-09T17:40:26Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/7511153d3cfead5fe917b7bc9c28dfe6?crop=1523%2C762%2Cx0%2Cy0%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.OzFNMcHMZMDeCNUJyVyAkQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVVDZmE3WndHUDdkb01VRFhPNU1FTkVDUDRWSktIOFkyU2htQVpnUW9ZTGRyR1ZzRGlUVHZLNFctVHFBY1V0TkxvNjZDSmRwWjlwVm1vRmdSbHdHREptVkQzejdBX1lZa2VNT0RqeHFmNnpTcTFhdmRRb3pnTmdndjh1RkdKdy1RRXNRN0hldVlaYmRVSFNEX01mYkJyX3lWekpFQU16bUFkM21lR2VmR3JueFBCN2NyX0E?oc=5"
-    },
-    {
-     "source": "TradeWinds",
-     "url": "https://www.tradewindsnews.com/tankers/abandoned-ships-litter-black-sea-with-deadly-targeting-on-the-rise/2-1-2086752"
-    },
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOXzJtSEN0d04zWHVhS2tUV2JPREFEcDgxVWw1NXJTaW5wTGkyQ0J4QVBtNDFUMksyR3hYUVVuWnk1LTY1QUZCXzF6d2M2VFVyOGhaYTJDdGtKWmRxNk42REdfdmEyWUg2cTRwM2NfaUpmcTJuOTdSbkZ4VlFnZHp3SGswSF84R1F2ZGJXbk9KTFJpb3BJMGhGM0ZvbHhUZGZ2WXJ0V19SdGxmZm9vNGp1cmcydGQwNTJh?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bd6a0fd6788c",
-   "lang": "en",
-   "title": "Barley Prices Steady in Europe and Black Sea, 9 Dec 2026: EUR 0.225/kg EXW",
-   "titles": {
-    "en": "Barley Prices Steady in Europe and Black Sea, 9 Dec 2026: EUR 0.225/kg EXW",
-    "ro": "Prețurile orzului rămân stabile în Europa și în regiunea Mării Negre, 9 decembrie 2026: 0,225 EUR/kg EXW",
-    "bg": "Цените на ечемика остават стабилни в Европа и Черноморския регион, 9 декември 2026 г.: 0,225 евро/кг EXW"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeGgzd0t5TFA3eDZwT2d1LXlpaUs0Qkt1VEQ0cXQ2YW1hc1RXams4bEJDZFIzMmNxYzQzLTBYek1BSGxjU0x3d2NWR3ZsRmdsWTNJekJOYjNBUFE0c3MyREQ2Z1R1TVY0bVNibGdWanozNlBUVzNVRi16VW9sdG9nS2tLOVZiUTJQa0RlRldTTWt4V1Z3?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-09T08:04:23Z",
-   "fetched": "2026-12-09T12:51:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTNDWkgxWm10a1hTMnRjVS1PbVdUSVR4cTRyZ0FXcFRfVVF2Um5valBYbU44SWFPUFhQVWtfUExaQzRqT2ZDcnJJenVnSS10RXpsa3lwaUo4cWtuYmJ6UXVYWTRueDhHTnhCN0RBSzYtd3JLVEFJaWdIUVJ6VmEyODJ6TXpYdXd0VWNNRy04VGwwbEoxSVJpYUZ1QzdiTFZ4Wm1xZHFPcm4wUQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "1466ca757676",
-   "lang": "en",
-   "title": "European Parliament calls for EU naval mission in Black Sea",
-   "titles": {
-    "en": "European Parliament calls for EU naval mission in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1c1eVRHOFpCT1djc0JGZXIyejJ2SkhlVURmeS1CUFA1Ym4yYjJnTFNXTW1hYzQ5SERDOTlSYnpOSjRXWmY2Tjcwc1F2aHJFQW9POEM0QUN1M3YwV3p2ZTRmV1NvcTNZZjg4bkgxY1hZRkZNaDdVU0NNdnZfV3dzSmdLV2cwM1RQQmpma0d0SEhTRWI3bVpPamd5OGNmRUp0MmUwZUpfOA?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-09T08:00:00Z",
-   "fetched": "2026-12-11T21:19:01Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
