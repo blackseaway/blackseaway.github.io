@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:43:27Z",
+ "updated": "2026-12-18T01:06:41Z",
  "items": [
   {
    "id": "ae2b3dd67298",
@@ -635,7 +635,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "The New Arab",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFhtM2V1Tm1JdTlVMnB6V0Qta01JX0FWR0hJb0tlQ2lMc2lmdTNWTDV0Q0t1NFFHLVFQYlRVX1B2VkZwS0xWUFRWbnFkdXZSZHRwcm9mb0VFYW1jY3pjMXNVNElqRWQ4T0V3eEZJQnhWS2Q2b0FaYXNpbDVqdmUxejYtYVdSa0gzOW14b08yRdIBlAFBVV95cUxPWVQ4WnNBbW9kVHpZdVR5Ykw2YS02ZVkyemtNQjBNOXJBVWhFNEN5R292d2hsc0hrR1RVVGhFOFRIYjFqX1lJT1lGM2N1dlRLMW1OR1RFeElFSWlVOTI2Q1BWMjhSUEdiS2Y4VUJZZUZGazFpd1p3Qkwwc2pIazdGNUgyNWpGUVFsQ1ZGYXJmZlFFc2FB?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1244,6 +1249,30 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.BqEl-2BkBTPUQ-E0OeWMQQ&pid=News",
    "topics": [
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5f7527ed6a93",
+   "lang": "en",
+   "title": "EU expands sanctions on Russian energy sector, shadow fleet",
+   "titles": {
+    "en": "EU expands sanctions on Russian energy sector, shadow fleet"
+   },
+   "summary": "The package adds 74 vessels to the EU's shadow fleet sanctions list and removes 11, bringing the total to 735.",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425938/eu-expands-sanctions-on-russian-energy-sector-shadow-fleet",
+   "source": "Oil & Gas Journal",
+   "published": "2026-12-16T16:00:00Z",
+   "fetched": "2026-12-18T01:03:06Z",
+   "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2426e168b7ef518b7a2d25-id_86713706__marian_vejcik__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.i-1wQHdBTmWN-8RASvtRog&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -10486,29 +10515,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "382992caae9b",
-   "lang": "en",
-   "title": "Black Sea Security Hub risks treading water without NATO input, general says",
-   "titles": {
-    "en": "Black Sea Security Hub risks treading water without NATO input, general says"
-   },
-   "summary": "The Romanian-Bulgarian initiative has been part of the EU’s Black Sea security strategy since 2025, but it gained momentum this autumn, as Russian drone attacks off the coasts of Romania and Bulgaria ...",
-   "url": "https://www.rapporteur.com/news/black-sea-security-hub-risks-treading-water-without-nato-input-general-says/",
-   "source": "rapporteur.com",
-   "published": "2026-12-06T20:00:00Z",
-   "fetched": "2026-12-16T09:02:01Z",
-   "image": "https://www.bing.com/th?id=ONUT.7wBoRZ7vdVolyCzPb5G-7g&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7wBoRZ7vdVolyCzPb5G-7g&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
