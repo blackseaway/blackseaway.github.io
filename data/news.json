@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-18T02:57:12Z",
+ "updated": "2026-12-18T03:58:07Z",
  "items": [
+  {
+   "id": "bf54ceef0ac8",
+   "lang": "en",
+   "title": "India proposes three-part Ukraine peace plan and Black Sea corridor",
+   "titles": {
+    "en": "India proposes three-part Ukraine peace plan and Black Sea corridor"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdExUb1FQc2g5emQ5bGZ1cFA5OWdzMHA4QnE2RWZoMkhsejJMLTZOZGxzLWdzT0VjaEprVDJVaDNyc0RGNTdYaktSUy1WOHlsREtOcjBOUU5iQzF0dFNUc1BBeFdQZ3BGYXZ1YUNlcWJQdlRSblpTdTg4a1FxMWZodFpBdU11MmdWdERZOGY1cVBQN3NsY0ZhWl9nRTA3a1ZtaWY5bXZBYWRtS29FZ1MzOTBzZ1ZvRnlzODlmbnNVWHc3RFpjeEphN0hqOVZqbDd3WFZVR2F6MVBCSVRBM3dUUHI1a3k1dHlCNk9DQ1U4NzZCQQ?oc=5",
+   "source": "Decode Civils",
+   "published": "2026-12-18T01:30:07Z",
+   "fetched": "2026-12-18T03:53:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "ae2b3dd67298",
    "lang": "en",
@@ -757,7 +778,12 @@
     "grain"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/eu-welcomes-india-s-black-sea-ceasefire-push-urges-new-delhi-to-press-russia-to-end-ukraine-war-101797561801550.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10486,32 +10512,6 @@
     "policy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e52615e302de",
-   "lang": "en",
-   "title": "Korean Shipbuilders Diverge On Shareholder Returns",
-   "titles": {
-    "en": "Korean Shipbuilders Diverge On Shareholder Returns",
-    "ro": "Constructorii navali coreeni au opinii divergente cu privire la randamentul pentru acționari",
-    "bg": "Корейските корабостроители имат различни виждания относно възвръщаемостта за акционерите"
-   },
-   "summary": "Korea’s three major shipbuilders are taking different approaches to shareholder returns. Samsung Heavy Industries, unable to pay dividends because of accumulated losses from a past industry downturn, has instead decided to cancel all of its treasury shares. HD Hyundai Heavy Industries, by contrast,…",
-   "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-diverge-on-shareholder-returns/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-06T22:00:44Z",
-   "fetched": "2026-12-06T22:54:37Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "samsun"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
