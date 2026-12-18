@@ -4373,6 +4373,28 @@
    "name": "FORTE GALAXY",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-18T17:46:42Z",
+   "dir": "in",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-18T17:46:36Z",
+   "dir": "out",
+   "mmsi": "636016436",
+   "imo": "9227314",
+   "name": "MSC ZLATA R",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
