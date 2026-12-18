@@ -5,7 +5,7 @@ summary: "On 17 December Romania's security agencies said Russia-coordinated rec
 author: Black Sea Way OSINT Desk
 image: assets/uploads/2026-12-18-romania-telegram-recruitment-cover.jpg
 kind: news
-draft: true
+draft: false
 ---
 On 17 December, a day after Black Sea Way [published its investigation](/en/articles/telegram-recruiters-ship-spotters-romania-bulgaria.html) into a Telegram account recruiting Russian-speaking "ship spotters" on the Romanian and Bulgarian coast, Romania's security agencies went public with a warning that describes the same method.
 
