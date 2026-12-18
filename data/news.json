@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:58:35Z",
+ "updated": "2026-12-18T19:22:43Z",
  "items": [
   {
    "id": "53f511701af4",
@@ -307,6 +307,30 @@
    "img_checked": true
   },
   {
+   "id": "47f2751f06ca",
+   "lang": "en",
+   "title": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea",
+   "titles": {
+    "en": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea"
+   },
+   "summary": "ISLAMABAD: Foreign ministers from eight countries, including Pakistan, Saudi Arabia, Germany and France, on Friday called for an end to attacks on commercial vessels that were disrupting vital ...",
+   "url": "https://www.arabnews.pk/pakistan/eight-nations-call-for-end-to-attacks-on-shipping-in-black-sea-hormuz-and-red-sea-3010427",
+   "source": "Arab News PK",
+   "published": "2026-12-18T11:07:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://assets.maestronewsroom.com/media/5dd7c4a4-a961-498c-8029-59f9255b4c95/renditions/f58778bb-80e9-426c-92d1-7501728eeedb_img_hero_lg_9f483eaf.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.b1IGcd_Hp4HIYMAVhmK31g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6a54db02a4d1",
    "lang": "ro",
    "title": "Misiuni ARSVOM, în Marea Neagră: Două nave comerciale au cerut ajutor, în zona Barei Sulina | VIDEO",
@@ -326,7 +350,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "News.ro",
+     "url": "https://www.news.ro/social/update-noua-misiune-a-arsvom-in-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-in-pericol-in-zona-barei-sulina-nava-care-a-transmis-apelul-mayday-are-un-incendiu-la-bord-1922400518002026121923067325"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -528,6 +557,10 @@
     {
      "source": "X",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3bUstZkwzZUxnaklHNGhtRnNOMWZrWmhST1NwY0hkM1ZCN1ZjYkFJTVpqY1RsMDBvczMyaW42RHEyVldXVTFkTEJUUHJibmhudXpFT3AxZVVKVU9WTnRoa05sMjRWT3JMQ2ZzcA?oc=5"
+    },
+    {
+     "source": "Ukrainska Pravda on MSN",
+     "url": "https://www.msn.com/en-us/news/other/drone-strikes-tanker-in-black-sea-off-coast-of-romania/ar-AA2jSXtq"
     }
    ],
    "img_tried": true,
@@ -623,6 +656,30 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.VcutvZTnDh7Obj1H4lZYVw&pid=News",
    "topics": [
     "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d62ed75f33ff",
+   "lang": "en",
+   "title": "Two merchant vessels struck by drones in Romania’s Black Sea waters, minister says",
+   "titles": {
+    "en": "Two merchant vessels struck by drones in Romania’s Black Sea waters, minister says"
+   },
+   "summary": "BUCHAREST: Two merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat said, while the captain ⁠of a ship ⁠that was ...",
+   "url": "https://www.arabnews.com/world/two-merchant-vessels-struck-by-drones-in-romanias-black-sea-waters-minister-says-3017012",
+   "source": "Arab News",
+   "published": "2026-12-18T03:06:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -772,6 +829,41 @@
    "img_checked": true
   },
   {
+   "id": "8bb48408eb5e",
+   "lang": "bg",
+   "title": "Още два търговски кораба са поразени край Румъния: Три ударени от дронове плавателни съда за ден ...",
+   "titles": {
+    "bg": "Още два търговски кораба са поразени край Румъния: Три ударени от дронове плавателни съда за ден ..."
+   },
+   "summary": "Още два търговски кораба са поразени в териториалните води на Румъния, близо до Сулина, след като по-рано днес дрон удари танкера Oris Sofi. По първоначална информация и двата нови инцидента вероятно ...",
+   "url": "https://btvnovinite.bg/svetut/oshte-dva-targovski-koraba-sa-porazeni-kraj-rumanija-tri-udareni-ot-dronove-plavatelni-sada-za-den-video.html",
+   "source": "bTV Новините",
+   "published": "2026-12-17T22:47:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://www.bing.com/th?id=ONUT.NJmEOYmgKxZDOQOm-Hpqgg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.NJmEOYmgKxZDOQOm-Hpqgg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "paragraf",
+     "url": "https://paragraf.bg/dronove-mozhe-da-sa-porazili-oshte-dva-koraba-kraj-sulina-v-rumaniya/"
+    },
+    {
+     "source": "Petel.bg",
+     "url": "https://petel.bg/Oshhe-2-koraba-sa-porazeni-kray-brega-na-Rumaniya-__683215"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "495b48dbf019",
    "lang": "bg",
    "title": "Два кораба подадоха сигнал за опасност в румънски ...",
@@ -843,6 +935,30 @@
    "topics": [
     "policy",
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0f79acc88f25",
+   "lang": "ro",
+   "title": "Mircea Geoană, despre navele lovite în Marea Neagră: „Seamănă destul de mult cu un gest de retaliere”",
+   "titles": {
+    "ro": "Mircea Geoană, despre navele lovite în Marea Neagră: „Seamănă destul de mult cu un gest de retaliere”"
+   },
+   "summary": "Fostul secretar general adjunct al NATO, Mircea Geoană, crede că incidentele de vineri din Marea Neagră, în care mai multe nave au fost lovite, cel puțin una dintre ele în apele teritoriale ale Români ...",
+   "url": "https://www.antena3.ro/politica/mircea-geoana-despre-navele-lovite-in-marea-neagra-seamana-destul-de-mult-cu-un-gest-de-retaliere-815518.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-17T22:34:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/12/18/mircea-geoana-despre-navele-lovite-in-marea-neagra-seamana-destul-de-mult-cu-un-gest-de-retaliere-1128701.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VHQggAkjKtgTmwpJJtUsRw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -947,6 +1063,32 @@
      "url": "https://www.gandul.ro/actualitate/alerta-maritima-sulina-nava-apel-de-urgenta-21094618"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "661331df08b0",
+   "lang": "ro",
+   "title": "Noi incidente în Marea Neagră: 3 nave au fost lovite de drone",
+   "titles": {
+    "ro": "Noi incidente în Marea Neagră: 3 nave au fost lovite de drone"
+   },
+   "summary": "Alte două nave comerciale au fost semnalate în pericol vineri seară, în Marea Neagră, în apropierea Barei Sulina, la doar câteva ore după ce un petrolier a fost lovit de o dronă în aceeași zonă, notea ...",
+   "url": "https://www.rfi.fr/ro/rom%C3%A2nia/20261218-noi-incidente-%C3%AEn-marea-neagr%C4%83-3-nave-au-fost-lovite-de-drone",
+   "source": "Radio France Internationale",
+   "published": "2026-12-17T21:19:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://s.rfi.fr/media/display/9b6b87d6-c0a0-11f1-a09e-13420ab900a2/w:1280/p:16x9/834392362-1550315973797208-7092103824503774572-n.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.aGLTrvfTPvOQHfzNWgz5iw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1119,6 +1261,10 @@
     {
      "source": "Free Malaysia Today",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/eight-nations-discuss-shipping-security-in-berlin"
+    },
+    {
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin"
     }
    ],
    "img_checked": true
@@ -9999,6 +10145,30 @@
    "img_checked": true
   },
   {
+   "id": "394fe68509b1",
+   "lang": "bg",
+   "title": "Мерц се закани на руския сенчест флот в Балтийско море",
+   "titles": {
+    "bg": "Мерц се закани на руския сенчест флот в Балтийско море"
+   },
+   "summary": "Германският канцлер Фридрих Мерц обяви засилване на мерките срещу руския \"сенчест флот\" в района на Балтийско море през следващата година, съобщава ДПА. \"Искаме допълнително да увеличим честотата на ...",
+   "url": "https://news.bg/konflikti/merts-se-zakani-na-ruskiya-senchest-flot-v-baltiysko-more.html",
+   "source": "News.bg",
+   "published": "2026-12-09T14:44:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://webnews.bg/uploads/images/36/8036/788036/1200x675.jpg?_=1795607895",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cWDKiGbI51iTtZT9eJYpvA&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "af635cc80c9e",
    "lang": "en",
    "title": "Romania establishes advisory committee to develop Constanta port as Black Sea hub",
@@ -10066,6 +10236,32 @@
     "policy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c27849d751da",
+   "lang": "en",
+   "title": "Germany to step up Baltic Sea patrols over Russian shadow fleet",
+   "titles": {
+    "en": "Germany to step up Baltic Sea patrols over Russian shadow fleet"
+   },
+   "summary": "Chancellor Friedrich Merz said Germany may tighten measures against vessels linked to Russia’s shadow fleet from next year. He said the Federal Police ...",
+   "url": "https://operativmm.az/en/post/germany-to-step-up-baltic-sea-patrols-over-russian-shadow-fleet/91346",
+   "source": "operativmm",
+   "published": "2026-12-09T13:16:00Z",
+   "fetched": "2026-12-18T19:15:54Z",
+   "image": "https://operativmm.az/storage/posts/germaniya-usilit-patrulirovanie-baltiyskogo-morya-iz-za-tene-1a7460.webp?v=1796836581",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.jalUr3_XU_UXzZERCVQHMQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "baltic"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10230,201 +10426,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d808660a239e",
-   "lang": "en",
-   "title": "World’s First Naval Drone Duel Results In Ukrainian Success",
-   "titles": {
-    "en": "World’s First Naval Drone Duel Results In Ukrainian Success"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMms4TkhZbkU3TlNtMGlkbTB2SDhsM0thN1dBNVhZRTlpR1VxYWdoSE5ucjhZSnJTbkJDbXIza21ILWVXYy1zTEQ0YXBybGRsZ3dJQ2x2V0R3UFF0bnBCQ3djcDRfTzNaZFl0VG9xbnByN3J1c3owNndJTjZhTlF0ZmJOeWltNnNLUzlwdm1tN3MzWTJoOXJTZUpZTHZBZ1l4VkY0amRfUQ?oc=5",
-   "source": "Naval News",
-   "published": "2026-12-09T08:00:00Z",
-   "fetched": "2026-12-13T03:52:38Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9c3b3f8918a2",
-   "lang": "en",
-   "title": "Ukrainian drones ‘effectively halt’ Russian shadow fleet in Sea of Azov",
-   "titles": {
-    "en": "Ukrainian drones ‘effectively halt’ Russian shadow fleet in Sea of Azov",
-    "ro": "Dronele ucrainene „blochează efectiv” flota fantomă rusă în Marea Azovului",
-    "bg": "Украинските дронове „ефективно спират“ руския „сенчест флот“ в Азовско море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFR3eE5XZnc0OHRzZE5qWWR2OElMUmZQb1VXMmtCWGxVMEZBZ00xbFBnS0NSZEIzUHJxd3pwQWF0Y3hMaHZIRGc5bVBtel9oc0wwUVBESmdsRE1sWWhYV1RjVFlQTWV6SEsza1BUUGxiRGktRHFfYmhYQ21PRlBJb2RhNVhnc0V4d0lIMFI5MjI4RE8zTWppWXNjaw?oc=5",
-   "source": "TVP World",
-   "published": "2026-12-09T05:29:25Z",
-   "fetched": "2026-12-09T17:40:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "07d050b6802d",
-   "lang": "bg",
-   "title": "Гимназията по корабоплаване и риболов „Св. Никола“ в Бургас отбеляза патронния си празник с ...",
-   "titles": {
-    "bg": "Гимназията по корабоплаване и риболов „Св. Никола“ в Бургас отбеляза патронния си празник с ..."
-   },
-   "summary": "Професионалната гимназия по морско корабоплаване и риболов „Св. Никола“ в Бургас отбеляза своя патронен празник с представяне на нов STEM центъра и модерните компютърни симулатори. Това съобщиха от уч ...",
-   "url": "https://www.bta.bg/bg/news/lik/1263957-gimnaziyata-po-koraboplavane-i-ribolov-sv-nikola-v-burgas-otbelyaza-patronniy",
-   "source": "БТА",
-   "published": "2026-12-09T05:10:00Z",
-   "fetched": "2026-12-18T17:54:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.gEhafh0LT4wOahugc3PiMg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gEhafh0LT4wOahugc3PiMg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "burgas"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c96c3a7030d4",
-   "lang": "bg",
-   "title": "ДБ предлага законови промени, за да може армията да предотвратява атаки с дронове в Черно море",
-   "titles": {
-    "bg": "ДБ предлага законови промени, за да може армията да предотвратява атаки с дронове в Черно море",
-    "en": "The Defence Ministry is proposing legislative changes to enable the army to prevent drone attacks in the Black Sea",
-    "ro": "DB propune modificări legislative pentru ca armata să poată preveni atacurile cu drone în Marea Neagră"
-   },
-   "summary": "„Демократична България“ предлага законови промени, които да позволят на българските военни да унищожават дронове и безпилотни лодки, застрашаващи кораби в българската изключителна икономическа зона в ...",
-   "url": "https://bgvoice.com/db-predlaga-zakonovi-promeni-za-da-moje-armiiata-da-predotvratiava-ataki-s-dronove-v-cherno-more",
-   "source": "bgvoice",
-   "published": "2026-12-09T04:39:00Z",
-   "fetched": "2026-12-09T20:31:15Z",
-   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/bulphoto6809826878f2abe1756dsc3618_179683786634-1200w.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.p22vL5x12Kqinqx6KQ7Hnw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Фактор",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjlyQ2NJTC1aQ0w5cXdTT3pEY3VlTVNuZmlvaUFxRmJGLVc5NnBOSWdfT1ZTbEVkM3VtRF9GdEg1RzZpb2FlYllHeXIwTWZtaGdyU0hsRUZYUkUxMXRLYkFaNUxUVV84WFE1Ym90cU9zNXFVbGVnSFdSbnRnRkh5bVhCdVNtSndLWFJ0Q1NoZEd4eW83a2ZXODZxTWFOb3Bpd2tFU3FrZWc0amNGX1BwZ3hhUHVrcWhsY3o0Mk4wbUw1TnI4S3NPNjhn?oc=5"
-    },
-    {
-     "source": "BG VOICE",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0Jqc0R4VVFlVUZQWWFoSVNjbTROcmxGU0dEUG11YWxfZTN4bEpPd1liTkhCZGtzN2tNWGhMTGRQQXNXcDRZa1N2cmlaanBxWHdRM0ZqekxmMjZhOFMwT2pSUy01d2xrSWlaOXc5c01WMFZRVTQyTTR5LWlidVhXdEl5WjAzUXN2cWY2LVpfQk9LTmVxVk01cXpmazY3ODJNX3FlcllDNEZWeVJEeng1aHJOZG1UdDg?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4ffb82c27b01",
-   "lang": "en",
-   "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-   "titles": {
-    "en": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-    "ro": "România se alătură Germaniei în achiziționarea de tehnologie de apărare aeriană pentru operațiunile din Marea Neagră",
-    "bg": "Румъния се присъединява към Германия в закупуването на техника за противовъздушна отбрана за операции в Черно море"
-   },
-   "summary": "The Romanian Ministry of National Defence plans to buy two Surface-to-Air Missile Operations Center (SAMOC) systems from Airbus Defence and Space, setting up a joint procurement with Germany.",
-   "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
-   "source": "Defense News",
-   "published": "2026-12-09T04:17:00Z",
-   "fetched": "2026-12-09T13:48:05Z",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1783225507.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.deNFIisa2hVnYT-ZavrFhw&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9cd2ddb96fa6",
-   "lang": "en",
-   "title": "Drone attack reported on Russia-bound ship in Black Sea - en.bd-pratidin.com",
-   "titles": {
-    "en": "Drone attack reported on Russia-bound ship in Black Sea - en.bd-pratidin.com",
-    "ro": "S-a semnalat un atac cu drone asupra unei nave care se îndrepta spre Rusia în Marea Neagră - en.bd-pratidin.com",
-    "bg": "Съобщава се за атака с дрон срещу кораб, пътуващ към Русия в Черно море - en.bd-pratidin.com"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6V2h1QWVpVEdPUjVLZ2FGMnpnYTZOS0dlRWNsX09rakFmWTJKbkpjMU92VDR3OUM0NDQwVnYzaWd3ck5fWVk2c1hFQWdaTE9Ielp0TXUzdFJvUm5xVHg4bUJMa1lGWG5r?oc=5",
-   "source": "en.bd-pratidin.com",
-   "published": "2026-12-09T04:09:22Z",
-   "fetched": "2026-12-09T05:44:16Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "637b285f35f3",
-   "lang": "en",
-   "title": "Sweden releases tanker seized in May on suspicion of sailing under false flag",
-   "titles": {
-    "en": "Sweden releases tanker seized in May on suspicion of sailing under false flag"
-   },
-   "summary": "Sweden's coast guard said on Wednesday it had released a tanker seized in the Baltic Sea seven months ago on suspicion of carrying false documents, violating laws on seaworthiness and being on Western ...",
-   "url": "https://www.kentucky.com/news/nation-world/world/article318472044.html",
-   "source": "Lexington Herald-Leader",
-   "published": "2026-12-09T03:05:00Z",
-   "fetched": "2026-12-10T21:26:42Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.i0FoLXhBjCU94sQkYs_VjQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [
-    {
-     "source": "MarineLink",
-     "url": "https://www.marinelink.com/news/sweden-releases-suspicious-tanker-seized-544934"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/articles/sweden-releases-tanker-seized-may-153447468.html"
-    },
-    {
-     "source": "Baird Maritime",
-     "url": "https://www.bairdmaritime.com/security/incidents/piracy/swedish-authorities-release-suspected-shadow-fleet-tanker-seized-in-may"
-    },
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
-    }
-   ],
    "img_checked": true
   }
  ]
