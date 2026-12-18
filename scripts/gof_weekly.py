@@ -30,6 +30,8 @@ QUERIES = ['"shadow fleet" Baltic', '"Gulf of Finland" tanker', '"shadow fleet" 
 ENFORCE = re.compile(r"\bboard(ed|ing)?\b|inspect|detain|detention|seiz|arrest|impound|police|coast ?guard|border guard|"
                      r"navy (stopp|intercept)|intercept|escort(ed)? (out|away)|investigat|charged|court", re.I)
 PORTS = {"Primorsk", "Ust-Luga", "Vysotsk", "St Petersburg"}
+# Russian Gulf of Finland ports on the EU transaction-ban list (Annex XLVII Part A to Reg. 833/2014): port -> date listed
+EU_LISTED = {"Primorsk": "2025-02-24", "Ust-Luga": "2025-02-24", "St Petersburg": "2026-12-18"}
 PORT_NAMES = {"primorsk": "Primorsk", "ust-luga": "Ust-Luga", "ust_luga": "Ust-Luga", "vysotsk": "Vysotsk",
               "st-petersburg": "St Petersburg", "st_petersburg": "St Petersburg", "spb": "St Petersburg"}
 
@@ -178,6 +180,15 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
         if flags:
             L.append("\nFlags of the sanctioned ships: " + ", ".join(f"{k} {v}" for k, v in flags.most_common(8)) + ".")
 
+    listed = {k: v for k, v in EU_LISTED.items() if v <= d2.isoformat()}
+    if listed:
+        L.append("\n## Ships bound for EU-sanctioned ports\n")
+        L.append("The EU bans its companies from any transactions with these Russian ports (Annex XLVII to Regulation 833/2014). "
+                 "For St Petersburg, only the St. Petersburg Oil Terminal is listed (since 18 December 2026); our figures cover the whole port.\n")
+        L.append("| Port | Heading there | of them sanctioned | Left the Gulf after a call |\n|---|---|---|---|")
+        for port in listed:
+            head = [r for r in ships.values() if r.get("dest") == port]
+            L.append(f"| {port} | {len(head)} | {sum(1 for r in head if r.get('sanctions'))} | {port_calls.get(port, 0)} |")
     L.append("\n## Violations and warning signs\n")
     dark_s = sorted({i.get("name") or i["mmsi"] for i in inc if i["type"] == "DARK_VESSEL" and i["mmsi"] in sanctioned})
     L += [f"- **{by_type.get('DARK_VESSEL', 0)}** AIS {pl(by_type.get('DARK_VESSEL', 0), 'blackout')} (risk ship silent for more than 90 minutes)"
