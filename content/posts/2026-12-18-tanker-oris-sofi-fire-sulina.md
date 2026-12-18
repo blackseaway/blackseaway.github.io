@@ -1,7 +1,7 @@
 ---
-title: "Fire on tanker ORIS SOFI off Sulina: master found injured, all 14 crew alive"
+title: "Drone strike on tanker ORIS SOFI off Sulina: the Turkish master is missing"
 date: 2026-12-18
-summary: "A fire broke out on the Panama-flagged tanker ORIS SOFI about six nautical miles south of the Sulina channel mouth on 18 December. The Romanian Naval Authority says all 14 crew are alive; the Turkish master, first reported missing, was found injured and taken to hospital. Maritime.bg, citing unnamed sources, reports a drone hit; Romanian authorities have not confirmed a cause."
+summary: "A fire broke out on the Panama-flagged tanker ORIS SOFI about six nautical miles south of the Sulina channel mouth on 18 December. Thirteen of the 14 crew are safe and the Turkish master is missing. Romania's emergency chief Raed Arafat says ORIS SOFI and two other ships off Sulina were hit by drones."
 author: Black Sea Way newsroom
 kind: news
 draft: false
@@ -16,11 +16,13 @@ Later on Friday the ANR said there were 14 seafarers on board: eight Turkish cit
 
 The rescue ship SAR Apollo of the Romanian maritime rescue agency ARSVOM left at 13:45 at the request of the maritime rescue coordination centre and began fighting the fire at 14:50. A Border Police vessel is also at the scene. According to the ANR, the tanker was not carrying cargo.
 
-**Update, 18 December, evening:** The master was later found and taken to hospital. Deputy Transport Minister Marius Horia Țuțuianu said he was the only person injured, was out of danger, and that no one had died ([Cuget Liber](https://cugetliber.ro/stiri-politica-administratie-horia-tutuianu-noi-informatii-despre-petrolierul-oris-sofi-comandantul-este-singurul-care-este-ranit-572888)). He also told Reuters: "So far we know the ship was hit by a drone. We don't know what kind." Read our analysis: [Russia is now fighting its war inside the territorial sea of a NATO and EU state](/en/articles/oris-sofi-russia-war-in-european-waters.html).
+**Correction and update, 18 December, evening:** An earlier version of this article said the master had been found injured and taken to hospital, citing Deputy Transport Minister Marius Horia Țuțuianu. That was wrong. Țuțuianu later said reports from the scene were contradictory, and the seafarer brought ashore in Sulina at 17:55 turned out to be the chief engineer, who according to the Tulcea hospital director had no physical injuries but showed signs of trauma. The master is still missing and the search is continuing ([Denizhaber](https://www.denizhaber.com/oris-sofide-tahliye-edilen-denizci-basmuhendis-cikti/128553); [Sega](https://segabg.com/hot/category-foreign-country/dron-e-udaril-tanker-rumunskite-teritorialni-vodi)).
 
-## Cause not confirmed
+Raed Arafat, head of Romania's Department for Emergency Situations, said after a government meeting on Friday evening that ORIS SOFI and two other ships off Sulina, the Togo-flagged GMA SULTAN and the Cyprus-flagged QUEEN B II, had all been hit by drones, and that a drone fell into the sea and exploded during the rescue ([G4Media](https://www.g4media.ro/raed-arafat-confirma-ca-nava-oris-sofi-sub-pavilion-panamez-a-fost-lovita-de-o-drona.html)). Read our analysis: [Russia is now fighting its war inside the territorial sea of a NATO and EU state](/en/articles/oris-sofi-russia-war-in-european-waters.html).
 
-The Bulgarian maritime outlet [Maritime.bg](https://x.com/MaritimeBul/status/2133909782746575023), citing unnamed sources, reported that the tanker was hit by a drone in its superstructure. As of Friday afternoon, Romanian authorities had not named a cause, and the Ministry of National Defence had not commented. Black Sea Way will update this story.
+## First reports of a drone
+
+The Bulgarian maritime outlet [Maritime.bg](https://x.com/MaritimeBul/status/2133909782746575023), citing unnamed sources, reported that the tanker was hit by a drone in its superstructure. Romanian authorities confirmed the drone strike on Friday evening (see the update above). Black Sea Way will update this story.
 
 Six nautical miles from the coast is inside Romania's 12-mile territorial sea. Ships bound for Izmail and the other Ukrainian Danube ports enter the river through the Sulina channel. These ports have been hit by Russian drones many times, including the LPG tanker Orinda, which caught fire at Izmail in November 2025.
 
