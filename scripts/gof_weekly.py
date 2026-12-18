@@ -25,8 +25,13 @@ PLACE = re.compile(r"baltic|gulf of finland|finland|finnish|estonia|primorsk|ust
                    r"kilpilahti|porvoo|helsinki|tallinn|kotka|hanko|kaliningrad|danish straits|skagen", re.I)
 TOPIC = re.compile(r"shadow fleet|tanker|oil|sanction|cable|pipeline|vessel|ship|seiz|detain|navy|coast guard|insur|gps|jamming|spoof", re.I)
 QUERIES = ['"shadow fleet" Baltic', '"Gulf of Finland" tanker', '"shadow fleet" Finland OR Estonia',
-           'Primorsk OR "Ust-Luga" tanker', 'Baltic undersea cable ship', 'Baltic Sea tanker sanctions']
+           'Primorsk OR "Ust-Luga" tanker', 'Baltic undersea cable ship', 'Baltic Sea tanker sanctions',
+           'Baltic tanker boarded OR detained OR seized', 'Finland OR Estonia tanker inspection OR detained']
+ENFORCE = re.compile(r"\bboard(ed|ing)?\b|inspect|detain|detention|seiz|arrest|impound|police|coast ?guard|border guard|"
+                     r"navy (stopp|intercept)|intercept|escort(ed)? (out|away)|investigat|charged|court", re.I)
 PORTS = {"Primorsk", "Ust-Luga", "Vysotsk", "St Petersburg"}
+PORT_NAMES = {"primorsk": "Primorsk", "ust-luga": "Ust-Luga", "ust_luga": "Ust-Luga", "vysotsk": "Vysotsk",
+              "st-petersburg": "St Petersburg", "st_petersburg": "St Petersburg", "spb": "St Petersburg"}
 
 
 def week_bounds(week: str):
@@ -75,7 +80,7 @@ def news(start, end) -> list[dict]:
             out.append({"title": t, "url": it["url"], "source": src, "published": pub,
                         "direct": "news.google.com" not in it["url"]})
     out.sort(key=lambda x: (not x["direct"], -x["published"].timestamp()))
-    return out[:8]
+    return out[:16]
 
 
 def detail(i) -> str:
@@ -123,7 +128,15 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
     laden_unins = [p for p in laden if p.get("ig_pi") is not True]
     est_t = sum(int(p["dwt"] * 0.9) for p in laden_unins if p.get("dwt"))
     shadow = sum(1 for r in ships.values() if "shadow_fleet" in (r.get("tags") or []))
-    items = news(start, end)
+    called = {}
+    for p in exits:
+        if p.get("port"):
+            called.setdefault(p["mmsi"], p)
+    port_calls = Counter(PORT_NAMES.get(p["port"], p["port"].title()) for p in called.values())
+    called_sanc = [p for m, p in called.items() if m in sanctioned]
+    found = news(start, end)
+    enforce = [n for n in found if ENFORCE.search(n["title"])][:8]
+    items = [n for n in found if n not in enforce][:8]
 
     d1, d2 = start.date(), (end - dt.timedelta(days=1)).date()
     span = f"{d1.day} {d1:%b}–{d2.day} {d2:%b %Y}" if d1.month != d2.month else f"{d1.day}–{d2.day} {d2:%b %Y}"
@@ -149,12 +162,10 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
           f"- **{shadow}** listed in shadow fleet registers",
           f"- **{len(entries)}** {pl(len(entries), 'entry', 'entries')} through the Hanko – Osmussaar line, **{sum(1 for p in entries if p['tier'] == 'red')}** of them by critical-risk ships",
           f"- **{n_ru}** ships heading for Russian ports: " + (", ".join(f"{k} {v}" for k, v in to_ru.most_common()) or "none"),
+          f"- **{len(called)}** ships left the Gulf after calling at a Russian port, **{len(called_sanc)}** of them sanctioned: "
+          + (", ".join(f"{k} {v}" for k, v in port_calls.most_common()) or "none"),
           f"- **{len(laden)}** ships left the Gulf visibly laden (draught at least 1.5 m deeper than on entry), "
-          f"**{len(laden_unins)}** without confirmed International Group P&I insurance" + (f" – about {est_t:,} t of oil" if est_t else ""),
-          f"- **{by_type.get('DARK_VESSEL', 0)}** {pl(by_type.get('DARK_VESSEL', 0), 'AIS blackout')} (risk ship silent for more than 90 minutes)",
-          f"- **{by_type.get('CABLE_LOITER', 0)}** {pl(by_type.get('CABLE_LOITER', 0), 'slowdown')} over undersea cables and pipelines",
-          f"- **{by_type.get('FERRY_CORRIDOR', 0)}** {pl(by_type.get('FERRY_CORRIDOR', 0), 'crossing')} of the Helsinki – Tallinn ferry corridor by risk ships",
-          f"- **{by_type.get('SPOOFING', 0) + by_type.get('SPOOFING_SPIKE', 0)}** GPS spoofing alerts"]
+          f"**{len(laden_unins)}** without confirmed International Group P&I insurance" + (f" – about {est_t:,} t of oil" if est_t else "")]
 
     if sanctioned:
         L.append("\n## Sanctioned ships seen this week\n")
@@ -166,6 +177,24 @@ def build(week: str, now: dt.datetime) -> tuple[Path, str] | None:
             L.append(f"\n…and {len(sanctioned) - 20} more. The full list is on the [monitor]({PAGE}) and can be downloaded as CSV.")
         if flags:
             L.append("\nFlags of the sanctioned ships: " + ", ".join(f"{k} {v}" for k, v in flags.most_common(8)) + ".")
+
+    L.append("\n## Violations and warning signs\n")
+    dark_s = sorted({i.get("name") or i["mmsi"] for i in inc if i["type"] == "DARK_VESSEL" and i["mmsi"] in sanctioned})
+    L += [f"- **{by_type.get('DARK_VESSEL', 0)}** AIS {pl(by_type.get('DARK_VESSEL', 0), 'blackout')} (risk ship silent for more than 90 minutes)"
+          + (f", including by sanctioned ships: {md_escape(', '.join(map(str, dark_s)))}" if dark_s else ""),
+          f"- **{by_type.get('CABLE_LOITER', 0)}** suspicious {pl(by_type.get('CABLE_LOITER', 0), 'slowdown')} over undersea cables and pipelines",
+          f"- **{by_type.get('SPOOFING', 0) + by_type.get('SPOOFING_SPIKE', 0)}** GPS spoofing alerts",
+          f"- **{by_type.get('FERRY_CORRIDOR', 0)}** {pl(by_type.get('FERRY_CORRIDOR', 0), 'crossing')} of the Helsinki – Tallinn ferry corridor by risk ships"]
+    L.append("\nThese are signals from open AIS data, not proof of wrongdoing.")
+
+    if found:
+        L.append("\n## Inspections, detentions and arrests\n")
+    if enforce:
+        for n in enforce:
+            L.append(f"- [{md_escape(html.unescape(n['title']))}]({n['url']}) – {md_escape(n['source'])}, {n['published']:%d %b}")
+    elif found:
+        L.append("We found no reports of inspections, detentions or arrests of ships in the Gulf of Finland or the wider Baltic "
+                 "in open sources this week.")
 
     notable = [i for i in inc if i["type"] in ("CABLE_LOITER", "DARK_VESSEL", "ENTRY_RED", "FERRY_CORRIDOR", "SPOOFING_SPIKE")]
     if notable:
