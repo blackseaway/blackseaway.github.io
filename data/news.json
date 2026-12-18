@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-18T22:45:28Z",
+ "updated": "2026-12-18T23:42:57Z",
  "items": [
+  {
+   "id": "3c5108dedf7d",
+   "lang": "en",
+   "title": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says",
+   "titles": {
+    "en": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSzQ0WGhGVk43ai15ZTNRek9JRExEYXdGTlVoU1FxOW9WOTJva0NjWGlUVWlIdnREMHBCT3BhTUF0a01UTGJSMUdQWTRpcWNXOEtadnZaOEgzQk9aV3NnY0hVRVdpOWJqdGU0M1ZOeDNBcW1xMUJ1VFlrMGZxeTNTZGJqSWpRWGJMVDFVQmtsQXZ1UVhpQ29uZFhiUnpqZ1dBNjJxUDRCbFlKWnI3d0I1ejRzNFl5NjB2Nk93RjBndlMyUQ?oc=5",
+   "source": "БТА",
+   "published": "2026-12-18T22:13:36Z",
+   "fetched": "2026-12-18T23:38:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "varna"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "aa9b42e029e1",
    "lang": "en",
@@ -211,37 +234,6 @@
    "img_checked": true
   },
   {
-   "id": "a668c42f4fd0",
-   "lang": "en",
-   "title": "Three Black Sea ships struck by drones, Romania says",
-   "titles": {
-    "en": "Three Black Sea ships struck by drones, Romania says"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1pGQ0ZfTlRuOWhha3dzV3BodG9HaC1lX0tJcWFGNzNlTzRKejk3cHppbDZQbkF4YUU4d05Yc2dFYVQzenhKekdGZm5ZRk1KZ2FJS0ZyTVRkZ3JJb0VvWXNkM1dSdUxDUW5zWG9MVlA3cnNGNXZCZ3h2NUUxQXFmTHl4MjM0ZzN2cXVoT1V3djFNU29T?oc=5",
-   "source": "Arab News",
-   "published": "2026-12-18T19:06:02Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5"
-    },
-    {
-     "source": "Al-Monitor",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEI5WnhUSEpIYUZ2dkQ4ZldHTDFWM3VaaUh2VllfenEzRGxXZWY0bUFoeGEydnlnU1pkRlpZRWc2bkpwdzN3YnlMVDh2UlJEcGljVHI2WVJLTllPWHFOdzEwVkRLTzBEdXlYTkVGMDkwai15dkh6a0dwcjZobUFVY0ZGSGF5d0Q5aVlWLXl2bjZJbl9wUmtSbA?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "10f92c3319b6",
    "lang": "ro",
    "title": "Trei nave lovite de drone în Marea Neagră, lângă Sulina. O dronă a explodat și în apropierea navei românești de salvare",
@@ -285,6 +277,27 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "97e86c3c21fe",
+   "lang": "ro",
+   "title": "Raed Arafat și Radu Oprea prezintă bilanțul zilei de alertă în Marea Neagră. Trei nave…",
+   "titles": {
+    "ro": "Raed Arafat și Radu Oprea prezintă bilanțul zilei de alertă în Marea Neagră. Trei nave…"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOODVuSnN3RTV3djNXVXJpTER1MUJjS3pmVXpQbm5FaFZXQWt2eHlXOVFaaTJNa2lsQnctOXFLYzloR0lpTGFHLXRtSzZ4blJFOHB1ckItdFlzVVRnSjJuRFZneVd2Y2w5azlxTER3b0NxN1ZrVUliWlpxajZfZmZicklLbjFLUUNoMDRSOUN1Tk9jU3kxZnRpLVNiUC05MklxbHNYekJUZWvSAa4BQVVfeXFMUExMYzREbWhUb21TMVk5bDhyX2Jmakl5MEVCdDk1Z19HcDhkaGFOMVdZWktRUkRueml3dGRGTVFfSXB5RF9sQWh5UXh3VFVaYm9UZFZoeGZKMmNUZThrVGlXUHhvLUJBREFHdDk1Zml6TkMwM1AyQkI3VEtpRzVocmhVTExkdHB5d3VoX2o3Q0FONXFlYWxHQm9JeHZpOTNRb1FCQ0NiRzd5M2xKemp3?oc=5",
+   "source": "B1TV",
+   "published": "2026-12-18T18:52:35Z",
+   "fetched": "2026-12-18T23:38:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -369,6 +382,30 @@
    "image": "",
    "fallback_image": "",
    "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "3b17d749c70f",
+   "lang": "ro",
+   "title": "UPDATE: Incendiul de la bordul navei GMA Sultan, lovită de o dronă lângă Sulina, a fost stins de echipajul ARSVOM. Cei 16 marinari au rămas la bord",
+   "titles": {
+    "ro": "UPDATE: Incendiul de la bordul navei GMA Sultan, lovită de o dronă lângă Sulina, a fost stins de echipajul ARSVOM. Cei 16 marinari au rămas la bord"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWmU1enBMZ1pOZ2Y1QWo0dmVFMmVTUy1RbnZFT3RoOE1BSnhRNkRJc2R0ZnMzbHJndFpQTi0xNUllb1FRV2RscFNBQUZ5aUM4LUlIMVRNeG1ucXlqV3VaTXhZcS1PYW1yVE5GVkdQVWozOFNud045TzN0Mm05YXMteXh5eWoxMG9SMWFoQnZPUzdvZ2lrOHB5VUJMSWRHMkQ5WHNJY0pVV0dLVzFMYjNveG8zeDhqb040MXZST1BsUzVlOU9nNXo2Tzdud2dYZC12eTNsWlNXWGtrM1NDSEMta0RlYzU?oc=5",
+   "source": "ZIUA de Constanta",
+   "published": "2026-12-18T17:11:00Z",
+   "fetched": "2026-12-18T23:38:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [
@@ -1202,43 +1239,6 @@
    "img_checked": true
   },
   {
-   "id": "8311e4989914",
-   "lang": "en",
-   "title": "Romania Searching for Missing Captain of Cargo Ship Struck by a Drone in the Black Sea",
-   "titles": {
-    "en": "Romania Searching for Missing Captain of Cargo Ship Struck by a Drone in the Black Sea"
-   },
-   "summary": "The incident comes amid a series of deadly drone strikes on ​merchant ships in and near the territorial waters of NATO members Romania and ⁠Bulgaria ⁠since October, as the e ...",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-18/romania-searching-for-missing-captain-of-cargo-ship",
-   "source": "U.S. News & World Report",
-   "published": "2026-12-18T01:26:00Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "https://www.bing.com/th?id=ONUT.H55Aj9eSIwMAW8mGVHSfyg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.H55Aj9eSIwMAW8mGVHSfyg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
-    },
-    {
-     "source": "Moneycontrol",
-     "url": "https://www.moneycontrol.com/world/three-cargo-ships-hit-by-drones-in-romania-s-black-sea-waters-captain-missing-article-14107390.html"
-    },
-    {
-     "source": "Reuters on MSN",
-     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship/ar-AA2jS0pP"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1fb3bdcc5738",
    "lang": "en",
    "title": "Germany hosts talks on security of key shipping routes",
@@ -1339,63 +1339,6 @@
      "url": "https://www.gandul.ro/actualitate/mae-condamna-atacurile-asupra-celor-trei-nave-comerciale-langa-sulina-21094730"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "14fa86d7c37b",
-   "lang": "en",
-   "title": "Two ships hit by drones in Romanian Black Sea waters, captain of third vessel missing",
-   "titles": {
-    "en": "Two ships hit by drones in Romanian Black Sea waters, captain of third vessel missing"
-   },
-   "summary": "Two commercial ships were hit by unmanned aircraft in Romania’s territorial waters in the Black Sea, the country’s Deputy Minister of Internal Affairs, Raed Arafat, announced on Friday evening, while ...",
-   "url": "https://www.ekathimerini.com/politics/foreign-policy/1324980/two-ships-hit-by-drones-in-romanian-black-sea-waters-captain-of-third-vessel-missing/",
-   "source": "eKathimerini",
-   "published": "2026-12-18T00:09:00Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "https://www.ekathimerini.com/wp-content/uploads/2026/12/Screenshot_2026-12-18_215036-1142x630.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.wHQHB63LhO_xRSuhJSZwPg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Kansas City Star",
-     "url": "https://www.kansascity.com/news/nation-world/world/article318622228.html"
-    },
-    {
-     "source": "The Sofia Globe",
-     "url": "https://sofiaglobe.com/2026/12/18/captain-missing-fire-aboard-ship-in-romanian-waters-after-suspected-drone-strike/"
-    },
-    {
-     "source": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUZwa3hEdHJGaTlzNXl3WGMyaS1CQUFDNzdtQTQxNmxYNDFSbHFPQlRwX1JyaVI1aDVFNVJQT1JMTDdCeXNWTEdwX0ctekEwcmF5TTR4cWdieW51SmY4R0RMcThDellLcUxaUVNCSmF6ZWkxYnF4LVJ5WUFYbm1fbWJKRHN1YWNGSy0wYTNRT284TkJLTVJvcQ?oc=5"
-    },
-    {
-     "source": "Reuters on MSN",
-     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
-    },
-    {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJjLXlTU3VqZEhpc3hpOU5nTHdMek1yQzlnWHluNFBNRnRHSE1KMUd6bHNnNkxjYkF0aGJrUUFYRHlXNDA4OVU4TG9BNFJRRUxKa0szV1JTY0pqVDVlbTI5eklDYmROdHRHOU0zZktIc01RVERiaW1mS3NEUm1pVEI1OVVzTG1RQU9HbEpVNG1xNEVh?oc=5"
-    },
-    {
-     "source": "eKathimerini.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHVNODA1WEF0d3hMbEl1TWJMV3dnRUY5YklodHBlWE1ReDdQaFlnd3FLTTNVUVFidXBTUmctLVhsclhQN1Fuby1TZkg3cUU1OTlaX0FtUEw0cTBMT2x1a2l0VHNjZ09xaGt2Z1hUZ0xlaE1IYmFfRnZfajFybGZ1dVpIa3JfNVM5dVFmT3l3YVpZM2Q1dlZkd0NNTlR5Sl9NREJvZi1pbGU0d3pHaEVKTUZVTktjUmQ0aFNibVNQeTktWWZUWUlQZmdIQmJreDBrU1llN0swNjVPS3p4SVRB?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1893,6 +1836,62 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c27ba5ac00d9",
+   "lang": "en",
+   "title": "Three Black Sea ships struck by drones, Romania says, captain missing",
+   "titles": {
+    "en": "Three Black Sea ships struck by drones, Romania says, captain missing"
+   },
+   "summary": "BUCHAREST, Dec 18 - Romanian authorities were searching on Friday for the missing captain of an oil and chemical tanker that caught fire in the Black Sea near the country's coast, the Romanian Naval ...",
+   "url": "https://www.straitstimes.com/world/europe/romania-searching-for-missing-captain-of-cargo-ship",
+   "source": "The Straits Times",
+   "published": "2026-12-17T21:02:00Z",
+   "fetched": "2026-12-18T23:38:42Z",
+   "image": "https://www.ekathimerini.com/wp-content/uploads/2026/12/Screenshot_2026-12-18_215036-1142x630.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.32Ab_vPhXGMqI0Q91-WnSQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "eKathimerini",
+     "url": "https://www.ekathimerini.com/politics/foreign-policy/1324980/two-ships-hit-by-drones-in-romanian-black-sea-waters-captain-of-third-vessel-missing/"
+    },
+    {
+     "source": "The Kansas City Star",
+     "url": "https://www.kansascity.com/news/nation-world/world/article318622228.html"
+    },
+    {
+     "source": "The Sofia Globe",
+     "url": "https://sofiaglobe.com/2026/12/18/captain-missing-fire-aboard-ship-in-romanian-waters-after-suspected-drone-strike/"
+    },
+    {
+     "source": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUZwa3hEdHJGaTlzNXl3WGMyaS1CQUFDNzdtQTQxNmxYNDFSbHFPQlRwX1JyaVI1aDVFNVJQT1JMTDdCeXNWTEdwX0ctekEwcmF5TTR4cWdieW51SmY4R0RMcThDellLcUxaUVNCSmF6ZWkxYnF4LVJ5WUFYbm1fbWJKRHN1YWNGSy0wYTNRT284TkJLTVJvcQ?oc=5"
+    },
+    {
+     "source": "Reuters on MSN",
+     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJjLXlTU3VqZEhpc3hpOU5nTHdMek1yQzlnWHluNFBNRnRHSE1KMUd6bHNnNkxjYkF0aGJrUUFYRHlXNDA4OVU4TG9BNFJRRUxKa0szV1JTY0pqVDVlbTI5eklDYmROdHRHOU0zZktIc01RVERiaW1mS3NEUm1pVEI1OVVzTG1RQU9HbEpVNG1xNEVh?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10497,40 +10496,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3b61b618d352",
-   "lang": "ro",
-   "title": "BREAKING Dronele maritime de supraveghere Triton vor fi produse în Portul Midia / Echipamente de 14 milioane de euro cumpărate de Portul Constanţa / Ambasada SUA, la eveniment",
-   "titles": {
-    "ro": "BREAKING Dronele maritime de supraveghere Triton vor fi produse în Portul Midia / Echipamente de 14 milioane de euro cumpărate de Portul Constanţa / Ambasada SUA, la eveniment"
-   },
-   "summary": "Portul Constanța a cumpărat patru vehicule maritime autonome destinate supravegherii maritime și monitorizării infrastructurii portuare de la ...",
-   "url": "https://www.info-sud-est.ro/portul-constanta-cumpara-patru-drone-maritime-autonome-triton-cu-aproape-14-milioane-de-euro-prezentarea-echipamentelor-in-prezenta-producatorului-american-ocean-aero-inc-a-ambasadei-sua-si-a-presei-joi-la-terminalul-de-pasageri/",
-   "source": "info-sud-est",
-   "published": "2026-12-09T23:00:00Z",
-   "fetched": "2026-12-13T21:07:56Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.05.56-1.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SoWURHL22UHhLr08R9rvBQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/foto-dronele-maritime-de-supraveghere-triton-vor-fi-produse-in-portul-midia-compania-americana-ocean-aero-prezinta-echipamentele-de-supraveghere-cumparate-de-portul-constanta-cu-14-milioane-de-euro.html"
-    },
-    {
-     "source": "Aleph News",
-     "url": "https://alephnews.ro/guvern/portul-constanta-achizitioneaza-12-sisteme-maritime-autonome-triton-compania-americana-ocean-aero-va-produce-vehiculele-in-zona-midia/"
-    }
-   ],
    "img_checked": true
   }
  ]
