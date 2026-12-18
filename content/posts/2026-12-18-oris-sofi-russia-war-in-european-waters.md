@@ -4,6 +4,7 @@ date: 2026-12-18
 summary: "A tanker bound for Ukraine's Danube port of Izmail was set ablaze six miles off Sulina, inside Romania's territorial sea, and two more ships called for help there the same evening. No one has claimed the attack and Romania has not named a culprit. Black Sea Way assesses that Russia carried it out, and argues that Moscow is waging an undeclared war against Europe in Europe's own waters."
 author: Roman Bobeshto
 image: assets/uploads/2026-12-18-oris-sofi-firefighting.jpg
+pin_until: 2026-12-20
 kind: analysis
 draft: false
 ---
