@@ -2,7 +2,8 @@
 title: "Oris Sofi: Russia is now fighting its war inside the territorial sea of a NATO and EU state"
 date: 2026-12-18
 summary: "A tanker bound for Ukraine's Danube port of Izmail was set ablaze six miles off Sulina, inside Romania's territorial sea, and two more ships called for help there the same evening. No one has claimed the attack and Romania has not named a culprit. Black Sea Way assesses that Russia carried it out, and argues that Moscow is waging an undeclared war against Europe in Europe's own waters."
-author: Black Sea Way newsroom
+author: Roman Bobeshto
+image: assets/uploads/2026-12-18-oris-sofi-firefighting.jpg
 kind: analysis
 draft: false
 ---
@@ -10,12 +11,20 @@ On Friday, 18 December, the Panama-flagged tanker **ORIS SOFI** caught fire abou
 
 Six nautical miles is well inside Romania's 12-mile territorial sea. Under the UN Convention on the Law of the Sea, that belt of water is part of Romania's sovereign territory, in the same way as its land and its airspace. A drone that strikes a ship there strikes Romania.
 
+![Water cannon spray over the burning superstructure of the red-hulled tanker ORIS SOFI, with a blue rescue boat alongside](/assets/uploads/2026-12-18-oris-sofi-firefighting.jpg)
+
+*Firefighting on ORIS SOFI off Sulina, 18 December 2026.*
+
 This article separates what has been confirmed from what Black Sea Way concludes. Our [news report](/en/articles/tanker-oris-sofi-fire-sulina.html) has the details of the rescue.
 
 ## What is confirmed
 
 - **The ship and its route.** ORIS SOFI (IMO 8920282) is a 1991-built chemical and oil products tanker. It was in ballast and bound for Izmail, according to the Romanian Naval Authority (ANR).
 - **The crew.** There were 14 seafarers on board: eight Turkish, two Indian, two Georgian, one Azerbaijani and one Indonesian. The Turkish master was first reported missing. Later on Friday he was found, taken off the ship and sent to hospital. Țuțuianu said he was the only person injured, that he was "out of any danger", and that no one had died ([Cuget Liber](https://cugetliber.ro/stiri-politica-administratie-horia-tutuianu-noi-informatii-despre-petrolierul-oris-sofi-comandantul-este-singurul-care-este-ranit-572888); [Radio România Constanța](https://www.radioconstanta.ro/2026/12/18/filmul-complet-al-incidentului-de-la-bordul-petrolierului-oris-sofi-in-larg-la-sulina-cronologia-interventiei-si-starea-echipajului/)).
+![Close-up of ORIS SOFI's blackened, smoking superstructure as water is sprayed on the hull](/assets/uploads/2026-12-18-oris-sofi-superstructure.jpg)
+
+*The burned-out superstructure of ORIS SOFI, where the master's cabin is located.*
+
 - **The rescue.** The rescue ship SAR Apollo of the maritime rescue agency ARSVOM left at 13:45 local time and began fighting the fire at 14:50, together with the Border Police vessel MAI 3064. The crew could not put the fire out on their own.
 - **The sky.** At 13:14 Romania's Defence Ministry (MApN) tracked two radar targets that entered national airspace at the outer edge of the territorial sea, near Snake Island, before disappearing. Turkish F-16s on NATO air policing duty in Romania were sent up. At 15:02 two more contacts appeared about 90 km from Snake Island and two Romanian F-16s took off from Fetești. A third pair of contacts east of Snake Island followed in the evening. Residents of eastern Tulcea county received RO-Alert warnings at 15:26 and again at 18:12. The ministry has not said what the targets were or where they came from ([Aktual24](https://www.aktual24.ro/alerta-aeriana-in-tulcea-sase-tinte-radar-detectate-in-zona-insulei-serpilor-dintre-care-doua-au-patruns-in-spatiul-aerian-romanesc-avioane-f-16-romanesti-si-turcesti-ridicate-de-la-sol/); [Agerpres](https://agerpres.ro/justitie/2026/12/18/mapn-patru-tinte-detectate-in-apropierea-insulei-serpilor-patru-aeronave-f-16---trimise-in-recunoast--1623864)).
 - **Two more ships.** At 18:40 SAR Apollo was sent out again, this time to a Mayday call from the Togo-flagged cargo ship **GMA SULTAN**, which had a fire on board about two to three miles from the Sulina bar and 16 crew, 15 Syrian and one Egyptian. The Cyprus-flagged **QUEEN B II**, about five miles off the bar with 13 crew, also reported a problem, but its master did not ask for help ([Observator Constanța](https://observatorconstanta.ro/inca-doua-nave-comerciale-au-semnalat-ca-sunt-in-pericol-in-apropiere-de-bara-sulina); [Radio România Constanța](https://www.radioconstanta.ro/2026/12/18/o-noua-alerta-pe-mare-nava-sar-apollo-a-plecat-de-la-sulina-la-un-apel-mayday-lansat-de-nava-gma-sultan/)). The cause of those incidents has not been officially confirmed.
