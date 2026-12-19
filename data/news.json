@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:50:49Z",
+ "updated": "2026-12-19T19:20:34Z",
  "items": [
   {
    "id": "850537cac26d",
@@ -39,27 +39,6 @@
    "topics": [
     "grain",
     "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b06d54c1038d",
-   "lang": "en",
-   "title": "Romanian F-16 fighter jets shot down drone over Black Sea",
-   "titles": {
-    "en": "Romanian F-16 fighter jets shot down drone over Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhNdjFEZ2pfVlMwMUYyQXdabFk1c2tiY3EyUkZuR2RXMWpVRzdRUmNNRnQ3RWVDd3l1bTNCZlA5SlRoc2JjTjY2SDdfbkliRFBJXzZrMUpkUjlEa01nVENtSzQwSFpTeUNKTTA0QWtJdDdtQ0Nvd2xXUkhLbWNqQWk3NVpmdXJDb25jSlVpakZiM3N0OFY0?oc=5",
-   "source": "Цензор.НЕТ",
-   "published": "2026-12-19T18:00:07Z",
-   "fetched": "2026-12-19T18:46:30Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
    ],
    "places": [],
    "also": [],
@@ -111,25 +90,27 @@
    "img_checked": true
   },
   {
-   "id": "180af790020e",
+   "id": "12594da0017c",
    "lang": "en",
-   "title": "Romania accuses Russia of targeting ships in Black Sea drone attacks",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
    "titles": {
-    "en": "Romania accuses Russia of targeting ships in Black Sea drone attacks"
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xyRGtTTmcxX1IwdzJqeVdhZTdzTnhzS3hTdFAzRFJRejJkNWs1TmQyQ0NaZUhTaTdEYXJRQ21mV1NlTWxoaEVJUDNxVUlteFozM2hIM0ZTcFBGRy1Kem5oSVNZYndzZG5BMWplRGVvREp2UVJmZ0RjSjZRVkM3SjlqVkxQZm8yWVJGRTdDUTlRaTN4UGk1NWVoaUJVakHSAZ8BQVVfeXFMUHB2Qk54X2J6a1M1a0FpLXh6a0dCRU1LLXQtQnJnQ1cwMThxdDVqVXEwckprcjhmUVVyakdPeXFEUHFxczFQWnhrNklwaFc0YVZ6WXNMV1RkYU03SVpEM2ZDd2d4V2E1SWkzRThYbXV4VTdPZThBVGc2Vm0zYjJJMDFuM0lBOVBZT1JVUFBTcVFTcThfbHphVEZkZmFOc01z?oc=5",
-   "source": "DW.com",
-   "published": "2026-12-19T16:51:38Z",
-   "fetched": "2026-12-19T17:10:59Z",
-   "image": "",
+   "summary": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T17:05:06Z",
+   "fetched": "2026-12-19T19:17:08Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -226,7 +207,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHhnOFJWYXppOUFQWGt5Rk9tVzE2OUpvSXIwNG02ZjR4LUVlMVcwQl85c085cVo1ekp4aTd3U2xKQWZTcU9ISmZOV2pPQUJyLTV3Wm9DVjhsR3VYeGZZdjg1WkhUSUhyeUxpN2FER2t5aGVHdW5GMzhZVUEwTzRKN25idGZyS2V3QjFEck90dnNuSlRNSlFfOFMwMDZWN2hzOXU0d2RBUjlFcDQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -325,6 +311,10 @@
     {
      "source": "RBC-Ukraine",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2NxT0RzcnN4OFhqU1dmLS1EbmVyVkVXUS13eDJTMlU3WFQweHVBMkFGVlpPeWpwMUxZdVdBREQyT1lTRDE3MTRweXBKVkcyUGVrbVMzWEduV0ozcXZMMWVuMEctbUc5VE55S1J1Qm5vZGJJZ1dMRFltMjg4TXRoc09TTV9oRjNBbHp2Tl9pUEJqRTdv?oc=5"
+    },
+    {
+     "source": "Інтент",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5"
     }
    ],
    "img_checked": true
@@ -632,6 +622,33 @@
    "img_checked": true
   },
   {
+   "id": "df7ef102c9ff",
+   "lang": "en",
+   "title": "Romanian F-16 fighter jets shot down a drone over the Black Sea",
+   "titles": {
+    "en": "Romanian F-16 fighter jets shot down a drone over the Black Sea"
+   },
+   "summary": "Today, December 19, Romanian F-16 fighter jets shot down a drone over the Black Sea. \"Today, our pilots shot down a drone that entered Romanian airspace,\" the post states. It is noted that today, ...",
+   "url": "https://ua.news/en/world/rumunski-vinishchuvachi-f-16-zbili-bezpilotnik-nad-chornim-morem",
+   "source": "UA.NEWS",
+   "published": "2026-12-19T10:50:00Z",
+   "fetched": "2026-12-19T19:17:08Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/25/630_360_1797696038_399.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhNdjFEZ2pfVlMwMUYyQXdabFk1c2tiY3EyUkZuR2RXMWpVRzdRUmNNRnQ3RWVDd3l1bTNCZlA5SlRoc2JjTjY2SDdfbkliRFBJXzZrMUpkUjlEa01nVENtSzQwSFpTeUNKTTA0QWtJdDdtQ0Nvd2xXUkhLbWNqQWk3NVpmdXJDb25jSlVpakZiM3N0OFY0?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "951ab3bfe7c9",
    "lang": "ro",
    "title": "„Ucraina e de vină”. Ce a susținut Rusia înainte ca Nicușor Dan să iasă și să spună ale cui erau dronele care au lovit ieri pe Marea Neagră",
@@ -823,6 +840,30 @@
    "img_checked": true
   },
   {
+   "id": "0df830f39cfd",
+   "lang": "ro",
+   "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
+   "titles": {
+    "ro": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe"
+   },
+   "summary": "Ministrul ucrainean de externe, Andrii Sîbiga, a declarat sâmbătă că atacul cu drone asupra navelor comerciale în Marea Neagră, în apropierea coastei României, demonstrează lipsa de voință a Rusiei de ...",
+   "url": "https://w.moldpres.md/rom/externe/ministrul-de-externe-ucrainean-atacurile-impotriva-navelor-in-apele-romanesti-demonstreaza-lipsa-vointei-rusiei-de-a-termina-razboiul",
+   "source": "w.moldpres.md",
+   "published": "2026-12-19T09:01:00Z",
+   "fetched": "2026-12-19T19:17:08Z",
+   "image": "https://w.moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_andrei-sibiga-820x473_6b269bf4351de.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.lBHQN3OVIvDgcAhh57QnjQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b3b2bdec4be7",
    "lang": "bg",
    "title": "Румъния свика извънреден съвет за сигурност след последните атаки срещу кораби в Черно море",
@@ -894,6 +935,10 @@
     {
      "source": "www.dukagjini.com",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0liVmFhUHBWanQ1eTZ4VC1mVnhucUtSZ0NTXzBwRWhqSmV0T0pjenpaSmsxc0hwcXVQVUVOdzZYb2d1T0JvMFlkQmpFOTRCZkF0NzVWQm9zZE01bVRMYVpXcUx3NGpkYlE2ODgzRDh3MVM0LWhrb2M5Q0FkMDl3VE5QWWJKM3ZlY1RsOXVlN1o2UzJHTFM4cXR6VVJvVXU2?oc=5"
+    },
+    {
+     "source": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xyRGtTTmcxX1IwdzJqeVdhZTdzTnhzS3hTdFAzRFJRejJkNWs1TmQyQ0NaZUhTaTdEYXJRQ21mV1NlTWxoaEVJUDNxVUlteFozM2hIM0ZTcFBGRy1Kem5oSVNZYndzZG5BMWplRGVvREp2UVJmZ0RjSjZRVkM3SjlqVkxQZm8yWVJGRTdDUTlRaTN4UGk1NWVoaUJVakHSAZ8BQVVfeXFMUHB2Qk54X2J6a1M1a0FpLXh6a0dCRU1LLXQtQnJnQ1cwMThxdDVqVXEwckprcjhmUVVyakdPeXFEUHFxczFQWnhrNklwaFc0YVZ6WXNMV1RkYU03SVpEM2ZDd2d4V2E1SWkzRThYbXV4VTdPZThBVGc2Vm0zYjJJMDFuM0lBOVBZT1JVUFBTcVFTcThfbHphVEZkZmFOc01z?oc=5"
     }
    ],
    "img_checked": true,
@@ -1034,6 +1079,10 @@
     {
      "source": "ФАКТИ.БГ",
      "url": "https://fakti.bg/world/1113033-rumania-i-es-obviniha-moskva-za-atakite-sreshtu-trite-koraba"
+    },
+    {
+     "source": "armymedia",
+     "url": "https://armymedia.bg/2026/12/19/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D0%B5%D1%81-%D0%B3%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B8%D1%85/"
     }
    ],
    "img_tried": true,
@@ -1156,6 +1205,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU09QSk5rWWRIZVZCZEU5R0kwTXNESXdqWlFGMWJ3Vi1Ed2lPM1ZXa3lxVmpGRVRySHozaDVOUG9LSHZZMWh4MklCTERFQXU2MzR6dWVaT3ZFLU1zNndVT1Nfb3gxRUxyUl9VTF9veVl5eENGUGpxRVF6QWdDbk4tRHRWNA?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.bg/konflikti/rumanski-iztrebitel-svali-dron-nad-cherno-more.html"
     }
    ],
    "img_tried": true,
@@ -2061,6 +2114,10 @@
     {
      "source": "1News.az",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1JZX0tSbzFlVUtnN1dVcDhlWUxfQnFhd3l1VkJ1d3NBaXRLZXRsdXlKV0lEQ2ZVelJhTElZSUwteml0Y18xa29sQmNVMDJPOXZsYmJHUFdwTEN6TW9teS1yQnJHVHJyN09qVFZnOGRlT2F3eU5SdVpiTkxielpxVFFUem5adzYtU2pDMlg1aXU1YUc1WEc5N016WkNZSl9pa2R5TkJQUGtEZUlxUnRrSm0zRTNvYTNXdXJtb1pn?oc=5"
+    },
+    {
+     "source": "HotNews.ro",
+     "url": "https://hotnews.ro/mesajul-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-2437335"
     }
    ],
    "img_tried": true,
@@ -2098,6 +2155,10 @@
     {
      "source": "Romania TV",
      "url": "https://www.romaniatv.net/bolojan-condamna-atacurile-cu-drone-in-marea-neagra-romania-trebuie-sa-ia-masuri-ferme-impreuna-cu-aliatii-din-nato-pentru-a-intari-apararea-si-a-descuraja-orice-amenintare_9987001.html"
+    },
+    {
+     "source": "QWER.ro",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU4zSUlXcFVNSVpEeC1sVE0xQVQwNFotOC1VczZtaFo4VV9vRGhVcklwZzFkWklBY2RmZmhYeVpBRmxJX09fVHNQTXdQS3FRSHplRWVpX0l4QjVDX2IyU0QxZndWenJ0VUk2M1hrSFNMLWpzVWczd2VnMGN0SWx4WVhpNUQwRmY4ZVdHQVBjU2dlNVNybFJyT282c3BjMEh6QWV2RUVPTGFUVzNLb3pfWjlaczh5YjRZUW1JRmtEYVhPZw?oc=5"
     }
    ],
    "img_tried": true,
@@ -2377,7 +2438,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "DCNews",
+     "url": "https://www.dcnews.ro/nave-atacate-drone-marea-neagra-radu-oprea-discutie_1103933.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10663,32 +10729,6 @@
    "img_checked": true
   },
   {
-   "id": "9dec30d4f0bf",
-   "lang": "en",
-   "title": "Barley Prices Rise in Black Sea Region, 14 Dec 2026",
-   "titles": {
-    "en": "Barley Prices Rise in Black Sea Region, 14 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmxnMEtzQmF2NGc1WlJQNUZyeXMzUTZHbHVESklGWFB3MmtNb281OVFxN0xqNGdtNmplTWVKMmZBcTQ4Tm0ycVdMS0tSbW4zVzN3YTZiUDlHQzRFUXdGUWRubmpybU1NZHRfVXJSVnZ6LXVBTGZRZW1PZnRwd0p4Q2pkRG1JVzVSX0t4NVdqVkE3MlBFT1ZJX0xqcVc?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-14T12:12:00Z",
-   "fetched": "2026-12-14T12:46:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDFzaW9sWXRDMmthb1AzNjlhcEJXNVJ2S18zVEdENUpRejFwOWdjZGRUdFZLZkJmLWl2OXdIWGlGU1NsYzdTM09rS2M3N2hxRnBUU2RsSXZnUld3Y2V1ZzJsbFhXSW83dGd6V2RjdG5tMEdFNGpaS05rclFIU0lXWTlYbU1VNV9MLVNsM1FJUWFkOHVaeGc?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "a33653a9e30b",
    "lang": "ro",
    "title": "Schimbări majore în domeniul naval, după explozia unei drone în Portul Constanța și incidentele de la Sulina. ANR preia coordonarea și alertele navelor",
@@ -10714,6 +10754,58 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b5faf2b88b07",
+   "lang": "en",
+   "title": "Wheat Prices Fall in Black Sea Region, 14 Dec 2026",
+   "titles": {
+    "en": "Wheat Prices Fall in Black Sea Region, 14 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzA0M3lDSlVBWkMySVluOHRkU043VDJoM1pjUFctbXU5UXRqMU1Nd2JtcGlYX2VWXzZkWm1BeGNITjlublNKLUZMYzktbUc1d01zWlJHY3puUUtZRTFxNURMS0lwYXJERURjZzljdG5kM18tNGhTbjFpdkZFbEliRWo4WDBweDlOdlRQZUxwZnRCd091UlBOMDNYNA?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-14T11:13:03Z",
+   "fetched": "2026-12-19T19:17:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmxnMEtzQmF2NGc1WlJQNUZyeXMzUTZHbHVESklGWFB3MmtNb281OVFxN0xqNGdtNmplTWVKMmZBcTQ4Tm0ycVdMS0tSbW4zVzN3YTZiUDlHQzRFUXdGUWRubmpybU1NZHRfVXJSVnZ6LXVBTGZRZW1PZnRwd0p4Q2pkRG1JVzVSX0t4NVdqVkE3MlBFT1ZJX0xqcVc?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDFzaW9sWXRDMmthb1AzNjlhcEJXNVJ2S18zVEdENUpRejFwOWdjZGRUdFZLZkJmLWl2OXdIWGlGU1NsYzdTM09rS2M3N2hxRnBUU2RsSXZnUld3Y2V1ZzJsbFhXSW83dGd6V2RjdG5tMEdFNGpaS05rclFIU0lXWTlYbU1VNV9MLVNsM1FJUWFkOHVaeGc?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "628992057fc2",
+   "lang": "en",
+   "title": "Black Sea shipping takes another pounding",
+   "titles": {
+    "en": "Black Sea shipping takes another pounding"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUVZ1S3htSDh0bWNSOW1laXUzYkpEOEpSTGh5SWRMVTBLV2ZIanJ4MS02SmRndkQtYlBtZHBDeGNTaEVVbnJfaEtpaU53ODhXMlNPcjJQUnZyLUNZUjBGVzFwTGZDOExKQk45QWpTYzdHdw?oc=5",
+   "source": "Splash247",
+   "published": "2026-12-14T11:01:36Z",
+   "fetched": "2026-12-19T19:17:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11060,58 +11152,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "29d63f3a1219",
-   "lang": "ro",
-   "title": "Noi atacuri în Marea Neagră. Rusia susține că a lovit patru nave folosite de Ucraina",
-   "titles": {
-    "ro": "Noi atacuri în Marea Neagră. Rusia susține că a lovit patru nave folosite de Ucraina"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGNyQ2dZNDN5MC1mQ0dBQndydEJEQ3hBQjdxTkNmd1VITjRMd2hDOE5RaVpsSWhQNU96S2JtSmlXZVhuQmxzdHhPSE5XQ2paZXpnS3lkQ3VnQWJUZno3T1hEUGlHVWlBQUZSWlMtQnBFRENPeFIteHRlOEtnNVVpVUhYZkVsWXh3azJOZ0ZiZWo4RDhqN2QzenJOOVpiUGVleVZTUlNn?oc=5",
-   "source": "Evenimentul Zilei",
-   "published": "2026-12-14T07:59:17Z",
-   "fetched": "2026-12-14T08:29:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0ab5c4515686",
-   "lang": "bg",
-   "title": "Край на ударите в Черно море? Радев и Никулеску искат спешна сигурност и нови мостове",
-   "titles": {
-    "bg": "Край на ударите в Черно море? Радев и Никулеску искат спешна сигурност и нови мостове"
-   },
-   "summary": "Докато чакат 50 млн. евро от ЕС, Радев и Никулеску чертаят нови мостове и общи мерки срещу заплахите в Черно море.",
-   "url": "https://eurocom.bg/2026/12/14/rumen-radev-balgariya-i-rumaniya-ne-podkrepyat-udarite-v-cherno-more/",
-   "source": "eurocom",
-   "published": "2026-12-14T07:46:00Z",
-   "fetched": "2026-12-19T18:46:30Z",
-   "image": "https://www.bing.com/th?id=ONUT.vTonyQHzMIWeJ1o24UkWCA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._4T8rbbNGHkcdoN6G3cKDg&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "bTV Новините",
-     "url": "https://btvnovinite.bg/bulgaria/radev-i-nikulesku-udarite-po-targovski-korabi-v-cherno-more-zastrashavat-sigurnostta-i-ikonomikite-ni.html"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW83Rjc2WjNxMy1leFdIdUhmTUt3NXlwbERKeGN6Y2xRbGg1QTFBRXNqUDhjWHJiWWFPVzUwSUFWM1RsWlFmVmljeVNueEV4Rk4wVFJoa1ktWl9hSmFabUctMVlkc0gtellMS3NvYWFuMTA0SkgtYzE5U3RhRE9XVk11amtMeHh2NnF2b1JPcVc5bUhoTlBCUXlud1k1dWFDaDczMFRlTjFZUlRQWjA3VF92SnlwNGRQcDhRWEMwNDFwQQ?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]
