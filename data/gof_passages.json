@@ -4688,6 +4688,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T18:50:50Z",
+   "dir": "in",
+   "mmsi": "257409000",
+   "imo": "9172222",
+   "name": "FINNSTRAUM",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
