@@ -1,7 +1,7 @@
 ---
 title: "Romania's president: the drones that hit three ships off Sulina were Russian and came from Crimea"
 date: 2026-12-19
-summary: "After a security meeting in Bucharest on 19 December, President Nicușor Dan said there was 'no doubt' that the drones that struck ORIS SOFI, GMA SULTAN and QUEEN B II inside Romania's territorial sea the day before were Russian and launched from Crimea. He cited their trajectory and analysis of recovered fragments. It is the first official Romanian attribution for the Sulina strikes."
+summary: "After a security meeting in Bucharest on 19 December, President Nicușor Dan said there was 'no doubt' that the drones that struck ORIS SOFI, GMA SULTAN and QUEEN B II inside Romania's territorial sea the day before were Russian and launched from Crimea. He cited their trajectory and analysis of recovered fragments. It is the first official Romanian attribution for the Sulina strikes. Later that day Romanian F-16s shot down a drone over the Black Sea."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-19-nicusor-dan-sulina-cover.jpg
 kind: news
@@ -38,6 +38,14 @@ Among the measures he listed:
 - day-and-night surveillance systems in ports, including for underwater drones;
 - the first low-altitude radars bought under the EU's SAFE programme, due in the first half of 2027.
 
+## F-16s shoot down a drone over the Black Sea
+
+Later on Saturday, Romania's defence ministry (MApN) said Romanian pilots flying F-16 fighters had shot down a drone that entered Romanian airspace. It was downed over the Black Sea at about 16:00 Romanian time on 19 December ([MApN on X](https://x.com/MApNRomania); [HotNews](https://hotnews.ro/o-drona-doborata-de-pilotii-romani-deasupra-marii-negre-mapn-era-intrata-in-spatiul-aerian-al-romaniei-2437341)).
+
+According to HotNews, two F-16s took off from the 86th Air Base at Fetești after radar picked up drones near Snake Island, and the drone was hit northeast of the island. Three other drones were detected in the same area that day. Authorities sent an RO-Alert to the east of Tulcea county at 15:55. MApN did not say what type of drone it was or where it was launched from.
+
+HotNews, citing MApN figures, reported 58 unauthorised incursions into Romanian airspace since Russia's full-scale invasion of Ukraine began, and six drones shot down.
+
 Russia's defence ministry claimed strikes on three cargo ships near Odesa on 18 December, but has said nothing about Sulina ([Black Sea Way](/en/articles/russia-admits-strikes-merchant-ships-black-sea.html)).
 
-*Sources: statements by President Nicușor Dan on 19 December 2026 via Informat.ro, Realitatea, Puterea and Atlas News; Black Sea Way reporting. Checked on 19 December 2026 at 14:45 Kyiv time.*
+*Sources: statements by President Nicușor Dan on 19 December 2026 via Informat.ro, Realitatea, Puterea and Atlas News; Romanian Ministry of National Defence via X and HotNews; Black Sea Way reporting. Checked on 19 December 2026 at 20:25 Romanian time.*

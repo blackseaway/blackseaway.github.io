@@ -73,4 +73,4 @@ The escalation has already happened. It came from Moscow, and it came into Roman
 
 Black Sea Way will keep tracking every attack in our [incident tracker](/en/incidents.html) and will update this analysis as the investigation proceeds.
 
-*Sources: Romanian Naval Authority, ARSVOM and Ministry of National Defence statements (via Agerpres, Aktual24, Cuget Liber, Radio România Constanța, Observator Constanța); Reuters; OSW; Ukrainska Pravda; Türkiye Today; Black Sea Way reporting. Checked on 18 December 2026 at 20:00 Kyiv time.*
+*Sources: Romanian Naval Authority, ARSVOM and Ministry of National Defence statements (via Agerpres, Aktual24, Cuget Liber, Radio România Constanța, Observator Constanța); Reuters; OSW; Ukrainska Pravda; Türkiye Today; Black Sea Way reporting. Checked on 18 December 2026 at 20:00 Romanian time.*

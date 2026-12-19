@@ -71,4 +71,4 @@ On the day after Moscow agreed that the truce would include the sea, it announce
 
 Black Sea Way records every confirmed attack in our [incident tracker](/en/incidents.html) and will update this article if the ships Russia claims to have struck are identified.
 
-*Sources: Russian Ministry of Defence statements via RIA Novosti and TASS; Romanian Department for Emergency Situations via G4Media; Maritime Executive; Reuters; OSW; The Moscow Times; Kyiv Post; Black Sea Way reporting. Checked on 18 December 2026 at 23:30 Kyiv time.*
+*Sources: Russian Ministry of Defence statements via RIA Novosti and TASS; Romanian Department for Emergency Situations via G4Media; Maritime Executive; Reuters; OSW; The Moscow Times; Kyiv Post; Black Sea Way reporting. Checked on 18 December 2026 at 23:30 Romanian time.*

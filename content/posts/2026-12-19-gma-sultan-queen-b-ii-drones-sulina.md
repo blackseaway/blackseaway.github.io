@@ -67,4 +67,4 @@ That is as far as Bucharest has gone. No Romanian official has said who launched
 
 All three ships are recorded in our [incident tracker](/en/incidents.html).
 
-*Sources: Romanian Naval Authority; Department for Emergency Situations; Romanian Ministry of National Defence and Ministry of Foreign Affairs via Agerpres, Digi24, TVR Info, Știripesurse, G4Media and Aleph News; Reuters; Kyiv Independent; MagicPort; VesselFinder. Checked on 19 December 2026 at 09:00 Kyiv time.*
+*Sources: Romanian Naval Authority; Department for Emergency Situations; Romanian Ministry of National Defence and Ministry of Foreign Affairs via Agerpres, Digi24, TVR Info, Știripesurse, G4Media and Aleph News; Reuters; Kyiv Independent; MagicPort; VesselFinder. Checked on 19 December 2026 at 09:00 Romanian time.*
