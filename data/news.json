@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:49:29Z",
+ "updated": "2026-12-19T11:55:25Z",
  "items": [
   {
    "id": "d4d8e1438252",
@@ -118,6 +118,10 @@
     {
      "source": "БТА",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2EzN2ZEM29vRzU0SHZVeWZJXzU0SS1sRHdzaGx3VUh1eDlXTW9fS0U0M3RWMUE4cTlCRm15cXdEb21zRXNhMDFhbTdTb2gzQncwXzdLeFRUMlBYOVF4N2FlbXQ5b1hLdE9QWUdNR3pONXM2dGcxTzFSV2w5Zm0wUVZNNEpBUTBGeGF0NGNoVTRCV3RERV83ellDU3djZFV0UzJMbVlmYTIwTUlqZWg1RlcxeHpKNmYzTE1jRmd6Rm8?oc=5"
+    },
+    {
+     "source": "Новини от България - Защото | Zashtoto",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFVjUFd4djdrZ0ZPT0dyVHRRb2RoN3BGbEU3OU1GTmJpMDJZaE0za2dtd0NyTC14TDlfYVFsQTFFODExc2dPODUyYVpkM2hDMVpTSFVqZGpTWmp2ZmhIOHlnMHNHSEwwUmZ1MzFUM1YxaWZOQ1dDc3ZpaGZWeUktQ0lHT05VYno4c2NlUVltaG9xTWE4XzdTcWJDTzhNd0x4a0pHSmVvVmtxTm1zX0pXZmdUanBrLXpNSU1TS0l6a0FvS3k4QkxJ?oc=5"
     }
    ],
    "img_checked": true
@@ -2978,6 +2982,30 @@
    "fetched": "2026-12-18T19:15:54Z",
    "image": "https://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
    "fallback_image": "http://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7302c3d05de8",
+   "lang": "en",
+   "title": "Romania’s President Says Russian Drones Struck Black Sea Ships",
+   "titles": {
+    "en": "Romania’s President Says Russian Drones Struck Black Sea Ships"
+   },
+   "summary": "Romania said three cargo ships have been hit by aerial drones in its Black Sea waters, marking a serious escalation of incidents near its coast since Russia started its war against neighboring Ukraine ...",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+   "source": "Bloomberg",
+   "published": "2026-12-18T02:58:00Z",
+   "fetched": "2026-12-19T11:51:25Z",
+   "image": "https://www.bing.com/th?id=ONUT.9Y-DWu7PFHRzULDRsLQcVw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9Y-DWu7PFHRzULDRsLQcVw&pid=News",
    "topics": [
     "policy",
     "attacks",
@@ -10813,27 +10841,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "04134601cc4f",
-   "lang": "ro",
-   "title": "Amenințare ecologică pentru Marea Neagră și litoralul românesc: Bulgaria începe operațiunea de salvare a unui petrolier-gigant abandonat",
-   "titles": {
-    "ro": "Amenințare ecologică pentru Marea Neagră și litoralul românesc: Bulgaria începe operațiunea de salvare a unui petrolier-gigant abandonat"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWjNibHptRFhjSU9UanVzOVdEYnRhcHJjZFR3c0RTZVB3bFM1MGJEUHNmTlJyLTBodFdoaVFCU1FwOU1xREI2dGVNcFdsMVp3SjBZandiekNNcjRlbG1OcVlzWkhNbHhhU2tzclZtNlh4bExCejl4ZGtLN2txZktDMGJQbTduVVZyVy1IYlFZNFVZYTVCRklDdGlUajB6dmxhUFhHaWZkLUd3SndDM0Z6RUdsVWQ2WWI4NkVNVW5heVh4OElSXzN3QWpXUy1xNk5KSTU3SHZVNEo5ZDdmOHpSTEZnNVkyaGJXOXRUQUNrSk1VRURrVHhRd3dTbXdiZkpTSkxTTEE0dnU?oc=5",
-   "source": "Radio Constanța",
-   "published": "2026-12-11T15:04:56Z",
-   "fetched": "2026-12-11T15:44:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

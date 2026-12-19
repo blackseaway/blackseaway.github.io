@@ -4592,6 +4592,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T11:55:20Z",
+   "dir": "out",
+   "mmsi": "314175000",
+   "imo": "9253820",
+   "name": "PACIFIC MOON",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
