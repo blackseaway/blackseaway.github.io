@@ -4487,6 +4487,67 @@
    "name": "KATTEGAT",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-19T05:47:04Z",
+   "dir": "out",
+   "mmsi": "273120630",
+   "imo": "9319674",
+   "name": "REALGAR",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T05:47:11Z",
+   "dir": "in",
+   "mmsi": "219034365",
+   "imo": "9988970",
+   "name": "TERN VIK",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-19T05:47:03Z",
+   "dir": "out",
+   "mmsi": "314001177",
+   "imo": "9293507",
+   "name": "TIORA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T05:47:02Z",
+   "dir": "out",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T05:47:05Z",
+   "dir": "out",
+   "mmsi": "636022888",
+   "imo": "9376828",
+   "name": "ATLAS STAR",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
