@@ -4719,6 +4719,63 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T20:45:45Z",
+   "dir": "in",
+   "mmsi": "219034373",
+   "imo": "9988994",
+   "name": "TERN LAND",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-19T20:45:52Z",
+   "dir": "out",
+   "mmsi": "667001242",
+   "imo": "9255672",
+   "name": "LEBRE",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T20:45:49Z",
+   "dir": "out",
+   "mmsi": "538012548",
+   "imo": "9660578",
+   "name": "YU YAN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T20:45:43Z",
+   "dir": "in",
+   "mmsi": "630001235",
+   "imo": "9230218",
+   "name": "ECON LEPTON",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-19T20:45:52Z",
+   "dir": "out",
+   "mmsi": "636020945",
+   "imo": "9559690",
+   "name": "MY MIRA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
