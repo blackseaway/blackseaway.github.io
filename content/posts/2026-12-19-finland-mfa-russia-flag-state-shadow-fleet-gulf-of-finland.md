@@ -35,9 +35,9 @@ It also declined to say how many shadow-fleet ships Finland has proposed for EU 
 
 ## NGOs: coastal states have more tools
 
-Mikhail Durkin of Coalition Clean Baltic (CCB), a network of Baltic environmental NGOs, told Black Sea Way that HELCOM states have not yet fully used the option of adding protective measures under the Baltic Sea's status as a Particularly Sensitive Sea Area (PSSA), including restrictions on substandard ships.
+Coalition Clean Baltic (CCB), a network of Baltic environmental NGOs, told Black Sea Way that HELCOM states have not yet fully utilised an option of adding protective measures under the Baltic Sea's status as a Particularly Sensitive Sea Area (PSSA), including restrictions on substandard ships.
 
-Many measures against the shadow fleet are limited by the right of passage under the UN Convention on the Law of the Sea, Durkin said. Coastal states can still set additional rules in their own territorial waters, which could work especially in the Danish Straits. If a spill came from an uninsured tanker or from an act of war, the cost would likely fall on the affected coastal state, with possible support from joint EU resources, he said.
+Many potential measures against the shadow (substandard) fleet are limited by the right of passage under the UN Convention on the Law of the Sea, said CCB. However, coastal states can still set additional rules in their own territorial seas, which could work especially in the Danish Straits. If a spill came from an uninsured tanker or from an act of war, the cost would likely fall on the affected coastal state, with possible support from joint EU resources, CCB said.
 
 The Finnish Environment Institute (Syke) said the most sensitive areas in a large spill would be fragmented archipelagos, sheltered bays, sandy beaches and shallow coastal meadows, where oil sticks and is very hard to remove. In ice, oil spreads more slowly, stays thicker and breaks down much later than in open water. Syke advises the response authorities, coordinates the cleaning of oiled birds and keeps environmental experts on call for an accident.
 
