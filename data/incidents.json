@@ -2,6 +2,45 @@
   "_comment": "Трекер інцидентів: підтверджені випадки атак на судна та порти. Заповнює редакція. Кожен запис: date (РРРР-ММ-ДД), vessel (назва судна або порт), type (attack/mine/drone_found/port), place (id місця з config/sources.json), description (en; ro і bg за бажанням, інакше перекладаються автоматично), source (назва + посилання).",
   "incidents": [
     {
+      "date": "2026-12-18",
+      "vessel": "GMA Sultan (general cargo, Togo flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Hit by a drone at 18:42 about 4.3 km southeast of the Sulina canal entrance, inside Romanian territorial waters. Fire on board and radio contact lost; 16 crew (15 Syrian, 1 Egyptian). Carrying steel wire from Iskenderun."
+      },
+      "source": {
+        "name": "Știripesurse",
+        "url": "https://www.stiripesurse.ro/trei-nave-comerciale-lovite-de-drone-in-apele-teritoriale-ale-romaniei_3945885"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "vessel": "Queen B II (cargo ship, Cyprus flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Hit on the port side by a drone at 18:44 about 8.7 km south-southwest of the Sulina canal entrance, inside Romanian territorial waters. No fire and no casualties; 13 crew. Bound from Tekirdağ to Galați."
+      },
+      "source": {
+        "name": "Știripesurse",
+        "url": "https://www.stiripesurse.ro/trei-nave-comerciale-lovite-de-drone-in-apele-teritoriale-ale-romaniei_3945885"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "vessel": "Oris Sofi (tanker, Panama flag)",
+      "type": "attack",
+      "place": "danube",
+      "description": {
+        "en": "Hit by a drone at anchor south of Sulina in Romanian territorial waters while sailing empty to Izmail. Fire in the superstructure; 13 of 14 crew rescued, the Turkish master missing."
+      },
+      "source": {
+        "name": "G4Media",
+        "url": "https://www.g4media.ro/raed-arafat-confirma-ca-nava-oris-sofi-sub-pavilion-panamez-a-fost-lovita-de-o-drona.html"
+      }
+    },
+    {
       "date": "2026-11-26",
       "vessel": "Gladiator (bulk carrier)",
       "type": "attack",
