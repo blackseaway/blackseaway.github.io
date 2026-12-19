@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:55:29Z",
+ "updated": "2026-12-19T08:27:18Z",
  "items": [
   {
    "id": "1e7eb98ba251",
@@ -113,6 +113,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2NrYXBIVll1WmY0MXB0X2k1eDlpSXBaQy1xaFpUdUJCUXg4bFBOenk3dHRqR1FlR01TbzNYNU9PTmFGR3l4azM4d3JLalc2Wk9EV2hORklUSG9kaTB0N2tOMmJ2Wl9nSk1RekR4eVU2SVdXTDdaVnJNMDhlLURzbW5n?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
     }
    ],
    "img_checked": true
@@ -305,6 +309,30 @@
    "img_checked": true
   },
   {
+   "id": "2d87fcd5808d",
+   "lang": "en",
+   "title": "Romanian authorities battle tanker fire in Black Sea",
+   "titles": {
+    "en": "Romanian authorities battle tanker fire in Black Sea"
+   },
+   "summary": "Romanian authorities responded Friday to a fire that broke out aboard the Panama-flagged oil and chemical tanker Oris Sofi in the Black Sea, the Naval Authority said.",
+   "url": "https://apnews.com/video/romanian-authorities-battle-tanker-fire-in-black-sea-3d5e8a97a4f44edbb6b1096ae16e408e",
+   "source": "Associated Press News",
+   "published": "2026-12-18T22:25:00Z",
+   "fetched": "2026-12-19T08:23:13Z",
+   "image": "https://www.bing.com/th?id=ONUT.7a_-K5LOGtLteY3Y9rfLYA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7a_-K5LOGtLteY3Y9rfLYA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3c5108dedf7d",
    "lang": "en",
    "title": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says",
@@ -462,27 +490,6 @@
    "fallback_image": "",
    "topics": [
     "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "edef45fd066f",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră. Trei nave din apele teritoriale ale României au cerut ajutor în…",
-   "titles": {
-    "ro": "Alertă în Marea Neagră. Trei nave din apele teritoriale ale României au cerut ajutor în…"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1hHMGRVXzF5TDhpOW5kNGNRZzZ1OXZMSWJxOWs2N0hRcG91WlVKc21WcmJfUzVacDlUa2V0MTNPX3FkQ1NhWjl5NTZiV005MGFoSUlqTkZSR1lPeDlPTjE1bkxjYkw3ZElJcG0zZHdNTm1kdXh0azYtbE5ueU5SVWxyTHJBeC0zMEh1S2xEZ9IBlAFBVV95cUxQMjRUY1NYZDlDVkNJZkVGQ3REd3owQTFZVlh0NzZRNVUwMC1JX0lKd2p5SXNkMzNTUjZRRURlUWM5cmpwZXVvaU5FbTM2Ti1hazl1VjJ1R1JvN3NJVDlfQ202ek5tTl9kcTNsTTlQYW04Ym10V0llWC05RDBPWUhITzhGZlBZOXIyYzlQaDRPcjZzZUJw?oc=5",
-   "source": "Gândul",
-   "published": "2026-12-18T19:50:32Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
    ],
    "places": [],
    "also": [],
@@ -698,6 +705,34 @@
    "img_checked": true
   },
   {
+   "id": "306ca7887eef",
+   "lang": "ro",
+   "title": "Trei nave atacate în Marea Neagră. Una dintre ambarcațiuni a luat foc / Au cerut ajutor în apele României / Alertă maximă la Guvern: „Prioritatea rămâne protejarea vieții cetățenilor”",
+   "titles": {
+    "ro": "Trei nave atacate în Marea Neagră. Una dintre ambarcațiuni a luat foc / Au cerut ajutor în apele României / Alertă maximă la Guvern: „Prioritatea rămâne protejarea vieții cetățenilor”"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZTdwN080MmFIdldDSDcwT09JMTVDZHZhQnFvQUYzM3YzdXZVVy1qZTlUakxLM2duUk9uNXJnMzJtTVJVZmtNT0VuWEYyVV90SWhVbmRveGFkUjZCQlJ3WFJnQnZyNFh4bzNUQ3B3a2c0Mi1CMFhFVUVGalBxWnA1TTZxamIzcDRjOEhjME1weFVTbDc2NzdlN0xRLTJ6d0JEZU9DTlc5V0h1UXhTUlZVdTJhalJSWml1bVJ2dUV4dDB4R0xvaXBxVGpPMjdfX0pwRGhLRmotdkJvX2lsb2RRMnRLUld4UQ?oc=5",
+   "source": "Romania TV",
+   "published": "2026-12-18T18:13:00Z",
+   "fetched": "2026-12-19T08:23:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Gândul",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1hHMGRVXzF5TDhpOW5kNGNRZzZ1OXZMSWJxOWs2N0hRcG91WlVKc21WcmJfUzVacDlUa2V0MTNPX3FkQ1NhWjl5NTZiV005MGFoSUlqTkZSR1lPeDlPTjE1bkxjYkw3ZElJcG0zZHdNTm1kdXh0azYtbE5ueU5SVWxyTHJBeC0zMEh1S2xEZ9IBlAFBVV95cUxQMjRUY1NYZDlDVkNJZkVGQ3REd3owQTFZVlh0NzZRNVUwMC1JX0lKd2p5SXNkMzNTUjZRRURlUWM5cmpwZXVvaU5FbTM2Ti1hazl1VjJ1R1JvN3NJVDlfQ202ek5tTl9kcTNsTTlQYW04Ym10V0llWC05RDBPWUhITzhGZlBZOXIyYzlQaDRPcjZzZUJw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "48440d3ce7c2",
    "lang": "ro",
    "title": "Încă un apel de urgență de pe o navă aflată în Marea Neagră. SAR Apollo a plecat în misiune",
@@ -793,6 +828,10 @@
     {
      "source": "ZIUA de Constanta",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWmU1enBMZ1pOZ2Y1QWo0dmVFMmVTUy1RbnZFT3RoOE1BSnhRNkRJc2R0ZnMzbHJndFpQTi0xNUllb1FRV2RscFNBQUZ5aUM4LUlIMVRNeG1ucXlqV3VaTXhZcS1PYW1yVE5GVkdQVWozOFNud045TzN0Mm05YXMteXh5eWoxMG9SMWFoQnZPUzdvZ2lrOHB5VUJMSWRHMkQ5WHNJY0pVV0dLVzFMYjNveG8zeDhqb040MXZST1BsUzVlOU9nNXo2Tzdud2dYZC12eTNsWlNXWGtrM1NDSEMta0RlYzU?oc=5"
+    },
+    {
+     "source": "qwer.ro",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEl4T0V1bzhKUkNqMDhMNzNJRnJqTG1NcVpFcnh3Skk2aXJrTVpIbks0T3FfVWh1LWlXWnhhWXRUaS1KU1pZbzFxYW1zNTRvcW5DZnZ1WWtrY2RESGNDNTFjLTBuWlJIVjl0dVB3SFduM18yTENrSy1QUDBfWEJhSzBYZl84QXp0M3otYXphUEhabUIxcUdGaGxGUnJTS2c4bUJHUXcxMEdkUTB0Q2trMTdmZXBIUXM5VzFCdk1BRjNET2tqTmtoelV3?oc=5"
     }
    ],
    "img_checked": true,
@@ -946,46 +985,6 @@
    "img_checked": true
   },
   {
-   "id": "a4aa31acd4fe",
-   "lang": "ro",
-   "title": "Președintele Nicușor Dan, convocat la un briefing de securitate la MAI după atacurile cu drone din Marea Neagră",
-   "titles": {
-    "ro": "Președintele Nicușor Dan, convocat la un briefing de securitate la MAI după atacurile cu drone din Marea Neagră"
-   },
-   "summary": "Preşedintele Nicuşor Dan va participa sâmbătă, la Ministerul Afacerilor Interne, la un briefing de securitate pe tema situaţiei din Marea Neagră. Evenimentul are loc începând cu ora 10:00, scrie ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/presedintele-nicusor-dan-convocat-la-un-briefing-de-securitate-la-mai-dupa-atacurile-cu-drone-din-marea-neagra.html",
-   "source": "Stiri",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T07:01:18Z",
-   "image": "https://stirileprotv.ro/img/2026/12/02/171923/nicusor-dan.jpg?fm=jpg&q=80&fit=crop&crop=8192%2C4610%2C0%2C171&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Gvp9NsuloCrJwL_meBJXjQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Financial Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUXlndE5OODlIS1dTdDVNS1pDVHR0bDF0YWZNVjhxcUhaT29HN0VHUEhHTjFhRWNhSGlnVGtXbmVrdVBZM3ZlaXYyQWQ3VE9DV1VQQmhrYjY2ejRjMVZjclM2TTBManJLbTZTTGRuOFpPTV82Y3NSR2t4QWxPZzdWOEN3YnVMdzRhUndqZmZoX3NYS0dSWmt5bEFhWVBxZEVodjAxa01TRF9UaDZWbU9KWThrT2JZcDJPSnlHWjVreDB1dHl1UkRDbllFcDc5TzhmSXNjRWNDRDB2NjcydXlLWEFZbEhVVFhETVEzOVRGZnRtdlkwcDQyT19PNjdJWFE3b1NIREJMa3RQRnZWUmhYRWtpNkhYLXNtMVJlWGxtUDQ?oc=5"
-    },
-    {
-     "source": "Spotmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekcxVFM5MUNzUnNxN0pCQkVxcUtoWjhCMDJUb1drVnNiSV9WUjJERThWQmpsb1AwcVpLUG52UG9oU0lzMm15Y0Z1Vnl3Q0JRQmRiU3FfY19oa3dNTnZobFNMeVU2YnR5ejJsLWZpUnUwdjVsTy0tZnRoZFpaYV90SnB6QmJQaDFlY0ZfM0tTdmVLaWFrdDB6Zl9Da3ZfRzRJNUV6Zkd0QVZSbkVlbjJDNy05eW04NG5qNm5qMlJoVEdDaTBiQkRYb0NYc09pUnR5S2hkR1l2SFhVQmt3RHc?oc=5"
-    },
-    {
-     "source": "Observator News",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMGJTR2FpZGZ0dEE4OE9HdE1FMHpoRUVHellzeGc5MkxreDVzUUJ0Sm5IS2wyVEFzQkRCOUZOeWo5YUYyRjVfSzVycFd3M0h0TExMdURseEkwd3BaT08wRzk0VnVHcFhKZmZ0aExMazhFbndmZ1hPVWgycVZaYXN4RVA2N25id2J1QVZGZ19XVGh2S1BHeTdBcHc2Q18xRFZRT1ZTMW5oLW5scl82MTlhaXMzbGZ5OW9rOElybU1RR25xdGxLUk04NzlmZmZjOHgydXhrQTdRVTFmMUJRQlRyYU9n?oc=5"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQWnlTajNSZmR0SjFJS0NmUnhXQzl2MlR2bEF0eVdGVUtwdVRHZFRwbmR0Zzl5SE9QaUJCNlo5cWU2d3ZTQkJOemFtUXFZbDQ1TVRDT0llOGZFRG1hWm9LUVRkaGxzTmJUS205RHVXV0tOcnU1SndqX1VQc0ZUWmlhVkhkZDVkQmVUU2Q2YndhX01pel9SeWR5dHEwM2xuQVU3ZzAyNkt4ZzBPU1dwSTVuMDUzZ0dINnB3YnJuR1dzcTRjNDE3OTh6djlGYVRSVzliUkM3X1k5NmRXeVBySUQ3MjJhZTVXZ1V4VFpaOUJuMFJSRkhpT0gwb0kzV1BhQldLc2syRXdPZ05fazFxSXFhTUhNQVh5WFQwUU1mVDM5MEg?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "7cc1052d65bd",
    "lang": "en",
    "title": "Russia Accuses Ukraine of Escalating Tensions in Black Sea",
@@ -1027,6 +1026,36 @@
     "policy"
    ],
    "places": [],
+   "also": [
+    {
+     "source": "newmoney",
+     "url": "https://newmoney.ro/nicusor-dan-participa-la-o-reuniune-de-securitate-la-mai-pe-tema-situatiei-din-marea-neagra/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "23bed53a67fc",
+   "lang": "ro",
+   "title": "Peste 900 de controale în porturile Constanța, Agigea și Mangalia, pentru combaterea traficului ilegal de deșeuri! Bilanțul Gărzii de Mediu",
+   "titles": {
+    "ro": "Peste 900 de controale în porturile Constanța, Agigea și Mangalia, pentru combaterea traficului ilegal de deșeuri! Bilanțul Gărzii de Mediu"
+   },
+   "summary": "Garda Națională de Mediu – Comisariatul Județean Constanța a anunțat, sâmbătă, 19 decembrie 2026, că continuă acțiunile de verificare și monitorizare a transporturilor de deșeuri în porturile ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/peste-900-de-controale-in-porturile-constanta-agigea-si-mangalia-pentru-combaterea-traficului-ilegal-de-deseuri-bilantul-garzii-de-mediu-964694.html",
+   "source": "ziuaconstanta",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-19T08:23:13Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/19/Claudia%20M%C4%82NASE/gardademediu.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta",
+    "mangalia"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -1146,6 +1175,10 @@
     {
      "source": "Veridica.ro",
      "url": "https://www.veridica.ro/stiri/romania-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra"
+    },
+    {
+     "source": "FocusPress",
+     "url": "https://focuspress.ro/reactia-mae-dupa-atacurile-asupra-navelor-din-zona-sulina-o-noua-escaladare-iresponsabila-securitatea-romaniei-afectata-de-actiunile-rusiei-a5135ad38/"
     }
    ],
    "img_checked": true
@@ -1395,6 +1428,30 @@
    "img_checked": true
   },
   {
+   "id": "bd08784aa72e",
+   "lang": "ro",
+   "title": "Nicușor Dan, la ședința de securitate la MAI, după atacurile cu drone asupra navelor comerciale din Marea Neagră",
+   "titles": {
+    "ro": "Nicușor Dan, la ședința de securitate la MAI, după atacurile cu drone asupra navelor comerciale din Marea Neagră"
+   },
+   "summary": "Președintele României, Nicușor Dan, participă sâmbătă dimineață, 19 decembrie, la un briefing de securitate organizat la sediul Ministerului Afacerilor Interne, pe tema situației din Marea Neagră.",
+   "url": "https://www.euronews.ro/articole/nicusor-dan-participa-la-o-sedinta-de-securitate-la-mai-dupa-atacurile-cu-drone-a",
+   "source": "Euronews România",
+   "published": "2026-12-18T12:08:00Z",
+   "fetched": "2026-12-19T08:23:13Z",
+   "image": "https://www.datocms-assets.com/43475/1777457660-nicusor-dan.jpeg?auto=format&fit=max&w=1200",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.G3alsehPr_H3HRvzRkap9g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "340ad88e092d",
    "lang": "en",
    "title": "Eight nations urge end to Middle East attacks and safe shipping lanes",
@@ -1444,6 +1501,58 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e72615ea5bba",
+   "lang": "ro",
+   "title": "Briefing de securitate la MAI, după ce trei nave au fost atacate în Marea Neagră. Nicușor Dan, Luca Niculescu, Marian Neacșu și Radu Oprea, printre participanți",
+   "titles": {
+    "ro": "Briefing de securitate la MAI, după ce trei nave au fost atacate în Marea Neagră. Nicușor Dan, Luca Niculescu, Marian Neacșu și Radu Oprea, printre participanți"
+   },
+   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
+   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
+   "source": "Libertatea",
+   "published": "2026-12-18T11:31:00Z",
+   "fetched": "2026-12-19T08:23:13Z",
+   "image": "https://stirileprotv.ro/img/2026/12/02/171923/nicusor-dan.jpg?fm=jpg&q=80&fit=crop&crop=8192%2C4610%2C0%2C171&watermark=og&w=1280",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "DCNews",
+     "url": "https://www.dcnews.ro/nicusor-dan-participa-briefing-securitate-ultimele-atacuri_1103846.html"
+    },
+    {
+     "source": "Newsweek Romania",
+     "url": "https://newsweek.ro/actualitate/briefing-de-securitate-la-mai-dupa-incidentele-cu-drone-din-marea-neagra-participa-si-nicusor-dan"
+    },
+    {
+     "source": "Stiri",
+     "url": "https://stirileprotv.ro/stiri/actualitate/presedintele-nicusor-dan-convocat-la-un-briefing-de-securitate-la-mai-dupa-atacurile-cu-drone-din-marea-neagra.html"
+    },
+    {
+     "source": "Financial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUXlndE5OODlIS1dTdDVNS1pDVHR0bDF0YWZNVjhxcUhaT29HN0VHUEhHTjFhRWNhSGlnVGtXbmVrdVBZM3ZlaXYyQWQ3VE9DV1VQQmhrYjY2ejRjMVZjclM2TTBManJLbTZTTGRuOFpPTV82Y3NSR2t4QWxPZzdWOEN3YnVMdzRhUndqZmZoX3NYS0dSWmt5bEFhWVBxZEVodjAxa01TRF9UaDZWbU9KWThrT2JZcDJPSnlHWjVreDB1dHl1UkRDbllFcDc5TzhmSXNjRWNDRDB2NjcydXlLWEFZbEhVVFhETVEzOVRGZnRtdlkwcDQyT19PNjdJWFE3b1NIREJMa3RQRnZWUmhYRWtpNkhYLXNtMVJlWGxtUDQ?oc=5"
+    },
+    {
+     "source": "Spotmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekcxVFM5MUNzUnNxN0pCQkVxcUtoWjhCMDJUb1drVnNiSV9WUjJERThWQmpsb1AwcVpLUG52UG9oU0lzMm15Y0Z1Vnl3Q0JRQmRiU3FfY19oa3dNTnZobFNMeVU2YnR5ejJsLWZpUnUwdjVsTy0tZnRoZFpaYV90SnB6QmJQaDFlY0ZfM0tTdmVLaWFrdDB6Zl9Da3ZfRzRJNUV6Zkd0QVZSbkVlbjJDNy05eW04NG5qNm5qMlJoVEdDaTBiQkRYb0NYc09pUnR5S2hkR1l2SFhVQmt3RHc?oc=5"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMGJTR2FpZGZ0dEE4OE9HdE1FMHpoRUVHellzeGc5MkxreDVzUUJ0Sm5IS2wyVEFzQkRCOUZOeWo5YUYyRjVfSzVycFd3M0h0TExMdURseEkwd3BaT08wRzk0VnVHcFhKZmZ0aExMazhFbndmZ1hPVWgycVZaYXN4RVA2N25id2J1QVZGZ19XVGh2S1BHeTdBcHc2Q18xRFZRT1ZTMW5oLW5scl82MTlhaXMzbGZ5OW9rOElybU1RR25xdGxLUk04NzlmZmZjOHgydXhrQTdRVTFmMUJRQlRyYU9n?oc=5"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQWnlTajNSZmR0SjFJS0NmUnhXQzl2MlR2bEF0eVdGVUtwdVRHZFRwbmR0Zzl5SE9QaUJCNlo5cWU2d3ZTQkJOemFtUXFZbDQ1TVRDT0llOGZFRG1hWm9LUVRkaGxzTmJUS205RHVXV0tOcnU1SndqX1VQc0ZUWmlhVkhkZDVkQmVUU2Q2YndhX01pel9SeWR5dHEwM2xuQVU3ZzAyNkt4ZzBPU1dwSTVuMDUzZ0dINnB3YnJuR1dzcTRjNDE3OTh6djlGYVRSVzliUkM3X1k5NmRXeVBySUQ3MjJhZTVXZ1V4VFpaOUJuMFJSRkhpT0gwb0kzV1BhQldLc2syRXdPZ05fazFxSXFhTUhNQVh5WFQwUU1mVDM5MEg?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -2427,6 +2536,10 @@
     {
      "source": "Dnes.bg",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2UzQ3ZadEQ5eEFCcC00QmxmcjdTb0RKMWptQl9xR1lIaU9IUjNKVjBVUE1lTG5RZVVnMmxkbXVYUmUycEhqNVRBVlJNYkpIYmJNRVdSS1BnXzAtOEgzU0Foa2EtMTRUQWMyTXlQal9YLTZLdHFzRFEwU1I2S2RDREtsNjVfOGlIaVR3YWVkUF9zb1E4aGMw?oc=5"
+    },
+    {
+     "source": "Клуб 'Z'",
+     "url": "https://clubz.bg/183264"
     }
    ],
    "img_tried": true,
@@ -3196,6 +3309,10 @@
     {
      "source": "Dnes.bg",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalZrWGdLdFdPRmJQMl9YbFNqdVZTdGxnQnhKTWRQdG1Qd3lfZWp5dS1HTElYR0ZIQkVhVi1LZWZzTUJFZVEyYmY4aTJ0cUdyb3NGMWJpWGZEQU1xdEVUUXdTZEJZWnhDc2JmRTZoLU5XWXN6V1FQV2xZYzZLUkk1RDdjeUdPZkcwTXZnSmZnUnRvbWlRSml3ZzBkYlVpNnBJcnpzc0NB?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnhDRERiSk1FdEp1eXdDN2tBclpQLWpxTVJTM3dWOWpoNkFWajZZUzkxMjFTVkhSYkxPMEtMY0t2bUFxMnQ5TTlxeHliMW1ubjZvdkFCUHNSTkxBbXJGZWJVYnlXRkw3V1JaVTlxakF0T19KaWdnTWt2M3BQellPRUt0TkVENmlmR1FQMTZiVFFwUWkyMWdWM3lhc3BsbkJ4SzRKd3FEU0RKOGQwZDdYU1NuLXItUUNlWi1vcGF4Qlg?oc=5"
     }
    ],
    "img_tried": true,
@@ -10494,92 +10611,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "50e55129f9ca",
-   "lang": "ro",
-   "title": "Americanii pregătesc o fabrică de roboți maritimi în România, cu până la 250 de angajați în Portul Constanța",
-   "titles": {
-    "ro": "Americanii pregătesc o fabrică de roboți maritimi în România, cu până la 250 de angajați în Portul Constanța"
-   },
-   "summary": "Constanța ar putea deveni un centru european de producție și export al sistemelor maritime autonome, în urma unui parteneriat între administrația portuară și ...",
-   "url": "https://jurnaluldearges.ro/americanii-pregatesc-o-fabrica-de-roboti-maritimi-in-romania-cu-pana-la-250-de-angajati-in-portul-constanta-482282/",
-   "source": "Jurnalul de Arges",
-   "published": "2026-12-10T16:00:00Z",
-   "fetched": "2026-12-11T07:56:48Z",
-   "image": "https://jurnaluldearges.ro/wp-content/uploads/2019/04/portul-constanta.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "România Liberă",
-     "url": "https://romanialibera.ro/la-zi/prima-fabrica-de-drone-maritime-fara-pilot-din-romania-va-fi-construita-la-constanta/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "64b0a891e7bd",
-   "lang": "bg",
-   "title": "Радев и Никулеску ще обсъдят сигурността в Черно море в Гюргево",
-   "titles": {
-    "bg": "Радев и Никулеску ще обсъдят сигурността в Черно море в Гюргево"
-   },
-   "summary": "Румен Радев ще се срещне с румънския премиер Лука Никулеску на 14 декември в Гюргево. Двамата ще обсъдят сигурността и свързаността.",
-   "url": "https://paragraf.bg/radev-i-nikulesku-shte-obsadyat-sigurnostta-v-cherno-more-v-gyurgevo/",
-   "source": "paragraf",
-   "published": "2026-12-10T15:55:00Z",
-   "fetched": "2026-12-11T13:48:48Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1796990150180776.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8zcjvUrqc3D1cc3gEc932Q&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "83bcecde249b",
-   "lang": "bg",
-   "title": "ООН: Няма политическа воля за зърнен коридор в Черно море",
-   "titles": {
-    "bg": "ООН: Няма политическа воля за зърнен коридор в Черно море"
-   },
-   "summary": "Създаването на механизъм, който да позволи транзита на зърно през Черно море, „не е ракетна наука“ и „може да се направи бързо, но все още няма политическа воля за това“, заяви Жорже Морейра да Силва, ...",
-   "url": "https://duma.bg/oon-nyama-politicheska-volya-za-zarnen-koridor-v-cherno-more-n331269",
-   "source": "ДУМА",
-   "published": "2026-12-10T14:40:00Z",
-   "fetched": "2026-12-11T11:42:49Z",
-   "image": "https://duma.bg/images/2026/12/148127.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.T7N0jzDhIKpmy7h5R410tw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "www.24chasa.bg",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4UkEtQUJBb2lkbzlkYUtrdlJvX0M3cWFMdUtZQmlKcGRtN192bDB6ZGRBMEZuLWdiT3NMaWc3aVJUTFZXZTJnTkppVEJZLVVnallmd3VxYXFhejhXMU5PTldQQQ?oc=5"
-    },
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24087004"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
