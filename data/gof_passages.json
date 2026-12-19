@@ -4570,6 +4570,15 @@
    "name": "SAANA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-19T08:49:45Z",
+   "dir": "in",
+   "mmsi": "352004616",
+   "imo": "9399480",
+   "name": "LLEVANT",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
