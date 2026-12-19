@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T17:15:16Z",
+ "updated": "2026-12-19T17:41:29Z",
  "items": [
+  {
+   "id": "153519d79547",
+   "lang": "bg",
+   "title": "ЕС осъди Русия за атаките срещу търговски кораби в Черно море: Застрашена е сигурността на цяла Европа",
+   "titles": {
+    "bg": "ЕС осъди Русия за атаките срещу търговски кораби в Черно море: Застрашена е сигурността на цяла Европа"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUYzLUNxVEhPTDRPSDkwdG0zVjhrRWlvLWdXOWR5SlFEMDZndUljMEs3cTYxaXBBLW9SUXNWYWhlaTN1TGhlRW84X1hkUW53OU5naVpQZmNtNTV0anJqX3VpSUJmVVQ0b3oxYjBmeUljQnlyUFdnUG5ULTFINzNDcmc3UTNXcGNKQklxaUJJR0FqSGF5WnlYaEhiNkJDRnBjLTRmMHBRMkdhZ1ZzVnh6ZzRiak0tdTBsRExUWUlJcXpKNnVt?oc=5",
+   "source": "БГНЕС",
+   "published": "2026-12-19T17:12:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "180af790020e",
    "lang": "en",
@@ -89,7 +111,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Blitz.bg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGM1UzB5MkFvNXIzc2NRVjdNQmVaZzBhVkptZl9hLVpiNG1tamozaHRTLWJlWWd0am8wa1JhZFpZV3lVbHlZNjg4cDZGbGdybFMxQWM2Vjl3c1pJZUFULWhnYjBCS3lTd0Frb3NVbV9LNjVfeFdncWRQRGdJcVQxbHNtWjhMY1I2TUxacXA1bUVXVG9LY05QMlF0Y0Y5S3BCRXpXYXIyRnBtdWRXTEl1TkxUcw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -140,6 +167,28 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXNfNm5kdjZrRk5IaXpyMkwyRXpyZXYzSl9abW9nY3I3NDMtem5Ga1pwWVBrWUdTT1BGeXkwR0I2ZWI5WGlsZnpDTnAwY19aaFJOZFBGRk9kaHlQWjNKb2phaGwzeEg4ZUZjalFldVMxUEFPSk80TEMyM3ZJQVBPTWd3UlB6b0VoWElHb1lrbm9PdGVGbFFlNTJUNmthdFdZU1R2NnFJNkxmOHczS1RFT3d4TFoxeGxvZHlHNHQxb053ZEpuQWozYUh6N1RHSEF5Z2fSAdcBQVVfeXFMTkNTdU1naTRWYktuZVJZQ3VzazdGVmNqVWJyZnZZRGNkdXRybEVCYWFCWlBoUUJGLV83WFctYjBqS1lKdWpDNU5yWWhqQ0lnQk9IaVY3RzhPYVdaNEhOVHlpeFFnUDhESS1DRmU2QUlXbXgwbi1IUTNpdjZZVHk5dElyV1N1MUZMMFdPamRWYzhtdThtbGtmYU9hUkpUaTdqRkRuYXAwUDVfMjB3Y3hYV19IbHFCcXRPNFpDMUN3YjRmM0R1OWZ6NnVNdnVzX3RHUHByY2gzR3M?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "e234048d7177",
+   "lang": "bg",
+   "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
+   "titles": {
+    "bg": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VQUtWTk1DNzlfMEo1MzExWFVkRVBtaDlXTDZlMTExQ0o5MnM4ZkpCdmt0TzgySXJwQkxvR3o5dHZuYXZBcDR4S3NKVzFQUQ?oc=5",
+   "source": "Флагман.Бг",
+   "published": "2026-12-19T15:32:25Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -213,6 +262,67 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ee4ed316e88c",
+   "lang": "en",
+   "title": "Romania blames Russia for Black Sea ship strikes",
+   "titles": {
+    "en": "Romania blames Russia for Black Sea ship strikes"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmVrdGs4WDUwQnJDYk5jNUtDZFBWN25EOWdTa1c1RGJyNXVMS3hqVVo2eThNbTN3OE1wVlVoaV9PYVNrYmRlQnBIOEZqb19jMUZIMHp3cXhQcFp2T29leUNwNG9Zd1BHLTl3Z254OEx5cjBMU3o2Z1UtOC1QNlA5b0VZMHZXWjgtdTY1bF82TTU0THhvejFITA?oc=5",
+   "source": "Breakingthenews.net",
+   "published": "2026-12-19T14:28:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "802bc3147804",
+   "lang": "en",
+   "title": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely",
+   "titles": {
+    "en": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTUN2TERXSGJBMjRuWnpuS3VRSUJrYWs5a0FhZjNfa1dCRUJNdGZ6UVBEV0ZKWVpsR2ZDeC1JT1ZseGNwYlJBdFJfWmR0WnlwT1pRYld2blVxVmdzc0dISWtVbXQ5S2N0eFdyekdJZW5YQTMtVi11cUlBVTZKcEI2NTZ6ZUhiQU5CMnhnc0kxTjhjdnpXZy1zNk54dXpSdHZERW1STGlXVUtfUDZsNmV5QTBOdm1FdEpTeXdoUmthakRTTWdWOThsbk9vSkRGMlAtNGg1RnlPaXdhNmo3S3BhZEI4SGlCU0M5dnI4YmV1amplMWpoU28xZ3NGeU1ZRk4tZTl1dE1nbHB2elp3U2Z3MWVPWi1aa2pUZGRBT1p1YVpMRTg?oc=5",
+   "source": "Dailyhunt",
+   "published": "2026-12-19T13:58:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0NpZkJ2aG1oUlNpS3dNaHpwYXRaV1p0ZlBqdXBjbW5aVW5raTA4cTBnNnk2NU05NDhSZ0lUYVduV0FRMjlPY0VzV01acjNjWWNoU1hLak9qU01Yb2VuV0g3OG1OODRzMS0ydmtkbWtmbnVZLVYtRHZBSDdaQm9JaktjOGlrZllIMWxfLUl2cDlhNk5GRDdJVlRxZEIteHAtT1RyTmFDbjR6bUFjelBtYk1GQXlVdXVkWGI3aW0wd0c4WUZnR3Z5T29zb0tSYkk4emoxZzlmT2RvS3PSAeABQVVfeXFMT2paTkt4TGZ6VHJPOXU5Nk5wdDhRc1VxLUZnU3ZqSWF6UWhHdWwzeGpJdDF0U3ZZRmJRdE16OWxMUktyRFdwMzNvaEtqTURQb256dnl6TzliOFRKTDRCdXVuNFhqUVZRWlNoREo4QkNUYzlGYUduamFYZ1ptUHJmdFhVSk9fU3RHQV9oUFRtUjN5M3oyS3JrRGRQMm9MbGZ0b09QemR3dWJnNWl6RzkwTG9lYmlWOWVuTUVKdGJjQUJycmdzbVlpZ3VxTFN6YURVMFJvZUhheDdwTGw3SVRPalU?oc=5"
+    },
+    {
+     "source": "The Tribune",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb1dTNFpIeFVHTzZJNDY2WG5BNTVqbTE0MVhneUJsbXJlSU5yYkotMUlNTG1TOFdhME8wUWxCeG1aUEhNYkRSVUpqSTRaVS1ZZWUxbWhpMUdaR0YtS1QwQ0dfTXU1UjVpNURONUF2MXEzTHBfX1FnZXhJbHI4dnJHanFkcW84WlM4dktKWU5rSzBBaFdJRXUzbVVEbjFnUVNrb1ZWNUNMRzc2OENUaHlaY1k5R0VQdXp2azVXa1BJTVJLYVc2U3ktOHA0aWzSAdABQVVfeXFMTktlWTFfOHNPeHJwV2I2Mi1YZExpdWpDU0ZvQXlSU3M5N2xfdmd2bjlHWFJDelhXSEl4Sk8xbXF6RG5oWUZ2NXVFNFRwbkQzUHpldnJxSUE0bUc3OVU5VFdzSXhNRWVkaUtsZm9DWVlfMzZ4QTR3LU1ad1ppM1lRY05NYlpEdkFGLUE4SUV1ZHhZTExUNHdMV2xENnA3QUY2OG1tZ3VvQlpROHVKc0FBQUNQTW42TFdHa2RNLURhYmxBN2VfaGp4bzZkdjRESGV6OA?oc=5"
+    },
+    {
+     "source": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5"
+    },
+    {
+     "source": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -691,63 +801,6 @@
    "img_checked": true
   },
   {
-   "id": "da5a4918fd4c",
-   "lang": "en",
-   "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated",
-   "titles": {
-    "en": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
-   },
-   "summary": "A Panama-flagged tanker carrying two Indian sailors was targeted in a drone attack in the Black Sea on December 18. The crew abandoned the vessel, and the two Indian seafarers were evacuated to ...",
-   "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574",
-   "source": "thedailyjagran.com",
-   "published": "2026-12-19T08:26:00Z",
-   "fetched": "2026-12-19T17:10:59Z",
-   "image": "https://images.thedailyjagran.com/images/2026/12/19/template/image/Panama-1797696856161.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EHKyFSPD-ir3vuIz7sZ04g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
-    },
-    {
-     "source": "The Indian EYE",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM3ZQRzluZXI4WV91bHJvTGZyR1I3MzYyNFVBbWdPd1pIS01reHYwVWtNVFRLWFZFR2xINlpWTzVZU0Q4WDZud1hkaTNiZUVwVFREbVhpdWdLV3JRY1pjQVpUbDBtYUcwbWxaNFg1X1NkNTBEaGctbWU3V1RaUDZKOWdJd2NMRjg1N0pHUHRSNlFBekdCR3d0VzZHdEdwWDFLOE5OUGhjZlhqQXB3aEgxSmpWOVVQbzUxYkpMLWRJRTgwNnBBVHFoeHZJQXpxcnE0SXc?oc=5"
-    },
-    {
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaXRGWElvNFhWc2o0RnBLemF0LUczcHFRODZERXJ3QWxYb0RCVjBNN2ZHeVVRWTk3SEpYbENWSERhNHhpVDBNcm1jRnpkd3BsUFo4RUQwYXB4bXQwbEdBazJTX3VHYTRzNDdFRU80SGNxX3BDVjNEMDB6UFhFODVNS0lTVHR5NDRuMzRzX3o0RjZjODdnRmtnX1NmOU8tVExVekJhSF9iZERwNzdoMXhTZDRtaDNpYUtNSWtWbWZ2QjRQaW81ZlBYT2xpX3ZlaVFlUzV4enZiQzhadzVUd0JwR1FWYmVIQjMyNmxOcnBtQXg5N1p0aEHSAfsBQVVfeXFMTjJaeFM0MWRGYWljRnZINHpNaXNMRUctLVpIUzRKMGE4ZFFvNnl6ZHZrMDRONmNSSkNacFBNZzF4ZjF3NXZoUnhiekNKYWd4b0NnQmNPTzhERWx4NVR5dDg0NXRXOURVRFV3WFdRN2cyZ01PZGh3ZWF2dXJDdHBvX0dPbVpNeGdmY3NKU25XbW5IeTJaS1JDOW1MTU8tdWd0cGt1ZHkycTdFbnI4SVEyNGlUaFZHSDM1ZG5TWUFGRlV0ZGdVLXVqOVE4XzZBZlNOQjVUZWgyZ0NJMnNDU0tvUHhZN0RHWWlBLUpwQjFUVzNTd2M5bl9JOEphWW8?oc=5"
-    },
-    {
-     "source": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDZZWXNQNWlsUlJCY0dOVXdCYnN3MC1RN3ZBbzhyb3lDQndtdzR5S3g3VHhieXFnLTd0MFZDSUhsSFkyQ2dIaG1aRU5wZ2szVHJ1VFBGNlRoeEFTUTJHM25VdWNCTXkxcUR2OThhaDM1bjNqX2VjWFZuQUhPUVM2VzhIYkUteUt0cDlleDlHZFdmN0VqTmRyVUszWDM2QmRlZ1ptZjZaVE43Mi1JMDhleHRpY09CTmRFbnBJSGR2THRtaS1R0gHSAUFVX3lxTE9UdmNZMmZhT0hXeFp3UjRXaTV1Qlp4bnFTNG5hNzBlR3VPOXN5dENVT0d0d1pVdkxNOXJSUGQ0Y08xTzdndmdSVTdRMkhMZmU3M1JOUnQ3bzJkNlVQZkRmRE9aV2ZSd1E4cldmT29yemt1Q0NvSXNCN0tfQnF3QUIzcGUwRktfN0RLenkzeHBzXzBuSFd1TVVLWTBCX3dQV29IWTdNN3NER2NFOVprYmQyd0RtYTJzV1JUa0UwdVhhYUZnSXhDM0tJRFNWMGhUblZ4UQ?oc=5"
-    },
-    {
-     "source": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDZqZmhHdDVsNE1pWWZJU3JKejk3MG1xaU9wbXdsTDQ4NHF4X0pZbi1GRmhRYzVBenBLd3ZoTXV0dExmak5PTFZrLUZ3RjVlSFRveU5wVFMyV2MwNUNSa2RXTmsteWgtczAyUTFad1FrY0Etd1czWTBqbm1pMW1hMi1HMjBORE5ZYXF1emVkNFFkSEROYUd1bm8xYW53UktnVm1TQUx3aVZRMmR6ZEtVcWgxTGTSAbwBQVVfeXFMTmtwU1lNdEtNSXJ0S1dTWmczU3FzUzZ0VkplRlFwZXd1TEZpS3NYbm5LX3pLRkhqdTlxYUZIMzdfQjJrWTd3QW9WdkJ5TW9CSW9xcXVnajJMVVIyZm04eE5QMTdkYlN3SUl3WlNYOFh4cVp6akJkcm0tbkVxVTBGcjFVMGFhdlY3b3I3aV95S3BVX05mWDdPZ1pkZmxpSWRlVE0tb1hrbG1yRm9JRUNIdC11WWpEdFR1UnhLdko?oc=5"
-    },
-    {
-     "source": "DNA India",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMzJFUVB5djEzSXNLM2YzSjh2NWlIZVZnaE9NSVZteU80Z3N6UktYX2hnLUhyUzhDM1lJMDJCdGd5QlI5MXBtZzNqZlVuVGVxX2lxb3ItczVKUmlBeElHZnVkel9QYnczVHI3eVpUeDB3MTYxMi15aG8zZnItb2YxdnJvODBaSDJYc2FUV2g4SkQ2WFoxV3k3RFY5bV9NMWZIRHZhc3BDcHZpWThVdEhROGx4SWM2Rmd5YmJpS2l2Y9IBxAFBVV95cUxOY2phU2g3Z19EU1RPcnBmZjNNbHI5cllJZld6NVFManppWGlvMk1MVERUelprRUYwd2t6YU9qWnVLVHpiX2luSUkxd3FqVDA5LVdaMGYtRWhMZ2dkR0NwUWRmakhyaXVJeHd0X1l0dTVFN0V5UWprYThMQmRHODhUX1RLZ0VJWWY5ajBGY2xwMm9nYmdYYkxuWDZaT2FOZmNQMVRPV0FkNFYzcEs3QjBmZS1QQ0VrTnRBTlZwT3AtLTc4aVlT?oc=5"
-    },
-    {
-     "source": "The Daily Jagran",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnZ5Y0xMRm9DUDhvZTU2cVFNUFM5R0VzT185U3FGQXE0OHd6dk1XTHVJeEwtMUxSTUtsb2pETG9Sby10WFNwSTZRWi1wT3N2R3k5Z25DMncxLTZtbUc3V2hibkc0TzFqMVFTVjJ6YnFfT0JYdVplZk9pU2x3TlBoVUtnS2lnTjNEMnNmb1g5ekdQQ1NLTGl3TnVNMlp6VlpZS1pKU2MwSEZMYnFtWUxPRUptNGJwRXhmdTljX09ZUHk3SzFvM1Q2STlIcWVMWnI0Z3lkdjVvODQ5a25p0gHjAUFVX3lxTE5aRTZLSjFac1o2dnJscDFaYzJmc1JFQTY1Y1Npa1BGdE5YRHRlVW1sSk9WT2VqUmFuVlpRZTRKbnZrSU9XNlVFSGZhWUdjTjlFMTdsY0hJZWtXZUxfdklEbXJNUXhRMTh1VjNQaG04RjBqejl6TS1Jand4cW9PRlBVOGFxYlQ1UEJwNkoySUQ5MUx0RUh5NTRoVmM3S2pxRW5hRllTRmh6ckY2M0wxbFM2a2NnSmJ4ZTlwZlNaZGhfSWJxanJZT0NMZ1JsemxFNlNuQUtLOWI4MVpVVE5lNWkwU0lF?oc=5"
-    },
-    {
-     "source": "ABP Live English",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5lN2FtQlJXOTItVFpFbXZDeTZJWHFtU0t6cUMzeWh4MjU0bW4yaElnX2VGTUsxV2ZMdHFkTElEN3dzUFZQUFJ2eUlkaFIwSTdmaVpldVRoMmM2c0tGaUlRLVBSMHNIdWUyQnZNQ25JOUd5SG1PQ2o2MWl1UjNJaGJPUzlDVkFHZmtyaVJ5aFptMVZ2bUtjOUhISmZkbW9CZ09nYkNzNWhKVFVRTTA1ejdYZGpQUU1BbDlGYkVuRHhaOHlGQXh30gHMAUFVX3lxTFBxSVRnc2JsNHBWQmhWX04xdVVDajRNckdDRHMyNXc5VUJoVWs4a2VEX19YRjlvclZpb0hxejJVM2dsMVNlenJjRXZJVG1jdnlSSUlyQ0Y2RU1tNHM2N1k2bzJ0ZE1xYlBZNENFbTBiYWNORkQyT1dXOEM2c1M3X2ZmMkE0ZGYxOG1DSnJfSjhMRzFqM3ItMFpocVZqRFhvSHFOVUE1Xy1VOUhOQWlDYy1CMnkyRU12QlE4ajhaX3JOVjg3NzVUaDFPUG5tXw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "c6d351db4abb",
    "lang": "en",
    "title": "EU mobilises €70 million in additional Black Sea rescue funding",
@@ -914,30 +967,6 @@
    "img_checked": true
   },
   {
-   "id": "e695e2020e13",
-   "lang": "en",
-   "title": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
-   "titles": {
-    "en": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters"
-   },
-   "summary": "A Romanian F-16 fighter jet shot ‌down a drone in the country’s airspace over the Black Sea, as the country blamed Russia for attacking shipping in the waterway. Romania’s president accused Russia of ...",
-   "url": "https://www.telegraph.co.uk/world-news/2026/12/19/fighter-jets-shoot-down-russian-drones-attacking-cargo-ship/",
-   "source": "The Telegraph",
-   "published": "2026-12-19T08:02:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/19/TELEMMGLPICT000515665244_17976955248570_trans_NvBQzQNjv4BqyoS_LKYdJwLiu6zDiKC-kqA7XnyAa7h0BY1qE0kp2IU.jpeg?impolicy=OG-Standard",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.pm7QQ3rwwQ8FIsGFFYjkiA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "2124c2604802",
    "lang": "bg",
    "title": "Румънски изтребители свалиха дрон над Черно море",
@@ -990,6 +1019,62 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5a8cef373d77",
+   "lang": "en",
+   "title": "Panama-flagged tanker carrying 2 Indians targeted in Black Sea, govt says ‘monitoring situation closely’",
+   "titles": {
+    "en": "Panama-flagged tanker carrying 2 Indians targeted in Black Sea, govt says ‘monitoring situation closely’"
+   },
+   "summary": "The vessel was subsequently abandoned, but both Indian seafarers escaped without injuries and were evacuated to Romania, Sonowal said in a post on X. | India News ...",
+   "url": "https://www.hindustantimes.com/india-news/panamaflagged-tanker-carrying-2-indians-targeted-in-black-sea-govt-says-monitoring-situation-closely-101797689949212.html",
+   "source": "Hindustan Times",
+   "published": "2026-12-19T07:41:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "https://images.thedailyjagran.com/images/2026/12/19/template/image/Panama-1797696856161.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xtRuvLkYIolLQuIdOA7IsA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "thedailyjagran.com",
+     "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574"
+    },
+    {
+     "source": "ABP News",
+     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
+    },
+    {
+     "source": "The Indian EYE",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM3ZQRzluZXI4WV91bHJvTGZyR1I3MzYyNFVBbWdPd1pIS01reHYwVWtNVFRLWFZFR2xINlpWTzVZU0Q4WDZud1hkaTNiZUVwVFREbVhpdWdLV3JRY1pjQVpUbDBtYUcwbWxaNFg1X1NkNTBEaGctbWU3V1RaUDZKOWdJd2NMRjg1N0pHUHRSNlFBekdCR3d0VzZHdEdwWDFLOE5OUGhjZlhqQXB3aEgxSmpWOVVQbzUxYkpMLWRJRTgwNnBBVHFoeHZJQXpxcnE0SXc?oc=5"
+    },
+    {
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaXRGWElvNFhWc2o0RnBLemF0LUczcHFRODZERXJ3QWxYb0RCVjBNN2ZHeVVRWTk3SEpYbENWSERhNHhpVDBNcm1jRnpkd3BsUFo4RUQwYXB4bXQwbEdBazJTX3VHYTRzNDdFRU80SGNxX3BDVjNEMDB6UFhFODVNS0lTVHR5NDRuMzRzX3o0RjZjODdnRmtnX1NmOU8tVExVekJhSF9iZERwNzdoMXhTZDRtaDNpYUtNSWtWbWZ2QjRQaW81ZlBYT2xpX3ZlaVFlUzV4enZiQzhadzVUd0JwR1FWYmVIQjMyNmxOcnBtQXg5N1p0aEHSAfsBQVVfeXFMTjJaeFM0MWRGYWljRnZINHpNaXNMRUctLVpIUzRKMGE4ZFFvNnl6ZHZrMDRONmNSSkNacFBNZzF4ZjF3NXZoUnhiekNKYWd4b0NnQmNPTzhERWx4NVR5dDg0NXRXOURVRFV3WFdRN2cyZ01PZGh3ZWF2dXJDdHBvX0dPbVpNeGdmY3NKU25XbW5IeTJaS1JDOW1MTU8tdWd0cGt1ZHkycTdFbnI4SVEyNGlUaFZHSDM1ZG5TWUFGRlV0ZGdVLXVqOVE4XzZBZlNOQjVUZWgyZ0NJMnNDU0tvUHhZN0RHWWlBLUpwQjFUVzNTd2M5bl9JOEphWW8?oc=5"
+    },
+    {
+     "source": "The New Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDZZWXNQNWlsUlJCY0dOVXdCYnN3MC1RN3ZBbzhyb3lDQndtdzR5S3g3VHhieXFnLTd0MFZDSUhsSFkyQ2dIaG1aRU5wZ2szVHJ1VFBGNlRoeEFTUTJHM25VdWNCTXkxcUR2OThhaDM1bjNqX2VjWFZuQUhPUVM2VzhIYkUteUt0cDlleDlHZFdmN0VqTmRyVUszWDM2QmRlZ1ptZjZaVE43Mi1JMDhleHRpY09CTmRFbnBJSGR2THRtaS1R0gHSAUFVX3lxTE9UdmNZMmZhT0hXeFp3UjRXaTV1Qlp4bnFTNG5hNzBlR3VPOXN5dENVT0d0d1pVdkxNOXJSUGQ0Y08xTzdndmdSVTdRMkhMZmU3M1JOUnQ3bzJkNlVQZkRmRE9aV2ZSd1E4cldmT29yemt1Q0NvSXNCN0tfQnF3QUIzcGUwRktfN0RLenkzeHBzXzBuSFd1TVVLWTBCX3dQV29IWTdNN3NER2NFOVprYmQyd0RtYTJzV1JUa0UwdVhhYUZnSXhDM0tJRFNWMGhUblZ4UQ?oc=5"
+    },
+    {
+     "source": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDZqZmhHdDVsNE1pWWZJU3JKejk3MG1xaU9wbXdsTDQ4NHF4X0pZbi1GRmhRYzVBenBLd3ZoTXV0dExmak5PTFZrLUZ3RjVlSFRveU5wVFMyV2MwNUNSa2RXTmsteWgtczAyUTFad1FrY0Etd1czWTBqbm1pMW1hMi1HMjBORE5ZYXF1emVkNFFkSEROYUd1bm8xYW53UktnVm1TQUx3aVZRMmR6ZEtVcWgxTGTSAbwBQVVfeXFMTmtwU1lNdEtNSXJ0S1dTWmczU3FzUzZ0VkplRlFwZXd1TEZpS3NYbm5LX3pLRkhqdTlxYUZIMzdfQjJrWTd3QW9WdkJ5TW9CSW9xcXVnajJMVVIyZm04eE5QMTdkYlN3SUl3WlNYOFh4cVp6akJkcm0tbkVxVTBGcjFVMGFhdlY3b3I3aV95S3BVX05mWDdPZ1pkZmxpSWRlVE0tb1hrbG1yRm9JRUNIdC11WWpEdFR1UnhLdko?oc=5"
+    },
+    {
+     "source": "DNA India",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMzJFUVB5djEzSXNLM2YzSjh2NWlIZVZnaE9NSVZteU80Z3N6UktYX2hnLUhyUzhDM1lJMDJCdGd5QlI5MXBtZzNqZlVuVGVxX2lxb3ItczVKUmlBeElHZnVkel9QYnczVHI3eVpUeDB3MTYxMi15aG8zZnItb2YxdnJvODBaSDJYc2FUV2g4SkQ2WFoxV3k3RFY5bV9NMWZIRHZhc3BDcHZpWThVdEhROGx4SWM2Rmd5YmJpS2l2Y9IBxAFBVV95cUxOY2phU2g3Z19EU1RPcnBmZjNNbHI5cllJZld6NVFManppWGlvMk1MVERUelprRUYwd2t6YU9qWnVLVHpiX2luSUkxd3FqVDA5LVdaMGYtRWhMZ2dkR0NwUWRmakhyaXVJeHd0X1l0dTVFN0V5UWprYThMQmRHODhUX1RLZ0VJWWY5ajBGY2xwMm9nYmdYYkxuWDZaT2FOZmNQMVRPV0FkNFYzcEs3QjBmZS1QQ0VrTnRBTlZwT3AtLTc4aVlT?oc=5"
+    },
+    {
+     "source": "The Daily Jagran",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnZ5Y0xMRm9DUDhvZTU2cVFNUFM5R0VzT185U3FGQXE0OHd6dk1XTHVJeEwtMUxSTUtsb2pETG9Sby10WFNwSTZRWi1wT3N2R3k5Z25DMncxLTZtbUc3V2hibkc0TzFqMVFTVjJ6YnFfT0JYdVplZk9pU2x3TlBoVUtnS2lnTjNEMnNmb1g5ekdQQ1NLTGl3TnVNMlp6VlpZS1pKU2MwSEZMYnFtWUxPRUptNGJwRXhmdTljX09ZUHk3SzFvM1Q2STlIcWVMWnI0Z3lkdjVvODQ5a25p0gHjAUFVX3lxTE5aRTZLSjFac1o2dnJscDFaYzJmc1JFQTY1Y1Npa1BGdE5YRHRlVW1sSk9WT2VqUmFuVlpRZTRKbnZrSU9XNlVFSGZhWUdjTjlFMTdsY0hJZWtXZUxfdklEbXJNUXhRMTh1VjNQaG04RjBqejl6TS1Jand4cW9PRlBVOGFxYlQ1UEJwNkoySUQ5MUx0RUh5NTRoVmM3S2pxRW5hRllTRmh6ckY2M0wxbFM2a2NnSmJ4ZTlwZlNaZGhfSWJxanJZT0NMZ1JsemxFNlNuQUtLOWI4MVpVVE5lNWkwU0lF?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1189,6 +1274,10 @@
     {
      "source": "L'Unione Sarda",
      "url": "https://www.unionesarda.it/en/world/a-romanian-f-16-shoots-down-a-drone-over-the-black-sea-wsbtexd9"
+    },
+    {
+     "source": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4197102-romanian-f16s-shoot-down-drone-over-black-sea.html"
     }
    ],
    "img_tried": true,
@@ -1927,6 +2016,38 @@
    "img_checked": true
   },
   {
+   "id": "db22a2534614",
+   "lang": "en",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "titles": {
+    "en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+   },
+   "summary": "Romania has accused Russia of drone attacks on three cargo ships in Black Sea waters, escalating fears over maritime security near Ukraine.",
+   "url": "https://www.the-star.co.ke/news/world/2026-12-19-romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-countrys-waters",
+   "source": "The Star",
+   "published": "2026-12-18T22:20:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/19/TELEMMGLPICT000515665244_17976955248570_trans_NvBQzQNjv4BqyoS_LKYdJwLiu6zDiKC-kqA7XnyAa7h0BY1qE0kp2IU.jpeg?impolicy=OG-Standard",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5"
+    },
+    {
+     "source": "The Telegraph",
+     "url": "https://www.telegraph.co.uk/world-news/2026/12/19/fighter-jets-shoot-down-russian-drones-attacking-cargo-ship/"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "3c5108dedf7d",
    "lang": "en",
    "title": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says",
@@ -1973,6 +2094,29 @@
    "img_checked": true
   },
   {
+   "id": "2fb4ed02918a",
+   "lang": "ro",
+   "title": "Video \"Ne-au lovit din spate\". Mărturiile marinarilor care au trăit coșmarul atacurilor cu drone din Marea Neagră",
+   "titles": {
+    "ro": "Video \"Ne-au lovit din spate\". Mărturiile marinarilor care au trăit coșmarul atacurilor cu drone din Marea Neagră"
+   },
+   "summary": "România, tot mai aproape de linia pericolului! Trei nave comerciale au fost lovite ieri de drone, chiar în apele noastre teritoriale. Un marinar este în continuare de negăsit. Atacurile pun tot mai mu ...",
+   "url": "https://observatornews.ro/eveniment/neau-lovit-din-spate-marturiile-marinarilor-care-au-trait-cosmarul-atacurilor-cu-drone-din-marea-neagra-676192.html",
+   "source": "Observator News",
+   "published": "2026-12-18T21:15:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/19/a3MYdtQVAKe_3O.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.shH0hUOfUPM9KFQe3-dZFw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "269a7643d1c5",
    "lang": "ro",
    "title": "VIDEO Imagini dramatice din interiorul unei nave atacate cu o dronă lângă Sulina. Ce a rămas în urma atacului",
@@ -1994,6 +2138,28 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "67554d961d91",
+   "lang": "ro",
+   "title": "Ministrul Apărării a discutat cu omologul din Ţările de Jos despre securitatea la Marea Neagră",
+   "titles": {
+    "ro": "Ministrul Apărării a discutat cu omologul din Ţările de Jos despre securitatea la Marea Neagră"
+   },
+   "summary": "Ministrul Apărării Naţionale, Radu Oprea, a discutat sâmbătă cu viceprim-ministrul şi ministrul Apărării din Regatul Ţărilor de Jos, Dilan Yeşilgoz-Zegerius, despre situaţia de securitate la Marea Nea ...",
+   "url": "https://www.bursa.ro/ministrul-apararii-a-discutat-cu-omologul-din-tarile-de-jos-despre-securitatea-la-marea-neagra-65605163",
+   "source": "BURSA",
+   "published": "2026-12-18T21:03:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/615065.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ebUBHpgJ7-wNMRKhXVSW0g&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2135,6 +2301,10 @@
     {
      "source": "The Canadian Press on MSN",
      "url": "https://www.msn.com/en-ca/news/world/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/ar-AA2jV74C"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
     }
    ],
    "img_checked": true
@@ -2800,6 +2970,10 @@
     {
      "source": "Dnes.bg",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFNFdTNjNm1KWkJkUUZVSVlrT2RNU0pFN0hPZVFYbE03N05HMy1wSnY5OVJHQ2Jyb0VSNUZIcW1pdVV5dnN5Z083OHlXNUl3VlVQRjc3TjhIYTZzM1NldDVYUnFpdFk5cVgtdjNfNmpjSXZHM1lZV0FqTjRkbWZWbXdfLXZQdUxPVkRWbHN1aHROc0dUVEI5WUgtQmVuUE9IVUQ0ZnhZUEFyc1lSWElPOEZPcXVMUUhjcUdXNGR4dkU?oc=5"
+    },
+    {
+     "source": "plovdiv-press",
+     "url": "https://www.plovdiv-press.bg/2026/12/19/%d0%bf%d1%80%d0%b5%d0%b7%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d1%8a%d1%82-%d0%bd%d0%b0-%d1%80%d1%83%d0%bc%d1%8a%d0%bd%d0%b8%d1%8f-%d0%b4%d1%80%d0%be%d0%bd%d0%be%d0%b2%d0%b5%d1%82%d0%b5-%d1%83%d0%b4%d0%b0/571735/"
     }
    ],
    "img_tried": true,
@@ -9864,6 +10038,10 @@
     {
      "source": "The Standard-Speaker",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb08ybVAxb1N1N1oxTFdQOVRzWjRHZkFFQnl2eFFSN3BLdmgteEN1NkZCZ1dJX3NzQV9xNzJqdkdKc1B6R19CdzdKSlRDaDZFbzFRRmJzTFQ0TjM3dmllQTBRdzVsUmh3VWFxaTV3cXc5SjlDZWRfM1dYNy15NmlWZXNzSEJFdEVLV1lhMGxn?oc=5"
+    },
+    {
+     "source": "Associated Press News",
+     "url": "https://apnews.com/article/russia-ukraine-war-black-sea-drone-attack-syrians-ed809b39cd291358c6959a8eb4aa64a1"
     }
    ],
    "img_tried": true,
@@ -10539,6 +10717,37 @@
    "img_checked": true
   },
   {
+   "id": "fc342d90d846",
+   "lang": "bg",
+   "title": "Радев и Никулеску: Ударите по търговски кораби в Черно море застрашават сигурността и ...",
+   "titles": {
+    "bg": "Радев и Никулеску: Ударите по търговски кораби в Черно море застрашават сигурността и ..."
+   },
+   "summary": "Радев подчерта, че България и Румъния ще продължат да работят за по-бързото изграждане на Център за морска сигурност с поделено базиране между Констанца и Варна ...",
+   "url": "https://btvnovinite.bg/bulgaria/radev-i-nikulesku-udarite-po-targovski-korabi-v-cherno-more-zastrashavat-sigurnostta-i-ikonomikite-ni.html",
+   "source": "bTV Новините",
+   "published": "2026-12-14T08:25:00Z",
+   "fetched": "2026-12-19T17:37:10Z",
+   "image": "https://www.bing.com/th?id=ONUT.vTonyQHzMIWeJ1o24UkWCA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vTonyQHzMIWeJ1o24UkWCA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "constanta",
+    "varna"
+   ],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW83Rjc2WjNxMy1leFdIdUhmTUt3NXlwbERKeGN6Y2xRbGg1QTFBRXNqUDhjWHJiWWFPVzUwSUFWM1RsWlFmVmljeVNueEV4Rk4wVFJoa1ktWl9hSmFabUctMVlkc0gtellMS3NvYWFuMTA0SkgtYzE5U3RhRE9XVk11amtMeHh2NnF2b1JPcVc5bUhoTlBCUXlud1k1dWFDaDczMFRlTjFZUlRQWjA3VF92SnlwNGRQcDhRWEMwNDFwQQ?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3eb352f9cf0a",
    "lang": "bg",
    "title": "Русия удари четири кораба в Черно море",
@@ -10811,202 +11020,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "055e5835bd45",
-   "lang": "en",
-   "title": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
-   "titles": {
-    "en": "Three Turkish Freighters Hit by Drone Attacks in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZy13RUNzNlZwaF84MEFWR0x3di1SLU9nQUpycTlYTWhndXprNHhqeTk2VVZxUzd6NGhVWC1XMmtHemhKekprdjlRYUFpak1wVmJHSDE3Ym96VElIWjdIQkFhc2lON2FZRmJOOEpKZVRuSmNrOWVfdV9HcnNFOGdhNUhGUFJydGdWbmFyLWpLNlRpUmUtZ3phd0FpenpXZw?oc=5",
-   "source": "The Maritime Executive",
-   "published": "2026-12-14T03:44:00Z",
-   "fetched": "2026-12-14T11:00:07Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fb78fc183160",
-   "lang": "en",
-   "title": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats",
-   "titles": {
-    "en": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUnZPd1A3RGJpblhLNjZNZTM0eWwybl9jXzJfdmRYalZMN014cGdkdXlUR0ZzSkJKT2NFVXBPY2xvU2gyanZXUHBMMGZKcUhQa0NkZWR1aGxvQzR2eTIxMl9hdm9wY0hWZ0c5NnVOSEhFLWd5b09TNms0cWs5dmJvSUR3cXp0cW43NWxQbk9LZHdkMGlUcTJTMjdpa3EyVlFXeDVGbTRWQnk4UHlBNHQzWUlxS3dORUJxcHFNejd3MllQRHBxLUxDZEp1eFlKOTNSYndjcjRYUHA?oc=5",
-   "source": "The National",
-   "published": "2026-12-14T03:04:45Z",
-   "fetched": "2026-12-14T03:46:22Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "eca45b678a1b",
-   "lang": "en",
-   "title": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region",
-   "titles": {
-    "en": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region"
-   },
-   "summary": "Russia says it hit four cargo vessels in the Black Sea and a logistics hub in Ukraine's Dnipropetrovsk region.",
-   "url": "https://www.newsquawk.com/headlines/russia-says-it-hit-four-cargo-vessels-in-the-black-sea-and-a-logistics-hub-in-ukraines-dnipropetrovsk-region",
-   "source": "newsquawk",
-   "published": "2026-12-14T01:11:00Z",
-   "fetched": "2026-12-14T14:07:39Z",
-   "image": "https://www.newsquawk.com/assets/placeholder_images_for_news_by_category/Geopolitical/2.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ya5NEw61VbYDu_9cYyNKGQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Telegraph India",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0ZXVjBaRDZkdkRWQzkzVnhrRTM4bHR3YTVIWDBlVDFGekhYRkJlUDE5ZEQ5R3RZSmZMQU5veGRTM0FsckNFY1B4eHlOYmNwSTR4bVZRZGtGRkFPSXgzOEpqNnVUTFNQWk14TTU4ejBQSkVwckM0cDVVY0x2dEVpdWxtYlhOcjBRZkFXdG8yRjAwRXJveTRidDRhV1hwM2VSQm14R1BjTDEtbkNia2VwWGl0YWNvcjk5TFB0Z1pGdG5jNmZTd1lVSNIBzgFBVV95cUxQMjdYb2RVSHdrdW9lbTdrenJsODZIYWRTb0U4OVlHSE0zbnhpc1JTd1ZDVkxhQlVJMTZPOXhleVdQQzhoMXNHNVpQU0xLTGJEb0lJbUU1UEtMWkl6UGJSS19RWlNZTWtmbHQwcXJfLVlmelhBSmZHQ0I1THRFSmJBSVpmNklMd2hLR196MERlS0MxTHJQdGI5cVJSN003dGdVbDdlMVB6Xy1mdlYzZFJaVTIxQUlEZUNJUjI0U01weDVTMzZzbENDUHNiRm1UQQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5e91b9dadb15",
-   "lang": "bg",
-   "title": "Товарен кораб, поразен от дронове край руско пристанище, заседна край турско градче",
-   "titles": {
-    "bg": "Товарен кораб, поразен от дронове край руско пристанище, заседна край турско градче"
-   },
-   "summary": "Плавалият под камерунски флаг Lider Ilyas е ударен преди осем дни край Туапсе, а днес е забелязан в плитчините край Фъндъклъ ...",
-   "url": "https://dnes.dir.bg/svyat/tovaren-korab-porazen-ot-dronove-kray-rusko-pristanishte-zasedna-kray-tursko-gradche",
-   "source": "Dnes.dir.bg",
-   "published": "2026-12-13T23:16:00Z",
-   "fetched": "2026-12-14T16:46:39Z",
-   "image": "https://static.dir.bg/uploads/images/2026/12/14/3057494/800x480.jpg?_=1797264373",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.bXJRK0KW3qA4vhv-qLr-pw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "tuapse"
-   ],
-   "also": [
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmcxVVNnUGQzdjlXUl9Yck5xUkZ3NWo0OUNaSTA1bjdrM3NlNnRLUTJVR0tmOWFoRUl5cTBBUTNkN1p6MGtPbXp6ZDh1WW1EZW1PUTRNZEViN1BQX01oR1dZVU91aGtCUmVGYkcxYVdYYWFPUGRLVWZjaUd4SmhEekJ3X1d3YXBvMV9tOGhHUFN0NlNZNXdaeXdJd2I3N1J1VmxCaHNJMnpXS2FDTWNkZTVSaGh5eWNCMTRPbnNsdEF1dw?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW1VeWx1X0ZWbno3LUJRQmhtQlI0VU81U0ZEOTRMZEJOTnpXNExicmgwcXkzX1Z4TDdRczMxZU50aTd5VWRKVFJTM3BVMGlYaWlEVUVIRlp5dko0dXRHZG5nVlVmSVVmUmJ3V0pQMWFxaE52a3RkUVZrU3E4UnBpa2QzUXpkUlhueUVJT2RXb2RSUWNLM0JxOWRncEhPdUs5dV9pOU9nYnU?oc=5"
-    },
-    {
-     "source": "nova.bg",
-     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNX3VjUGFaZTZHcFpTdGF4OV8zWUpHVXFheWQ2YUlRd1doclo1dmk3R3N3RmZDeTVLV0lvaWJsX04yaFN5b2dIX3hhbUFUN3BKWEdSUndPbmxxUGRwelN5cC1sbHpPSzZtTE5jcmtMclQ4dkFGNG1kUHVzSVJ0UWxSVzRUOHAwQ29ZNlE1UjhCT2JoWWEtTE04MXFQZE11NUNpX240QTNDeWFKY29ULXlSdTdBaTVNdHA1eERjX05fWGJGWlBRN0xhRmUzWC12aGU1UGwwMWxXekNKeUg3dld0aVpGcVRXZ3ZyUDFZYTVOOVQxWUZuenZwcnRDV1hQT1ZzNWZBeXViNUdYdEVHTmYtcW9vMGlYZ1lyZThRamQ2TzJQWV9ZREFodjZ2MnBLTFVLY1RyRmpLemNTRUZ4bHo5YmZwY0RLSDJDT3NvVVJ5bUFjaUJhZkVob2dvSjZDN3ZVR1VMck5wWlRlLWdTZ29xSkYyS1RVV0NZLUUyUEhPc3JTZ1RfbW9jM2o5WnJLN0NsemtDdnpickNiT1pXZjdIbjRWelQ3dDhFZk1kajhrZzE2NDgxNFByek9JYV9NN2ZPbi11MnptZk5VNUVSRHF1dzZhNXZfQ3h3UE5kUmlsQjZKSDlWcm1yelpMQTVpUnJGYXdoT2dzQjlSZGdQQW1DQVpSME1xVTJQbFc4dkZteEJ1ZjJzYlJjUVA4elV2ZnVMWTJ0OHE2M291bFBQY3lQUTUtek9idw?oc=5"
-    },
-    {
-     "source": "Нова телевизия",
-     "url": "https://nova.bg/news/view/2026/12/14/562879/%D0%BF%D0%BE%D1%80%D0%B0%D0%B7%D0%B5%D0%BD-%D0%BE%D1%82-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1-%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%BD%D0%B0-%D0%BA%D1%80%D0%B0%D0%B9-%D0%B1%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%B5%D1%82%D0%B5-%D0%BD%D0%B0-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8"
-    },
-    {
-     "source": "Марица",
-     "url": "https://www.marica.bg/svqt/porazen-ot-dron-korab-zasedna-kray-trabzon-v-cherno-more"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5cdd3dc8bb52",
-   "lang": "en",
-   "title": "Russia says it struck 3 dry cargo ships off Odesa",
-   "titles": {
-    "en": "Russia says it struck 3 dry cargo ships off Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Uk9KOG5pUXFjSDNtVHk5eEpyMk9sT3czZDZHQ0hsMkwwOUlTUUhIZUVWc3hiRHhDLXpnaWlxLUVCNXNyT3lDTC1nRUlUczQwamN2ZWZHYlowV2MxQ1BndVhFVEU4ZWhGRkRuQlphRDNtcHVqRWtKVlRn?oc=5",
-   "source": "Envanter Medya",
-   "published": "2026-12-13T22:07:06Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Data Portuaria",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2t6RU4tbFMyNXZGc00zWmQzaHlzQkVmT1hfWWJGTWozaDVURHlkVzdjX0Z2UFRFRXRUU25PTDQ1V1hKUS14VkFGX0ZCZ1NZcDhaV3dKWHhxTGhQVklYODJqYkdZbUlvNFo1UkZHcTJ4bnJ2RTBjUkJFM1ZVb0x3eXRWWDd0OF9EdWFrZFNHay1tX0kyQjNTSlBobEM3OGNTRGJRaG5aV01jbmJyOHdEZk5Ya0g?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "c7e9f86a5c23",
-   "lang": "en",
-   "title": "Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends",
-   "titles": {
-    "en": "Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends"
-   },
-   "summary": "More than half of Russia’s seaborne crude exports in November involved EU-sanctioned vessels. The history of a tanker boarded by European naval forces reveals a shipping network that stretches from Russian oil terminals to Iran and China. On 1 December, Spanish naval personnel boarded SOUFIA 1…",
-   "url": "https://www.hellenicshippingnews.com/europe-is-targeting-russias-shadow-fleet-one-tanker-reveals-how-far-the-network-extends/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-13T22:00:50Z",
-   "fetched": "2026-12-13T22:18:17Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f75573cb2501",
-   "lang": "bg",
-   "title": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране ...",
-   "titles": {
-    "bg": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране ..."
-   },
-   "summary": "България и Румъния ускоряват изграждането на център за морска сигурност със споделено базиране между Констанца и Варна. Това съобщи премиерът Румен ...",
-   "url": "https://bntnews.bg/news/balgariya-i-rumaniya-uskoryavat-izgrazhdaneto-na-centar-za-morska-sigurnost-sas-spodeleno-bazirane-mezhdu-konstanca-i-varna-1427501news.html",
-   "source": "БНТ Новини",
-   "published": "2026-12-13T20:17:00Z",
-   "fetched": "2026-12-14T16:46:39Z",
-   "image": "https://bntnews.bg/f/news/b/1427/13b0c386ea673c7d1ad07202165e7415.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IsdRt3hiWQcvZDvHediPbw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta",
-    "varna"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
