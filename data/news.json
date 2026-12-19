@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T02:01:49Z",
+ "updated": "2026-12-19T02:54:11Z",
  "items": [
+  {
+   "id": "27d84c7254c7",
+   "lang": "en",
+   "title": "Moscow says Ukraine using Black Sea grain route for military cargo",
+   "titles": {
+    "en": "Moscow says Ukraine using Black Sea grain route for military cargo"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
+   "source": "Marine Link",
+   "published": "2026-12-19T02:09:54Z",
+   "fetched": "2026-12-19T02:50:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "01f2c62b171d",
    "lang": "en",
@@ -62,7 +84,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -594,6 +621,31 @@
    "img_checked": true
   },
   {
+   "id": "f9d3f8052ebe",
+   "lang": "bg",
+   "title": "Руските сили удариха кораб край Одеса, подстанции и локомотиви в Украйна",
+   "titles": {
+    "bg": "Руските сили удариха кораб край Одеса, подстанции и локомотиви в Украйна"
+   },
+   "summary": "През изминалата нощ руските въоръжени сили продължиха ударите с дронове по украинска транспортна и енергийна инфраструктура, както и по плавателни съдове, използвани в подкрепа на украинската армия, с ...",
+   "url": "https://budnaera.com/2026m/2026-12/26-12-19-3036c.html",
+   "source": "БУДНАЕРА",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-19T02:50:02Z",
+   "image": "https://www.budnaera.com/2026m/2026-12-pix/26-12-19-3036c.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.YgEjXhy37IdAgzj7ORWOIw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -1022,7 +1074,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Around Prague",
+     "url": "https://aroundprague.cz/en/news/war-in-ukraine/tanker-on-fire-in-the-black-sea-captain-missing"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -3062,18 +3119,19 @@
   {
    "id": "9254a24fac9f",
    "lang": "en",
-   "title": "Thyme Prices Firm in Black Sea Region, 17 Dec 2026",
+   "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
    "titles": {
-    "en": "Thyme Prices Firm in Black Sea Region, 17 Dec 2026"
+    "en": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcllVOU9UeGZUQzM4Y2RWVHFmd21hMnhDR05adjY3ZEVTZW1HOG54NUJxU1ZPLUVleVR6VUZEVW9ZakVad01fQUFmYnU4VzhHUEhORWZaZmg2dFdXVFJ5RW5oOEpQaVU5eVJnbnFTOVhTTldMMUNYeWFhLU9fOTZJSzZNSXpUZVBmcFJpaVRuR0VoTlUxSlQtTGp4LTJPWldmYUM2eFgweEQ?oc=5",
-   "source": "CMB News",
+   "summary": "Wheat prices soften slightly as Belarus blocks Ukrainian grain transit via its territory, keeping logistics tight but global supply ample; near‑term outlook ...",
+   "url": "https://www.europesays.com/3453111/",
+   "source": "europesays",
    "published": "2026-12-17T16:11:46Z",
    "fetched": "2026-12-17T16:50:30Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797645969.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SjPTX5sU5nvBwB53W3_Low&pid=News",
    "topics": [
+    "grain",
     "prices"
    ],
    "places": [],
@@ -3085,9 +3143,14 @@
     {
      "source": "CMB News",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1QQ2F5RUhIMHpzcFhjODU4eW5IMlh1UlJJa2kxQjhhUjNWMTVKcjNHVTdleU84NnpPSEh1cFY1blpvN25aWlE1VlJBTndsbWhIcXMwcnlmcUpkSk1RMHB4UThXM2VDeVRXNHB0Ukh6WTNYWEJDdmRVdXFwbGV4NlRWa0lYanJsRm5GTVpueGkzOVYzTW9ncg?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcllVOU9UeGZUQzM4Y2RWVHFmd21hMnhDR05adjY3ZEVTZW1HOG54NUJxU1ZPLUVleVR6VUZEVW9ZakVad01fQUFmYnU4VzhHUEhORWZaZmg2dFdXVFJ5RW5oOEpQaVU5eVJnbnFTOVhTTldMMUNYeWFhLU9fOTZJSzZNSXpUZVBmcFJpaVRuR0VoTlUxSlQtTGp4LTJPWldmYUM2eFgweEQ?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "dd0435773e1a",
@@ -10429,64 +10492,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "78a537d812c4",
-   "lang": "bg",
-   "title": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
-   "titles": {
-    "bg": "Руски атаки срещу Черноморск: Москва съобщи за удари по два кораба с военен товар",
-    "en": "Russian attacks on Chernomorsk: Moscow reports strikes on two ships carrying military cargo",
-    "ro": "Atacuri rusești împotriva orașului Chernomorsk: Moscova a anunțat că a lovit două nave care transportau încărcătură militară"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXladlRuNEQwQXBLTkpwbWRTOFlVQ3RXVExhdW1ZVUk3cmlEMzg2aUJWcW5pNmtXdHFGYmNyLVdVOE9JeEZjVDJudEJYdGxjd2Fvd2IyWnM1aGVQRDg0Q3JMRUJ1V1FXQm16MDJaNERxVHRZV1JLVDRial9qbWhHOHZKY1Q2NEdWZ3hWSHBrQnlJZXVPRkxXeHo3bFNSNF9HZ2ZUVWp4eTJ3MmZLMXRsM0pRV2ctY3M?oc=5",
-   "source": "Fakti.bg",
-   "published": "2026-12-10T06:54:23Z",
-   "fetched": "2026-12-10T07:33:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "chornomorsk"
-   ],
-   "also": [
-    {
-     "source": "Bgonair",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaEJVOFlYMGl5RHMxa2VHb2RFY3JFSmdHYTNBeExCQ1RKdERGaUItOWFXT3FublVLZzQ5M0xkTWxDTGIxNFpHVlhXcS01X2ZOZkViSnJrVHFsTDZMeVRsWHVtN3d4THV2Y18yZlZMVG82dVNqTWxnek04ZzFndzg3SlFLVjVUdVAwUVBrU24yb2tCTW95Wm9J?oc=5"
-    },
-    {
-     "source": "Евроком",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSDFPZ0RjcVhOeVRsMjBrMGxTRm5mUzV6SjlaS1RCbmlKNlBXX0tnczRQN0toY3BteE94SUR6cVVNTHE2MXhFUTh6cmxJY0pDeDVjMXNGVk1tTGJnaGhFSzFpTm5hRzFjczhhM19uWFVUZzQwdmtyOTI4NXRCMURIRnM4eUJGb0RjUmc4anVmV0EtMV9leEJMSQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "3ece6dcf838e",
-   "lang": "bg",
-   "title": "Атаките в Черно море",
-   "titles": {
-    "bg": "Атаките в Черно море"
-   },
-   "summary": "През 2026 г. в Черно море са регистрирани атаки срещу търговски кораби, при които са загинали най-малко 40 цивилни моряци. На 13 октомври дронове поразиха два кораба в изключителната икономическа зона ...",
-   "url": "https://paragraf.bg/tema/atakite-v-cherno-more/",
-   "source": "paragraf",
-   "published": "2026-12-10T06:42:00Z",
-   "fetched": "2026-12-10T21:26:42Z",
-   "image": "https://paragraf.bg/wp-content/uploads/2025/09/cropped-cropped-add-a-heading-facebook-cover-1-1758941304-scaled-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.yrGDrAsX-1XOO4V51wjFog&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

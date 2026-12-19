@@ -3737,6 +3737,20 @@
    "lat": 59.8444,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-372781000-83224",
+   "type": "SPOOFING",
+   "t": "2026-12-19T02:55:01Z",
+   "mmsi": "372781000",
+   "imo": "9250141",
+   "name": "LING DAO",
+   "score": 15,
+   "tier": "green",
+   "lon": 30.4988,
+   "lat": 60.3013,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
