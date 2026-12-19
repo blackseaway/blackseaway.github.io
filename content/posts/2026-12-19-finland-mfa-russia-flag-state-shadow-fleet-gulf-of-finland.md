@@ -5,7 +5,7 @@ summary: "Finland's Foreign Ministry told Black Sea Way that all tankers crossin
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-10-gulf-of-finland-30000-tonnes.jpg
 kind: news
-draft: true
+draft: false
 ---
 Finland asks every tanker crossing the Finnish part of the Gulf of Finland for proof of oil-pollution insurance, but it will not say what its own monitoring of the shadow fleet has found. That is the core of a written reply from the Finnish Ministry for Foreign Affairs to Black Sea Way, received on 18 December.
 
