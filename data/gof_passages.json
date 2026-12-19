@@ -4548,6 +4548,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T06:58:38Z",
+   "dir": "out",
+   "mmsi": "273263300",
+   "imo": "1065289",
+   "name": "LARUS",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
