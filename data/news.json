@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:59:47Z",
+ "updated": "2026-12-19T07:05:39Z",
  "items": [
   {
    "id": "8ca55f56ac96",
@@ -112,7 +112,12 @@
    "places": [
     "izmail"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Інтент",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0hNYmo3VThTbUU4Wk91VVlhb0RFYVVHRnhxVEFmVG4zT2N3R1Z2dnliTjlTX3dBZHJfLV9RamxTRmZKMUEzSUZTWUtfOG1QNUhhcDQwOElfcTlfcFY1SVFpVG5sLVV6SmM3OXBMUEZ2WTBxNnNpaDlXZXRubUUteU9IcTc1Z1lnNXlOdFJXbHJBRzk3OE1TS0xwVUEwOXhqYmVWWEhWTQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -804,45 +809,6 @@
    "img_checked": true
   },
   {
-   "id": "1621fa431d9a",
-   "lang": "ro",
-   "title": "MAE, după atacurile asupra celor trei nave de lângă Sulina: Acțiunile Rusiei au consecințe directe asupra securității României",
-   "titles": {
-    "ro": "MAE, după atacurile asupra celor trei nave de lângă Sulina: Acțiunile Rusiei au consecințe directe asupra securității României"
-   },
-   "summary": "Ministerul Afacerilor Externe a condamnat ferm atacurile de vineri, 18 decembrie, asupra navelor comerciale din Marea Neagră, în apropiere de Sulina, pe care le-a calificat drept „o nouă escaladare ir ...",
-   "url": "https://www.ct100.ro/mae-dupa-atacurile-asupra-celor-trei-nave-de-langa-sulina-actiunile-rusiei-au-consecinte-directe-asupra-securitatii-romaniei/",
-   "source": "ct100.ro",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "https://www.bing.com/th?id=ONUT.ACEFyB8I9MoF8dz_nGAGIQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ACEFyB8I9MoF8dz_nGAGIQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Antena 3",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQml1ZFNycVV4WmF0REFId1hvUFdWWGtYV0wtcFhjX1QzdDJtSzVKQTJvcW9tR0R2ZEliMGsxdExIOXBMdWVub3RTblY0T283Mm45NlJha29pSDlQc0k4UUZQVWhzX3hxV29ETDBEY0dBejNjdWJGUkN2UzhBTExCTUZhMFd0cjczUUdNTFJzSW5sRllvUXZ4aHBUYlpmeTdNMlZPZEMyYTdOTHhaUVl0Vl9nWWxGbl9oQkhiQTVaV1U3ZEdZMzhKaTNxalg2M1hMVE1RZW5YMGVwYUVRNEpSUVNXa1BiQ0ZMWWNaWHBKMGUxUFFrZzNVaU9MN2NXQUZLSmVFRNIB-gFBVV95cUxPYXhfejUzZnRmdFhRWXp5bkxQeUJ6THlRLVZmNFdGT0RmdVhPamxxR0ZLeFdrR1IycUZseG5nRGl6SXZTR0JnVEdCY3AtbmNPYjRGQVpVTV8weVhvU0FzdUJtRWZSSzI4R3c2MVlYSkdIQ29tQnV1dWt1cHNRU0FGeVhiVm81a1I4RWxwc2pjeDVRSFlBLXZMMGhfUHZMb2hNeUtCNXZaaWNNZ1lsZWFTOTBTd0tvejJXa05taENTdkZVclRxWk9Ecng5dGNpUHQwN3lGeFVxOU5sUzZkM25LUE5SMGJRdHpxYTRFdFRNTWlyV2ZKUDlqcDhn?oc=5"
-    },
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2lFTG9rSE1XWWRJVGJLZUUyUDZacHo2MDVxRW9tUi1GejlQUW5jMk5NakVTV1poZ3FoS3pnUGNFX3E5WjZ1c1pDbTVDZE9ZSWRWUUZ1OHdKSERCZzhFZVB1YXBQTkU3ZHgzQVoxS1ZkTlEwdjhpMzRBNjBLOVlIN19VbHA2THNsVW5MUWpzem5YSEtoWkFaYnkzUnBNeTFhVlFNZjl1Njg4NjJHWGR4WjItMA?oc=5"
-    },
-    {
-     "source": "Veridica.ro",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUx6MmdLT3U1VDJWUThfWEZzWl9FZWZibjVqSk1oOW1VbTNaM2xFVnVmcGJEaE14d3M2TDl5dmRFQXdldjFtTHhIUHlqbHR3amFkaGFXb0hVRDJDX3pBR2xUaVYxeXJVYVhvX1VJem4tUU11U2piVkxpT2lVbzROaDlHLVhWem5ObnM1dUFnQUgwOEpZVjV0VkVJczRnR0xV?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "84cf8afa7fa3",
    "lang": "bg",
    "title": "Русия обвини Киев в ескалацията в Черно море заради използването на зърнения коридор",
@@ -864,6 +830,34 @@
     "chornomorsk"
    ],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a4aa31acd4fe",
+   "lang": "ro",
+   "title": "Președintele Nicușor Dan, convocat la un briefing de securitate la MAI după atacurile cu drone din Marea Neagră",
+   "titles": {
+    "ro": "Președintele Nicușor Dan, convocat la un briefing de securitate la MAI după atacurile cu drone din Marea Neagră"
+   },
+   "summary": "Preşedintele Nicuşor Dan va participa sâmbătă, la Ministerul Afacerilor Interne, la un briefing de securitate pe tema situaţiei din Marea Neagră. Evenimentul are loc începând cu ora 10:00, scrie ...",
+   "url": "https://stirileprotv.ro/stiri/actualitate/presedintele-nicusor-dan-convocat-la-un-briefing-de-securitate-la-mai-dupa-atacurile-cu-drone-din-marea-neagra.html",
+   "source": "Stiri",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-19T07:01:18Z",
+   "image": "https://stirileprotv.ro/img/2026/12/02/171923/nicusor-dan.jpg?fm=jpg&q=80&fit=crop&crop=8192%2C4610%2C0%2C171&watermark=og&w=1280",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Gvp9NsuloCrJwL_meBJXjQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Financial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUXlndE5OODlIS1dTdDVNS1pDVHR0bDF0YWZNVjhxcUhaT29HN0VHUEhHTjFhRWNhSGlnVGtXbmVrdVBZM3ZlaXYyQWQ3VE9DV1VQQmhrYjY2ejRjMVZjclM2TTBManJLbTZTTGRuOFpPTV82Y3NSR2t4QWxPZzdWOEN3YnVMdzRhUndqZmZoX3NYS0dSWmt5bEFhWVBxZEVodjAxa01TRF9UaDZWbU9KWThrT2JZcDJPSnlHWjVreDB1dHl1UkRDbllFcDc5TzhmSXNjRWNDRDB2NjcydXlLWEFZbEhVVFhETVEzOVRGZnRtdlkwcDQyT19PNjdJWFE3b1NIREJMa3RQRnZWUmhYRWtpNkhYLXNtMVJlWGxtUDQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -917,6 +911,50 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "bf46c27931ff",
+   "lang": "ro",
+   "title": "MAE condamnă atacurile din Marea Neagră. „Acțiunile destabilizatoare ale Rusiei au consecințe directe asupra securității României”",
+   "titles": {
+    "ro": "MAE condamnă atacurile din Marea Neagră. „Acțiunile destabilizatoare ale Rusiei au consecințe directe asupra securității României”"
+   },
+   "summary": "Ministerul Afacerilor Externe (MAE) a condamnat vineri seara atacurile asupra unor nave comerciale din Marea Neagră, considerate drept „o nouă escaladare iresponsabilă”.",
+   "url": "https://www.antena3.ro/actualitate/mae-condamna-atacurile-din-marea-neagra-actiunile-destabilizatoare-ale-rusiei-au-consecinte-directe-asupra-securitatii-romaniei-815528.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-18T14:57:00Z",
+   "fetched": "2026-12-19T07:01:18Z",
+   "image": "https://www.bing.com/th?id=ONUT.ACEFyB8I9MoF8dz_nGAGIQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7f60J5-dHvybn9eIxpNB2w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "ct100.ro",
+     "url": "https://www.ct100.ro/mae-dupa-atacurile-asupra-celor-trei-nave-de-langa-sulina-actiunile-rusiei-au-consecinte-directe-asupra-securitatii-romaniei/"
+    },
+    {
+     "source": "Antena 3",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQml1ZFNycVV4WmF0REFId1hvUFdWWGtYV0wtcFhjX1QzdDJtSzVKQTJvcW9tR0R2ZEliMGsxdExIOXBMdWVub3RTblY0T283Mm45NlJha29pSDlQc0k4UUZQVWhzX3hxV29ETDBEY0dBejNjdWJGUkN2UzhBTExCTUZhMFd0cjczUUdNTFJzSW5sRllvUXZ4aHBUYlpmeTdNMlZPZEMyYTdOTHhaUVl0Vl9nWWxGbl9oQkhiQTVaV1U3ZEdZMzhKaTNxalg2M1hMVE1RZW5YMGVwYUVRNEpSUVNXa1BiQ0ZMWWNaWHBKMGUxUFFrZzNVaU9MN2NXQUZLSmVFRNIB-gFBVV95cUxPYXhfejUzZnRmdFhRWXp5bkxQeUJ6THlRLVZmNFdGT0RmdVhPamxxR0ZLeFdrR1IycUZseG5nRGl6SXZTR0JnVEdCY3AtbmNPYjRGQVpVTV8weVhvU0FzdUJtRWZSSzI4R3c2MVlYSkdIQ29tQnV1dWt1cHNRU0FGeVhiVm81a1I4RWxwc2pjeDVRSFlBLXZMMGhfUHZMb2hNeUtCNXZaaWNNZ1lsZWFTOTBTd0tvejJXa05taENTdkZVclRxWk9Ecng5dGNpUHQwN3lGeFVxOU5sUzZkM25LUE5SMGJRdHpxYTRFdFRNTWlyV2ZKUDlqcDhn?oc=5"
+    },
+    {
+     "source": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2lFTG9rSE1XWWRJVGJLZUUyUDZacHo2MDVxRW9tUi1GejlQUW5jMk5NakVTV1poZ3FoS3pnUGNFX3E5WjZ1c1pDbTVDZE9ZSWRWUUZ1OHdKSERCZzhFZVB1YXBQTkU3ZHgzQVoxS1ZkTlEwdjhpMzRBNjBLOVlIN19VbHA2THNsVW5MUWpzem5YSEtoWkFaYnkzUnBNeTFhVlFNZjl1Njg4NjJHWGR4WjItMA?oc=5"
+    },
+    {
+     "source": "Veridica.ro",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUx6MmdLT3U1VDJWUThfWEZzWl9FZWZibjVqSk1oOW1VbTNaM2xFVnVmcGJEaE14d3M2TDl5dmRFQXdldjFtTHhIUHlqbHR3amFkaGFXb0hVRDJDX3pBR2xUaVYxeXJVYVhvX1VJem4tUU11U2piVkxpT2lVbzROaDlHLVhWem5ObnM1dUFnQUgwOEpZVjV0VkVJczRnR0xV?oc=5"
+    },
+    {
+     "source": "Veridica.ro",
+     "url": "https://www.veridica.ro/stiri/romania-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10490,28 +10528,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7a9cc3c02988",
-   "lang": "en",
-   "title": "Bulgaria Pushes Black Sea Shipping Moratorium as Drone Attacks Rise",
-   "titles": {
-    "en": "Bulgaria Pushes Black Sea Shipping Moratorium as Drone Attacks Rise"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1eThKTFRmajc1YkUtN3k1WkpPQVNnUXptVlI3eDZPU2g3QUYtdnd2dmhHTm41SE5sV3dzamJoVU8wbEgyZklTRmFLYzRpWHJFVF9zcmhiaHVIMWlFYVh1SlN4aDlQcmVPS0hYVVR5MTlVTGFz?oc=5",
-   "source": "Demokratis.co.id",
-   "published": "2026-12-10T12:39:19Z",
-   "fetched": "2026-12-10T13:56:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
