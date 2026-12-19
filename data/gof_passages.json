@@ -4794,6 +4794,19 @@
    "name": "GAS PACIFIC",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-19T23:41:14Z",
+   "dir": "out",
+   "mmsi": "351341000",
+   "imo": "9882396",
+   "name": "SOLAR KATHERINE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

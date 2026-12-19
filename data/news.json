@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:42:44Z",
+ "updated": "2026-12-19T23:41:32Z",
  "items": [
   {
    "id": "c27cd7485897",
@@ -351,6 +351,30 @@
    "img_checked": true
   },
   {
+   "id": "fba401f36b2e",
+   "lang": "ro",
+   "title": "Nicu Ștefănuță, după atacurile cu drone de la Marea Neagră: „România trebuie să își creeze alianțe de apărare locale europene, mai ales cu Polonia”",
+   "titles": {
+    "ro": "Nicu Ștefănuță, după atacurile cu drone de la Marea Neagră: „România trebuie să își creeze alianțe de apărare locale europene, mai ales cu Polonia”"
+   },
+   "summary": "Europarlamentarul independent Nicu Ștefănuță afirmă, în contextul ultimelor atacuri cu drone asupra unor nave comerciale în apele teritoriale românești ale Mării Negre, că Europa „și mai ales România” ...",
+   "url": "https://ziare.com/nicu-stefanuta/atacuri-drone-marea-neagra-2054720",
+   "source": "Ziare.com",
+   "published": "2026-12-19T15:09:00Z",
+   "fetched": "2026-12-19T23:37:09Z",
+   "image": "https://s1.ziareromania.ro/?mmid=51d7356a61740636af",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.v-qD47LnIf-wjB8RCDH44w&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "86599b2004d2",
    "lang": "ro",
    "title": "Romanian president says Russian drones launched from Crimea attacked ships in Black Sea",
@@ -408,6 +432,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "391027e9e035",
+   "lang": "ro",
+   "title": "Emmanuel Macron, după atacurile cu drone: „Încetarea focului anunțată de președintele Trump pentru Crăciun și Anul Nou trebuie să se extindă la Marea Neagră”",
+   "titles": {
+    "ro": "Emmanuel Macron, după atacurile cu drone: „Încetarea focului anunțată de președintele Trump pentru Crăciun și Anul Nou trebuie să se extindă la Marea Neagră”"
+   },
+   "summary": "Președintele francez Emmanuel Macron condamnă ultimele atacuri cu drone care au vizat mai multe nave comerciale în apropierea coastelor României. „Îmi reafirm convingerea că încetarea focului anunțată ...",
+   "url": "https://ziare.com/emmanuel-macron/nave-atacate-drone-marea-neagra-2054719",
+   "source": "Ziare.com",
+   "published": "2026-12-19T14:44:00Z",
+   "fetched": "2026-12-19T23:37:09Z",
+   "image": "https://s1.ziareromania.ro/?mmid=18b0156b0eb1874f58",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7JvO4WKrBtOonRuq5oYm8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -528,7 +576,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "bTV Новините",
+     "url": "https://btvnovinite.bg/svetut/rumanija-es-germanija-i-francija-obviniha-moskva-za-atakite-sreshtu-tri-targovski-koraba-v-cherno-more.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -9786,33 +9839,6 @@
    "img_checked": true
   },
   {
-   "id": "7ec7c740acd1",
-   "lang": "en",
-   "title": "Corn Prices Steady in Black Sea, 15 Dec 2026",
-   "titles": {
-    "en": "Corn Prices Steady in Black Sea, 15 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDFPWVNzeUlrZldNMVh2UVV6bkRibDdSWXV6VnFldlJrSlk5QjZ3LTZaOXVfaE1XRk9sTHppSHJ0UFFFOG5wWEIzWGI0cjYyNEdBcnRabTdrUUttRVlWWUw2MGpubXRxT21faTdGRW9xWHVFcF90UndXWUVfd3JWai1VTVVXTnJoN1g1NW5SZVNua1Y3OHhR?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-15T17:12:10Z",
-   "fetched": "2026-12-15T17:37:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVBudVVaM0gyTG5FMWtMMXU5S1B0Y0gtZXdjSFJJMHlvc2EyYkRNREo4ZGQxWFJOZWJPa0xxX3NvQVBPVHlDRl9OV0RXQ3FBbTF1X3ZxOTE0MDJzMTFfQ0pjblRvRFRzbkJQdTZyWlp0c0hVbXBpYmtNN1ZrUUJNQ2pCTnd2a2ljLWVYQV80bGd6b28?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "4e75f801918f",
    "lang": "en",
    "title": "India’s Black Sea Test: Can New Delhi Do More Than Talk Peace?",
@@ -10396,6 +10422,37 @@
    "img_checked": true
   },
   {
+   "id": "f45925f4f7de",
+   "lang": "en",
+   "title": "Barley Prices Steady in Europe and Black Sea, 15 Dec 2026",
+   "titles": {
+    "en": "Barley Prices Steady in Europe and Black Sea, 15 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0Y2cEJYbTJpWUphUEswYWM0dXRHOUJFMHlxd2JFTzZDeVVaOUlEbmtsQkJTeHlhR0FFczREcVVIdEljNEpJcTBaR3BiQlJOLXVTOENwR3Q3N0tSOUVFaW0tZ1F0YlNVUHI1aUM0ZDhoM2JEbGJnbzZpSlhsYmZ2Qm4tUGpYUQ?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-15T07:35:06Z",
+   "fetched": "2026-12-19T23:37:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDFPWVNzeUlrZldNMVh2UVV6bkRibDdSWXV6VnFldlJrSlk5QjZ3LTZaOXVfaE1XRk9sTHppSHJ0UFFFOG5wWEIzWGI0cjYyNEdBcnRabTdrUUttRVlWWUw2MGpubXRxT21faTdGRW9xWHVFcF90UndXWUVfd3JWai1VTVVXTnJoN1g1NW5SZVNua1Y3OHhR?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVBudVVaM0gyTG5FMWtMMXU5S1B0Y0gtZXdjSFJJMHlvc2EyYkRNREo4ZGQxWFJOZWJPa0xxX3NvQVBPVHlDRl9OV0RXQ3FBbTF1X3ZxOTE0MDJzMTFfQ0pjblRvRFRzbkJQdTZyWlp0c0hVbXBpYmtNN1ZrUUJNQ2pCTnd2a2ljLWVYQV80bGd6b28?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "ce31b979c450",
    "lang": "en",
    "title": "Ukraine’s grain export crisis deepens",
@@ -10804,6 +10861,10 @@
     {
      "source": "Orlando Sentinel",
      "url": "https://www.orlandosentinel.com/2026/12/15/russia-ukraine-drone-attacks-kill-syrians/"
+    },
+    {
+     "source": "Idaho State Journal",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV3A1dVZRcXJmYzhDTVdCbDREVkNjS3NNbV9PT0prelAwNWxsSlFKR1hsOXRCSzJWUlhOUlp6cUoya1ptYWhfTjUwSDB4NzNzSEhJWjVQUFFCTnhnODdUS1pmNXhGcW9OZzJmOXJyeU9WQkU3ZHh4ZTExRFdCdGpwYWdpMFA3MDRLcWFCUGNBejN5MjJObHhxTXhTUV9yUmRDQ0JPYXk1Tmg1MmRjRnUtbkJwODc1UUFRWEphZm1yenhLSkpJaW0zNzAtTVVncWpKd05XMXJ6N0REMkFMem1ZWnM2MmNsbURlNlRtbmNMb1hpVllnZ2lpZVZ0aXBCZHduWEl5RA?oc=5"
     }
    ],
    "img_tried": true,
@@ -11167,55 +11228,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "74ad57deb9d4",
-   "lang": "en",
-   "title": "Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes",
-   "titles": {
-    "en": "Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSzkyUEtrbThrVlUxaUxrUTlpS1p4RjRwaXdyeWtQeVJvQzBhSDVxTjFQaUZIVnF4MVFxZWl6MENyWHFlN1NYY0h5OXBqc2pSVXg2bkFOeDdqSF9MWXpfcEk4LWVoX1JXc0lDS1J0NlV2a1RGWWtwQUxQdE9WZ2pqYkpsdUl5aTBHaHBEUkRIejRJekRua25Ba243ZkJsdHUzSTRPbFlUSXlXQQ?oc=5",
-   "source": "The Maritime Executive",
-   "published": "2026-12-14T13:00:00Z",
-   "fetched": "2026-12-16T23:40:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a33653a9e30b",
-   "lang": "ro",
-   "title": "Schimbări majore în domeniul naval, după explozia unei drone în Portul Constanța și incidentele de la Sulina. ANR preia coordonarea și alertele navelor",
-   "titles": {
-    "ro": "Schimbări majore în domeniul naval, după explozia unei drone în Portul Constanța și incidentele de la Sulina. ANR preia coordonarea și alertele navelor"
-   },
-   "summary": "Ministerul Transporturilor si Infrastructurii MTI a lansat astazi, 14 decembrie 2026, in procedura de transparenta decizionala, un proiect de Ordonanta de Urgenta a Guvernului privind instituirea ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/schimbari-majore-in-domeniul-naval-dupa-explozia-unei-drone-in-portul-constanta-si-incidentele-de-la-sulina-anr-preia-coordonarea-si-alertele-navelor-964047.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-14T11:16:00Z",
-   "fetched": "2026-12-14T22:15:42Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/14/Claudia%20M/port.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XeVlyCGLV6U09iVMT4Rahw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube",
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
