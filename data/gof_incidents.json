@@ -3723,6 +3723,20 @@
    "lat": 59.8582,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273263300-41612",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-19T01:06:54Z",
+   "mmsi": "273263300",
+   "imo": "1065289",
+   "name": "LARUS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.947,
+   "lat": 59.8444,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
