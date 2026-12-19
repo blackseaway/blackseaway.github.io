@@ -4618,6 +4618,41 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T14:44:23Z",
+   "dir": "in",
+   "mmsi": "341661002",
+   "imo": "9161211",
+   "name": "INCHON TRADER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-19T14:44:24Z",
+   "dir": "out",
+   "mmsi": "255916024",
+   "imo": "9660657",
+   "name": "OCEAN VENTURE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T14:44:18Z",
+   "dir": "out",
+   "mmsi": "273277750",
+   "imo": "9318553",
+   "name": "SAGA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
