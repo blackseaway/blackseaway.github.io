@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T08:27:18Z",
+ "updated": "2026-12-19T08:33:24Z",
  "items": [
+  {
+   "id": "3a342090ad22",
+   "lang": "en",
+   "title": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
+   "titles": {
+    "en": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight"
+   },
+   "summary": "On the night of 19 December, Russian forces launched drone attacks on port and energy infrastructure in the Mykolaiv region.",
+   "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
+   "source": "Ukrinform",
+   "published": "2026-12-19T08:15:00Z",
+   "fetched": "2026-12-19T08:29:06Z",
+   "image": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1772810340-247.jpeg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "mykolaiv"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "1e7eb98ba251",
    "lang": "ro",
@@ -88,37 +112,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b57938b01273",
-   "lang": "bg",
-   "title": "Ударите с дронове в Черно море: Поне три засегнати кораба край Румъния",
-   "titles": {
-    "bg": "Ударите с дронове в Черно море: Поне три засегнати кораба край Румъния"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjZ4Z2ZJbEZSTGxxTlFONDBtSXg0TzNhdmFaaHQ0bFVQc0lwbFduV1F6TXNWREdaNFVncUxpUmFFNnYxRmw1SE9JSmphX25RWmVKc1h5VEJDb2syRU1RVXdodmVreWVrYW1XdVB3eEUtVEJaYjc5RmlscG10S0JocEJSLTVKUFFxdW43ZFlFVkRpVVZIVVpEa19LXzVpLUF0MlAyMFYxdTdrSnotbXNDX1p3?oc=5",
-   "source": "БНТ Новини",
-   "published": "2026-12-19T06:05:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2NrYXBIVll1WmY0MXB0X2k1eDlpSXBaQy1xaFpUdUJCUXg4bFBOenk3dHRqR1FlR01TbzNYNU9PTmFGR3l4azM4d3JLalc2Wk9EV2hORklUSG9kaTB0N2tOMmJ2Wl9nSk1RekR4eVU2SVdXTDdaVnJNMDhlLURzbW5n?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -564,6 +557,10 @@
     {
      "source": "Realitatea.NET",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU0gtekt1Tkw0cFFPTkJPM0VlblE5d2xRbHctTjVkbXdSQmhYeUJrblMxeHA1TFRSSHlvM1NYUVpiaWxLZlRRdHJKYXJERzhxT0Z0eTVMTTU0YmpqQkdJRDVXQUZ6MUs4eW0td3M4WGZWNjFPVjV3R0xYbVJMR1dHWDFVTXk0STNQRmJNdm1SZzlSYWE2YzNraFIxeEs1dVA4R2MzcFdxbk5jeTRSMkV2dW5VeW1jd2NpVjM2LWhHdVM2WTlmWTR3d3Y3ZTk2MmNTS0JhMWJ1c05Nd0U4S3NYeGZUc1RjdzdsdE9aZzcyeml6OGc?oc=5"
+    },
+    {
+     "source": "Constanta TV",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUERvcWR2aXpsamExTTkwV0pETzVpdmFJY0lqSU00UjEtVm5VMlhvVWp3ei16eHJIZlZzMGtMV1lRVTdOS0hoRi1HalRfUTFGbWNYOVZPNDluZEs2Q0laNnNEN3dURDBwU0c3T2R5RG9uRlBIMmxUMGhNWWliUE9iNHNhQVhRVHNhZ2dVOGROX0FMdkhCT2J4Z0dYcmE?oc=5"
     }
    ],
    "img_checked": true
@@ -1598,6 +1595,43 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "4933af1df917",
+   "lang": "bg",
+   "title": "Нови удари с дронове в Черно море край Румъния",
+   "titles": {
+    "bg": "Нови удари с дронове в Черно море край Румъния"
+   },
+   "summary": "Дронове удариха три търговски кораба в Черно море край Румъния през изминалите 12 часа, предава БНТ. Пожар на борда на танкер е предизвикан от безпилотна машина. Той се е намирал на 6 морски мили от ...",
+   "url": "https://news.bg/konflikti/novi-udari-s-dronove-v-cherno-more-kray-rumaniya.html",
+   "source": "News.bg",
+   "published": "2026-12-18T10:59:00Z",
+   "fetched": "2026-12-19T08:29:06Z",
+   "image": "https://webnews.bg/uploads/images/61/3861/783861/768x432.jpg?_=1792748898",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.kUiDu5Bl0SFG9lni8QN6jw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "БНТ Новини",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjZ4Z2ZJbEZSTGxxTlFONDBtSXg0TzNhdmFaaHQ0bFVQc0lwbFduV1F6TXNWREdaNFVncUxpUmFFNnYxRmw1SE9JSmphX25RWmVKc1h5VEJDb2syRU1RVXdodmVreWVrYW1XdVB3eEUtVEJaYjc5RmlscG10S0JocEJSLTVKUFFxdW43ZFlFVkRpVVZIVVpEa19LXzVpLUF0MlAyMFYxdTdrSnotbXNDX1p3?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2NrYXBIVll1WmY0MXB0X2k1eDlpSXBaQy1xaFpUdUJCUXg4bFBOenk3dHRqR1FlR01TbzNYNU9PTmFGR3l4azM4d3JLalc2Wk9EV2hORklUSG9kaTB0N2tOMmJ2Wl9nSk1RekR4eVU2SVdXTDdaVnJNMDhlLURzbW5n?oc=5"
+    },
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10582,31 +10616,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.F6-swqtYS_XFfOVU1aYYrg&pid=News",
    "topics": [
     "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "46d49eb44837",
-   "lang": "en",
-   "title": "UN envoy explores restoring grain export via Black Sea",
-   "titles": {
-    "en": "UN envoy explores restoring grain export via Black Sea"
-   },
-   "summary": "Speaking during a visit to Kyiv, Moreira da Silva said he held talks with Ukrainian Foreign Minister Andrii Sybiha on the Black Sea situation, where attacks on vessels by Russia and Ukraine have ...",
-   "url": "https://www.gdnonline.com/Details/1415578",
-   "source": "Gulf Digital News",
-   "published": "2026-12-10T16:00:00Z",
-   "fetched": "2026-12-11T05:50:05Z",
-   "image": "https://www.gdnonline.com/gdnimages/20261211\\20261211_023742_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.OQTUWfm9_7lx3xpCjpg3iQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
     "grain"
    ],
    "places": [],
