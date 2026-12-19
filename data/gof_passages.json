@@ -4456,6 +4456,37 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T04:51:05Z",
+   "dir": "out",
+   "mmsi": "341806002",
+   "imo": "9292943",
+   "name": "ZEYNEP",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T04:51:03Z",
+   "dir": "in",
+   "mmsi": "538007403",
+   "imo": "9755646",
+   "name": "ECO ICE",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-19T04:51:07Z",
+   "dir": "in",
+   "mmsi": "219222000",
+   "imo": "9432866",
+   "name": "KATTEGAT",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
