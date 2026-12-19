@@ -4662,6 +4662,32 @@
    "name": "GOKOVA B",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-19T16:48:19Z",
+   "dir": "out",
+   "mmsi": "631010129",
+   "imo": "9321172",
+   "name": "ANGELUS LUCIS",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T16:48:16Z",
+   "dir": "out",
+   "mmsi": "631010148",
+   "imo": "9213313",
+   "name": "NOVAM",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
