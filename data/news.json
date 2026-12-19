@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:54:11Z",
+ "updated": "2026-12-19T03:52:26Z",
  "items": [
   {
    "id": "27d84c7254c7",
@@ -814,6 +814,27 @@
    "topics": [
     "shipping",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1d965a42ec9d",
+   "lang": "ro",
+   "title": "Incendiu în Marea Neagră. O navă care se îndrepta spre Ucraina a luat foc lângă…",
+   "titles": {
+    "ro": "Incendiu în Marea Neagră. O navă care se îndrepta spre Ucraina a luat foc lângă…"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa20wSjBoeFJ5T1NMX3hPajExSjhOWXNBeXZHaWdCX3BNNE5NZUI4T2V6RmdzR3NDX1AtcVFWaDdZR1ZfdWVybE9iWlNhMXZ2cjRqcVl6dUhMUUlwdTl2bWlqbUFUUUdBdE1Nb2xGZE1RWU5maDFhNS12V2ZKZUtyZkRCSi11ck03YTlLSDZQeXdSRUMy0gGaAUFVX3lxTFBucXdxUXhVcHN3QXB2OFRNTUdMMTQ3VU4yUUVma3JTY2hPY0RxZGtwX3pWZFFKaEtLTDlTWGZGVHJmWlRENXdJYUJoX29EdkJQUnI0RVZHYllDTjBNQ2tOajJ0b3JNcThNMzRRU3VwS1VFbnZCNjlFcm1yZkptVWRvOWh4QkVtWVYtQXVBcEVpbUhPUGpoRWJOM1E?oc=5",
+   "source": "B1TV",
+   "published": "2026-12-18T13:14:34Z",
+   "fetched": "2026-12-19T03:48:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -10379,6 +10400,30 @@
    "img_checked": true
   },
   {
+   "id": "558564b65264",
+   "lang": "en",
+   "title": "Drone strikes in the Black Sea imperil civilian ships and test NATO",
+   "titles": {
+    "en": "Drone strikes in the Black Sea imperil civilian ships and test NATO"
+   },
+   "summary": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering seafarers and testing the Western alliance.",
+   "url": "https://www.seattletimes.com/nation-world/drone-strikes-in-the-black-sea-imperil-civilian-ships-and-test-nato/",
+   "source": "The Seattle Times",
+   "published": "2026-12-10T07:32:00Z",
+   "fetched": "2026-12-19T03:48:17Z",
+   "image": "https://images.seattletimes.com/wp-content/uploads/2026/12/12102026_BlackSea-tzrDec10_tzr_150041.jpg?d=1200x630",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xjRr1EX8INobI7_cWRRV8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "40dbea27a549",
    "lang": "ro",
    "title": "Portul Constanța cumpără patru drone maritime autonome Triton - info-sud-est.ro",
@@ -10424,74 +10469,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9b1fbdebb383",
-   "lang": "en",
-   "title": "Black Sea transit deal “not rocket science”, needs political will, UN says",
-   "titles": {
-    "en": "Black Sea transit deal “not rocket science”, needs political will, UN says"
-   },
-   "summary": "Creating a UN-backed mechanism to allow the transit of grain through the Black Sea \"is not rocket science\" and could be done quickly, but there is not yet political will ​to do so, said Jorge Moreira ...",
-   "url": "https://kelo.com/2026/12/10/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says/",
-   "source": "KELO-AM",
-   "published": "2026-12-10T07:12:00Z",
-   "fetched": "2026-12-19T01:01:53Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/18517aa9ed334784025d26e4de271c5a0df79000ffd1bcb60ae462280931e215/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Faf95dee09ab36f55e53458c164d90c36.jpg_up.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.pAKR9sqIqBbMMqiRPFfVmQ&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "U.S. News & World Report",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-10/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/politics/articles/black-sea-transit-deal-not-211211382.html"
-    },
-    {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says"
-    },
-    {
-     "source": "AOL",
-     "url": "https://www.aol.com/articles/black-sea-transit-deal-not-211211000.html"
-    },
-    {
-     "source": "Miami Herald",
-     "url": "https://www.miamiherald.com/news/nation-world/world/article318497477.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "9561030b4a43",
-   "lang": "en",
-   "title": "Russia claims strikes on 82 ships in six weeks",
-   "titles": {
-    "en": "Russia claims strikes on 82 ships in six weeks",
-    "ro": "Rusia susține că a lansat atacuri asupra a 82 de nave în șase săptămâni",
-    "bg": "Русия твърди, че е нанесла удари по 82 кораба за шест седмици"
-   },
-   "summary": "Russia claims to have struck 82 vessels and 156 pieces of Ukrainian port infrastructure since the beginning of November, as Bulgaria steps up diplomatic efforts to secure an international moratorium on attacks on commercial shipping in the Black Sea. The extraordinary tally of maritime strikes was…",
-   "url": "https://splash247.com/russia-claims-strikes-on-82-ships-in-six-weeks/",
-   "source": "Splash247",
-   "published": "2026-12-10T07:02:19Z",
-   "fetched": "2026-12-10T07:22:30Z",
-   "image": "https://splash247.com/wp-content/uploads/2025/12/Cenk-T.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
