@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-19T01:06:06Z",
+ "updated": "2026-12-19T02:01:49Z",
  "items": [
+  {
+   "id": "01f2c62b171d",
+   "lang": "en",
+   "title": "World News : Three Black Sea ships hit",
+   "titles": {
+    "en": "World News : Three Black Sea ships hit"
+   },
+   "summary": "",
+   "url": "https://www.gdnonline.com:443/Details/1416278",
+   "source": "gdnonline.com",
+   "published": "2026-12-19T01:00:00Z",
+   "fetched": "2026-12-19T01:58:02Z",
+   "image": "https://www.gdnonline.com/gdnimages/20261219%5C20261219_023625_0.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9a0a5fd630d8",
    "lang": "en",
@@ -594,6 +615,34 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c1838cb94412",
+   "lang": "en",
+   "title": "Ukraine Plans State Grain Fleet as 3 Vessels Hit Near Romania’s Sulina Port",
+   "titles": {
+    "en": "Ukraine Plans State Grain Fleet as 3 Vessels Hit Near Romania’s Sulina Port"
+   },
+   "summary": "Ukraine’s government is reportedly working on a plan to buy a state-owned fleet to export grain by sea, as drones strike more ships off Romania’s coast and ...",
+   "url": "https://www.europesays.com/3452821/",
+   "source": "europesays",
+   "published": "2026-12-18T15:04:00Z",
+   "fetched": "2026-12-19T01:58:02Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797635053.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.aA3xVP2SuN1R1zkPLzGEwg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1639,6 +1688,10 @@
     {
      "source": "Forbes Romania",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORExUSVB1N1huQUEyNVAwQ0ktT3RqMjZyQTJCbEZldEVkbDREWmdIUkF6REE3ZTFQU2ZiR2hXTW5TZUpoVzVPQmJ6THBueFNUMEdkcEhmRmtVZXpGYzdhakUyWC1INTgxQmE4S3R4X1VyQzNvdmkwY3VUMWg5VTN4NTVZbFNXbUVwUkNzLU9hODh0LXRnUTQtNm5KdURaRmFxOFhGYlYzVVBaOFh6RW13ZElUQ05vVmtTdnBjNTVfM2liVlZJdDdnRzVLZVJGVkpVdTBzZ0VnelBrMVZkQVE?oc=5"
+    },
+    {
+     "source": "Forbes România",
+     "url": "https://www.forbes.ro/trei-nave-comerciale-lovite-de-drone-in-apropiere-de-sulina-un-petrolier-a-luat-foc-iar-comandantul-sau-a-fost-ranit-538055"
     }
    ],
    "img_checked": true
@@ -9360,6 +9413,33 @@
    "img_checked": true
   },
   {
+   "id": "f637a54c11d9",
+   "lang": "en",
+   "title": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub",
+   "titles": {
+    "en": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub"
+   },
+   "summary": "Port of Constanta in Romania has bought four Triton maritime drones from US company Ocean Aero to protect one of the European Union’s biggest grain export hubs on the Black Sea.",
+   "url": "https://www.marineinsight.com/constanta-port-triton-drones-black-sea-romania-constanta-port-us-sea-drones/",
+   "source": "Marine Insight",
+   "published": "2026-12-11T05:10:00Z",
+   "fetched": "2026-12-19T01:58:02Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Grain-terminal.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.0Sb4sQNHZyDN8AKWE9a6UA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1523d1e7b5d0",
    "lang": "ro",
    "title": "Analiză De ce sunt interesate India și Egiptul de oprirea atacurilor din Marea Neagră. Ce poate câștiga România",
@@ -10405,89 +10485,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9590f389e5ab",
-   "lang": "en",
-   "title": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim",
-   "titles": {
-    "en": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim"
-   },
-   "summary": "Russia's envoy claims that more than 200 Turkish-linked ships were hit in Black Sea attacks, citing the Turkish Chamber of Shipping, and blames Kyiv ...",
-   "url": "https://www.turkiyetoday.com/world/more-than-200-turkish-ships-hit-in-black-sea-attacks-russias-envoy-claim-3234244",
-   "source": "Türkiye Today",
-   "published": "2026-12-10T06:28:00Z",
-   "fetched": "2026-12-13T00:13:25Z",
-   "image": "https://img.turkiyetoday.com/images/2026/12/10/more-than-200-turkish-ships-hit-in-black-sea-attacks-russias-envoy-claim-3234244_20261210141521.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Hürriyet Daily News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXM0UHMwd25GZ1RnMkVIam1zUnlPcnVzYWN0ZzZDSGVTWHJIRi1FbEJ5T2dFSGdWRHpUNm5oZ0tkTnZXUWhxMC11RzRfc2Q1bmFYT3VQOUpHOF9SUHFBM0hIN013VGZDMERrdHJpY0J4RXd2N2ZydFRtZlY4MHVxaFhxOTMxX2xQWElKRTBuYnNRSjd3aTVtd1VMb2hFSmZCTG0w?oc=5"
-    },
-    {
-     "source": "Türkiye Today",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnlvdVJ5azdESFhuakhOczVMdGtLVWFJbG80ckVkUXV2VnRodFFYazY1Y25rX3NoNjh5d0JNQzZBTUNEb1NnY0ZTU2hDZTIyRXdXdkhWUHhuNjVHUnp2b1BEOTVIclBvZ3FoQWhpTi1nRnBCeHplb0xGQUdYd1dYWkNCaVJBUXUwdTNvSEJtRHRYWW04bmxQd0tPMHFTMnYzdFFUNTZ0Z2JoR04zMDI4UU83eWF0QQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d585f2363c83",
-   "lang": "en",
-   "title": "Putin threatens response to Ukrainian attacks on shipping",
-   "titles": {
-    "en": "Putin threatens response to Ukrainian attacks on shipping"
-   },
-   "summary": "My Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts. A fresh round of attacks on merchant shipping could be looming after Russian President Vladimir Putin vowed ...",
-   "url": "https://www.tradewindsnews.com/casualties/putin-threatens-response-to-ukrainian-attacks-on-shipping/2-1-2087296",
-   "source": "TradeWinds",
-   "published": "2026-12-10T06:23:00Z",
-   "fetched": "2026-12-19T01:01:53Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/75c6b275c5debb171af04ea58e23db74?crop=1951%2C976%2Cx0%2Cy202%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1301cba343bd",
-   "lang": "ro",
-   "title": "Portul Constanța și orașul, apărate de drone americane produse la Midia. Teodorescu, APMC: „Viața nu are preț!”",
-   "titles": {
-    "ro": "Portul Constanța și orașul, apărate de drone americane produse la Midia. Teodorescu, APMC: „Viața nu are preț!”"
-   },
-   "summary": "Pe 5 iunie, o dronă maritimă ucraineană s-a autodetonat în Dana 78 a Portului Constanța. Autoritățile au emis mesaje RO-Alert și au evacuat o parte din zona de coastă. Șase luni mai târziu, administra ...",
-   "url": "https://www.ct100.ro/portul-constanta-si-orasul-aparate-de-drone-americane-produse-la-midia-teodorescu-apmc-viata-nu-are-pret/",
-   "source": "ct100.ro",
-   "published": "2026-12-10T06:06:00Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "https://www.bing.com/th?id=ONUT.0DSMxGR0AlSM-6R-7pH0LQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.0DSMxGR0AlSM-6R-7pH0LQ&pid=News",
-   "topics": [
-    "attacks",
-    "ports",
-    "prices"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true

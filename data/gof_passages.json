@@ -4430,6 +4430,32 @@
    "name": "ISKENDERUN-M",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-19T02:01:58Z",
+   "dir": "out",
+   "mmsi": "461000238",
+   "imo": "9413547",
+   "name": "AMULET",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-19T02:01:54Z",
+   "dir": "out",
+   "mmsi": "255915979",
+   "imo": "9407988",
+   "name": "STEN BERGEN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
