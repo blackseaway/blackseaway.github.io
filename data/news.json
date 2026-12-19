@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-19T07:05:39Z",
+ "updated": "2026-12-19T07:55:29Z",
  "items": [
+  {
+   "id": "1e7eb98ba251",
+   "lang": "ro",
+   "title": "Marinarii români au reușit să stingă, după mai multe ore, incendiul izbucnit la una din navele lovite de drone în Marea Neagră",
+   "titles": {
+    "ro": "Marinarii români au reușit să stingă, după mai multe ore, incendiul izbucnit la una din navele lovite de drone în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT01hMHZFeXlsQjdSdDdTNF80Tl9Oc0xSalpoQzdfVEl2T1JQRWlwS1pDTVlrRWdZSG5XeGh3NnE4Wnhiek9INkhHbkFjdFgxeTlha0IwT0ZNU0t0TWJqRnpuYXpOSWRuRkx1bEp0bkhmNW5YN1VIYmJmNVNzY3U4bkFGWEVoVk9wSkt3NVdnazZVRmtVdWlIVFNETTVSZXNNOWoydnpSSmFVOTA2VU5PS2Z1b0FsUFJDa2prUk9adXJsSzJhMFNDVTFWMGJaVlFZaDFaWHFpQVNmeUhMdzI3ODRDNVZOcEdpczdwdC11U3RBYVcxeDU5VFhBdEh2YmtL0gH2AUFVX3lxTFBWVXlZbWw0RG1JRndnUXRyWE1pS2pPYWRDZmNYcnNrT3l2Tkw2UkFsQjZUU2YxeUcwdzFpTWlLSm9mbF9GR3JoOGZlLXFoM3FnZzdwbmpQUFk2WnczVW03eFVSTDJ1NlBDMGZnbmJmdFVfZkxjM2NGMWY0bEpEbFo3VFBqRTllT2xXSU5LdHptZXRqZVRGejVvYThqYWc5UFMxOG9hTXNrNXRWZmdrbFhwMnowQ1l2eHV5MUNiMDdBbUxjT1NVdHFNYzRJWmRnR1poejdMWnB4VldjbDdIRTZyUjhBMkRrQ2c0ZGdMVFpMbEM1UHVGUQ?oc=5",
+   "source": "Antena 3",
+   "published": "2026-12-19T07:40:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5700778f5465",
+   "lang": "bg",
+   "title": "Напрежението в Черно море: Три атакувани кораба в румънски води за денонощие",
+   "titles": {
+    "bg": "Напрежението в Черно море: Три атакувани кораба в румънски води за денонощие"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbktsWnhTRjJLOUczamRnbmFoOVFETFd1Wm9iSmV5eFhiTjhIYzhmT1lyb2NPYS1RLXVGOEZlSGx2cDB4TEN4M2lSa3NYX2lHMjhEYUU3VU1hZEtic042OVNKbEdJTEFpOW1yc29jd1NtN0pCbks0SGxqLVZ6SWlQd1prcDRfZy1pTDRzYjNiOURobDFkaHJfdjl6TXFZVnI0MTU5eA?oc=5",
+   "source": "Frognews",
+   "published": "2026-12-19T07:15:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "8ca55f56ac96",
    "lang": "en",
@@ -66,7 +109,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "News.bg",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2NrYXBIVll1WmY0MXB0X2k1eDlpSXBaQy1xaFpUdUJCUXg4bFBOenk3dHRqR1FlR01TbzNYNU9PTmFGR3l4azM4d3JLalc2Wk9EV2hORklUSG9kaTB0N2tOMmJ2Wl9nSk1RekR4eVU2SVdXTDdaVnJNMDhlLURzbW5n?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -505,7 +553,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Realitatea.NET",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU0gtekt1Tkw0cFFPTkJPM0VlblE5d2xRbHctTjVkbXdSQmhYeUJrblMxeHA1TFRSSHlvM1NYUVpiaWxLZlRRdHJKYXJERzhxT0Z0eTVMTTU0YmpqQkdJRDVXQUZ6MUs4eW0td3M4WGZWNjFPVjV3R0xYbVJMR1dHWDFVTXk0STNQRmJNdm1SZzlSYWE2YzNraFIxeEs1dVA4R2MzcFdxbk5jeTRSMkV2dW5VeW1jd2NpVjM2LWhHdVM2WTlmWTR3d3Y3ZTk2MmNTS0JhMWJ1c05Nd0U4S3NYeGZUc1RjdzdsdE9aZzcyeml6OGc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -575,6 +628,30 @@
    "img_checked": true
   },
   {
+   "id": "2ea67e329d7e",
+   "lang": "en",
+   "title": "Fighter jets scrambled after drone blitz on ships inside Nato waters as Putin accused of reckless new escalation",
+   "titles": {
+    "en": "Fighter jets scrambled after drone blitz on ships inside Nato waters as Putin accused of reckless new escalation"
+   },
+   "summary": "THREE ships have been hit by drones off Roumania’s Black Sea coast, leaving one vessel engulfed in flames and its captain missing. Nato fighter jets were scrambled after at least two drone ...",
+   "url": "https://www.the-sun.com/news/17467157/nato-jets-scrambled-after-drone-attack-putin-escalation/",
+   "source": "The US Sun",
+   "published": "2026-12-18T18:23:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://www.the-sun.com/wp-content/uploads/sites/6/2026/12/newspress-collage-o07w0dz4j-1797664626035.jpg?quality=90&strip=all&1797647053&w=1920&h=1080&crop=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pVW9byg34pcCJEV_m9-fFg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0b9eb148cfe0",
    "lang": "en",
    "title": "Romanian rescuers intervene in the Black Sea after the GMA Sultan vessel transmitted a Mayday signal / The incident is ongoing",
@@ -593,6 +670,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5fd86ccb397f",
+   "lang": "bg",
+   "title": "Дрон избухна до румънски кораб, докато той спасява моряци в Черно море",
+   "titles": {
+    "bg": "Дрон избухна до румънски кораб, докато той спасява моряци в Черно море"
+   },
+   "summary": "Три търговски съда са атакувани край Сулина, на два от тях избухнаха пожари, а връзката с единия екипаж прекъсна ...",
+   "url": "https://bgvoice.com/dron-izbuhna-do-rumunski-korab-dokato-toi-spasiava-moriaci-v-cherno-more",
+   "source": "bgvoice",
+   "published": "2026-12-18T18:13:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/black-sea-maritime-attack-map_179766473129-1200w.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.bjFcZjaJhsSxc8DRAm8a8Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -665,16 +767,16 @@
   {
    "id": "3b17d749c70f",
    "lang": "ro",
-   "title": "UPDATE: Incendiul de la bordul navei GMA Sultan, lovită de o dronă lângă Sulina, a fost stins de echipajul ARSVOM. Cei 16 marinari au rămas la bord",
+   "title": "Incendiul de pe nava GMA SULTAN, atacată cu drone în Marea Neagră, a fost stins. Membrii echipajului au rămas la bord",
    "titles": {
-    "ro": "UPDATE: Incendiul de la bordul navei GMA Sultan, lovită de o dronă lângă Sulina, a fost stins de echipajul ARSVOM. Cei 16 marinari au rămas la bord"
+    "ro": "Incendiul de pe nava GMA SULTAN, atacată cu drone în Marea Neagră, a fost stins. Membrii echipajului au rămas la bord"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWmU1enBMZ1pOZ2Y1QWo0dmVFMmVTUy1RbnZFT3RoOE1BSnhRNkRJc2R0ZnMzbHJndFpQTi0xNUllb1FRV2RscFNBQUZ5aUM4LUlIMVRNeG1ucXlqV3VaTXhZcS1PYW1yVE5GVkdQVWozOFNud045TzN0Mm05YXMteXh5eWoxMG9SMWFoQnZPUzdvZ2lrOHB5VUJMSWRHMkQ5WHNJY0pVV0dLVzFMYjNveG8zeDhqb040MXZST1BsUzVlOU9nNXo2Tzdud2dYZC12eTNsWlNXWGtrM1NDSEMta0RlYzU?oc=5",
-   "source": "ZIUA de Constanta",
+   "summary": "Incendiul izbucnit la bordul navei GMA SULTAN, după ce a fost lovită de o dronă în zona Sulina, a fost stins vineri seară de membrii navei SAR APOLLO, aparţinând Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare (ARSVOM).",
+   "url": "https://www.digi24.ro/stiri/actualitate/incendiul-de-pe-nava-gma-sultan-atacata-cu-drone-in-marea-neagra-a-fost-stins-membrii-echipajului-au-ramas-la-bord-4087415",
+   "source": "Digi24",
    "published": "2026-12-18T17:11:00Z",
    "fetched": "2026-12-18T23:38:42Z",
-   "image": "",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA3JTJGMzA1NjM5Ml8zMDU2/MzkyX20tbmVhZ3JhLnBuZyZoYXNoPTIw/Zjg5MDg3NjcxNGNkNDVhYWZhOGJjOTk2NmE1MjRj.png",
    "fallback_image": "",
    "topics": [
     "attacks",
@@ -683,8 +785,18 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
+   "also": [
+    {
+     "source": "Agerpres",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVUpXeXhBek9xbzVIUFlndF82dkVBMHFPR0haUXJvZ3hBQ1pmWG1JazBFYm8zVDI5S00wakROVi1aX3JIcFRFYno1MmdpMFAxUHYxWVRNUEI4R0xVbTJ6ZTBYSGEzTFFkX1JUSm92a0o3NndmUVZkRDFuNDZwNUZyalNsMWZDZExkcS1rYVhmTVM2eTNyTFp0azM0dDJRbWJXaFFzaTNMOTFITDZUWmlYSm9KdVdvMFRTU0w5U2d0NTZvQlQ2SlFVeUFKOU9NOVVlVTBNYVJpc09DOEIyQnZpMg?oc=5"
+    },
+    {
+     "source": "ZIUA de Constanta",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWmU1enBMZ1pOZ2Y1QWo0dmVFMmVTUy1RbnZFT3RoOE1BSnhRNkRJc2R0ZnMzbHJndFpQTi0xNUllb1FRV2RscFNBQUZ5aUM4LUlIMVRNeG1ucXlqV3VaTXhZcS1PYW1yVE5GVkdQVWozOFNud045TzN0Mm05YXMteXh5eWoxMG9SMWFoQnZPUzdvZ2lrOHB5VUJMSWRHMkQ5WHNJY0pVV0dLVzFMYjNveG8zeDhqb040MXZST1BsUzVlOU9nNXo2Tzdud2dYZC12eTNsWlNXWGtrM1NDSEMta0RlYzU?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": null
   },
   {
    "id": "9ce1490060ea",
@@ -856,8 +968,66 @@
     {
      "source": "Financial Intelligence",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUXlndE5OODlIS1dTdDVNS1pDVHR0bDF0YWZNVjhxcUhaT29HN0VHUEhHTjFhRWNhSGlnVGtXbmVrdVBZM3ZlaXYyQWQ3VE9DV1VQQmhrYjY2ejRjMVZjclM2TTBManJLbTZTTGRuOFpPTV82Y3NSR2t4QWxPZzdWOEN3YnVMdzRhUndqZmZoX3NYS0dSWmt5bEFhWVBxZEVodjAxa01TRF9UaDZWbU9KWThrT2JZcDJPSnlHWjVreDB1dHl1UkRDbllFcDc5TzhmSXNjRWNDRDB2NjcydXlLWEFZbEhVVFhETVEzOVRGZnRtdlkwcDQyT19PNjdJWFE3b1NIREJMa3RQRnZWUmhYRWtpNkhYLXNtMVJlWGxtUDQ?oc=5"
+    },
+    {
+     "source": "Spotmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekcxVFM5MUNzUnNxN0pCQkVxcUtoWjhCMDJUb1drVnNiSV9WUjJERThWQmpsb1AwcVpLUG52UG9oU0lzMm15Y0Z1Vnl3Q0JRQmRiU3FfY19oa3dNTnZobFNMeVU2YnR5ejJsLWZpUnUwdjVsTy0tZnRoZFpaYV90SnB6QmJQaDFlY0ZfM0tTdmVLaWFrdDB6Zl9Da3ZfRzRJNUV6Zkd0QVZSbkVlbjJDNy05eW04NG5qNm5qMlJoVEdDaTBiQkRYb0NYc09pUnR5S2hkR1l2SFhVQmt3RHc?oc=5"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMGJTR2FpZGZ0dEE4OE9HdE1FMHpoRUVHellzeGc5MkxreDVzUUJ0Sm5IS2wyVEFzQkRCOUZOeWo5YUYyRjVfSzVycFd3M0h0TExMdURseEkwd3BaT08wRzk0VnVHcFhKZmZ0aExMazhFbndmZ1hPVWgycVZaYXN4RVA2N25id2J1QVZGZ19XVGh2S1BHeTdBcHc2Q18xRFZRT1ZTMW5oLW5scl82MTlhaXMzbGZ5OW9rOElybU1RR25xdGxLUk04NzlmZmZjOHgydXhrQTdRVTFmMUJRQlRyYU9n?oc=5"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQWnlTajNSZmR0SjFJS0NmUnhXQzl2MlR2bEF0eVdGVUtwdVRHZFRwbmR0Zzl5SE9QaUJCNlo5cWU2d3ZTQkJOemFtUXFZbDQ1TVRDT0llOGZFRG1hWm9LUVRkaGxzTmJUS205RHVXV0tOcnU1SndqX1VQc0ZUWmlhVkhkZDVkQmVUU2Q2YndhX01pel9SeWR5dHEwM2xuQVU3ZzAyNkt4ZzBPU1dwSTVuMDUzZ0dINnB3YnJuR1dzcTRjNDE3OTh6djlGYVRSVzliUkM3X1k5NmRXeVBySUQ3MjJhZTVXZ1V4VFpaOUJuMFJSRkhpT0gwb0kzV1BhQldLc2syRXdPZ05fazFxSXFhTUhNQVh5WFQwUU1mVDM5MEg?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7cc1052d65bd",
+   "lang": "en",
+   "title": "Russia Accuses Ukraine of Escalating Tensions in Black Sea",
+   "titles": {
+    "en": "Russia Accuses Ukraine of Escalating Tensions in Black Sea"
+   },
+   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black Sea, alleging that Kyiv was using a corridor designated for grain shipments to transport military cargo.",
+   "url": "https://www.jordannews.jo/Section-24/Europe/Russia-Accuses-Ukraine-of-Escalating-Tensions-in-Black-Sea-60242",
+   "source": "Jordan News",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://imgy.pro/jordannews/993x560/12202619102722378105784.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.r95qafzGLIj48KDXmDDJzw&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "778690cfeed7",
+   "lang": "ro",
+   "title": "Întâlnire la MAI pe tema situației din Marea Neagră. Va participa și Nicușor Dan",
+   "titles": {
+    "ro": "Întâlnire la MAI pe tema situației din Marea Neagră. Va participa și Nicușor Dan"
+   },
+   "summary": "Președintele Nicușor Dan participă în această dimineață, de la ora 10:00, la Ministerul Afacerilor Interne, la un briefing de securitate pe tema situației din Marea Neagră.",
+   "url": "https://ziarulamprenta.ro/stirile-zilei/intalnire-la-mai-pe-tema-situatiei-din-marea-neagra-va-participa-si-nicusor-dan/612975/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/12/ORIS-SOFI-pupa-ARSVOM-18.12.2026.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IkaOD3TgSUd0h7GSO-_lEw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -877,6 +1047,29 @@
    "fallback_image": "",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "69d0acfd2aff",
+   "lang": "ro",
+   "title": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este...",
+   "titles": {
+    "ro": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este..."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSG9jU3pVVUd6RXowUHpiYmdsQlMybzQ1YktVWHBwYzgtQ2xsMXNIVk8yVFBMMkZJcWcyTDlKVmNkeTVORzBhTWlUTUNRTUV3OUpoMUw1VW1aUE9ndmlkclJXal81LXUwR0pfaVl1LUZ1dWdVUDc3Z2pOWDZ0SHp4eHpTWWs4aFFDQUZLZnF1bjZ3Y2sxSGE1dlFKYW4yWmlpV0hjRHpXeWw1LXA1OHpoWDF5SnJnanJqSWdxNDBudlpHYlUyS096SmUxblFnUGRpNmfSAdcBQVVfeXFMUEsweVRTeWRLYnNrdk0yMFdZb2NoQkU2LWJBdlk1b3VtRTdycmVhRzJTSzI1N21LNk41Y1EtaFFRVmFDOFUya1dhNEdZeTZ1b0dudUc2NFVkZGdRZFFWcndxclloanBvZjZpbWZRSlN4em9LclF5dV91QTg1UmhwZHFsMUMtTGozaWV5cUQteXQtTzZDelMwTXZQM1kxWkM4WU5CQmtiejRLc0dqWGRtdVZiWVY4QlZIODcyV3lmendvN0JiczAwZDN4RDVkZTB4MlBuTEVqdG8?oc=5",
+   "source": "Kanal D Romania",
+   "published": "2026-12-18T15:18:50Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
     "shipping"
    ],
    "places": [
@@ -1217,6 +1410,58 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.0gMSwROUN0fhiMpEVFn_vw&pid=News",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e1b43a961fb9",
+   "lang": "ro",
+   "title": "Reuniune pe tema situației din Marea Neagră, la Ministerul de Interne",
+   "titles": {
+    "ro": "Reuniune pe tema situației din Marea Neagră, la Ministerul de Interne"
+   },
+   "summary": "Președintele Nicușor Dan participă, sâmbătă dimineață, la un briefing de securitate pe tema situației din Marea Neagră, după ce trei nave comerciale au fost lovite de drone în cursul zilei de vineri.",
+   "url": "https://www.radioromania.ro/Actualitate/reuniune-pe-tema-situatiei-din-marea-neagra-la-ministerul-de-interne-id251503.html",
+   "source": "radioromania",
+   "published": "2026-12-18T11:31:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://www.radioromania.ro/img.php?u=https%3A%2F%2Fwww.radioromania.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F19%2F251503%2Fc177-59539be2-1797665792b00f2e1a.jpg&w=960&h=540&c=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.x65LNPRAlSwSPu1mysn3aQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Agenția de presă Rador",
+     "url": "https://www.rador.ro/2026/12/19/situatia-de-securitate-din-marea-neagra-este-analizata-intr-un-briefing-la-ministerul-de-interne/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e0ec84acc30f",
+   "lang": "ro",
+   "title": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei",
+   "titles": {
+    "ro": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei"
+   },
+   "summary": "Forțele navale și aeriene din șase state membre ale Uniunii Europene au desfășurat, în perioada 7-17 decembrie, exerciții și activități militare comune în Marea Mediterană și în Marea Egee, în cadrul.",
+   "url": "https://www.antena3.ro/externe/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-815542.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-18T11:27:00Z",
+   "fetched": "2026-12-19T07:51:29Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/12/19/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-1128760.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zpC45Pola1LskhmM7e100A&pid=News",
+   "topics": [
+    "policy",
     "shipping"
    ],
    "places": [],
@@ -2005,6 +2250,10 @@
     {
      "source": "Atac de Constanta",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamJwNmpSQjNxU2ZJYkd6djQtVnZzUEN1Y3g2eXpSRHdhZFRtVWlHRjIzQVR4eWFRdDdjZWYwcjl0Tzc1WlJMbUhJSy1Zd2hsY1JrMVB3c3Z1TXAyRG54UkJINWZyLTZoeGlyQ3YzNTA4cHJDZjk2SWRzSWw5TVFfYjRBN0J3T1hTSzEtRWJLN2VyY2IxSDQ2UFVld0FXN2E4dThUZXE4aThfY1dUQkthZ0VVYXl4NER5MDVmZTZzc2lKTFJsWlBrMA?oc=5"
+    },
+    {
+     "source": "atacdeconstanta",
+     "url": "https://atacdeconstanta.com/trei-nave-lovite-de-drone-in-zona-sulina-aproape-noua-ore-de-interventii-pentru-echipajul-sar-apollo/"
     }
    ],
    "img_tried": true,
@@ -3824,6 +4073,14 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/actualitate/briefing-de-securitate-dupa-ce-trei-nave-comerciale-au-fost-atacate-in-marea-neagra-participa-si-nicusor-dan-4087383"
+    },
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-participa-si-nicusor-dan/"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://observatornews.ro/politic/briefing-de-securitate-la-mai-dupa-atacurile-din-marea-neagra-asupra-a-3-nave-participa-si-nicusor-dan-676147.html"
     }
    ],
    "img_tried": true,
@@ -10323,210 +10580,6 @@
      "url": "https://www.24chasa.bg/mezhdunarodni/article/24087004"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fc9a60070d19",
-   "lang": "ro",
-   "title": "Nava „hotel” Elisa, construită pentru Neptun Deep, e aproape gata în Norvegia. Cum va susține exploatarea gazelor din Marea Neagră",
-   "titles": {
-    "ro": "Nava „hotel” Elisa, construită pentru Neptun Deep, e aproape gata în Norvegia. Cum va susține exploatarea gazelor din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlVmaEw5eExVcl9IM0pUWlhmTFMwYnZLanAzY3RPeW1BUFVsRnRld3pyTTZwZGlEcG5MLUEyT2xEYk40dmtpbVJrNDR2c01zVXZyMFJQcVlBTnpHeHo3anF6Yy1uVEI4b2xzSjd1RWQ3OW02NG51Y1JKcVNXUVhQUXhGZGM5LVZwWWhHNlE0eFNVbUJzSDFrWGNsOHBYZVpmdXQ3ekJmbUJMOURJVlozZGhHQzdLZ3FOZldxVTB0NkxfcTN5WVAtcE56YWhzRXN4RUpmYTd3NVh1X3ZYLUUxN2syLXJDTXJXUzI4YU1UMEdaVEN0QWFYcGI0ZHkwdDNaM3fSAfcBQVVfeXFMT2VnSDBDb0hwcGJhMk9ZejdrSzlYdFBlWjVnWFhQdTdIeUx2NEFwbGViS2Q1UkloNHVTM1BGWkJ2cWwtMVhkai1vVnN1aWdpWXVQaVVWbkFtaUFYRkxwVjJFM1Y2VFE5VmVVcXlQYXZtaWotOXMxX1R2RERic2RmTTdnNWhfb2wwSGZtODMyNUVKaGlmMFZHRnZNbWdoWWktcHRYa3BCU1RtNmh1dUc1T1UyZnRFY284VkdlSnVVakg2dlZTaEZkNlljdWVlT1hIZGYydkJ2aTNsVmFVeEcwa0g0bnZ4eHlnc2JHLWh6clh1cDdDdFpqdw?oc=5",
-   "source": "Antena 3",
-   "published": "2026-12-10T14:34:00Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "784ce601198c",
-   "lang": "ro",
-   "title": "După atacurile asupra navelor, România, Bulgaria și Turcia discută întărirea cooperării în Marea Neagră: Ce propuneri sunt pentru grupul naval",
-   "titles": {
-    "ro": "După atacurile asupra navelor, România, Bulgaria și Turcia discută întărirea cooperării în Marea Neagră: Ce propuneri sunt pentru grupul naval"
-   },
-   "summary": "România, Bulgaria și Turcia vor discuta la sfârșitul lunii decembrie măsuri pentru a-și întări cooperarea militară în Marea Neagră ...",
-   "url": "https://www.stiripesurse.ro/romania-bulgaria-si-turcia-vor-sa-si-intareasca-prezenta-in-marea-neagra-ce-misiuni-in-plus-ar-putea-primi-grupul-naval-comun_3943696",
-   "source": "Stiri pe surse",
-   "published": "2026-12-10T14:30:00Z",
-   "fetched": "2026-12-11T11:42:49Z",
-   "image": "https://www.bing.com/th?id=ONUT.-p-r34f16j60SEKfmMp6Og&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-p-r34f16j60SEKfmMp6Og&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "59db7f755c49",
-   "lang": "ro",
-   "title": "Motorina se întoarce în porturile României, în ciuda dificultăților din Marea Neagră. Importurile au crescut cu 23% în 11 luni",
-   "titles": {
-    "ro": "Motorina se întoarce în porturile României, în ciuda dificultăților din Marea Neagră. Importurile au crescut cu 23% în 11 luni"
-   },
-   "summary": "Volumele de motorină care au ajuns în porturile României au crescut cu 23% în primele 11 luni ale anului, până la 3,88 milioane de tone, în ciuda riscurilor tot mai mari pentru transportul comercial î ...",
-   "url": "https://adevarul.ro/economie/motorina-se-intoarce-in-porturile-romaniei-in-2578269.html",
-   "source": "Adevărul",
-   "published": "2026-12-10T13:48:00Z",
-   "fetched": "2026-12-11T09:56:55Z",
-   "image": "https://cdn.adh.reperio.news/image-d/d0b1bce9-11ca-4325-9967-a5755eb2e2eb/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gl05DQlA1DQXiIcgOaOOlA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3bfbff7234a2",
-   "lang": "bg",
-   "title": "„Ню Йорк таймс“: Атаките в Черно море застрашават търговското корабоплаване и поставят НАТО на изпитание",
-   "titles": {
-    "bg": "„Ню Йорк таймс“: Атаките в Черно море застрашават търговското корабоплаване и поставят НАТО на изпитание"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTk5TVE5NU25wb19VVVo1VVB5U2paSUxXTklyb2J1cE4zdDlRVW1hMlZnc3M3OGVjUUtta3Z3d0UtZ3hEVExqNHdqejhkcTBMX0lkYzY0NnBVdUYzd2I1SVh3ZjZmaURvV000TktqRVRqeGZ4eml0TUJXYzluNVZwTlN5bG1ORUhFM0xWNkVldWtCejcyU2xsb2Z6cktCeWN0emQxR1FpVWxNeUYxNGh2UVlQUzlVYU5vU0ZRcGx5VmhCeUk?oc=5",
-   "source": "БГНЕС",
-   "published": "2026-12-10T13:26:00Z",
-   "fetched": "2026-12-10T15:55:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0546ded5fc26",
-   "lang": "bg",
-   "title": "Порт Констанца пуска американски дронове за охрана на черноморския зърнен хъб",
-   "titles": {
-    "bg": "Порт Констанца пуска американски дронове за охрана на черноморския зърнен хъб"
-   },
-   "summary": "Румънското черноморско пристанище Констанца започна да купува американски дронове за наблюдение. Първите четири са от типа \"Тритон\" (Triton) и предстои доставката на още осем. Тези апарати ще допълнят двата, които влязоха в експлоатация в порта на...",
-   "url": "https://www.dnevnik.bg/sviat/2026/12/10/4990570_port_konstanca_puska_amerikanski_dronove_za_ohrana_na/?ref=rss",
-   "source": "Дневник",
-   "published": "2026-12-10T13:17:00Z",
-   "fetched": "2026-12-10T13:56:26Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4990572.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "chornomorsk",
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a7dbd888f924",
-   "lang": "en",
-   "title": "Russia claims strikes on 82 ships as Black Sea security concerns mount",
-   "titles": {
-    "en": "Russia claims strikes on 82 ships as Black Sea security concerns mount"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRi1lclZxZXFNd3ZVdUlVYWp2VnFVRjVMcTlUWS1jMEF3bl9FRWtFZGUxOTBrVVhldXJqbDBsMkJIMk5lWlQwejhocVdmcFNSRkRTelN2MmVpeDAwbzFXdHVnODdZVjdPTl9fMlNkX2RVMVowa0gyRWFnaDdieU10SXFDZlNlM3NndXJtZ082d3piZ3A2U0FnMHVn?oc=5",
-   "source": "safety4sea",
-   "published": "2026-12-10T13:12:04Z",
-   "fetched": "2026-12-11T07:56:48Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4040fe8c88c6",
-   "lang": "en",
-   "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
-   "titles": {
-    "en": "Black Sea transit deal \"not rocket science\", needs political will, UN says"
-   },
-   "summary": "Creating a UN-backed mechanism to allow the transit of grain through the Black Sea \"is not rocket science\" and could be done quickly, but there is not yet political will to do so, said Jorge Moreira ...",
-   "url": "https://www.al-monitor.com/originals/2026/12/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says",
-   "source": "Al-Monitor",
-   "published": "2026-12-10T13:12:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-10T211211Z_1_LYNXMPEMB92EN_RTROPTP_3_UKRAINE-CRISIS-ODESA-GRAIN.JPG?h=c9f93661&itok=BQLOX57N",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BrVp1tQ40eaJDF6EsUcAWQ&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5a8bfe62dc78",
-   "lang": "bg",
-   "title": "Радев: Най-важното е, че престанаха атаките по кораби в нашата зона в Черно море",
-   "titles": {
-    "bg": "Радев: Най-важното е, че престанаха атаките по кораби в нашата зона в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdV8wTmQwcjJBa1k3TzVzWW9uY3ZNZGc5YWxyMGNMaWJqYzJ1SlRPc2lZRU1VcDNSTTBFQlg1NEJXZ3IwWjNhc0ozR0tfTTI3T21rUlBpMkpLZm44NTA4Q0tSYTFMMEI0a0ZsSVk3M29tMEtpWEFpYjl0dFhkdWNaSmpsZ0gzUzNCaUhzYnRyVjJrbzZMN2luSS1NSm5jTExaV3BxZ2lybURNY1d5?oc=5",
-   "source": "offnews.bg",
-   "published": "2026-12-10T13:11:57Z",
-   "fetched": "2026-12-10T13:56:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "97631b82a97f",
-   "lang": "en",
-   "title": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure",
-   "titles": {
-    "en": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure"
-   },
-   "summary": "The Maritime Security Hub, with centres in Constanta and Varna, will strengthen Romania's and Bulgaria's capacity to monitor threats and protect maritime and coastal infrastructure, President Nicusor ...",
-   "url": "https://agerpres.ro/politica/2026/12/10/x--1618511",
-   "source": "AGERPRES",
-   "published": "2026-12-10T12:47:00Z",
-   "fetched": "2026-12-18T10:47:07Z",
-   "image": "https://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "constanta",
-    "varna"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
