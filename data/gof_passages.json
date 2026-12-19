@@ -4579,6 +4579,19 @@
    "name": "LLEVANT",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-19T09:46:32Z",
+   "dir": "out",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
