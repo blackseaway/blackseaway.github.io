@@ -5,7 +5,7 @@ summary: "Three weeks before drones hit three ships off Sulina, a Telegram accou
 author: Black Sea Way OSINT Desk
 image: assets/uploads/2026-12-16-telegram-ship-spotters-map.jpg
 kind: analysis
-draft: false
+draft: true
 ---
 On 23 November a Telegram account called "Danya Kuznetsov" (@dan_kuz2) posted an ad in a Russian-language group for people living in Romania. It was looking for "a person to watch sea vessels" in Constanța, Tulcea, Galați, Brăila, **Sulina** and "other settlements on the coast and in the Danube Delta". The duties: track ships' movements, monitor "emergencies and abnormal situations at sea" and pass information on promptly. Russian was mandatory. A camera with a telephoto lens was "welcome" ([Telegram](https://t.me/romania_russia/12395); [Black Sea Way](/en/articles/telegram-recruiters-ship-spotters-romania-bulgaria.html)).
 
