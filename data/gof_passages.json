@@ -4653,6 +4653,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T15:43:53Z",
+   "dir": "in",
+   "mmsi": "305664000",
+   "imo": "9521693",
+   "name": "GOKOVA B",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
