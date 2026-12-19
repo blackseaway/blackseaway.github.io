@@ -4776,6 +4776,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T21:42:28Z",
+   "dir": "in",
+   "mmsi": "371841000",
+   "imo": "9425784",
+   "name": "BODRUM-M",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

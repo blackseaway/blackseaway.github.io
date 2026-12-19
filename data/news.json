@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:46:03Z",
+ "updated": "2026-12-19T21:43:12Z",
  "items": [
   {
    "id": "a767dcafb7c9",
@@ -115,7 +115,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXI2dzNESXRYNFZablBsaDJZWWR4MzhONXNHckw4RTRSdk5LQTFUODJ6ZkExczEySG93LWFTNWpOelpxSHNVczZKLTlvYjFUejNfdXduYnBPNzNkX25rS21MTHRYRHNjU2pTdnU3YVpZRU5YV3B0ZzFUVUoxUTU4c3BUTTFUeHVNOGtORTF2a21JbEktZ1M0bQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -348,6 +353,10 @@
     {
      "source": "Інтент",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5"
+    },
+    {
+     "source": "Balkanweb.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbU9rSjhRR2xycVoyWkh6dXdGblR2WElYd2FPMGFPMVppMU5iX1Y2VTM4dmo4SnhWeTJLZi1VZXc5ZEJ2T2dmT05rSTJQY1FIYW1Qbk5oMTRVRzBsSEdFX0QydWM0Rm1xN1dsLUJhcEdRaURBcnl3cUpvMkxsMlQ1LW5JLVd0MGRKcE9qREl4bFl5RTZYdEJTWExraTk2OERnZXF0RzJFQS1NWUVnNW5CVHlYbWtRZUxja0pPUGdtUWlMaGJMLUR5YU4zTUIzUDQ?oc=5"
     }
    ],
    "img_checked": true
@@ -749,6 +758,10 @@
     {
      "source": "The Times",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcENmVmJJcFFRN3FLNGN4LTkxY0VuaEt2UmRKUXVwQkpRSnVlRk1GQks1eDdGblE2MWtEX0s3YkdPZmg4Q3ZwZ0ZvQzZ0QVlDZTZSN2JJQnJ2a1Z4RW5wZ3plWWJVNWdFT1R4ZDllZVlaekJzang5eW1QQkZNWk56bUJCaTNEMmc5V0kzNw?oc=5"
+    },
+    {
+     "source": "Daily Mail on MSN",
+     "url": "https://www.msn.com/en-us/news/other/romanian-fighter-jet-shoots-down-russian-drone-over-black-sea/ar-AA2jX6vy"
     }
    ],
    "img_tried": true,
@@ -937,6 +950,27 @@
    "source": "DCNews",
    "published": "2026-12-19T09:41:00Z",
    "fetched": "2026-12-19T10:40:15Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "24d21ef06a4d",
+   "lang": "en",
+   "title": "The fire on the GMA SULTAN, hit by drones in the Black Sea, has been extinguished. The crew members remained on board",
+   "titles": {
+    "en": "The fire on the GMA SULTAN, hit by drones in the Black Sea, has been extinguished. The crew members remained on board"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaHRNVlNpaUhqZjRyTmplM3ZFSk43TFJpZWg2MXhqU2hKUFVtckRNV3o3a3JKWV80dkpzSWVqRl8yMC1oRjBoMU4zSXNBall2XzZtanRyQm16Y0N2MTlxOHh2ZlRXMjJIRWJjdmVDWFB1VS1tRlBWeDdnOWdENG94MDlUYWRyZEFNa2tVeHFQQjVhSWhUVnpZRlNLR3VOb2Foa3IyQUkyb1ZBVWdPSTVv?oc=5",
+   "source": "Informat.ro",
+   "published": "2026-12-19T09:06:10Z",
+   "fetched": "2026-12-19T21:38:51Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -1218,6 +1252,10 @@
     {
      "source": "armymedia",
      "url": "https://armymedia.bg/2026/12/19/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D0%B5%D1%81-%D0%B3%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B8%D1%85/"
+    },
+    {
+     "source": "bTV Новините",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWF1LWVlUnhKdnJ4UzRWR21PcENXSnYwYjFubUFid0tOcU5meU8tbGJhZ3VrNXd5RklvYV9KTUNBYjZya0RFWjJxS01zcHJ6Y1pTWEFNVHJWNTVYd0Z4NHNkYTlqTW40bTAybS1oRC1ZNE9lOGs5WGtlRU9mRkx1a2gwaW9zbTlrTmZxd1RERlE5bHVwSFNTbDMzcS1ZUlF0Qk10cUxnNXlNLTU1X0w2TXNkNGR3T2lfRWxneHdDM2hOUkVST3pZU1VSLTUtczM3ZmJz?oc=5"
     }
    ],
    "img_tried": true,
@@ -10508,6 +10546,28 @@
    "img_checked": true
   },
   {
+   "id": "6d5ed5b457e3",
+   "lang": "ro",
+   "title": "Ziua 1755 Rușii promit trei armistiții de Sărbători. Flăcări în Taganrog și patru nave lovite în Marea Neagră",
+   "titles": {
+    "ro": "Ziua 1755 Rușii promit trei armistiții de Sărbători. Flăcări în Taganrog și patru nave lovite în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMjkxU0xRS2lPQVNCSzRBM1Z4dVBpTWxUSEQtNmFHSjBqclY4enRQanhQaEhhTzQwSHNsYkNoV1JDSU9KWUlxVXdTak9GQkhzYnYxM2tsdTRKY3FvU1JuUGlZSDVyS2pwWnNZRTByUklseXhPZU8xYkJ6TFVBV3FDaE9OVkVwM3NKeW01MHZ1SkxLQi03MmpsckRzUGxjWkd3VzJMX1NOS002TFVEU19mWElsaVEzdkFpWkktWmltUzZKb1lmbzlNTktEaGR1QmhIT1BEcHJKZC1xT1NYQlcwdGxTemJ0RVQtVHRQWA?oc=5",
+   "source": "Spotmedia.ro",
+   "published": "2026-12-14T21:52:00Z",
+   "fetched": "2026-12-19T21:38:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "a69efab63ab0",
    "lang": "en",
    "title": "EU Council defends international maritime law",
@@ -10647,6 +10707,10 @@
     {
      "source": "AP News",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5"
+    },
+    {
+     "source": "Orlando Sentinel",
+     "url": "https://www.orlandosentinel.com/2026/12/15/russia-ukraine-drone-attacks-kill-syrians/"
     }
    ],
    "img_tried": true,
@@ -10841,6 +10905,51 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "456c22827f4d",
+   "lang": "bg",
+   "title": "Товарен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе",
+   "titles": {
+    "bg": "Товарен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUo1MmdCZ0NCY19FZnBJMTFTa0UzSHlNVjZ1VXUtV0JGVE5PN08tdGdVVXBfczl0MFpjMlpKRWJjZDJnbzNXWU56RjNhMmdvcUttWm1WX3BOU3lFbU45Z1IxNk5sNGVhU1NhMVN3UUgyX2VxTXFSeU1UVUlXcmVhS1I4b0dqNFQ3anRKS2lHbU1CckxLYWQyUU9OQjRka3VIVmIxZllTeWlMUENoelU2elhJS282ZG5MMVJ4VF93?oc=5",
+   "source": "БТА",
+   "published": "2026-12-14T14:53:53Z",
+   "fetched": "2026-12-19T21:38:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b292270933fd",
+   "lang": "bg",
+   "title": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно море, каза премиерът Румен Радев в Русе",
+   "titles": {
+    "bg": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно море, каза премиерът Румен Радев в Русе"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW83Rjc2WjNxMy1leFdIdUhmTUt3NXlwbERKeGN6Y2xRbGg1QTFBRXNqUDhjWHJiWWFPVzUwSUFWM1RsWlFmVmljeVNueEV4Rk4wVFJoa1ktWl9hSmFabUctMVlkc0gtellMS3NvYWFuMTA0SkgtYzE5U3RhRE9XVk11amtMeHh2NnF2b1JPcVc5bUhoTlBCUXlud1k1dWFDaDczMFRlTjFZUlRQWjA3VF92SnlwNGRQcDhRWEMwNDFwQQ?oc=5",
+   "source": "БТА",
+   "published": "2026-12-14T14:15:00Z",
+   "fetched": "2026-12-19T21:38:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -11088,98 +11197,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "76a90fb5cee9",
-   "lang": "en",
-   "title": "90 military strikes on ships in the Black Sea repelled in 2026",
-   "titles": {
-    "en": "90 military strikes on ships in the Black Sea repelled in 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZS1veFRpNTRjYU8xcFN4TTN1VGo0bzVoNF9rbl9PS29BenVCR29kMmJNWUo0OWRLSGZvVTNmMzl5LWZBMTJwX0s4cjk1ZUZReGs1Zjl2QmxXSHdHMHhuNUJFYXVOQW5EbGM2Sm5jd3lNSGdYVzcxOUFoLVY3TXl3VzczZmUtajZsLWpfWlhNRThLZXRzX0pIcC1nTE0zNnpOZkhhZ9IBqgFBVV95cUxPZ1hURzk4MXRIQXQ2QjBadzhNdm5WcERBOEJGeUpWNjVQcWJ2ZHR4X1c3WWM0WG9nLWZnMDMzd1hHcE1HdzN6aDFwTFhuMDViZzE0NWFQT2k1TWtzM1RpRVA2SFlWeGFBdFdEMWswZ0htMnRVRE9LWkJsVGVqNTd3anRaa1gwcWtyOGFpVUVkLUFad0puU1d3VmR0NWZNVUZqY09LdFh0ZkdPdw?oc=5",
-   "source": "BurgasMedia",
-   "published": "2026-12-14T10:56:43Z",
-   "fetched": "2026-12-14T20:30:31Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d02898ae6223",
-   "lang": "en",
-   "title": "The ship that burned in a drone attack drifted off Rize! It drifted around the Black Sea for days",
-   "titles": {
-    "en": "The ship that burned in a drone attack drifted off Rize! It drifted around the Black Sea for days"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRm9LclZmc3Q0X0tiTXJnSi1XLVZuVEdCbE1Ud2dHSGJ3TlFJdm0xTkxNN1psNzUzaDNVQTRMQTh5Z3lCS0ZFc1lSQVVuS0FvNXhZMkdVUndJWUVMSlhWZjd6YlFxVFN0eVFFc3VOMkxBRnFnclpoeUQ4ak95SlJPTnNWNlp6SEc1VDdZ?oc=5",
-   "source": "Haberler.com",
-   "published": "2026-12-14T10:49:47Z",
-   "fetched": "2026-12-14T23:36:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a05b911e943d",
-   "lang": "en",
-   "title": "Ukraine's grain export outlook cut by another 2.3mn tonnes as Black Sea shipping disruption bites - USDA",
-   "titles": {
-    "en": "Ukraine's grain export outlook cut by another 2.3mn tonnes as Black Sea shipping disruption bites - USDA"
-   },
-   "summary": "The US Department of Agriculture (USDA) has cut its forecast for Ukraine's grain exports in the 2026/27 marketing year by a further 2. 3mn tonnes to just under 31mn tonnes, its second downgrade in a ...",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-grain-export-outlook-cut-183624336.html",
-   "source": "Yahoo Finance",
-   "published": "2026-12-14T10:36:00Z",
-   "fetched": "2026-12-14T20:30:31Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0570474b3e8e",
-   "lang": "bg",
-   "title": "Премиерите на България и Румъния разговаряха в Русе за нов мост над река Дунав при Русе – Гюргево",
-   "titles": {
-    "bg": "Премиерите на България и Румъния разговаряха в Русе за нов мост над река Дунав при Русе – Гюргево"
-   },
-   "summary": "Министър-председателите на България и Румъния обсъдиха в Русе изграждането на втори мост между Русе и Гюргево, подобряване на корабоплаването по река Дунав и ...",
-   "url": "https://utroruse.com/article/1347513/",
-   "source": "Утро",
-   "published": "2026-12-14T10:30:00Z",
-   "fetched": "2026-12-19T17:10:59Z",
-   "image": "https://cc.utroruse.com/kts-ST17S6zh-KmjzjhIdFF21akf_8E3vkwfyk-3KNg/rs:fill:1200:630:0/g:fp:0.5:0.37/q:82/plain/local:///1797265803601/2505e386098f60bd12954df115043e2b.jpg@jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.y-167XV_KppddKhXHqJx9w&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
