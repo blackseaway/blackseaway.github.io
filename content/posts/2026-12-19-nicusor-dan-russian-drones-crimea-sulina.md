@@ -3,6 +3,7 @@ title: "Romania's president: the drones that hit three ships off Sulina were Rus
 date: 2026-12-19
 summary: "After a security meeting in Bucharest on 19 December, President Nicușor Dan said there was 'no doubt' that the drones that struck ORIS SOFI, GMA SULTAN and QUEEN B II inside Romania's territorial sea the day before were Russian and launched from Crimea. He cited their trajectory and analysis of recovered fragments. It is the first official Romanian attribution for the Sulina strikes."
 author: Black Sea Way newsroom
+image: assets/uploads/2026-12-19-nicusor-dan-sulina-cover.jpg
 kind: news
 draft: false
 ---
