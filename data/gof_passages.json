@@ -4605,6 +4605,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-19T13:48:57Z",
+   "dir": "out",
+   "mmsi": "273251360",
+   "imo": "9244207",
+   "name": "ALISA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
