@@ -3821,6 +3821,20 @@
    "lat": 59.847,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-314001020-1797745925",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-20T07:59:07Z",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.9632,
+   "lat": 59.5684,
+   "detail": "no AIS for 127 min",
+   "alert": true
   }
  ]
 }

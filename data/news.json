@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:02:10Z",
+ "updated": "2026-12-20T07:58:17Z",
  "items": [
   {
    "id": "0d8a68b12601",
@@ -394,6 +394,10 @@
     {
      "source": "Los Angeles Times",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVFFMnNjZlhXbWZQT2JwQTJjeEZKU0RVUWhUcG85Xzg0Ykx2N3p6d2ZPNVpzdGlnQmNRT3YzVXIyb05JNjlvRWR5ZXhpbjdQNUpLUk9RQmJYM1pjdkhmME9lMHdRQzNJOFBPV3NSMDB6ZjR0S3VpREtkemdxdUY5WEF6Tl85TEVRV2g0bXd5TTMtam1GNGlfMWk3QjRSVlpKR09kMjZkMVZTOWswRVN1NjZXSlVwYkxDSjZJ?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZkY0WlpKYmZyYnBNS1Z3OGFoQzBRdklUU01JZ3ptMG8zMlFNald3U3o2c3BuaTFqc2RJUWdublZUUFpnczJfMHhoaXcwWkdBajc0d2ItWEVqZFhENnlmc2ZtOXl3THdBanZkS1pEb2dxYmozMGwwVlhSVkp0aVU5LXFYUVNRU29qaXRPekxIM0E?oc=5"
     }
    ],
    "img_checked": true
@@ -401,17 +405,17 @@
   {
    "id": "a576c60df9a7",
    "lang": "en",
-   "title": "Two Indians were aboard oil tanker hit in Black Sea drone strike after Modi-Zelensky Brussels meet: Why it matters",
+   "title": "Two Indian Seafarers Safe After Drone Attack on Black Sea Tanker",
    "titles": {
-    "en": "Two Indians were aboard oil tanker hit in Black Sea drone strike after Modi-Zelensky Brussels meet: Why it matters"
+    "en": "Two Indian Seafarers Safe After Drone Attack on Black Sea Tanker"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPelJkTWIwLUx4ZmVyakxPNWRYck5TdGNOekdWOHBmdHR1S0sxa01ucGtrYkhrUzBzSGF6c3V5WmdjM2x3ZnBLOEVoY09TeGlWYkEzZzRGQ0EwVG1aQmJHcFAzdEktNDlQeFltQzEyYjdBTm00cDlxcTNKNG11LXY5SWdZaXpITTQyMU1PQ0NuU29TZEJNcnfSAZsBQVVfeXFMTmhyVVNjRDVHRnltUmN1RWhYMnZiWnc4RGltX3RWNjhCWUlKNFhESnVBc212V0UtSzhiaTVlRldFRm9zVEIwblRKbFNyX2FXODNma3haUExwSGttZ1pzZmhiTUNCUGhQR3hzelR5THBMc3doVUJPQjJjUm1uZzJDV3U5QTRxcG9VU1lzb2I5UlpNWTVFaWVXbThPR28?oc=5",
-   "source": "The Week",
+   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
+   "url": "https://www.deccanchronicle.com/world/two-indian-seafarers-safe-after-drone-attack-on-black-sea-tanker-2015703",
+   "source": "Deccan Chronicle",
    "published": "2026-12-19T16:11:01Z",
    "fetched": "2026-12-20T06:57:34Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.deccanchronicle.com/h-upload/2026/12/20/2129000-capture.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.1Ir5DjZQetlxVE0NDjS5Hg&pid=News",
    "topics": [
     "attacks",
     "energy"
@@ -425,9 +429,14 @@
     {
      "source": "Dailyhunt",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHFpQmNmd2F1YVgxZlQ4OUVGNk5BVTgtWmhzN3QtQXIxbVl4djdtZkdhMHpPcjNhekpuX3ZJZnhIQnoyZmdnb1FwUkdNWlQydzZ1N0NmRF9OaFg3NkFNdExLRGRYOUF1OFJjRnRGUEJWV3JTWXZVRWdtZWRybTNkZWI4VWFrbFdGRHNQV2FoNHRjLXlLWnZESGowUG93dFY4X1c0NF9hR0lVM1JwTjdQZDZjWG83djhPQ3BRM0FEczFianZhc2ZCX3NMcTdtNEVMQVlqalJhSFBzcnA0SkNJZXRYc3o0ZEIxUW5obFRZejlJSHc?oc=5"
+    },
+    {
+     "source": "The Week",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPelJkTWIwLUx4ZmVyakxPNWRYck5TdGNOekdWOHBmdHR1S0sxa01ucGtrYkhrUzBzSGF6c3V5WmdjM2x3ZnBLOEVoY09TeGlWYkEzZzRGQ0EwVG1aQmJHcFAzdEktNDlQeFltQzEyYjdBTm00cDlxcTNKNG11LXY5SWdZaXpITTQyMU1PQ0NuU29TZEJNcnfSAZsBQVVfeXFMTmhyVVNjRDVHRnltUmN1RWhYMnZiWnc4RGltX3RWNjhCWUlKNFhESnVBc212V0UtSzhiaTVlRldFRm9zVEIwblRKbFNyX2FXODNma3haUExwSGttZ1pzZmhiTUNCUGhQR3hzelR5THBMc3doVUJPQjJjUm1uZzJDV3U5QTRxcG9VU1lzb2I5UlpNWTVFaWVXbThPR28?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "f5d406bc56dd",
@@ -682,6 +691,61 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "802bc3147804",
+   "lang": "en",
+   "title": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely",
+   "titles": {
+    "en": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTUN2TERXSGJBMjRuWnpuS3VRSUJrYWs5a0FhZjNfa1dCRUJNdGZ6UVBEV0ZKWVpsR2ZDeC1JT1ZseGNwYlJBdFJfWmR0WnlwT1pRYld2blVxVmdzc0dISWtVbXQ5S2N0eFdyekdJZW5YQTMtVi11cUlBVTZKcEI2NTZ6ZUhiQU5CMnhnc0kxTjhjdnpXZy1zNk54dXpSdHZERW1STGlXVUtfUDZsNmV5QTBOdm1FdEpTeXdoUmthakRTTWdWOThsbk9vSkRGMlAtNGg1RnlPaXdhNmo3S3BhZEI4SGlCU0M5dnI4YmV1amplMWpoU28xZ3NGeU1ZRk4tZTl1dE1nbHB2elp3U2Z3MWVPWi1aa2pUZGRBT1p1YVpMRTg?oc=5",
+   "source": "Dailyhunt",
+   "published": "2026-12-19T13:58:00Z",
+   "fetched": "2026-12-20T07:54:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0NqQzBja3VwWFZ5djZoTFhsQjkxTU1HRlRUZjZPUmdqVm1lMW0yUFZFSlRiVENCd19xakdVZkp3RUprNmI5clZTWVVoNUkzRWQ3Wk9wWlI2eUZQOHlUemlCZU9ySzlpZmZCZnF2WFc3Zl9lVUQ0OXd3LTMwYlhnNUZMYjh1V3pNb1Q1UVBRRWgtNlZvbkx0WTRZRnI4d1p5cWJGeEd2eTBCQ3RxTnFKWFdFb3BRY2JyNDdXbFp2ajjSAcYBQVVfeXFMUFFOaUhuMzQ4WDZrOGNDajRfYWRnRTRndi1SeGoxaC1yX1E0VUlmYkZLZlJPRXdRWGJVQUZROTRkam0yTy13UWlpaVRKcFVTYl9WWWtQMVh5T0VrOEZQTk5CQ3VtNnBUMWNRUHE2NDlmVjNndGFnVWlnQ21PaU51LUxwbkR2azRYalgtVnFfREp6c3BOVWJmYnNyVk80dXZmV3lrUmlSa0IyQk1KaXVMTmxYTFFHckhJS0lnYV9DY3ZHWk5LUGhn?oc=5"
+    },
+    {
+     "source": "Republic World",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWWcxRXFKc044QjRXc2M3UkxtdWtjYzloVWQ1T2xHMnpjRk9OZEtpanNCbHRCcVlWS0dvcHFkZV9ZcWF3WWRucThBUWlmaHNQck93YWZfWXZobUxNZG16d2xESkdHeDRyWFdzNUd2ajh1Ync4YXNZWFpnU3dWNk1paDI2ZjFZSDZzR0FNSXVFQTRQWU9mUmJLbUxjNU9qOVFzdXZObGVDZUZTb2d5V25UVWxQaWkzaDVfdlBOQzdZdDZCVVFjeldsaWkyaEc5ZHRWRVdWRjNsNy1hSHRqRnZsUU1CRGozVEotbXZ4ZU9ONS1vanFBLWRFOEFUUVRJNE45VTlRd2dJODU4cUNKNHc?oc=5"
+    },
+    {
+     "source": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0NpZkJ2aG1oUlNpS3dNaHpwYXRaV1p0ZlBqdXBjbW5aVW5raTA4cTBnNnk2NU05NDhSZ0lUYVduV0FRMjlPY0VzV01acjNjWWNoU1hLak9qU01Yb2VuV0g3OG1OODRzMS0ydmtkbWtmbnVZLVYtRHZBSDdaQm9JaktjOGlrZllIMWxfLUl2cDlhNk5GRDdJVlRxZEIteHAtT1RyTmFDbjR6bUFjelBtYk1GQXlVdXVkWGI3aW0wd0c4WUZnR3Z5T29zb0tSYkk4emoxZzlmT2RvS3PSAeABQVVfeXFMT2paTkt4TGZ6VHJPOXU5Nk5wdDhRc1VxLUZnU3ZqSWF6UWhHdWwzeGpJdDF0U3ZZRmJRdE16OWxMUktyRFdwMzNvaEtqTURQb256dnl6TzliOFRKTDRCdXVuNFhqUVZRWlNoREo4QkNUYzlGYUduamFYZ1ptUHJmdFhVSk9fU3RHQV9oUFRtUjN5M3oyS3JrRGRQMm9MbGZ0b09QemR3dWJnNWl6RzkwTG9lYmlWOWVuTUVKdGJjQUJycmdzbVlpZ3VxTFN6YURVMFJvZUhheDdwTGw3SVRPalU?oc=5"
+    },
+    {
+     "source": "The Tribune",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb1dTNFpIeFVHTzZJNDY2WG5BNTVqbTE0MVhneUJsbXJlSU5yYkotMUlNTG1TOFdhME8wUWxCeG1aUEhNYkRSVUpqSTRaVS1ZZWUxbWhpMUdaR0YtS1QwQ0dfTXU1UjVpNURONUF2MXEzTHBfX1FnZXhJbHI4dnJHanFkcW84WlM4dktKWU5rSzBBaFdJRXUzbVVEbjFnUVNrb1ZWNUNMRzc2OENUaHlaY1k5R0VQdXp2azVXa1BJTVJLYVc2U3ktOHA0aWzSAdABQVVfeXFMTktlWTFfOHNPeHJwV2I2Mi1YZExpdWpDU0ZvQXlSU3M5N2xfdmd2bjlHWFJDelhXSEl4Sk8xbXF6RG5oWUZ2NXVFNFRwbkQzUHpldnJxSUE0bUc3OVU5VFdzSXhNRWVkaUtsZm9DWVlfMzZ4QTR3LU1ad1ppM1lRY05NYlpEdkFGLUE4SUV1ZHhZTExUNHdMV2xENnA3QUY2OG1tZ3VvQlpROHVKc0FBQUNQTW42TFdHa2RNLURhYmxBN2VfaGp4bzZkdjRESGV6OA?oc=5"
+    },
+    {
+     "source": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5"
+    },
+    {
+     "source": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5"
+    },
+    {
+     "source": "ABP Live English",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5lN2FtQlJXOTItVFpFbXZDeTZJWHFtU0t6cUMzeWh4MjU0bW4yaElnX2VGTUsxV2ZMdHFkTElEN3dzUFZQUFJ2eUlkaFIwSTdmaVpldVRoMmM2c0tGaUlRLVBSMHNIdWUyQnZNQ25JOUd5SG1PQ2o2MWl1UjNJaGJPUzlDVkFHZmtyaVJ5aFptMVZ2bUtjOUhISmZkbW9CZ09nYkNzNWhKVFVRTTA1ejdYZGpQUU1BbDlGYkVuRHhaOHlGQXh30gHMAUFVX3lxTFBxSVRnc2JsNHBWQmhWX04xdVVDajRNckdDRHMyNXc5VUJoVWs4a2VEX19YRjlvclZpb0hxejJVM2dsMVNlenJjRXZJVG1jdnlSSUlyQ0Y2RU1tNHM2N1k2bzJ0ZE1xYlBZNENFbTBiYWNORkQyT1dXOEM2c1M3X2ZmMkE0ZGYxOG1DSnJfSjhMRzFqM3ItMFpocVZqRFhvSHFOVUE1Xy1VOUhOQWlDYy1CMnkyRU12QlE4ajhaX3JOVjg3NzVUaDFPUG5tXw?oc=5"
+    },
+    {
+     "source": "Free Press Journal",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3M4ckU1TUVOeXZOUTZkX3lNZ0liWXgtcGZ5aFhJWnVDOEFEak9JcHJ0Z3QwQ1JmUnowaFdndVUtcFNiNjVVelpRdi1GTGVYSEZqbzFCTTVkNE0zam5lLWNQZlZJWUpOMUF2Zm03aFdkbG1jZUxVaE1MbGRYX085WWVnUXI1MThGQTJWMXJ6dlFUZG5MNmRrM2Z3b084MHF1cUZEeWhXQXJSQ0dGdS1Tb3prYnFwSjRlZUFWX1ZZckdqQUVza29ydTZpYS1mVW45UldLUWtoVUhUb2dPMGprVElyM2V4RzFyWU9RMTZrMlhyWXd0bWc1RHh30gH_AUFVX3lxTE5Nc1A3R3lBQWd2Ukt0STVDWFhnSTREVFBlNmFTZG1pZzA4M2hxMkRkdFEwY1U0ckZtQjg5MnNHbDVDaV9wNm1YZl9DMXg0T2xleGNpQi05R3pWb2dUdm5qMllYRWZFWkJUVzVQZXQ2eTlxenZTRWxMNzFfSjNyVDFjUjhDeTZiV0ZoQWFYeEp4THFuMk9zZkIydnVLTDNEMldZLUR6bjQwN0RSd0c0bzlnaHJyYlBDdnl1UUI0ZEhyRE1BeS10SEdjdlkzc1RlYjdKWmVRU0VSTElSTHdpM3c2M2FQQmgxejdWOU1mbnFFN3ZjNjJkQktJeHVZN1dqRQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -981,6 +1045,30 @@
    "img_checked": true
   },
   {
+   "id": "0b4bd0c11780",
+   "lang": "ro",
+   "title": "Macron condamnă atacurile cu drone din apropierea coastelor României și cere extinderea încetării focului la Marea Neagră",
+   "titles": {
+    "ro": "Macron condamnă atacurile cu drone din apropierea coastelor României și cere extinderea încetării focului la Marea Neagră"
+   },
+   "summary": "În primul caz, petrolierul Oris Sofi, sub pavilion panamez, care naviga fără încărcătură dinspre Turcia spre Ucraina, a fost lovit de o dronă și a luat foc. La bord se aflau 14 persoane, iar ...",
+   "url": "https://www.romania-actualitati.ro/stiri/in-lume/macron-condamna-atacurile-cu-drone-din-apropierea-coastelor-romaniei-si-cere-extinderea-incetarii-focului-la-marea-neagra-id239370.html",
+   "source": "Radio România Actualități",
+   "published": "2026-12-19T11:12:00Z",
+   "fetched": "2026-12-20T07:54:56Z",
+   "image": "https://www.romania-actualitati.ro/img.php?u=https%3A%2F%2Fwww.romania-actualitati.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F20%2F239370%2Fc177-4b1e4c82-179775090048bdba23.jpg&w=960&h=540&c=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Cp8fQ5jK8LfvjXlK8akgww&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "d4d8e1438252",
    "lang": "ro",
    "title": "Nicuşor Dan: Pentru porturile noastre am instalat camere de supraveghere. Am extins capacitatea de detecţie prin radare",
@@ -1002,6 +1090,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ba87dc159e40",
+   "lang": "bg",
+   "title": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ...",
+   "titles": {
+    "bg": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ..."
+   },
+   "summary": "Подводните кабели, които свързват България с Турция, Румъния, Кавказ и останалата част от Европа, придобиват все по-голямо стратегическо значение. Проектът Kardesa, съществуващата система KAFOS и р ...",
+   "url": "https://www.bgnes.bg/balgariq-na-kartata-na-strategicheskite-komunikacii-cherno-more-se-prevrashta-v-klyuchov-koridor-za-sigurnostta-na-evropa",
+   "source": "bgnes",
+   "published": "2026-12-19T11:00:00Z",
+   "fetched": "2026-12-20T07:54:56Z",
+   "image": "https://www.bgnes.bg/static/newsimages/balgariq-na-kartata-na-strategicheskite-komunikacii-cherno-more-se-prevrashta-v-klyuchov-koridor-za-sigurnostta-na-evropa-20261220090040-e7dc4f50.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2XwGlmO0OZx46Wori0qJhA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -3674,6 +3784,10 @@
     {
      "source": "DarikNews.bg",
      "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
+    },
+    {
+     "source": "Блиц",
+     "url": "https://blitz.bg/voinite/es-osadi-atakite-sreshtu-korabi-kray-rumaniya-predvizhda-do-70-mln-evro-za-sigurnostta-v-cherno-more_news1188293.html"
     }
    ],
    "img_checked": true
@@ -11211,77 +11325,6 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "da7425e1920c",
-   "lang": "en",
-   "title": "Black Sea Wheat Outlook: Diverging Crop Prospects",
-   "titles": {
-    "en": "Black Sea Wheat Outlook: Diverging Crop Prospects"
-   },
-   "summary": "Black Sea wheat production is diverging in 2027-28 as farmers favour more profitable oilseeds, with lower Ukrainian output and resilient Romanian crops.",
-   "url": "https://www.argusmedia.com/en/news-and-insights/market-opinion-and-analysis-blog/black-sea-wheat-outlook",
-   "source": "Argus Media",
-   "published": "2026-12-14T16:00:00Z",
-   "fetched": "2026-12-16T10:56:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2c597d634375",
-   "lang": "en",
-   "title": "Maritime security",
-   "titles": {
-    "en": "Maritime security"
-   },
-   "summary": "The EU protects its interests, citizens and values, while addressing security challenges such as attacks on underwater infrastructure, cyberthreats and risks posed by the shadow fleet. The EU is ...",
-   "url": "https://www.consilium.europa.eu/en/policies/maritime-security/",
-   "source": "consilium.europa",
-   "published": "2026-12-14T16:00:00Z",
-   "fetched": "2026-12-17T08:37:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6d535f813fc2",
-   "lang": "ro",
-   "title": "„Moș Crăciun Scafandru” va ajunge în Portul Militar Constanța. Copiii îl vor întâmpina cu colinde și voie bună",
-   "titles": {
-    "ro": "„Moș Crăciun Scafandru” va ajunge în Portul Militar Constanța. Copiii îl vor întâmpina cu colinde și voie bună"
-   },
-   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan va organiza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/mos-craciun-scafandru-va-ajunge-in-portul-militar-constanta-copiii-il-vor-intampina-cu-colinde-si-voie-buna-964140.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-14T15:38:00Z",
-   "fetched": "2026-12-15T12:35:01Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2025/12/22/603785397-1252378147068645-4981413562139564130-n.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NxLWSaJkxnJIvnlMKJ34TA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true

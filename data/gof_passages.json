@@ -4925,6 +4925,19 @@
    "name": "RAMIRA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-20T07:57:33Z",
+   "dir": "out",
+   "mmsi": "511101398",
+   "imo": "9587831",
+   "name": "ZAPHIRA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
