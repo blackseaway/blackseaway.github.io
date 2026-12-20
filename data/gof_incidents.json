@@ -3835,6 +3835,20 @@
    "lat": 59.5684,
    "detail": "no AIS for 127 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002359-1797770838",
+   "type": "ENTRY_RED",
+   "t": "2026-12-20T12:48:18Z",
+   "mmsi": "667002359",
+   "imo": "9330604",
+   "name": "NACHOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4782,
+   "lat": 59.569,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }

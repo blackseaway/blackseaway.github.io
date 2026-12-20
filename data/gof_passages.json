@@ -5013,6 +5013,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T12:47:18Z",
+   "dir": "in",
+   "mmsi": "667002359",
+   "imo": "9330604",
+   "name": "NACHOS",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
