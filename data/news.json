@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:59:31Z",
+ "updated": "2026-12-20T18:56:50Z",
  "items": [
   {
    "id": "4c7d2b8417a6",
@@ -538,6 +538,28 @@
    "img_checked": true
   },
   {
+   "id": "20ce4273d265",
+   "lang": "ro",
+   "title": "Miron Mitrea, avertisment după atacurile din Marea Neagră: „Nu suntem departe de un război”",
+   "titles": {
+    "ro": "Miron Mitrea, avertisment după atacurile din Marea Neagră: „Nu suntem departe de un război”"
+   },
+   "summary": "Miron Mitrea avertizează asupra riscului extinderii războiului și critică deciziile luate de Nicușor Dan în privința colaborării militare cu Ucraina.",
+   "url": "https://www.realitatea.net/stiri/politica/miron-mitrea-avertisment-dupa-atacurile-din-marea-neagra-nu-suntem-departe-de-un-razboi-3yqlhz",
+   "source": "Realitatea.NET",
+   "published": "2026-12-19T21:59:00Z",
+   "fetched": "2026-12-20T18:54:02Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/11/miron-mitrea-realitatea-MU8BWn.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.05ESmaibqTzPjPGKJobZFg&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c27cd7485897",
    "lang": "ro",
    "title": "Kaja Kallas, după atacurile rusești asupra navelor din Marea Neagră: „Moscova nu are nicio intenție de a pune capăt războiului”",
@@ -956,6 +978,28 @@
    "img_checked": true
   },
   {
+   "id": "8d768306eec2",
+   "lang": "en",
+   "title": "Türkiye, Romania, Bulgaria Widen Black Sea Mine Group to Guard Gas",
+   "titles": {
+    "en": "Türkiye, Romania, Bulgaria Widen Black Sea Mine Group to Guard Gas"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ25WdVQ1VjlweFZPNEtHQ2tFWnk3ZnR0YzBIdEFPQjY2dFIyMUU1NlRLbnV6Y2VDVmlaT3FVM0hodk1YeDZhNldXSWxUakp3X256MmcxX3RNbm1GM3Nic0lKRkF1c2x4WVU5QnZzMlBYNDI2TU9wRVlUdExoTU9DLVhQMmZ5ZTgxa2drLUlhRFpnTUdONlBjVXc2el9FZzRuY2lTdjF5aFV0eS0xbGdQay1tb2NtMGJpN2RyMzBEbmRiNjdKR29EZG9B?oc=5",
+   "source": "ClashReport",
+   "published": "2026-12-19T16:54:00Z",
+   "fetched": "2026-12-20T18:54:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "mines",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "90c0b1aa760c",
    "lang": "ro",
    "title": "Ucraina acuză Rusia că a atacat deliberat cele trei nave de lângă Sulina: „Agresorul trebuie oprit cu fermitate și unitate”",
@@ -1246,6 +1290,10 @@
     {
      "source": "România Liberă",
      "url": "https://romanialibera.ro/la-zi/victor-negrescu-cere-o-misiune-de-securitate-maritima-a-ue-si-nato-la-marea-neagra/"
+    },
+    {
+     "source": "Antena 3 CNN",
+     "url": "https://www.antena3.ro/actualitate/europarlamentarul-victor-negrescu-cere-ca-ue-si-nato-sa-lanseze-o-misiune-de-securitate-maritima-la-marea-neagra-815633.html"
     }
    ],
    "img_checked": true
@@ -2018,6 +2066,10 @@
     {
      "source": "Daily Mail",
      "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html"
+    },
+    {
+     "source": "Daily Mail on MSN",
+     "url": "https://www.msn.com/en-za/news/other/romanian-fighter-jet-shoots-down-russian-drone-over-black-sea/ar-AA2jWUid"
     }
    ],
    "img_tried": true,
@@ -11252,58 +11304,6 @@
     {
      "source": "DCNews",
      "url": "https://www.dcnews.ro/rusia-neaga-existenta-acorduri-navigatia-marea-neagra_1103171.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4e75f801918f",
-   "lang": "en",
-   "title": "India’s Black Sea Test: Can New Delhi Do More Than Talk Peace?",
-   "titles": {
-    "en": "India’s Black Sea Test: Can New Delhi Do More Than Talk Peace?"
-   },
-   "summary": "Can India turn its diplomatic engagement into a Black Sea food corridor and meaningful progress towards peace?",
-   "url": "https://odisha.plus/2026/12/india-black-sea-diplomacy-ukraine-russia-war/",
-   "source": "OdishaPlus",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T08:03:28Z",
-   "image": "https://odisha.plus/wp-content/uploads/2026/12/Russia-Ukraine.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1MRvxikm0Ljdy_mhl0yKZw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ae6a361600da",
-   "lang": "ro",
-   "title": "Sindicatele din Portul Constanța cer Guvernului garanții privind menținerea participației statului român la administrația portuară și avertizează că sunt pregătite ...",
-   "titles": {
-    "ro": "Sindicatele din Portul Constanța cer Guvernului garanții privind menținerea participației statului român la administrația portuară și avertizează că sunt pregătite ..."
-   },
-   "summary": "Blocul Național Sindical (BNS) și Federația Națională a Sindicatelor Portuare (FNSP) solicită autorităților centrale modificarea urgentă a Deciziei nr. 526/2026 privind constituirea Comitetului interi ...",
-   "url": "https://www.ctnews.ro/sindicatele-din-portul-constanta-cer-guvernului-garantii-privind-mentinerea-participatiei-statului-roman-la-administratia-portuara-si-avertizeaza-ca-sunt-pregatite-sa-declanseze-proteste/",
-   "source": "ctnews",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T08:03:28Z",
-   "image": "https://www.ctnews.ro/wp-content/uploads/2020/12/129291549_2477261772580459_2282743309548837108_o.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "ziarulamprenta",
-     "url": "https://ziarulamprenta.ro/economie/bns-si-federatia-nationala-a-sindicatelor-portuare-cer-guvernului-transparenta-privind-viitorul-portului-constanta/612061/"
     }
    ],
    "img_tried": true,
