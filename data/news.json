@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T01:04:36Z",
+ "updated": "2026-12-20T01:55:38Z",
  "items": [
+  {
+   "id": "d3afbfe966b1",
+   "lang": "en",
+   "title": "Black Sea ship attacks hit 460 vessels, NZ freight at risk",
+   "titles": {
+    "en": "Black Sea ship attacks hit 460 vessels, NZ freight at risk"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2Jfd29Xcl9BMU1tbGY1NERDaTJXODFGUVdXb1ZPXzNQU3Q5eUw1QlhWdV9qcUlPb3BxanRndms4ZC1NTC12TGQ2S1ZpS0hyRnM4Rjd5Y0ZmTkhrS0hQMHpiVkdDeF9PWTE2WUVYeHRCQVBOUHlqTlVKcWN5SzByMXg3NFBjRm5qNjNwNFVR?oc=5",
+   "source": "B2B News",
+   "published": "2026-12-20T01:39:40Z",
+   "fetched": "2026-12-20T01:51:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "c465ee10e7c2",
    "lang": "en",
@@ -1103,6 +1125,29 @@
    "img_checked": true
   },
   {
+   "id": "d68690f69240",
+   "lang": "ro",
+   "title": "Nicușor Dan, reacție nervoasă la întrebarea unui jurnalist despre dronele din Marea Neagră: „Păi le-am doborât!”. Președintele se afla lângă Luca Niculescu ...",
+   "titles": {
+    "ro": "Nicușor Dan, reacție nervoasă la întrebarea unui jurnalist despre dronele din Marea Neagră: „Păi le-am doborât!”. Președintele se afla lângă Luca Niculescu ..."
+   },
+   "summary": "Președintele României a avut o reacție nervoasă la sediul Ministerului Afacerilor Interne, după întrebarea unui jurnalist.",
+   "url": "https://www.gandul.ro/actualitate/nicusor-dan-reactie-drone-marea-neagra-21095157",
+   "source": "Gândul",
+   "published": "2026-12-19T09:59:00Z",
+   "fetched": "2026-12-20T01:51:26Z",
+   "image": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-nervos.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.l-0UTRdrWLXUflixHkeCeQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3a8c45f03236",
    "lang": "ro",
    "title": "Atac drone Marea Neagră: avertismentul lui Mircea Mîndrescu",
@@ -1121,33 +1166,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fda512b9df9e",
-   "lang": "ro",
-   "title": "Atacurile asupra navelor comerciale din apropierea României destabilizează și mai mult navigația maritimă la Marea Neagră.",
-   "titles": {
-    "ro": "Atacurile asupra navelor comerciale din apropierea României destabilizează și mai mult navigația maritimă la Marea Neagră."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ09tdUNCeGc4WnoxTnhMYU1wcXZmZkplc1pTd0ZEQUdTSjJMLWNha0R3Q3pFSDQzZzgxYUlSdWl3cTJJQ3FWUHUzdWZkMm9pR3NlNk1JXy1JU0VQOGtvUDhkeEJDSG5BcGN6M3BkR0hGal80dnBkSVlXd2V2cVBhRnNYNWVmdzlsb1l3X3RsV2QtWDdLWlE?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-19T09:31:57Z",
-   "fetched": "2026-12-20T01:00:24Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalAxakVhaWtmRnNZcGxTS1U4MFo3TUhiNEZ4VUx3MDd3VF9XUFBBMTZkZm55YlZsQ0RHTEhLRTRVZ3Uya2NOYzJOblVNUFJ6WU8zRUZtMWxDd3FXNmJuekJ6aDdrUExIa2VialBmYW5iZ2s3c05fWmtqNC1SRlJxMnp2MTJ2RmpiazA5LXNnVkVMSnQyUVE?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -1327,6 +1345,42 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5612d7cc4411",
+   "lang": "ro",
+   "title": "UE „condamnă ferm” atacurile dronelor ruseşti asupra unor nave comerciale în apropierea României",
+   "titles": {
+    "ro": "UE „condamnă ferm” atacurile dronelor ruseşti asupra unor nave comerciale în apropierea României"
+   },
+   "summary": "Uniunea Europeană a condamnat ferm sâmbătă atacurile cu drone atribuite Rusiei împotriva unor nave comerciale în Marea Neagră, care au avut loc vineri în apropierea coastei României, relatează AFP.",
+   "url": "https://www.economica.net/ue-condamna-ferm-atacurile-dronelor-rusesti-asupra-unor-nave-comerciale-in-apropierea-romaniei_1006722.html",
+   "source": "Economica.net",
+   "published": "2026-12-19T08:32:00Z",
+   "fetched": "2026-12-20T01:51:26Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNiUyRjA1JTJGMjc3MzExNl8yNzcz/MTE2X2VtbWFudWVsLW1hY3Jvbi1wcm9m/aW1lZGlhLmpwZyZoYXNoPWExNjE4NzgxODE5ODU5YTFhNzMyODUwNDQwOTdlOTEy.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2jJehpDJMGex1Wpyt04ADg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ09tdUNCeGc4WnoxTnhMYU1wcXZmZkplc1pTd0ZEQUdTSjJMLWNha0R3Q3pFSDQzZzgxYUlSdWl3cTJJQ3FWUHUzdWZkMm9pR3NlNk1JXy1JU0VQOGtvUDhkeEJDSG5BcGN6M3BkR0hGal80dnBkSVlXd2V2cVBhRnNYNWVmdzlsb1l3X3RsV2QtWDdLWlE?oc=5"
+    },
+    {
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalAxakVhaWtmRnNZcGxTS1U4MFo3TUhiNEZ4VUx3MDd3VF9XUFBBMTZkZm55YlZsQ0RHTEhLRTRVZ3Uya2NOYzJOblVNUFJ6WU8zRUZtMWxDd3FXNmJuekJ6aDdrUExIa2VialBmYW5iZ2s3c05fWmtqNC1SRlJxMnp2MTJ2RmpiazA5LXNnVkVMSnQyUVE?oc=5"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/ue/emmanuel-macron-condamna-atacurile-asupra-navelor-comerciale-din-apropierea-romaniei-rusia-continua-sa-aleaga-escaladarea-4087737"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1871,6 +1925,10 @@
     {
      "source": "Business Upturn",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDJZdFBTYkV2Nm1aZmtmWjd3SnphMGktVjhIWGxJZi1LRHpSX2JJdS1neHRKcU5hR0M2cDZkMVNBcTJ3RUlYWExjNE1CRTZrNWxxVVZmX2p3bEtSblA4eVpjMDQtOEUwYVFlUUNJTEU2LTE5TEE3eEV6QVZDWmFROEdSekpEbTdQZm05Rkx4b1pBTUgzT0xFd1padTZ2NDlPUFdhRm5PV2ZFTGs4ZU1yOHo0cHdoeExPNWs1ZWZEVzI?oc=5"
+    },
+    {
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdW5WLUg3NHkxTWxQUHJmcHJvc0Q4dmZ3XzlCY3VITG1kWDhELUluMnBnM2hEOFlwWklyQWhBVkRiR0hsN1ZIQTJKdFZoT0VOcUV4MzVidDYzdEFQTVoySWtMUTU2R2ZkUTY5bHV0eG1YS0VnTTFHc09USzdhd2RuenVQTUVvOXJnZU1vamln?oc=5"
     }
    ],
    "img_tried": true,
@@ -2817,6 +2875,10 @@
     {
      "source": "Euronews on MSN",
      "url": "https://www.msn.com/en-xl/news/other/there-is-no-doubt-romania-blames-russia-over-black-sea-drone-strikes/ar-AA2jVdo4"
+    },
+    {
+     "source": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGM3S1ctdkNTXzBJdTdLSlJGQWhkYUhyOFJNXzBOYWg1VE1jOHNDNUY0UnRidkZXSktCZzVCQ0l2SEU3UXVkSzZGdkNCblN4el9veS1PXzF5VDZmVEtZb2Npc2NyTEg5TW1USFBNdVpLNUVVdFpadHQtbTdYRHQ5YlpmZXBaSFBxd3lDc0RQSUFjbE5KSjlNbW92cmFPR0w1eVpPbXRpTU4?oc=5"
     }
    ],
    "img_checked": true
@@ -11190,60 +11252,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "fe5d1ffc0ac7",
-   "lang": "en",
-   "title": "Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured",
-   "titles": {
-    "en": "Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PT2ZseDBBbUhHWHcwOGNqWm9pX3NrYmFlM0c0ZkFUMlVWZFI2MFBvNXNHUHVEWHpUYVNrdU9PMlU1N0ZjbUE?oc=5",
-   "source": "NEWS.am",
-   "published": "2026-12-14T14:06:16Z",
-   "fetched": "2026-12-14T14:30:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f622c83207ad",
-   "lang": "en",
-   "title": "Drone-hit cargo ship runs aground off Türkiye's Black Sea coast after engine failure",
-   "titles": {
-    "en": "Drone-hit cargo ship runs aground off Türkiye's Black Sea coast after engine failure"
-   },
-   "summary": "A drone-hit cargo ship ran aground off Trabzon, Türkiye, Wednesday after engine failure and a failed anchor; all 21 crew members were safe ...",
-   "url": "https://www.turkiyetoday.com/nation/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651",
-   "source": "Türkiye Today",
-   "published": "2026-12-14T13:39:45Z",
-   "fetched": "2026-12-14T14:07:39Z",
-   "image": "https://img.turkiyetoday.com/images/2026/12/16/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651_20261216131828.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IB6gIuQkg1cWsc98If-wZA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Türkiye Today",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM21EZVNCSm9za2N0djVZMFd5Z1RzdnY0WFo5MU1LU0hoUE1OZW94eDNobVpReUxYc2dHMHBydjhiV2dmWFMyTmF0dWV1U2YyamNYZXg3aFBieUhoQ2RPV1JlYmdSSXJzT3JwM3c2dEtxbHBabjBOb0VyRXFMbUk4U2tzOHU4Mlc3aGs3bTl6OGJTTmFrdG1WaWp2UmxyNXBCQWxoWHZrX1dBa0ZCa3pNUS1FdjB0RzZlQURHUWRmUXlrMWRUVXc?oc=5"
-    },
-    {
-     "source": "Türkiye Today",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjkzbC1COTJsT1QyZk55MW1lTHUtXzBQMm1KdVZqVkZUS0lqbV9oZm9ySV8wSE5TMHZTSEo2WW53dmpwaGhlaDFjUzMzNnFIWlhLZTZ6VVUzUk5nMTU0MWJqbGJTSGhoMm9ZOVVoWjFDY294YlFhSFRyVDJFeUFzZUJJWjYxdkh1dVVJQXFHS2ZtVTBqbGFFZzE5LXptTmh1RjlvT2UtUWpHeHZrNjZaN2JETC1kZHBGMlE?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
