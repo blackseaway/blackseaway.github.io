@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:02:16Z",
+ "updated": "2026-12-20T14:35:40Z",
  "items": [
   {
    "id": "a963774ea06d",
@@ -6493,6 +6493,28 @@
    "img_checked": true
   },
   {
+   "id": "8e96ce397a1f",
+   "lang": "en",
+   "title": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul",
+   "titles": {
+    "en": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul"
+   },
+   "summary": "Naval commanders from Turkey, Bulgaria, and Romania convened at the Northern Sea Area Command in Istanbul for the Trilateral Coordination Meeting on Black Sea ...",
+   "url": "https://www.europesays.com/3451840/",
+   "source": "europesays",
+   "published": "2026-12-18T05:05:00Z",
+   "fetched": "2026-12-20T14:31:30Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797599107.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.YBrBH7bkxgMyUNfhfQ7j0g&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "cb76a64735e3",
    "lang": "en",
    "title": "Tanker Anchored Off Romania is Struck by Drone",
@@ -11309,28 +11331,6 @@
      "url": "https://ziare.com/portul-constanta/blocul-national-sindical-nicusor-dan-avertisment-privatizare-mascata-2053970"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "42360870439d",
-   "lang": "bg",
-   "title": "Олеся Илашчук: Киев ще помага на София срещу атаките по кораби",
-   "titles": {
-    "bg": "Олеся Илашчук: Киев ще помага на София срещу атаките по кораби"
-   },
-   "summary": "Украйна предлага на България съдействие при разследването и общи мерки за защита на търговското корабоплаване в Черно море ...",
-   "url": "https://fakti.bg/bulgaria/1111787-olesa-ilashchuk-kiev-shte-pomaga-na-sofia-sreshtu-atakite-po-korabi",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-15T10:04:00Z",
-   "fetched": "2026-12-16T07:02:15Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/800/olesa-ilashchuk-kiev-shte-pomaga-na-sofia-sreshtu-atakite-po-korabi-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.i9AOgh9NmhTf8xl08zWyZA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
