@@ -4991,6 +4991,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T10:43:28Z",
+   "dir": "in",
+   "mmsi": "246272000",
+   "imo": "9625140",
+   "name": "CORAL ANTHELIA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
