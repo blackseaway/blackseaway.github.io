@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:49:18Z",
+ "updated": "2026-12-20T21:02:30Z",
  "items": [
   {
    "id": "4c7d2b8417a6",
@@ -178,39 +178,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "25f9b9e60715",
-   "lang": "en",
-   "title": "European Leaders Condemn Black Sea Drone Attacks as Romania Blames Russia",
-   "titles": {
-    "en": "European Leaders Condemn Black Sea Drone Attacks as Romania Blames Russia"
-   },
-   "summary": "European leaders on Saturday condemned drone attacks that struck three merchant ships in and near Romanian waters in the Black Sea.",
-   "url": "https://www.europesays.com/3456906/",
-   "source": "europesays",
-   "published": "2026-12-20T10:43:00Z",
-   "fetched": "2026-12-20T19:44:59Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797792248.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gN5E947BPgUhs6n7LXl0gQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVpfZm92VTY5ZjJCZzJlQ0lrNjE0Tml3SkY4MDE0TWt1cGZEMXpfanJqR3Z0cnpwUm5xZGJUOERtOU1NMnJidFp2cEZ3bmZnUzVDdmJnVHZaS1FJeWVYUzFMTjJDUHFzWW1oVTVSbzVuZVdFY1lKWEZYQWluSFhEdFpLN2ZPVVJfYmQ0OTRncmUyZw?oc=5"
-    },
-    {
-     "source": "International Business Times",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVW5QZlg1ckRXRHRFRGY5ajhaYW91cVlVSjg0RGM0YXpua3dCdXVpTXRRR3NsaEsxMmloaU9VOHR3Z0JQdEdJNDNhOUdGcTI4VzBMWEpmRlpVMFdncGdqZXZ4d1pMc0otdVcw?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -469,6 +436,45 @@
    "img_checked": true
   },
   {
+   "id": "a963774ea06d",
+   "lang": "en",
+   "title": "European Leaders Condemn Black Sea Drone Attacks As Romania Blames Russia For Hitting 3 Ships, Captain Missing",
+   "titles": {
+    "en": "European Leaders Condemn Black Sea Drone Attacks As Romania Blames Russia For Hitting 3 Ships, Captain Missing"
+   },
+   "summary": "Three merchant ships were hit by drones near Romania's Sulina Canal, leaving one tanker ablaze and its captain missing as European leaders condemned the attacks and blamed Russia.",
+   "url": "https://www.ibtimes.com.au/romania-russia-drone-attacks-merchant-ships-black-sea-1881214",
+   "source": "International Business Times AU",
+   "published": "2026-12-20T02:40:00Z",
+   "fetched": "2026-12-20T20:59:38Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797792248.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pi7l6lWFCoeB-4pcxnLaMQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3456906/"
+    },
+    {
+     "source": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVpfZm92VTY5ZjJCZzJlQ0lrNjE0Tml3SkY4MDE0TWt1cGZEMXpfanJqR3Z0cnpwUm5xZGJUOERtOU1NMnJidFp2cEZ3bmZnUzVDdmJnVHZaS1FJeWVYUzFMTjJDUHFzWW1oVTVSbzVuZVdFY1lKWEZYQWluSFhEdFpLN2ZPVVJfYmQ0OTRncmUyZw?oc=5"
+    },
+    {
+     "source": "International Business Times",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVW5QZlg1ckRXRHRFRGY5ajhaYW91cVlVSjg0RGM0YXpua3dCdXVpTXRRR3NsaEsxMmloaU9VOHR3Z0JQdEdJNDNhOUdGcTI4VzBMWEpmRlpVMFdncGdqZXZ4d1pMc0otdVcw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "fc58d8ba54af",
    "lang": "bg",
    "title": "''Няма никакво съмнение'': Румънският президент обвини Русия за атаката над кораби в Черно море",
@@ -531,6 +537,30 @@
    "topics": [
     "policy",
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "b5c55e255c77",
+   "lang": "en",
+   "title": "Romania Blames Russia for Black Sea Drone Strikes on 3 Ships",
+   "titles": {
+    "en": "Romania Blames Russia for Black Sea Drone Strikes on 3 Ships"
+   },
+   "summary": "Romania Blames Russia for Black Sea Drone Strikes on 3 Ships. Europe closed ranks behind Romania on Saturday after drone strikes hit three commercial vessels in ...",
+   "url": "https://menafn.com/1112143092/Romania-Blames-Russia-for-Black-Sea-Drone-Strikes-on-3-Ships",
+   "source": "MENAFN",
+   "published": "2026-12-19T23:46:00Z",
+   "fetched": "2026-12-20T20:59:38Z",
+   "image": "https://menafn.com/updates/pr/Menafn_News_Images\\Local_Media_442.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SdgxU1HbPtNq9BNrOULqHg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -2502,6 +2532,10 @@
     {
      "source": "militarnyi",
      "url": "https://militarnyi.com/en/news/romania-accuses-russia-of-attacking-three-merchant-vessels-in-the-black-sea/"
+    },
+    {
+     "source": "Мілітарний",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYW9LTEhWX0hxZ2JpYnJibkFHd3dzdkEzb0YwcDFTNzMxVmJ4QjZ6LXNUSGJzeF9YYllaUXRSLVI4WXlXYTBKSXRWN3l4LXozZF9rYUJwTExJOWx0MEdWWTZWRG5iNUFqZ085aXptT1V2VFFOMnp2dHF1aFdJZ25KTjI3cnRZTUtjWW1BTWM4Q2lwRFBNbkotLThhSTdjdWxfQ0oxUEUxbmtNTWs?oc=5"
     }
    ],
    "img_checked": true,
@@ -11251,64 +11285,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6383b800d7f5",
-   "lang": "ro",
-   "title": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei",
-   "titles": {
-    "ro": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei"
-   },
-   "summary": "Ministrul Transporturilor Ștefan Ovidiu Popa a anunțat miercuri că a semnat contractul pentru implementarea Master Planului infrastructurii rutiere și de acces a Portului Constanța, unul dintre cele m ...",
-   "url": "https://www.economica.net/portul-constanta-ministrul-transporturilor-anunta-o-noua-investitie-strategica-de-peste-721-de-milioane-de-lei_1005613.html",
-   "source": "Economica.net",
-   "published": "2026-12-15T19:09:00Z",
-   "fetched": "2026-12-16T15:48:01Z",
-   "image": "https://www.economica.net/wp-content/uploads/2026/12/popa_port-630x420.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.JKxq24D3udKQBP0tlGDAdg&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Economedia.ro",
-     "url": "https://economedia.ro/portul-constanta-contract-semnat-pentru-modernizarea-infrastructurii-rutiere-investitie-de-peste-721-de-milioane-de-lei-patru-asocieri-au-depus-oferte-la-licitatie.html"
-    },
-    {
-     "source": "Gândul",
-     "url": "https://www.gandul.ro/politica/investitie-portul-constanta-700-milioane-lei-21092478"
-    },
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/politic/transport/portul-constanta-investitie-de-peste-721-de-milioane-de-lei-a-fost-semnat-contractul-pentru-modernizarea-infrastructurii-rutiere-23861032"
-    },
-    {
-     "source": "Ziua de Constanța",
-     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/investitie-de-peste-721-de-milioane-de-lei-pentru-infrastructura-rutiera-si-de-acces-a-portului-constanta-contractul-a-fost-semnat-astazi-16-decembrie-2026-964330.html"
-    },
-    {
-     "source": "radioconstanta",
-     "url": "https://www.radioconstanta.ro/2026/12/16/investitie-majora-de-peste-721-de-milioane-de-lei-in-portul-constanta-a-fost-semnat-contractul-pentru-modernizarea-infrastructurii-rutiere-si-de-acces/"
-    },
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/investitie-de-peste-721-de-milioane-de-lei-in-infrastructura-rutiera-din-portul-constanta_3945280"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/economic/ministrul-transporturilor-semnat-contractul-implementarea-master-planului-infrastructurii-rutiere-acces-portului-constanta-investitie-strategica-peste-721-milioane-lei-1922400416112026121823060004"
-    },
-    {
-     "source": "BURSA",
-     "url": "https://www.bursa.ro/investitie-de-peste-721-de-milioane-de-lei-pentru-modernizarea-infrastructurii-portului-constanta-04464165"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
