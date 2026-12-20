@@ -5109,6 +5109,32 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T23:50:14Z",
+   "dir": "out",
+   "mmsi": "563336700",
+   "imo": "9817585",
+   "name": "FORTE GALAXY",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-20T23:50:21Z",
+   "dir": "out",
+   "mmsi": "538007403",
+   "imo": "9755646",
+   "name": "ECO ICE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:56:35Z",
+ "updated": "2026-12-20T23:50:13Z",
  "items": [
   {
    "id": "4c7d2b8417a6",
@@ -71,6 +71,29 @@
    "img_checked": true
   },
   {
+   "id": "20fd67e1dfd4",
+   "lang": "ro",
+   "title": "Marea Neagră, printre cele mai periculoase rute maritime din lume. Peste 170 de atacuri asupra navelor comerciale",
+   "titles": {
+    "ro": "Marea Neagră, printre cele mai periculoase rute maritime din lume. Peste 170 de atacuri asupra navelor comerciale"
+   },
+   "summary": "Peste 170 de atacuri asupra navelor comerciale au fost raportate în Marea Neagră și Marea Azov, din iulie până în decembrie 2026.",
+   "url": "https://www.mediafax.ro/externe/marea-neagra-printre-cele-mai-periculoase-rute-maritime-din-lume-peste-170-de-atacuri-asupra-navelor-comerciale-23863612",
+   "source": "Mediafax",
+   "published": "2026-12-20T15:28:00Z",
+   "fetched": "2026-12-20T23:46:10Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/nava-comerciala-avariata-in-marea-neagra-14-decembrie-2026-scaled-e1797809280596.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LeBVk0l63XbIj6m-bXuDrw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0b01eb9665d5",
    "lang": "en",
    "title": "What We Know About the Drone Attacks on Three Ships Off Romania",
@@ -136,39 +159,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "25565e95807e",
-   "lang": "en",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Russia-Ukraine war News",
-   "titles": {
-    "en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Russia-Ukraine war News"
-   },
-   "summary": "Romanian President Nicusor Dan has accused Russia of carrying out drone attacks on three commercial vessels in the Black Sea, amid a surge in attacks on ...",
-   "url": "https://www.europesays.com/3457109/",
-   "source": "europesays",
-   "published": "2026-12-20T13:00:00Z",
-   "fetched": "2026-12-20T21:53:40Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797800442.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.cwkA24J8dADmZloDXHsWmg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmM?oc=5"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -302,6 +292,42 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b18a88034d3f",
+   "lang": "en",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "titles": {
+    "en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea"
+   },
+   "summary": "Romanian President Nicusor Dan has accused Russia of carrying out drone attacks on three commercial vessels in the Black Sea, amid a surge in attacks on merchant ships off the coasts of NATO member ...",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T08:46:00Z",
+   "fetched": "2026-12-20T23:46:10Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797800442.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.L-gjUPQmK9fTRbxtR98Gng&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3457109/"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmM?oc=5"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10084,6 +10110,29 @@
    "img_checked": true
   },
   {
+   "id": "f21e0cc4cbb5",
+   "lang": "ro",
+   "title": "România a sporit măsurile de securitate militară pentru Portul Constanța, anunță șeful Forțelor...",
+   "titles": {
+    "ro": "România a sporit măsurile de securitate militară pentru Portul Constanța, anunță șeful Forțelor..."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tU0FlanJ4WjFUcll2c0N5VEE2b2dqeE9aV2NrSk5uMkI5UHRTUl9oTU1PV1lkTDFVQy1FUlVaZUJSVWIwMkhYaXRud1h0dXcydHBxNC1vT0F2aUQ1ZFdBMjZEN2c2N1pmZ3NIUk9BWmlOazTSAXNBVV95cUxOLVNBZWpyeFoxVHJZdnNDeVRBNm9nanhPWldja0pObjJCOVB0U1JfaE1NT1dZZEwxVUMtRVJVWmVCUlViMDJIWGl0bndYdHV3MnRwcTQtb09BdmlENWRXQTI2RDdnNjdaZmdzSFJPQVppTms0?oc=5",
+   "source": "Ziare.com",
+   "published": "2026-12-16T21:49:00Z",
+   "fetched": "2026-12-20T23:46:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "7f5b43f3f5d9",
    "lang": "bg",
    "title": "Кремъл изключи Черно море от празничното примирие, заплахата за корабите остава",
@@ -11233,75 +11282,6 @@
    "places": [],
    "trusted": true,
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "af918f1cab73",
-   "lang": "en",
-   "title": "Ukraine’s farm minister urges grain output cut to 50mn tonnes as ports stay shut",
-   "titles": {
-    "en": "Ukraine’s farm minister urges grain output cut to 50mn tonnes as ports stay shut"
-   },
-   "summary": "Ukraine's farmers should cut grain and oilseed output by about two-fifths to 50mn tonnes a year to break even while Black Sea ports stay shut, Agriculture Minister Taras Vysotskyi said.",
-   "url": "https://www.intellinews.com/ukraines-farm-minister-urges-grain-output-cut-to-50mn-tonnes-as-ports-stay-shut/",
-   "source": "bne IntelliNews",
-   "published": "2026-12-16T02:12:00Z",
-   "fetched": "2026-12-16T10:56:32Z",
-   "image": "https://www.intellinews.com/wp-content/uploads/mig/2026/10/bneGeneric_bneCompany_Moldova_Trans-Oil_Group_field_of_grain_wheat.jpg_4_Cropped_8.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8YFE4Eq8Kk64KqD_qFcPaA&pid=News",
-   "topics": [
-    "policy",
-    "grain",
-    "ports"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/ukraines-farm-minister-urges-grain-103625381.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1ee37584bc2e",
-   "lang": "ro",
-   "title": "Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei",
-   "titles": {
-    "ro": "Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei"
-   },
-   "summary": "Citeste despre ➜ Portul Constanța va avea 11 kilometri de drumuri noi și două pasaje rutiere, într-un proiect de peste 721 de milioane de lei in Forbes Romania ✅ Afla cele mai noi informatii din sfera ...",
-   "url": "https://www.forbes.ro/portul-constanta-va-avea-11-kilometri-de-drumuri-noi-si-doua-pasaje-rutiere-intr-un-proiect-de-peste-721-de-milioane-de-lei-537535",
-   "source": "Forbes România",
-   "published": "2026-12-15T23:46:00Z",
-   "fetched": "2026-12-16T20:49:27Z",
-   "image": "https://www.bing.com/th?id=ONUT.uJIAmcxsIc7U1AmIeK2PLw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uJIAmcxsIc7U1AmIeK2PLw&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "agrobiznes",
-     "url": "https://agrobiznes.ro/66221-investitie-de-peste-721-de-milioane-de-lei-in-portul-constanta/"
-    },
-    {
-     "source": "atacdeconstanta",
-     "url": "https://atacdeconstanta.com/portul-constanta-isi-modernizeaza-infrastructura-rutiera-printr-un-proiect-de-peste-140-de-milioane-de-euro/"
-    },
-    {
-     "source": "dobrogealive",
-     "url": "https://dobrogealive.ro/peste-721-de-milioane-de-lei-vor-fi-investiti-in-modernizarea-portului-constanta/"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/portul-constanta-contract-721-milioane-lei-modernizare-infrastructura-rutiera-j3fp81b"
-    }
-   ],
    "img_checked": true
   }
  ]
