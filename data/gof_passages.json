@@ -4881,6 +4881,41 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T05:46:13Z",
+   "dir": "out",
+   "mmsi": "273217120",
+   "imo": "9251509",
+   "name": "CRYSTAL VLADIVOSTOK",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-20T05:46:08Z",
+   "dir": "in",
+   "mmsi": "210048000",
+   "imo": "9870666",
+   "name": "NORMA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-20T05:46:15Z",
+   "dir": "out",
+   "mmsi": "314001020",
+   "imo": "9313462",
+   "name": "TULU",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
