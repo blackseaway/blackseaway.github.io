@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-20T17:03:42Z",
+ "updated": "2026-12-20T17:59:31Z",
  "items": [
+  {
+   "id": "4c7d2b8417a6",
+   "lang": "en",
+   "title": "Russia Says It Hit Another Dry Cargo Ship Bound for Odesa, Days Before a Black Sea Truce",
+   "titles": {
+    "en": "Russia Says It Hit Another Dry Cargo Ship Bound for Odesa, Days Before a Black Sea Truce"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbE5FNEN3OWU4dFh0OW9GdDlGWWZ5WGFhcFktWThFN1JDd0N2YTRXMXRSM2dac3FHYXlTNEdNeFU5ZWVGQzVWaEFqR09qVVJQM3VrX0ZhYllQVmd6U3ZGUE5BdlVvYWN6R3hibDRTTmVUUmxiSGNLRDJVVTQyUVA1dGQtbTNuZlFfbUJDTEtrSQ?oc=5",
+   "source": "The Eastern Herald",
+   "published": "2026-12-20T17:28:08Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1e7d55d896e9",
+   "lang": "en",
+   "title": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?",
+   "titles": {
+    "en": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-20T17:12:48Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "grain",
+    "energy",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "b18a88034d3f",
    "lang": "en",
@@ -65,7 +112,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "International Business Times",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVW5QZlg1ckRXRHRFRGY5ajhaYW91cVlVSjg0RGM0YXpua3dCdXVpTXRRR3NsaEsxMmloaU9VOHR3Z0JQdEdJNDNhOUdGcTI4VzBMWEpmRlpVMFdncGdqZXZ4d1pMc0otdVcw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -128,6 +180,28 @@
    "fallback_image": "",
    "topics": [
     "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4c218863a08b",
+   "lang": "en",
+   "title": "Russia Accuses Ukraine, EU and Britain at UN Over Black Sea Corridor",
+   "titles": {
+    "en": "Russia Accuses Ukraine, EU and Britain at UN Over Black Sea Corridor"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGxVUEk4bUVGUmJNbVFTVWR5SFU3TU4yWXR6R1Itbmt1NkdHdW95c1hSUGZSdEhyb19GM3VPcVlKS2xiV2hOWVQzVG04Z29YdFV3UWVqdjF6YjNBVVA5eVpoTG5SMU45V0RmSGNmRHRLeWlDWEh4bmZlX0Yya0dWMWFKSUgwZ3llSWdWMFFNQUhEaGdXUXgzWWNnZ2h1aUhkRmtlWlRwXzRkY0c3T2sycjcxNTMtM3cwalE?oc=5",
+   "source": "ClashReport",
+   "published": "2026-12-20T10:33:00Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
     "shipping"
    ],
    "places": [],
@@ -270,6 +344,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ac9dc5d05625",
+   "lang": "bg",
+   "title": "Радев подмина въпрос за подкрепа на Румъния след атаките в Черно море",
+   "titles": {
+    "bg": "Радев подмина въпрос за подкрепа на Румъния след атаките в Черно море"
+   },
+   "summary": "Премиерът запази мълчание пред журналистите, докато европейските институции осъдиха ударите по търговски кораби ...",
+   "url": "https://bgvoice.com/radev-podmina-vupros-za-podkrepa-na-rumuniia-sled-atakite-v-cherno-more",
+   "source": "bgvoice",
+   "published": "2026-12-20T04:40:00Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/11/rumenradevbulfot_179353515798-1200w.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.IGaLmK3A44BvRfYIc_Zpjw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -488,6 +586,56 @@
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRFZMdHR6Y2xBNmlLTVhvejJCN1hVUExXTlBhUVdMSjJVWUdSMXlJQlBXUk14d2wzbnBTaWpDRjhSWU81UnY5b29SeFlnejlaTy1lZ1NiOGY1VnBoX0tFT3pKWGZLVjRFSzd5UTdXR19zamVrR0pQbm5iamVaNHl5NC1CMjdKWWw1ZnpTeHV5dmhSeEtabHNUTnRCYUtBVEFCMTlqeDZES3hud0p3em82RmVhcGp3ZzgtV2JQY21GMnVtQ0IyM2FlVUFORHR4d1U0Y1RTREF3X0I5bzc0bk9VYl9wVmFic3FETk1iYzBQTnLSAfYBQVVfeXFMTTJfZFFxNmtZM1B0M0ZVaEU2QXNQUGM3YV81NHFTeEJRVmZ0Q2lwUE9Oa2NXUlEyM0x4TXEzWHV1UzZpSVQyUWdWcGlWOUZxMk5JRzVlT0RqZWJMTWRGb21fYm5ZZlFXTnFhZVhlbkRMTmVsNDcyZUc0d1EwTDgySnpsN0UtdmdqYzhRY1NMZnJLVW1qQVdfajdEcGFoX3hOVUhFUEVJSnVVN19lQjRvaTBqN3JmNU0ySHRWUlNVWmxlQWJLUFVsZENseV9PTEt5Q25JOTZsU2V0UzNwMDFwei1wRWRIZGpJTHdDbVNod3hMUV9EaEZR?oc=5"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2fb90ecabcc1",
+   "lang": "ro",
+   "title": "Fregate, drone și lecții din Ucraina: ce înseamnă noua modernizare navală în Marea Neagră (Partea a II-a)",
+   "titles": {
+    "ro": "Fregate, drone și lecții din Ucraina: ce înseamnă noua modernizare navală în Marea Neagră (Partea a II-a)"
+   },
+   "summary": "Drone ieftine contra fregatelor de milioane? Amiralul Tsailas dezvăluie lecțiile războiului din Ucraina și cum schimbă Grecia regulile luptei navale. Ce înseamnă asta pentru România și NATO?",
+   "url": "https://www.stiripesurse.ro/fregate-drone-si-lectii-din-ucraina-ce-inseamna-noua-modernizare-navala-in-marea-neagra-partea-a-ii-a_3946180",
+   "source": "Stiri pe surse",
+   "published": "2026-12-19T21:25:00Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "https://www.stiripesurse.ro/media/images/202609/og_1600x900/demetrios-tsailas_ZxLMp.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ote-fW1ZS9UuEFpLEoFF7Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "fc6493248442",
+   "lang": "en",
+   "title": "Ukraine Receives IRIS-T System as Russia Reports Strike on Ship off Odesa",
+   "titles": {
+    "en": "Ukraine Receives IRIS-T System as Russia Reports Strike on Ship off Odesa"
+   },
+   "summary": "Ukraine has received another IRIS-T air defence system from Germany, President Volodymyr Zelensky said in his address on 20 December. The delivery was carried out under an agreement previously reached ...",
+   "url": "https://fakti.bg/en/world/1113271-ukraine-receives-iris-t-system-as-russia-reports-strike-on-ship-off-odesa",
+   "source": "Fakti.bg",
+   "published": "2026-12-19T21:00:00Z",
+   "fetched": "2026-12-20T17:55:37Z",
+   "image": "https://www.bing.com/th?id=ONUT.fzjzAk08WuYe59zSca1ZIw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.fzjzAk08WuYe59zSca1ZIw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -3870,6 +4018,10 @@
     {
      "source": "24 Канал",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnlOUVRIZU9OSHlHcFMyQTRLT1hncW9KWFM5NXBkSS0zRFBTemNyR0tycnItWkM4ZE45RnlmRVYyc01nWnpINFJDMDNZZktuTlQ1dnk3V254NHdJaE9wZzNqRWNWd0NNczFQR3VkM09FaXVTdFhhSkdwaUhQNTdmSk9nZFB4WWhocEJraHBwTnVsb2hnWUc3ckVTaThoTzJ6RWJj0gGoAUFVX3lxTFBvVEVzSjBUc1h2S1lvR3l6RXc5YmpjYWZ6RERIYXVKX2J2b1hyU0ZxRnpIV0stYkpocnFzOVpWZG1mZnVWeEZfY1M2UWVlWWhTaE16WmszSTJxNW5JR2ZQaXByOHBld21ielB3d3htMkF3YmFtU1hMMmRJNVZtaUpGM0FVV3lBNHJXelp4a1hLeENiZ1A5MlFIY2VaMkdnSVJhTzBXMTZtdA?oc=5"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
     }
    ],
    "img_checked": true
@@ -6420,6 +6572,28 @@
    "source": "Shipping Telegraph",
    "published": "2026-12-18T08:00:00Z",
    "fetched": "2026-12-20T13:58:34Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "36e4b10975cc",
+   "lang": "en",
+   "title": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news",
+   "titles": {
+    "en": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnRXNmNCTTZQbEhsWUtrZ3RFejFQM2ZEeHlmRXduRHNaM2NKdVRIRXRQRkIyc3Z4WGoteE1HWVlBcGJ4N2JYZG1LMFVPVnUtYmMyQjlxSjNGemhRNU9wZkFwWlRUT2JRNHRCZGZPU21lTFZNVmM4YWhxZW1pQ3UwZDRkekNjdzFTYzM4MDNJY2JjNjZ2QlhwcVNhNHVmaHBiMWQxLTV1TVZyNUZ4M1FadXF4NzdldFdqUXozZnNPMDY5ZjJh?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-18T08:00:00Z",
+   "fetched": "2026-12-20T17:55:37Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -11130,195 +11304,6 @@
     {
      "source": "ziarulamprenta",
      "url": "https://ziarulamprenta.ro/economie/bns-si-federatia-nationala-a-sindicatelor-portuare-cer-guvernului-transparenta-privind-viitorul-portului-constanta/612061/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "675a3b5d1b27",
-   "lang": "ro",
-   "title": "Ucraina provoacă o problemă strategică României: Portul Constanța se prăbușește, din cauza mărfurilor ucrainene",
-   "titles": {
-    "ro": "Ucraina provoacă o problemă strategică României: Portul Constanța se prăbușește, din cauza mărfurilor ucrainene"
-   },
-   "summary": "Tranzitul mărfurilor prin Portul Constanța a scăzut cu 31% în ultimii doi ani, în ciuda investițiilor uriașe făcute de Guvern. Unul dintre principalele motive pentru scăderea tranzitului de mărfuri în ...",
-   "url": "https://www.ziuanews.ro/stiri/ucraina-provoaca-o-problema-strategica-romaniei-portul-constan-a-se-prabu-e-te-din-cauza-marfurilor-ucrainene-1598286",
-   "source": "ZiuaNews.ro",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T08:03:28Z",
-   "image": "https://www.ziuanews.ro/static/i/imagini-articole/ucraina-provoac-o-problem-strategic-rom-niei-portul-constan-a-se-pr-bu-e-te-din-cauza-m-rfurilor-ucrainene-main.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.GbsngwPQuqOgdUIVAwvdoQ&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "tomis news",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk1tNTVVSkplVXd6dzFTTkxMMVV6VmN4MFM1WEdyWFdQOWY0U2JFSkRKUlV4dXVJRWtFZEt6SW0wc3U0NEYxcS1iblhvdktiVHlRSXMxdUtSaExwRUdMek5yT00yY09OX0VFR3BqcEh5b0tpcU01d3JVal91bDlPcllvVlhXdk53TEpNM0paN1l4UzFzSVBRUjFhZDZ6V0N2aVc5WmxrelFYeHI3TXJYeWhzRmJuU0RvbUdaXzNNQ25nNnJZa3RsM3Y0YTN5aWcwLW5jNFNocFczTm4yM1NmRjB1b195c1ByX2RseGJGZVNrckJxZnNxS2FUcmdld2R4bXFkaHRCYmJySDV0aTNvX0prZ2YwOFdmdXh3TFZMTdIBpwJBVV95cUxOd3p5X1dPdEVyRW5LczdCTWZ5SFBMV1ZYQlNpNkktVlhFNU0zbGVtU0UzRE1wcERSSHJZNnQyLTNSZmxkcWhaZVRMTS1zVFhWemMxc3pMX0hrMmpyeDJPU0R5MVJkU05WUnlfRm1TTHlsaXk0NkJaQkYyeFpLSjk3d2pIMEF0TmI0ZGFOeHBJX2JTck1BNHRfNFo5R05UZWFMRTVkU1dKUlpZQl9za3hna25lbzdDV2tnbDgtMkxSNU5PcndQVFNvQjg5WUVweE5VZEtIVC1xVzhvcE51aVg5VkdxMTdTVVhmNjM4MU9GMnh6R01QZTB2LXZfM3ZpZ2VVZnlfbkRnOUpBYnRHcmVJbU5VTmtWZlNOWjJOY0VEUXZNVU9UbjNF?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "354775b4d709",
-   "lang": "ro",
-   "title": "Vicepreședintele CJ Constanța, Gilda Lazăr, despre desemnarea constructorului pentru Alternativa Techirghiol. „Va crește importanța operațională a Portului Constanța”",
-   "titles": {
-    "ro": "Vicepreședintele CJ Constanța, Gilda Lazăr, despre desemnarea constructorului pentru Alternativa Techirghiol. „Va crește importanța operațională a Portului Constanța”"
-   },
-   "summary": "Vicepresedintele Consiliului Judetean Constanta, Gilda Lazar, a salutat anuntul privind desemnarea de catre Compania Nationala de Administrare a Infrastructurii Rutiere CNAIR a castigatorului ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/administratie-locala/vicepresedintele-cj-constanta-gilda-lazar-despre-desemnarea-constructorului-pentru-alternativa-techirghiol-va-creste-importanta-operationala-a-portului-964215.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T08:03:28Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2024/12/24/roxana/proiect.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vh91uCFEnuxegR9tq6-Iyg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5130e4a4aaf5",
-   "lang": "ro",
-   "title": "Sindicatele cer explicații urgente: Se pregătește o tranzacție uriașă la Marea Neagră: Americanii și arabii ar putea lua 49% din compania care administrează Portul ...",
-   "titles": {
-    "ro": "Sindicatele cer explicații urgente: Se pregătește o tranzacție uriașă la Marea Neagră: Americanii și arabii ar putea lua 49% din compania care administrează Portul ..."
-   },
-   "summary": "Disputa privind viitorul administrației portuare apare într-un moment în care traficul de mărfuri prin Portul Constanța a înregistrat o scădere de 31% în ultimii doi ani, una dintre explicații fiind ...",
-   "url": "https://www.ziuanews.ro/stiri/sindicatele-cer-explica-ii-urgente-se-pregate-te-o-tranzac-ie-uria-a-la-marea-neagra-americanii-i-arabii-ar-putea-lua-49-din-compania-care-administreaza-portul-constan-a-1598298",
-   "source": "ZiuaNews.ro",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T14:01:39Z",
-   "image": "https://www.ziuanews.ro/static/i/imagini-articole/sindicatele-cer-explica-ii-urgente-se-preg-te-te-o-tranzac-ie-uria-la-marea-neagr-americanii-i-arabii-ar-putea-lua-49-din-compania-care-adminis-main.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ROckBdx8bDED_b9oBEmJDA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/sunt-semne-ca-se-pregateste-o-tranzactie-uriasa-la-marea-neagra-americanii-si-arabii-ar-putea-lua-49-din-compania-care-administreaza-portul-constanta-sindicatele-cer-explicatii-urgente_3945146"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9236020e9c2e",
-   "lang": "en",
-   "title": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela",
-   "titles": {
-    "en": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela"
-   },
-   "summary": "A groundbreaking new analysis of satellite and ship tracking data by the nonprofit environmental watchdog SkyTruth identified 245 commercial tankers that have been “spoofing” location data, obscuring ...",
-   "url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
-   "source": "Organized Crime and Corruption Reporting Project",
-   "published": "2026-12-15T16:00:00Z",
-   "fetched": "2026-12-16T17:42:55Z",
-   "image": "https://www.occrp.org/processed/containers/assets/investigations/ship-spoofing-shadow-fleet/ship-spoofing-shadow-fleet-banner.jpg/bf42a1be04c03ccda2a8f57b372336bd/ship-spoofing-shadow-fleet-banner.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IFGRrc6-2ERjNBXIiG2JZQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "OilPrice.com",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0fa370ef2bea",
-   "lang": "bg",
-   "title": "Ударен от дрон кораб заседна край Турция след повреда в двигателя",
-   "titles": {
-    "bg": "Ударен от дрон кораб заседна край Турция след повреда в двигателя"
-   },
-   "summary": "Товарен кораб под панамски флаг, повреден при атака с дрон в Черно море, заседна край североизточната турска провинция Трабзон в сряда сутринта след повреда в двигателя. Всичките 21 души от екипажа са ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24114225",
-   "source": "24 Часа",
-   "published": "2026-12-15T14:36:00Z",
-   "fetched": "2026-12-16T10:56:32Z",
-   "image": "https://cache1.24chasa.bg/Images/Cache/257/IMAGE_24114257_1200_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ltUflxAdYbQ3TvvrxIPsTg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "36b9f88af1ba",
-   "lang": "ro",
-   "title": "Cât ar rezista apărarea aeriană a României în fața unei agresiuni ruse limitate spre Dobrogea și Portul Constanța: estimarea primelor 10 zile cu trei sisteme Patriot, 43 de Gepard și avioanele F-16",
-   "titles": {
-    "ro": "Cât ar rezista apărarea aeriană a României în fața unei agresiuni ruse limitate spre Dobrogea și Portul Constanța: estimarea primelor 10 zile cu trei sisteme Patriot, 43 de Gepard și avioanele F-16"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNdmhuaXNKZXZTZzBkeFRXMkhHRlFhZHRUYVNHUkZJRHpuY0ZkbTZST0VOOGRWOUIwMFEwOGEtTVZ4QnpZZTNneEdrcFAxeXAzZVVzeWxuS21NM1lrc2ZrRkVTWkI4UTQzbWtxaWs1WUJ2MjBsNlJOcm5Va0xwWXRiZnRtdTFTRHRUQmE0UmVkSzJzTXAtQ2syTkVvWnNqQmFleHhfQzU1RzFPVWdpOEpobV9wWFZ6TXhQeGpyUTZ1VUZVajBXNlc1Rk1EVzNNQlNwcUVlN1p0ZXFtR0trU1BZWU5nYXZMQzAtMHYwOXJLUjBkdmlNY0FYUGZjc3RqUjVRRnVITWNTQ0R3T1J2NUJLaHdMeEIwWEM4YmFycTA1MWdudDlIUU1BMmlMS21yQ3BQcVFrcU1zSkp5cnNZM01KcGJ5ck5pUVRfc2RmNmNrN1FuRUJMWUo4bQ?oc=5",
-   "source": "DefenseRomania.ro",
-   "published": "2026-12-15T14:18:00Z",
-   "fetched": "2026-12-15T14:22:40Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a3d37ea9b275",
-   "lang": "ro",
-   "title": "S-a aflat! În documentul final al summitului G20 din SUA este menționată și Marea Neagră",
-   "titles": {
-    "ro": "S-a aflat! În documentul final al summitului G20 din SUA este menționată și Marea Neagră"
-   },
-   "summary": "Declarația finală a summitului G20 cuprinde prevederi privind siguranța navigației în Marea Neagră. Vezi detalii ...",
-   "url": "https://www.b1tv.ro/externe/declaratia-finala-a-summitului-g20-face-referire-la-marea-neagra-1763025.html",
-   "source": "B1TV.ro",
-   "published": "2026-12-15T13:31:00Z",
-   "fetched": "2026-12-16T09:57:50Z",
-   "image": "https://www.b1tv.ro/wp-content/uploads/2026/12/summitul-g20.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ctWfG0SuZ5j1XYVO0f7-Zw&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "spotmedia.ro",
-     "url": "https://spotmedia.ro/stiri/eveniment/marea-neagra-in-declaratia-finala-a-summitului-g20-apel-la-navigatie-sigura-fara-mentionarea-razboiului-din-ucraina-si-fara-semnatura-braziliei"
-    },
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/externe/marea-neagra-declaratia-finala-g20-1052271.html"
     }
    ],
    "img_tried": true,

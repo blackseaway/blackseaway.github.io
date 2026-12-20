@@ -5074,6 +5074,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T17:58:41Z",
+   "dir": "in",
+   "mmsi": "248095000",
+   "imo": "9462299",
+   "name": "MRC LINA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
