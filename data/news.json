@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:35:40Z",
+ "updated": "2026-12-20T14:57:56Z",
  "items": [
   {
    "id": "a963774ea06d",
@@ -592,6 +592,31 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREFtaS1fcjhYOGtqMUxfc2hfUWdFUk01UXlpX2Y5VU5XS1k3MWtQSzhPRWU0WHdJTG51R0NyZ3BBYjBKU05Ea3MtVlhpMnZvVFgwVG5tMEU5NTJ2QWk0ZUR5VVJKd2M4ZGJaOFo5Z001OFVaY1FhcExpaXZSMV9NZmZpZzZ4dTduUnd4X1VPUDBXWnN6Z0xGR2FZSk5SV016SnEw?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "f236e1467d6c",
+   "lang": "en",
+   "title": "Ukraine again attacks the bridge connecting Crimea with Russia: \"The only place the Kerch Bridge belongs is the bottom of the Black Sea\"",
+   "titles": {
+    "en": "Ukraine again attacks the bridge connecting Crimea with Russia: \"The only place the Kerch Bridge belongs is the bottom of the Black Sea\""
+   },
+   "summary": "The Ukrainian General Staff announced that its forces carried out a multi-phase operation during which more than 20 strikes were carried out on the railway section of the bridge, damaging ...",
+   "url": "https://en.vijesti.me/world-a/evropa/842394/ukrajina-opet-napala-most-koji-povezuje-krim-s-rusijom-jedino-mjesto-kojem-kercki-most-pripada-je-dno-crnog-mora",
+   "source": "Vijesti",
+   "published": "2026-12-19T17:48:00Z",
+   "fetched": "2026-12-20T14:53:55Z",
+   "image": "https://www.vijesti.me/data/images/2026/12/20/15/5783844_kercki-most_share.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Zd_ugRoo6T9gjT5KpoIiRA&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [
+    "kerch",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11303,35 +11328,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a80ba5dce2f5",
-   "lang": "ro",
-   "title": "Portul Constanța, în centrul unei dispute privind acționariatul. Sindicatele avertizează asupra unei „privatizări mascate”",
-   "titles": {
-    "ro": "Portul Constanța, în centrul unei dispute privind acționariatul. Sindicatele avertizează asupra unei „privatizări mascate”"
-   },
-   "summary": "Blocul Național Sindical (BNS) și Federația Națională a Sindicatelor Portuare (FNSP) solicită includerea reprezentanților sindicatelor și patronatelor în Comitetul interinstituțional pentru ...",
-   "url": "https://adevarul.ro/economie/portul-constanta-in-centrul-unei-dispute-privind-2579506.html",
-   "source": "Adevarul",
-   "published": "2026-12-15T11:41:00Z",
-   "fetched": "2026-12-16T08:03:28Z",
-   "image": "https://cdn.adh.reperio.news/image-9/9a060a6c-8bc2-44f2-bcf3-46a50cb02f01/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TAK-mcVicZ9I4pdSBxAbwA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Ziare.com",
-     "url": "https://ziare.com/portul-constanta/blocul-national-sindical-nicusor-dan-avertisment-privatizare-mascata-2053970"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
