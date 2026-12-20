@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:02:30Z",
+ "updated": "2026-12-20T21:57:45Z",
  "items": [
   {
    "id": "4c7d2b8417a6",
@@ -43,28 +43,6 @@
     "grain",
     "energy",
     "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b18a88034d3f",
-   "lang": "en",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "titles": {
-    "en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmM?oc=5",
-   "source": "Al Jazeera",
-   "published": "2026-12-20T16:52:30Z",
-   "fetched": "2026-12-20T17:00:12Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "also": [],
@@ -134,6 +112,35 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "25565e95807e",
+   "lang": "en",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Russia-Ukraine war News",
+   "titles": {
+    "en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea | Russia-Ukraine war News"
+   },
+   "summary": "Romanian President Nicusor Dan has accused Russia of carrying out drone attacks on three commercial vessels in the Black Sea, amid a surge in attacks on ...",
+   "url": "https://www.europesays.com/3457109/",
+   "source": "europesays",
+   "published": "2026-12-20T13:00:00Z",
+   "fetched": "2026-12-20T21:53:40Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797800442.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cwkA24J8dADmZloDXHsWmg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmM?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -470,6 +477,10 @@
     {
      "source": "International Business Times",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVW5QZlg1ckRXRHRFRGY5ajhaYW91cVlVSjg0RGM0YXpua3dCdXVpTXRRR3NsaEsxMmloaU9VOHR3Z0JQdEdJNDNhOUdGcTI4VzBMWEpmRlpVMFdncGdqZXZ4d1pMc0otdVcw?oc=5"
+    },
+    {
+     "source": "International Business Times",
+     "url": "https://mx.ibtimes.com/black-sea-drone-attacks-romania-7645"
     }
    ],
    "img_checked": true
@@ -10873,6 +10884,48 @@
    "img_checked": true
   },
   {
+   "id": "6383b800d7f5",
+   "lang": "ro",
+   "title": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei",
+   "titles": {
+    "ro": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei"
+   },
+   "summary": "Ministrul Transporturilor Ștefan Ovidiu Popa a anunțat miercuri că a semnat contractul pentru implementarea Master Planului infrastructurii rutiere și de acces a Portului Constanța, unul dintre cele m ...",
+   "url": "https://www.economica.net/portul-constanta-ministrul-transporturilor-anunta-o-noua-investitie-strategica-de-peste-721-de-milioane-de-lei_1005613.html",
+   "source": "Economica.net",
+   "published": "2026-12-16T09:09:00Z",
+   "fetched": "2026-12-20T21:53:40Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/popa_port-630x420.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.JKxq24D3udKQBP0tlGDAdg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Economedia.ro",
+     "url": "https://economedia.ro/portul-constanta-contract-semnat-pentru-modernizarea-infrastructurii-rutiere-investitie-de-peste-721-de-milioane-de-lei-patru-asocieri-au-depus-oferte-la-licitatie.html"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/transport/portul-constanta-investitie-de-peste-721-de-milioane-de-lei-a-fost-semnat-contractul-pentru-modernizarea-infrastructurii-rutiere-23861032"
+    },
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/investitie-de-peste-721-de-milioane-de-lei-in-infrastructura-rutiera-din-portul-constanta_3945280"
+    },
+    {
+     "source": "Ziua de Constanța",
+     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fonduri-europene-pentru-portul-constanta-nord-proiect-de-peste-311-milioane-de-lei-semnat-de-ministerul-transporturilor-si-comvex-sa-964350.html"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3c9f4e9e2538",
    "lang": "en",
    "title": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
@@ -11259,31 +11312,6 @@
     "energy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "129a14c46897",
-   "lang": "ro",
-   "title": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste",
-   "titles": {
-    "ro": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste"
-   },
-   "summary": "Portul Constanța ar putea avea investitori străini cu o participație de 49% în compania care îl administrează. Sindicatele cer explicații Guvernului și amenință cu proteste de amploare.",
-   "url": "https://www.realitatea.net/stiri/social/portul-constanta-ar-putea-ajunge-sa-fie-administrat-de-investitori-din-sua-si-emiratele-arabe-unite-sindicatele-cer-explicatii-si-ameninta-cu-proteste-q0wivw",
-   "source": "Realitatea.NET",
-   "published": "2026-12-15T19:12:00Z",
-   "fetched": "2026-12-16T15:48:01Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/12/portul-constanta-NpBbor.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XBjzbnmrtKCiXCqJxzb6Ag&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
