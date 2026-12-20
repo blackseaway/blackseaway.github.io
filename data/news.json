@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:51:30Z",
+ "updated": "2026-12-20T03:52:48Z",
  "items": [
   {
    "id": "d3afbfe966b1",
@@ -111,6 +111,28 @@
    "places": [
     "pivdennyi"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "586e32484499",
+   "lang": "bg",
+   "title": "Атаките не спират! Нов удар по кораб в Черно море",
+   "titles": {
+    "bg": "Атаките не спират! Нов удар по кораб в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03TmR2NlVwNTB6QW1qTnJUU2gyWDZPOVNyR01YLV9BSnhMOHRpRTNsXzM3M05EaXMwWUNFbnBzRzlMamNOOENuWTlHdHJqbmM0OWQzOW9RNGh3d2RLa2xfRUVfckE?oc=5",
+   "source": "bgdnes.bg",
+   "published": "2026-12-19T19:18:30Z",
+   "fetched": "2026-12-20T03:47:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -1407,6 +1429,10 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/externe/ue/emmanuel-macron-condamna-atacurile-asupra-navelor-comerciale-din-apropierea-romaniei-rusia-continua-sa-aleaga-escaladarea-4087737"
+    },
+    {
+     "source": "Agenția de presă Rador",
+     "url": "https://www.rador.ro/2026/12/19/uniunea-europeana-condamna-ferm-atacurile-cu-drone-din-marea-neagra-din-apropierea-tarmului-romanesc/"
     }
    ],
    "img_checked": true
@@ -11242,31 +11268,6 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNk9vd3pwd0dYV3YwS1RkTERYVldnVTc4WFM1XzhjYU1jS2o5ZjJlVUExbzBJNWEzNzdScW9yY1NUVUdkeEttUjE2X2lsUGo1V3Q0N0hjZjFvT0dPNk9UUUtVR2pITVc1RDJERFpOYTVyZjc1akQwYmwtTFVqSWVXYW9rb0NLWXNEZVBzb2IyNVZjUFE1ZHkyQTBReFpFcVFMSjRxWUVLc0M5NUMwaXNKSWxB?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "fadead76d201",
-   "lang": "ro",
-   "title": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
-   "titles": {
-    "ro": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRm5MNGhUMEVSelMzRkJULTdUSmxwNlIta3hZM0hMSGZZZ2cyd3NsNm1QOTVIOGx0aTJqRzZWVDBOZGVCaXhhSktQRWI2RTVjdm05dG1UejZoNlQ2ZE02U3B4MGhmeHplRmJWbjdNa1lQZnRmLVBWMWYtd1NaRFhVRXNfQTFhanJ2S0kzNzBKSzlFREtLd09PMS0tSlhaWFFkamZQNGlJV0pNZ25nekwzek5WWHp1NXp0RHVpcUFUY0hTa3k0Ykc3OTVLRXZuUQ?oc=5",
-   "source": "ipn.md",
-   "published": "2026-12-14T15:02:31Z",
-   "fetched": "2026-12-17T12:58:02Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]

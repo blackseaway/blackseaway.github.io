@@ -4855,6 +4855,19 @@
    "name": "XIN HAI TONG 62",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-20T03:50:47Z",
+   "dir": "out",
+   "mmsi": "256220000",
+   "imo": "9952610",
+   "name": "MARINA M",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
