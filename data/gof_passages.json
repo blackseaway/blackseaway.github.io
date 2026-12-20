@@ -4916,6 +4916,15 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T07:01:27Z",
+   "dir": "in",
+   "mmsi": "265007000",
+   "imo": "9890599",
+   "name": "RAMIRA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
