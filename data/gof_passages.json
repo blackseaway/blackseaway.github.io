@@ -4978,6 +4978,19 @@
    "name": "GOLFSTRAUM",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-20T09:45:07Z",
+   "dir": "out",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
