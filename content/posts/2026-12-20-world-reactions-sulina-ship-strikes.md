@@ -28,8 +28,6 @@ On 18 December drones hit the tanker **ORIS SOFI**, at anchor about six nautical
 
 ## France, Germany, Italy
 
-![Emmanuel Macron, President of France](/assets/uploads/2026-12-20-reaction-macron.jpg)
-
 French President **Emmanuel Macron** wrote that Russia "continues to choose the path of escalation, in violation of international law" and asked for the holiday pauses in the war to run without a break from 23 December to 8 January and to include the Black Sea.
 
 ![Jean-Noël Barrot, Foreign Minister of France](/assets/uploads/2026-12-20-reaction-barrot.jpg)
@@ -43,8 +41,6 @@ German Foreign Minister **Johann Wadephul** wrote on X that "this escalation aga
 Italy's foreign ministry said freedom of navigation in the Black Sea protects global food security and asked Russia to allow civilian ships to pass freely ([The Eastern Herald](https://easternherald.com/2026/12/19/romania-russian-drones-three-merchant-ships-sulina/); [Cotidianul](https://www.cotidianul.ro/val-de-reactii-internationale-dupa-ce-nicusor-dan-a-atribuit-rusiei-lovirea-celor-trei-nave-din-marea-neagra-ce-transmit-ursula-von-der-leyen-macron-si-aliatii-europeni/)).
 
 ## Neighbours and the rest of Europe
-
-![Elina Valtonen, Foreign Minister of Finland](/assets/uploads/2026-12-20-reaction-valtonen.jpg)
 
 Romanian media counted messages from at least 13 more European governments on 19 December ([Cotidianul](https://www.cotidianul.ro/val-de-reactii-internationale-dupa-ce-nicusor-dan-a-atribuit-rusiei-lovirea-celor-trei-nave-din-marea-neagra-ce-transmit-ursula-von-der-leyen-macron-si-aliatii-europeni/); [Cuget Liber](https://cugetliber.ro/stiri-actualitate-reactii-internationale-dupa-atacurile-din-apropiere-de-sulina-mai-multe-state-europene-cer-sanctiuni-572970)):
 
@@ -83,4 +79,4 @@ Foreign Minister **Dan Neculăescu** thanked "NATO allies and European partners"
 
 The test comes next week. Russia's holiday pauses, announced on 14 December, cover strikes "on any and all territories of Ukraine" and do not mention shipping or the sea. Macron and von der Leyen have asked for the Black Sea to be included. Moscow has not replied.
 
-*Sources: statements on X and official channels on 19 December 2026, as reported by HotNews, Adevărul, Realitatea, Digi24, Cotidianul, Cuget Liber, Vocea Basarabiei, Kyiv Post and The Eastern Herald; Black Sea Way reporting. Photos via Wikimedia Commons: António Costa by Christophe Licoppe, European Union (CC BY 4.0); Ursula von der Leyen by the European People's Party (CC BY 2.0); Kaja Kallas by Aurore Martignoni, European Union (CC BY 4.0); Emmanuel Macron by Arno Mikkor, EU2017EE (CC BY 2.0); Jean-Noël Barrot and Elina Valtonen by the U.S. Department of State (public domain); Johann Wadephul by McNamara (CC BY 4.0, cropped); Andrii Sybiha by the Ministry of Foreign Affairs of Ukraine (CC BY 4.0); Dan Neculăescu by the UK Foreign and Commonwealth Office (CC BY 2.0). Quotes on the images are translated where the original was not in English. Checked on 20 December 2026 at 14:30 Romanian time.*
+*Sources: statements on X and official channels on 19 December 2026, as reported by HotNews, Adevărul, Realitatea, Digi24, Cotidianul, Cuget Liber, Vocea Basarabiei, Kyiv Post and The Eastern Herald; Black Sea Way reporting. Photos via Wikimedia Commons: António Costa by Christophe Licoppe, European Union (CC BY 4.0); Kaja Kallas by Aurore Martignoni, European Union (CC BY 4.0); Johann Wadephul by McNamara (CC BY 4.0, cropped); Andrii Sybiha by the Ministry of Foreign Affairs of Ukraine (CC BY 4.0); Dan Neculăescu by the UK Foreign and Commonwealth Office (CC BY 2.0). Photos of Ursula von der Leyen and Jean-Noël Barrot supplied by the Black Sea Way editors. Quotes on the images are translated where the original was not in English. Checked on 20 December 2026 at 14:30 Romanian time.*
