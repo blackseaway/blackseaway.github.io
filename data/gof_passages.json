@@ -5048,6 +5048,32 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T17:03:55Z",
+   "dir": "out",
+   "mmsi": "257409000",
+   "imo": "9172222",
+   "name": "FINNSTRAUM",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-20T17:03:52Z",
+   "dir": "out",
+   "mmsi": "209221000",
+   "imo": "9684122",
+   "name": "TRAVIATA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
