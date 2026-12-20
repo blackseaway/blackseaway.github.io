@@ -1,29 +1,29 @@
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20shipping%20attack%20when%3A7d&hl=: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20war%20risk%20insurance%20when%3A7: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20corridor%20vessels%20when%3A7d&hl: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=Odesa%20port%20strike%20when%3A7d&hl=en-US&gl=US&ceid: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20grain%20exports%20shipping%20when: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20sea%20mine%20ship%20when%3A7d&hl=: HTTP Error 503: Service Unavailable
-[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20tanker%20drone%20when%3A7d&hl=en-: HTTP Error 503: Service Unavailable
-[fetch]  44/ 58 kept  Google News ro
+[fetch]  47/ 60 kept  Google News en
+[fetch]  11/ 18 kept  Google News en
+[fetch]  11/ 19 kept  Google News en
+[fetch]  17/ 29 kept  Google News en
+[fetch]  30/ 51 kept  Google News en
+[fetch]  30/ 52 kept  Google News en
+[fetch]  58/ 78 kept  Google News en
+[fetch]  45/ 60 kept  Google News ro
 [fetch]   6/ 10 kept  Google News ro
 [fetch]  19/ 27 kept  Google News ro
 [fetch]   5/ 12 kept  Google News ro
-[fetch]  38/ 54 kept  Google News bg
-[fetch] FAIL https://news.google.com/rss/search?q=%22%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%20%D0%BC%D0%BE%D1%8: HTTP Error 503: Service Unavailable
+[fetch]  35/ 52 kept  Google News bg
+[fetch]   7/ 12 kept  Google News bg
 [fetch]   0/  1 kept  Google News bg
 [fetch]   1/  3 kept  Google News en
 [fetch]   2/  5 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
-[fetch]   0/  6 kept  Google News en
+[fetch]   0/  5 kept  Google News en
 [fetch]   0/  6 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/ 12 kept  gCaptain
-[fetch]   1/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   1/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   5/ 30 kept  Ukrinform
@@ -38,30 +38,30 @@
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
 [fetch]   0/  0 kept  Helsinki Times
-[fetch]   9/ 12 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
 [fetch]   6/ 12 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
-[fetch]  11/ 12 kept  Bing News bg
-[fetch]  10/ 11 kept  Bing News en
+[fetch]  10/ 11 kept  Bing News bg
+[fetch]   9/ 11 kept  Bing News en
 [fetch]   7/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News ro
 [fetch]  11/ 12 kept  Bing News ro
-[fetch]   6/ 12 kept  Bing News ro
+[fetch]   8/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News ro
 [fetch]   9/ 11 kept  Bing News bg
-[fetch]  11/ 12 kept  Bing News bg
+[fetch]  10/ 12 kept  Bing News bg
 [fetch]   4/  9 kept  Bing News bg
-[fetch]   7/ 12 kept  Bing News en
-[fetch]  11/ 12 kept  Bing News en
-[fetch]  10/ 11 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News en
+[fetch]  12/ 12 kept  Bing News en
+[fetch]   8/ 12 kept  Bing News en
+[fetch]   7/ 11 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]  11/ 12 kept  Bing News bg
@@ -76,26 +76,26 @@
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   2/ 11 kept  Bing News en
+[fetch]   2/ 10 kept  Bing News en
 [fetch]   2/ 12 kept  Bing News en
 [fetch]   9/ 11 kept  Bing News en
 [fetch]   1/ 12 kept  Bing News en
 [fetch]   3/ 12 kept  Bing News en
 [fetch]   5/ 11 kept  Bing News en
-[fetch]   2/ 12 kept  Bing News en
-[fetch]  11/ 11 kept  Bing News en
-[fetch]   1/  6 kept  Bing News ro
+[fetch]   1/ 12 kept  Bing News en
+[fetch]  12/ 12 kept  Bing News en
+[fetch]   1/  5 kept  Bing News ro
 [fetch]   5/  7 kept  Bing News bg
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch]   0/  0 kept  GDELT en
+[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
 [images] 0/0 pictures found
 [images] verified 1: 0 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +33 new, 400 total, 85 from the last 24 h, newest 2026-12-20T01:39:40Z
+[news] +44 new, 400 total, 84 from the last 24 h, newest 2026-12-20T04:01:55Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 850 positions, 807 vessel records
-[gof] tracked 58 vessels in the Gulf now (16 red), 0 new incidents, feed ok=True (median age 3.7 min)
+[gof] digitraffic: 832 positions, 787 vessel records
+[gof] tracked 56 vessels in the Gulf now (14 red), 0 new incidents, feed ok=True (median age 1.9 min)

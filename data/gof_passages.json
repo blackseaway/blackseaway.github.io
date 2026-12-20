@@ -4868,6 +4868,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T04:51:56Z",
+   "dir": "out",
+   "mmsi": "636023143",
+   "imo": "9744661",
+   "name": "ANDREI TITOV",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
