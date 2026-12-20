@@ -5022,6 +5022,19 @@
    "name": "NACHOS",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-20T14:01:44Z",
+   "dir": "out",
+   "mmsi": "273273370",
+   "imo": "9418482",
+   "name": "MERIDIAN",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
