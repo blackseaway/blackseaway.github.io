@@ -4833,6 +4833,28 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-20T02:51:08Z",
+   "dir": "out",
+   "mmsi": "215936000",
+   "imo": "9895915",
+   "name": "EUROSAILOR",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-20T02:51:06Z",
+   "dir": "in",
+   "mmsi": "538012490",
+   "imo": "9603685",
+   "name": "XIN HAI TONG 62",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

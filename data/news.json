@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:55:38Z",
+ "updated": "2026-12-20T02:51:30Z",
  "items": [
   {
    "id": "d3afbfe966b1",
@@ -112,6 +112,30 @@
     "pivdennyi"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "746abf2d394d",
+   "lang": "en",
+   "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+   "titles": {
+    "en": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea"
+   },
+   "summary": "European leaders accuse Moscow of ‘escalation’ after merchant vessels hit on Friday; two people killed in Ukraine’s Zaporizhzhia. What we know on day 1,761 ...",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+   "source": "The Guardian",
+   "published": "2026-12-19T18:27:00Z",
+   "fetched": "2026-12-20T02:47:15Z",
+   "image": "https://i.guim.co.uk/img/media/955582c2e62665838d71cf9bf641df9360e593da/0_0_4955_3964/master/4955.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2c22e4185c527ca13cfa5bdc0b4a8e84",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1317,6 +1341,10 @@
     {
      "source": "ABP Live English",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVW1TMnR4YmkwWlJoNFlZTFlXUTF6dTE1QVJfNktIc2w3TDFfelJNenVNeXVCYldBdjJTZmdaVFhOcWdBNWx3M2hDWjVVQ0RkSVBOZEZISXNrWWR4eGNVeVZzUGpxaGtyX3NkNkx3M2ZYcnB6RkZOUlRRNTVrbGVDUTREblJabWkwSjgzUTlqeWFfX25mTmtCak5qZ2FNWjg1SmZENWNEZ3NNVzJhRlFrNDMxTUtwUE0tUUIySzd1WFPSAcYBQVVfeXFMUGI2eXpkTm4tSkZwRUtJYTY3am9WVmROSDhVSnRQRlByMXFpTlEtcm9laTI2MFI3dE93ak9EZGF0azFCa0s1Z2VvT3VLTm80TTVwM2FfMXZFUGQwTHhRNVJUTWF4YnYySS1lTm1kZ0ZnM2lKVEp6dDUtWlAzdVNqWTVYSUJnN2M4SmZ3SW41SThkQnlBS01qaUVxUnBhc1FnOFFsbVVZczBEREY5TEhucHJVcTJ2ckJpMjZOckR1MXo4d1lvVmZn?oc=5"
+    },
+    {
+     "source": "ABP News on MSN",
+     "url": "https://www.msn.com/en-in/news/other/romania-accuses-russia-of-targeting-3-merchant-ships-in-black-sea-drone-attacks/ar-AA2jWOmS"
     }
    ],
    "img_checked": true,
@@ -2138,6 +2166,30 @@
    "topics": [
     "policy",
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "835c09e81e7e",
+   "lang": "en",
+   "title": "Black Sea, Brussels calls to extend the Christmas truce to maritime routes",
+   "titles": {
+    "en": "Black Sea, Brussels calls to extend the Christmas truce to maritime routes"
+   },
+   "summary": "After the strikes against three merchant ships, the European Commission reaffirmed its support for Romania and recalled the measures intended to strengthen secu ...",
+   "url": "https://beninwebtv.com/en/black-sea-brussels-calls-to-extend-the-christmas-truce-to-maritime-routes/",
+   "source": "Benin Web TV",
+   "published": "2026-12-19T04:59:00Z",
+   "fetched": "2026-12-20T02:47:15Z",
+   "image": "https://beninwebtv.com/en/wp-content/uploads/sites/3/2026/11/radar-621511-en-f42ab2f2e5c3.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.H8h2HjFuSCTQXdvzc8BqQQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -7356,7 +7408,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Financial Intelligence",
+     "url": "https://financialintelligence.ro/comvex-obtine-o-finantare-nerambursabila-de-802-milioane-de-lei-pentru-terminalul-de-ingrasaminte-din-portul-constanta-investitia-totala-se-ridica-la-63-de-milioane-de-euro/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -7451,6 +7508,10 @@
     {
      "source": "Agrointeligența",
      "url": "https://agrointel.ro/366207/portul-constanta-risc-de-privatizare-mascata-se-cer-garantii-ca-statul-nu-va-ceda-actiuni-strainilor"
+    },
+    {
+     "source": "Agrointeligența",
+     "url": "https://agrointel.ro/refuerzos-t9810"
     }
    ],
    "img_checked": true,
@@ -8072,6 +8133,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d24481d05710",
+   "lang": "ro",
+   "title": "Misiune MEDEVAC în rada Portului Constanța. Un pacient a fost preluat de la bordul unei nave sub pavilion Panama de către echipajul SAR ARTEMIS",
+   "titles": {
+    "ro": "Misiune MEDEVAC în rada Portului Constanța. Un pacient a fost preluat de la bordul unei nave sub pavilion Panama de către echipajul SAR ARTEMIS"
+   },
+   "summary": "Agenția Română pentru Salvarea Vieții Omenești pe Mare (ARSVOM) a intervenit joi, 17 decembrie 2026, pentru evacuarea medicală a unui pacient aflat la bordul navei MOONBOW, sub pavilion Panama, aflată ...",
+   "url": "https://www.ctnews.ro/misiune-medevac-in-rada-portului-constanta-un-pacient-a-fost-preluat-de-la-bordul-unei-nave-sub-pavilion-panama-de-catre-echipajul-sar-artemis/",
+   "source": "ctnews",
+   "published": "2026-12-17T06:45:00Z",
+   "fetched": "2026-12-20T02:47:15Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2026/12/actiune-de-salvare-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.DbfXaUEZBia1JbKd2H69gg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11181,76 +11267,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "456c22827f4d",
-   "lang": "bg",
-   "title": "Товарен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе",
-   "titles": {
-    "bg": "Товарен кораб, ударен от дронове в Черно море, заседна край източния турски окръг Ризе"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUo1MmdCZ0NCY19FZnBJMTFTa0UzSHlNVjZ1VXUtV0JGVE5PN08tdGdVVXBfczl0MFpjMlpKRWJjZDJnbzNXWU56RjNhMmdvcUttWm1WX3BOU3lFbU45Z1IxNk5sNGVhU1NhMVN3UUgyX2VxTXFSeU1UVUlXcmVhS1I4b0dqNFQ3anRKS2lHbU1CckxLYWQyUU9OQjRka3VIVmIxZllTeWlMUENoelU2elhJS282ZG5MMVJ4VF93?oc=5",
-   "source": "БТА",
-   "published": "2026-12-14T14:53:53Z",
-   "fetched": "2026-12-19T21:38:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b292270933fd",
-   "lang": "bg",
-   "title": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно море, каза премиерът Румен Радев в Русе",
-   "titles": {
-    "bg": "Двамата с румънския премиер Никулеску категорично осъждаме ударите по търговски кораби в Черно море, каза премиерът Румен Радев в Русе"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW83Rjc2WjNxMy1leFdIdUhmTUt3NXlwbERKeGN6Y2xRbGg1QTFBRXNqUDhjWHJiWWFPVzUwSUFWM1RsWlFmVmljeVNueEV4Rk4wVFJoa1ktWl9hSmFabUctMVlkc0gtellMS3NvYWFuMTA0SkgtYzE5U3RhRE9XVk11amtMeHh2NnF2b1JPcVc5bUhoTlBCUXlud1k1dWFDaDczMFRlTjFZUlRQWjA3VF92SnlwNGRQcDhRWEMwNDFwQQ?oc=5",
-   "source": "БТА",
-   "published": "2026-12-14T14:15:00Z",
-   "fetched": "2026-12-19T21:38:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1339c504f97a",
-   "lang": "ro",
-   "title": "FOTO+VIDEO. Vânt puternic în Marea Neagră Manevrele navale în porturile Constanța și Midia au fost suspendate",
-   "titles": {
-    "ro": "FOTO+VIDEO. Vânt puternic în Marea Neagră Manevrele navale în porturile Constanța și Midia au fost suspendate"
-   },
-   "summary": "Activitatea maritima din porturile Constanta si Midia a fost afectata de conditiile meteorologice nefavorabile. Manevrele de intrare si iesire a navelor au fost suspendate din cauza vantului ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-video-vant-puternic-in-marea-neagra-manevrele-navale-in-porturile-constanta-si-midia-au-fost-suspendate-964123.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-14T14:08:00Z",
-   "fetched": "2026-12-15T10:58:39Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/15/Gabriela/anr-2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.CpIwOdbaarNNB3FSsXftNg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
