@@ -17,7 +17,11 @@ On 21 December 2026 Black Sea Way used AIS ship-tracking data and the internatio
 
 ## CHRYSALIS: loaded at Primorsk, destination given as Algeciras
 
-The clearest case is CHRYSALIS, a 16-year-old crude oil tanker built in 2010 with a deadweight of 115,867 tonnes. According to AIS data, it entered the Gulf of Finland on 17 December 2026 in ballast, with a draught of 8.0 metres. At 21:04 local time on 19 December it left the berths at Primorsk.
+The clearest case is CHRYSALIS, a 16-year-old crude oil tanker built in 2010 with a deadweight of 115,867 tonnes. On the morning of 17 December 2026 it entered the Gulf of Finland off Tallinn empty, in ballast, with a draught of 8.0 metres. It was sailing straight from the anchorage at Yalova in Turkey, which it had left on 24 November (MarineTraffic). At 21:04 local time on 19 December it left the berths at Primorsk.
+
+![MarineTraffic data for CHRYSALIS on 17 December 2026: underway off Tallinn, draught 8 m, voyage from Yalova anchorage](/assets/uploads/2026-12-21-chrysalis-marinetraffic-ballast-tallinn.jpg)
+
+*CHRYSALIS entering the Gulf of Finland in ballast on 17 December 2026, after leaving Yalova on 24 November. Screenshot: MarineTraffic.*
 
 On 21 December CHRYSALIS was at anchor off the port with a draught of 14.2 metres. That is close to fully laden, which shows it took on cargo, almost certainly Russian crude, at Primorsk. Its AIS destination is a port in the European Union: Algeciras in Spain (ES ALG), with an expected arrival at 10:00 local time on 31 December 2026 (MarineTraffic).
 
@@ -29,7 +33,7 @@ An AIS destination is typed in by the crew and is not proof of where the cargo w
 
 The ship's condition is a further concern. It is due to cross the Baltic in winter and sail through European waters with more than 100,000 tonnes of oil on board:
 
-- On the night of 23 May 2026 Ukraine's General Staff confirmed a strike on CHRYSALIS in the Black Sea ([LB.ua](https://lb.ua/society/2026/05/23/740328_sili_oboroni_urazili_tanker.html); [Hromadske](https://hromadske.ua/viyna/264586-u-chornomu-mori-ukrayinski-viyskovi-urazyly-tanker-tinyovoho-flotu-rf-chrysalis)). It then spent about six months under repair at a shipyard in Yalova, Turkey.
+- On the night of 23 May 2026 Ukraine's General Staff confirmed a strike on CHRYSALIS in the Black Sea ([LB.ua](https://lb.ua/society/2026/05/23/740328_sili_oboroni_urazili_tanker.html); [Hromadske](https://hromadske.ua/viyna/264586-u-chornomu-mori-ukrayinski-viyskovi-urazyly-tanker-tinyovoho-flotu-rf-chrysalis)). It then spent about six months out of service. AIS data show it left the anchorage at Yalova, a Turkish shipbuilding and repair hub, on 24 November 2026.
 - In Equasis the ship's status changed to "In Service/Commission" only on 24 November 2026.
 - Equasis records no port state control (PSC) inspection since the strike and repair. The last inspection in the EU (Paris MoU) was in Gdańsk on 3 March 2025, and the last anywhere was in the Russian port of Tuapse on 30 July 2025.
 
