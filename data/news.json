@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T04:03:30Z",
+ "updated": "2026-12-21T05:08:09Z",
  "items": [
+  {
+   "id": "30787fe3efd0",
+   "lang": "ro",
+   "title": "Doar NATO ne apără de drone la Marea Neagră? Ce rol au România, Turcia și Bulgaria",
+   "titles": {
+    "ro": "Doar NATO ne apără de drone la Marea Neagră? Ce rol au România, Turcia și Bulgaria"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTIyX0lFUk5ISTBoQmU1UjFuXzRZZmREY08yLTRGS01PeTlwTnlSMFJ1ZWFEZG9hMklMaEpPMmhFLXl3QzdsRmg0ankzaDRqTHdWbUd2OEMtLW0tcWh2U0xIS2Fsb1hYVlZKTnUwdURHTVZTNnRNTmJNM1p0QTQwWGtkMTYyLWVta19UUnRCUnlVai12dHY3Zkp1bGVUVWYxcU10MjBiS1FqaVE?oc=5",
+   "source": "Cotidianul RO",
+   "published": "2026-12-21T04:06:20Z",
+   "fetched": "2026-12-21T05:03:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "704e9c7f1d88",
    "lang": "en",
@@ -11211,6 +11233,31 @@
    "img_checked": true
   },
   {
+   "id": "129a14c46897",
+   "lang": "ro",
+   "title": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste",
+   "titles": {
+    "ro": "Portul Constanța ar putea ajunge să fie administrat de investitori din SUA și Emiratele Arabe Unite. Sindicatele cer explicații și amenință cu proteste"
+   },
+   "summary": "Portul Constanța ar putea avea investitori străini cu o participație de 49% în compania care îl administrează. Sindicatele cer explicații Guvernului și amenință cu proteste de amploare.",
+   "url": "https://www.realitatea.net/stiri/social/portul-constanta-ar-putea-ajunge-sa-fie-administrat-de-investitori-din-sua-si-emiratele-arabe-unite-sindicatele-cer-explicatii-si-ameninta-cu-proteste-q0wivw",
+   "source": "Realitatea.NET",
+   "published": "2026-12-16T09:11:00Z",
+   "fetched": "2026-12-21T05:03:57Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/12/portul-constanta-NpBbor.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.XBjzbnmrtKCiXCqJxzb6Ag&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6383b800d7f5",
    "lang": "ro",
    "title": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei",
@@ -11247,57 +11294,6 @@
     {
      "source": "Ziua de Constanța",
      "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fonduri-europene-pentru-portul-constanta-nord-proiect-de-peste-311-milioane-de-lei-semnat-de-ministerul-transporturilor-si-comvex-sa-964350.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3c9f4e9e2538",
-   "lang": "en",
-   "title": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news",
-   "titles": {
-    "en": "Black Sea grain shipments: several countries consider roles as guarantors | Shipping news"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWdlckNqeDRqbHByeXVLNTk5bnJKWUVxamk2aVZXblQwdTlUN2Q0M0ZheGc2YlpTcmZJamRCS2R0SkdERy1JR1Z5QUZNNjhlcjJSMnNyOGFFdW9lbzh1RDN1OHlpZ0tBOUptTTUzSms4MXR4VVNXSE1ZSGttaHdKb1F5LVdEZjVlZWV4X2dXVWVuSXFSM1Z4NGpMZlJmM1RRX0Y5MHRob095dWVrSG9UN0N3eHB1U0pt?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-16T08:00:00Z",
-   "fetched": "2026-12-20T12:43:15Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0690c61ba594",
-   "lang": "ro",
-   "title": "Investiție Majoră în Infrastructura Portului Constanța",
-   "titles": {
-    "ro": "Investiție Majoră în Infrastructura Portului Constanța"
-   },
-   "summary": "Portul Constanța va beneficia de o investiție semnificativă, de peste 721 de milioane de lei, destinată modernizării și extinderii infrastructurii rutiere. Proiectul include construirea de drumuri și ...",
-   "url": "https://www.albapesurse.ro/investitie-majora-in-infrastructura-portului-constanta/16/12/2026/131393/",
-   "source": "albapesurse",
-   "published": "2026-12-16T07:55:00Z",
-   "fetched": "2026-12-16T16:49:03Z",
-   "image": "https://www.albapesurse.ro/wp-content/uploads/2026/12/investitie-majora-in-infrastructura-portului-constanta-1797436558.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vValIXnofS18BCcMJZEzTg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Cotidianul",
-     "url": "https://www.cotidianul.ro/investitie-de-peste-721-de-milioane-de-lei-pentru-modernizarea-infrastructurii-rutiere-a-portului-constanta/"
     }
    ],
    "img_tried": true,
