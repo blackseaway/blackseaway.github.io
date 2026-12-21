@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T01:38:07Z",
+ "updated": "2026-12-21T03:02:29Z",
  "items": [
+  {
+   "id": "dabc5164de4c",
+   "lang": "en",
+   "title": "Master missing from burning tanker that was hit by drone in Black Sea",
+   "titles": {
+    "en": "Master missing from burning tanker that was hit by drone in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazVOVVVST21WX1dNSll1b1h2eXoxRkpnVHotSFlKYnRXOW0xY2YySjB6Y1lFOElvTDQ0Rkt0TE5HdjAtTjhBS1M5SmNzd2UtZjZQZDdneU9zdDNnaUhQR19zRDc4Q3F1U1J2VjNsNHhnS25rTTdvYkR5TmRGRlU3QUdjbmNPOHVfZV9KS0dsaHJ0dk1xNnc5ZDA1TUY4cDZWYldtdktCelNldlVOenRlYmVEYk9WVS1i?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-21T02:03:55Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "3cfaf08528e3",
    "lang": "en",
@@ -67,6 +89,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "62561b9b9ba8",
+   "lang": "en",
+   "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
+   "titles": {
+    "en": "Germany might board uncooperative ships in Russian shadow fleet crackdown"
+   },
+   "summary": "Germany’s federal interior minister Alexander Dobrindt has not ruled out boarding vessels whose crews refuse to cooperate as part of ...",
+   "url": "https://shippingtelegraph.com/maritime-insurance-news/germany-might-board-uncooperative-ships-in-russian-shadow-fleet-crackdown/",
+   "source": "shippingtelegraph",
+   "published": "2026-12-20T16:00:00Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "https://shippingtelegraph.com/wp-content/uploads/2026/12/EU-ATALANTA-DECEM-scaled-e1796223020895-1024x443.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UfTfEzEuyu-9vuAlryiE-w&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -399,6 +445,102 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f38641e486ed",
+   "lang": "en",
+   "title": "Russia Strikes Cargo Ship Headed for Odessa",
+   "titles": {
+    "en": "Russia Strikes Cargo Ship Headed for Odessa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16VVVLQmVwR0hObUdVb0pVamJwZ0tWVlZSb1l4TmwzTWJMNXBIOFY3NGRTblNjRXdKTzAtdUNCaUV3clljX19pSFpSNzRya0JISW5sVzhUejNteW9MUUxRa2tvdzZBbklQLWxqdThOcG4?oc=5",
+   "source": "GlobalInfo.az",
+   "published": "2026-12-20T06:43:06Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9cda7eedbe66",
+   "lang": "en",
+   "title": "Russia Strikes Odessa Cargo Ship and Dnipro Locomotives",
+   "titles": {
+    "en": "Russia Strikes Odessa Cargo Ship and Dnipro Locomotives"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0k3bzUyUTUxU3pua19aUG95SnVqdFRZeUptbjBOemUxSVBpR01tZVNrelBpMnRFMUxQd0k4V2JrWkV4ZmJnV1pXUHJOcHRFeGpRbUJlbkFfY0kzMUJXcDNEcVVUMHRXUGtDT1ZjR3lMSXVwejRUbWVnODJVbHZSbkF3cFdzdXUydFRYSjBPZUMydmM?oc=5",
+   "source": "Daily Beirut",
+   "published": "2026-12-20T06:32:48Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5f55e3d123e3",
+   "lang": "en",
+   "title": "Ship heading to Odesa hit",
+   "titles": {
+    "en": "Ship heading to Odesa hit"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45b2hYLWg1Tjc3cC00dGFxWEJRNDZ2bjR3Q0E0X3pkTGhlN2V3YTk3LTJZeE8tMFlONmpfOXNqbVlFUHJQOG5iTk51MVZ4QXl5R0ZDVndRMEs4TFN6ZlM4cUpOcUdpaWs?oc=5",
+   "source": "TodayPress.tv",
+   "published": "2026-12-20T06:29:31Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5bf46977381b",
+   "lang": "en",
+   "title": "Russian army strikes ship carrying military cargo to Odesa port",
+   "titles": {
+    "en": "Russian army strikes ship carrying military cargo to Odesa port"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkx6UWdXbVlvN1IzSzVmbE96bWFfV0dOa1paZHFoQ3JmczZKTEFXbDRSOGVYWE85bmZPYS1ZTUdqcTJYcWcwZmJsQ1Q2UWZJc3VKdTJKOW82bTM3N3VrUU0zbW1ERnZ3ajBfT1h1c3VMZDVtXzlUNWJkRF9GNlVzaVNYSFAtaDd2V3B3Q2U1MDR3OERwZ1ZfU08xUQ?oc=5",
+   "source": "Apa.az",
+   "published": "2026-12-20T06:19:00Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -1073,6 +1215,30 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1e0b91212ab4",
+   "lang": "en",
+   "title": "Russian Defense Ministry announces targeting of energy, transport facilities, Odesa port in Ukraine",
+   "titles": {
+    "en": "Russian Defense Ministry announces targeting of energy, transport facilities, Odesa port in Ukraine"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6eXNJN0s5NVhiU0ltSk5HamNhV0NJMzRTSktCblFaSTZwa2ZRclBjb2J4VkpQUExRUkxyYnFvQUtUaktuQTdyNWlZRkp5NUg4b3dXUDUyYWM?oc=5",
+   "source": "وكالة سبأ",
+   "published": "2026-12-19T17:29:12Z",
+   "fetched": "2026-12-21T02:58:04Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -5280,6 +5446,10 @@
     {
      "source": "LIGA.net",
      "url": "https://news.liga.net/en/war/news/drones-struck-three-ships-in-the-black-sea-one-was-heading-toward-izmail"
+    },
+    {
+     "source": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVh4N1dOeXhTV1lZejh5WHI0b0F4OWQ3R2Z4Zlg1VmlaYTU3YkcycGF3RW43QVpGaGd5dXVuTFAxSDZ6dVNQQkIwN1B2a0UzYlFzYlpMZWNpM29DUlZGWGFfR3VBMjBxdUFPYTFtWjZLOUI3YWlBZmE4OXFVWXJNVk5UbmQwWmp2YlpJRDF6YmxBT0dUX2pGMUhPalZpSllsbkRIRTJ4LUdzUW5zS2FhOGF2RUVkTnZxYXJ4cDdwZklZa28?oc=5"
     }
    ],
    "img_tried": true,
@@ -10837,29 +11007,6 @@
    "img_checked": true
   },
   {
-   "id": "34b6e68b7363",
-   "lang": "en",
-   "title": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores",
-   "titles": {
-    "en": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores"
-   },
-   "summary": "A bulker that was seriously damaged by a drone strike in the Black Sea has drifted aground off the coast of Turkey, the latest in a string of ...",
-   "url": "https://maritime-executive.com/article/another-drone-damaged-cargo-ship-drifts-aground-on-turkish-shores",
-   "source": "The Maritime Executive",
-   "published": "2026-12-16T12:41:00Z",
-   "fetched": "2026-12-17T06:13:43Z",
-   "image": "https://maritime-executive.com/media/images/article/1797486606_6b23780e7113d.jfif",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e70299ddb7bd",
    "lang": "ro",
    "title": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase",
@@ -11148,144 +11295,6 @@
    "fallback_image": "",
    "topics": [
     "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3d0bf881ac86",
-   "lang": "ro",
-   "title": "Declarația G20 vorbește despre Marea Neagră, dar nu numește războiul din Ucraina",
-   "titles": {
-    "ro": "Declarația G20 vorbește despre Marea Neagră, dar nu numește războiul din Ucraina"
-   },
-   "summary": "Declarația adoptată la încheierea summitului G20 de la Miami introduce securitatea navigației în Marea Neagră printre preocupările economice comune ale marilor puteri, fără a menționa explicit Ucraina ...",
-   "url": "https://www.ziuaveche.ro/international/externe/declaratia-g20-vorbeste-despre-marea-neagra-dar-nu-numeste-razboiul-din-ucraina-354627.html/",
-   "source": "Ziua Veche",
-   "published": "2026-12-16T06:43:00Z",
-   "fetched": "2026-12-16T15:48:01Z",
-   "image": "https://www.ziuaveche.ro/wp-content/uploads/2026/12/Declaratia-G20.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.r_N5mRKo1W428RYUXjdnuQ&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "495c96f72535",
-   "lang": "en",
-   "title": "Black Sea ports shut down as Crimea’s blackout deepens",
-   "titles": {
-    "en": "Black Sea ports shut down as Crimea’s blackout deepens"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1BuZWIxcEwwSlFkWm5GRWtMTnlGamxSdFpNWjExLVlJd0Nod2Z6aER6T29SRFZnZ2pZUHptTTd1VXRGX3FKVXdNb1BZMEpiWGQ5N2x3STFFSGV2RWhKRFNVVU5ReVFzVjBqWkRsVzNzaXZOYjJ1NmU1Y1UxNnE1ZUlWUDBsRURSRF9OTkIxVHlvZ00?oc=5",
-   "source": "IntelliNews",
-   "published": "2026-12-16T06:24:23Z",
-   "fetched": "2026-12-18T19:29:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "320030312d23",
-   "lang": "ro",
-   "title": "Marea Neagră a devenit iadul marinarilor. 147 de nave comerciale, lovite anul acesta",
-   "titles": {
-    "ro": "Marea Neagră a devenit iadul marinarilor. 147 de nave comerciale, lovite anul acesta"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUTAtOHpQY1ZaUC1udmpvNTJJV0l6QjdTdklmM3dvUUJLRW1oMDUwSm1rZHJsOFdONWRWX2ZYWWNHQW5sWDlhR2VtY1JyR2lyOVkzOXhMZU5EclVWRERncU5tMFpweVZNczBpRlBhQkxNNjBkYUJUOUxvUjlBTkkzNWRoOWtXLTk5dVFSUTlUV2RiZnpzaVFHZGlxcHZ3S2pNcVYzQTAxTzhacVVTV0JBTEdOb2hCdDI4bDBpNzVpS0RKQnhXRllrNUdsRXrSAbsBQVVfeXFMUGpxTHNISVNVLWx3a3BQZlN6T25RYVZqNnVrUFpFMGx0Z0dZUEdSbHdYVzBIZzRwY0YtYXNhQ2RwN2NjX0FObVdrbGJ6R2taTkZ4SXhBVV9TQTJjQVZSc1hSakV0dzdYVTRDcjRTNW5zUVp1WmhqcHlhSGY5ZnZuUWZSOXU4YnlHOUxXMEdXaURoNHFvLU1FOVk5ckNMRXNaV1Via1c2V21DdFFYVXNWWjRnaFBSVS1ETjJMbw?oc=5",
-   "source": "Jurnalul",
-   "published": "2026-12-16T06:20:01Z",
-   "fetched": "2026-12-16T06:41:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "12161ac6c07b",
-   "lang": "bg",
-   "title": "ЕС осъди атаките срещу търговски кораби в Черно море",
-   "titles": {
-    "bg": "ЕС осъди атаките срещу търговски кораби в Черно море"
-   },
-   "summary": "Европейският съвет осъди продължаващите руски нападения срещу търговското корабоплаване в Черно море, включително в близост до румънските и ...",
-   "url": "https://fakti.bg/world/1112077-es-osadi-atakite-sreshtu-targovski-korabi-v-cherno-more",
-   "source": "Fakti",
-   "published": "2026-12-16T05:52:00Z",
-   "fetched": "2026-12-17T01:57:24Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/763/es-osadi-atakite-sreshtu-targovski-korabi-v-cherno-more-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e4defd74d826",
-   "lang": "en",
-   "title": "EU condemns attacks on commercial vessels in the Black Sea",
-   "titles": {
-    "en": "EU condemns attacks on commercial vessels in the Black Sea"
-   },
-   "summary": "The European Council called on Russia to accept an “energy truce” and guarantee the safe passage of civilian vessels ...",
-   "url": "https://fakti.bg/en/world/1112077-eu-condemns-attacks-on-commercial-vessels-in-the-black-sea",
-   "source": "Fakti.bg",
-   "published": "2026-12-16T05:52:00Z",
-   "fetched": "2026-12-17T02:52:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VITzWoOJTDhfgLugXnuLsQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d9a2a09e0e22",
-   "lang": "en",
-   "title": "Russia-Linked Shadow Fleet Tanker to Remain in UK Detention",
-   "titles": {
-    "en": "Russia-Linked Shadow Fleet Tanker to Remain in UK Detention"
-   },
-   "summary": "The United Kingdom government is making it clear that it has no intention of releasing a detained, Russia-linked shadow fleet vessel, despite ...",
-   "url": "https://maritime-executive.com/article/russias-shadow-fleet-tanker-to-remain-in-uk-detention-despite-concerns",
-   "source": "The Maritime Executive",
-   "published": "2026-12-16T05:35:00Z",
-   "fetched": "2026-12-17T08:13:16Z",
-   "image": "https://maritime-executive.com/media/images/article/1797445258_6b22d68a02fb0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9jC_H4ceHxXiNUQ15UiQnQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
    ],
    "places": [],
    "also": [],
