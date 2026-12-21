@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-21T19:00:33Z",
+ "updated": "2026-12-21T19:55:13Z",
  "items": [
+  {
+   "id": "d36d9cc166a7",
+   "lang": "en",
+   "title": "Romania receives anti-drone equipment after Black Sea attacks, Reuters reports - RBC-Ukraine",
+   "titles": {
+    "en": "Romania receives anti-drone equipment after Black Sea attacks, Reuters reports - RBC-Ukraine"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1RSS0U0cWpvSklYNHdIc1VrMS15ZW1kMUhvN3loM29QNEQ2VjVPQ0d0d1cwS3NRcVVOUzliMFVrOFdJUkdvM0dfTVp1SlpXT0tSSzJ4Vl9MYUVHeEVGNHRzNnliMXlKaU50TGZMWGx6Nkl0SGJFVE1EYWk2ZFo4UGJCYWxHTFRSeVplclQ2ZGhIQUQzSGc?oc=5",
+   "source": "RBC-Ukraine",
+   "published": "2026-12-21T19:45:03Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "bc1f42940978",
+   "lang": "en",
+   "title": "Romania is stepping up air patrols over the Black Sea in response to Russian attacks on ships - CNN",
+   "titles": {
+    "en": "Romania is stepping up air patrols over the Black Sea in response to Russian attacks on ships - CNN"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNFFOM0tlUF9CZVN1VWtfZzJZdmxoRDh6VnVfa1p4ZjBlSHVlWXNZU0dJQWEtVEZmZ29BRUxzZ2NIV05vUGhSamV5X2FJS1ZySGRZYkRQeTF1U3dFc01QcXB0RzJpQ0tTWEdiT29qZXltRC1kaDgxcHI1RUN2SGcwU3NwVU9DTkRIbmw2cGNNMXNiaXFpaV9qdG1TRVhWSTZnaXprWG5LeFduQVprUHZaVUZjdDlKaU0?oc=5",
+   "source": "UA.NEWS",
+   "published": "2026-12-21T19:16:55Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "27e98cf821d7",
    "lang": "en",
@@ -17,6 +60,27 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e700173ec914",
+   "lang": "bg",
+   "title": "Товарен кораб под сомалийски флаг подаде сигнал за бедствие в българската икономическа зона на Черно море",
+   "titles": {
+    "bg": "Товарен кораб под сомалийски флаг подаде сигнал за бедствие в българската икономическа зона на Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbmFXMHItUzZYRURkTGo4dDh4TERFaUJiYjJUY3VDNENjSTJtbjFUb1FyMVMtSnE1TWQ5ZmRnVUVDTkUtQlJ5MnRuT1hST1o5ZU1EelFmTGVQRGFxRGhLZGFXWkNsalZrclBfZy1rS2hFM2VHdUs0TUVuang5ZHJPZmhtMHdwcExjSHB3YzhiWmxZRUpJWFQwUk9WUUVVV3VBdmViOGZSVENiSWVONUluZklKVFZENTdtODYzWmFWSlNwSUFFTWdDOUc1UGZidGt0MkZvVTdkcXJXV1BCbzJZeGRpdUdzb25Q?oc=5",
+   "source": "БТА",
+   "published": "2026-12-21T17:26:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -43,30 +107,6 @@
    ],
    "places": [
     "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6951ed995d27",
-   "lang": "ro",
-   "title": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor…",
-   "titles": {
-    "ro": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor…"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkt2VFJTZjI0eDZ6VkxpMU9sWjc0N3ktcl9rOURJV3VDNGJWNEhhTEFaQjE2eVA0bWhtbjJheXhacktYdDQ0LXBSRkxnclVLVlM2OHJNQW0zeDhDeVhMOGc5ZEpHdFRpRll0eEpUTENUMDlDVHM4eDE0SGFHVUZNOVViU0NieE9CbmFHQXRadkpmanlKSERtZ0owM25DS2xkWTF6clIyR2rSAa4BQVVfeXFMTkR4elYxU2ZON2NidWFaTEhOa0hXclR1OGpnbFdyYzRKeDlLYUtiTTI2b24wQXZ6aW5OUjkyRXhrbjJ1TFJSNEhKYU1oUE5Gcm5razZwTWotSjRZaW16bkNOQ2dqUU5FNGowVHd0MVlwYXc2b2pEdFVtQTEzU0Z4cFVnaWtiSld5anhzT2JJclpSdlAyTm9qRHpRR3VNQ0U3QVo5d1ZzQ250WXBmMTNR?oc=5",
-   "source": "Gândul",
-   "published": "2026-12-21T15:54:00Z",
-   "fetched": "2026-12-21T17:49:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
    ],
    "also": [],
    "img_checked": true
@@ -269,6 +309,36 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "98ca9539432d",
+   "lang": "ro",
+   "title": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor face fără să se gândească la consecințe, pentru că nu le pasă!”",
+   "titles": {
+    "ro": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor face fără să se gândească la consecințe, pentru că nu le pasă!”"
+   },
+   "summary": "Ion Cristoiu avertizează că Rusia ar putea ataca Portul Constanța, în contextul operațiunilor militare ale Ucrainei în apropierea Libiei.",
+   "url": "https://www.gandul.ro/actualitate/ion-cristoiu-avertizeaza-rusia-ar-putea-ataca-portul-constanta-21096324",
+   "source": "Gândul",
+   "published": "2026-12-21T09:51:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-21-171309.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.mdKhVNISp-1hdLRBTR5YyQ&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Gândul",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkt2VFJTZjI0eDZ6VkxpMU9sWjc0N3ktcl9rOURJV3VDNGJWNEhhTEFaQjE2eVA0bWhtbjJheXhacktYdDQ0LXBSRkxnclVLVlM2OHJNQW0zeDhDeVhMOGc5ZEpHdFRpRll0eEpUTENUMDlDVHM4eDE0SGFHVUZNOVViU0NieE9CbmFHQXRadkpmanlKSERtZ0owM25DS2xkWTF6clIyR2rSAa4BQVVfeXFMTkR4elYxU2ZON2NidWFaTEhOa0hXclR1OGpnbFdyYzRKeDlLYUtiTTI2b24wQXZ6aW5OUjkyRXhrbjJ1TFJSNEhKYU1oUE5Gcm5razZwTWotSjRZaW16bkNOQ2dqUU5FNGowVHd0MVlwYXc2b2pEdFVtQTEzU0Z4cFVnaWtiSld5anhzT2JJclpSdlAyTm9qRHpRR3VNQ0U3QVo5d1ZzQ250WXBmMTNR?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -579,6 +649,54 @@
    "img_checked": true
   },
   {
+   "id": "6517eb2b1b1c",
+   "lang": "ro",
+   "title": "NATO desfășoară echipamente anti-dronă în România după atacurile rusești din Marea Neagră",
+   "titles": {
+    "ro": "NATO desfășoară echipamente anti-dronă în România după atacurile rusești din Marea Neagră"
+   },
+   "summary": "Aliații NATO au desfășurat echipamente anti-dronă în România, după atacurile asupra unor nave comerciale în Marea Neagră, dezvăluie agenția Reuters, citând o sursă guvernamentală. Sursa a explicat pen ...",
+   "url": "https://alephnews.ro/guvern/nato-desfasoara-echipamente-anti-drona-in-romania-dupa-atacurile-rusesti-din-marea-neagra/",
+   "source": "Aleph News",
+   "published": "2026-12-20T23:45:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://media.alephnews.ro/2026/12/nato.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.koGdoBEqWwhkcv12C2qS_A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c2407bf36c53",
+   "lang": "bg",
+   "title": "НАТО изпрати в Румъния системи за заглушаване и прехващане на дронове след атаките в Черно море",
+   "titles": {
+    "bg": "НАТО изпрати в Румъния системи за заглушаване и прехващане на дронове след атаките в Черно море"
+   },
+   "summary": "НАТО е изпратило в Румъния допълнително оборудване за борба с дронове през последните седмици след поредица от атаки срещу търговски кораби в Черно море. Това съобщи правителствен източник, цитиран от ...",
+   "url": "https://taralej.bg/balkani/nato-izprati-v-rumaniq-sistemi-za-zaglushavane-i-prehvashtane-na-dronove-sled-atakite-v-cherno-more",
+   "source": "taralej",
+   "published": "2026-12-20T23:22:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://taralej.bg/static/images/articles/2026/12/21/72827/1280-720-31c6b242-2b1d-42de-890d-5c4c8c49fb73.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cKQyG7QMqQm8MWUZDBJXhw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3cfaf08528e3",
    "lang": "en",
    "title": "Leaders: Black Sea grain exports must be restored",
@@ -605,6 +723,35 @@
    ],
    "img_checked": true,
    "img_tried": true
+  },
+  {
+   "id": "7c40badbb2af",
+   "lang": "ro",
+   "title": "Decizia NATO după atacurile asupra navelor comerciale în Marea Neagră: Ce sisteme de luptă a desfășurat în România",
+   "titles": {
+    "ro": "Decizia NATO după atacurile asupra navelor comerciale în Marea Neagră: Ce sisteme de luptă a desfășurat în România"
+   },
+   "summary": "Aliații NATO au desfășurat în ultimele săptămâni echipamente anti-drone în România, în urma unei serii de atacuri mortale cu aparate aeriene fără pilot asupra ...",
+   "url": "https://hotnews.ro/echipamente-nato-anti-drone-desfasurate-in-romania-dupa-atacurile-asupra-navelor-comerciale-in-marea-neagra-2439186",
+   "source": "HotNews.ro",
+   "published": "2026-12-20T22:44:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://hotnews.ro/wp-content/uploads/2026/07/colaj-f16-drona2.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uszdNAynJCzTVRLtAmmCJw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/aliatii-nato-au-luat-o-decizie-dupa-atacurile-asupra-navelor-comerciale-in-marea-neagra-ce-echipamente-au-fost-desfasurate-in-romania-23864083"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
   },
   {
    "id": "1b0e1bcfa702",
@@ -10538,6 +10685,60 @@
    "img_checked": true
   },
   {
+   "id": "cda5281a27da",
+   "lang": "en",
+   "title": "Estonia warns Russia of risk of shipping shutdown",
+   "titles": {
+    "en": "Estonia warns Russia of risk of shipping shutdown"
+   },
+   "summary": "Tallinn said that in the event of a Russian attack on an EU or NATO member state, the Baltic Sea and the Gulf of Finland could be closed to Russian ships ...",
+   "url": "https://fakti.bg/en/world/1112412-estonia-warns-russia-of-risk-of-shipping-shutdown",
+   "source": "Fakti.bg",
+   "published": "2026-12-17T11:55:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland",
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1a29a308acac",
+   "lang": "bg",
+   "title": "Естония предупреди Русия за риск от спиране на корабоплаването",
+   "titles": {
+    "bg": "Естония предупреди Русия за риск от спиране на корабоплаването"
+   },
+   "summary": "Талин заяви, че при руска атака срещу държава от ЕС или НАТО Балтийско море и Финският залив могат да бъдат затворени за руски кораби ...",
+   "url": "https://fakti.bg/world/1112412-estonia-predupredi-rusia-za-risk-ot-spirane-na-koraboplavaneto",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-17T11:55:00Z",
+   "fetched": "2026-12-21T19:50:42Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/abd/estonia-predupredi-rusia-za-risk-ot-spirane-na-koraboplavaneto-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "gulf-of-finland",
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "670d16e8ac4f",
    "lang": "en",
    "title": "Two Indians were aboard oil tanker hit in Black Sea drone strike after Modi-Zelensky Brussels meet: Why it matters",
@@ -11132,204 +11333,6 @@
     "constanta"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "25d5dced13a3",
-   "lang": "ro",
-   "title": "Moscova stabilește limitele armistițiului de iarnă: Atacurile în Marea Neagră ar putea continua",
-   "titles": {
-    "ro": "Moscova stabilește limitele armistițiului de iarnă: Atacurile în Marea Neagră ar putea continua"
-   },
-   "summary": "Armistițiul anunțat de Rusia pentru perioada sărbătorilor de iarnă nu va include și Marea Neagră. Precizarea a fost făcută de purtătorul de cuvânt al Kremlinului, Dmitri Peskov, care a declarat că ...",
-   "url": "https://tv8.md/2026/12/17/moscova-stabileste-limitele-armistitiului-de-iarna-atacurile-in-marea-neagra-ar-putea-continua/314651",
-   "source": "tv8",
-   "published": "2026-12-17T04:56:00Z",
-   "fetched": "2026-12-18T10:47:07Z",
-   "image": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F17%2F101f5323-b752-4460-8fa9-50c0d3df60a1_sabrina-2026-12-17T164407.102.webp&width=1200&height=630",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FN62pvSwAEeBCcoYUiEPNQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c9546a48dbfe",
-   "lang": "ro",
-   "title": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța",
-   "titles": {
-    "ro": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța"
-   },
-   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan organizeaza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-spectacol-de-colinde-si-o-aparitie-spectaculoasa-in-portul-militar-constanta-964416.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-17T04:23:00Z",
-   "fetched": "2026-12-21T10:49:21Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/17/C%C4%82T%C4%82/mosu.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._3sIPXSVu0e6Km1i4sJ3xA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c34b9eae3365",
-   "lang": "en",
-   "title": "Russia Says Holiday Ceasefires With Ukraine Will Extend to Black Sea",
-   "titles": {
-    "en": "Russia Says Holiday Ceasefires With Ukraine Will Extend to Black Sea"
-   },
-   "summary": "\"Indeed, ‌during the specified period, ‌the temporary ceasefire will also extend to the Black Sea area – ⁠provided, of ⁠course, that the Ukrainian side does not carry out any ​strikes there. Should ...",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-17/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea",
-   "source": "U.S. News & World Report",
-   "published": "2026-12-17T04:04:00Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://www.bing.com/th?id=ONUT.4kzQBgptxuBAUC3LItxIvg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4kzQBgptxuBAUC3LItxIvg&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "04b6e86249e6",
-   "lang": "ro",
-   "title": "Paradox pe Dunăre: seceta a coborât nivelul apei la cote record, dar traficul naval a explodat",
-   "titles": {
-    "ro": "Paradox pe Dunăre: seceta a coborât nivelul apei la cote record, dar traficul naval a explodat"
-   },
-   "summary": "Seceta extremă a generat în august - noiembrie perioade lungi cu debite şi de trei ori mai mici faţă de media normală. Şi pe sectorul Dunării maritime a fost atinsă cota zero sau chiar negativă. Cu to ...",
-   "url": "https://www.ziaruldeiasi.ro/stiri/paradox-pe-dunare-seceta-a-coborat-nivelul-apei-la-cote-record-dar-traficul-naval-a-explodat--1920115.html",
-   "source": "Ziarul de Iași",
-   "published": "2026-12-17T01:30:00Z",
-   "fetched": "2026-12-17T12:58:02Z",
-   "image": "https://www.bing.com/th?id=ONUT.U0yY_rtHw7T4hCxTHAgy5g&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.U0yY_rtHw7T4hCxTHAgy5g&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a025f24f575e",
-   "lang": "bg",
-   "title": "Армията получи право да стреля по опасни дронове, но не и в икономическата зона на Черно море",
-   "titles": {
-    "bg": "Армията получи право да стреля по опасни дронове, но не и в икономическата зона на Черно море"
-   },
-   "summary": "Парламентът промени правилата за военната служба, увеличи прага за оръжейни сделки и разреши строителство върху имоти на Министерството на отбраната ...",
-   "url": "https://bgvoice.com/armiiata-poluchi-pravo-da-strelia-po-opasni-dronove-no-ne-i-v-ikonomicheskata-zona-na-cherno-more",
-   "source": "bgvoice",
-   "published": "2026-12-17T01:23:00Z",
-   "fetched": "2026-12-17T14:54:32Z",
-   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/bulphoto702207693bda683fdc1img20251212110318_179701809291-1200w.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.aJaFjr3E36LxPBn3Z0qmZQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9251e3e7d274",
-   "lang": "ro",
-   "title": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România",
-   "titles": {
-    "ro": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România"
-   },
-   "summary": "Ucrainenii caută tot mai multe variante pentru transportul cerealelor: Vor să transporte masiv prin România, dar există o problemă tehnică (deocamdată) ...",
-   "url": "https://www.stiripesurse.ro/dupa-ce-au-provocat-o-scadere-abrupta-in-portul-constanta-acum-ucrainenii-au-pus-ochii-pe-calea-ferata-din-romania_3945377",
-   "source": "Stiri pe surse",
-   "published": "2026-12-16T23:41:00Z",
-   "fetched": "2026-12-21T07:11:50Z",
-   "image": "https://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
-   "topics": [
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ec8d3d76e6cc",
-   "lang": "bg",
-   "title": "Новата геополитика на коридорите минава през Варна",
-   "titles": {
-    "bg": "Новата геополитика на коридорите минава през Варна"
-   },
-   "summary": "Средният коридор (известен още под името Транскаспийски), който свързва Китай и Югоизточна Азия с Европа ще има в бъдеще стратегическо значение. Неговото развитие ще бъде обект на специални дискусии п ...",
-   "url": "https://3e-news.net/bg/a/view/75430/novata-geopolitika-na-koridorite-minava-prez-varna",
-   "source": "3e-news",
-   "published": "2026-12-16T23:39:00Z",
-   "fetched": "2026-12-17T15:47:23Z",
-   "image": "https://3e-news.net/web/files/articles/75430/main_image/screenshot-2026-12-17-094438.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4FEphmpVJp0m2JHTct0Kvw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f793a1b600e1",
-   "lang": "en",
-   "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
-   "titles": {
-    "en": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war"
-   },
-   "summary": "BRUSSELS: The European Union praised India's efforts to ease Black Sea grain blockades and halt attacks on critical infrastructure, with Foreign Policy Chief Ka ...",
-   "url": "https://www.newindianexpress.com/india/2026/Dec/17/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war",
-   "source": "The New Indian Express",
-   "published": "2026-12-16T23:27:00Z",
-   "fetched": "2026-12-17T07:53:11Z",
-   "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-17%2F6gw1hgr0%2FHZrET80XUAAdb.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.APRfdngQSjwOROCXqGO0RA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Hindustan Times",
-     "url": "https://www.hindustantimes.com/india-news/eu-welcomes-india-s-black-sea-ceasefire-push-urges-new-delhi-to-press-russia-to-end-ukraine-war-101797561801550.html"
-    },
-    {
-     "source": "Hindustan Times on MSN",
-     "url": "https://www.msn.com/en-in/news/other/eu-welcomes-india-s-black-sea-ceasefire-push-urges-new-delhi-to-press-russia-to-end-ukraine-war/ar-AA2jPvll"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
