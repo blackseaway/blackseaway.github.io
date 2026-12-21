@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:58:50Z",
+ "updated": "2026-12-21T11:05:30Z",
  "items": [
   {
    "id": "533d3943ce14",
@@ -177,6 +177,30 @@
     "crimea"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ae759b212fa6",
+   "lang": "en",
+   "title": "Russia \"without a doubt\" behind Black Sea ship strikes, Romania's president says",
+   "titles": {
+    "en": "Russia \"without a doubt\" behind Black Sea ship strikes, Romania's president says"
+   },
+   "summary": "Russia was \"without a doubt\" behind Friday's drone strikes against three merchant ships in or near Romanian territorial waters in the Black Sea, President Nicus ...",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/russia-without-a-doubt-behind-black-sea-ship-strikes-romanias-president-says",
+   "source": "Baird Maritime",
+   "published": "2026-12-21T02:43:00Z",
+   "fetched": "2026-12-21T11:01:02Z",
+   "image": "https://media.assettype.com/bairdmaritime%2F2026-12-18%2Fsu0gs112%2Foris-sofi.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yFS3C4-F_xBS9r7r-BbVXA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11279,30 +11303,6 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.BqEl-2BkBTPUQ-E0OeWMQQ&pid=News",
    "topics": [
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5f7527ed6a93",
-   "lang": "en",
-   "title": "EU expands sanctions on Russian energy sector, shadow fleet",
-   "titles": {
-    "en": "EU expands sanctions on Russian energy sector, shadow fleet"
-   },
-   "summary": "The package adds 74 vessels to the EU's shadow fleet sanctions list and removes 11, bringing the total to 735.",
-   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425938/eu-expands-sanctions-on-russian-energy-sector-shadow-fleet",
-   "source": "Oil & Gas Journal",
-   "published": "2026-12-16T16:00:00Z",
-   "fetched": "2026-12-18T01:03:06Z",
-   "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2426e168b7ef518b7a2d25-id_86713706__marian_vejcik__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.i-1wQHdBTmWN-8RASvtRog&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
    ],
    "places": [],
    "also": [],
