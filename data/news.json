@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:33:57Z",
+ "updated": "2026-12-21T15:02:28Z",
  "items": [
   {
    "id": "1140b7da04b8",
@@ -452,6 +452,30 @@
     "grain"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "75f32d4bb45d",
+   "lang": "en",
+   "title": "After Russian strikes on the ports of Greater Odesa, Ukraine loses about $70 million in export revenue every day",
+   "titles": {
+    "en": "After Russian strikes on the ports of Greater Odesa, Ukraine loses about $70 million in export revenue every day"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVzFVX2lUdVBYWXAtcEtGVThuWEcxZ0lWT1U4a29US2dpR3FiWlBZbkF0cG1BS1dNcFdVVVBITThZSVg3X0RjdHVoS1JRNzl0SElrUlZIaV9GYWdWVlJINXBocUI2QUhBLWtzd3ppRmN2dDctUjhkSi1aeG5MRFZQY0dfNHlFLWhTeEFQY1lOZTVKalVxMVZFTHhBSjQ5Z2FIWlNXSy15S0wwLUxOYmdiWGRrMXVtNjVNb1dHM1FyZHhXWDItMTdjSEp1WnRJUGMzUE1YejhHSGNTR2Vyc0dicXp1MXVSYUpwVEdFYTR4NjI0QQ?oc=5",
+   "source": "АНТИКОР",
+   "published": "2026-12-20T21:17:00Z",
+   "fetched": "2026-12-21T14:58:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -7818,6 +7842,30 @@
    "img_checked": true
   },
   {
+   "id": "3ffb993e58b3",
+   "lang": "en",
+   "title": "Germany has called for stepping up the fight against Russia's shadow fleet and considering the confiscation of vessels",
+   "titles": {
+    "en": "Germany has called for stepping up the fight against Russia's shadow fleet and considering the confiscation of vessels"
+   },
+   "summary": "The German Bundestag passed a resolution calling on the federal government to step up efforts to counter Russia’s shadow fleet. Among the proposed measures are the introduction of criminal liability ...",
+   "url": "https://ua.news/en/world/nimechchina-zaklikala-posiliti-borotbu-z-rosiiskim-tinovim-flotom-i-rozglianuti-konfiskatsiiu-suden",
+   "source": "UA.NEWS",
+   "published": "2026-12-18T06:57:00Z",
+   "fetched": "2026-12-21T14:58:44Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/world_news_telegram_6b09ba9935ead.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4d28313aaa52",
    "lang": "en",
    "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
@@ -11296,53 +11344,6 @@
    "topics": [
     "policy",
     "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "701738abbec5",
-   "lang": "en",
-   "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked",
-   "titles": {
-    "en": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked"
-   },
-   "summary": "\"This is particularly important now, as Russia systematically attacks our transport infrastructure. Last year, road transport accounted for 40% of the value of Ukrainian exports and 73% of imports,\" ...",
-   "url": "https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/",
-   "source": "The Kyiv Independent",
-   "published": "2026-12-16T20:02:00Z",
-   "fetched": "2026-12-17T16:50:30Z",
-   "image": "https://assets.kyivindependent.com/content/images/2026/12/P-071280_00-06_01-ORIGINAL-457659_20261217-160014_20261217-160135-16x9.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ji98T-SjU0jW5OLaxte67w&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fe31d0de37eb",
-   "lang": "en",
-   "title": "Live, war against Ukraine – Romania accuses Russia after drone attacks on merchant ships in the Black Sea",
-   "titles": {
-    "en": "Live, war against Ukraine – Romania accuses Russia after drone attacks on merchant ships in the Black Sea"
-   },
-   "summary": "The content has been automatically translated using AI. Some sections may contain errors or remain in French. This feature is currently in testing; we welcome your feedback. Romanian President Nicusor ...",
-   "url": "https://www.letemps.ch/en/world/live-war-against-ukraine-romania-accuses-russia-after-drone-attacks-on-merchant-ships-in-the-black-sea",
-   "source": "Le Temps",
-   "published": "2026-12-16T19:34:00Z",
-   "fetched": "2026-12-19T19:41:12Z",
-   "image": "https://letemps-17455.kxcdn.com/photos/432176f4-8255-46fb-b67f-87de667d0a99/large",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.j6B7JJrBCaq0XSP3N4LHog&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
    ],
    "places": [],
    "also": [],
