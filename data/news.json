@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:53:14Z",
+ "updated": "2026-12-21T21:51:55Z",
  "items": [
   {
    "id": "d36d9cc166a7",
@@ -658,6 +658,30 @@
    "img_checked": true
   },
   {
+   "id": "37a7a6569bef",
+   "lang": "ro",
+   "title": "Citește mai multe despre: NATO atacuri nave Marea Neagră",
+   "titles": {
+    "ro": "Citește mai multe despre: NATO atacuri nave Marea Neagră"
+   },
+   "summary": "NATO a luat o decizie în contextul atacurilor recente asupra navelor comerciale în Marea Neagră. Aliații au desfășurat echipamente anti-dronă în România, după atacurile asupra unor nave comerciale în ...",
+   "url": "https://spotmedia.ro/tag/nato-atacuri-nave-marea-neagra",
+   "source": "spotmedia.ro",
+   "published": "2026-12-21T00:58:00Z",
+   "fetched": "2026-12-21T21:48:22Z",
+   "image": "https://spotmedia.ro/wp-content/uploads/2021/04/cropped-spotmediaro-logo-1.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._ckTOXktZLTCquIfJZEdsA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "9d7916d5e446",
    "lang": "ro",
    "title": "Accident rutier în zona Portului Agigea, Poarta 10. Intervin pompierii ISU Constanța",
@@ -677,7 +701,12 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziua de Constanța",
+     "url": "https://www.ziuaconstanta.ro/stiri/eveniment/update-accident-rutier-in-zona-portului-agigea-poarta-10-intervin-pompierii-isu-constanta-964969.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -705,6 +734,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/2026/12/21/aliatii-nato-desfasoara-in-romania-mijloace-anti-drona-pe-fondul-intensificarii-atacurilor-la-marea---1624567"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/nato-echipamente-anti-drona-romania-atacuri-marea-neagra-fyp35np"
     }
    ],
    "img_tried": true,
@@ -2966,66 +2999,6 @@
    "img_checked": true
   },
   {
-   "id": "802bc3147804",
-   "lang": "en",
-   "title": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges Their Return To India",
-   "titles": {
-    "en": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges Their Return To India"
-   },
-   "summary": "Two Indian seafarers aboard the Panama-flagged oil tanker ORIS SOFI are safe following a drone attack in the Black Sea. The Indian Embassy in Romania thanked local authorities for their swift rescue ...",
-   "url": "https://www.freepressjournal.in/world/black-sea-drone-attack-2-indian-seafarers-aboard-panama-flagged-oil-tanker-oris-sofi-safe-embassy-arranges-their-return-to-india",
-   "source": "Free Press Journal",
-   "published": "2026-12-19T13:58:00Z",
-   "fetched": "2026-12-20T12:55:21Z",
-   "image": "https://media.assettype.com/freepressjournal/2026-12-20/s63rhbbt/sHIP.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FM0_4EGcu57ajqJVLl8yMg&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0NqQzBja3VwWFZ5djZoTFhsQjkxTU1HRlRUZjZPUmdqVm1lMW0yUFZFSlRiVENCd19xakdVZkp3RUprNmI5clZTWVVoNUkzRWQ3Wk9wWlI2eUZQOHlUemlCZU9ySzlpZmZCZnF2WFc3Zl9lVUQ0OXd3LTMwYlhnNUZMYjh1V3pNb1Q1UVBRRWgtNlZvbkx0WTRZRnI4d1p5cWJGeEd2eTBCQ3RxTnFKWFdFb3BRY2JyNDdXbFp2ajjSAcYBQVVfeXFMUFFOaUhuMzQ4WDZrOGNDajRfYWRnRTRndi1SeGoxaC1yX1E0VUlmYkZLZlJPRXdRWGJVQUZROTRkam0yTy13UWlpaVRKcFVTYl9WWWtQMVh5T0VrOEZQTk5CQ3VtNnBUMWNRUHE2NDlmVjNndGFnVWlnQ21PaU51LUxwbkR2azRYalgtVnFfREp6c3BOVWJmYnNyVk80dXZmV3lrUmlSa0IyQk1KaXVMTmxYTFFHckhJS0lnYV9DY3ZHWk5LUGhn?oc=5"
-    },
-    {
-     "source": "Republic World",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWWcxRXFKc044QjRXc2M3UkxtdWtjYzloVWQ1T2xHMnpjRk9OZEtpanNCbHRCcVlWS0dvcHFkZV9ZcWF3WWRucThBUWlmaHNQck93YWZfWXZobUxNZG16d2xESkdHeDRyWFdzNUd2ajh1Ync4YXNZWFpnU3dWNk1paDI2ZjFZSDZzR0FNSXVFQTRQWU9mUmJLbUxjNU9qOVFzdXZObGVDZUZTb2d5V25UVWxQaWkzaDVfdlBOQzdZdDZCVVFjeldsaWkyaEc5ZHRWRVdWRjNsNy1hSHRqRnZsUU1CRGozVEotbXZ4ZU9ONS1vanFBLWRFOEFUUVRJNE45VTlRd2dJODU4cUNKNHc?oc=5"
-    },
-    {
-     "source": "Times Now",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0NpZkJ2aG1oUlNpS3dNaHpwYXRaV1p0ZlBqdXBjbW5aVW5raTA4cTBnNnk2NU05NDhSZ0lUYVduV0FRMjlPY0VzV01acjNjWWNoU1hLak9qU01Yb2VuV0g3OG1OODRzMS0ydmtkbWtmbnVZLVYtRHZBSDdaQm9JaktjOGlrZllIMWxfLUl2cDlhNk5GRDdJVlRxZEIteHAtT1RyTmFDbjR6bUFjelBtYk1GQXlVdXVkWGI3aW0wd0c4WUZnR3Z5T29zb0tSYkk4emoxZzlmT2RvS3PSAeABQVVfeXFMT2paTkt4TGZ6VHJPOXU5Nk5wdDhRc1VxLUZnU3ZqSWF6UWhHdWwzeGpJdDF0U3ZZRmJRdE16OWxMUktyRFdwMzNvaEtqTURQb256dnl6TzliOFRKTDRCdXVuNFhqUVZRWlNoREo4QkNUYzlGYUduamFYZ1ptUHJmdFhVSk9fU3RHQV9oUFRtUjN5M3oyS3JrRGRQMm9MbGZ0b09QemR3dWJnNWl6RzkwTG9lYmlWOWVuTUVKdGJjQUJycmdzbVlpZ3VxTFN6YURVMFJvZUhheDdwTGw3SVRPalU?oc=5"
-    },
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb1dTNFpIeFVHTzZJNDY2WG5BNTVqbTE0MVhneUJsbXJlSU5yYkotMUlNTG1TOFdhME8wUWxCeG1aUEhNYkRSVUpqSTRaVS1ZZWUxbWhpMUdaR0YtS1QwQ0dfTXU1UjVpNURONUF2MXEzTHBfX1FnZXhJbHI4dnJHanFkcW84WlM4dktKWU5rSzBBaFdJRXUzbVVEbjFnUVNrb1ZWNUNMRzc2OENUaHlaY1k5R0VQdXp2azVXa1BJTVJLYVc2U3ktOHA0aWzSAdABQVVfeXFMTktlWTFfOHNPeHJwV2I2Mi1YZExpdWpDU0ZvQXlSU3M5N2xfdmd2bjlHWFJDelhXSEl4Sk8xbXF6RG5oWUZ2NXVFNFRwbkQzUHpldnJxSUE0bUc3OVU5VFdzSXhNRWVkaUtsZm9DWVlfMzZ4QTR3LU1ad1ppM1lRY05NYlpEdkFGLUE4SUV1ZHhZTExUNHdMV2xENnA3QUY2OG1tZ3VvQlpROHVKc0FBQUNQTW42TFdHa2RNLURhYmxBN2VfaGp4bzZkdjRESGV6OA?oc=5"
-    },
-    {
-     "source": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRvV0h1M3J2UmJ2MUtRV05UNjd5WjR2cnBKUDhCLThVSkx5NC1WdDh1bXVQZ0ZKVm92cFMwaHptUHFjeE9nTGFWVnlUTUdSLXhveXhSX0xVU0p5SmdzU1JvVVpqbGo2V0lsakhKOXBKUTVlWGxreWhDbEJzYlpZbEtIcVg5dzhPbDY0bjJybw?oc=5"
-    },
-    {
-     "source": "Telegraph India",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5"
-    },
-    {
-     "source": "ABP Live English",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5lN2FtQlJXOTItVFpFbXZDeTZJWHFtU0t6cUMzeWh4MjU0bW4yaElnX2VGTUsxV2ZMdHFkTElEN3dzUFZQUFJ2eUlkaFIwSTdmaVpldVRoMmM2c0tGaUlRLVBSMHNIdWUyQnZNQ25JOUd5SG1PQ2o2MWl1UjNJaGJPUzlDVkFHZmtyaVJ5aFptMVZ2bUtjOUhISmZkbW9CZ09nYkNzNWhKVFVRTTA1ejdYZGpQUU1BbDlGYkVuRHhaOHlGQXh30gHMAUFVX3lxTFBxSVRnc2JsNHBWQmhWX04xdVVDajRNckdDRHMyNXc5VUJoVWs4a2VEX19YRjlvclZpb0hxejJVM2dsMVNlenJjRXZJVG1jdnlSSUlyQ0Y2RU1tNHM2N1k2bzJ0ZE1xYlBZNENFbTBiYWNORkQyT1dXOEM2c1M3X2ZmMkE0ZGYxOG1DSnJfSjhMRzFqM3ItMFpocVZqRFhvSHFOVUE1Xy1VOUhOQWlDYy1CMnkyRU12QlE4ajhaX3JOVjg3NzVUaDFPUG5tXw?oc=5"
-    },
-    {
-     "source": "Free Press Journal",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3M4ckU1TUVOeXZOUTZkX3lNZ0liWXgtcGZ5aFhJWnVDOEFEak9JcHJ0Z3QwQ1JmUnowaFdndVUtcFNiNjVVelpRdi1GTGVYSEZqbzFCTTVkNE0zam5lLWNQZlZJWUpOMUF2Zm03aFdkbG1jZUxVaE1MbGRYX085WWVnUXI1MThGQTJWMXJ6dlFUZG5MNmRrM2Z3b084MHF1cUZEeWhXQXJSQ0dGdS1Tb3prYnFwSjRlZUFWX1ZZckdqQUVza29ydTZpYS1mVW45UldLUWtoVUhUb2dPMGprVElyM2V4RzFyWU9RMTZrMlhyWXd0bWc1RHh30gH_AUFVX3lxTE5Nc1A3R3lBQWd2Ukt0STVDWFhnSTREVFBlNmFTZG1pZzA4M2hxMkRkdFEwY1U0ckZtQjg5MnNHbDVDaV9wNm1YZl9DMXg0T2xleGNpQi05R3pWb2dUdm5qMllYRWZFWkJUVzVQZXQ2eTlxenZTRWxMNzFfSjNyVDFjUjhDeTZiV0ZoQWFYeEp4THFuMk9zZkIydnVLTDNEMldZLUR6bjQwN0RSd0c0bzlnaHJyYlBDdnl1UUI0ZEhyRE1BeS10SEdjdlkzc1RlYjdKWmVRU0VSTElSTHdpM3c2M2FQQmgxejdWOU1mbnFFN3ZjNjJkQktJeHVZN1dqRQ?oc=5"
-    },
-    {
-     "source": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQalR3UEVZUW5wTVgyZU9fdU9iTDJmYXVrZ1dLNWRRXzhFdmNhUlFVRVBrMVpzZ1ktTHhRMWpBLXdfbm45Mno5MkhOamJrTDhyTWtWRG5zNG8wTnZmWXhtZWZsamNQLXdacFlkcWViSTdCcEM2ckxEaTVzRlFmVGg0bWtzdFZfRC1JZjJmZjA4bXVGTEx3UmlsakpNUGhUODEwcTZRZDhfbkhRVktTejRtNHlrY19XNWtnVlk0RC1kNWhRM1gxcmNPWGd1VmwxQ1EyaWJkVDB6aHB0ZTY5b1gwd09QYzZMV2ZXTlR2dGp5aHpKTExlRHY2WGRKcmJOcVhadU5aRXVnT3lxd0JBZWk5NE8tMVJicmFXbjRQTUNZaHRvd2tP?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
    "id": "4ea8c7dcfdf7",
    "lang": "ro",
    "title": "Propunerea lui Macron pentru Trump după incidentele din Marea Neagră",
@@ -4850,7 +4823,7 @@
    "source": "The Times of India",
    "published": "2026-12-19T04:36:00Z",
    "fetched": "2026-12-19T13:03:33Z",
-   "image": "",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-20/s63rhbbt/sHIP.jpg",
    "fallback_image": "",
    "topics": [
     "attacks",
@@ -8249,28 +8222,6 @@
    "img_checked": true
   },
   {
-   "id": "74a7ffc29b7d",
-   "lang": "en",
-   "title": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026",
-   "titles": {
-    "en": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVphcWt4bXBZQnJWQzVPcW9XdUxCN0pib2Uzbk1WdHVWUGNPOWJCR0V3OTJucmtyUXI2elZzOFljTUVrRXBQU1J0cE5IVWxGZ2REWHZCbHZ4TWZqbHhVTF82TDl2RldSSWhhQk9XZXlMdHhoMXVHc1JYU0syNmhqWUFhMjVadVo2SjZRb3Q3eHJhMkljdlp6OEdOZHkwUQ?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-18T07:37:18Z",
-   "fetched": "2026-12-21T18:56:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "4f8fd31c44f1",
    "lang": "en",
    "title": "Drone hits tanker ORIS SOFI off Sulina, master missing",
@@ -11349,6 +11300,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c9546a48dbfe",
+   "lang": "ro",
+   "title": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța",
+   "titles": {
+    "ro": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța"
+   },
+   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan organizeaza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-spectacol-de-colinde-si-o-aparitie-spectaculoasa-in-portul-militar-constanta-964416.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-17T04:23:00Z",
+   "fetched": "2026-12-21T21:48:22Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/17/C%C4%82T%C4%82/mosu.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._3sIPXSVu0e6Km1i4sJ3xA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]

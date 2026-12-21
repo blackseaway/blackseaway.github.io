@@ -3975,6 +3975,20 @@
    "lat": 59.8705,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-636017134-41617",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-21T21:53:20Z",
+   "mmsi": "636017134",
+   "imo": "9437684",
+   "name": "CHRYSALIS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.944,
+   "lat": 59.8485,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
