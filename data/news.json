@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:37:46Z",
+ "updated": "2026-12-21T09:09:48Z",
  "items": [
   {
    "id": "78477b837f73",
@@ -10251,36 +10251,6 @@
    "img_checked": true
   },
   {
-   "id": "9411dc242d9e",
-   "lang": "ro",
-   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
-   "titles": {
-    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
-   },
-   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
-   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
-   "source": "BURSA",
-   "published": "2026-12-17T05:19:00Z",
-   "fetched": "2026-12-21T07:35:39Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "6cbbda294a1c",
    "lang": "en",
    "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
@@ -11294,6 +11264,28 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7a072069fcf6",
+   "lang": "bg",
+   "title": "Поразен от дрон: Кораб заседна край Трабзон в Черно море",
+   "titles": {
+    "bg": "Поразен от дрон: Кораб заседна край Трабзон в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGZGUThhX21kSDQ5RTZTRWtPNWdUTUFxMlN1QTBneUplSC1vWmJKVkZHRkpneVFIeC1NckN2OU5ZOW5EU1dEdWZBQThzY0J0bWlMOVY5WTJBTlBubjZqbHd5XzgxdEFVS2czTV9iNzZFdnZYQ2lXV3kxQTBwc0p2Ul9MWEJFRUM5aVdr0gGQAUFVX3lxTE5VRTNhR2EwanQ2TnlNZ3pkaFBBb250dDFxaUdqbzdaQW45X2hENm5RM3FoMEtpYjYtclRXSlI1NlFjQnJtSXpDd3d5NmpUQ0N4VVp3THpMSTE1TXp5MkNMeHp1Q09BVVhwckE0RVNxZURaZzR6eTNYWE1DX0EydFBNaVhNeXBvbEItTjROZHY0LQ?oc=5",
+   "source": "marica.bg",
+   "published": "2026-12-16T10:50:00Z",
+   "fetched": "2026-12-21T09:06:55Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   }
  ]
