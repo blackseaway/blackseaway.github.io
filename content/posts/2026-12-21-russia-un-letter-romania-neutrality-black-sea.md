@@ -5,7 +5,7 @@ summary: "In a letter to the UN dated 4 December, Russia names Romania and Presi
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-21-romania-waters-strikes-map.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 Russia has told the United Nations that states giving military support to Ukraine can no longer rely on the rights of neutral countries, and it has named Romania as its example.
 
