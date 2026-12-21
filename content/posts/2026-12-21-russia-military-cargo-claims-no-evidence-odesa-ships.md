@@ -5,7 +5,7 @@ summary: "Russia's defence ministry has released drone footage of strikes on thr
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-21-rvvoenkor-geran-three-ships-post.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 Russia's Ministry of Defence says its drones struck three cargo ships in the Black Sea on 20 December, and a fourth ship heading for Odesa the same day. It says all of them were "delivering military cargo" for Ukraine's armed forces ([TASS](https://tass.ru/armiya-i-opk/28436103); [Giport](https://giport.ru/news/politics-news/minoborony-rossii-soobshhilo-ob-udarah-po-trem-suhogruzam-v-chernom-more)).
 
