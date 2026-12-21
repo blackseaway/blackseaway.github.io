@@ -5,7 +5,7 @@ summary: "Former Estonian MP and Estonian Fund for Nature expert Aleksei Lotman 
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-16-helcom-brisk-map.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 Every week dozens of laden tankers from Russia's shadow fleet sail through the Gulf of Finland, a few kilometres off Estonia's northern coast and the Lahemaa national park. Black Sea Way's monitor followed 236 tankers and watchlisted ships in the gulf last week, 93 of them under sanctions ([Black Sea Way](/en/articles/gulf-of-finland-shadow-fleet-weekly-2026-w51.html)).
 
