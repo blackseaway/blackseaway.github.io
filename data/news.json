@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:09:22Z",
+ "updated": "2026-12-21T10:27:58Z",
  "items": [
   {
    "id": "292fbb66d08f",
@@ -90,6 +90,28 @@
    "img_checked": true
   },
   {
+   "id": "c3f82c7e61d0",
+   "lang": "ro",
+   "title": "Rusia a publicat o înregistrare video cu atacul asupra unei nave care transporta provizii pentru armata ucraineană în Marea Neagră.",
+   "titles": {
+    "ro": "Rusia a publicat o înregistrare video cu atacul asupra unei nave care transporta provizii pentru armata ucraineană în Marea Neagră."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX1ltM0V0MkFRMV9taVUyQUhWaEZFTl9mdS1MQURRNzZESDNnd0JJX2VvTDNhUFVKOXBCYXpKOTBfTzJuNTMwVDVTeEI2alJfbWFlNVU2YmpLUDI1MUdOZjRRNllQQ2tKZXFOWUxZMF8xM3h5TS1qWU5RaEFSUEhBTWZ4WEU3WUx6eXdxSHRaZXNhbnlFRU1rMDQ5aUx3OFE0U3VUczFxVE0?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-21T05:16:55Z",
+   "fetched": "2026-12-21T10:23:52Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "30787fe3efd0",
    "lang": "ro",
    "title": "Doar NATO ne apără de drone la Marea Neagră? Ce rol au România, Turcia și Bulgaria",
@@ -155,6 +177,28 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "540628b60fc6",
+   "lang": "bg",
+   "title": "Атаките в Черно море. И разликата между Румъния и България.",
+   "titles": {
+    "bg": "Атаките в Черно море. И разликата между Румъния и България."
+   },
+   "summary": "След атаките по кораби в Черно море Букурещ назовава агресора, а София превръща незавършилите разследвания в аргумент да мълчи. Разнобоят между България и Румъния прави Черно море още по-несигурно - и ...",
+   "url": "https://www.dw.com/bg/atakite-v-cerno-more-i-razlikata-mezdu-rumnia-i-blgaria/a-80269014",
+   "source": "DW",
+   "published": "2026-12-21T01:57:00Z",
+   "fetched": "2026-12-21T10:23:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.FVuJC-M4j6KhRtocl5Yrtg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FVuJC-M4j6KhRtocl5Yrtg&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -378,36 +422,6 @@
    "img_checked": true
   },
   {
-   "id": "566b41d38d68",
-   "lang": "en",
-   "title": "Black Sea attacks threaten India’s cooking oil supplies",
-   "titles": {
-    "en": "Black Sea attacks threaten India’s cooking oil supplies"
-   },
-   "summary": "India depends on Russia and Ukraine for more than three-quarters of its sunflower oil imports. Disruptions have already reduced supplies and pushed up yellow pea prices ...",
-   "url": "https://fakti.bg/en/biznes/1113448-black-sea-attacks-threaten-indias-cooking-oil-supplies",
-   "source": "Fakti.bg",
-   "published": "2026-12-20T13:50:00Z",
-   "fetched": "2026-12-21T10:05:13Z",
-   "image": "https://www.bing.com/th?id=ONUT.WbdxNJ1k5vNiZIvBZdYUKA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.WbdxNJ1k5vNiZIvBZdYUKA&pid=News",
-   "topics": [
-    "attacks",
-    "grain",
-    "energy",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Financial Express",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e66e89c334f1",
    "lang": "bg",
    "title": "Атаките в Черно море заплашват доставките на олио за Индия",
@@ -621,6 +635,40 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1e7d55d896e9",
+   "lang": "en",
+   "title": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?",
+   "titles": {
+    "en": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?"
+   },
+   "summary": "Fresh attacks on commercial vessels in the Black Sea have raised concerns over India's sunflower oil and yellow pea imports from Russia and Ukraine.",
+   "url": "https://www.financialexpress.com/policy/economy/black-sea-attacks-threaten-indias-sunflower-oil-pulse-supplies-will-prices-rise/4415415/",
+   "source": "The Financial Express",
+   "published": "2026-12-20T09:12:00Z",
+   "fetched": "2026-12-21T10:23:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.WbdxNJ1k5vNiZIvBZdYUKA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.37uMGKX_8kpUpKjqhQFUdA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain",
+    "energy",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Fakti.bg",
+     "url": "https://fakti.bg/en/biznes/1113448-black-sea-attacks-threaten-indias-cooking-oil-supplies"
+    },
+    {
+     "source": "The Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10738,6 +10786,42 @@
    "img_checked": true
   },
   {
+   "id": "b6e4350e0fee",
+   "lang": "bg",
+   "title": "Румънското пристанище Констанца се въоръжава срещу дронове, Варна и Бургас остават с неясна ...",
+   "titles": {
+    "bg": "Румънското пристанище Констанца се въоръжава срещу дронове, Варна и Бургас остават с неясна ..."
+   },
+   "summary": "Северните ни съседи монтират заглушители, подводни сензори и оръдия, докато България признава, че няма системи за противодействие на морски безпилотни апарати ...",
+   "url": "https://bgvoice.com/rumunskoto-pristanishte-konstanca-se-vuorujava-sreshtu-dronove-varna-i-burgas-ostavat-s-neiasna-zashtita",
+   "source": "bgvoice",
+   "published": "2026-12-16T21:30:00Z",
+   "fetched": "2026-12-21T10:23:52Z",
+   "image": "https://dqjqaknnqpvtk.cloudfront.net/uploads/2026/12/massive-smoke-plume-over-industrial-port_179750177448-1200w.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oLoR3Abk5IjoOsf35zUYjA&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta",
+    "varna",
+    "burgas"
+   ],
+   "also": [
+    {
+     "source": "kompasbg",
+     "url": "https://kompasbg.com/news/pristanisthe-konstancza-v-rumaniya-ukrepva-otbranata-si-sresthu-zaplahi-s-dronove/"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24119933"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "dfe95cc6d8be",
    "lang": "ro",
    "title": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei",
@@ -11221,77 +11305,6 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7b016d3ba77b",
-   "lang": "ro",
-   "title": "Fonduri europene pentru Portul Constanța Nord Proiect de peste 311 milioane de lei semnat de Ministerul Transporturilor și Comvex SA",
-   "titles": {
-    "ro": "Fonduri europene pentru Portul Constanța Nord Proiect de peste 311 milioane de lei semnat de Ministerul Transporturilor și Comvex SA"
-   },
-   "summary": "Ministerul Transporturilor si Infrastructurii MTI , in calitate de Autoritate de Management pentru Programul Transport 2021 2027, a anuntat, pe 16 decembrie 2026, semnarea contractului de finantare cu ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fonduri-europene-pentru-portul-constanta-nord-proiect-de-peste-311-milioane-de-lei-semnat-de-ministerul-transporturilor-si-comvex-sa-964350.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-16T15:03:00Z",
-   "fetched": "2026-12-21T08:27:36Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/16/Claudia%20M%C4%82NASE/port.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.y_OoR8FtMXLq3soIL4kATQ&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b22a6f68d1e4",
-   "lang": "bg",
-   "title": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година",
-   "titles": {
-    "bg": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година"
-   },
-   "summary": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година ✔️ Вижте подробности на Offnews.bg от автор OFFNews ...",
-   "url": "https://offnews.bg/sviat/rusia-shte-potapia-korabi-v-cherno-more-i-po-vreme-na-primirieto-za-ko-880682.html",
-   "source": "OFFNews",
-   "published": "2026-12-16T14:37:00Z",
-   "fetched": "2026-12-17T10:51:19Z",
-   "image": "https://i2.offnews.bg/events/2026/12/17/880682/phppbhkao.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.01p_yzph2EIXWQpeBSMq7g&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c9546a48dbfe",
-   "lang": "ro",
-   "title": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța",
-   "titles": {
-    "ro": "FOTO-VIDEO Spectacol de colinde și o apariție spectaculoasă în Portul Militar Constanța"
-   },
-   "summary": "Centrul 39 Scafandri Amiral Ilie Stefan organizeaza joi, 17 decembrie, incepand cu ora 12.00, in portul militar Constanta, un eveniment dedicat sarbatorilor de iarna, sosirea lui Mos Craciun ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-spectacol-de-colinde-si-o-aparitie-spectaculoasa-in-portul-militar-constanta-964416.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-16T14:23:00Z",
-   "fetched": "2026-12-17T10:51:19Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/17/C%C4%82T%C4%82/colindatori(1).jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._3sIPXSVu0e6Km1i4sJ3xA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
