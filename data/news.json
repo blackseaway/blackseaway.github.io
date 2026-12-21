@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21T09:09:48Z",
+ "updated": "2026-12-21T10:09:22Z",
  "items": [
+  {
+   "id": "292fbb66d08f",
+   "lang": "bg",
+   "title": "Атаките срещу търговски кораби в Черно море поставят под риск",
+   "titles": {
+    "bg": "Атаките срещу търговски кораби в Черно море поставят под риск"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWlsWWZ2MVBwelFucG5pRUVpNVNKblVfR0JrWTNUZEQ0X1RPRTlaN19RWTVpYXRCejJBZmZaQW1BU2lTZUxfcVJlX1RvSTBpNXpWRjRJTlA1NC12NTNMRU9MSHVlV1o1aTlBNHlwVzN5MG9HMS1uQnRqRFZCaHJad1J3dVk1enk3YkVsLTF6dW9Uc012Sl9LWnlfQUdNSi0yVm45QW03bGNST2tQ?oc=5",
+   "source": "novini247.com",
+   "published": "2026-12-21T09:56:26Z",
+   "fetched": "2026-12-21T10:05:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "78477b837f73",
    "lang": "ro",
@@ -137,6 +158,29 @@
    "img_checked": true
   },
   {
+   "id": "645c5a06e445",
+   "lang": "en",
+   "title": "U.S. Ambassador to NATO after drone incidents in the Black Sea: “America stands with Romania and all our NATO Allies”",
+   "titles": {
+    "en": "U.S. Ambassador to NATO after drone incidents in the Black Sea: “America stands with Romania and all our NATO Allies”"
+   },
+   "summary": "The United States Ambassador to NATO, Matt Whitaker, sent a message of support to Romania and Allies on Sunday, following the incursion of four drones off ...",
+   "url": "https://universul.net/u-s-ambassador-to-nato-after-drone-incidents-in-the-black-sea-america-stands-with-romania-and-all-our-nato-allies/",
+   "source": "universul",
+   "published": "2026-12-21T01:48:00Z",
+   "fetched": "2026-12-21T10:05:13Z",
+   "image": "https://universul.net/wp-content/uploads/2026/12/8sLhIj2q.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-lR-skbKiBMikykxUVi0rQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3cfaf08528e3",
    "lang": "en",
    "title": "Eight countries call for Black Sea ceasefire to restore grain exports.",
@@ -177,30 +221,6 @@
    "places": [
     "odesa"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1e7d55d896e9",
-   "lang": "en",
-   "title": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?",
-   "titles": {
-    "en": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5",
-   "source": "The Financial Express",
-   "published": "2026-12-20T17:12:48Z",
-   "fetched": "2026-12-20T17:55:37Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain",
-    "energy",
-    "prices"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -324,7 +344,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Jurnalul de Arges",
+     "url": "https://jurnaluldearges.ro/marea-neagra-devine-una-dintre-cele-mai-periculoase-rute-comerciale-din-lume-peste-170-de-atacuri-asupra-navelor-raportate-483930/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -346,6 +371,58 @@
     "policy",
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "566b41d38d68",
+   "lang": "en",
+   "title": "Black Sea attacks threaten India’s cooking oil supplies",
+   "titles": {
+    "en": "Black Sea attacks threaten India’s cooking oil supplies"
+   },
+   "summary": "India depends on Russia and Ukraine for more than three-quarters of its sunflower oil imports. Disruptions have already reduced supplies and pushed up yellow pea prices ...",
+   "url": "https://fakti.bg/en/biznes/1113448-black-sea-attacks-threaten-indias-cooking-oil-supplies",
+   "source": "Fakti.bg",
+   "published": "2026-12-20T13:50:00Z",
+   "fetched": "2026-12-21T10:05:13Z",
+   "image": "https://www.bing.com/th?id=ONUT.WbdxNJ1k5vNiZIvBZdYUKA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.WbdxNJ1k5vNiZIvBZdYUKA&pid=News",
+   "topics": [
+    "attacks",
+    "grain",
+    "energy",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e66e89c334f1",
+   "lang": "bg",
+   "title": "Атаките в Черно море заплашват доставките на олио за Индия",
+   "titles": {
+    "bg": "Атаките в Черно море заплашват доставките на олио за Индия"
+   },
+   "summary": "Индия зависи от Русия и Украйна за повече от три четвърти от вноса си на слънчогледово масло. Прекъсванията вече свиха доставките и повишиха цените на жълтия грах ...",
+   "url": "https://fakti.bg/biznes/1113448-atakite-v-cherno-more-zaplashvat-dostavkite-na-olio-za-india",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-20T13:50:00Z",
+   "fetched": "2026-12-21T10:05:13Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/c59/atakite-v-cherno-more-zaplashvat-dostavkite-na-olio-za-india-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.25FzLSvWSkCJVRcbr2NnSg&pid=News",
+   "topics": [
+    "prices"
    ],
    "places": [],
    "also": [],
@@ -492,6 +569,10 @@
     {
      "source": "Newsweek Romania",
      "url": "https://newsweek.ro/aparare/razboiul-se-apropie-de-porturile-romaniei-peste-170-de-atacuri-asupra-navelor-din-marea-neagra-si-marea-azov"
+    },
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/observator/marea-neagra-tirul-dronelor-peste-170-atacuri-nave-comerciale-1052682.html"
     }
    ],
    "img_tried": true,
@@ -10251,6 +10332,36 @@
    "img_checked": true
   },
   {
+   "id": "9411dc242d9e",
+   "lang": "ro",
+   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
+   "titles": {
+    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
+   },
+   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
+   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
+   "source": "BURSA",
+   "published": "2026-12-17T05:19:00Z",
+   "fetched": "2026-12-21T10:05:13Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "PS News",
+     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6cbbda294a1c",
    "lang": "en",
    "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
@@ -11183,109 +11294,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "10e10bad9c0f",
-   "lang": "bg",
-   "title": "Румъния превъоръжава защитата на пристанище Констанца",
-   "titles": {
-    "bg": "Румъния превъоръжава защитата на пристанище Констанца"
-   },
-   "summary": "Румъния засили мерките за военна сигурност в пристанище Констанца на фона на нарастващите рискове за корабоплаването в Черно море. Това съобщи началникът на Щаба на Военноморските сили на Румъния вице ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24119933",
-   "source": "24 Часа",
-   "published": "2026-12-16T13:19:00Z",
-   "fetched": "2026-12-17T09:32:41Z",
-   "image": "https://cache1.24chasa.bg/Images/Cache/941/IMAGE_24119941_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hVvp0lkZw_Wy89b7KZZGcg&pid=News",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "kompasbg",
-     "url": "https://kompasbg.com/news/pristanisthe-konstancza-v-rumaniya-ukrepva-otbranata-si-sresthu-zaplahi-s-dronove/"
-    },
-    {
-     "source": "bgvoice",
-     "url": "https://bgvoice.com/rumunskoto-pristanishte-konstanca-se-vuorujava-sreshtu-dronove-varna-i-burgas-ostavat-s-neiasna-zashtita"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9291d856ec9d",
-   "lang": "ro",
-   "title": "Marea Neagră, din albastru în „zona gri”. Cum transformă Rusia insecuritatea în șantaj politic",
-   "titles": {
-    "ro": "Marea Neagră, din albastru în „zona gri”. Cum transformă Rusia insecuritatea în șantaj politic"
-   },
-   "summary": "Ocuparea teritoriilor, atacurile asupra navigației de la Marea Neagră și ingerința politică fac parte din aceeași problemă de securitate ...",
-   "url": "https://www.presshub.ro/marea-neagra-din-albastru-in-zona-gri-cum-transforma-rusia-insecuritatea-in-santaj-politic-426762/",
-   "source": "PRESShub",
-   "published": "2026-12-16T13:00:00Z",
-   "fetched": "2026-12-16T22:42:30Z",
-   "image": "https://www.presshub.ro/wp-content/uploads/2026/12/Marea-Neagra-Fortele-Navale-Romane-INQUAM-PHOTOS-GEORGE-CALIN.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UtYcd0zg9MFCEoqwnEuBag&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e70299ddb7bd",
-   "lang": "ro",
-   "title": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase",
-   "titles": {
-    "ro": "Video Jucării contrafăcute de 1 mil. euro, confiscate în Portul Constanţa anul acesta. De ce sunt periculoase"
-   },
-   "summary": "Jucării contrafăcute în valoare de un milion de euro au fost confiscate anul acesta în Portul Constanța. Multe sunt periculoase. Au piese mici care se desprind, sunt din plastic neconform sau au bater ...",
-   "url": "https://observatornews.ro/economic/jucarii-contrafacute-de-1-mil-euro-confiscate-in-portul-constanta-anul-acesta-de-ce-sunt-periculoase-675865.html",
-   "source": "Observator News",
-   "published": "2026-12-16T12:24:00Z",
-   "fetched": "2026-12-16T20:49:27Z",
-   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/16/wGlenSnzVdM_3O.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Oq5ADHfUxSa1XjmjOPU9eQ&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7a072069fcf6",
-   "lang": "bg",
-   "title": "Поразен от дрон: Кораб заседна край Трабзон в Черно море",
-   "titles": {
-    "bg": "Поразен от дрон: Кораб заседна край Трабзон в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGZGUThhX21kSDQ5RTZTRWtPNWdUTUFxMlN1QTBneUplSC1vWmJKVkZHRkpneVFIeC1NckN2OU5ZOW5EU1dEdWZBQThzY0J0bWlMOVY5WTJBTlBubjZqbHd5XzgxdEFVS2czTV9iNzZFdnZYQ2lXV3kxQTBwc0p2Ul9MWEJFRUM5aVdr0gGQAUFVX3lxTE5VRTNhR2EwanQ2TnlNZ3pkaFBBb250dDFxaUdqbzdaQW45X2hENm5RM3FoMEtpYjYtclRXSlI1NlFjQnJtSXpDd3d5NmpUQ0N4VVp3THpMSTE1TXp5MkNMeHp1Q09BVVhwckE0RVNxZURaZzR6eTNYWE1DX0EydFBNaVhNeXBvbEItTjROZHY0LQ?oc=5",
-   "source": "marica.bg",
-   "published": "2026-12-16T10:50:00Z",
-   "fetched": "2026-12-21T09:06:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
