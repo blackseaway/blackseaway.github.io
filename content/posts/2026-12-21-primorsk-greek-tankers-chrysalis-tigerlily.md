@@ -33,7 +33,7 @@ An AIS destination is typed in by the crew and is not proof of where the cargo w
 
 The ship's condition is a further concern. It is due to cross the Baltic in winter and sail through European waters with more than 100,000 tonnes of oil on board:
 
-- On the night of 23 May 2026 Ukraine's General Staff confirmed a strike on CHRYSALIS in the Black Sea ([LB.ua](https://lb.ua/society/2026/05/23/740328_sili_oboroni_urazili_tanker.html); [Hromadske](https://hromadske.ua/viyna/264586-u-chornomu-mori-ukrayinski-viyskovi-urazyly-tanker-tinyovoho-flotu-rf-chrysalis)). It then spent about six months out of service. AIS data show it left the anchorage at Yalova, a Turkish shipbuilding and repair hub, on 24 November 2026.
+- On the night of 23 May 2026 Ukraine's General Staff confirmed a strike on CHRYSALIS in the Black Sea ([LB.ua](https://lb.ua/society/2026/05/23/740328_sili_oboroni_urazili_tanker.html); [Hromadske](https://hromadske.ua/viyna/264586-u-chornomu-mori-ukrayinski-viyskovi-urazyly-tanker-tinyovoho-flotu-rf-chrysalis)). The tanker later stayed in Turkey, at Yalova, a hub of shipbuilding and repair yards, and AIS data show it left the Yalova anchorage only on 24 November 2026.
 - In Equasis the ship's status changed to "In Service/Commission" only on 24 November 2026.
 - Equasis records no port state control (PSC) inspection since the strike and repair. The last inspection in the EU (Paris MoU) was in Gdańsk on 3 March 2025, and the last anywhere was in the Russian port of Tuapse on 30 July 2025.
 
