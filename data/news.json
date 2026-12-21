@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:54:25Z",
+ "updated": "2026-12-21T12:00:39Z",
  "items": [
   {
    "id": "0b4bcf5e718a",
@@ -311,6 +311,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "704e9c7f1d88",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-20T18:59:00Z",
+   "fetched": "2026-12-21T11:56:21Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -11294,31 +11321,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "651063d10311",
-   "lang": "ro",
-   "title": "Primăria Constanța autorizează Global Grain Facilities să construiască platforme în Portul Constanța, pe 24 de luni",
-   "titles": {
-    "ro": "Primăria Constanța autorizează Global Grain Facilities să construiască platforme în Portul Constanța, pe 24 de luni"
-   },
-   "summary": "Primăria Constanța a emis pe 15 decembrie 2026 o autorizație de construire pentru amenajarea unor platforme destinate activităților anexe transporturilor în Portul Constanța, în Sectorul Nord, zona Po ...",
-   "url": "https://www.ctnews.ro/primaria-constanta-autorizeaza-global-grain-facilities-sa-construiasca-platforme-in-portul-constanta-pe-24-de-luni/",
-   "source": "ctnews",
-   "published": "2026-12-16T16:00:00Z",
-   "fetched": "2026-12-21T11:50:15Z",
-   "image": "https://www.ctnews.ro/wp-content/uploads/2026/12/rev-a3e51e.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3kLKofpeZb9Op-IE7jjzSw&pid=News",
-   "topics": [
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
