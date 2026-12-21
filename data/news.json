@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-21T12:00:39Z",
+ "updated": "2026-12-21T13:10:31Z",
  "items": [
+  {
+   "id": "f3d17e432f51",
+   "lang": "en",
+   "title": "Black Sea attacks expose counter-UAS protection gap for commercial shipping",
+   "titles": {
+    "en": "Black Sea attacks expose counter-UAS protection gap for commercial shipping"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYklNZkJFWlJJc201dEZ1N3J0Sjg1bldNZ1lGNmFyYU84T0N3aXI1QnIwVVVIaUpPdnR4RUJlbEFNRi1hSjRaX0g4VDZsUlgzS2NQWTB5R2RZY21PRmFzNTBKNmNDRUhZdENpNURXaE9odjU1UWJiUF9pSDlRaDh1NW1TSGE2WHYwU2hTV0ZQY0U1dzV3cE9NTWd4Zks2eEtwbFFKLV9UWDByQ1Z4YkxjZWlDNC1Lc0l4MU04M241YXpuVWxCNC1kQ1RNcFlwMzB3ZFBOU25CSmdHUUE?oc=5",
+   "source": "Unmanned airspace",
+   "published": "2026-12-21T12:56:28Z",
+   "fetched": "2026-12-21T13:07:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a21ca26c0bff",
+   "lang": "ro",
+   "title": "Trupul căpitanului navei Oris Sofi a fost găsit. Abia se întorsese din concediul petrecut cu familia, dar a murit în atacul cu drone din Marea Neagră",
+   "titles": {
+    "ro": "Trupul căpitanului navei Oris Sofi a fost găsit. Abia se întorsese din concediul petrecut cu familia, dar a murit în atacul cu drone din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjBid1N2ZkVtNHZyWTVzZEJFbE5mSTdlbTIxNkZlSC1pUmVRZjZmQjcyaVlha19fcGNLc3dmRVZGQmJpUzd1LUJTSWFYV0xPd0hoNTJ4b096dkxiajNDbWZHWlRZdl9lMUJlY1U2UzFLVURRbjF4QUY4clV4bWFoWVRRQ2EtdDhhYTROX3piR1BveVBlM0pxMWs4SnNjOUlQQlJhTDMtSHJMSWZrUXVtZVpvMHpXTndn?oc=5",
+   "source": "Libertatea",
+   "published": "2026-12-21T12:08:30Z",
+   "fetched": "2026-12-21T13:07:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0b4bcf5e718a",
    "lang": "en",
@@ -21,6 +65,29 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6d8fb4fac5a4",
+   "lang": "en",
+   "title": "Secure shipping routes key to G20’s economic agenda",
+   "titles": {
+    "en": "Secure shipping routes key to G20’s economic agenda"
+   },
+   "summary": "The Doral Declaration, released at the conclusion of the G20 Summit in Miami on Dec 15, specifically identifies the Strait of Hormuz, the Bab al-Mandab Strait and the Black Sea in its assessment of the global economy. By linking free, safe and predictable navigation through these waters to…",
+   "url": "https://www.hellenicshippingnews.com/secure-shipping-routes-key-to-g20s-economic-agenda/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-21T11:00:49Z",
+   "fetched": "2026-12-21T13:07:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -153,6 +220,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "19672a21e92a",
+   "lang": "ro",
+   "title": "Reprezentantul Portului Constanța a confirmat intenția de a dezvolta Portul Giurgiulești, în cadrul unei întâlniri cu exportatorii de cereale",
+   "titles": {
+    "ro": "Reprezentantul Portului Constanța a confirmat intenția de a dezvolta Portul Giurgiulești, în cadrul unei întâlniri cu exportatorii de cereale"
+   },
+   "summary": "Reprezentanții Asociației Exportatorilor de Cereale „Agrocereale” au avut luni, 21 decembrie, o întrevedere cu conducerea Portului Internațional Liber Giurgiulești (PILG), la sediul companiei Danube L ...",
+   "url": "https://telegraph.md/reprezentantul-portului-constanta-a-confirmat-intentia-de-a-dezvolta-portul-giurgiulesti-in-cadrul-unei-intalniri-cu-exportatorii-de-cereale/",
+   "source": "Telegraph.md",
+   "published": "2026-12-21T04:55:00Z",
+   "fetched": "2026-12-21T13:07:35Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "danube",
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1065,7 +1158,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGRoSlVxSEgtZllyMEpmcFg5dk9oVkJLQUtybEhjR2JJMkVUNm1RSGs3LUJEN3VJdXFqVUNTTmRBMk1JYVJEWVQ1M00tenVCMHhIMHR2RTkwWG1rdjd4aGRxYzJ2aGJyd3ozU19iSk15bHVZV3RtTWVBT19YYkhoa1RwdkRabE9q?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -6238,6 +6336,31 @@
    "img_checked": true
   },
   {
+   "id": "44211ac03b9f",
+   "lang": "en",
+   "title": "Condemnation of Russian drone attacks in the Black Sea",
+   "titles": {
+    "en": "Condemnation of Russian drone attacks in the Black Sea"
+   },
+   "summary": "I strongly condemn the reported Russian drone attacks targeting commercial vessels in Romania’s territorial waters. My thoughts are with all those affected, particularly the crews and their families.",
+   "url": "https://www.consilium.europa.eu/fi/european-council/president/x-posts/2026-12-19-135200/",
+   "source": "Consilium",
+   "published": "2026-12-18T16:00:00Z",
+   "fetched": "2026-12-21T13:07:35Z",
+   "image": "https://www.bing.com/th?id=ONUT.oGbrYe6iJzpJe8JZDp71BA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oGbrYe6iJzpJe8JZDp71BA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11206,118 +11329,6 @@
    "topics": [
     "attacks",
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b15cba94c123",
-   "lang": "en",
-   "title": "Year of the Seafarer: Lost lives, family grief and failed pledges",
-   "titles": {
-    "en": "Year of the Seafarer: Lost lives, family grief and failed pledges"
-   },
-   "summary": "Nearly 100 seafarers have been killed in the Middle East Gulf and Black Sea as commercial ships become targets ...",
-   "url": "https://www.tradewindsnews.com/people/year-of-the-seafarer-lost-lives-family-grief-and-failed-pledges/2-1-2089125",
-   "source": "TradeWinds",
-   "published": "2026-12-16T17:40:00Z",
-   "fetched": "2026-12-17T09:54:27Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/0d0d0959b2c3887fd6525f5c7237cb48?crop=1200%3A600%2Csmart&width=1200&format=webp&quality=80",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QasXNVWGR04cT5cfO-INhA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c7538225e054",
-   "lang": "en",
-   "title": "Why Black Sea Wheat Risk Runs Deeper Than the Ceasefire Headlines",
-   "titles": {
-    "en": "Why Black Sea Wheat Risk Runs Deeper Than the Ceasefire Headlines"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkp5TVdzSG1sNl9hVDk5aEZ5blpGVUt0bUthMU4xM2tzdkVGcmd3UUxCd1NVcUJZVzYtNTJ1NXUtaTFnRDVrT094UFFrVVFyY2pnbmVhMC1TRDRFbjRmVmtYUjRfNGtWYkwtN3BNSVdNM0dPVmFNRXd5RmhmelQyQWhvLUJzMG1TRXB6anpESzhsdG5SOS11VUZ2RS0zMXl6NFg0OGlJZw?oc=5",
-   "source": "www.stonex.com",
-   "published": "2026-12-16T16:53:00Z",
-   "fetched": "2026-12-16T19:45:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0b57abacb4aa",
-   "lang": "ro",
-   "title": "Război fără armistițiu în Marea Neagră. Kremlinul, anunț de ultimă oră despre atacurile care s-au apropiat de România și au îngrijorat NATO",
-   "titles": {
-    "ro": "Război fără armistițiu în Marea Neagră. Kremlinul, anunț de ultimă oră despre atacurile care s-au apropiat de România și au îngrijorat NATO"
-   },
-   "summary": "O serie de atacuri cu drone asupra navelor comerciale în apropierea României și Bulgariei a stârnit îngrijorări că războiul s-ar putea extinde în apele ...",
-   "url": "https://hotnews.ro/razboi-fara-armistitiu-in-marea-neagra-kremlinul-anunt-de-ultima-ora-despre-atacurile-care-s-au-apropiat-de-romania-si-au-ingrijorat-nato-2435256",
-   "source": "HotNews.ro",
-   "published": "2026-12-16T16:49:00Z",
-   "fetched": "2026-12-17T13:43:59Z",
-   "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1153945282.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.g47bYmtV-6rGb7O4SMZ8wQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f83f4a1832df",
-   "lang": "en",
-   "title": "Shadow fleet fractures as geopolitical turmoil redraws shipping risks",
-   "titles": {
-    "en": "Shadow fleet fractures as geopolitical turmoil redraws shipping risks"
-   },
-   "summary": "Russia is building a parallel tanker fleet while other shadow operators return to legitimate trades, blurring the lines of maritime compliance and creating new risks for 2027 ...",
-   "url": "https://www.lloydslist.com/LL1159526/Shadow-fleet-fractures-as-geopolitical-turmoil-redraws-shipping-risks",
-   "source": "Lloyd's List",
-   "published": "2026-12-16T16:48:00Z",
-   "fetched": "2026-12-17T10:05:53Z",
-   "image": "https://www.lloydslist.com/-/media/lloyds-list/images/special-reports-2026/outlook-2027/shadow-fleet-v2-outlook-banner.png?rev=1855393794a1471d8b9870f57fe23dc8",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Jis8Z9RVkls4YEDzuHjIRQ&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7c906ca86ba6",
-   "lang": "ro",
-   "title": "Decizie strategică a Armatei Române la Marea Neagră! Șeful Forțelor Navale dezvăluie cum și-a refăcut România planul și stocurile de mine marine pentru a opri o eventuală debarcare",
-   "titles": {
-    "ro": "Decizie strategică a Armatei Române la Marea Neagră! Șeful Forțelor Navale dezvăluie cum și-a refăcut România planul și stocurile de mine marine pentru a opri o eventuală debarcare"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3cxZUt4ZWNpUC1wcTdxLUdQSXF1Q3d4RDVuSnI4cUNfUkhaX0p5bWRFdzNESk5xTkZTa3F4YTF4TjJINDF2TlRaTXgzZXNwWUhMVUZtZm1CY1p5SGZnUEJBR0tFZFRIUzF0a3FYNnczZ3lqcUVBa2NnRG0wNUMtejVEeFI2ck55Tk5jQ3BsZE9NcEVwV3V1NGw2TWdoeElUMXRnRVpObVJISXl4cXdTenFSenR3bHZhUDh4WDdQWE1EQQ?oc=5",
-   "source": "Libertatea",
-   "published": "2026-12-16T16:00:02Z",
-   "fetched": "2026-12-16T16:49:03Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
    ],
    "places": [],
    "also": [],
