@@ -3905,6 +3905,20 @@
    "lat": 60.0097,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667002574-1797832020",
+   "type": "ENTRY_RED",
+   "t": "2026-12-21T05:47:59Z",
+   "mmsi": "667002574",
+   "imo": "9271573",
+   "name": "VIXENA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4141,
+   "lat": 59.5542,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

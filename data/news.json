@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:08:09Z",
+ "updated": "2026-12-21T05:47:11Z",
  "items": [
   {
    "id": "30787fe3efd0",
@@ -157,6 +157,32 @@
     "energy"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a2276deacc68",
+   "lang": "ro",
+   "title": "EXCLUSIV Nave comerciale atacate în Marea Neagră. Cine răspunde de siguranța salvatorilor români? Explicațiile Ministerului Transporturilor",
+   "titles": {
+    "ro": "EXCLUSIV Nave comerciale atacate în Marea Neagră. Cine răspunde de siguranța salvatorilor români? Explicațiile Ministerului Transporturilor"
+   },
+   "summary": "O dronă a explodat în apropierea navei românești SAR Apollo, în timpul unei misiuni de salvare la Sulina. Ministerul Transporturilor explică DCBusiness cum sunt organizate intervențiile maritime.",
+   "url": "https://www.dcbusiness.ro/nave-comerciale-atacate-in-marea-neagra-cine-raspunde-de-siguranta-salvatorilor-romani-explicatiile-ministerului-transporturilor_703973.html",
+   "source": "dcbusiness",
+   "published": "2026-12-20T16:00:00Z",
+   "fetched": "2026-12-21T05:43:03Z",
+   "image": "https://www.dcbusiness.ro/thumbs/amp/2026/12/21/nave-comerciale-atacate-in-marea-neagra-cine-raspunde-de-siguranta-salvatorilor-romani-explicatiile-ministerului-transporturilor-312647.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BfC6rUszgAFcnScKvRTjxg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -586,7 +612,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZW5zcmw1bElubXUxYndHYUxMdEluZmlQSzVrelBJbzYwMXViYnoxZXFwZXRESmJYdmx6ZDB1Tml5SjdBRm1jcWE3bnZreVNqTkNNWC14Rk5yemFLdmZVV0dwcHFSMWVqd0xYRXBqQkZNTVNVVGV4RWVjRi1HdnlGNWdYZGw4UzEwZHVKdDlrZi1BajR4Z3luUjV2Q19pTC1zZEZZd29SUUtLYV8zSmxRaUJ6TDl3di1ISERDQXBOVTI?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7269,6 +7300,10 @@
     {
      "source": "Profit by Pakistan Today",
      "url": "https://profit.pakistantoday.com.pk/2026/12/19/pakistan-seven-other-nations-call-for-end-to-shipping-attacks-threatening-global-trade-at-berlin-talks-2"
+    },
+    {
+     "source": "Profit by Pakistan Today",
+     "url": "https://profit.pakistantoday.com.pk/2026/12/19/pakistan-seven-other-nations-call-for-end-to-shipping-attacks-threatening-global-trade-at-berlin-talks"
     }
    ],
    "img_checked": true
@@ -11254,48 +11289,6 @@
     "constanta"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6383b800d7f5",
-   "lang": "ro",
-   "title": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei",
-   "titles": {
-    "ro": "Portul Constanța: Ministrul Transporturilor anunță o nouă investiție strategică, de peste 721 de milioane de lei"
-   },
-   "summary": "Ministrul Transporturilor Ștefan Ovidiu Popa a anunțat miercuri că a semnat contractul pentru implementarea Master Planului infrastructurii rutiere și de acces a Portului Constanța, unul dintre cele m ...",
-   "url": "https://www.economica.net/portul-constanta-ministrul-transporturilor-anunta-o-noua-investitie-strategica-de-peste-721-de-milioane-de-lei_1005613.html",
-   "source": "Economica.net",
-   "published": "2026-12-16T09:09:00Z",
-   "fetched": "2026-12-20T21:53:40Z",
-   "image": "https://www.economica.net/wp-content/uploads/2026/12/popa_port-630x420.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.JKxq24D3udKQBP0tlGDAdg&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Economedia.ro",
-     "url": "https://economedia.ro/portul-constanta-contract-semnat-pentru-modernizarea-infrastructurii-rutiere-investitie-de-peste-721-de-milioane-de-lei-patru-asocieri-au-depus-oferte-la-licitatie.html"
-    },
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/politic/transport/portul-constanta-investitie-de-peste-721-de-milioane-de-lei-a-fost-semnat-contractul-pentru-modernizarea-infrastructurii-rutiere-23861032"
-    },
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/investitie-de-peste-721-de-milioane-de-lei-in-infrastructura-rutiera-din-portul-constanta_3945280"
-    },
-    {
-     "source": "Ziua de Constanța",
-     "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fonduri-europene-pentru-portul-constanta-nord-proiect-de-peste-311-milioane-de-lei-semnat-de-ministerul-transporturilor-si-comvex-sa-964350.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
