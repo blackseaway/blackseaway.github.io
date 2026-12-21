@@ -5245,6 +5245,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-21T14:13:49Z",
+   "dir": "out",
+   "mmsi": "314204000",
+   "imo": "9231468",
+   "name": "GOLD TIDE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

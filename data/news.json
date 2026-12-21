@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T13:10:31Z",
+ "updated": "2026-12-21T14:13:37Z",
  "items": [
+  {
+   "id": "02638f41f8a9",
+   "lang": "ro",
+   "title": "Planul Europei de a aduce mai repede mărfuri din Asia. De ce este important Portul Constanța",
+   "titles": {
+    "ro": "Planul Europei de a aduce mai repede mărfuri din Asia. De ce este important Portul Constanța"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUpJNFN2UUtTY3I1TV9GX3hnT3Vrb3Zkb2czWldmR3ZYX1k1ZnVfa3lMUzNrY042VFJNRnNMcWM5QzZwQlZ5WDlocnVYZkstT2lFYnpUc0ROUjlhb0pCbDZKdVFKal9rLUVqVkpYMllhZUZrQTVvUmlrZHhVUnpaNklvNnotNnYyRGdGQjJtcUxiVEF5?oc=5",
+   "source": "Adevarul.ro",
+   "published": "2026-12-21T13:07:33Z",
+   "fetched": "2026-12-21T14:10:40Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f3d17e432f51",
    "lang": "en",
@@ -179,6 +203,30 @@
    "img_checked": true
   },
   {
+   "id": "73a5ccfc48df",
+   "lang": "en",
+   "title": "Black Sea: Why these waters are so dangerous for NATO | DW News",
+   "titles": {
+    "en": "Black Sea: Why these waters are so dangerous for NATO | DW News"
+   },
+   "summary": "Russia’s war of aggression against Ukraine is spreading through the Black Sea with increasing attacks, often deadly, on commercial shipping close to the waters of NATO members. Turkey has a key role ...",
+   "url": "https://www.military-stuff.org/black-sea-why-these-waters-are-so-dangerous-for-nato-dw-news/",
+   "source": "military-stuff",
+   "published": "2026-12-21T05:47:00Z",
+   "fetched": "2026-12-21T14:10:40Z",
+   "image": "https://i.ytimg.com/vi/gfOMrzz6_Y8/maxresdefault.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VGwrcwUIBPzbiMG17qiAzA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "85867b16d2ce",
    "lang": "ro",
    "title": "Reacție bizară a șefului Comisiei pentru apărare din Senat, la două zile după ce dronele rusești au lovit nave civile în Marea Neagră. Mircia Chelaru transmite mesaje criptice: „Un an al metamorfozei. Să fiți pregătiți!”",
@@ -341,28 +389,6 @@
    "img_checked": true
   },
   {
-   "id": "540628b60fc6",
-   "lang": "bg",
-   "title": "Атаките в Черно море. И разликата между Румъния и България.",
-   "titles": {
-    "bg": "Атаките в Черно море. И разликата между Румъния и България."
-   },
-   "summary": "След атаките по кораби в Черно море Букурещ назовава агресора, а София превръща незавършилите разследвания в аргумент да мълчи. Разнобоят между България и Румъния прави Черно море още по-несигурно - и ...",
-   "url": "https://www.dw.com/bg/atakite-v-cerno-more-i-razlikata-mezdu-rumnia-i-blgaria/a-80269014",
-   "source": "DW",
-   "published": "2026-12-21T01:57:00Z",
-   "fetched": "2026-12-21T10:23:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.FVuJC-M4j6KhRtocl5Yrtg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FVuJC-M4j6KhRtocl5Yrtg&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "645c5a06e445",
    "lang": "en",
    "title": "U.S. Ambassador to NATO after drone incidents in the Black Sea: “America stands with Romania and all our NATO Allies”",
@@ -431,6 +457,33 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5f09ef81c13e",
+   "lang": "bg",
+   "title": "Атаките в Черно море. И разликата между Румъния и България",
+   "titles": {
+    "bg": "Атаките в Черно море. И разликата между Румъния и България"
+   },
+   "summary": "В Румъния атаките с дронове в Черно море вече са въпрос на национален суверенитет, а в България дори авторството им продължава да е табу. На 19 декември румънският президент Никушор Дан заяви, че няма ...",
+   "url": "https://www.mediapool.bg/analizi-i-komentari/atakite-v-cherno-more-i-razlikata-mezhdu-rumaniya-i-bulgaria/",
+   "source": "Mediapool.bg",
+   "published": "2026-12-20T17:43:00Z",
+   "fetched": "2026-12-21T14:10:40Z",
+   "image": "https://www.bing.com/th?id=ONUT.FVuJC-M4j6KhRtocl5Yrtg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ApBTIDTWfQEXC2leEZfTSw&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "DW",
+     "url": "https://www.dw.com/bg/atakite-v-cerno-more-i-razlikata-mezdu-rumnia-i-blgaria/a-80269014"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1142,29 +1195,36 @@
   {
    "id": "0d8a68b12601",
    "lang": "en",
-   "title": "Cyprus-Flagged Ship Hit in Black Sea Drone Attacks; Romania Blames Russia",
+   "title": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth",
    "titles": {
-    "en": "Cyprus-Flagged Ship Hit in Black Sea Drone Attacks; Romania Blames Russia"
+    "en": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdV9mWWlWUWNYZWRzdEFzYWhFMTNYUDFqNmRuenVHWVFlc3IwcUFVdFRSbFpFLTFGbk1lN19jZGRtNXNTc0tWemVvamRmMDhpMklwdEFyR2tVc2R4TzJfR3dya1BkamxPeFJOcHRSamx2ZnpOWkdkV3lwUG9vaEVuWno4TUdmTlE5?oc=5",
-   "source": "GreekReporter.com",
+   "summary": "Romania has blamed Russia for the drone strikes that hit three merchant ships near the mouth of the Danube River on Friday, December 18, in the western Black Sea.",
+   "url": "https://www.marineinsight.com/romania-russia-drone-strikes-merchant-ships-danube/",
+   "source": "Marine Insight",
    "published": "2026-12-20T04:01:55Z",
    "fetched": "2026-12-20T04:47:18Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Drone-strike.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9Bj1w6uPbrQSCp6jLle6kQ&pid=News",
    "topics": [
     "attacks",
     "shipping"
    ],
-   "places": [],
+   "places": [
+    "danube"
+   ],
    "also": [
     {
      "source": "Marine Insight",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGRoSlVxSEgtZllyMEpmcFg5dk9oVkJLQUtybEhjR2JJMkVUNm1RSGs3LUJEN3VJdXFqVUNTTmRBMk1JYVJEWVQ1M00tenVCMHhIMHR2RTkwWG1rdjd4aGRxYzJ2aGJyd3ozU19iSk15bHVZV3RtTWVBT19YYkhoa1RwdkRabE9q?oc=5"
+    },
+    {
+     "source": "GreekReporter.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdV9mWWlWUWNYZWRzdEFzYWhFMTNYUDFqNmRuenVHWVFlc3IwcUFVdFRSbFpFLTFGbk1lN19jZGRtNXNTc0tWemVvamRmMDhpMklwdEFyR2tVc2R4TzJfR3dya1BkamxPeFJOcHRSamx2ZnpOWkdkV3lwUG9vaEVuWno4TUdmTlE5?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "b596217b3d3b",
@@ -11284,51 +11344,6 @@
    "topics": [
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c2bea841e901",
-   "lang": "en",
-   "title": "Drone-hit vessel runs aground off Türkiye as Erdogan urges safer maritime routes",
-   "titles": {
-    "en": "Drone-hit vessel runs aground off Türkiye as Erdogan urges safer maritime routes"
-   },
-   "summary": "A drone-hit cargo vessel has run aground off Türkiye's Black Sea coast as Ankara steps up diplomatic efforts to safeguard maritime trade from the effects of the Russia-Ukraine war.",
-   "url": "https://anewz.tv/world/world-news/28258/drone-hit-vessel-runs-aground-off-turkiye-as-erdogan-urges/news",
-   "source": "anewz",
-   "published": "2026-12-16T17:58:00Z",
-   "fetched": "2026-12-17T12:58:02Z",
-   "image": "https://anewz.tv/data/images/2026-12-17/41309_aa-20261216-43375930-43375927-commercial-vessel-drifts-to-waters-off-turkiyes-trabzon-after-suspected-drone-attack-in-black-sea_gd.jpg?t=1797509375",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.LfZ_ZGsY1lbU1cgGAigkNw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7cacc8436c9a",
-   "lang": "en",
-   "title": "Russian Black Sea Attacks Disrupt Ukrainian Grain Exports, Threatening Global Food Security",
-   "titles": {
-    "en": "Russian Black Sea Attacks Disrupt Ukrainian Grain Exports, Threatening Global Food Security"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmpvVTNMWVhqZzlfbUJwQ0xZTUY5M1BLd1ZUalY0clNoaFhzLW9UQjkzWkppZVNsVENCbm5wYlNoVDhYeGxfdFlVVmduRFhnUUdXeWkzU3FlLWs4SXpUbzZ6aC1YbnlOQU5aMFM5ZVVrTElPMWQzalU4U2JmaGUzNlotcmF4d1JsaGROdzFUZEJaNlNhMjI0T1RWbS1KSmtpcjhCN2tZRzV2OVE?oc=5",
-   "source": "Sada Elbalad English",
-   "published": "2026-12-16T17:48:58Z",
-   "fetched": "2026-12-16T22:42:30Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "grain"
    ],
    "places": [],
    "also": [],
