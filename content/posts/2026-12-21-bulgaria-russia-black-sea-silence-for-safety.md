@@ -3,7 +3,7 @@ title: "Silence for safety? Bulgaria's quiet line on the Black Sea attacks raise
 date: 2026-12-21
 summary: "Romania blames Russia for the drone attacks on merchant ships and keeps being hit. Bulgaria avoids naming a culprit, rejects new powers to stop drones in its economic zone, and says the attacks off its coast have stopped. Is there an unspoken understanding between Sofia and Moscow? There is no evidence of one. But the Bulgarian government has not explained why the attacks stopped."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-21-bulgaria-russia-silence-cartoon.jpg
+image: assets/uploads/2026-12-21-romania-waters-strikes-map.jpg
 kind: analysis
 draft: true
 ---
@@ -82,4 +82,4 @@ The safety of civilian seafarers should not depend on how loyal a state is to Mo
 
 Black Sea Way will put these questions to the Bulgarian government and publish its reply.
 
-*Cover: cartoon (illustration).*
+*Map: merchant ships hit by drones off Romania and Bulgaria since October 2026. Strike positions are approximate.*
