@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T05:47:11Z",
+ "updated": "2026-12-21T06:07:54Z",
  "items": [
+  {
+   "id": "85867b16d2ce",
+   "lang": "ro",
+   "title": "Reacție bizară a șefului Comisiei pentru apărare din Senat, la două zile după ce dronele rusești au lovit nave civile în Marea Neagră. Mircia Chelaru transmite mesaje criptice: „Un an al metamorfozei. Să fiți pregătiți!”",
+   "titles": {
+    "ro": "Reacție bizară a șefului Comisiei pentru apărare din Senat, la două zile după ce dronele rusești au lovit nave civile în Marea Neagră. Mircia Chelaru transmite mesaje criptice: „Un an al metamorfozei. Să fiți pregătiți!”"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZGVHMWtoeV9LajYzcktUWFhzZWZKaW84MHNzeTRpNXFpLUhDazlaNi0yQXFseXJwMGRobF8zSFNwYUI1VDJlc3cxWnBWLUZfT1k2bG9heE5HQ2pHVXhiOGxjSkM3ZUlodmQ3bHIwUjY4RXd1VnNDYkRxcnlnRDRPRWotcktVdVl5LW5pSnF0dGVfS1M2Q21qNTE0ZXp2UDloQmx6RG9lUUlhRko3QzJ4aldKOHo0Wkg1VE4zb011WU9QTTROLXIzMngtZWFfWVhwd3lfMmFSRV9QS1Vzbi1IdEtRUFVIdkFDRjM0UUwtQzVSelhRU0NJU0RWUHVGUGVQYkVRNVF2di1mN0VCTmxYVy01bTZfT3FBZVRmSFRKRHR4bUd3MGN3YXczVW5oalMtbGRDOTQwdUJFU05BVXo5RDJZWFNUNVJNaFZv?oc=5",
+   "source": "Romania TV",
+   "published": "2026-12-21T05:39:00Z",
+   "fetched": "2026-12-21T06:03:36Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "30787fe3efd0",
    "lang": "ro",
@@ -183,7 +205,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "DCBusiness",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQzRRZjJySkNUc1d0ZzhjT251WnVwQV9qTUNSejg5SVYyWXhNMnZrbGJqRVA0bUZmdHFxa3N6cHFPU0N1ck5qTjZoTkZyNTdmeGdHZEp4SlNZcEZha0dYWV9xbERmcnFhWGJyRjZZUWhYa1lNZHE2TlQ3VElVWWhJV0FFMmlCb0UwUmhDai15SmFXN0ZaT0xObmpqMkxKdDJSM2tkTzliNVF1Mk1ZNHE2QS1kV214dWgtMlBVYW9sSFBWYVViUUxQb0RVc05WcmFLSnRZeUhtU0FDLU9BRTZodWk2a3p0SlNUX01GaWNqRUU4Rkp4aUo3THl3?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10948,40 +10975,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9411dc242d9e",
-   "lang": "ro",
-   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
-   "titles": {
-    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
-   },
-   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
-   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
-   "source": "BURSA",
-   "published": "2026-12-16T15:19:00Z",
-   "fetched": "2026-12-17T11:46:09Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
-    },
-    {
-     "source": "Economica.net",
-     "url": "https://www.economica.net/uti-cfm-anunta-ca-o-asociere-pe-care-o-conduce-a-castigat-un-contract-de-115-milioane-de-euro-cu-portul-constanta_1006140.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
