@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T11:05:30Z",
+ "updated": "2026-12-21T11:36:33Z",
  "items": [
+  {
+   "id": "0b4bcf5e718a",
+   "lang": "en",
+   "title": "Russia invokes freedom of navigation as Black Sea attacks escalate",
+   "titles": {
+    "en": "Russia invokes freedom of navigation as Black Sea attacks escalate"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFZQSmQ2STY4RDFxN3NpZ2dMZnNrdVNraHJhYy1qZTdQVTRvNUhfbWs0OURIaWd5RFJCdkgxU0tHSS1RZWtfanJsdkhWaXZvdmRreTFGYWV2TVlKRWNFcFZ6WmpmMHV4TUo0blNuUXJzYkFDUFJIQnpsT3pieTc4SVRPS2IwU1NQRHlrODZoUEtkS3Z5ODgwaWRNa0Q0ZDJhVnhNUFNn?oc=5",
+   "source": "Lloyd's List",
+   "published": "2026-12-21T11:24:29Z",
+   "fetched": "2026-12-21T11:33:07Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "533d3943ce14",
    "lang": "en",
@@ -197,6 +219,30 @@
     "policy",
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f01060567569",
+   "lang": "en",
+   "title": "Russia blames Ukraine for escalating tensions in Black Sea",
+   "titles": {
+    "en": "Russia blames Ukraine for escalating tensions in Black Sea"
+   },
+   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black Sea, saying it was using a corridor meant for grain shipments to transpo ...",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/russia-blames-ukraine-for-escalating-tensions-in-black-sea",
+   "source": "Baird Maritime",
+   "published": "2026-12-21T02:39:00Z",
+   "fetched": "2026-12-21T11:33:07Z",
+   "image": "https://media.assettype.com/bairdmaritime%2F2025-11-29%2Fb9wnbfc2%2Fkairos.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "grain"
    ],
    "places": [],
    "also": [],
@@ -11260,53 +11306,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "651063d10311",
-   "lang": "ro",
-   "title": "Primăria Constanța autorizează Global Grain Facilities să construiască platforme în Portul Constanța, pe 24 de luni",
-   "titles": {
-    "ro": "Primăria Constanța autorizează Global Grain Facilities să construiască platforme în Portul Constanța, pe 24 de luni"
-   },
-   "summary": "Primăria Constanța a emis pe 15 decembrie 2026 o autorizație de construire pentru amenajarea unor platforme destinate activităților anexe transporturilor în Portul Constanța, în Sectorul Nord, zona Po ...",
-   "url": "https://www.ctnews.ro/primaria-constanta-autorizeaza-global-grain-facilities-sa-construiasca-platforme-in-portul-constanta-pe-24-de-luni/",
-   "source": "ctnews",
-   "published": "2026-12-16T16:00:00Z",
-   "fetched": "2026-12-17T07:04:26Z",
-   "image": "https://www.ctnews.ro/wp-content/uploads/2026/12/rev-a3e51e.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3kLKofpeZb9Op-IE7jjzSw&pid=News",
-   "topics": [
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c69e3e806f8e",
-   "lang": "ro",
-   "title": "Şeful Marinei, amiralul Panait, ne spune cât de apărat eşti la Marea Neagră",
-   "titles": {
-    "ro": "Şeful Marinei, amiralul Panait, ne spune cât de apărat eşti la Marea Neagră"
-   },
-   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, explică, la Interviurile Libertatea, provocările acestei categorii de forţe în cinci ani de război la graniţă.",
-   "url": "https://monitorulapararii.ro/seful-marinei-amiralul-panait-ne-spune-cat-de-aparat-esti-la-marea-neagra-1-64500",
-   "source": "monitorulapararii",
-   "published": "2026-12-16T16:00:00Z",
-   "fetched": "2026-12-17T09:32:41Z",
-   "image": "https://storage0.dms.mpinteractiv.ro/media/2/2921/35768/23308096/1/925737514-987325414161710-633450224798515617-n-1.jpg?width=620",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.BqEl-2BkBTPUQ-E0OeWMQQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

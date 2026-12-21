@@ -5206,6 +5206,32 @@
    "name": "KIMBERLY",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-21T11:36:14Z",
+   "dir": "out",
+   "mmsi": "219034373",
+   "imo": "9988994",
+   "name": "TERN LAND",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-21T11:36:17Z",
+   "dir": "out",
+   "mmsi": "636019903",
+   "imo": "9437672",
+   "name": "AFRAPEARL II",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

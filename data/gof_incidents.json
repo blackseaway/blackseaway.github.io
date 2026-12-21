@@ -3947,6 +3947,20 @@
    "lat": 59.7794,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002574-20808",
+   "type": "COURSE_RU",
+   "t": "2026-12-21T11:37:24Z",
+   "mmsi": "667002574",
+   "imo": "9271573",
+   "name": "VIXENA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0624,
+   "lat": 59.911,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
