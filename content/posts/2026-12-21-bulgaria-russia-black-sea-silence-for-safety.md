@@ -5,7 +5,7 @@ summary: "Romania blames Russia for the drone attacks on merchant ships and keep
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-21-romania-waters-strikes-map.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 Two NATO neighbours on the western Black Sea have chosen very different ways of talking about the same attacks.
 
@@ -79,7 +79,5 @@ The claim that Sofia and Moscow have a secret arrangement therefore remains a hy
 - Do political or economic ties with Russia shape Sofia's decisions on Black Sea security?
 
 The safety of civilian seafarers should not depend on how loyal a state is to Moscow. If the calm off Bulgaria is the result of better security, the public should know what was done. If it is the result of diplomacy, the public has a right to know at least the principles of what was agreed. Without clear answers, suspicion will keep growing.
-
-Black Sea Way will put these questions to the Bulgarian government and publish its reply.
 
 *Map: merchant ships hit by drones off Romania and Bulgaria since October 2026. Strike positions are approximate.*
