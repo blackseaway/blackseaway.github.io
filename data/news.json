@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:09:55Z",
+ "updated": "2026-12-21T07:15:52Z",
  "items": [
   {
    "id": "5bb84b42597b",
@@ -10408,6 +10408,31 @@
    "img_checked": true
   },
   {
+   "id": "9251e3e7d274",
+   "lang": "ro",
+   "title": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România",
+   "titles": {
+    "ro": "După ce au provocat o scădere abruptă în Portul Constanța, acum ucrainenii au pus ochii pe calea ferată din România"
+   },
+   "summary": "Ucrainenii caută tot mai multe variante pentru transportul cerealelor: Vor să transporte masiv prin România, dar există o problemă tehnică (deocamdată) ...",
+   "url": "https://www.stiripesurse.ro/dupa-ce-au-provocat-o-scadere-abrupta-in-portul-constanta-acum-ucrainenii-au-pus-ochii-pe-calea-ferata-din-romania_3945377",
+   "source": "Stiri pe surse",
+   "published": "2026-12-16T23:41:00Z",
+   "fetched": "2026-12-21T07:11:50Z",
+   "image": "https://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RC2G_zp4VEMEZVph-fQMKA&pid=News",
+   "topics": [
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ec8d3d76e6cc",
    "lang": "bg",
    "title": "Новата геополитика на коридорите минава през Варна",
@@ -11252,33 +11277,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7a072069fcf6",
-   "lang": "bg",
-   "title": "Поразен от дрон: Кораб заседна край Трабзон в Черно море",
-   "titles": {
-    "bg": "Поразен от дрон: Кораб заседна край Трабзон в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGZGUThhX21kSDQ5RTZTRWtPNWdUTUFxMlN1QTBneUplSC1vWmJKVkZHRkpneVFIeC1NckN2OU5ZOW5EU1dEdWZBQThzY0J0bWlMOVY5WTJBTlBubjZqbHd5XzgxdEFVS2czTV9iNzZFdnZYQ2lXV3kxQTBwc0p2Ul9MWEJFRUM5aVdr0gGQAUFVX3lxTE5VRTNhR2EwanQ2TnlNZ3pkaFBBb250dDFxaUdqbzdaQW45X2hENm5RM3FoMEtpYjYtclRXSlI1NlFjQnJtSXpDd3d5NmpUQ0N4VVp3THpMSTE1TXp5MkNMeHp1Q09BVVhwckE0RVNxZURaZzR6eTNYWE1DX0EydFBNaVhNeXBvbEItTjROZHY0LQ?oc=5",
-   "source": "marica.bg",
-   "published": "2026-12-16T10:50:00Z",
-   "fetched": "2026-12-16T11:59:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Агенция ПИК",
-     "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQUVVKbjBESGtJTGpYV3VyV0djdkxWZV9JaUVTNEVxcFNtNFJPS3ZkbTFFWndET2dQdTNNdk9sUkstaU00eGhZd1FDN2NWR0FMckpwT2cta1B5OEgzQmc1Qzc1dzI0N204d3VGbllnOTVWUWpHU2lzZklNSkxaRGV3TkRtcVJUd3ZSM1hFLVlvdkxFWEtZdHNjaHFtdV9TSUU1bDZuN3VQcWM3Q1ZIM0ZwRzRwREJINEhRLW9qRXhxX0FXMzJsQmlrVndWZEMzNWVnNTUzNFJXdmlzOEZmSE5uS3JBSE9BMVdoS243WWY3cU5RbG9fRmZfejZYZXNNcUZaenAtalVsR005akV5NFVCa3hHazZielpNc0h5a1JUcElib3RwTWo5UG1MVWlzLUpUcm41MVBfZkU4dGd0dGIwYmh0YlN3VTJKNDYyZmNGazJqdVJVNUdqbU5RVGJwRGZkSE4wMjRIc1E3cFpNZnZtdnUtam05dVJkRlNRUVBabHIyRjZBWTBEM252NklzTlk5V3dkd3F1WlhkSzYyODZqRFFsMnlYZXJpUEd1WGlwaHFPQW8?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]
