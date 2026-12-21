@@ -13,7 +13,7 @@ The master of the Oris Sofi, the tanker struck by a drone off the Romanian port 
 
 ![LinkedIn profile card of Koray Öztürk, Master Mariner, Ordu, Türkiye](/assets/uploads/2026-12-18-oris-sofi-master-linkedin-profile.png)
 
-Romanian authorities have so far described him only as "the ship's commander", a Turkish citizen. He is the only one of the 14 people on board still missing after the strike, which hit the superstructure where the master's cabin is. The search for him is continuing.
+When this article was first published, Romanian authorities had described him only as "the ship's commander", a Turkish citizen. He was the only one of the 14 people on board missing after the strike, which hit the superstructure where the master's cabin is.
 
 ## What happened
 
