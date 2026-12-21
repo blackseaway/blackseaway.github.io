@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:55:13Z",
+ "updated": "2026-12-21T20:53:14Z",
  "items": [
   {
    "id": "d36d9cc166a7",
@@ -392,28 +392,37 @@
   {
    "id": "5bb84b42597b",
    "lang": "en",
-   "title": "Missing Turkish captain found dead after Black Sea drone strike",
+   "title": "Black Sea Ship Strikes Reach 18 as Turkish Captain Found Dead · Clash Report",
    "titles": {
-    "en": "Missing Turkish captain found dead after Black Sea drone strike"
+    "en": "Black Sea Ship Strikes Reach 18 as Turkish Captain Found Dead · Clash Report"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNKWW1Xc3kwbEtnUEl6eEtOQ012TjFoeEVTeGFHZkVJZzhPdHhaUjdlbTZPNDR0aTM0NlE1LTNLYnV5VTFCY21KT2hQQkdQSlRpd19TTTJlRV9qOXY1aHgycEtfczJ0QzdwdVJyOU8xOEV4RWlBdDQ4b2hPaUF6VHE0Y0VQMmxRSG90SUhIV29lR0RBQklaX1VhcXo3b1RGMjhGOFZOQUNUQQ?oc=5",
-   "source": "Türkiye Today",
+   "summary": "The body of Koray Öztürk, the Turkish captain who went missing after a drone set the Panama-flagged tanker Oris Sofi ablaze off Romania’s Sulina Canal on ...",
+   "url": "https://www.europesays.com/3458979/",
+   "source": "europesays",
    "published": "2026-12-21T06:36:50Z",
    "fetched": "2026-12-21T07:06:15Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797874452.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.U8q5OLieobxRHoM4lTqgNA&pid=News",
    "topics": [
-    "attacks"
+    "attacks",
+    "shipping",
+    "energy"
    ],
-   "places": [],
+   "places": [
+    "danube"
+   ],
    "also": [
     {
      "source": "ClashReport",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXlZQWJOT0I5YXU1S0hhVEREV2JhZXQtTWRnRVFBSWJSelNDdlhpcm1WaFdhZk96bWRlQnJocWZKOW4ySXRfTGpoMU1WaTVYMjk0aDFnd04xXzVrQnJQbWhCN3hkRjdYVC01aVd2cm4tNlg0aFlWUkYwTUFNV0ZwblowQ0JGSDd5dS1henllZGltSmZ2clloc3VRb0tVanllc09Za3ZxVU0tNWJVODlkNFR5VEZ5UlczQkFiRm5uUk92UkM2Nkhtag?oc=5"
+    },
+    {
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNKWW1Xc3kwbEtnUEl6eEtOQ012TjFoeEVTeGFHZkVJZzhPdHhaUjdlbTZPNDR0aTM0NlE1LTNLYnV5VTFCY21KT2hQQkdQSlRpd19TTTJlRV9qOXY1aHgycEtfczJ0QzdwdVJyOU8xOEV4RWlBdDQ4b2hPaUF6VHE0Y0VQMmxRSG90SUhIV29lR0RBQklaX1VhcXo3b1RGMjhGOFZOQUNUQQ?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "73a5ccfc48df",
@@ -649,6 +658,30 @@
    "img_checked": true
   },
   {
+   "id": "9d7916d5e446",
+   "lang": "ro",
+   "title": "Accident rutier în zona Portului Agigea, Poarta 10. Intervin pompierii ISU Constanța",
+   "titles": {
+    "ro": "Accident rutier în zona Portului Agigea, Poarta 10. Intervin pompierii ISU Constanța"
+   },
+   "summary": "Un accident rutier s-a produs in zona Portului Agigea, in apropiere de Poarta 10. La fata locului intervin pompierii din cadrul ISU Constanta, cu o autospeciala de stingere si un echipaj ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/accident-rutier-in-zona-portului-agigea-poarta-10-intervin-pompierii-isu-constanta-964970.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-21T00:09:00Z",
+   "fetched": "2026-12-21T20:49:02Z",
+   "image": "https://www.bing.com/th?id=ONUT.vS5qlBFj9eqb-pP298DwOA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vS5qlBFj9eqb-pP298DwOA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6517eb2b1b1c",
    "lang": "ro",
    "title": "NATO desfășoară echipamente anti-dronă în România după atacurile rusești din Marea Neagră",
@@ -668,7 +701,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "AGERPRES",
+     "url": "https://agerpres.ro/2026/12/21/aliatii-nato-desfasoara-in-romania-mijloace-anti-drona-pe-fondul-intensificarii-atacurilor-la-marea---1624567"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -997,6 +1035,30 @@
    ],
    "places": [
     "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e59ff0dc947d",
+   "lang": "en",
+   "title": "Realism About Baltic War Risk",
+   "titles": {
+    "en": "Realism About Baltic War Risk"
+   },
+   "summary": "For now, Russia’s vital interests in the Baltic Sea are being respected, with other states remaining committed to the freedom of navigation upon which the Russian economy relies. With his war in ...",
+   "url": "https://albaniandailynews.com/news/realism-about-baltic-war-risk",
+   "source": "Albanian Daily News",
+   "published": "2026-12-20T16:00:00Z",
+   "fetched": "2026-12-21T20:49:02Z",
+   "image": "https://albaniandailynews.com/foto/2026/12/20261221202754_art.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.wtKzXCHt4qGamjGZDBFfkA&pid=News",
+   "topics": [
+    "insurance"
+   ],
+   "places": [
+    "baltic"
    ],
    "also": [],
    "img_tried": true,
@@ -2906,17 +2968,17 @@
   {
    "id": "802bc3147804",
    "lang": "en",
-   "title": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely",
+   "title": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges Their Return To India",
    "titles": {
-    "en": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely"
+    "en": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges Their Return To India"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQalR3UEVZUW5wTVgyZU9fdU9iTDJmYXVrZ1dLNWRRXzhFdmNhUlFVRVBrMVpzZ1ktTHhRMWpBLXdfbm45Mno5MkhOamJrTDhyTWtWRG5zNG8wTnZmWXhtZWZsamNQLXdacFlkcWViSTdCcEM2ckxEaTVzRlFmVGg0bWtzdFZfRC1JZjJmZjA4bXVGTEx3UmlsakpNUGhUODEwcTZRZDhfbkhRVktTejRtNHlrY19XNWtnVlk0RC1kNWhRM1gxcmNPWGd1VmwxQ1EyaWJkVDB6aHB0ZTY5b1gwd09QYzZMV2ZXTlR2dGp5aHpKTExlRHY2WGRKcmJOcVhadU5aRXVnT3lxd0JBZWk5NE8tMVJicmFXbjRQTUNZaHRvd2tP?oc=5",
-   "source": "Dailyhunt",
+   "summary": "Two Indian seafarers aboard the Panama-flagged oil tanker ORIS SOFI are safe following a drone attack in the Black Sea. The Indian Embassy in Romania thanked local authorities for their swift rescue ...",
+   "url": "https://www.freepressjournal.in/world/black-sea-drone-attack-2-indian-seafarers-aboard-panama-flagged-oil-tanker-oris-sofi-safe-embassy-arranges-their-return-to-india",
+   "source": "Free Press Journal",
    "published": "2026-12-19T13:58:00Z",
    "fetched": "2026-12-20T12:55:21Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-20/s63rhbbt/sHIP.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FM0_4EGcu57ajqJVLl8yMg&pid=News",
    "topics": [
     "attacks",
     "energy"
@@ -2954,9 +3016,14 @@
     {
      "source": "Free Press Journal",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3M4ckU1TUVOeXZOUTZkX3lNZ0liWXgtcGZ5aFhJWnVDOEFEak9JcHJ0Z3QwQ1JmUnowaFdndVUtcFNiNjVVelpRdi1GTGVYSEZqbzFCTTVkNE0zam5lLWNQZlZJWUpOMUF2Zm03aFdkbG1jZUxVaE1MbGRYX085WWVnUXI1MThGQTJWMXJ6dlFUZG5MNmRrM2Z3b084MHF1cUZEeWhXQXJSQ0dGdS1Tb3prYnFwSjRlZUFWX1ZZckdqQUVza29ydTZpYS1mVW45UldLUWtoVUhUb2dPMGprVElyM2V4RzFyWU9RMTZrMlhyWXd0bWc1RHh30gH_AUFVX3lxTE5Nc1A3R3lBQWd2Ukt0STVDWFhnSTREVFBlNmFTZG1pZzA4M2hxMkRkdFEwY1U0ckZtQjg5MnNHbDVDaV9wNm1YZl9DMXg0T2xleGNpQi05R3pWb2dUdm5qMllYRWZFWkJUVzVQZXQ2eTlxenZTRWxMNzFfSjNyVDFjUjhDeTZiV0ZoQWFYeEp4THFuMk9zZkIydnVLTDNEMldZLUR6bjQwN0RSd0c0bzlnaHJyYlBDdnl1UUI0ZEhyRE1BeS10SEdjdlkzc1RlYjdKWmVRU0VSTElSTHdpM3c2M2FQQmgxejdWOU1mbnFFN3ZjNjJkQktJeHVZN1dqRQ?oc=5"
+    },
+    {
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQalR3UEVZUW5wTVgyZU9fdU9iTDJmYXVrZ1dLNWRRXzhFdmNhUlFVRVBrMVpzZ1ktTHhRMWpBLXdfbm45Mno5MkhOamJrTDhyTWtWRG5zNG8wTnZmWXhtZWZsamNQLXdacFlkcWViSTdCcEM2ckxEaTVzRlFmVGg0bWtzdFZfRC1JZjJmZjA4bXVGTEx3UmlsakpNUGhUODEwcTZRZDhfbkhRVktTejRtNHlrY19XNWtnVlk0RC1kNWhRM1gxcmNPWGd1VmwxQ1EyaWJkVDB6aHB0ZTY5b1gwd09QYzZMV2ZXTlR2dGp5aHpKTExlRHY2WGRKcmJOcVhadU5aRXVnT3lxd0JBZWk5NE8tMVJicmFXbjRQTUNZaHRvd2tP?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "4ea8c7dcfdf7",
@@ -7496,6 +7563,10 @@
     {
      "source": "Informat.ro",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnotSjVXcHdpNS1uejg2NFhmY3M0LUZ6d1VfM0FPVk5LZVVPM0w5N0x6cFN4WGZWdFkzZzFCSlg3T1pIODZnMFpucDRXMFdOU0h6by01dFVKajFIaFJ0RFBRX1Jub2VjUUoxbTMzQVE4WXRUNDRaOFo2eTBJY3J3c21SVUg0cFRNN0ZXWGtGWnp4WTNTZnc?oc=5"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdVdTMmVkYWZCSzB2Z2lfT0FnN0dKbjBPRExzZnRBSzkzQTJoZEtSMktZSmVCVnI5ekRHdnRUYzVvel9rcmFwYkhqT0JMLVkxcGNzNWdrX2pBb3M1WWlDQTFLX1NPT1U5RTZUSXpxXzYtYjFoMVlSdFBoWDBWbC1YTEVlM3owT2RoYmRCSFYyMkUzZ0VHcEZIb0l3NUNUamRRZ2FLQ2dyOWgwbkUzVE5YbmVJTWdVOFRrdFd1WFkwT2pjY1FrZlpNTWo5Y05BMmg5b3Q4VlNYR2UtNU5KMGhBXzlLQ1BTam5tOXF2VE0ySTNUamhv0gH_AUFVX3lxTFAtb292WDl5M2t3ak1seE9jUU4zdktsUFYtY0RPQjR4X1ZkbkhkaGxvb0FxYVR5dEZiSVhIRVhtQlk2d1BQWURhamVSYWk3ZFY4dklBQ00yMDg4VkdQand1LXU0cnJCRHZLTzBGZ0stcnJKbWVDeTFhWURiV040VEU2bkhBYzZBSUtIS3RVSUVfUFNxd0JkSjREYzBOMmZuS2VzZGJpMHpKUWdqRWw2VjV5M2dxSFlXcS1zUy1ZNDJJSVoyd3V1TERtbm5VRThFSFZYdDl1U19pMzZCekF4MUtJLTh6YW1KRzJNeEtZMXZTNEg1T1FEdndlQVdtaThTVQ?oc=5"
     }
    ],
    "img_checked": true
@@ -11232,36 +11303,6 @@
    "img_checked": true
   },
   {
-   "id": "9411dc242d9e",
-   "lang": "ro",
-   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
-   "titles": {
-    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
-   },
-   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
-   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
-   "source": "BURSA",
-   "published": "2026-12-17T05:19:00Z",
-   "fetched": "2026-12-21T10:05:13Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "6cbbda294a1c",
    "lang": "en",
    "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
@@ -11307,31 +11348,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b833c23e7890",
-   "lang": "ro",
-   "title": "Portul Constanța își consolidează apărarea în fața amenințărilor cu drone. Anunțul șefului Forțelor Navale",
-   "titles": {
-    "ro": "Portul Constanța își consolidează apărarea în fața amenințărilor cu drone. Anunțul șefului Forțelor Navale"
-   },
-   "summary": "Şeful Statului Major al Forţelor Navale, viceamiralul Mihai Panait, a anunţat că au fost consolidate măsurile de securitate militară în Portul Constanţa. Printre echipamentele instalate se numără sisteme de supraveghere pe timp de zi şi de noapte, cu detecţie în infraroşu, sisteme de identificare a…",
-   "url": "https://www.digi24.ro/stiri/actualitate/portul-constanta-isi-consolideaza-apararea-in-fata-amenintarilor-cu-drone-anuntul-sefului-fortelor-navale-4083239",
-   "source": "Digi24",
-   "published": "2026-12-17T05:00:03Z",
-   "fetched": "2026-12-17T05:49:55Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjEyJTJGMjkwNDE5M18yOTA0/MTkzX01paGFpLXBhbmFpdC1JTlFVQU0t/UEhPVE9TLUNPU1RJTi1ESU5DQS5qcGcm/aGFzaD0zMzNmMWM5NTljOGRhOWQ2NzdjZDZmNzVkZmIzZWJiOQ==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_checked": true
   }
