@@ -2,14 +2,14 @@
 title: "Sanctioned Primorsk keeps loading: two tankers run from Athens, with Western insurance, one now signalling Spain"
 date: 2026-12-21
 summary: "The EU has banned all transactions with the Russian oil port of Primorsk since February 2025. On 21 December Black Sea Way found two Liberian-flagged Aframax tankers there, both managed by Athens-based Stealth Maritime, classed by European societies and insured by International Group P&I clubs. One of them, CHRYSALIS, has loaded and gives Algeciras in Spain as its destination."
-author: Black Sea Way newsroom
+author: Marina Valdi, journalist
 image: assets/uploads/2026-12-21-primorsk-chrysalis-tigerlily-vesselfinder.jpg
 kind: news
 draft: false
 ---
 The European Union has banned all transactions with the Russian oil port of Primorsk since 24 February 2025, when it added the port to its 16th sanctions package together with Ust-Luga and Novorossiysk ([European Commission](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_585/IP_25_585_EN.pdf)). The terminal keeps shipping Russian oil all the same. And not only on anonymous "shadow fleet" ships under false flags, but also on tankers run directly by European companies, with Western insurance and European class.
 
-On 21 December 2026 Black Sea Way used AIS ship-tracking data and the international ship database Equasis to identify two Liberian-flagged Aframax tankers at Primorsk: **CHRYSALIS** (IMO 9437684) and **TIGERLILY** (IMO 9398280). Neither ship is under EU, UK or US sanctions. Both are managed by the same Greek company in Athens.
+On 21 December 2026 Black Sea Way used AIS ship-tracking data and the international ship database Equasis to identify two Liberian-flagged Aframax tankers at Primorsk: **CHRYSALIS** (IMO 9437684) and **TIGERLILY** (IMO 9398280). Neither ship is under EU, UK or US sanctions. Ukraine has sanctioned CHRYSALIS since 13 December 2025 ([President of Ukraine, decree No. 929/2025](https://www.president.gov.ua/documents/9292025-57481); [GUR War&Sanctions](https://war-sanctions.gur.gov.ua/en/transport/ships/1472)). Both ships are managed by the same Greek company in Athens.
 
 ![VesselFinder map of Primorsk on 21 December 2026: TIGERLILY moored at the oil terminal, CHRYSALIS at anchor nearby](/assets/uploads/2026-12-21-primorsk-chrysalis-tigerlily-vesselfinder.jpg)
 
