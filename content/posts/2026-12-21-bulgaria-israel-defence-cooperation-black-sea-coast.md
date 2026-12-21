@@ -5,7 +5,7 @@ summary: "Bulgaria's defence minister Dimitar Stoyanov and Israel's ambassador Y
 author: Black Sea Way newsroom
 kind: news
 home: false
-draft: true
+draft: false
 ---
 Bulgaria's Defence Minister Dimitar Stoyanov met Israel's ambassador to Bulgaria, Yosef Levi Sfari, in Sofia on 18 December to discuss expanding defence cooperation, the Bulgarian Defence Ministry said ([Armymedia](https://armymedia.bg/2026/12/18/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F-%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B5%D0%BB-%D1%89%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8F%D1%82-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B7%D1%88%D0%B8%D1%80/); [BTA](https://www.bta.bg/bg/news/bulgaria/1270473-vazmozhnostite-za-razshiryavane-na-satrudnichestvoto-v-otbranata-obsadiha-minist)).
 
