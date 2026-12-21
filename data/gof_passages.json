@@ -5346,6 +5346,19 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-21T22:52:24Z",
+   "dir": "out",
+   "mmsi": "219034365",
+   "imo": "9988970",
+   "name": "TERN VIK",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
