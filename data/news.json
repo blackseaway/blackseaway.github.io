@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:25:44Z",
+ "updated": "2026-12-21T08:32:20Z",
  "items": [
   {
    "id": "78477b837f73",
@@ -6240,6 +6240,10 @@
     {
      "source": "operativmm",
      "url": "https://operativmm.az/en/post/russia-accuses-ukraine-of-moving-military-cargo-through-black-sea-corridor/93134"
+    },
+    {
+     "source": "dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWxYNGx1bFNqVmVMb2lQdTMwc1pyMVpKaEVmcTFpVGhjSkNGektnaDVPdklHempWaExpbDFVbVlwRVN5QVpZbTlsZ24zaFNZRGV6ak1yZDY5Uk9BUHlYS09BX1pTZi01NktnbmJhNkFFWVhBanQ0dkFXMm5zUzgtUEViem9hVDBJc1g1NEtxMTdUeUxseW81NGE0bjFzT0dlOXc2R003WEphcWx2cDhzQ09DOG16dw?oc=5"
     }
    ],
    "img_tried": true,
@@ -11141,6 +11145,31 @@
    "img_checked": true
   },
   {
+   "id": "7b016d3ba77b",
+   "lang": "ro",
+   "title": "Fonduri europene pentru Portul Constanța Nord Proiect de peste 311 milioane de lei semnat de Ministerul Transporturilor și Comvex SA",
+   "titles": {
+    "ro": "Fonduri europene pentru Portul Constanța Nord Proiect de peste 311 milioane de lei semnat de Ministerul Transporturilor și Comvex SA"
+   },
+   "summary": "Ministerul Transporturilor si Infrastructurii MTI , in calitate de Autoritate de Management pentru Programul Transport 2021 2027, a anuntat, pe 16 decembrie 2026, semnarea contractului de finantare cu ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fonduri-europene-pentru-portul-constanta-nord-proiect-de-peste-311-milioane-de-lei-semnat-de-ministerul-transporturilor-si-comvex-sa-964350.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-16T15:03:00Z",
+   "fetched": "2026-12-21T08:27:36Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/16/Claudia%20M%C4%82NASE/port.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.y_OoR8FtMXLq3soIL4kATQ&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b22a6f68d1e4",
    "lang": "bg",
    "title": "Русия ще потапя кораби в Черно море и по време на примирието за Коледа и Нова година",
@@ -11265,28 +11294,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7a072069fcf6",
-   "lang": "bg",
-   "title": "Поразен от дрон: Кораб заседна край Трабзон в Черно море",
-   "titles": {
-    "bg": "Поразен от дрон: Кораб заседна край Трабзон в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGZGUThhX21kSDQ5RTZTRWtPNWdUTUFxMlN1QTBneUplSC1vWmJKVkZHRkpneVFIeC1NckN2OU5ZOW5EU1dEdWZBQThzY0J0bWlMOVY5WTJBTlBubjZqbHd5XzgxdEFVS2czTV9iNzZFdnZYQ2lXV3kxQTBwc0p2Ul9MWEJFRUM5aVdr0gGQAUFVX3lxTE5VRTNhR2EwanQ2TnlNZ3pkaFBBb250dDFxaUdqbzdaQW45X2hENm5RM3FoMEtpYjYtclRXSlI1NlFjQnJtSXpDd3d5NmpUQ0N4VVp3THpMSTE1TXp5MkNMeHp1Q09BVVhwckE0RVNxZURaZzR6eTNYWE1DX0EydFBNaVhNeXBvbEItTjROZHY0LQ?oc=5",
-   "source": "marica.bg",
-   "published": "2026-12-16T10:50:00Z",
-   "fetched": "2026-12-21T08:21:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
