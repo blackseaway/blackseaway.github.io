@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:33:40Z",
+ "updated": "2026-12-21T07:39:42Z",
  "items": [
   {
    "id": "78477b837f73",
@@ -488,6 +488,10 @@
     {
      "source": "Newsweek România",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWpwaGhwaVFWU1R2MllCbVQ4SlZWbmJkOWhfS2xUbTRPNm1Ec1lCRHlQU29nRzM4WlBYOFFZQUZ6alMwZXhWbWRneTVyZ25xZXpRT0RmWS00Q2IzWHh4WDlydG9xRXFwY25qWFJaVlRNUVBQZWd4Mm96ZWV5djV1WjN2SGMzTnRlSEwxc3YwOU5kLW9zdDNOTm1NSEhLdUNBa2RYNC01WEh5U2FDRHg0ZC1XVlIyNFIwTzByRTFuN0NZVE9BckxiWGpSMmt6LU5TeHc?oc=5"
+    },
+    {
+     "source": "Newsweek Romania",
+     "url": "https://newsweek.ro/aparare/razboiul-se-apropie-de-porturile-romaniei-peste-170-de-atacuri-asupra-navelor-din-marea-neagra-si-marea-azov"
     }
    ],
    "img_tried": true,
@@ -10265,6 +10269,36 @@
    "img_checked": true
   },
   {
+   "id": "9411dc242d9e",
+   "lang": "ro",
+   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
+   "titles": {
+    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
+   },
+   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
+   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
+   "source": "BURSA",
+   "published": "2026-12-17T05:19:00Z",
+   "fetched": "2026-12-21T07:35:39Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "PS News",
+     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6cbbda294a1c",
    "lang": "en",
    "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
@@ -11253,28 +11287,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ee1b79a2fb23",
-   "lang": "bg",
-   "title": "Управляващите отхвърлиха законопроект за поразяване на дронове в Черно море",
-   "titles": {
-    "bg": "Управляващите отхвърлиха законопроект за поразяване на дронове в Черно море"
-   },
-   "summary": "Парламентарната комисия по отбрана не прие предложенията за използване на оръжие срещу дронове. Текстовете бяха внесени от \"Демократична България\" към промените в Закона за отбраната и въоръжените сили, съобщи БТА. Министърът на...",
-   "url": "https://www.dnevnik.bg/bulgaria/2026/12/16/4992655_upravliavashtite_othvurliha_zakonoproekt_za/?ref=rss",
-   "source": "Дневник",
-   "published": "2026-12-16T12:04:00Z",
-   "fetched": "2026-12-16T13:00:20Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4973676.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
