@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:52:13Z",
+ "updated": "2026-12-21T23:46:14Z",
  "items": [
   {
    "id": "d36d9cc166a7",
@@ -4768,6 +4768,10 @@
     {
      "source": "Anons.bg",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSmhtNXpUYk1ya2lENURNbHlncXhlZVVReEh1QXROSkY5VE9NdlpnSUZuSk5IN1ZFb3NoQW1Ld01jZDlNQkNYamZSUkE3ckFwT0h2ZnhCN01MMjduVmJZVk1ROFJSLU1uSlliY2tGeDBuTVJsT1JlVndUNlZLX3hZc0tWbGRGM3JYWnFCSkFVR0ZuVTVQSDdwUXFqaG5vSHZTWXJj?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWNzWE4yWlZMNjZaSTRSSmlUSk9icTc5SXBtN21pZ2pTbWw4SkFyWFZBdnF2WWRBQWdWN1BxSGVFZm1OX04xYVdfeFMwOHZWU0NSV0h1S0pNSlgzeFJhRVNzdkJyb1FmSm1sN3Fia3pqU3cwRmJWcUV3czNvQTYyS0dDcHNVRENGRnR1RzVoZ3hNUzFidG9mSDgzVmZPSXlCb2NjQkk2TnR5NTU3bjYzYUlTWGxpb3ZOdDBQRVMtdjc?oc=5"
     }
    ],
    "img_tried": true,
@@ -11336,27 +11340,30 @@
    "img_checked": true
   },
   {
-   "id": "6cbbda294a1c",
-   "lang": "en",
-   "title": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties",
+   "id": "9411dc242d9e",
+   "lang": "ro",
+   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
    "titles": {
-    "en": "Ukrainian President Volodymyr Zelenskyy Thanks PM Modi For India Visit Invitation; Discusses Black Sea Food Exports, Ukraine Conflict, Security Ties"
+    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
    },
-   "summary": "Ukrainian President Volodymyr Zelenskyy thanked PM Narendra Modi for inviting him to India after their meeting in Brussels. The two leaders discussed the Ukraine conflict, safe food exports through ...",
-   "url": "https://www.freepressjournal.in/world/ukrainian-president-volodymyr-zelenskyy-thanks-pm-modi-for-india-visit-invitation-discusses-black-sea-food-exports-ukraine-conflict-security-ties",
-   "source": "Free Press Journal",
-   "published": "2026-12-17T05:09:00Z",
-   "fetched": "2026-12-18T18:16:03Z",
-   "image": "https://media.assettype.com/freepressjournal/2026-12-17/hpj3mcci/Untitled-Design-2026-12-17T183739.678.jpg",
-   "fallback_image": "",
+   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
+   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
+   "source": "BURSA",
+   "published": "2026-12-17T05:19:00Z",
+   "fetched": "2026-12-21T23:42:44Z",
+   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
    "topics": [
-    "policy"
+    "policy",
+    "ports"
    ],
-   "places": [],
+   "places": [
+    "constanta"
+   ],
    "also": [
     {
-     "source": "The Independent",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5"
+     "source": "PS News",
+     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
     }
    ],
    "img_tried": true,
