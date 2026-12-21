@@ -5271,6 +5271,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-21T19:00:27Z",
+   "dir": "out",
+   "mmsi": "304183000",
+   "imo": "9302126",
+   "name": "RAINBOW",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-21T19:00:23Z",
+   "dir": "in",
+   "mmsi": "314936000",
+   "imo": "9406037",
+   "name": "NEW BORN",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
