@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:36:33Z",
+ "updated": "2026-12-21T11:48:12Z",
  "items": [
   {
    "id": "0b4bcf5e718a",
@@ -180,26 +180,31 @@
   {
    "id": "704e9c7f1d88",
    "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "title": "Romania blames Russian drones for three Black Sea ship strikes, captain missing",
    "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+    "en": "Romania blames Russian drones for three Black Sea ship strikes, captain missing"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEZ5UVdFejdzZUxQd3E2TlVfQm82bGtYd1hhSU9DOEg2eVdxYjdxdUNuNWZSdlhoODY0ZVJvQ1ZoQ0x5RTBkdWJfZjByT3RTOEhheDNSVU92bUZWNkl0amY3NFlZQlFHRnFoVjZGZW5EVmw4SmY4bktfUjRBXzdnbDY1b3Z6cjhBaXVxZ1c0MHF4S0ZCQkE?oc=5",
-   "source": "Latin Times",
+   "summary": "Romania’s president has blamed Russia for drone strikes on three cargo ships in and near Romanian waters in the western Black Sea. A Turkish captain was reported missing after fleeing a fire aboard ...",
+   "url": "https://www.msn.com/en-us/news/other/romania-blames-russian-drones-for-three-black-sea-ship-strikes-captain-missing/ar-AA2k2W7a",
+   "source": "Aerospace and Mechanical Insider on MSN",
    "published": "2026-12-21T02:59:45Z",
    "fetched": "2026-12-21T03:59:05Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "http://www.bing.com/th?id=ONUT.GUwzF4FPxz2JtdQNFt9wxg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.GUwzF4FPxz2JtdQNFt9wxg&pid=News",
    "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
-   "places": [
-    "crimea"
+   "places": [],
+   "also": [
+    {
+     "source": "Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEZ5UVdFejdzZUxQd3E2TlVfQm82bGtYd1hhSU9DOEg2eVdxYjdxdUNuNWZSdlhoODY0ZVJvQ1ZoQ0x5RTBkdWJfZjByT3RTOEhheDNSVU92bUZWNkl0amY3NFlZQlFHRnFoVjZGZW5EVmw4SmY4bktfUjRBXzdnbDY1b3Z6cjhBaXVxZ1c0MHF4S0ZCQkE?oc=5"
+    }
    ],
-   "also": [],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "ae759b212fa6",
@@ -989,6 +994,10 @@
     {
      "source": "Business Upturn",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZW5zcmw1bElubXUxYndHYUxMdEluZmlQSzVrelBJbzYwMXViYnoxZXFwZXRESmJYdmx6ZDB1Tml5SjdBRm1jcWE3bnZreVNqTkNNWC14Rk5yemFLdmZVV0dwcHFSMWVqd0xYRXBqQkZNTVNVVGV4RWVjRi1HdnlGNWdYZGw4UzEwZHVKdDlrZi1BajR4Z3luUjV2Q19pTC1zZEZZd29SUUtLYV8zSmxRaUJ6TDl3di1ISERDQXBOVTI?oc=5"
+    },
+    {
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVUzcGJUVEpfYl9pSmRHN3EyN194YTlJTWZfdi1jbERpQS1KeE90SV9rUmFjZXZDaHNUcDhPNUc4N21acFRxMDVmbk9JbEROaHdLQzZYV1p0eVpqeXBpbDcwZ0dCTW1ZTlJlYUx1V201OVh6cFZCWUFzeFpxRDkwYkd2TWo3eTNPOHlVcWVFd2JqZnlnOW1RZUxSdVFOSjJULUJ2M0ljNG1rN1hTX096UnF4eUpfZ1VyZGZN?oc=5"
     }
    ],
    "img_checked": true
