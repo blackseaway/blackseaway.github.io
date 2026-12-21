@@ -3,7 +3,7 @@ title: "Russia tells the UN that Romania can no longer claim the rights of a neu
 date: 2026-12-21
 summary: "In a letter to the UN dated 4 December, Russia names Romania and President Nicușor Dan and says it no longer considers itself bound to respect the rights of 'so-called' neutral states that arm Ukraine. Moscow publicised the letter on 18 December, the day drones hit three merchant ships in Romania's territorial sea. Bucharest has not replied publicly."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-21-romania-waters-strikes-map.jpg
+image: assets/uploads/2026-12-21-un-headquarters-new-york.jpg
 kind: analysis
 draft: false
 ---
@@ -12,6 +12,8 @@ Russia has told the United Nations that states giving military support to Ukrain
 The statement is in one of two documents that Russia's mission to the UN circulated as official documents of the Security Council and the General Assembly. The letter is dated 4 December 2026 and, according to Romanian media, signed by Russia's UN ambassador, Vasily Nebenzia. One document sets out Russia's position on the Black Sea. The other attacks what Moscow calls the unlawful maritime practices of European states: stopping, detaining and escorting Russian-linked ships ([Adevărul](https://adevarul.ro/politica/rusia-sustine-la-onu-ca-romania-nu-mai-poate-2580537.html); [OSN/RIA Novosti](https://www.osnmedia.ru/politika/mid-rf-pomogayushhie-ukraine-oruzhiem-strany-utratili-pravo-na-nejtralitet)).
 
 Russia's Foreign Ministry drew attention to the documents on the evening of **18 December**. That was the day drones hit the tanker ORIS SOFI and the cargo ships GMA SULTAN and QUEEN B II inside Romania's territorial sea off Sulina ([Izvestia](https://iz.ru/2222125/2026-12-18/rossiia-predstavila-v-oon-materialy-o-morskikh-praktikakh-evropeiskikh-stran); [Black Sea Way](/en/articles/gma-sultan-queen-b-ii-drones-sulina.html)). The next day President Nicușor Dan said the drones were Russian and had been launched from Crimea ([Black Sea Way](/en/articles/nicusor-dan-russian-drones-crimea-sulina.html)).
+
+![Map of merchant ships hit by drones off Romania and Bulgaria since October 2026, with an inset of the three ships hit off Sulina on 18 December inside Romania's territorial sea](/assets/uploads/2026-12-21-romania-waters-strikes-map.jpg)
 
 ## What the letter says about Romania
 
@@ -41,4 +43,4 @@ On 10 December, Vladimir Solovyov, a presenter on Russian state television's Ros
 
 As of 20 December neither Romania's Foreign Ministry nor the Presidential Administration had responded publicly to the Russian document ([Radio Clasic](https://www.clasicradio.ro/rusia-il-numeste-pe-nicusor-dan-intr-un-document-trimis-la-onu/)). Black Sea Way will update this report if they do.
 
-*Map: merchant ships hit by drones off Romania and Bulgaria since October 2026. Strike positions are approximate.*
+*Cover: United Nations Headquarters in New York, seen from Roosevelt Island. Photo: Neptuul / Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cropped. Map: Black Sea Way; strike positions are approximate.*
