@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21T15:07:57Z",
+ "updated": "2026-12-21T15:59:08Z",
  "items": [
+  {
+   "id": "e08a7f2bbfbe",
+   "lang": "ro",
+   "title": "Matthew Whitaker: SUA sunt alături de România după atacurile din Marea Neagră",
+   "titles": {
+    "ro": "Matthew Whitaker: SUA sunt alături de România după atacurile din Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3h3czBWNmZpd1dsUVA1ZDlJYTF4OVcxNzNQLUtoQ1V4SmJYalhlSWdYaThxVkIxck5wZFo5LXdrQV9KUFYxYUxUX25EVkFhQURhUWE3b0VKbmZ5ekdwUVBWUkYzZ2NqSmoyVkhzNlBqRUVDbngwdjBqMm1ZVWlBQWZlX3M0N2Y5ZVpMUFNQZEczVEdON2tCbWRGSmlQZ1czOXluRXhB?oc=5",
+   "source": "Cotidianul RO",
+   "published": "2026-12-21T15:43:30Z",
+   "fetched": "2026-12-21T15:55:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "1140b7da04b8",
    "lang": "en",
@@ -222,7 +243,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXlZQWJOT0I5YXU1S0hhVEREV2JhZXQtTWRnRVFBSWJSelNDdlhpcm1WaFdhZk96bWRlQnJocWZKOW4ySXRfTGpoMU1WaTVYMjk0aDFnd04xXzVrQnJQbWhCN3hkRjdYVC01aVd2cm4tNlg0aFlWUkYwTUFNV0ZwblowQ0JGSDd5dS1henllZGltSmZ2clloc3VRb0tVanllc09Za3ZxVU0tNWJVODlkNFR5VEZ5UlczQkFiRm5uUk92UkM2Nkhtag?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -437,23 +463,30 @@
   {
    "id": "3cfaf08528e3",
    "lang": "en",
-   "title": "Eight countries call for Black Sea ceasefire to restore grain exports.",
+   "title": "Leaders: Black Sea grain exports must be restored",
    "titles": {
-    "en": "Eight countries call for Black Sea ceasefire to restore grain exports."
+    "en": "Leaders: Black Sea grain exports must be restored"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEd6Q0JTSncxbV9aVk91R3RTNjh5bm5TLWdYSGtWTVdUNWM3b0J5aWtheVlNcnNzZFBJcm9oQ0RTek1rc29NbnJzeWxhNzZzSXlHU29DNUxobVpuODRxX0FGMk84ay1WS0s1SjJ5Wk5uajR0bXl5VDJ1ZzUxeHRZOWxfNFVIdHlpNDhmaV92QXDSAZgBQVVfeXFMTWx0ZlZ1QklVNHRGS3BrUU1DWUlzTHlxcFVtNHZmRmJaZ3pjS1BDTzhIeGs2LW1SZkM1VW9TUXhjQXZvTmVobjlsRnFCYWFhYXp6bUJ6em5iTzdEd3VmSmJxd3d4aVM0b241bHMyTnkxVkFZbGFnall2Wm96VzFKbHRoVHBiWkhMRE1tUGFJYTFZcEEtQldHWjI?oc=5",
-   "source": "Ukraine Business News",
+   "summary": "BERLIN, GERMANY — Foreign ministers of Germany, France, Italy, the United Kingdom, Egypt, Pakistan, Saudi Arabia and Turkey on Dec. 18 issued a joint statement calling for an immediate Black Sea ...",
+   "url": "https://www.world-grain.com/articles/23585-leaders-black-sea-grain-exports-must-be-restored",
+   "source": "World Grain",
    "published": "2026-12-20T23:05:36Z",
    "fetched": "2026-12-21T01:34:41Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "https://www.world-grain.com/ext/resources/2022/10/26/Black-Sea-Map_AdobeStock_162260379_E.jpg?height=635&t=1698089258&width=1200",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FusYRMdYtwEBM1M7dMyXtQ&pid=News",
    "topics": [
+    "policy",
     "grain"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
+   "also": [
+    {
+     "source": "Ukraine Business News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEd6Q0JTSncxbV9aVk91R3RTNjh5bm5TLWdYSGtWTVdUNWM3b0J5aWtheVlNcnNzZFBJcm9oQ0RTek1rc29NbnJzeWxhNzZzSXlHU29DNUxobVpuODRxX0FGMk84ay1WS0s1SjJ5Wk5uajR0bXl5VDJ1ZzUxeHRZOWxfNFVIdHlpNDhmaV92QXDSAZgBQVVfeXFMTWx0ZlZ1QklVNHRGS3BrUU1DWUlzTHlxcFVtNHZmRmJaZ3pjS1BDTzhIeGs2LW1SZkM1VW9TUXhjQXZvTmVobjlsRnFCYWFhYXp6bUJ6em5iTzdEd3VmSmJxd3d4aVM0b241bHMyTnkxVkFZbGFnall2Wm96VzFKbHRoVHBiWkhMRE1tUGFJYTFZcEEtQldHWjI?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "75f32d4bb45d",
@@ -7829,6 +7862,28 @@
    "img_checked": true
   },
   {
+   "id": "74a7ffc29b7d",
+   "lang": "en",
+   "title": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026",
+   "titles": {
+    "en": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVphcWt4bXBZQnJWQzVPcW9XdUxCN0pib2Uzbk1WdHVWUGNPOWJCR0V3OTJucmtyUXI2elZzOFljTUVrRXBQU1J0cE5IVWxGZ2REWHZCbHZ4TWZqbHhVTF82TDl2RldSSWhhQk9XZXlMdHhoMXVHc1JYU0syNmhqWUFhMjVadVo2SjZRb3Q3eHJhMkljdlp6OEdOZHkwUQ?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-18T07:37:18Z",
+   "fetched": "2026-12-21T15:55:00Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "4f8fd31c44f1",
    "lang": "en",
    "title": "Drone hits tanker ORIS SOFI off Sulina, master missing",
@@ -11299,52 +11354,6 @@
      "url": "https://www.cotidianul.ro/kremlinul-sugereaza-ca-armistitiile-de-sarbatori-din-ucraina-nu-vizeaza-si-marea-neagra/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "693876f814dd",
-   "lang": "bg",
-   "title": "Русия и Украйна продължават атаките срещу кораби в Черно море - Maritime.bg",
-   "titles": {
-    "bg": "Русия и Украйна продължават атаките срещу кораби в Черно море - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yVTVEdmxUUnl2RWNXVDV2bE16U3MwUnhobnhfT3p6aGpYdmo3dHhQWV95bjl6UC1PMmp2dGpJeWI0U0FqS2c?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-16T20:36:33Z",
-   "fetched": "2026-12-16T20:49:27Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2548309155fb",
-   "lang": "en",
-   "title": "Germany calls for tighter control over Russia’s shadow fleet — Der Spiegel",
-   "titles": {
-    "en": "Germany calls for tighter control over Russia’s shadow fleet — Der Spiegel"
-   },
-   "summary": "The Union and SPD parliamentary groups in Germany called for stricter government oversight of Russian oil tankers in the Baltic Sea.",
-   "url": "https://ua.news/en/dovkolo-svitu/u-nimechchini-zaklikali-posiliti-kontrol-za-tinovim-flotom-rf-der-spiegel",
-   "source": "UA.NEWS",
-   "published": "2026-12-16T20:33:00Z",
-   "fetched": "2026-12-17T16:50:30Z",
-   "image": "https://cdn-cabinet.ua.news/uploads/images/germany_calls_for_tighter_control_of_rus_1797525213250.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-G5AefDKSD_vfaVpzTVgxQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
