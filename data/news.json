@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:02:28Z",
+ "updated": "2026-12-21T15:07:57Z",
  "items": [
   {
    "id": "1140b7da04b8",
@@ -1085,6 +1085,27 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "12d01b139eae",
+   "lang": "en",
+   "title": "Test First, Insure Later: Protecting Black Sea Shipping​",
+   "titles": {
+    "en": "Test First, Insure Later: Protecting Black Sea Shipping​"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVRMUlRMHRPUTh3UFFpOXJpRGdPOW92NDNKdnhRakNJLW90dGgyX2FNNU5nZUdnVF9qMGRPUGVKWW5aMjJ5MmlxQk9yUFJJbUJfLUt6Z1NzSzlPQlJkQ0E4MW9vYzJGYk5oV21yZUxKRHFxLXo3cnMyTm55bE9xOVZDSHdBMVBqUnd5V0N1NUtTM3IzQ0tkeUFDS2lHT0UtZWo4eld2Wkg?oc=5",
+   "source": "Center for Maritime Strategy",
+   "published": "2026-12-20T08:00:00Z",
+   "fetched": "2026-12-21T15:04:18Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -11323,29 +11344,6 @@
    "places": [
     "baltic"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d41d81cf1abe",
-   "lang": "ro",
-   "title": "Răsturnare de situație privind armistițiul anunțat de Rusia. Kremlinul spune acum că va cuprinde și Marea Neagră, cu o condiție pentru Ucraina",
-   "titles": {
-    "ro": "Răsturnare de situație privind armistițiul anunțat de Rusia. Kremlinul spune acum că va cuprinde și Marea Neagră, cu o condiție pentru Ucraina"
-   },
-   "summary": "Armistițiile temporare din perioada Crăciunului și a Anului Nou vor include și Marea Neagră dacă Ucraina nu efectuează niciun atac acolo, a declarat joi ...",
-   "url": "https://hotnews.ro/rasturnare-de-situatie-privind-armistitiul-anuntat-de-rusia-kremlinul-spune-acum-ca-va-cuprinde-si-marea-neagra-cu-o-conditie-pentru-ucraina-2435502",
-   "source": "HotNews.ro",
-   "published": "2026-12-16T20:29:00Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1159086579.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uF79l94qAbXOljgNueASUQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
