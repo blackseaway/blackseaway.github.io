@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:58:11Z",
+ "updated": "2026-12-21T17:54:30Z",
  "items": [
   {
    "id": "2a73b84d4900",
@@ -22,6 +22,30 @@
    ],
    "places": [
     "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6951ed995d27",
+   "lang": "ro",
+   "title": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor…",
+   "titles": {
+    "ro": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor…"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkt2VFJTZjI0eDZ6VkxpMU9sWjc0N3ktcl9rOURJV3VDNGJWNEhhTEFaQjE2eVA0bWhtbjJheXhacktYdDQ0LXBSRkxnclVLVlM2OHJNQW0zeDhDeVhMOGc5ZEpHdFRpRll0eEpUTENUMDlDVHM4eDE0SGFHVUZNOVViU0NieE9CbmFHQXRadkpmanlKSERtZ0owM25DS2xkWTF6clIyR2rSAa4BQVVfeXFMTkR4elYxU2ZON2NidWFaTEhOa0hXclR1OGpnbFdyYzRKeDlLYUtiTTI2b24wQXZ6aW5OUjkyRXhrbjJ1TFJSNEhKYU1oUE5Gcm5razZwTWotSjRZaW16bkNOQ2dqUU5FNGowVHd0MVlwYXc2b2pEdFVtQTEzU0Z4cFVnaWtiSld5anhzT2JJclpSdlAyTm9qRHpRR3VNQ0U3QVo5d1ZzQ250WXBmMTNR?oc=5",
+   "source": "Gândul",
+   "published": "2026-12-21T15:54:00Z",
+   "fetched": "2026-12-21T17:49:34Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
    ],
    "also": [],
    "img_checked": true
@@ -224,6 +248,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c829c28e4412",
+   "lang": "en",
+   "title": "The European Union will allocate additional funds to the Black Sea Maritime Safety Centre",
+   "titles": {
+    "en": "The European Union will allocate additional funds to the Black Sea Maritime Safety Centre"
+   },
+   "summary": "The funding will strengthen search-and-rescue capabilities off the coasts of Romania and Bulgaria following attacks on three commercial vessels near Romania.",
+   "url": "https://logos-pres.md/en/news/the-european-union-will-allocate-additional-funds-to-the-black-sea-maritime-safety-centre/",
+   "source": "logos-pres",
+   "published": "2026-12-21T09:15:00Z",
+   "fetched": "2026-12-21T17:49:34Z",
+   "image": "https://logos-pres.md/wp-content/uploads/2026/08/ursula-fon-der-lyajen.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ar5a2fEyMDLP03pF8H3yWA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -538,6 +586,29 @@
    "img_checked": true
   },
   {
+   "id": "7b8bcf116493",
+   "lang": "ro",
+   "title": "NATO, după atacurile din Marea Neagră. Poate invoca România articolul 5? Ce prevede articolul 6 al Tratatului",
+   "titles": {
+    "ro": "NATO, după atacurile din Marea Neagră. Poate invoca România articolul 5? Ce prevede articolul 6 al Tratatului"
+   },
+   "summary": "NATO a reacționat după atacurile din Marea Neagră. În ce condiții poate România invoca articolul 5 și ce prevede articolul 6 al Tratatului.",
+   "url": "https://oficiuldestiri.ro/nato-dupa-atacurile-din-marea-neagra-poate-invoca-romania-articolul-5-ce-prevede-articolul-6-al-tratatului",
+   "source": "Oficiul de Știri",
+   "published": "2026-12-20T20:56:00Z",
+   "fetched": "2026-12-21T17:49:34Z",
+   "image": "https://www.bing.com/th?id=ONUT.gpG1T2-NKEdPBBe-iHMNtQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.gpG1T2-NKEdPBBe-iHMNtQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "704e9c7f1d88",
    "lang": "en",
    "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
@@ -830,7 +901,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11279,82 +11355,6 @@
     {
      "source": "24 Часа",
      "url": "https://www.24chasa.bg/mezhdunarodni/article/24119933"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "dfe95cc6d8be",
-   "lang": "ro",
-   "title": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei",
-   "titles": {
-    "ro": "Portul Sulina va putea primi nave maritime de până la 35.000 tdw. Investiție de aproape 144 de milioane de lei"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEIyZ3pOV3NTbThQdS1md3JoN0ZRUHZHZGRMSGlVXy1FWG9zcXYyTHdFWkRnb3R6WldtVGhVZWZtNkNYckhrekRISTFTSHQzeUpzdlNNNHloQTczeWI3V3gxcDFTU2d5ejdLcW1TVUpINE9FNTMzQ3RPWG5MVGMzc05MMFhsZEFxX0dQZXV6alJibnY2RHM1ZkFIZTdIVlhzTVp1RVZfWjVTVnpLTUtWdHdPdW05NUFSR1RyNnNHY3FPUGl4UjdRZk1ob2RHTzlPaFhBMA?oc=5",
-   "source": "Atac de Constanta",
-   "published": "2026-12-16T21:20:02Z",
-   "fetched": "2026-12-16T21:46:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "bf2a4a15d68c",
-   "lang": "bg",
-   "title": "site.btaРуското корабоплаване в Балтийско море може да бъде забавено, ако враждебните действия на ...",
-   "titles": {
-    "bg": "site.btaРуското корабоплаване в Балтийско море може да бъде забавено, ако враждебните действия на ..."
-   },
-   "summary": "Европейските държави биха могли да предприемат мерки за забавяне на руското корабоплаване в Балтийско море, ако Москва продължи с враждебните действия като саботажи, заяви естонският министър на вътре ...",
-   "url": "https://www.bta.bg/bg/news/world/1269783-ruskoto-koraboplavane-v-baltiysko-more-mozhe-da-bade-zabaveno-ako-vrazhdebnite-",
-   "source": "БТА",
-   "published": "2026-12-16T21:03:00Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://www.bing.com/th?id=ONUT.DBj4XyGOFRssUS5zi8MRFg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.DBj4XyGOFRssUS5zi8MRFg&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "06dd801441ab",
-   "lang": "ro",
-   "title": "Marea Neagră ar putea fi ținta unor noi atacuri rusești de Crăciun și Revelion. Kremlinul a anunțat că armistițiul de sărbători dintre Rusia și Ucraina „nu se va ...",
-   "titles": {
-    "ro": "Marea Neagră ar putea fi ținta unor noi atacuri rusești de Crăciun și Revelion. Kremlinul a anunțat că armistițiul de sărbători dintre Rusia și Ucraina „nu se va ..."
-   },
-   "summary": "Marea Neagră ar putea fi ținta unor noi atacuri rusești de sărbători. Armistițiul dintre Rusia și Ucraina nu se va aplica în Marea Neagră, spune Kremlinul ...",
-   "url": "https://alephnews.ro/guvern/marea-neagra-ar-putea-fi-tinta-unor-noi-atacuri-rusesti-de-craciun-si-revelion-kremlinul-armistitiul-de-sarbatori-dintre-rusia-si-ucraina-nu-se-va-aplica-in-marea-neagra/",
-   "source": "Aleph News",
-   "published": "2026-12-16T20:57:00Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://media.alephnews.ro/2026/12/atac.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Cc1yQOeZmMDqioVtqOlG1Q&pid=News",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Cotidianul",
-     "url": "https://www.cotidianul.ro/kremlinul-sugereaza-ca-armistitiile-de-sarbatori-din-ucraina-nu-vizeaza-si-marea-neagra/"
     }
    ],
    "img_tried": true,
