@@ -80,7 +80,9 @@ def load_posts(cfg: dict) -> list[dict]:
                 "image": meta.get("image"), "minutes": max(1, round(words / 220)), "versions": {},
                 "kind": meta.get("kind", "analysis"),
                 "modified": str(meta.get("updated") or date) + "T08:00:00Z",
-                "pinned": bool(pin_until and pin_until >= dt.date.today())}
+                "pinned": bool(pin_until and pin_until >= dt.date.today()),
+                # `home: false` keeps a short note off the home page (it stays in the article list, feeds and search)
+                "home": meta.get("home", True) is not False}
         digest = hashlib.sha1(json.dumps(base, sort_keys=True).encode()).hexdigest()[:16]
         for lang in langs:
             if lang == src_lang:
@@ -604,10 +606,10 @@ def build():
             feat = [lead] + [i for i in feat if i is not lead]
         hl = {"featured": feat, "sections": [], "latest": cut[5:14]}
         view = lambda lst: [news_view(i, lang) for i in lst]  # noqa: E731
-        pinned = next((p for p in posts if p["pinned"] and p.get("image")), None)
+        pinned = next((p for p in posts if p["pinned"] and p.get("image") and p["home"]), None)
         render("home.html", "index.html", lang, news=cut_v[:24], pinned=pinned, pin_ext=pin_ext,
                featured=view(hl["featured"]), latest=view(hl["latest"]),
-               sections=[{"key": sct["key"], "items": view(sct["items"])} for sct in hl["sections"]], posts=posts[:8],
+               sections=[{"key": sct["key"], "items": view(sct["items"])} for sct in hl["sections"]], posts=[p for p in posts if p["home"]][:8],
                indicators=[indicator_view(i, lang) for i in indicators][:4], stats=stats,
                ports=[dict(p, latest=[news_view(i, lang) for i in p["latest"]]) for p in ports],
                counters=counters, safety=safety, weather=weather, hubs=hubs, **common_ctx)
