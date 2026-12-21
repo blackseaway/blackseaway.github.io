@@ -6,7 +6,7 @@ summary: "Two years after the Volgoneft tankers broke apart in the Kerch Strait,
 author: Ēriks Ozols, blogger, cargo inspector
 image: assets/uploads/2026-12-22-volgoneft-212-tanker.jpg
 kind: analysis
-draft: true
+draft: false
 ---
 *Opinion. The views expressed are the author's own.*
 
