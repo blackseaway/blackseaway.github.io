@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:02:51Z",
+ "updated": "2026-12-22T11:15:07Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -574,7 +574,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "mlive",
+     "url": "https://mlive.md/2026/12/carbunele-a-ajuns-la-12-mii-de-lei-tona-ministerul-energiei-invoca-razboiul-din-marea-neagra/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
