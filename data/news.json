@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:12:48Z",
+ "updated": "2026-12-22T07:18:11Z",
  "items": [
   {
    "id": "80245094f894",
@@ -11042,6 +11042,28 @@
    "img_checked": true
   },
   {
+   "id": "1772f1a5a7cc",
+   "lang": "bg",
+   "title": "Още един повреден от дрон кораб заседна на турския бряг на Черно море ВИДЕО",
+   "titles": {
+    "bg": "Още един повреден от дрон кораб заседна на турския бряг на Черно море ВИДЕО"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUhOMTJSeVdVWFJ0dFhvd3ZpdXVMNFdsN1Z2X0tUZmZQcGVyaElSc1djMnBRMHh2ek5GREJ3S1l5WVNwcWRzcjBjeVVZbTVLXzVMSm1GU0FyOEdBWWJkU1c3dVVDZ25GNm04ZTZjY2pMeUp4eFktczJ3S3BJUEd2TGNGWjlUUFIwcGNtVXFSR0lrUVMtcXp5dEstcWtLbVlJUzVVUll0azDSAa4BQVVfeXFMTzhVNXZ4SGtJZGswWGpZdnVaX3Y2ekpKS2NveG0ycVN3TXI4b0V4MnVTb3lTUmR3R0hNLXcwWElwRXBZUDBDNGluSXE0TUp1MHFRMHo5YzBQakhiZzRCUUpvQmU3c3RkYWdySXRjYjRVZDB3bGRVOWZzWDJrcFVTeWo4bFFwMjRwWnM2RFgydm9JZ2VudjZnVjkxRUNuRl9EZ3NFeVlJbVYwU1I4UXVR?oc=5",
+   "source": "marica.bg",
+   "published": "2026-12-17T14:45:00Z",
+   "fetched": "2026-12-22T07:14:43Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "1e3338b2a057",
    "lang": "en",
    "title": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea",
@@ -11355,30 +11377,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7bf06d2c8a43",
-   "lang": "bg",
-   "title": "Пшеницата се стабилизира след съобщение за празнично примирие и в Черно море",
-   "titles": {
-    "bg": "Пшеницата се стабилизира след съобщение за празнично примирие и в Черно море"
-   },
-   "summary": "Цената на пшеницата в Чикаго остана близо до най-ниските си стойности от февруари, след като Русия обяви, че временните празнични примирия ще обхванат и Черно море, ако Киев се въздържа от удари. Това ...",
-   "url": "https://www.bloombergtv.bg/a/2-novini/168416-pshenitsata-se-stabilizira-sled-saobshtenie-za-praznichno-primirie-i-v-cherno-more",
-   "source": "Bloomberg TV Bulgaria",
-   "published": "2026-12-17T10:19:00Z",
-   "fetched": "2026-12-18T07:06:04Z",
-   "image": "https://www.bloombergtv.bg/media/files/resized/article/1280x720/d0c/3d09dc71dd72169fce0f797976a64d0c-409281471.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2ivvDaP60TJz19GZ8zewvQ&pid=News",
-   "topics": [
-    "attacks",
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
