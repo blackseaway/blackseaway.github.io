@@ -5640,6 +5640,19 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-22T20:54:40Z",
+   "dir": "out",
+   "mmsi": "273216620",
+   "imo": "9889198",
+   "name": "ALEKSANDR SOKOLOV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
