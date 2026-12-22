@@ -1,7 +1,7 @@
 ---
 title: "\"A gap the width of the Gulf of Finland\": who would pay if a shadow-fleet tanker spilled oil off Estonia"
 date: 2026-12-21
-summary: "Former Estonian MP and Estonian Fund for Nature expert Aleksei Lotman told Black Sea Way that a large spill from an old, poorly insured tanker could be anything from bad to disastrous for Estonia's north coast, and that it is unclear whether anyone could be made to pay. The EU, he said, should close the loopholes the shadow fleet exploits and then enforce the law."
+summary: "Biologist and Estonian Fund for Nature expert Aleksei Lotman told Black Sea Way that a large spill from an old, poorly insured tanker could be anything from bad to disastrous for Estonia's north coast, and that it is unclear whether anyone could be made to pay. The EU, he said, should close the loopholes the shadow fleet exploits and then enforce the law."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-16-helcom-brisk-map.jpg
 kind: analysis
@@ -33,7 +33,7 @@ The gap is wider still if a spill is caused by war. Under the 1992 Civil Liabili
 
 ## What Estonia and the EU should do
 
-Asked, as a former member of the Riigikogu, which legal or political steps he would most like Estonia to take, Lotman said Estonia keeps the issue on the EU agenda, "but it could always be better". The EU, he said, "should close all the legal loopholes that shadow fleet is currently exploiting and then enforce the legislation."
+Asked which legal or political steps he would most like Estonia to take, Lotman said Estonia keeps the issue on the EU agenda, "but it could always be better". The EU, he said, "should close all the legal loopholes that shadow fleet is currently exploiting and then enforce the legislation."
 
 On 15 December EU ministers called on the Union and its member states to use all instruments to close the loopholes the shadow fleet exploits, but named no specific measures or deadlines ([Black Sea Way](/en/articles/eu-shadow-fleet-loopholes-gulf-of-finland.html)).
 
