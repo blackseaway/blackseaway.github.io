@@ -5412,6 +5412,19 @@
    "name": "JOHANN ESSBERGER",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-22T08:54:39Z",
+   "dir": "out",
+   "mmsi": "511101602",
+   "imo": "9327463",
+   "name": "DOLUNAY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

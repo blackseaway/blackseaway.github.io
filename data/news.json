@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:47:45Z",
+ "updated": "2026-12-22T08:54:18Z",
  "items": [
   {
    "id": "e0d5bbdf596a",
@@ -17,6 +17,27 @@
    "fallback_image": "",
    "topics": [
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1177beb90eac",
+   "lang": "bg",
+   "title": "САЩ потвърдиха подкрепата си за Румъния след атаките срещу кораби в Черно море",
+   "titles": {
+    "bg": "САЩ потвърдиха подкрепата си за Румъния след атаките срещу кораби в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczcxU2FobEtUeFlFNXgzd2c5bnpvY2J3NTdCVmtGVzBSTFgtX25aZGs0X1dBUDYzaWV4LWl5YlR6MV9wMmxpcVVHaUstNGRpeVl6MFBjNVFYXzFHcmZKTUhfOXQtZlR1elpET05NOWhCWExZNTR3b2pWZTNfUTdNbXFzNkx6OGRQdU5pNGpuUjN2bVl2cUVSck1jQkxWZ1plR3BaWmx6djJSbmNMVkhoVURxSkxLaE9UX2pHUm9IWDQ?oc=5",
+   "source": "БТА",
+   "published": "2026-12-22T08:23:32Z",
+   "fetched": "2026-12-22T08:49:54Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -825,6 +846,10 @@
     {
      "source": "ClashReport",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVnJqSHZmWXJqcWJzekZVdTU2ZXZpY1RONzV0Ym1VZkozaUdkWlNkRzdILXIwQWM5TnltU2R5TFQzeHltd2kzTnU1eTFZTHNQdWdidHluV3FHQzBjNDB1amFvck1fWHhDX0JyR1lPdWxpdEhlTnBjOEZnMGlQMlM0YkljLWdzOUtDc1hnRDlmRmFOLXFaamxkRllVakZwaDVZbFYyXzJNNmJ3TjRZRjRBODBIWkZmdGhtSGlKbDE1c3ZKZw?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/nato-allies-deploy-anti-drone-011800013.html"
     }
    ],
    "img_tried": true,
@@ -11322,33 +11347,6 @@
      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cda5281a27da",
-   "lang": "en",
-   "title": "Estonia warns Russia of risk of shipping shutdown",
-   "titles": {
-    "en": "Estonia warns Russia of risk of shipping shutdown"
-   },
-   "summary": "Tallinn said that in the event of a Russian attack on an EU or NATO member state, the Baltic Sea and the Gulf of Finland could be closed to Russian ships ...",
-   "url": "https://fakti.bg/en/world/1112412-estonia-warns-russia-of-risk-of-shipping-shutdown",
-   "source": "Fakti.bg",
-   "published": "2026-12-17T11:55:00Z",
-   "fetched": "2026-12-21T19:50:42Z",
-   "image": "https://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Ihbk1dEN6MxhIRXQU4lu_g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "gulf-of-finland",
-    "baltic"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
