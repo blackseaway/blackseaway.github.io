@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:01:42Z",
+ "updated": "2026-12-22T15:08:05Z",
  "items": [
   {
    "id": "ace48d3f05e0",
@@ -757,7 +757,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Observator News",
+     "url": "https://observatornews.ro/extern/ue-pregateste-un-protocol-de-urgenta-si-grabeste-infiintarea-hubului-de-securitate-la-marea-neagra-676471.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -809,7 +814,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "taralej",
+     "url": "https://taralej.bg/balkani/es-privetstva-gotovnostta-na-kitay-da-pomogne-za-sigurnostta-v-cherno-more"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -8385,6 +8395,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T15:04:25Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -9535,6 +9569,31 @@
    "img_checked": true
   },
   {
+   "id": "d1a799582350",
+   "lang": "en",
+   "title": "Moscow reports strike on a vessel and substation in Ukraine",
+   "titles": {
+    "en": "Moscow reports strike on a vessel and substation in Ukraine"
+   },
+   "summary": "The Russian military claims that a dry cargo vessel southeast of Odesa and a substation near Lutsk were hit. There is no independent confirmation of the data ...",
+   "url": "https://fakti.bg/en/world/1112743-moscow-reports-strike-on-a-vessel-and-substation-in-ukraine",
+   "source": "Fakti.bg",
+   "published": "2026-12-18T10:30:00Z",
+   "fetched": "2026-12-22T15:04:25Z",
+   "image": "https://www.bing.com/th?id=ONUT.c8VujBa9Mo-MI-xKg3u-Hw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.c8VujBa9Mo-MI-xKg3u-Hw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6a54db02a4d1",
    "lang": "ro",
    "title": "Misiuni ARSVOM, în Marea Neagră: Două nave comerciale au cerut ajutor, în zona Barei Sulina | VIDEO",
@@ -9673,6 +9732,29 @@
      "url": "https://www.24chasa.bg/mezhdunarodni/article/24132126"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9305d59cabb1",
+   "lang": "bg",
+   "title": "site.btaГермания е домакин на среща на европейски и регионални сили за обсъждане на морската ...",
+   "titles": {
+    "bg": "site.btaГермания е домакин на среща на европейски и регионални сили за обсъждане на морската ..."
+   },
+   "summary": "Германският външен министър Йохан Вадефул ще бъде днес домакин на среща за обсъждане на свободата на корабоплаване и защитата на морските търговски маршрути в Близкия изток и Черно море, след като обв ...",
+   "url": "https://www.bta.bg/bg/news/world/1270237-germaniya-e-domakin-na-sreshta-na-evropeyski-i-regionalni-sili-za-obsazhdane-na-",
+   "source": "БТА",
+   "published": "2026-12-18T09:04:00Z",
+   "fetched": "2026-12-22T15:04:25Z",
+   "image": "https://www.bing.com/th?id=ONUT.FTaJEVmBZi2rctrJPC2Jgw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FTaJEVmBZi2rctrJPC2Jgw&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -10572,6 +10654,10 @@
     {
      "source": "atacdeconstanta",
      "url": "https://atacdeconstanta.com/trei-nave-lovite-de-drone-in-zona-sulina-aproape-noua-ore-de-interventii-pentru-echipajul-sar-apollo/"
+    },
+    {
+     "source": "Ziarul de Vrancea",
+     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNQ3hhMWF0Y3BUR2Vrb3B3b3pGS2Q5Q2pBUEtQMXhtOG8yWEVSSXZLcmc4Qzl3ZW9kMDhXQVp6NWdoWTJ6WklVcXBtbXJhQUpNTGtVN0ZxRXlfeGpwaGFnSFV1LThKbnd0b2loNE4xMG9iMlc1S2FNekpGczZBSF9lTVJ3UVd4YXd0bHRqZUxHeENvQy1zeldQdnl1WnNLTDRDZDk2NUUxdFNsQkR6bFFWVGwyb1VZNV9NLV9uWHRQcTV4QkJ0WkdDOURfQi05M2ZSMEdmUVFteDMwWUZJWGlsTXR3Y0c2TVk2Q040ZkhRbEtrdkpHUEpBSVRRaWsxQXJiaHY2V1JFLWg1X251T1Z3aVpzYnJJV1hZWFdpNXRjWnpseVlDSmxHYTc5ZVBPYXc2bzBMSlR3N2xvWUplaFdCdkNNSEJ3amNEZE5tN19SdHAyRkVxUFluNUVlajN6X2o2SXVTOVFvUlRaeVgybUJrY282SEladXJzVkRkYTRYVFc3dEF1NnNRZEp2THl1Rm14ZHlxX2xGOGdCUWQwa1FwVnhLZ2tvWmctc0l2ZFZyV0c?oc=5"
     }
    ],
    "img_tried": true,
@@ -11130,78 +11216,6 @@
      "url": "https://www.topnovini.com/story/172902115"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ae2b3dd67298",
-   "lang": "en",
-   "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
-   "titles": {
-    "en": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR0dJRVlFdE91Uk1TeEhGa1IwSG1PaFcwM2lXUHZ2bjVOUkVKeld1am1lU3F0ZFVmcVcwazBzZE5WSXI0OWhpYkFoWU5jb2JiYlB2TTJCV29NSzNGWExfdnRib1hKTFdIVFVKSGpMTGlmY3VCb3lhUUxlODVHU3VGY1hqdEdSbU1SSE5Bbmwza2JVd1lmZEVCTGZMMWo1ak5Ca0pPUXJPUWF2TWg5S1pFZm5WZGRYQQ?oc=5",
-   "source": "TWZ",
-   "published": "2026-12-17T20:54:55Z",
-   "fetched": "2026-12-17T21:45:56Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "mines"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c8414786b41f",
-   "lang": "ro",
-   "title": "Gabriel Oprea propune un scut integrat de apărare antiaeriană și maritimă la Marea Neagră: „Securitatea națională începe cu prevenția”",
-   "titles": {
-    "ro": "Gabriel Oprea propune un scut integrat de apărare antiaeriană și maritimă la Marea Neagră: „Securitatea națională începe cu prevenția”"
-   },
-   "summary": "Gabriel Oprea propune în CSAT un scut integrat de apărare aeriană și maritimă la Marea Neagră, după incidentele cu drone și incendiul petrolierului din apropiere de Sulina.",
-   "url": "https://www.realitatea.net/stiri/politica/gabriel-oprea-propune-un-scut-integrat-de-aparare-antiaeriana-si-maritima-la-marea-neagra-securitatea-nationala-incepe-cu-preventia-dpujsl",
-   "source": "Realitatea.NET",
-   "published": "2026-12-17T20:43:00Z",
-   "fetched": "2026-12-18T17:42:35Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/08/gabriel-oprea-umpmveu-uxzsoH.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VUzYZd_24TMzkGL51U8xtQ&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "02472b4b9066",
-   "lang": "bg",
-   "title": "Москва съобщи за удар по кораб и подстанция в Украйна",
-   "titles": {
-    "bg": "Москва съобщи за удар по кораб и подстанция в Украйна"
-   },
-   "summary": "Руското военно ведомство твърди, че е поразен сухотоварен кораб югоизточно от Одеса и подстанция край Луцк. Независимо потвърждение на данните няма ...",
-   "url": "https://fakti.bg/world/1112743-moskva-saobshti-za-udar-po-korab-i-podstancia-v-ukraina",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-17T20:31:00Z",
-   "fetched": "2026-12-18T16:44:11Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/d8b/moskva-saobshti-za-udar-po-korab-i-podstancia-v-ukraina-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.LkYxcgter7-3QQd9NeqviA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
