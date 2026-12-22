@@ -27,6 +27,7 @@ from common import CONFIG, CONTENT, DATA, ROOT, iso, load_json, not_yet_publishe
 OUT = ROOT / "_site"
 POST_TR_FILE = DATA / "post_translations.json"
 OFFLINE = "--offline" in sys.argv
+POST_TIMES_FILE = DATA / "post_times.json"  # when each post first went online: orders the posts of one day
 
 
 # ---------------------------------------------------------------- content
@@ -55,6 +56,8 @@ def load_posts(cfg: dict) -> list[dict]:
         else:
             originals.append(f)
     tr_cache = load_json(POST_TR_FILE, {}) or {}
+    times = load_json(POST_TIMES_FILE, {}) or {}
+    times_before = dict(times)
     translator = None
     core = set(cfg.get("core_languages") or langs)
     extra_days = int(cfg["news"].get("extra_translate_post_days", 21))
@@ -87,6 +90,7 @@ def load_posts(cfg: dict) -> list[dict]:
         # picture for the section page: the cover, else the first picture (or video poster) inside the article
         inner = re.search(r'(?:<img[^>]*?\ssrc|<video[^>]*?\sposter)="/?((?:assets|media)/[^"]+)"', base["html"])
         post["card_image"] = post["image"] or (inner.group(1) if inner else None)
+        post["online_at"] = times.setdefault(slug, iso(now_utc()))
         digest = hashlib.sha1(json.dumps(base, sort_keys=True).encode()).hexdigest()[:16]
         for lang in langs:
             if lang == src_lang:
@@ -122,7 +126,9 @@ def load_posts(cfg: dict) -> list[dict]:
     if translator is not None:
         translator.save()
         save_json(POST_TR_FILE, tr_cache)
-    posts.sort(key=lambda p: p["date"], reverse=True)
+    if times != times_before and not OFFLINE:
+        save_json(POST_TIMES_FILE, times)
+    posts.sort(key=lambda p: (p["date"], p["online_at"]), reverse=True)  # newest first, also within one day
     return posts
 
 

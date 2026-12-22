@@ -46,7 +46,7 @@
 {% set href = url(lang ~ '/articles/' ~ p.slug ~ '.html') %}
 <article class="post-card">
   <a class="story-img" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ url(p.card_image or 'assets/logo-wide.jpg') }}" alt="" loading="lazy" decoding="async"></a>
-  <span class="kicker">{% if p.kind == 'news' %}{{ t.nav_news }} · {% endif %}{{ p.date|date(lang) }}</span>
+  <div class="card-date"><time datetime="{{ p.date }}">{{ p.date|date(lang) }}</time>{% if p.kind == 'news' %} · {{ t.nav_news }}{% endif %}</div>
   <h3><a href="{{ href }}" lang="{{ p.lang if v.untranslated else lang }}">{{ v.title }}</a></h3>
   {% if v.summary %}<p lang="{{ p.lang if v.untranslated else lang }}">{{ v.summary }}</p>{% endif %}
   <div class="meta">{{ p.author }} · {{ p.minutes }} {{ t.minutes_read }}</div>
