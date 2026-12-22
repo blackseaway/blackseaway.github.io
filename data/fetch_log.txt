@@ -1,24 +1,24 @@
-[fetch]  63/ 79 kept  Google News en
-[fetch]  18/ 33 kept  Google News en
-[fetch]  14/ 23 kept  Google News en
-[fetch]  11/ 22 kept  Google News en
+[fetch]  64/ 80 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20war%20risk%20insurance%20when%3A7: HTTP Error 429: Too Many Requests
+[fetch] FAIL https://news.google.com/rss/search?q=%22Black%20Sea%22%20corridor%20vessels%20when%3A7d&hl: HTTP Error 429: Too Many Requests
+[fetch]  11/ 23 kept  Google News en
 [fetch]  34/ 56 kept  Google News en
-[fetch]  29/ 54 kept  Google News en
+[fetch]  29/ 55 kept  Google News en
 [fetch]  72/100 kept  Google News en
-[fetch]  39/ 47 kept  Google News ro
-[fetch]   8/ 11 kept  Google News ro
-[fetch]  27/ 36 kept  Google News ro
+[fetch] FAIL https://news.google.com/rss/search?q=%22Marea%20Neagr%C4%83%22%20atac%20nav%C4%83%20when%3: HTTP Error 429: Too Many Requests
+[fetch] FAIL https://news.google.com/rss/search?q=portul%20Constan%C8%9Ba%20transport%20r%C4%83zboi%20w: HTTP Error 429: Too Many Requests
+[fetch]  27/ 37 kept  Google News ro
 [fetch]   5/ 17 kept  Google News ro
 [fetch]  30/ 49 kept  Google News bg
-[fetch]  12/ 15 kept  Google News bg
+[fetch]  11/ 14 kept  Google News bg
 [fetch]   0/  0 kept  Google News bg
-[fetch]   1/  5 kept  Google News en
+[fetch]   2/  6 kept  Google News en
 [fetch]   4/ 14 kept  Google News en
-[fetch]   0/  0 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=site%3Anews.usni.org%20%22Black%20Sea%22%20when%3A7d&: HTTP Error 429: Too Many Requests
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
-[fetch]   0/  5 kept  Google News en
-[fetch]   0/  2 kept  Google News en
+[fetch]   0/  6 kept  Google News en
+[fetch]   1/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
@@ -30,7 +30,7 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   1/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   2/210 kept  Digi24
+[fetch]   1/212 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
@@ -38,8 +38,8 @@
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
 [fetch] FAIL https://www.helsinkitimes.fi/?format=feed&type=rss: HTTP Error 403: Forbidden
-[fetch]  10/ 12 kept  Bing News en
-[fetch]  11/ 11 kept  Bing News en
+[fetch]  11/ 12 kept  Bing News en
+[fetch]  12/ 12 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
@@ -47,23 +47,23 @@
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News bg
 [fetch]   8/ 11 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
 [fetch]  10/ 11 kept  Bing News en
-[fetch]   9/ 11 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News ro
+[fetch]  10/ 11 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
 [fetch]   5/ 12 kept  Bing News ro
-[fetch]   3/ 10 kept  Bing News ro
+[fetch]   3/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News bg
 [fetch]   9/ 12 kept  Bing News bg
 [fetch]   4/ 11 kept  Bing News bg
 [fetch]   7/ 11 kept  Bing News en
 [fetch]  10/ 12 kept  Bing News en
-[fetch]   9/ 12 kept  Bing News en
+[fetch]  10/ 12 kept  Bing News en
 [fetch]   6/ 11 kept  Bing News en
-[fetch]   7/ 12 kept  Bing News en
+[fetch]   6/ 11 kept  Bing News en
 [fetch]  11/ 11 kept  Bing News ro
-[fetch]   7/ 11 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]  10/ 11 kept  Bing News bg
 [fetch]   3/ 12 kept  Bing News bg
 [fetch]   2/ 12 kept  Bing News en
@@ -86,16 +86,17 @@
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   1/  4 kept  Bing News ro
 [fetch]   5/  7 kept  Bing News bg
-[fetch]   1/ 33 kept  GDELT en
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
 [fetch]   0/  0 kept  GDELT en
-[images] 2/2 pictures found
-[images] verified 5: 3 usable on the site
+[images] Offshore-Energy.biz: HTTP Error 429: Too Many Requests
+[images] 3/4 pictures found
+[images] verified 5: 4 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +61 new, 400 total, 33 from the last 24 h, newest 2026-12-22T11:14:02Z
+[news] +56 new, 400 total, 35 from the last 24 h, newest 2026-12-22T11:56:44Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 908 positions, 795 vessel records
-[gof] tracked 99 vessels in the Gulf now (30 red), 0 new incidents, feed ok=True (median age 3.1 min)
+[gof] digitraffic: 912 positions, 792 vessel records
+[gof] tracked 101 vessels in the Gulf now (31 red), 0 new incidents, feed ok=True (median age 2.8 min)
