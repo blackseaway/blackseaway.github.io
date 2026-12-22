@@ -189,6 +189,17 @@ table.data td:last-child, table.data th:last-child { text-align: right; font-var
 .prose { font-family: var(--serif); font-size: 19px; line-height: 1.65; }
 .prose h2 { font-size: 24px; margin-top: 34px; }
 .prose li { margin: 6px 0; }
+/* tables inside articles */
+.prose table { width: 100%; border-collapse: collapse; margin: 22px 0; font-family: var(--sans); font-size: 15px; line-height: 1.5; border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid #ccd3dc; border-left: 1px solid #ccd3dc; }
+.prose th:first-child, .prose td:first-child { border-left: 0; padding-left: 0; }
+.prose th:last-child, .prose td:last-child { padding-right: 0; }
+.prose thead th { color: var(--navy); font-size: 14px; font-weight: 700; border-bottom: 1px solid var(--navy); }
+.prose tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .prose table { display: block; overflow-x: auto; font-size: 14px; }
+  .prose th, .prose td { min-width: 130px; padding: 9px 12px; }
+}
 .prose blockquote { border-left: 3px solid var(--gold); margin: 20px 0; padding: 4px 20px; color: var(--ink-2); }
 .share { display: flex; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 30px; padding-top: 14px; font-size: 14px; }
 .share a { font-weight: 600; color: var(--link); }
