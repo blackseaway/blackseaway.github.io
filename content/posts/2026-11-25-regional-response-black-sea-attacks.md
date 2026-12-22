@@ -2,6 +2,7 @@
 title: "Ankara, Bucharest, Sofia and Brussels: how the region is answering the war at sea"
 date: 2026-11-25
 summary: "Drone strikes on merchant ships off Romania and Bulgaria have pushed the coastal states, NATO and the EU into action. Here is what has been decided so far, and what is still missing."
+image: assets/uploads/2026-11-25-region-map.jpg
 author: Black Sea Way newsroom
 draft: false
 ---

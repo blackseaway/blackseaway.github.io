@@ -2,6 +2,7 @@
 title: "Bulgaria and Israel discuss defence cooperation, including protection of Bulgaria's Black Sea coast"
 date: 2026-12-21
 summary: "Bulgaria's defence minister Dimitar Stoyanov and Israel's ambassador Yosef Levi Sfari discussed deeper military-technical cooperation, joint production and the possibility of Israel sharing its experience in protecting coastlines and territorial waters, given the security situation in the Black Sea."
+image: assets/uploads/2026-12-21-bulgaria-map.jpg
 author: Black Sea Way newsroom
 kind: news
 home: false

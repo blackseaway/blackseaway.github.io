@@ -2,6 +2,7 @@
 title: "Drone strike on tanker ORIS SOFI off Sulina: the Turkish master is missing"
 date: 2026-12-18
 summary: "A fire broke out on the Panama-flagged tanker ORIS SOFI about six nautical miles south of the Sulina channel mouth on 18 December. Thirteen of the 14 crew are safe and the Turkish master is missing. Romania's emergency chief Raed Arafat says ORIS SOFI and two other ships off Sulina were hit by drones."
+image: assets/uploads/2026-12-18-oris-sofi-firefighting.jpg
 author: Black Sea Way newsroom
 kind: news
 draft: false

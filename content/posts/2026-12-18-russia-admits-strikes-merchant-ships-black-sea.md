@@ -2,6 +2,7 @@
 title: "Russia admits hitting three merchant ships off Odesa on the day three more burned off Sulina"
 date: 2026-12-18
 summary: "Russia's defence ministry said on 18 December that it had struck three dry-cargo ships near Odesa and in the port of Chornomorsk, claiming they carried military cargo. The same day, three ships waiting off Sulina in Romanian territorial waters were hit by drones. Moscow has not mentioned Sulina, but Black Sea Way assesses that both are part of one Russian campaign against shipping to Ukraine, stepped up days before a holiday truce that is supposed to cover the Black Sea."
+image: assets/uploads/2026-12-18-claims-map.jpg
 author: Roman Bobeshto
 kind: analysis
 draft: false

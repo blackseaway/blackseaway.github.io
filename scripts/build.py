@@ -21,6 +21,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from cards import news_card, og_card
+from covers import cover
 from common import CONFIG, CONTENT, DATA, ROOT, iso, load_json, not_yet_published, now_utc, parse_iso, save_json, site_config
 
 OUT = ROOT / "_site"
@@ -581,6 +582,9 @@ def build():
     if MEDIA.exists():
         shutil.copytree(MEDIA, OUT / "media")
     og_card(OUT / "assets" / "og-default.png", cfg["name"], i18n["en"]["tagline"])
+    for p in posts:  # regular posts without a picture get an automatic one
+        if not p["card_image"]:
+            p["card_image"] = cover(p["slug"], *(p["versions"][p["lang"]][k] for k in ("title", "summary")), p["date"], OUT)
 
     env = make_env(cfg, i18n)
     pages_for_sitemap = []
@@ -625,7 +629,7 @@ def build():
         for p in posts:
             render("article.html", f"articles/{p['slug']}.html", lang, post=p, v=p["versions"][lang],
                    related=[r for r in posts if r["slug"] != p["slug"]][:4],
-                   og_image=(f"{cfg['base_url']}/{p['image']}" if p.get("image") else None), **common_ctx)
+                   og_image=(f"{cfg['base_url']}/{p['card_image']}" if p.get("card_image") else None), **common_ctx)
         render("page.html", "about.html", lang, page=load_page("about", lang), **common_ctx)
         render("search.html", "search.html", lang, **common_ctx)
         render("media.html", "media.html", lang, **common_ctx)

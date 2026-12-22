@@ -2,6 +2,7 @@
 title: "Black Sea ship attacks in November 2026: eight merchant ships hit as the war reaches Romanian waters"
 date: 2026-12-16
 summary: "Our monthly tally of attacks on merchant ships in the Black Sea. In November drones hit at least eight merchant ships: four off Romania's Sulina canal, two off Bulgaria and two grain carriers leaving Odesa. One ship sank, the fate of another is disputed, and no seafarers were reported killed."
+image: assets/uploads/2026-12-16-november-map.jpg
 author: Black Sea Way newsroom
 kind: analysis
 draft: false

@@ -2,6 +2,7 @@
 title: "The EU promises to close the shadow fleet's loopholes. What would that mean for the Gulf of Finland?"
 date: 2026-12-16
 summary: "On 15 December the Council of the EU called on the Union and its member states to use all instruments to close loopholes exploited by Russia's shadow fleet. The text names no measures and no deadlines. The Jin Hui case shows which loopholes matter most in the Gulf of Finland, and why the law of the sea limits what coastal states can do."
+image: assets/uploads/2026-12-13-jin-hui-swedish-coast-guard.jpg
 author: Black Sea Way newsroom
 kind: analysis
 draft: false
@@ -58,3 +59,5 @@ For the Gulf of Finland, "pressure in line with UNCLOS" will therefore mostly me
 - **Information sharing.** Whether EU states start notifying each other when they release a ship held over its flag or insurance.
 
 *Sources: Council of the EU conclusions of 15 December 2026; reports by Naval News, Euronews, Modern Diplomacy, Brussels Signal, ERR and MTV Uutiset; Black Sea Way correspondence with the Swedish Transport Agency.*
+
+*Cover photo: the tanker Jin Hui. Swedish Coast Guard (Kustbevakningen).*

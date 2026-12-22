@@ -2,6 +2,7 @@
 title: "The whole Black Sea is now a war-risk zone. What it means for ships and cargo"
 date: 2026-11-24
 summary: "In September the London insurance market extended its war-risk listing to the entire Black Sea. The data behind that decision show a conflict at sea that has moved south, further offshore and closer to NATO coasts."
+image: assets/uploads/2026-11-24-listed-area-map.jpg
 author: Black Sea Way newsroom
 draft: false
 ---

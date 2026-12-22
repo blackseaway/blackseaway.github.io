@@ -2,6 +2,7 @@
 title: "Romania and Bulgaria push to get the EU Black Sea security hub running after deadly drone strikes"
 date: 2026-12-15
 summary: "Romanian President Nicușor Dan hosted Bulgaria's Iliana Yotova for talks on Black Sea security after drone attacks on merchant ships left at least 40 sailors dead or missing. The focus: the EU-funded maritime security hub in Constanța and Varna, and counter-drone money under the SAFE programme."
+image: assets/uploads/2026-12-15-hub-map.jpg
 author: Black Sea Way newsroom
 kind: news
 draft: false
