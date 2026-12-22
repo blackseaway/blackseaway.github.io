@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:07:10Z",
+ "updated": "2026-12-22T08:19:42Z",
  "items": [
   {
    "id": "80245094f894",
@@ -7435,30 +7435,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-22T08:03:41Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11229,6 +11205,27 @@
    "topics": [
     "shipping",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a1937fc02f7d",
+   "lang": "en",
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks",
+   "titles": {
+    "en": "Syrian seafarers are being killed in Black Sea drone attacks"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFhtM2V1Tm1JdTlVMnB6V0Qta01JX0FWR0hJb0tlQ2lMc2lmdTNWTDV0Q0t1NFFHLVFQYlRVX1B2VkZwS0xWUFRWbnFkdXZSZHRwcm9mb0VFYW1jY3pjMXNVNElqRWQ4T0V3eEZJQnhWS2Q2b0FaYXNpbDVqdmUxejYtYVdSa0gzOW14b08yRdIBlAFBVV95cUxPWVQ4WnNBbW9kVHpZdVR5Ykw2YS02ZVkyemtNQjBNOXJBVWhFNEN5R292d2hsc0hrR1RVVGhFOFRIYjFqX1lJT1lGM2N1dlRLMW1OR1RFeElFSWlVOTI2Q1BWMjhSUEdiS2Y4VUJZZUZGazFpd1p3Qkwwc2pIazdGNUgyNWpGUVFsQ1ZGYXJmZlFFc2FB?oc=5",
+   "source": "The New Arab",
+   "published": "2026-12-17T13:57:45Z",
+   "fetched": "2026-12-22T08:16:16Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
