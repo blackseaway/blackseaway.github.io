@@ -5,7 +5,7 @@ summary: "Asked who would pay if a shadow-fleet tanker spilled oil in the Gulf o
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-10-gulf-of-finland-30000-tonnes.jpg
 kind: news
-draft: true
+draft: false
 ---
 If an oil spill in the Gulf of Finland were caused by an act of war, neither the shipowner nor the international oil pollution compensation funds would be liable, Finland's Ministry of the Environment told Black Sea Way. The ministry answered our questions in writing on 22 December.
 
