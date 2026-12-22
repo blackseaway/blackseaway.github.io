@@ -1,12 +1,15 @@
 ---
 title: "Sanctioned Primorsk keeps loading: two tankers run from Athens, with Western insurance, one now signalling Spain"
 date: 2026-12-21
-summary: "The EU has banned all transactions with the Russian oil port of Primorsk since February 2025. On 21 December Black Sea Way found two Liberian-flagged Aframax tankers there, both managed by Athens-based Stealth Maritime, classed by European societies and insured by International Group P&I clubs. One of them, CHRYSALIS, has loaded and gives Algeciras in Spain as its destination."
+summary: "Updated 22 December: three more tankers have arrived at Primorsk, one managed from Greece and two that are themselves under EU sanctions. The EU has banned all transactions with the Russian oil port of Primorsk since February 2025. On 21 December Black Sea Way found two Liberian-flagged Aframax tankers there, both managed by Athens-based Stealth Maritime, classed by European societies and insured by International Group P&I clubs. One of them, CHRYSALIS, has loaded and gives Algeciras in Spain as its destination."
 author: Marina Valdi, journalist
 image: assets/uploads/2026-12-21-primorsk-chrysalis-tigerlily-vesselfinder.jpg
 kind: news
+updated: 2026-12-22
 draft: false
 ---
+**Update, 22 December 2026:** Three more tankers have moored at Primorsk, one of them managed from Greece and two that are themselves under EU sanctions. The European Commission has said it will reply to our questions. [Read the update below](#update-22-december).
+
 The European Union has banned all transactions with the Russian oil port of Primorsk since 24 February 2025, when it added the port to its 16th sanctions package together with Ust-Luga and Novorossiysk ([European Commission](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_585/IP_25_585_EN.pdf)). The terminal keeps shipping Russian oil all the same. And not only on anonymous "shadow fleet" ships under false flags, but also on tankers run directly by European companies, with Western insurance and European class.
 
 On 21 December 2026 Black Sea Way used AIS ship-tracking data and the international ship database Equasis to identify two Liberian-flagged Aframax tankers at Primorsk: **CHRYSALIS** (IMO 9437684) and **TIGERLILY** (IMO 9398280). Neither ship is under EU, UK or US sanctions. Ukraine sanctioned CHRYSALIS for ten years on 13 December 2025, including an asset freeze and a ban on entering Ukrainian ports (entry 540 in the annex to [presidential decree No. 929/2025](https://www.president.gov.ua/documents/9292025-57481); [GUR War&Sanctions](https://war-sanctions.gur.gov.ua/en/transport/ships/1472)). Both ships are managed by the same Greek company in Athens.
@@ -62,3 +65,16 @@ In July 2026 the Financial Times reported that Greek shipping companies had earn
 Two tankers run from Athens working the sanctioned port of Primorsk at the same time, one of them laden and declaring a voyage to Algeciras, raise a direct question about how the EU's sanctions rules are enforced.
 
 Black Sea Way has sent formal press inquiries to the European Commission's Directorate-General for Mobility and Transport (DG MOVE) and to Greece's maritime administration. We asked how the ban on transactions with Primorsk is enforced for European operators, and whether Spanish and European authorities will allow the laden CHRYSALIS to enter Algeciras. We will publish their answers when we receive them.
+
+## Update, 22 December 2026: three more tankers at Primorsk {#update-22-december}
+
+Loading at the sanctioned port continues. According to AIS data and Equasis records of 22 December 2026, Black Sea Way found three more oil tankers at the Primorsk terminal besides CHRYSALIS and TIGERLILY.
+
+- **APIASTOS** (IMO 9365374, Liberian flag, built 2007, deadweight 49,997 tonnes) was moored at a berth in Primorsk at 12:09 local time on 22 December. It arrived in ballast, with a draught of 7.2 metres, from Cotonou in Benin. Its ISM manager is the Greek company IMS SA of Piraeus. It is classed by the French Bureau Veritas (IACS), and its P&I insurer is the British West of England Shipowners club, a member of the International Group, in a record dated 1 December 2026. APIASTOS is not under sanctions.
+- **MIRES** (IMO 9299771, built 2005, deadweight 106,094 tonnes) and **BIVOLA** (IMO 9266865, built 2004, deadweight 106,070 tonnes) are 21 and 22 years old and fly the flag of Sierra Leone. They came from the Indian ports of Vadinar and Sikka and on 22 December moored side by side to load, close to YVIKA, another sanctioned tanker. Unlike the Greek-managed ships, both are themselves under EU sanctions: BIVOLA since July 2025 and MIRES since October 2025. Both are also sanctioned by the UK and Ukraine ([GUR War&Sanctions: MIRES](https://war-sanctions.gur.gov.ua/en/transport/ships/607); [OpenSanctions: BIVOLA](https://www.opensanctions.org/entities/ca-sema-e9f32a1531d7b78057282186ce2f90933442a8de)).
+
+MIRES and BIVOLA share an ISM manager, Fleetcraft Management LLC of Sumgait, Azerbaijan. Both have also left Western classification societies. In August 2025 MIRES moved from the Italian RINA to the Russian Maritime Register of Shipping, and it has been detained in China. In July 2025 BIVOLA's class with Lloyd's Register was withdrawn, and it has not had a port state control inspection in an EU port for more than four and a half years.
+
+### The European Commission's reply
+
+Fotini Ioannidou, Director for Waterborne Transport at the Commission's Directorate-General for Mobility and Transport (DG MOVE), replied to Black Sea Way's inquiry of 21 December. She said our questions about European operators working at Primorsk had been passed to the European Commission's Spokespersons' Service, which will provide an official comment in due course. We will publish it when we receive it.
