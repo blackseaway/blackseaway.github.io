@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:01:32Z",
+ "updated": "2026-12-22T19:59:13Z",
  "items": [
   {
    "id": "1299ff37e326",
@@ -718,29 +718,6 @@
    "img_checked": true
   },
   {
-   "id": "989288737153",
-   "lang": "ro",
-   "title": "Kaja Kallas a discutat cu ministrul chinez de externe despre libertatea de navigație în Marea Neagră: „Salut disponibilitatea Chinei de a colabora cu UE”",
-   "titles": {
-    "ro": "Kaja Kallas a discutat cu ministrul chinez de externe despre libertatea de navigație în Marea Neagră: „Salut disponibilitatea Chinei de a colabora cu UE”"
-   },
-   "summary": "Șefa diplomației europene, Kaja Kallas, a discutat marți cu ministrul chinez de externe, Wang Yi, despre libertatea de navigație în Marea Neagră și necesitatea protejării exporturilor de cereale. „Am ...",
-   "url": "https://www.caleaeuropeana.ro/kaja-kallas-a-discutat-cu-ministrul-chinez-de-externe-despre-libertatea-de-navigatie-in-marea-neagra-salut-disponibilitatea-chinei-de-a-colabora-cu-ue/",
-   "source": "caleaeuropeana",
-   "published": "2026-12-22T02:39:00Z",
-   "fetched": "2026-12-22T13:03:31Z",
-   "image": "https://www.bing.com/th?id=ONUT.AYxtKOneAH0JvHzLww0NNA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.AYxtKOneAH0JvHzLww0NNA&pid=News",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "ce6bc6b8e3d8",
    "lang": "ro",
    "title": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident",
@@ -784,6 +761,52 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "df8e8ed89961",
+   "lang": "en",
+   "title": "China Offers Assistance to Protect Shipping in the Black Sea",
+   "titles": {
+    "en": "China Offers Assistance to Protect Shipping in the Black Sea"
+   },
+   "summary": "Beijing will work with the EU and international partners amid a series of attacks on commercial vessels, Kaja Kallas said ...",
+   "url": "https://fakti.bg/en/world/1114032-china-offers-assistance-to-protect-shipping-in-the-black-sea",
+   "source": "Fakti.bg",
+   "published": "2026-12-22T00:54:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "https://www.bing.com/th?id=ONUT.6ebvxAC7l7TU-apbHKeGAw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6ebvxAC7l7TU-apbHKeGAw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e7b09979b299",
+   "lang": "bg",
+   "title": "Китай предложи помощ за защитата на корабоплаването в Черно море",
+   "titles": {
+    "bg": "Китай предложи помощ за защитата на корабоплаването в Черно море"
+   },
+   "summary": "По думите на Калас Пекин е готов да има конструктивна роля за продоволствената сигурност и за стабилността на промишлените вериги за доставки. Тя определи разговора като конструктивен и подчерта, че ...",
+   "url": "https://fakti.bg/world/1114032-kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more",
+   "source": "ФАКТИ.БГ",
+   "published": "2026-12-22T00:54:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "https://cdn4.focus.bg/fakti/photos/fb/d74/kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more-2.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6ebvxAC7l7TU-apbHKeGAw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -908,6 +931,33 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "18139e671327",
+   "lang": "en",
+   "title": "Kallas discussed issue of shipping in Black Sea with Chinese Foreign Minister",
+   "titles": {
+    "en": "Kallas discussed issue of shipping in Black Sea with Chinese Foreign Minister"
+   },
+   "summary": "The head of European diplomacy, Kaja Kallas, held talks with Chinese Foreign Minister Wang Yi regarding the safety of navigation in the Black Sea, which was ...",
+   "url": "https://ukranews.com/en/news/1195630-callas-discussed-the-issue-of-shipping-in-the-black-sea-with-the-chinese-foreign-minister",
+   "source": "Ukrainian News",
+   "published": "2026-12-21T23:23:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "https://www.bing.com/th?id=ONUT.AYxtKOneAH0JvHzLww0NNA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rr75DNNnkBA2QOn7OIOCAA&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "caleaeuropeana",
+     "url": "https://www.caleaeuropeana.ro/kaja-kallas-a-discutat-cu-ministrul-chinez-de-externe-despre-libertatea-de-navigatie-in-marea-neagra-salut-disponibilitatea-chinei-de-a-colabora-cu-ue/"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1242,6 +1292,30 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "aa84953fcc33",
+   "lang": "en",
+   "title": "European Wheat Prices Fall Amidst Hopes of Higher Black Sea Exports",
+   "titles": {
+    "en": "European Wheat Prices Fall Amidst Hopes of Higher Black Sea Exports"
+   },
+   "summary": "European wheat eased on Tuesday after hitting a two-week high in the previous session, with traders citing expectations of higher exports out of the Black ...",
+   "url": "https://www.maritimeprofessional.com/news/european-wheat-prices-fall-amidst-425240",
+   "source": "Maritime Professional",
+   "published": "2026-12-21T16:00:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "https://images.maritimeprofessional.com/images/maritime/w800/adobe-stockeugene-175796.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9h9tzmfFjMsQZ7M2StJvLw&pid=News",
+   "topics": [
+    "policy",
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -3935,6 +4009,29 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "42cfa51b7cc7",
+   "lang": "ro",
+   "title": "MOZAIC ȘTIRI NAȚIONALE: FOTO: nave Trei nave atacate de drone în Marea Neagră. Nicușor Dan indică Rusia n comandantul unui petrolier rămâne dispărut, iar echipele românești au intervenit pentru salvarea marinarilor n o altă dronă a explodat în apro",
+   "titles": {
+    "ro": "MOZAIC ȘTIRI NAȚIONALE: FOTO: nave Trei nave atacate de drone în Marea Neagră. Nicușor Dan indică Rusia n comandantul unui petrolier rămâne dispărut, iar echipele românești au intervenit pentru salvarea marinarilor n o altă dronă a explodat în apro"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNQ3hhMWF0Y3BUR2Vrb3B3b3pGS2Q5Q2pBUEtQMXhtOG8yWEVSSXZLcmc4Qzl3ZW9kMDhXQVp6NWdoWTJ6WklVcXBtbXJhQUpNTGtVN0ZxRXlfeGpwaGFnSFV1LThKbnd0b2loNE4xMG9iMlc1S2FNekpGczZBSF9lTVJ3UVd4YXd0bHRqZUxHeENvQy1zeldQdnl1WnNLTDRDZDk2NUUxdFNsQkR6bFFWVGwyb1VZNV9NLV9uWHRQcTV4QkJ0WkdDOURfQi05M2ZSMEdmUVFteDMwWUZJWGlsTXR3Y0c2TVk2Q040ZkhRbEtrdkpHUEpBSVRRaWsxQXJiaHY2V1JFLWg1X251T1Z3aVpzYnJJV1hZWFdpNXRjWnpseVlDSmxHYTc5ZVBPYXc2bzBMSlR3N2xvWUplaFdCdkNNSEJ3amNEZE5tN19SdHAyRkVxUFluNUVlajN6X2o2SXVTOVFvUlRaeVgybUJrY282SEladXJzVkRkYTRYVFc3dEF1NnNRZEp2THl1Rm14ZHlxX2xGOGdCUWQwa1FwVnhLZ2tvWmctc0l2ZFZyV0c?oc=5",
+   "source": "Ziarul de Vrancea",
+   "published": "2026-12-19T19:23:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -6878,6 +6975,32 @@
    "img_checked": true
   },
   {
+   "id": "61c466465cd4",
+   "lang": "ro",
+   "title": "Ce spune ministrul Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România",
+   "titles": {
+    "ro": "Ce spune ministrul Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România"
+   },
+   "summary": "Trei nave comerciale au fost lovite de drone vineri, 18 decembrie, în Marea Neagră, în apropiere de Sulina, iar comandantul uneia dintre acestea este dat dispărut. Șeful Departamentului pentru Situați ...",
+   "url": "https://psnews.ro/ce-spune-ministrul-apararii-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-aproape-de-romania/",
+   "source": "PS News",
+   "published": "2026-12-19T02:30:00Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "https://psnews.ro/wp-content/uploads/2025/09/Stefan-Radu-Oprea.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.nKDQ3iTfuVqRMWqGk6pPCg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "27d84c7254c7",
    "lang": "en",
    "title": "Moscow says Ukraine using Black Sea grain route for military cargo",
@@ -7304,6 +7427,28 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "59b787495311",
+   "lang": "ro",
+   "title": "Trei nave lovite de drone în Marea Neagră. Cum au intervenit autoritățile române. Precizările lui Raed Arafat",
+   "titles": {
+    "ro": "Trei nave lovite de drone în Marea Neagră. Cum au intervenit autoritățile române. Precizările lui Raed Arafat"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWVZa1JRWWdVZHhxdC1Rd3BLMzQ3X21OSXJjUm9OaVA3SF9aNDlvNHdMVjRXOWhtcWYwMS05WDk0Y2gyZnp0enJGdUpiaVRRa1ljenFpazJyWkdpTS1mOGVGenpGdUtDMUpwdVhiWVpNUGlhZzdOa1lDaTJIUF9acko2Z242dzJkaXF0ZURPbzQ2NWkxdFVSZnZkTFFrclpaeTlJU2RTV3U3SGVmbmZXM21XOXhQTWUxMGVmRS1yUQ?oc=5",
+   "source": "HotNews.ro",
+   "published": "2026-12-18T21:26:22Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -7849,6 +7994,38 @@
    ],
    "img_checked": true,
    "img_tried": true
+  },
+  {
+   "id": "4242e0f8d98e",
+   "lang": "ro",
+   "title": "Atac cu drone în Marea Neagră: trei nave lovite, un comandant de vas dispărut. F-16 ridicate sub comandă NATO",
+   "titles": {
+    "ro": "Atac cu drone în Marea Neagră: trei nave lovite, un comandant de vas dispărut. F-16 ridicate sub comandă NATO"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmhYZHgyUWppVVJKRE4wSDFXM1llTVBkME9jRGxyTjcwc3k3azhnUUM5V3hDbVJkWC14OEdfdlI0R05JQlhRMWdGZ2VMV0JfWTE2ZHhmN3luQW5aTVJ2ZkpmWFpQMktYRklQNmUxME04NEYyUDNUZmlQZFpUMTFFYmNUb0ZoSm4yZ0tHZGtacE94SWVOM05nNERYUFBZSzM5S3Q1ZVZaYnZTOGxFYmUyVHkySlk0T1NidlRicVhqRVNiTEI4Ylh4UGJn?oc=5",
+   "source": "Puterea.ro",
+   "published": "2026-12-18T18:58:43Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Stirile ProTV",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU3luakZaSm5od0lMeTlhbXI5ckhUVTd0dktXVk9YanFzbFNUMUxWZmc3UVNmV1ozc1RETUhyekZSb2ttYVRGei0waFF0RkQ2V2lvX2M3OXdncmZDZjJJZlk1bmtQN3QtNnFXa1RxOS1JX2ZwZVRjVEFTQV9mcDA3bGFSTGZsQzBoX2RYMWxlc21zM1hoS0U3WFRxdTJDeEswb0lWRE5PaVQwOWpyLVZOdkV6aXFhWHY3SVhmT3lSYjZ0ek0tb1RPZUluWmJnd1NqWGx3S3hWYXUzYk51azBSU2d5ZTFPclRtaFFzbHZ3MA?oc=5"
+    },
+    {
+     "source": "Curs De Guvernare",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
+    }
+   ],
+   "img_checked": true
   },
   {
    "id": "b0230aee9e69",
@@ -9328,6 +9505,30 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "816611c29ac5",
+   "lang": "ro",
+   "title": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi",
+   "titles": {
+    "ro": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzRObzZlUnlKSjk5OUl0LV96RE90RjB0Q2ZIemZaNXVmTFJuNFhoMlJXOXJ6ZGJpMEdlczUxdTgyVDZhWnRVWV94engyeXJ5eGsxTFR0a1lCNV9fc2pCbU1qa3dSX3hENkdXZ2YycXVYZ3VuenUwVlFybm0xYjBkRWprQlNiZXAxbnV1OTF2NVF3Wl9kbnA5OHdoQUJQYTVtZUJBamRXaEdzbXk1eW5HcEIxZ2pPQkkwTGJMWTdQd05oX3hyZUJWOTBPS0xQTHZyMmVUcGVyT21aTFFOUTBuVXZoR1JUUUVfOXdNdGpNTmJjM1A3bURtMGdEeTd3ZnZ5eHE5M1RiNG9EQ3IzZmc?oc=5",
+   "source": "Financial Intelligence",
+   "published": "2026-12-18T13:23:49Z",
+   "fetched": "2026-12-22T19:54:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "energy"
    ],
    "places": [
     "danube"
@@ -10828,271 +11029,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d62ed75f33ff",
-   "lang": "en",
-   "title": "Two merchant vessels struck by drones in Romania’s Black Sea waters, minister says",
-   "titles": {
-    "en": "Two merchant vessels struck by drones in Romania’s Black Sea waters, minister says"
-   },
-   "summary": "BUCHAREST: Two merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat said, while the captain ⁠of a ship ⁠that was ...",
-   "url": "https://www.arabnews.com/world/two-merchant-vessels-struck-by-drones-in-romanias-black-sea-waters-minister-says-3017012",
-   "source": "Arab News",
-   "published": "2026-12-18T03:06:00Z",
-   "fetched": "2026-12-18T19:15:54Z",
-   "image": "https://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xSA3O3OB8A-_pZr5KTO9BA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7302c3d05de8",
-   "lang": "en",
-   "title": "Romania’s President Says Russian Drones Struck Black Sea Ships",
-   "titles": {
-    "en": "Romania’s President Says Russian Drones Struck Black Sea Ships"
-   },
-   "summary": "Romania said three cargo ships have been hit by aerial drones in its Black Sea waters, marking a serious escalation of incidents near its coast since Russia started its war against neighboring Ukraine ...",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
-   "source": "Bloomberg",
-   "published": "2026-12-18T02:58:00Z",
-   "fetched": "2026-12-19T11:51:25Z",
-   "image": "https://www.bing.com/th?id=ONUT.9Y-DWu7PFHRzULDRsLQcVw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9Y-DWu7PFHRzULDRsLQcVw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "dcd65eee17b3",
-   "lang": "en",
-   "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
-   "titles": {
-    "en": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc"
-   },
-   "summary": "The European Union’s naval force boarded an oil tanker in the Gulf of Aden that the bloc suspects is linked to Russia’s shadow fleet, as it steps up efforts to target sanctioned vessels, including ...",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc",
-   "source": "Bloomberg",
-   "published": "2026-12-18T02:51:00Z",
-   "fetched": "2026-12-18T11:46:08Z",
-   "image": "https://www.bing.com/th?id=ONUT.6MqR53qAdtzZ8L833K2_eA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6MqR53qAdtzZ8L833K2_eA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "SAFETY4SEA",
-     "url": "https://safety4sea.com/germany-considers-boarding-russian-shadow-fleet-vessels/"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/eu-forces-board-russian-shadow-173238382.html"
-    },
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3454085/"
-    },
-    {
-     "source": "Rigzone",
-     "url": "https://www.rigzone.com/news/wire/eu_forces_board_another_russian_shadow_fleet_tanker-19-dec-2026-185353-article/"
-    },
-    {
-     "source": "UNITED24 Media",
-     "url": "https://united24media.com/world/eu-boards-suspected-russian-shadow-fleet-tanker-in-gulf-of-aden-finds-it-has-no-flag-25380"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "11a60a14cec0",
-   "lang": "en",
-   "title": "Romania searching for missing captain of cargo ship",
-   "titles": {
-    "en": "Romania searching for missing captain of cargo ship"
-   },
-   "summary": "Romanian authorities were searching on Friday for the missing captain of an oil and chemical tanker that caught fire in the Black Sea near the country's coast, the Romanian Naval Authority said.",
-   "url": "https://www.ajot.com/news/romania-searching-for-missing-captain-of-cargo-ship",
-   "source": "American Journal of Transportation",
-   "published": "2026-12-18T02:15:00Z",
-   "fetched": "2026-12-22T17:50:27Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.d9e31zB_3P4MDxVC5kEXGw&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Reuters on MSN",
-     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
-    },
-    {
-     "source": "eKathimerini.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHVNODA1WEF0d3hMbEl1TWJMV3dnRUY5YklodHBlWE1ReDdQaFlnd3FLTTNVUVFidXBTUmctLVhsclhQN1Fuby1TZkg3cUU1OTlaX0FtUEw0cTBMT2x1a2l0VHNjZ09xaGt2Z1hUZ0xlaE1IYmFfRnZfajFybGZ1dVpIa3JfNVM5dVFmT3l3YVpZM2Q1dlZkd0NNTlR5Sl9NREJvZi1pbGU0d3pHaEVKTUZVTktjUmQ0aFNibVNQeTktWWZUWUlQZmdIQmJreDBrU1llN0swNjVPS3p4SVRB?oc=5"
-    },
-    {
-     "source": "gCaptain",
-     "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
-    },
-    {
-     "source": "Latin Times",
-     "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144"
-    },
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    },
-    {
-     "source": "gCaptain",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZnU4NFdxMVpvMUsxTVhUbTFsSnQzcWNVeUg5MGRDT3dTSlNwV3ZwbjlSQXRJYjRrTTZDUEU3dktOUGVGT0Fac3FxSk1WaEN4Sl9DNWdUMDZUYU95SENpTVpMQ2ZJOHZWRmYzdU1DLUFNT0JjbHhIbm5NSWZHa1hMZUp4VENjNG9DaWZCSUJMTXdVQQ?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "bf54ceef0ac8",
-   "lang": "en",
-   "title": "India proposes three-part Ukraine peace plan and Black Sea corridor",
-   "titles": {
-    "en": "India proposes three-part Ukraine peace plan and Black Sea corridor"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdExUb1FQc2g5emQ5bGZ1cFA5OWdzMHA4QnE2RWZoMkhsejJMLTZOZGxzLWdzT0VjaEprVDJVaDNyc0RGNTdYaktSUy1WOHlsREtOcjBOUU5iQzF0dFNUc1BBeFdQZ3BGYXZ1YUNlcWJQdlRSblpTdTg4a1FxMWZodFpBdU11MmdWdERZOGY1cVBQN3NsY0ZhWl9nRTA3a1ZtaWY5bXZBYWRtS29FZ1MzOTBzZ1ZvRnlzODlmbnNVWHc3RFpjeEphN0hqOVZqbDd3WFZVR2F6MVBCSVRBM3dUUHI1a3k1dHlCNk9DQ1U4NzZCQQ?oc=5",
-   "source": "Decode Civils",
-   "published": "2026-12-18T01:30:07Z",
-   "fetched": "2026-12-18T03:53:21Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1fb3bdcc5738",
-   "lang": "en",
-   "title": "Germany hosts talks on security of key shipping routes",
-   "titles": {
-    "en": "Germany hosts talks on security of key shipping routes"
-   },
-   "summary": "Wadephul said the talks would explore what the countries could do to help end fighting between Russia and Ukraine in the Black Sea and build trust in the Strait of Hormuz. He invited the foreign ...",
-   "url": "https://www.dw.com/en/germany-hosts-talks-on-security-of-key-shipping-routes/liveblog-post-80260839",
-   "source": "DW",
-   "published": "2026-12-18T01:13:00Z",
-   "fetched": "2026-12-18T16:44:11Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a4c30ac43a68",
-   "lang": "bg",
-   "title": "Кошмар за моряците в Черно море: Удариха още два кораба",
-   "titles": {
-    "bg": "Кошмар за моряците в Черно море: Удариха още два кораба"
-   },
-   "summary": "Три плавателни съда са поразени от дронове край Румъния само за ден, спасителните екипи откриха жив изчезналия капитан на танкера Oris Sofi ...",
-   "url": "https://www.flagman.bg/article/396569",
-   "source": "Флагман.Бг",
-   "published": "2026-12-18T01:02:00Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "https://www.flagman.bg/news/2026/12/18/179762862684387.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2AwUkb8X-eOkVissGx9L_A&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "7384543528a1",
-   "lang": "ro",
-   "title": "MAE condamnă atacurile asupra navelor comerciale din Marea Neagră: „O nouă escaladare iresponsabilă”",
-   "titles": {
-    "ro": "MAE condamnă atacurile asupra navelor comerciale din Marea Neagră: „O nouă escaladare iresponsabilă”"
-   },
-   "summary": "„Rusia își continuă războiul de agresiune împotriva Ucrainei, iar acțiunile sale destabilizatoare au consecințe directe asupra securității României”, transmite MAE.",
-   "url": "https://www.cotidianul.ro/mae-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra-o-noua-escaladare-iresponsabila/",
-   "source": "Cotidianul",
-   "published": "2026-12-18T00:23:00Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/10/nava-bombardata-sulina-incendiu-wine-trader.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zazUwjVen-bmOUnhx1FH4g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/ministerul-afacerilor-externe-condamnam-ferm-atacurile-de-astazi-asupra-unor-nave-comerciale-din-marea-neagra-este-o-noua-escaladare-iresponsabila.html"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQWIyTlJUOGR2SkxFdHM5V1d4WjNaMTh6Y2ptNHhMRkZjNUUyZndjQWxYQndDcGtYSDdXVHY4YnE1d0N0UTJmaXJ1WjZUMFR1N2p4MjVPNi1kaHU2VE85MGc1THdjekFpNmRSZndfUF83S2VTUTJFTEhWQllra3h6Q1VNSXBYNlBOOVdheTBIMDcyamVzWWYxZjlLTzRuVjNiZFdVX2NXQTNnTEVLM05RdnlZQ3RaOV8zaTVTZTIweHVlR2RSZll2QnM5ZWpVSTdKSm9ESVlSVnB6QlN3THVmZWpjQkNVT1Zo?oc=5"
-    },
-    {
-     "source": "radioromania",
-     "url": "https://www.radioromania.ro/Actualitate/mae-condamna-atacurile-cu-drone-asupra-unor-nave-in-marea-neagra-este-o-noua-escaladare-iresponsabila-id251469.html"
-    },
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/politica/mae-dupa-navele-lovite-in-marea-neagra-o-noua-escaladare-iresponsabila-atacurile-arata-amploarea-riscurilor-cu-care-ne-confruntam-4087165"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPOVB0ODBoWnZxdkQtcG82Y1BHVmpKRU1jZHRYUjZEeGNoRUktTnhtZ0taM0I5bmJFR1R0WVRpVkRZa2VDU0FuTzJneWtWbUVoanFfOWVxMWNUaXpqbXBhNkxhRFZ1elNOYmJkQUlPQVhXYXJOVnVEbHFlWlAteDAyMzVnX2cta2Y0ZldQT2FxQ2Q2aVlxNW5uOXc5dzdOU3hwVngyTjlaYzhVWUpiRXdxODljT0FUX0xEUzJZUUpxeEhKY05vZWJaQXVMZW1reEgwYWxYc2RFem5INVZaUzNtMVdaeUFEX0Y3SXYtOUdaRmZiMS1DWFZXeUFTVWZHeVJIYzNOT1RCdWptNS1LdFFQUVJneENfb0UwQWU4VnlhNzB1Nk5KVlNNMGFzS3FXYUd3ekNLc2lHeXRqUGlkLVZZc0VQZVJXaWU2Z3Zfc08tanNCU3dLVzdkNS1QdWV2a1o2MnY4?oc=5"
-    },
-    {
-     "source": "Ziarul de Iași",
-     "url": "https://www.ziaruldeiasi.ro/stiri/mae-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-este-o-noua-escaladare-iresponsabila--1920744.html"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/social/trei-nave-lovite-drone-marea-neagra-mae-escaladare-iresponsabila-atacurile-astazi-incidentele-drone-tentativele-sabotaj-dejucate-autoritatile-romane-arata-amploarea-riscurilor-ne-confruntam-1922402518132026122223067909"
-    },
-    {
-     "source": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/mae-condamna-atacurile-asupra-celor-trei-nave-comerciale-langa-sulina-21094730"
-    }
-   ],
    "img_checked": true
   }
  ]

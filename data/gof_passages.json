@@ -5579,6 +5579,67 @@
    "name": "NEW TRUST",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-22T19:58:47Z",
+   "dir": "out",
+   "mmsi": "257206000",
+   "imo": "9279410",
+   "name": "GERDA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T19:58:44Z",
+   "dir": "out",
+   "mmsi": "538002621",
+   "imo": "9273088",
+   "name": "OKYROE",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T19:58:43Z",
+   "dir": "in",
+   "mmsi": "255806192",
+   "imo": "9327047",
+   "name": "AGNES ESSBERGER",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-22T19:58:49Z",
+   "dir": "out",
+   "mmsi": "268261104",
+   "imo": "9144055",
+   "name": "ALEGRIA A",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T19:58:47Z",
+   "dir": "out",
+   "mmsi": "273354680",
+   "imo": "9645059",
+   "name": "SOFIA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
