@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:57:37Z",
+ "updated": "2026-12-22T10:03:47Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -134,6 +134,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ce6bc6b8e3d8",
+   "lang": "ro",
+   "title": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident",
+   "titles": {
+    "ro": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident"
+   },
+   "summary": "Intensificarea atacurilor rusești asupra navelor comerciale din Marea Neagră determină accelerarea măsurilor de apărare a flancului estic al NATO. România primește noi sisteme de combatere a dronelor, ...",
+   "url": "https://www.ziuaveche.ro/top-secret/armata-2/nato-intareste-scutul-defensiv-al-romaniei-marea-neagra-devine-unul-dintre-cele-mai-periculoase-puncte-de-confruntare-dintre-rusia-si-occident-354830.html/",
+   "source": "Ziua Veche",
+   "published": "2026-12-22T01:55:00Z",
+   "fetched": "2026-12-22T09:59:32Z",
+   "image": "https://www.ziuaveche.ro/wp-content/uploads/2026/12/sisteme-bruiaj-nato-marea-neagra.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.JlDNQ7JC70u8hTkq7npfhQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7669,6 +7693,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T09:59:32Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11320,58 +11368,6 @@
     "policy"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "258d834df4c3",
-   "lang": "ro",
-   "title": "Raport: Dronele pierdute au depășit minele marine și au devenit principala amenințare explozivă din Marea Neagră. Incidente majore în apropierea portului Constanța și ...",
-   "titles": {
-    "ro": "Raport: Dronele pierdute au depășit minele marine și au devenit principala amenințare explozivă din Marea Neagră. Incidente majore în apropierea portului Constanța și ..."
-   },
-   "summary": "Dronele pierdute reprezintă 73% din incidentele explozive din M. Neagră în 2026. Incidente grave au avut loc lângă Constanța și Neptun Deep.",
-   "url": "https://www.go4it.ro/tehnologie-militara/raport-dronele-pierdute-au-depasit-minele-marine-si-au-devenit-principala-amenintare-exploziva-din-marea-neagra-incidente-majore-in-apropierea-portului-constanta-si-a-proiectului-neptun-deep-19291660/",
-   "source": "Go4IT",
-   "published": "2026-12-17T16:00:00Z",
-   "fetched": "2026-12-18T08:11:14Z",
-   "image": "https://www.go4it.ro/wp-content/uploads/2026/12/drona-maritima-usv-sistem-comunicatii-antene-scaled.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gj6USWxJEBDr2I_gB4LwlQ&pid=News",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3d57cd4c53aa",
-   "lang": "en",
-   "title": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities",
-   "titles": {
-    "en": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities"
-   },
-   "summary": "KYIV, Ukraine, Sept 23, 2026 (BSS/AFP) - A Russian attack on a commercial cargo ship in Ukraine's southern Black Sea port of Odesa killed its captain, Ukrainian authorities said on Wednesday. Attacks ...",
-   "url": "https://www.bssnews.net/international/427416",
-   "source": "Bangladesh Sangsbad Sangstha",
-   "published": "2026-12-17T16:00:00Z",
-   "fetched": "2026-12-18T13:58:04Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
