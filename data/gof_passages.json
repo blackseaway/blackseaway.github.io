@@ -5496,6 +5496,15 @@
    "name": "FUXI",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-22T14:08:23Z",
+   "dir": "in",
+   "mmsi": "667001949",
+   "imo": "9348479",
+   "name": "TIRAL",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

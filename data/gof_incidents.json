@@ -4003,6 +4003,34 @@
    "lat": 59.8453,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-667001949-1797948503",
+   "type": "ENTRY_RED",
+   "t": "2026-12-22T14:09:34Z",
+   "mmsi": "667001949",
+   "imo": "9348479",
+   "name": "TIRAL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4559,
+   "lat": 59.5795,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273299250-41619",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-22T14:09:34Z",
+   "mmsi": "273299250",
+   "imo": "9081370",
+   "name": "MIKHAIL BRITNEV",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9157,
+   "lat": 59.8314,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
