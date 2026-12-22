@@ -5662,6 +5662,28 @@
    "name": "JATULI",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-22T22:48:48Z",
+   "dir": "out",
+   "mmsi": "246878000",
+   "imo": "9617698",
+   "name": "CORAL ENERGY",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T22:48:46Z",
+   "dir": "in",
+   "mmsi": "255946000",
+   "imo": "9322712",
+   "name": "STEN NEPTUN",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
