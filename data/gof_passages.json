@@ -5557,6 +5557,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-22T19:01:46Z",
+   "dir": "out",
+   "mmsi": "273299250",
+   "imo": "9081370",
+   "name": "MIKHAIL BRITNEV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T19:01:48Z",
+   "dir": "in",
+   "mmsi": "636020815",
+   "imo": "9274812",
+   "name": "NEW TRUST",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
