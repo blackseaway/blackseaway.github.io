@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:20:23Z",
+ "updated": "2026-12-22T13:07:04Z",
  "items": [
   {
    "id": "a2648d62c5a8",
@@ -44,6 +44,27 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b9af80181fb5",
+   "lang": "ro",
+   "title": "Romania's Ambassador to Tokyo, Ovidiu Raețchi, warns that Russia's hostilities in the Black Sea are generating major challenges globally, including for Japan. About the disruption of maritime trade and global food security, as well as the risk of this type of m",
+   "titles": {
+    "ro": "Romania's Ambassador to Tokyo, Ovidiu Raețchi, warns that Russia's hostilities in the Black Sea are generating major challenges globally, including for Japan. About the disruption of maritime trade and global food security, as well as the risk of this type of m"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQdGxuQUhROC1SeEIwdk9ZUzhaQnZWWGlwcWZSSGhLcWE5OTczWjhYY2lhRzdSYzlWTkVFSlYxSzV3am85UExqbnJIYzZZNXlfQVRMZ1hyeG0zYXhVd1RycTJRY3E4c1l5dGhWZ1dBQlM4cUJVRG5XM05JZmtLamJUT0Z3TnlMYmVmVlJydzI2NktBclFTTmJFcDBNQ2UtdFdjWXA3VVk3Qjhyd0dKZ0ZCWTFRcDMza3ZsOFh0V0RWV2s4SlQwMk9DNUlmRGlPV29SY2VaM1dtQ20wbmM4RHBOdXNEMGVncFpPMXNUSDBRcllobGtpcmFrdTRnUlh1Qlg4ZVkwY2ZRRi1Kb1hRdHdsRWw5aTltSXRDV1UtN2RtVQ?oc=5",
+   "source": "cotidianul.md",
+   "published": "2026-12-22T10:31:27Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -111,7 +132,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Евроком",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVG54YVc3dktEbVRRejlSTmZ6YTZYM1lubDAxSFZsWVI1anVMRGJNeHFhN0ZuX20ySjB0OTVLZ09jWlNPTkNOZ0FzU2VBSnk0VmtUNWJuRGdJQThxLXR6WWhUX0FUYUNraWFkX1haM19nMDN0WDN5dzNzc1JMam80Q3c4elR6X19YNk1obldka2VoMm55N0hQWkVKWlo1NlVkaVBScERn?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -251,6 +277,29 @@
    "img_checked": true
   },
   {
+   "id": "989288737153",
+   "lang": "ro",
+   "title": "Kaja Kallas a discutat cu ministrul chinez de externe despre libertatea de navigație în Marea Neagră: „Salut disponibilitatea Chinei de a colabora cu UE”",
+   "titles": {
+    "ro": "Kaja Kallas a discutat cu ministrul chinez de externe despre libertatea de navigație în Marea Neagră: „Salut disponibilitatea Chinei de a colabora cu UE”"
+   },
+   "summary": "Șefa diplomației europene, Kaja Kallas, a discutat marți cu ministrul chinez de externe, Wang Yi, despre libertatea de navigație în Marea Neagră și necesitatea protejării exporturilor de cereale. „Am ...",
+   "url": "https://www.caleaeuropeana.ro/kaja-kallas-a-discutat-cu-ministrul-chinez-de-externe-despre-libertatea-de-navigatie-in-marea-neagra-salut-disponibilitatea-chinei-de-a-colabora-cu-ue/",
+   "source": "caleaeuropeana",
+   "published": "2026-12-22T02:39:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://www.bing.com/th?id=ONUT.AYxtKOneAH0JvHzLww0NNA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.AYxtKOneAH0JvHzLww0NNA&pid=News",
+   "topics": [
+    "policy",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ce6bc6b8e3d8",
    "lang": "ro",
    "title": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident",
@@ -341,6 +390,10 @@
     {
      "source": "Ship & Bunker",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmVGNTRrQm1tRFd6Q0pCMHZ0N1hlNEppVWZqNUJTbTFWLTl6SXdCS3Bka0lfRnpNLXVWSTZBbFRiRHB4SHhERzhtbUtlUDFQZGZVSHFyYTRfSG50bGNlbGEwb0ZoT29XeFFGMk11OVk5dXpnSU81YWJINjRtOWVqOG9vTDlfZWxqckNiLTR5MzU1TnNZRmlOeDJYa3FXYUhVaS1z?oc=5"
+    },
+    {
+     "source": "Data Portuaria",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU5PWUU3MThNQ0xmRzNoMXhZb1JlVzNLdWc4WTBxMm9TRkhqMjA4MkpGa0Z5WXVtdHhBR2xObi1qc2J0U3NoX0VYMGk0VUhyb2NXR1NxNHdXVWRfcWpzdUJ0T3hoeF9YRGdaZncxWDRlYjF1THAtVERSay03UzMyVlh4Qmg3eHFsZFhhMzhqMFpvUjZDY2FqNlpVOW1idXZnS19seC15YzlBZXZ5V01zUWV6WEkybGhsMTROcVI1eFlYYW9oV1E?oc=5"
     }
    ],
    "img_checked": true
@@ -413,6 +466,28 @@
    "img_checked": true
   },
   {
+   "id": "fc5454ce4933",
+   "lang": "en",
+   "title": "Kallas mulls freedom of navigation in Black Sea with China's FM",
+   "titles": {
+    "en": "Kallas mulls freedom of navigation in Black Sea with China's FM"
+   },
+   "summary": "EU High Representative for Foreign Affairs Kaja Kallas has discussed with Chinese Foreign Minister Wang Yi the possibility of Beijing participating in international efforts to restore freedom of ...",
+   "url": "https://report.az/en/other-countries/kallas-mulls-freedom-of-navigation-in-black-sea-with-china-s-fm",
+   "source": "Report.az",
+   "published": "2026-12-21T18:20:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://images.report.az/2026/12/22/oOEaa0yERS02DVp30Ks55BYGMr6Dq0YAFZ8IVjoe_1200.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.h9iUOXmzUsxEoQOsNyHhmA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "27e98cf821d7",
    "lang": "en",
    "title": "Romania Exposes Russian Sabotage Plots Amid Black Sea Drone Attacks",
@@ -452,6 +527,50 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "525688c93427",
+   "lang": "bg",
+   "title": "site.btaЕС приветства готовността на Китай да допринесе за подобряване на сигурността в Черно море",
+   "titles": {
+    "bg": "site.btaЕС приветства готовността на Китай да допринесе за подобряване на сигурността в Черно море"
+   },
+   "summary": "ЕС приветства готовността на Китай да допринесе за подобряване на сигурността в Черно море, каза днес говорител на Европейската комисия на пресконференция в отговор на въпроси, свързани с телефонен ра ...",
+   "url": "https://www.bta.bg/bg/news/world/1272295-es-privetstva-gotovnostta-na-kitay-da-doprinese-za-podobryavane-na-sigurnostta-v",
+   "source": "БТА",
+   "published": "2026-12-21T16:26:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f6ce2852b73d",
+   "lang": "ro",
+   "title": "Uniunea Europeană discută cu China pentru restabilirea libertății de navigație în Marea Neagră. România și Bulgaria vor coordona un centru de securitate maritimă",
+   "titles": {
+    "ro": "Uniunea Europeană discută cu China pentru restabilirea libertății de navigație în Marea Neagră. România și Bulgaria vor coordona un centru de securitate maritimă"
+   },
+   "summary": "Uniunea Europeana a discutat cu China despre restabilirea libertatii de navigatie in Marea Neagra si protejarea securitatii alimentare globale, in cadrul unei convorbiri purtate marti, 22 decembrie ..",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/uniunea-europeana-discuta-cu-china-pentru-restabilirea-libertatii-de-navigatie-in-marea-neagra-romania-si-bulgaria-vor-coordona-un-centru-de-securitate-965061.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-21T16:21:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/15/Claudia%20M%C4%82NASE/comisia.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.LajIiISadZaWFt8-i1aW1Q&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7992,6 +8111,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -8690,6 +8833,34 @@
    "img_checked": true
   },
   {
+   "id": "ad868ffe8af5",
+   "lang": "ro",
+   "title": "UPDATE - Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina",
+   "titles": {
+    "ro": "UPDATE - Intervenţie de urgenţă în Marea Neagră după un incendiu izbucnit la bordul unei nave aflate în zona Bara Sulina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUW1CYy1DVGFoMlNEeVhid3VJVFVSVUhwZ3pta1RoMXpnbEpUSjh1Y3pXSFNpMTFpOTQxdGc2TTNucnFIV1J2SFRkWHNrSWkybWFTelNEMEg1TW81YnFPX3hnLVNPU3FYdURKOG5fMnh0OElMOEtRLVRRWEhTTVUzeTlWU0VwMURnMDJpdnh0RGlfU0ZjdjZQMHltVlJKanRUNWtLRGs4dkxmU1hvZXVCSGpaWHRYWlZPZnRveUNuVTFUeHQxVW5jYVVjWWNzN2w3OUVaRlRDWEEzQ05lNktJZlY5VmdyR2R4OEJiN3I2U2s3X3NDTDE0SlFIeHB4VnM2TzNJc3JPOEw?oc=5",
+   "source": "News.ro",
+   "published": "2026-12-18T12:34:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Stiripesurse",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08xMDN3VnphRmtSc09WemlxeEhBWTB3TXJyMktyZ0VmM2pmTjdjMVpGa0pScXVPMGJNMlFTSFd0NjRkcjBJa2cxR1RjMTV4M1ZpcnlOZll0cjU3QXd0LThDV2phckdYZV9XZ2txS3F6d3FzNW9wZDk3OHlaZFFvNGx2djZyeENQZEcwM2VxVDIwMDhjRi1VRUZZMWtvWXNZWTJocXpjOG94blQwX2pCTmNWQQ?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "769d690c8cc2",
    "lang": "en",
    "title": "Eight Countries Meet in Berlin Over Threats to Black Sea and Middle East Shipping",
@@ -9200,30 +9371,6 @@
    "img_checked": true
   },
   {
-   "id": "7c396b37e0be",
-   "lang": "ro",
-   "title": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român",
-   "titles": {
-    "ro": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român"
-   },
-   "summary": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român.",
-   "url": "https://www.mediafax.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-portul-constanta-in-pericol-de-privatizare-mascata-aur-solicita-garantii-pentru-pastrarea-controlului-statului-roman-23861817",
-   "source": "Mediafax",
-   "published": "2026-12-18T08:55:00Z",
-   "fetched": "2026-12-22T12:16:00Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6cUgYSqeML4uTxhJomdxaA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "104cbf4e352f",
    "lang": "en",
    "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
@@ -9467,6 +9614,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "397072b48e6e",
+   "lang": "ro",
+   "title": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța",
+   "titles": {
+    "ro": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța"
+   },
+   "summary": "Comvex Constanța, cel mai mare operator portuar specializat în manipularea, depozitarea și transbordarea materiilor prime solide vrac din arealul Mării Negre, a obținută o finanțare nerambursabilă de ...",
+   "url": "https://www.economica.net/comvex-terminal-constanta_1006387.html",
+   "source": "Economica.net",
+   "published": "2026-12-18T06:40:00Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/comvex.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.KkpslEVUo9YpCDNpGxZ5lQ&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10866,6 +11038,39 @@
    "img_checked": true
   },
   {
+   "id": "a4bdd058a89c",
+   "lang": "ro",
+   "title": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român",
+   "titles": {
+    "ro": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român"
+   },
+   "summary": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român.",
+   "url": "https://www.mediafax.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-portul-constanta-in-pericol-de-privatizare-mascata-aur-solicita-garantii-pentru-pastrarea-controlului-statului-roman-23861817",
+   "source": "Mediafax",
+   "published": "2026-12-17T18:41:31Z",
+   "fetched": "2026-12-22T13:03:31Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.6cUgYSqeML4uTxhJomdxaA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Gândul",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNa1cyak00Qll5X0E5dVUwRW9td1cxYUV2WElZVHloOEZKTlZTLTBzOEpCMXVTWElJTU5fZTZFR2dHazZGdFBjeEN3Y3M3X1VBR0d0Vms0clYzWW1GSlM4UWNwbHhMN2FkRWVUSnQxX2lRRnN2Y0FHQ1liNU1lT1FJblkxeEFFT2tCM29NQnJZZ1VjbVB5R2M1UzAwYlBFeFVVdGJPNF9mYVhoSVZoMkpYcm1HeERiak5Nak1zQnRVM3dmWS1jbWJndWFTWkk5MHFHNFcybU1LNTNjRl9RdjlsRmVXLTlRamlFNElObEZNWTBlVXFUYl9xQUY4VFZuUEN0Q2xHYUx5ZXFab1pid0xlVUJCa3pXMFpwYldnY2plcjQtX2pKdUJRM9IBrgJBVV95cUxNV1UxSXhzTlpvMzExXy13WGhyZWFvR1hIdVE2M082d3JTOHpaVWV1OTZkeFNESnlDQW05T0RVd21RWkM0MUNpbElQdlpPQjR3aWwxaHJDNUt4RjdlRElBZmdoNmd3ektrT29kSGxja2doZVIweGZycFpjS1F1RXhCQVNBUU9ZX1ZWRVNCV0VBeUpFamsyWFVaUGh6Y0Q5RWh5Wm9JTlIzdG92TmNGd0hZcURlVTl0cEdxdjZkcDI1YXVnSEpjdkE1MjNuRFk1X0dnN3NTSEQ2NmhLcU5Ld1lwRVRnQV9OdXBFdFIxZW00V1d4cW5DMElhMGc5TkFCWEwteVpMMEVIVGNDNXVjMDlHbnZUV01RdFVSOTJsNmVuWUpzT3hlUzRTWjNkcUItUQ?oc=5"
+    },
+    {
+     "source": "Agrointeligența",
+     "url": "https://agrointel.ro/366207/portul-constanta-risc-de-privatizare-mascata-se-cer-garantii-ca-statul-nu-va-ceda-actiuni-strainilor"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "361fe2ab29e1",
    "lang": "ro",
    "title": "Citește mai multe despre: foc navă Marea Neagră",
@@ -11049,274 +11254,6 @@
    ],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "4abcfc02fed4",
-   "lang": "bg",
-   "title": "Пожар обхвана танкер в Черно море",
-   "titles": {
-    "bg": "Пожар обхвана танкер в Черно море"
-   },
-   "summary": "Пожар избухна на борда на танкера-химикаловоз ORIS SOFI в Черно море, на около 6 морски мили южно от румънския град Сулина, съобщават от Румънската морска администрация (ANR), предаде Maritime.bg. Към ...",
-   "url": "https://www.dunavmost.com/novini/pozhar-obhvana-tanker-v-cherno-more",
-   "source": "DUNAVMOST",
-   "published": "2026-12-17T17:27:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "https://www.dunavmost.com/snimka/202612/Original/428bd943954041b8aa6940f5f86bc7d9.webp",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9729328aa3df",
-   "lang": "en",
-   "title": "Barley Prices Steady in Black Sea, 17 Dec 2026",
-   "titles": {
-    "en": "Barley Prices Steady in Black Sea, 17 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUJpVzRHVzg2LWc0b1JaSjBJN3piQU9nOHcwOE45d1BVV3FobVEwZGRMVkdlZzJZV1l4QlJodWZkZDhnUHpsWi11TFJzLXByY0JOZndMWmd6MXlpSlliUVlUVWROWlNzUEtOSkJpNmxRTl9aY3pYMFV3UDMyV0xMSnNMTk9GdW5HdHNRM3NjRmIyWUZsQmZLRlJB?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-17T17:12:20Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTdrY2ZtdmtNbElJc2FRbHdpb0RLY0EyRkt1Tnpqd0h3VWVmR0xaSTNkUE9GQVVNMFZnQU82eDdfUWJtYlZENEhsdjJLT2lfN1NSSG1VZktpZ19Qa1lXZ25KMzBCQkJzU1JtZVNwQVlLeGViMGFKMzI4ajBfSUFLc0IxN1RwbUM5dEE2bzRwcHIyanN1NktSazRn?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHBiNE52QVBtNGZJMXBYREJHX1ZpMGVqNEcxS2xkX2UxZEpqa3FOWExzWjRyUmcyN3ZFODVDYkRfNFIzX3g1RnoxQ2dpcWVLc1BROTBxU1p6eUs3el9oYjFocGRlQ3ZsT1JzaGR0dzVIOGt6aHB1S05OeVRXZXBCTDRnbEhiUEpRNkJrVTU3MW1YMEU?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "3494986afe18",
-   "lang": "ro",
-   "title": "Video Alertă în Marea Neagră: incendiu la bordul unei nave în apele româneşti, lângă Tulcea. Primele imagini",
-   "titles": {
-    "ro": "Video Alertă în Marea Neagră: incendiu la bordul unei nave în apele româneşti, lângă Tulcea. Primele imagini"
-   },
-   "summary": "Un incendiu a izbucnit azi la bordul unei nave comerciale aflate în apele teritoriale românești ale Mării Negre, la aproximativ șase mile marine (n.r.: aproximativ 11 kilometri) sud de Bara Sulina. Na ...",
-   "url": "https://observatornews.ro/eveniment/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-in-apele-romanesti-langa-tulcea-cauza-necunoscuta-676090.html",
-   "source": "Observator News",
-   "published": "2026-12-17T17:09:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/18/nMbhxLvIL7p_3O.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6JSY-arFdrjt2PobYI0NrQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Observator News",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWIyejFBT2c0OEJ6cU94aGpFVGtCNzV2QzJSaGJpeERBbGU0endVTldZZnhxbUppeXJjams3YV9DcTFGSXdhaG16YlhVUlRBbWFyaVlxRlE1bGRrWVg4bFVyOHZzNVJMMV9TV28xdXlDVjN2dmZxbWJaZnNkYUNwV2VXeXZNcVNUelNHSmRRQTlhN3B4d0ttTHNKRE9xWUNRTUI4VlloRGxfcTFGY2RKWXV4TEZBVHExOVh4eHduSTZXVl9FbnpwUU5JSWk2WWJQWjN2UE5vMEVUSnpPeHNtTzhyaw?oc=5"
-    },
-    {
-     "source": "Veridica.ro",
-     "url": "https://www.veridica.ro/stiri/alerta-in-apele-teritoriale-ale-romaniei-din-marea-neagra"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "30b353d3a364",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră: o navă a luat foc în apropiere de Sulina. Echipajul nu răspunde la apelurile radio",
-   "titles": {
-    "ro": "Alertă în Marea Neagră: o navă a luat foc în apropiere de Sulina. Echipajul nu răspunde la apelurile radio"
-   },
-   "summary": "O situație de urgență este în desfășurare în Marea Neagră, unde un incendiu izbucnit la bordul unei nave comerciale a mobilizat echipele de salvare. Primele informații indică faptul că flăcările ar fi ...",
-   "url": "https://adevarul.ro/stiri-interne/evenimente/alerta-in-marea-neagra-o-nava-a-luat-foc-in-2580220.html",
-   "source": "Adevărul",
-   "published": "2026-12-17T17:06:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "https://cdn.adh.reperio.news/image-9/9d782e8f-8b21-47a6-b960-42ebaf7f30be/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TFc8bDZUEs-rNdqU5zVdrQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/observator/nava-comerciala-luat-foc-marea-neagra-sulina-1052502.html"
-    },
-    {
-     "source": "gazarul",
-     "url": "https://gazarul.ro/2026/12/18/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-comerciale-langa-sulina-echipajul-nu-raspunde-la-apelurile-radio/"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzlTaHFJdGJWVWlkNnlJVXN2UWpKeXJHNk5hTHlzOWc5OVRka2FrZ3FHS2tYREttUnE4dUhNNkVzY1pvUTBRYXRneV8zLVR0VmhzcDBVUTdJaWk4TE1CRXVGR0tSSjNQVXMwWFZVNjBJOE4tVTdnaldiQXUxQ0hyR0hmUzJzdGI4elpvb2k0d1dTQUpOSWItQ01YbGN0RlhPd3Bac1BSeUpGQlFvTU1kRTJlWWE4ZXpqeHplUVBiR2s?oc=5"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/interventie-in-apropiere-de-sulina-nava-flacari-comandantul-navei-este-dat-disparut-7revzbz"
-    },
-    {
-     "source": "Wall-Street.ro",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTlBTGJEbWYwOEdxckJJV2VWU2tEQVhLN2VXbEhUQ202NXFOQ3JaRkR0WVVaaEw5bFMtd19QQ1ltRUFHOERONFU5UDd5TjVzLUJJXzRiVm9wbGRMdXZGQWEydjJQR2N4SlBwZG50U2JEcnJ1TkhYRmRkQzhwRzhqR05qWDd6V2tpejc5dkNhdVdmdFNK?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "909ce692e70e",
-   "lang": "en",
-   "title": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
-   "titles": {
-    "en": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3ZPazNXTjQ3OTlHT1VHczQ2M19NR2RiRi1JYUpXQ05TUUpTTkVMS1otWXpzNFFJN2ZkSmJaMkx6OWRGQnA4N2NFZkFfcDg0WWY0VzVZYXhsM1habW5PSGR1VGhkaU5qaUpFVWVEamxnUGVtVnFNaEo4cGFhVTFLZ19NMkxHSmExZ2V2bW9XY3ZIdHFIVEg4WUh2Y0NPN2lpZ2YxQU5PU1FiUzctSHlYVEg5bko?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-17T16:58:09Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "06dd801441ab",
-   "lang": "ro",
-   "title": "Marea Neagră ar putea fi ținta unor noi atacuri rusești de Crăciun și Revelion. Kremlinul a anunțat că armistițiul de sărbători dintre Rusia și Ucraina „nu se va aplica” în Marea Neagră",
-   "titles": {
-    "ro": "Marea Neagră ar putea fi ținta unor noi atacuri rusești de Crăciun și Revelion. Kremlinul a anunțat că armistițiul de sărbători dintre Rusia și Ucraina „nu se va aplica” în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVUQ0aDNiRTNOT3FpUzNqRnYwZjRhcmliclFuWkhNNnNMcmwxelYtcnJsbFRRcGtRQmozVGtaVUlMZzgxYWUxWjJRWWtrdlVUUThmd3NIOEk1WmdtcWZZcEVQWG02RlFkMWxsN3NKanNHdWxxVnk2d2dDdEU5RkFoWGtuRVJQeDdTRDNVNDlYTDVWWGwtanUtQVBCdjVPYzBfMllBdzA2bWVtUTBQajJOdXRlVXpTSFRFOUVoejhDcFQzblhlTXpxYzZDSEdpYnBVS2tyNW1JdXZRb0FKVjBnT3dOOUVDcFpGR1NoUmx3cVRoNzJNT1luOTJwQzlubm9jb0V6LWU3ZmFWb0VuR05qSWtZX0l5bUlYZEx3RWl1aTE4Yy1Y0gGqAkFVX3lxTE1HdURwVl9GV0hHQkxCQXNCWGlCWmZ5U3RCalMtRlpyTmpjbEE3QkMyVERFOUtQaFotZFR6VHhsTEtTSmZKdGpjNHB5QkstVmNzaWZWMktZaEVWS3VfaVdjeVJneWkwQ0Z0TTQ1VVgyd1ZyQTZVRTMxRXItMVJuNXdWZGZLeUtXTFFTdWRLa1VMWC00aWV1Um9QdllPR2haZnNJQTRtQTh6UjNoRWZ5NWp0aHJOcDNLTDVvaXEwTTJoM3VjZUVmZ1JzVGY1aUg2TTg5SXRoZkdIbzE3bEpKZElSTkY0M0hBdE5qX29Qb1hfbjMzT1ZfZDFiQnZ3ckNORHpPS3QwaDVINjFrcmpTcTNmSlllRFowZ2tmUklWMldNNmtiMF9WczdyYlE?oc=5",
-   "source": "Aleph News",
-   "published": "2026-12-17T16:57:49Z",
-   "fetched": "2026-12-21T18:56:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "91c89d9b9463",
-   "lang": "ro",
-   "title": "Incendiu la bordul unei nave comerciale în Marea Neagră, în apropiere de Bara Sulina. Autoritățile române au trimis o navă de salvare",
-   "titles": {
-    "ro": "Incendiu la bordul unei nave comerciale în Marea Neagră, în apropiere de Bara Sulina. Autoritățile române au trimis o navă de salvare"
-   },
-   "summary": "Un incendiu a izbucnit vineri la bordul navei comerciale ORIS SOFI, sub pavilion Panama, aflată în Marea Neagră, la aproximativ șase mile marine sud de Bara Sulina.",
-   "url": "https://www.mediafax.ro/social/incendiu-la-bordul-unei-nave-comerciale-in-marea-neagra-in-apropiere-de-bara-sulina-autoritatile-romane-au-trimis-o-nava-de-salvare-23862367",
-   "source": "Mediafax",
-   "published": "2026-12-17T16:57:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_8987986-scaled.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.wSzq2ZYaRpMRJOjbj5ERFA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Financial Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzRObzZlUnlKSjk5OUl0LV96RE90RjB0Q2ZIemZaNXVmTFJuNFhoMlJXOXJ6ZGJpMEdlczUxdTgyVDZhWnRVWV94engyeXJ5eGsxTFR0a1lCNV9fc2pCbU1qa3dSX3hENkdXZ2YycXVYZ3VuenUwVlFybm0xYjBkRWprQlNiZXAxbnV1OTF2NVF3Wl9kbnA5OHdoQUJQYTVtZUJBamRXaEdzbXk1eW5HcEIxZ2pPQkkwTGJMWTdQd05oX3hyZUJWOTBPS0xQTHZyMmVUcGVyT21aTFFOUTBuVXZoR1JUUUVfOXdNdGpNTmJjM1A3bURtMGdEeTd3ZnZ5eHE5M1RiNG9EQ3IzZmc?oc=5"
-    },
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmJQXzIxZllxTDBVaVo3cnQxUEhva1VDRXREcjBLVUE5ZEtmN1EzNllqRGY3Uy1QdWVDYU50Smdhb1kxb0hlaVpBalA5RnVGYU8waGRpUHdvZDdKbzJ5X3IyMUhTT1dOZ0tWSG5vSGhkakgyN3dhc2ZvcFdoVVZvTDE1R2ZVallCeGdNU3VJWDhwRTczS2xSbHR1cVFzYUJDLXUwWWQzWEh1WnM?oc=5"
-    },
-    {
-     "source": "Știrile PRO TV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-in-apropiere-de-bara-sulina-intervin-echipajele-de-urgenta.html"
-    },
-    {
-     "source": "Euronews România",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3ZLT0kwTEktNGRyZWZDQVE1eUhCMEtlY2UwNWxfT09zbE1ULW9MOGZqSEVMVlNGUXBwQ2lHNm5Hd1hDRU5lckNmZ3BTeHkzenVWbDBabjhJRVRZRnBHZE1rYkV1R1I5SXZBNDRSNlo4M2tCS1VPVncwS0FtQlkwUW9sMzRjX0hkMGZlb3l1dnRKM3ZJUlB1SWtsSkNnMkhxZUNxYnVRWmlPOFJfX3hFdnF4Ung?oc=5"
-    },
-    {
-     "source": "Ziarul de Iaşi",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZndTVFo1aWlPbF9hNzZ5elp0MTNCMmhxSUQ2Z19jTzQ1ZWR3cE1KeEswUmRON25qTWNCV19ndi1NRTd1OUFab05CR1N1d3VJNlVzcndpTnN0SV9LUEl4OGFWWGNwczNMTm5nWWxCQlQtc0ItVy12V0JlLWxuRTlZWFRscVczVUlWRE5yMmdwLVZkTlZWODFGUjJfdUh1MWlnOWtSbU5SMkItamdpSDYxbm9OcnRnRnNZWmFYSjBRYVBDVmx1bmNuWEVjNHdLSlpncmFRVWotcTFvcWpsUnNSYmdRZw?oc=5"
-    },
-    {
-     "source": "tvrinfo.ro",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYl9ZeTdIaUcxcEhnRkFqYU15RzhvMUpTTHVsMzdqekhPMExfZGlJX1NvT0FQVHN0Nlg0YjhPR3B2ZjlpT2tDY09iN0VweWtOMEFOR3k2MjNVMHBSb1dlY0JUYjNlRzBueW81bFh1a2FNSDFhMDlZU1hoZUlMU2E3dE5Ybng2X0tsbW81NjAyMjR2NXZyMHBzMTAxRXdORm5JVUxoTDlZSFY0eDByLTZSTXNOU09ueE5SVGtFZjR1UEZpUmRvS213dEROQkpEY3owZjhIdnd0SE41VUdmU1JfNGZHdENhdDZwY1F0ZFRGNGM?oc=5"
-    },
-    {
-     "source": "tvrinfo.ro",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnpWOVZwWGdxZVlsazdKcHlsdmdBZmpCbDVMazFER2JKNUJ1cjJtRkxlNmdzV2J4TmNMWmk2Y2ZaNndQRi1DQVd5YWNXWmJOdEZGMENIXzJSTEtfWVA1cVdPYnlRaUZ1czFhanJMWjBZbFYzLWtuZkZjQ2NUS0Z6UnpwcGJNbGdsUDRMbjJ5d0pKRnRDMHN5eW1nc0sydGJabU5vNjVvenpvUGoycjFXNF9RbjZvc29MTk43SjhidFR3VVc1Vld4TE00NU5ZRU1EZy1TdlBFbDc5UQ?oc=5"
-    },
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-comerciale_3945877"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "75a7c66b2901",
-   "lang": "en",
-   "title": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters",
-   "titles": {
-    "en": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters"
-   },
-   "summary": "Romania’s Foreign Ministry has strongly condemned the December 18 attacks on commercial vessels in the Black Sea, saying that Russia’s destabilising actions have direct consequences ...",
-   "url": "https://sofiaglobe.com/2026/12/19/romania-condemns-latest-attacks-on-commercial-ships-in-black-sea/",
-   "source": "The Sofia Globe",
-   "published": "2026-12-17T16:55:17Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://sofiaglobe.com/wp-content/uploads/2026/12/oris-sofi.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZHwgESCsqSNlYfoD5p7t1g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbklmWElxdDg3dFQ4Si1JR3pLOUNVZVFVSmltdVpQMHA0dWlHb0pVWGlXWjhMdG9SM3l0WHlkT0dUZGVwQVBfOGo2dHVTMEsydjZIeGt6Q3ROMS1XVXhiT0ZKLTNvbjRmRDVWUDZMVG5NVzJUMHk1d3VDVmcxNVl6QnhNM2w5OWlsYjlvay13R2VUM1JkbDZLdUtOak1qY2xTMkFVMWFtWDRERldFMXVCM0MwNC02a0VjNHNKRE96TnFzQkhFTzEtckZ3cHliM0NhSFdLcjBQUmRZdDdDOGRkbjV4QW80UzItcDV3Z0ZfMkY?oc=5"
-    },
-    {
-     "source": "The Sofia Globe",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWViaDhldksxeHVNTHRUaVh4TllTVGhhbmJjVG9Wa1BRX2FDZWRWMndacGQ5WTNhU3FjcXVTWUxZakMxd2dOeWZzLVBHWHhUUWJoQmpIZGN3aWFnX2g0bmFqcElVd0RZaWtVcUdZVG5CMGVTUmdoV2lnS09sbTVsVklLWWR1MDZ6STJNSjRLYVkzRmRoY29aSE5sSnlwcVVu?oc=5"
-    },
-    {
-     "source": "Arab News",
-     "url": "https://www.arabnews.com/world/eu-condemns-russian-drone-attacks-on-vessels-in-romanian-waters-3017077"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
