@@ -77,4 +77,4 @@ MIRES and BIVOLA share an ISM manager, Fleetcraft Management LLC of Sumgait, Aze
 
 ### The European Commission's reply
 
-Fotini Ioannidou, Director for Waterborne Transport at the Commission's Directorate-General for Mobility and Transport (DG MOVE), replied to Black Sea Way's inquiry of 21 December. She said our questions about European operators working at Primorsk had been passed to the European Commission's Spokespersons' Service, which will provide an official comment in due course. We will publish it when we receive it.
+On 21 December Fotini Ioannidou, Director for Waterborne Transport at the Commission's Directorate-General for Mobility and Transport (DG MOVE), replied to Black Sea Way's inquiries. She wrote that DG MOVE had shared our enquiry with "the European Commission's Spokespersons' Service, which handles media requests of this nature", and that "a reply will be provided in due course". We will publish the Commission's answer when we receive it.
