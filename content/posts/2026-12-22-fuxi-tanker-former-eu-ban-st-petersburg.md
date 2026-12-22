@@ -2,7 +2,7 @@
 title: "Once banned from EU ports, tanker FUXI is on its way to St Petersburg again, with Italian class and a London insurer"
 date: 2026-12-22
 summary: "Germany detained the tanker in Kiel in 2023 with 42 deficiencies, and it was then banned from European ports for skipping repairs. The ban was lifted in March 2025. FUXI now sails regularly to St Petersburg, while the Equasis database still lists the company responsible for its safety as unknown."
-author: Black Sea Way OSINT Desk
+author: Marina Valdi, journalist
 image: assets/uploads/2026-12-22-fuxi-marinetraffic-gulf-of-finland.jpg
 kind: news
 draft: false
