@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:17:34Z",
+ "updated": "2026-12-22T10:24:10Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -1973,6 +1973,28 @@
    "img_checked": true
   },
   {
+   "id": "4196282afd01",
+   "lang": "ro",
+   "title": "Baie în Marea Neagră cu doar câteva zile înainte de Crăciun! Imagini neobișnuite din Portul Tomis",
+   "titles": {
+    "ro": "Baie în Marea Neagră cu doar câteva zile înainte de Crăciun! Imagini neobișnuite din Portul Tomis"
+   },
+   "summary": "Temperaturile de aproximativ 13 grade Celsius au adus imagini surprinzătoare în Portul Tomis. Mai multe persoane au intrat în Marea Neagră înainte de Crăciun.",
+   "url": "https://click.ro/actualitate/national/baie-in-marea-neagra-cu-doar-cateva-zile-inainte-2580622.html",
+   "source": "Click!",
+   "published": "2026-12-20T12:13:00Z",
+   "fetched": "2026-12-22T10:20:42Z",
+   "image": "https://cdn.adh.reperio.news/image-0/024400a6-6335-4fea-9099-5ddc68e6aded/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.eCzVLPHjKx23TMkj8qJonQ&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ce92256bc1f8",
    "lang": "en",
    "title": "Bulgarian PM Rumen Radev ignores BGNES question on Bulgaria’s support for Romania following Russian attacks in the Black Sea",
@@ -2412,6 +2434,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "19d897b3c16f",
+   "lang": "ro",
+   "title": "FOTO+VIDEO Baie în mare, în pragul Crăciunului, la Constanța! Mai mulți oameni au intrat în apă în Portul Tomis",
+   "titles": {
+    "ro": "FOTO+VIDEO Baie în mare, în pragul Crăciunului, la Constanța! Mai mulți oameni au intrat în apă în Portul Tomis"
+   },
+   "summary": "Vremea neobisnuit de blanda pentru aceasta perioada a anului i-a scos pe constanteni si pe turisti din case, iar unii au ales chiar sa intre in mare. Duminica, 20 decembrie 2026, in Portul Tomis ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-baie-in-mare-in-pragul-craciunului-la-constanta-mai-multi-oameni-au-intrat-in-apa-in-portul-tomis-964777.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-20T05:44:00Z",
+   "fetched": "2026-12-22T10:20:42Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/20/ANA/port-1.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rZmcWSAcRN9FZDEoBbiiIg&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7773,30 +7819,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-22T10:13:02Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11344,28 +11366,6 @@
    "fallback_image": "",
    "topics": [
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ea83b46ee0ae",
-   "lang": "en",
-   "title": "Kremlin says holiday ceasefire will cover Black Sea only if Ukraine refrains from strikes",
-   "titles": {
-    "en": "Kremlin says holiday ceasefire will cover Black Sea only if Ukraine refrains from strikes"
-   },
-   "summary": "Russia’s Defense Ministry statement on a ceasefire over the New Year holidays made no mention of the Black Sea.",
-   "url": "https://www.ukrinform.net/rubric-ato/4196426-kremlin-says-holiday-ceasefire-will-cover-black-sea-only-if-ukraine-refrains-from-strikes.html",
-   "source": "Ukrinform",
-   "published": "2026-12-17T16:20:00Z",
-   "fetched": "2026-12-17T17:43:19Z",
-   "image": "https://static.ukrinform.com/photos/2017_05/thumb_files/630_360_1496062438-6655.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
    ],
    "places": [],
    "also": [],
