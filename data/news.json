@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-22T08:54:18Z",
+ "updated": "2026-12-22T09:01:08Z",
  "items": [
+  {
+   "id": "3981f08f6cd0",
+   "lang": "bg",
+   "title": "САЩ застанаха зад Румъния след ударите с дронове по три кораба в Черно море",
+   "titles": {
+    "bg": "САЩ застанаха зад Румъния след ударите с дронове по три кораба в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Vc1V0cDlmcUZ0TElNdmE4OTdveTZiekJZSmM5ZmVQY21aUlNjRGZOVkhFNUFvdENwVllwdU1TQzZybDBadDNHd2ZHYmd1ZWVjU3A4NEtOdV9ZT1FMYnAyVktrTQ?oc=5",
+   "source": "www.24chasa.bg",
+   "published": "2026-12-22T08:50:00Z",
+   "fetched": "2026-12-22T08:56:58Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "e0d5bbdf596a",
    "lang": "en",
@@ -17,27 +39,6 @@
    "fallback_image": "",
    "topics": [
     "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1177beb90eac",
-   "lang": "bg",
-   "title": "САЩ потвърдиха подкрепата си за Румъния след атаките срещу кораби в Черно море",
-   "titles": {
-    "bg": "САЩ потвърдиха подкрепата си за Румъния след атаките срещу кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczcxU2FobEtUeFlFNXgzd2c5bnpvY2J3NTdCVmtGVzBSTFgtX25aZGs0X1dBUDYzaWV4LWl5YlR6MV9wMmxpcVVHaUstNGRpeVl6MFBjNVFYXzFHcmZKTUhfOXQtZlR1elpET05NOWhCWExZNTR3b2pWZTNfUTdNbXFzNkx6OGRQdU5pNGpuUjN2bVl2cUVSck1jQkxWZ1plR3BaWmx6djJSbmNMVkhoVURxSkxLaE9UX2pHUm9IWDQ?oc=5",
-   "source": "БТА",
-   "published": "2026-12-22T08:23:32Z",
-   "fetched": "2026-12-22T08:49:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
    ],
    "places": [],
    "also": [],
@@ -400,6 +401,37 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "07884af26046",
+   "lang": "bg",
+   "title": "САЩ потвърдиха подкрепата си за Румъния след атаките с дронове в Черно море",
+   "titles": {
+    "bg": "САЩ потвърдиха подкрепата си за Румъния след атаките с дронове в Черно море"
+   },
+   "summary": "Вашингтон осъди ударите срещу три търговски кораба край канала Сулина и предупреди за опасността за цивилните екипажи и свободата на корабоплаването.",
+   "url": "https://btvnovinite.bg/svetut/sasht-potvardiha-podkrepata-si-za-rumanija-sled-atakite-s-dronove-v-cherno-more.html",
+   "source": "bTV Новините",
+   "published": "2026-12-21T12:48:00Z",
+   "fetched": "2026-12-22T08:56:58Z",
+   "image": "https://www.bing.com/th?id=ONUT.f2vcAinXXrn1ejETN9rk-g&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.f2vcAinXXrn1ejETN9rk-g&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczcxU2FobEtUeFlFNXgzd2c5bnpvY2J3NTdCVmtGVzBSTFgtX25aZGs0X1dBUDYzaWV4LWl5YlR6MV9wMmxpcVVHaUstNGRpeVl6MFBjNVFYXzFHcmZKTUhfOXQtZlR1elpET05NOWhCWExZNTR3b2pWZTNfUTdNbXFzNkx6OGRQdU5pNGpuUjN2bVl2cUVSck1jQkxWZ1plR3BaWmx6djJSbmNMVkhoVURxSkxLaE9UX2pHUm9IWDQ?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7481,6 +7513,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T08:56:58Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11297,57 +11353,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "3162990614c6",
-   "lang": "ro",
-   "title": "Intervenție de urgență în zona de ancoraj a Portului Constanța! Detalii de ultim moment",
-   "titles": {
-    "ro": "Intervenție de urgență în zona de ancoraj a Portului Constanța! Detalii de ultim moment"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU2diWEJBRnVjMUJzaFF5dDZNZllHTS1sb1M1YkxDSW96RXF0Sk5ZcHNwelBPSzV3UWUxWlV6cEFRNHNhcGJtbXJYdkZjSENZSWtrazRHZlBXMkJyTG9fUDFNdHBpRG9iYzhVeDFyaXoxeTk5TFlZb1JTZ1N1eEhTVlBpcFZCRlR4R3YyNE1nd194XzJiVkdrV1VIRWRmaHMxZ29kSnprSklqNXhRbXFtWTZ4MXIwWUxEdEw1Ym9DMFNtamxLZllpcWZTR1A3bUtmT0NSUUhVaUV2c1U?oc=5",
-   "source": "ZIUA de Constanta",
-   "published": "2026-12-17T13:36:00Z",
-   "fetched": "2026-12-17T14:03:18Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b9ced54d33d7",
-   "lang": "en",
-   "title": "German parliament sets its sights on Russia's 'shadow fleet'",
-   "titles": {
-    "en": "German parliament sets its sights on Russia's 'shadow fleet'"
-   },
-   "summary": "The German parliament has called for tougher action against Russia's so-called shadow fleet in a bid to curb Moscow's war funding and safeguard international trade routes. The Bundestag on Thursday ...",
-   "url": "https://www.yahoo.com/news/world/articles/german-parliament-sets-sights-russias-204829362.html",
-   "source": "Yahoo",
-   "published": "2026-12-17T12:48:00Z",
-   "fetched": "2026-12-17T21:45:56Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c8595bff1132aea506ffff9f38f258c98a1e6ed99cb32901895811a72f9d43da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fea3cf13725e236512cb33faea3b23d4a.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Splash247",
-     "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
