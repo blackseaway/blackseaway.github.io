@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-22T20:54:54Z",
+ "updated": "2026-12-22T21:48:15Z",
  "items": [
+  {
+   "id": "485723f88518",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions"
+   },
+   "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+   "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+   "source": "gCaptain",
+   "published": "2026-12-22T20:19:08Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/20261217-FVB-3-800x534.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "insurance",
+    "energy",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "1299ff37e326",
    "lang": "en",
@@ -742,6 +767,28 @@
    "img_checked": true
   },
   {
+   "id": "305b7a01d347",
+   "lang": "bg",
+   "title": "ЕС съобщи за китайска готовност да съдейства за корабоплаването в Черно море",
+   "titles": {
+    "bg": "ЕС съобщи за китайска готовност да съдейства за корабоплаването в Черно море"
+   },
+   "summary": "Кая Калас съобщи след разговор с Ван И, че Пекин е готов да съдейства за свободното корабоплаване в Черно море.",
+   "url": "https://paragraf.bg/es-saobshti-za-kitajska-gotovnost-da-sadejstva-za-koraboplavaneto-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-22T01:33:00Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1797975199192210.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.V39hpW4gV1RQLUWpJHnbDw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aef09ad18a34",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Ship Drone Strikes",
@@ -875,6 +922,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ebeaa000be88",
+   "lang": "ro",
+   "title": "Ministrul Bușoi susține că România are capacitatea de a contracara atacurile asupra infrastructurii energetice din Marea Neagră",
+   "titles": {
+    "ro": "Ministrul Bușoi susține că România are capacitatea de a contracara atacurile asupra infrastructurii energetice din Marea Neagră"
+   },
+   "summary": "Ministrul Energiei, Cristian Bușoi, susține că România are capacitatea de a răspunde unor eventuale atacuri asupra infrastructurii energetice din Marea ...",
+   "url": "https://www.g4media.ro/ministrul-busoi-sustine-ca-romania-are-capacitatea-de-a-contracara-atacurile-asupra-infrastructurii-energetice-din-marea-neagra.html",
+   "source": "G4Media.ro",
+   "published": "2026-12-22T00:17:00Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/08/profimedia-1083538712-scaled.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BItHpBXJ6gpqijr-WxsKLQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1230,6 +1300,10 @@
     {
      "source": "Realitatea.NET",
      "url": "https://www.realitatea.net/stiri/social/fortele-navale-romane-supravegheaza-infrastructura-din-marea-neagra-la-operatiuni-participa-si-o-aeronava-bu8mh0"
+    },
+    {
+     "source": "Antena 3 CNN",
+     "url": "https://www.antena3.ro/actualitate/romania-a-trimis-noua-corveta-cumparata-din-turcia-sa-pazeasca-sondele-petroliere-din-marea-neagra-815863.html"
     }
    ],
    "img_tried": true,
@@ -6431,30 +6505,38 @@
   {
    "id": "d8fe9fed0da3",
    "lang": "en",
-   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
    "titles": {
-    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
-   "source": "سانا",
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
    "published": "2026-12-19T06:47:53Z",
    "fetched": "2026-12-22T20:51:28Z",
-   "image": "",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
-    "shipping",
-    "energy"
+    "shipping"
    ],
-   "places": [],
+   "places": [
+    "danube",
+    "crimea"
+   ],
    "also": [
     {
      "source": "IFN",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRnlieHltaWxGb2piakNSUFoyZmNNOHZBX2EtZFVsT0JPakVMclMydUw2b2JSR2hUSDJpOXFsOXJxbEZpcWdNQXRPamR5Y3FwY21mM25LaldMRjItOXRFdnBhakFwcGtRb2tVUTdpcjdrc3JkYkgxWkgtME9wZFVYY0FjNS1GXzFyRDQwWThERUZyZFZHcUdDd0E2TW5MclNfWTN3WkJLbW5RU3R1ZEdEVlZCN2FXY2tFeFozNmQzUWlfLUlRc0tHYU1ORVB5Z0c20gHWAUFVX3lxTE4wQi1KR1BaM0ZrOVR4aUd0U2Fha1JlMml1T0pBSDJJZkdTZENlRGlydl8ydnVaZ0sxRmtUcUFIbWpBcHpMMjNqbkFwcmZheDZaZ1JXeDMxTENBdkZ1R0RlU3A4akU5cUJLR3B0bmVxTTNNWlBoUFlhS2JPa0RGUURIcjg0MlVyR2hOT1FxWTRUdGxnMDI5eHQycktKTWJuMjloZ1ZQWHhZQVBmNTltYW5ITTdJZU8xQUs0M3gtZjFrbklMdjdOaGZsLVZXSExWZk5ZYmpNLWc?oc=5"
+    },
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "aa6eb086b8e7",
@@ -8552,6 +8634,27 @@
    "img_checked": true
   },
   {
+   "id": "87b689498964",
+   "lang": "ro",
+   "title": "Incendiu la bordul unei nave în Marea Neagră. Mesajul autorităților",
+   "titles": {
+    "ro": "Incendiu la bordul unei nave în Marea Neagră. Mesajul autorităților"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmJQXzIxZllxTDBVaVo3cnQxUEhva1VDRXREcjBLVUE5ZEtmN1EzNllqRGY3Uy1QdWVDYU50Smdhb1kxb0hlaVpBalA5RnVGYU8waGRpUHdvZDdKbzJ5X3IyMUhTT1dOZ0tWSG5vSGhkakgyN3dhc2ZvcFdoVVZvTDE1R2ZVallCeGdNU3VJWDhwRTczS2xSbHR1cVFzYUJDLXUwWWQzWEh1WnM?oc=5",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-18T17:04:07Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "9ce1490060ea",
    "lang": "en",
    "title": "The vessel in the Bara Sulina area was reportedly hit by a drone, according to the leader of the Free Trade Union of Seafarers",
@@ -9089,6 +9192,30 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10689,6 +10816,28 @@
    "img_checked": true
   },
   {
+   "id": "11279ab818ad",
+   "lang": "en",
+   "title": "Germany hosts European and regional powers to discuss maritime security",
+   "titles": {
+    "en": "Germany hosts European and regional powers to discuss maritime security"
+   },
+   "summary": "Germany's foreign minister is hosting talks to discuss freedom of navigation and maritime trade protection in the Middle East and Black Sea.",
+   "url": "https://www.journalgazette.net/business/germany-hosts-european-and-regional-powers-to-discuss-maritime-security/article_34fbad6c-1648-5fca-84f8-b9056d174bd0.html",
+   "source": "The Journal Gazette",
+   "published": "2026-12-18T06:54:00Z",
+   "fetched": "2026-12-22T21:44:36Z",
+   "image": "https://bloximages.chicago2.vip.townnews.com/journalgazette.net/content/tncms/assets/v3/editorial/8/f0/8f0b4b59-3d47-57d0-94d9-7b1772a13f82/6b254b931c368.image.jpg?crop=1480%2C777%2C106%2C96&resize=1200%2C630&order=crop%2Cresize",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UinPzJBpR3pkmUtZk0-t-w&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e50bd854ae6b",
    "lang": "en",
    "title": "Russia blocking Black Sea grain corridor plan backed by India and partners, says Zelenskyy after meeting Modi",
@@ -10861,183 +11010,6 @@
     {
      "source": "UNITED24 Media",
      "url": "https://united24media.com/world/eu-boards-suspected-russian-shadow-fleet-tanker-in-gulf-of-aden-finds-it-has-no-flag-25380"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cfa14b8fc6b3",
-   "lang": "en",
-   "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-   "titles": {
-    "en": "Eight nations call for end to attacks on commercial shipping after talks in Berlin"
-   },
-   "summary": "Eight nations in Berlin call for an end to attacks on commercial shipping threatening Black Sea, Hormuz and Red Sea trade routes. Read more at straitstimes.com.",
-   "url": "https://www.straitstimes.com/world/europe/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin",
-   "source": "The Straits Times",
-   "published": "2026-12-18T06:10:00Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "https://assets.maestronewsroom.com/media/5dd7c4a4-a961-498c-8029-59f9255b4c95/renditions/f58778bb-80e9-426c-92d1-7501728eeedb_img_hero_lg_9f483eaf.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.txVJqSI5WmxwTeuaUqkIfQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Arab News PK",
-     "url": "https://www.arabnews.pk/pakistan/eight-nations-call-for-end-to-attacks-on-shipping-in-black-sea-hormuz-and-red-sea-3010427"
-    },
-    {
-     "source": "Arab News PK",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5"
-    },
-    {
-     "source": "Profit by Pakistan Today",
-     "url": "https://profit.pakistantoday.com.pk/2026/12/19/pakistan-seven-other-nations-call-for-end-to-shipping-attacks-threatening-global-trade-at-berlin-talks-2"
-    },
-    {
-     "source": "Profit by Pakistan Today",
-     "url": "https://profit.pakistantoday.com.pk/2026/12/19/pakistan-seven-other-nations-call-for-end-to-shipping-attacks-threatening-global-trade-at-berlin-talks"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "5cbb941be838",
-   "lang": "bg",
-   "title": "Външните министри на осем държави призоваха за спиране на атаките в Черно море и Ормузкия проток",
-   "titles": {
-    "bg": "Външните министри на осем държави призоваха за спиране на атаките в Черно море и Ормузкия проток"
-   },
-   "summary": "Външните министри на осем държави призоваха за край на атаките срещу търговски кораби в Черно море, пише Reuters. Германският външен министър Йохан Вадефул прие своите колеги от Франция, Обединеното ...",
-   "url": "https://www.topnovini.com/story/3699531739",
-   "source": "topnovini",
-   "published": "2026-12-18T06:02:00Z",
-   "fetched": "2026-12-18T22:26:51Z",
-   "image": "https://www.topnovini.com/api/v1/images/3699531739?v=d95c1fc0&w=920&h=576",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "350b451d89b1",
-   "lang": "en",
-   "title": "Peskov: the festive ‘ceasefire’ applies to the Black Sea",
-   "titles": {
-    "en": "Peskov: the festive ‘ceasefire’ applies to the Black Sea"
-   },
-   "summary": "After initially saying the maritime area was excluded, the Kremlin spokesman clarified that the ceasefire would cover the Black Sea if Ukraine refrains from strikes.",
-   "url": "https://logos-pres.md/en/news/peskov-the-festive-ceasefire-applies-to-the-black-sea/",
-   "source": "logos-pres",
-   "published": "2026-12-18T05:42:00Z",
-   "fetched": "2026-12-18T13:58:04Z",
-   "image": "https://logos-pres.md/wp-content/uploads/2026/12/peskov.webp",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "78a22f9b0a71",
-   "lang": "en",
-   "title": "Germany urged to get tough on Russia's shadow fleet",
-   "titles": {
-    "en": "Germany urged to get tough on Russia's shadow fleet"
-   },
-   "summary": "Germany should act more forcefully against Russia's shadow fleet and stop fearing Moscow's reaction, the Frankfurter Allgemeine Zeitung said on Friday, a day after the Bundestag called for tougher ...",
-   "url": "https://www.polskieradio.pl/395/7785/Artykul/3765151,germany-urged-to-get-tough-on-russias-shadow-fleet",
-   "source": "Polskie Radio",
-   "published": "2026-12-18T05:30:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "https://static.prsa.pl/images/283b457b-f583-4daa-8f38-001f077cdf9b.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.OfmFbLM_0Z_WgQnVkEnNHQ&pid=News",
-   "topics": [
-    "policy",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8e96ce397a1f",
-   "lang": "en",
-   "title": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul",
-   "titles": {
-    "en": "Turkey, Bulgaria, Romania hold Black Sea security coordination meeting in Istanbul"
-   },
-   "summary": "Naval commanders from Turkey, Bulgaria, and Romania convened at the Northern Sea Area Command in Istanbul for the Trilateral Coordination Meeting on Black Sea ...",
-   "url": "https://www.europesays.com/3451840/",
-   "source": "europesays",
-   "published": "2026-12-18T05:05:00Z",
-   "fetched": "2026-12-20T14:31:30Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797599107.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.YBrBH7bkxgMyUNfhfQ7j0g&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cb76a64735e3",
-   "lang": "en",
-   "title": "Tanker Anchored Off Romania is Struck by Drone",
-   "titles": {
-    "en": "Tanker Anchored Off Romania is Struck by Drone"
-   },
-   "summary": "Romania’s emergency services and border police were responding to a tanker that was on fire off the coast near the Sulina Canal. The vessel was ...",
-   "url": "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone",
-   "source": "The Maritime Executive",
-   "published": "2026-12-18T05:01:00Z",
-   "fetched": "2026-12-18T18:16:03Z",
-   "image": "https://maritime-executive.com/media/images/article/Photos/Navy_Govt_CoastGuard/Oris-Sofi-damage.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.4jEoWLGcqOoc0mvi4UIs1A&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "X",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3bUstZkwzZUxnaklHNGhtRnNOMWZrWmhST1NwY0hkM1ZCN1ZjYkFJTVpqY1RsMDBvczMyaW42RHEyVldXVTFkTEJUUHJibmhudXpFT3AxZVVKVU9WTnRoa05sMjRWT3JMQ2ZzcA?oc=5"
-    },
-    {
-     "source": "Ukrainska Pravda on MSN",
-     "url": "https://www.msn.com/en-us/news/other/drone-strikes-tanker-in-black-sea-off-coast-of-romania/ar-AA2jSXtq"
-    },
-    {
-     "source": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/drone-strikes-tanker-black-sea-185200034.html"
-    },
-    {
-     "source": "Цензор.НЕТ",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDZheVJ6ckRIakpNX1Z5d1JDQ3dhVGRFQ2FMZ2tpaDNwMmVUdnFCWGpCV1FfS3dlWTdGZE9rbXFkOFU5S2ZTZFQ5M1YxM0JUSFNPeEEtVDZTQi1iWHJ1ZjREeGtmYWFEcEdfc2VVNDh1WEFPY3lTN3ZaWDNQbXRCeC1EelpFeGpkNV9iaVppMld4MVlUbWRQV2FRN2l4MXdhMkNFVThNclpTc19RQ2xiRTBqeFFyOVhvUndRNG14VlVzUmptM3c?oc=5"
     }
    ],
    "img_tried": true,
