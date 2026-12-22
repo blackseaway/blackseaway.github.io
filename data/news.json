@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:50:46Z",
+ "updated": "2026-12-22T09:57:37Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -242,7 +242,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "FROGNEWS",
+     "url": "https://frognews.bg/novini/nato-razpolaga-dronove-prehvashtachi-rumaniia-sled-zasilvane-atakite-cherno-more.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -9043,6 +9048,28 @@
    "img_checked": true
   },
   {
+   "id": "e50bd854ae6b",
+   "lang": "en",
+   "title": "Russia blocking Black Sea grain corridor plan backed by India and partners, says Zelenskyy after meeting Modi",
+   "titles": {
+    "en": "Russia blocking Black Sea grain corridor plan backed by India and partners, says Zelenskyy after meeting Modi"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeERPT2UxWVhHdUxyQktYbHhZb256NmlkV1YxdXJkVDZsWTVwWEs1YmNGc256TXdfTGpwQ21uS0ptQUNJUUw4RDI1TVk1WGhuZDgzUnhOT193XzdfV3YyNWJ4Z3pzS1NlUlZ2cGJGOS1BVjZpUGJFbFJWZjFpMW5fb0Z6Y1VVYU1yMzRiOEozUUlDY1JZUnhKQzhPR3VRYTJXWXlfcGd0YmI4VTk1d2I0VnE4M3doQnJNY3Ytd3JnS0xncVZPWkNKZHhNOF9vZ3ozR3d2eVNsWkdKejYwemlvNjJyXzEzMGhBa0JSNGRqM1pCUQ?oc=5",
+   "source": "Press Trust of India",
+   "published": "2026-12-18T06:49:46Z",
+   "fetched": "2026-12-22T09:54:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "4d28313aaa52",
    "lang": "en",
    "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
@@ -11345,30 +11372,6 @@
    "places": [
     "odesa"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "14b0f3100c7b",
-   "lang": "en",
-   "title": "EU Wheat Prices Rise as Euro Weakens, Black Sea Seasefire Remains Hesitant",
-   "titles": {
-    "en": "EU Wheat Prices Rise as Euro Weakens, Black Sea Seasefire Remains Hesitant"
-   },
-   "summary": "Euronext wheat rose on Friday to recover from a one-week low, as a weaker euro reinforced EU export prospects while fresh ...",
-   "url": "https://www.maritimeprofessional.com/news/wheat-prices-rise-euro-weakens-425172",
-   "source": "Maritime Professional",
-   "published": "2026-12-17T16:00:00Z",
-   "fetched": "2026-12-18T17:54:52Z",
-   "image": "https://images.maritimeprofessional.com/images/maritime/w800/adobe-stockganna-zelinska-175748.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain",
-    "prices"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
