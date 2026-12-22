@@ -196,6 +196,7 @@ table.data td:last-child, table.data th:last-child { text-align: right; font-var
 .prose th:last-child, .prose td:last-child { padding-right: 0; }
 .prose thead th { color: var(--navy); font-size: 14px; font-weight: 700; border-bottom: 1px solid var(--navy); }
 .prose tbody tr:last-child td { border-bottom: 0; }
+.prose thead:not(:has(th:not(:empty))) { display: none; }
 @media (max-width: 640px) {
   .prose table { display: block; overflow-x: auto; font-size: 14px; }
   .prose th, .prose td { min-width: 130px; padding: 9px 12px; }
