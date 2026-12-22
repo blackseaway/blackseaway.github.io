@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:18:11Z",
+ "updated": "2026-12-22T07:31:58Z",
  "items": [
   {
    "id": "80245094f894",
@@ -378,6 +378,30 @@
    "places": [],
    "trusted": true,
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ac79b9b875b3",
+   "lang": "ro",
+   "title": "Contract de peste 506 milioane de lei atribuit pentru drumurile și pasajele din Portul Constanța. Consorțiul cu UTI, Automagistral-Pivden și OYL Company Holding a ...",
+   "titles": {
+    "ro": "Contract de peste 506 milioane de lei atribuit pentru drumurile și pasajele din Portul Constanța. Consorțiul cu UTI, Automagistral-Pivden și OYL Company Holding a ..."
+   },
+   "summary": "Compania Nationala Administratia Porturilor Maritime SA Constanta CN APM a atribuit contractul de proiectare si executie aferent proiectului Master Planul infrastructurii rutiere si de acces a ...",
+   "url": "https://www.ziuaconstanta.ro/informatii/achizitii-licitatii-vanzari/contract-de-peste-506-milioane-de-lei-atribuit-pentru-drumurile-si-pasajele-din-portul-constanta-consortiul-cu-uti-automagistral-pivden-si-oyl-company-holding-964980.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-21T11:08:00Z",
+   "fetched": "2026-12-22T07:28:18Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/08/port.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.pHrIpLtPrEnigfZISvSVeA&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -990,6 +1014,10 @@
     {
      "source": "Libertatea",
      "url": "https://www.libertatea.ro/stiri/nato-echipamente-anti-drona-romania-atacuri-marea-neagra-fyp35np"
+    },
+    {
+     "source": "Gazeta de Cluj",
+     "url": "https://gazetadecluj.ro/mapn-transmite-ca-nato-a-adus-in-romania-echipamente-anti-drona-pe-fondul-atacurilor-la-marea-neagra/"
     }
    ],
    "img_tried": true,
@@ -11354,29 +11382,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c80934fc8e3d",
-   "lang": "en",
-   "title": "EU leaders condemn Russia’s hybrid threats to EU, attacks on shipping in Black Sea",
-   "titles": {
-    "en": "EU leaders condemn Russia’s hybrid threats to EU, attacks on shipping in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTZIRmZCVGJHRTZHbVpZS2xaNDByMW15Ny1TWnFPT2RveEUwZ01iVTBRN1IwcWJmbDdpMVd2VlZlRnZ4dFVJMVJ5MHAwaHQyQnl4OVZvVnlvX3kzUGpweGoyRHpFczdKZHhZZnl0X3Q5aG11X2x1UlpsNzBuc2pMTDQtYVlCOEk4ZXVTRGxRZnAtaW9tWFdGSjJ1YkswMElNV3VlNjVEOEdSbThPaGZuZlhYTmtqZw?oc=5",
-   "source": "The Sofia Globe",
-   "published": "2026-12-17T10:33:39Z",
-   "fetched": "2026-12-17T10:51:19Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
