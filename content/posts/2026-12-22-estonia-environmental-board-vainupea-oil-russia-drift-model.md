@@ -5,7 +5,7 @@ summary: "Estonia's Environmental Board told Black Sea Way it can usually model 
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-16-helcom-brisk-map.jpg
 kind: news
-draft: true
+draft: false
 ---
 Estonia's Environmental Board can usually model how an oil spill will drift and spread within 30 minutes of receiving a report, **Allar Leppind**, head of the Board's Environmental Compliance Supervision Department, told Black Sea Way in written answers on 22 December.
 
@@ -15,7 +15,7 @@ The Board also modelled the path of the heavy fuel oil that reached the beach at
 
 Residents found black lumps of heavy fuel oil on Suureliiva beach near Vainupea, about 100 km east of Tallinn and close to Lahemaa National Park. The pollution stretched from Käsmu to Kunda ([ERR News](https://news.err.ee/1610006875/oil-spill-cleanup-continues-on-estonia-s-north-coast-next-week)). By the end of April volunteers and state agencies had collected about 760 kg of contaminated material ([ERR News](https://news.err.ee/1610010484/oil-pollution-from-russia-s-ust-luga-region-washes-up-on-estonia-s-beaches)).
 
-Early reports pointed to shadow fleet tankers anchored near the island of Vaindloo ([ERR News](https://news.err.ee/1610006116/drone-fragments-russian-shadow-fleet-oil-pollution-wash-up-on-estonian-beach)). The Environmental Board then said the oil came from the area of the Russian port of Ust-Luga, where oil facilities burned in March after Ukrainian drone attacks. Its lead inspector for the region, Marit Mändmets, said it could be pollution that reached Estonia "as a consequence of the war" ([ERR News](https://news.err.ee/1610010484/oil-pollution-from-russia-s-ust-luga-region-washes-up-on-estonia-s-beaches)).
+Early reports pointed to shadow fleet tankers anchored near the island of Vaindloo ([ERR News](https://news.err.ee/1610006116/drone-fragments-russian-shadow-fleet-oil-pollution-wash-up-on-estonian-beach)). The Environmental Board then said the oil came from the area of the Russian port of Ust-Luga, where oil facilities had burned in March ([ERR News](https://news.err.ee/1610010484/oil-pollution-from-russia-s-ust-luga-region-washes-up-on-estonia-s-beaches)).
 
 Not everyone in the government was as certain. Interior Minister Igor Taro said at the time that the exact origin was unknown and that the shadow fleet could not be ruled out ([Postimees](https://news.postimees.ee/8461916/suspected-ust-luga-oil-pollution-reached-the-northern-coast-of-estonia)).
 
