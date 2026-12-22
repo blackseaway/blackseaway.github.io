@@ -3,7 +3,7 @@ title: "Estonia can model an oil slick's path within 30 minutes, and says April'
 date: 2026-12-22
 summary: "Estonia's Environmental Board told Black Sea Way it can usually model how a spill will drift within half an hour of a report. It modelled the heavy fuel oil that reached Vainupea in April 2026 and still considers Russia its most likely origin."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-16-helcom-brisk-map.jpg
+image: assets/uploads/2026-12-22-vainupea-oil-ust-luga-map.jpg
 kind: news
 draft: false
 ---
