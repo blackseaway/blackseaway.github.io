@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:08:05Z",
+ "updated": "2026-12-22T15:58:52Z",
  "items": [
   {
    "id": "ace48d3f05e0",
@@ -60,6 +60,28 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ed20590a3ae8",
+   "lang": "en",
+   "title": "Moldova coal prices rise nearly 30% amid Black Sea shipping risks",
+   "titles": {
+    "en": "Moldova coal prices rise nearly 30% amid Black Sea shipping risks"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS1wNDZXZlp6dkVyekJqNTFzUDdLZFNVbVpkbFU1eFl4SUVIY3hyNHB0UldBcDBtWlRlbmJVc0tuN2JJa3NzWndIRVY3VUg3Q2tBVnBHZzVXN3RCYTh6S3ZTMVB3clRzREdTZGMzUld4NEUxdGdEVmtTbjVGRl9VMURZUnYwVTRwS0d4ZktQUmc2bk5HZFk2ZFRGa3E?oc=5",
+   "source": "Radio Moldova",
+   "published": "2026-12-22T14:39:15Z",
+   "fetched": "2026-12-22T15:54:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "prices"
    ],
    "places": [],
    "also": [],
@@ -404,7 +426,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "CugetLiber.ro",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0dHUEFlVmQ2eFNPU0thUUpRTnpVYVQ1UXJ1N2VlTXZVMnV3Q3c3aFF0djE2ZV91RjhmN2tmVGpUTFRPMHgyXzhxUjlCdVJYU3A0MWJDU1J0a2lZVWN3NGowWTlOeml5ZHpIM0lUSmZZb1RLU1FzUV9VV3JiMURvclhEdGw3UmYteDM3akpLbDlNenkxb0hLdW9lQ2FKWm5pa21kSjlRSmh4TVgydnBVNGFJQlJOdzFpRl9YODVUQVJvZFlXOHdPb1hqbG1tRnpmcXc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -761,6 +788,14 @@
     {
      "source": "Observator News",
      "url": "https://observatornews.ro/extern/ue-pregateste-un-protocol-de-urgenta-si-grabeste-infiintarea-hubului-de-securitate-la-marea-neagra-676471.html"
+    },
+    {
+     "source": "PROFIT.ro",
+     "url": "https://www.profit.ro/stiri/politic/veste-buna-pentru-romania-de-la-bruxelles-comisia-europeana-accelereaza-infiintarea-hub-ului-de-securitate-la-marea-neagra-coordonat-de-romania-si-bulgaria-23078948"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/uniunea-europeana-pregateste-un-protocol-de-urgenta-pentru-statele-membre-vizate-de-acte-ostile-si-accelereaza-proiectul-hub-ului-de-securitate-maritima-la-marea-neagra/"
     }
    ],
    "img_tried": true,
@@ -865,7 +900,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHZrY1VDdXhwY2ttcmdCTFdvMGtLSERma0xuUGlXaGtxY29kUlY1OUhkbXpNU1hEZHhPTzRkYmNJenZLdkI2eUdSZldaNlJ1b0p1aHBRUS1nYmFQYjVzVm1xQk02LXc1WG4xWmdDbW41aVFUTnRCcnROeUthejJfbmVISlZDRklFSHpHdU5XT0NBcm5oY2JfV1pMOXRKejZtd3RV?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -1020,6 +1060,10 @@
     {
      "source": "FROGNEWS",
      "url": "https://frognews.bg/novini/nato-razpolaga-dronove-prehvashtachi-rumaniia-sled-zasilvane-atakite-cherno-more.html"
+    },
+    {
+     "source": "FROGNEWS",
+     "url": "https://frognews.bg/politika/nato-razpolaga-dronove-prehvashtachi-rumaniia-sled-zasilvane-atakite-cherno-more.html"
     }
    ],
    "img_checked": true
@@ -2036,7 +2080,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "filternews",
+     "url": "https://filternews.bg/nato-izprastha-sistemi-sresthu-dronove-v-rumaniya-zaradi-atakite-v-cherno-more-video/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -2794,6 +2843,31 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "fadead76d201",
+   "lang": "ro",
+   "title": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța",
+   "titles": {
+    "ro": "Actualizare: Navă în pericol de scufundare, după ce a fost lovită de drone în Marea Neagră, în largul portului Constanța"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRm5MNGhUMEVSelMzRkJULTdUSmxwNlIta3hZM0hMSGZZZ2cyd3NsNm1QOTVIOGx0aTJqRzZWVDBOZGVCaXhhSktQRWI2RTVjdm05dG1UejZoNlQ2ZE02U3B4MGhmeHplRmJWbjdNa1lQZnRmLVBWMWYtd1NaRFhVRXNfQTFhanJ2S0kzNzBKSzlFREtLd09PMS0tSlhaWFFkamZQNGlJV0pNZ25nekwzek5WWHp1NXp0RHVpcUFUY0hTa3k0Ykc3OTVLRXZuUQ?oc=5",
+   "source": "ipn.md",
+   "published": "2026-12-20T08:45:08Z",
+   "fetched": "2026-12-22T15:54:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -8395,30 +8469,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-22T15:04:25Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11189,34 +11239,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJjLXlTU3VqZEhpc3hpOU5nTHdMek1yQzlnWHluNFBNRnRHSE1KMUd6bHNnNkxjYkF0aGJrUUFYRHlXNDA4OVU4TG9BNFJRRUxKa0szV1JTY0pqVDVlbTI5eklDYmROdHRHOU0zZktIc01RVERiaW1mS3NEUm1pVEI1OVVzTG1RQU9HbEpVNG1xNEVh?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "b8b49e516993",
-   "lang": "bg",
-   "title": "ЕС провери руски танкер от „сенчестия флот“ в Аденския залив",
-   "titles": {
-    "bg": "ЕС провери руски танкер от „сенчестия флот“ в Аденския залив"
-   },
-   "summary": "Военноморската операция на Европейския съюз „Аталанта“ е извършила проверка на танкера MD Miranda в Аденския залив, след като корабът е бил заподозрян като част от руския „сенчест флот“. Операцията е ...",
-   "url": "https://fakti.bg/world/1112751-es-proveri-ruski-tanker-ot-senchestia-flot-v-adenskia-zaliv",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-17T21:00:00Z",
-   "fetched": "2026-12-18T17:42:35Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/787/es-proveri-ruski-tanker-ot-senchestia-flot-v-adenskia-zaliv-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.pRCllbdF4oCk4wshv85rpg&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "topnovini",
-     "url": "https://www.topnovini.com/story/172902115"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
