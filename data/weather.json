@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T11:15:56Z",
+ "updated": "2026-12-22T11:55:00Z",
  "source": "Open-Meteo.com",
  "ports": {
   "odesa": {
-   "wave_height": 1.26,
+   "wave_height": 1.24,
    "wave_direction": 168,
    "wave_period": 5.0,
    "sea_temp": 6.5,
@@ -28,16 +28,16 @@
      "wind_max": 7.5
     }
    ],
-   "wind_speed": 6.3,
-   "wind_direction": 162,
+   "wind_speed": 6.6,
+   "wind_direction": 152,
    "wind_gusts": 12.1,
-   "air_temp": 8.6,
+   "air_temp": 8.7,
    "gusts_max_24h": 22.2,
-   "updated": "2026-12-22T11:15:08Z"
+   "updated": "2026-12-22T11:54:14Z"
   },
   "danube": {
    "wave_height": 1.22,
-   "wave_direction": 155,
+   "wave_direction": 154,
    "wave_period": 4.7,
    "sea_temp": 8.8,
    "wave_max_24h": 1.4,
@@ -61,15 +61,15 @@
      "wind_max": 11.4
     }
    ],
-   "wind_speed": 16.6,
+   "wind_speed": 16.2,
    "wind_direction": 162,
    "wind_gusts": 22.0,
-   "air_temp": 9.3,
+   "air_temp": 9.2,
    "gusts_max_24h": 24.7,
-   "updated": "2026-12-22T11:15:10Z"
+   "updated": "2026-12-22T11:54:15Z"
   },
   "constanta": {
-   "wave_height": 1.34,
+   "wave_height": 1.32,
    "wave_direction": 168,
    "wave_period": 4.6,
    "sea_temp": 8.6,
@@ -95,16 +95,16 @@
     }
    ],
    "wind_speed": 21.8,
-   "wind_direction": 169,
+   "wind_direction": 167,
    "wind_gusts": 29.9,
    "air_temp": 10.3,
    "gusts_max_24h": 31.5,
-   "updated": "2026-12-22T11:15:11Z"
+   "updated": "2026-12-22T11:54:17Z"
   },
   "varna": {
    "wave_height": 1.12,
    "wave_direction": 157,
-   "wave_period": 4.55,
+   "wave_period": 4.6,
    "sea_temp": 7.2,
    "wave_max_24h": 1.1,
    "days": [
@@ -127,17 +127,17 @@
      "wind_max": 5.8
     }
    ],
-   "wind_speed": 21.5,
+   "wind_speed": 20.9,
    "wind_direction": 162,
    "wind_gusts": 29.2,
-   "air_temp": 10.3,
+   "air_temp": 10.0,
    "gusts_max_24h": 30.5,
-   "updated": "2026-12-22T11:15:13Z"
+   "updated": "2026-12-22T11:54:18Z"
   },
   "burgas": {
-   "wave_height": 0.74,
-   "wave_direction": 138,
-   "wave_period": 4.05,
+   "wave_height": 0.76,
+   "wave_direction": 137,
+   "wave_period": 4.1,
    "sea_temp": 8.1,
    "wave_max_24h": 0.8,
    "days": [
@@ -160,16 +160,16 @@
      "wind_max": 2.9
     }
    ],
-   "wind_speed": 7.7,
-   "wind_direction": 162,
+   "wind_speed": 7.2,
+   "wind_direction": 167,
    "wind_gusts": 15.9,
-   "air_temp": 15.3,
+   "air_temp": 15.6,
    "gusts_max_24h": 17.9,
-   "updated": "2026-12-22T11:15:15Z"
+   "updated": "2026-12-22T11:54:20Z"
   },
   "bosphorus": {
    "wave_height": 0.34,
-   "wave_direction": 145,
+   "wave_direction": 143,
    "wave_period": 2.6,
    "sea_temp": 10.0,
    "wave_max_24h": 0.3,
@@ -193,17 +193,17 @@
      "wind_max": 6.0
     }
    ],
-   "wind_speed": 5.1,
-   "wind_direction": 127,
+   "wind_speed": 5.5,
+   "wind_direction": 132,
    "wind_gusts": 10.3,
-   "air_temp": 15.5,
+   "air_temp": 16.0,
    "gusts_max_24h": 11.1,
-   "updated": "2026-12-22T11:15:51Z"
+   "updated": "2026-12-22T11:54:56Z"
   },
   "georgia": {
-   "wave_height": 0.44,
-   "wave_direction": 23,
-   "wave_period": 3.75,
+   "wave_height": 0.46,
+   "wave_direction": 28,
+   "wave_period": 3.65,
    "sea_temp": 13.4,
    "wave_max_24h": 0.6,
    "days": [
@@ -226,17 +226,17 @@
      "wind_max": 13.9
     }
    ],
-   "wind_speed": 9.8,
+   "wind_speed": 9.6,
    "wind_direction": 43,
    "wind_gusts": 13.0,
-   "air_temp": 13.9,
+   "air_temp": 14.1,
    "gusts_max_24h": 14.4,
-   "updated": "2026-12-22T11:15:53Z"
+   "updated": "2026-12-22T11:54:58Z"
   },
   "russia": {
    "wave_height": 0.34,
-   "wave_direction": 231,
-   "wave_period": 4.8,
+   "wave_direction": 232,
+   "wave_period": 4.85,
    "sea_temp": 12.6,
    "wave_max_24h": 0.5,
    "days": [
@@ -259,12 +259,12 @@
      "wind_max": 7.0
     }
    ],
-   "wind_speed": 2.3,
-   "wind_direction": 20,
+   "wind_speed": 4.1,
+   "wind_direction": 25,
    "wind_gusts": 8.9,
-   "air_temp": 16.8,
+   "air_temp": 16.1,
    "gusts_max_24h": 13.6,
-   "updated": "2026-12-22T11:15:55Z"
+   "updated": "2026-12-22T11:54:59Z"
   }
  }
 }
