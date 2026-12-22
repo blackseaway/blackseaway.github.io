@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:10:04Z",
+ "updated": "2026-12-22T10:17:34Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -1022,6 +1022,10 @@
     {
      "source": "Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNKWW1Xc3kwbEtnUEl6eEtOQ012TjFoeEVTeGFHZkVJZzhPdHhaUjdlbTZPNDR0aTM0NlE1LTNLYnV5VTFCY21KT2hQQkdQSlRpd19TTTJlRV9qOXY1aHgycEtfczJ0QzdwdVJyOU8xOEV4RWlBdDQ4b2hPaUF6VHE0Y0VQMmxRSG90SUhIV29lR0RBQklaX1VhcXo3b1RGMjhGOFZOQUNUQQ?oc=5"
+    },
+    {
+     "source": "shipmanagementinternational",
+     "url": "https://www.shipmanagementinternational.com/news/68xzptcla72bprx-8ggwl-fw3zm-gfx2f-y493h-dtzkk-wh4zs-dxd9f-pjahm-ybzlz-5tjdw-26rls-pl7wa-zy53y-7t96f-9aezt-a8zpn-y7k7g-kwnwt-ke6sb-2yheg-kgpeg-p4la5-a2mtn-8ggxl-g52mf-ks3wx-2kf92-rg8cp-esxza"
     }
    ],
    "img_checked": true,
@@ -7769,6 +7773,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T10:13:02Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11342,42 +11370,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "9254a24fac9f",
-   "lang": "en",
-   "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
-   "titles": {
-    "en": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026"
-   },
-   "summary": "Wheat prices soften slightly as Belarus blocks Ukrainian grain transit via its territory, keeping logistics tight but global supply ample; near‑term outlook ...",
-   "url": "https://www.europesays.com/3453111/",
-   "source": "europesays",
-   "published": "2026-12-17T16:11:46Z",
-   "fetched": "2026-12-17T16:50:30Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797645969.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SjPTX5sU5nvBwB53W3_Low&pid=News",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFFNcTc1Qk5ISjQzSlQ4a3hSZVoxMDl6NFhzaDBqOXUzNlktTXZoM0Y5Z2o5V3R4MzBSQzFkWjJVU0UzVUtpeXBSU1VtN29JeU51NkhkdFFuTnlxSGRCUTBTUlNjeHE5blFaNWotTVIxR0VVRmFzZGJEZ2RTLXdSeFdIX3FzSDdiSFdYMUUtRThtRjdUbW1pY3ZHd0x4bkhCWjlUX1NJWjF0eGVy?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1QQ2F5RUhIMHpzcFhjODU4eW5IMlh1UlJJa2kxQjhhUjNWMTVKcjNHVTdleU84NnpPSEh1cFY1blpvN25aWlE1VlJBTndsbWhIcXMwcnlmcUpkSk1RMHB4UThXM2VDeVRXNHB0Ukh6WTNYWEJDdmRVdXFwbGV4NlRWa0lYanJsRm5GTVpueGkzOVYzTW9ncg?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcllVOU9UeGZUQzM4Y2RWVHFmd21hMnhDR05adjY3ZEVTZW1HOG54NUJxU1ZPLUVleVR6VUZEVW9ZakVad01fQUFmYnU4VzhHUEhORWZaZmg2dFdXVFJ5RW5oOEpQaVU5eVJnbnFTOVhTTldMMUNYeWFhLU9fOTZJSzZNSXpUZVBmcFJpaVRuR0VoTlUxSlQtTGp4LTJPWldmYUM2eFgweEQ?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
