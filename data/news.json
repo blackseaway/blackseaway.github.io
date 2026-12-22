@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:00:57Z",
+ "updated": "2026-12-22T17:54:38Z",
  "items": [
   {
    "id": "48a31a6ddfc0",
@@ -555,6 +555,29 @@
    "img_checked": true
   },
   {
+   "id": "8f6430ee91ea",
+   "lang": "ro",
+   "title": "Majorarea tarifelor de transport pe Marea Neagră scumpește prețul cărbunelui importat de Moldova",
+   "titles": {
+    "ro": "Majorarea tarifelor de transport pe Marea Neagră scumpește prețul cărbunelui importat de Moldova"
+   },
+   "summary": "Prețul cărbunelui pe piața din Republica Moldova a crescut din cauza cererii externe ridicate și a majorării costurilor de transport și asigurare ...",
+   "url": "https://ipn.md/majorarea-tarifelor-de-transport-pe-marea-neagra-scumpeste-pretul-carbunelui-importat-de-moldova/",
+   "source": "IPN",
+   "published": "2026-12-22T05:09:00Z",
+   "fetched": "2026-12-22T17:50:27Z",
+   "image": "https://www.bing.com/th?id=ONUT.EWFHbTRUf8I-HT6TMKHKMA&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.EWFHbTRUf8I-HT6TMKHKMA&pid=News",
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "fbf04823104e",
    "lang": "en",
    "title": "EU prolongs Russia sanctions and steps up pressure on oil shipping, LNG & energy networks with 74 vessels on shadow fleet blacklist",
@@ -794,6 +817,10 @@
     {
      "source": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQYm52SE1rS0xsQkwydkszaTVGZkRMN25UZVFmdHdTV0Rvb1RZT1FMbVphQjlqT29RaUUwb3pPckdLeUEwRGk4V2VoRnZoVWdaQWZKRzBwbWh3ZUp5QUNSQUtOWlpQY2ZqUjZjMHYxU2FKU2tpOGNsYXp1YTdpNFo0VGhqT2Rxd0E5U2hibm9rdXU5NWRzcDNNaHpfUlBKbHlrdGFZV3FTQk8zQnY2YU00OXJyeU1OQWNGdTZESjlYLWFEMnhDNm8zSkhXelBMUFVCaDBGUmd6NC12VUh5OHIzT21vQm1nUGl6QTE5VHltdjAzNUg4d2s2cS1LVG56c0xfOVhITWFjdXBiQjd2Zi1hS2ViYzc5ZXFn0gGeAkFVX3lxTE9HRGRHc3RQeEd2WEhzWDJROUEwWEo1Sm9sT3U5cEJLaG1IVXJjYWJkYWp6bWxCVlcwZ09KVW5vUGNpMnRlU1lkZ3ZROGctb1prQkRKRi1lbkhabXpXTFctcFE4aktsd3R2dFUxX2dSQi1lak1rdE9QQk5KdmIzekNfUVF6aFNIRHZNRUVYSUhjT1p3OVc2Vm81R1lYdW5MZUY1SG9MQ3h1aGhWZ0twT0FJN0xFVVotUVUtZU5TeTc3SlJNemRKeDVXZ3VIWVRNdmVSejkyazNteE5fNXplMzlEWHJMdEpieW4yS1ZPNlRDTHVRM1BDYzJDQ0JfdnRvNGVIVVdPY2hwWkdPNk9lUExwdUVGLWJOSGs1b2FQdlE?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-grain-exports-energy-infrastructure/articleshow/136957548.cms"
     }
    ],
    "img_tried": true,
@@ -2384,33 +2411,6 @@
    "img_checked": true
   },
   {
-   "id": "704e9c7f1d88",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-20T18:59:00Z",
-   "fetched": "2026-12-21T11:56:21Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "fae3c7f28830",
    "lang": "ro",
    "title": "Statele Unite își reafirmă sprijinul pentru România și aliații NATO după atacurile rusești recente din Marea Neagră. Ce mesaj a transmis Ambasadorul SUA la NATO",
@@ -3992,30 +3992,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T17:05:06Z",
-   "fetched": "2026-12-19T19:17:08Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -6211,6 +6187,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-22T17:50:27Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -7410,6 +7418,40 @@
    "img_checked": true
   },
   {
+   "id": "a668c42f4fd0",
+   "lang": "en",
+   "title": "Three Black Sea ships struck by drones: Romania",
+   "titles": {
+    "en": "Three Black Sea ships struck by drones: Romania"
+   },
+   "summary": "The Togo-flagged general cargo ship GMA Sultan was struck 4 nautical miles south-east of Romania's Sulina Canal, which connects the Danube River to the Black Sea. Authorities could not reach the crew ...",
+   "url": "https://www.tbsnews.net/worldbiz/europe/three-black-sea-ships-struck-drones-romania-1637201",
+   "source": "The Business Standard",
+   "published": "2026-12-18T20:28:26Z",
+   "fetched": "2026-12-22T17:50:27Z",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/romania_black_sea_drone_attacks.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VIvmrFHxBFabaGeihTE0ww&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://fakti.bg/en/world/1112997-romania-russian-drones-struck-three-ships-in-the-black-sea"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "f7ac70d44ab9",
    "lang": "en",
    "title": "Bulgarian MEPs Urge EU to Protect Black Sea Shipping and Compensate Industries Hit by War",
@@ -8010,20 +8052,21 @@
    "img_checked": true
   },
   {
-   "id": "6f58f8b43b3e",
+   "id": "c98ccc79d4a2",
    "lang": "ro",
-   "title": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina după apelul „MAYDAY” transmis de o navă",
+   "title": "ALERTĂ la Sulina: Alte nave ar fi fost lovite de drone. Nava GMA SULTAN a lansat un apel MAYDAY",
    "titles": {
-    "ro": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina după apelul „MAYDAY” transmis de o navă"
+    "ro": "ALERTĂ la Sulina: Alte nave ar fi fost lovite de drone. Nava GMA SULTAN a lansat un apel MAYDAY"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmlQZEFyNEtLQ1d2bjZRazFDSDZyYXo2R0hUX196VXpSNkZVTlNFZUZQSnhEQldLcFYwWTl4VHlDa1NXSlR3M09oUnZoMGo1MGhTSDJxRzVfMjVDaUplbTZUc2R6MU9Pa05hVEJtZ180TVlXeXVxem5aTDBrVEdTZFk5WFoxdTc5dV9PM1dIQThhWHJONno4Y1VjUEoxVHpvUHdmWE0yT3YyUkd5YnFPS2djaHRoT0R4SUpiaVU4R3Vta0MxS2ZqZ0c4N25jM0JJSDdn?oc=5",
-   "source": "Libertatea",
-   "published": "2026-12-18T17:39:06Z",
-   "fetched": "2026-12-18T17:54:52Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0kwcWMtZU5tem5jczc0bGhpVTNiamxkMFVxUmZjRi1PZmxSYndkNFE3S2Y5SWVxWmw2RDdqZUk1aFpPcmNWTmFINjZza0d0VXJqSmFqY1l6UE9EN0QyM2otUVBnZ3I1NEFUdFN3WlNtclVJQW54alFLRGFYd0JvQWhpemZLWVVHTndzUnVyMWVJUk1mbWRQWnZLNGVUaDEwdkhKWlJkMGZlWi1FN2V2dXczUWl3Q0NFWUJJUG0yUUhLS3pH?oc=5",
+   "source": "FocusPress",
+   "published": "2026-12-18T17:38:47Z",
+   "fetched": "2026-12-22T17:50:27Z",
    "image": "",
    "fallback_image": "",
    "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [
@@ -9621,6 +9664,39 @@
    "img_checked": true
   },
   {
+   "id": "a62ede09e7a5",
+   "lang": "ro",
+   "title": "O nouă misiune de salvare lângă Sulina, după un apel „MAYDAY”: a doua alertă în Marea Neagră într-o singură zi",
+   "titles": {
+    "ro": "O nouă misiune de salvare lângă Sulina, după un apel „MAYDAY”: a doua alertă în Marea Neagră într-o singură zi"
+   },
+   "summary": "O nouă misiune de salvare are loc lângă Sulina, după ce o navă a transmis un apel de urgență „MAYDAY”. Este a doua alertă de vineri, 18 decembrie, după ce un alt vas a luat foc în apropierea apelor ro ...",
+   "url": "https://www.libertatea.ro/stiri/inca-un-incident-in-marea-neagra-langa-sulina-dupa-un-apel-mayday-a-doua-alerta-intr-o-singura-zi-kcclp0b",
+   "source": "Libertatea",
+   "published": "2026-12-18T11:39:00Z",
+   "fetched": "2026-12-22T17:50:27Z",
+   "image": "https://images.libertatea.ro/1/Xk5k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yMDY5NTcxOWEzNjc0MDBmNDM5MzU2NjQzZjQxZGE1Mi5wbmeRkwXNBLDNAqPeAAGhMQQ",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Pex2pflK8p2r2yEeb-f4ww&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTG5iNmFvNkVLODNiczl6ZzdtUjl0RWZDQkxIR2dlSUJfM1hIbnN5UmtFZ0F5NC1sY2N0bWp3dzJSVXBmLV9yWG9oQ0ZVdWNaeEt5clpRNHJodmNLamdsdl8wb3FkbkRSREQ1NDRIMjNMZnY2NXhQN3FtVWt3dlhZQUdOWDd4QTRVanJlUzQwQzRNS3dCaF9tRmNycjF5Q0ZZMTd2eXNES2FOWE1BWmItUWMtNl9ZM0lCR2M1dUpYV1ZsSGtj?oc=5"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmlQZEFyNEtLQ1d2bjZRazFDSDZyYXo2R0hUX196VXpSNkZVTlNFZUZQSnhEQldLcFYwWTl4VHlDa1NXSlR3M09oUnZoMGo1MGhTSDJxRzVfMjVDaUplbTZUc2R6MU9Pa05hVEJtZ180TVlXeXVxem5aTDBrVEdTZFk5WFoxdTc5dV9PM1dIQThhWHJONno4Y1VjUEoxVHpvUHdmWE0yT3YyUkd5YnFPS2djaHRoT0R4SUpiaVU4R3Vta0MxS2ZqZ0c4N25jM0JJSDdn?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e1b43a961fb9",
    "lang": "ro",
    "title": "Reuniune pe tema situației din Marea Neagră, la Ministerul de Interne",
@@ -10732,6 +10808,42 @@
    "img_checked": true
   },
   {
+   "id": "11a60a14cec0",
+   "lang": "en",
+   "title": "Romania searching for missing captain of cargo ship",
+   "titles": {
+    "en": "Romania searching for missing captain of cargo ship"
+   },
+   "summary": "Romanian authorities were searching on Friday for the missing captain of an oil and chemical tanker that caught fire in the Black Sea near the country's coast, the Romanian Naval Authority said.",
+   "url": "https://www.ajot.com/news/romania-searching-for-missing-captain-of-cargo-ship",
+   "source": "American Journal of Transportation",
+   "published": "2026-12-18T02:15:00Z",
+   "fetched": "2026-12-22T17:50:27Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.d9e31zB_3P4MDxVC5kEXGw&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Reuters on MSN",
+     "url": "https://www.msn.com/en-us/news/other/romania-searching-for-missing-captain-of-cargo-ship-struck-by-a-drone-in-the-black-sea/ar-AA2jT6L8"
+    },
+    {
+     "source": "eKathimerini.com",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHVNODA1WEF0d3hMbEl1TWJMV3dnRUY5YklodHBlWE1ReDdQaFlnd3FLTTNVUVFidXBTUmctLVhsclhQN1Fuby1TZkg3cUU1OTlaX0FtUEw0cTBMT2x1a2l0VHNjZ09xaGt2Z1hUZ0xlaE1IYmFfRnZfajFybGZ1dVpIa3JfNVM5dVFmT3l3YVpZM2Q1dlZkd0NNTlR5Sl9NREJvZi1pbGU0d3pHaEVKTUZVTktjUmQ0aFNibVNQeTktWWZUWUlQZmdIQmJreDBrU1llN0swNjVPS3p4SVRB?oc=5"
+    },
+    {
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "bf54ceef0ac8",
    "lang": "en",
    "title": "India proposes three-part Ukraine peace plan and Black Sea corridor",
@@ -11047,137 +11159,6 @@
      "url": "https://www.forbes.ro/trei-nave-comerciale-lovite-de-drone-in-apropiere-de-sulina-un-petrolier-a-luat-foc-iar-comandantul-sau-a-fost-ranit-538055"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "8bb48408eb5e",
-   "lang": "bg",
-   "title": "Още два търговски кораба са поразени край Румъния: Три ударени от дронове плавателни съда за ден ...",
-   "titles": {
-    "bg": "Още два търговски кораба са поразени край Румъния: Три ударени от дронове плавателни съда за ден ..."
-   },
-   "summary": "Още два търговски кораба са поразени в териториалните води на Румъния, близо до Сулина, след като по-рано днес дрон удари танкера Oris Sofi. По първоначална информация и двата нови инцидента вероятно ...",
-   "url": "https://btvnovinite.bg/svetut/oshte-dva-targovski-koraba-sa-porazeni-kraj-rumanija-tri-udareni-ot-dronove-plavatelni-sada-za-den-video.html",
-   "source": "bTV Новините",
-   "published": "2026-12-17T22:47:00Z",
-   "fetched": "2026-12-18T19:15:54Z",
-   "image": "https://www.bing.com/th?id=ONUT.NJmEOYmgKxZDOQOm-Hpqgg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NJmEOYmgKxZDOQOm-Hpqgg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "paragraf",
-     "url": "https://paragraf.bg/dronove-mozhe-da-sa-porazili-oshte-dva-koraba-kraj-sulina-v-rumaniya/"
-    },
-    {
-     "source": "Petel.bg",
-     "url": "https://petel.bg/Oshhe-2-koraba-sa-porazeni-kray-brega-na-Rumaniya-__683215"
-    },
-    {
-     "source": "Bulgaria ON AIR",
-     "url": "https://www.bgonair.bg/a/4-world/440069-oshte-dva-targovski-koraba-sa-udareni-ot-drona-do-rumanskiya-bryag"
-    },
-    {
-     "source": "Блиц",
-     "url": "https://blitz.bg/svyat/oshte-dva-targovski-koraba-sa-porazeni-v-rumanski-vodi-kadri_news1188133.html"
-    },
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwbmMwTU1xUjBpcW5xMnRDY2hsb01pRkRuOWtjSkNRV2ozNzFtRVJwYmhiMXdZSVhCbVl1N18ySnpDTmFWUnc?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.bg/konflikti/tri-targovski-koraba-sa-udareni-ot-dronove-kray-rumanskiya-bryag.html"
-    },
-    {
-     "source": "Dnes.bg",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2UzQ3ZadEQ5eEFCcC00QmxmcjdTb0RKMWptQl9xR1lIaU9IUjNKVjBVUE1lTG5RZVVnMmxkbXVYUmUycEhqNVRBVlJNYkpIYmJNRVdSS1BnXzAtOEgzU0Foa2EtMTRUQWMyTXlQal9YLTZLdHFzRFEwU1I2S2RDREtsNjVfOGlIaVR3YWVkUF9zb1E4aGMw?oc=5"
-    },
-    {
-     "source": "Клуб 'Z'",
-     "url": "https://clubz.bg/183264"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "495b48dbf019",
-   "lang": "bg",
-   "title": "Два кораба подадоха сигнал за опасност в румънски ...",
-   "titles": {
-    "bg": "Два кораба подадоха сигнал за опасност в румънски ..."
-   },
-   "summary": "Още два търговски кораба са подали сигнал, че се намират в опасност в Черно море тази вечер в румънските териториални води в близост до канала Сулина часове след като пожар възникна на борда на петрол ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24131235",
-   "source": "24 Часа",
-   "published": "2026-12-17T22:45:00Z",
-   "fetched": "2026-12-18T18:54:18Z",
-   "image": "https://cache2.24chasa.bg/Images/Cache/278/IMAGE_24131278_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hd5qRTRqsWjG8sTeVIov5A&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Таралеж: Истината има значение",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDFVMVQ0SDl0aDlDM0s0Yk9uMFRFT1dIa0xCRFpaYjdUQkN6VTJ1Y2RIQ0RGcjVHVU5IVXNxR3Q5ejV1OEVKbFRXOWUxNFhGajAwaG5xai02Q2tvQmxsYXdETUpwMjYxY2NGQnJzZVB2M2pZNS1QZ2dyWUFwSFp5TGQtaVRYZUpvTHVlWkluQU9tMkk1QlZCNWQxdkhGNGtjUlNKck5ucW1od2pBcW9IVW1UZTgxM3c?oc=5"
-    },
-    {
-     "source": "taralej",
-     "url": "https://taralej.bg/svqt/oshte-dva-koraba-podadoha-signal-za-bedstvie-v-cherno-more-edin-gori-i-nqma-vrazka-s-ekipaja"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "76aacde88364",
-   "lang": "ro",
-   "title": "Raed Arafat, anunț de ultimă oră după atacurile cu drone de lângă Sulina",
-   "titles": {
-    "ro": "Raed Arafat, anunț de ultimă oră după atacurile cu drone de lângă Sulina"
-   },
-   "summary": "Raed Arafat, bilanțul atacurilor cu drone din Marea Neagră: trei nave lovite lângă Sulina, echipaje salvate și intervenții în desfășurare.",
-   "url": "https://www.realitatea.net/stiri/actual/raed-arafat-anunt-de-ultima-ora-dupa-atacurile-cu-drone-de-langa-sulina-bvantl",
-   "source": "Realitatea.NET",
-   "published": "2026-12-17T22:38:00Z",
-   "fetched": "2026-12-18T18:54:18Z",
-   "image": "https://www.realitatea.net/storage/media/7/2026/12/nava-lovita-de-drona-I1Kq7N.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qltImSM2WAHa8P4RVdBPhw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Jurnalul",
-     "url": "https://jurnalul.ro/stiri/observator/radu-oprea-raed-arafat-atacuri-marea-neagra-nave-lovite-drone-sulina-1052539.html"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzlTaHFJdGJWVWlkNnlJVXN2UWpKeXJHNk5hTHlzOWc5OVRka2FrZ3FHS2tYREttUnE4dUhNNkVzY1pvUTBRYXRneV8zLVR0VmhzcDBVUTdJaWk4TE1CRXVGR0tSSjNQVXMwWFZVNjBJOE4tVTdnaldiQXUxQ0hyR0hmUzJzdGI4elpvb2k0d1dTQUpOSWItQ01YbGN0RlhPd3Bac1BSeUpGQlFvTU1kRTJlWWE4ZXpqeHplUVBiR2s?oc=5"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/interventie-in-apropiere-de-sulina-nava-flacari-comandantul-navei-este-dat-disparut-7revzbz"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

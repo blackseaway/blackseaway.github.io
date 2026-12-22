@@ -5518,6 +5518,45 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-22T17:53:47Z",
+   "dir": "out",
+   "mmsi": "248095000",
+   "imo": "9462299",
+   "name": "MRC LINA",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T17:53:47Z",
+   "dir": "out",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-22T17:53:49Z",
+   "dir": "out",
+   "mmsi": "636019392",
+   "imo": "9398280",
+   "name": "TIGERLILY",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
