@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:59:49Z",
+ "updated": "2026-12-22T05:01:13Z",
  "items": [
   {
    "id": "aef09ad18a34",
@@ -455,6 +455,34 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "85c706cbc872",
+   "lang": "ro",
+   "title": "Aliații NATO au trimis sisteme antidronă în România, după intensificarea atacurilor din Marea Neagră. Când vor deveni operaționale",
+   "titles": {
+    "ro": "Aliații NATO au trimis sisteme antidronă în România, după intensificarea atacurilor din Marea Neagră. Când vor deveni operaționale"
+   },
+   "summary": "Aliații NATO au trimis sisteme antidronă în România, după atacurile din Marea Neagră. Când vor deveni operaționale - Evenimentul Zilei ...",
+   "url": "https://evz.ro/aliatii-nato-trimis-sisteme-antidrona-romania-atacuri-marea-neagra.html",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-21T08:20:00Z",
+   "fetched": "2026-12-22T04:57:20Z",
+   "image": "https://www.bing.com/th?id=ONUT.deDdT8bjKxZk4NAxJQhHFw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.deDdT8bjKxZk4NAxJQhHFw&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Obiectiv de Suceava",
+     "url": "https://www.obiectivdesuceava.ro/stiri-din-romania/aliatii-nato-au-trimis-in-romania-echipamente-de-bruiaj-si-de-interceptare-a-dronelor-pe-fondul-atacurilor-din-marea-neagra/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -6799,6 +6827,29 @@
    "img_checked": true
   },
   {
+   "id": "7f380a0d9e85",
+   "lang": "ro",
+   "title": "Arhive petrolier Sulina",
+   "titles": {
+    "ro": "Arhive petrolier Sulina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUeGhMMDNWRjRZZ29DUlNqWTAxS1BxWmhxeFJZNF9fQl9pV2tUY3dGUXNKUXc4N0dqeTlRa19pM3hqZ0wyc2wzd2EtckZOczNPd2dJ?oc=5",
+   "source": "Spotmedia.ro",
+   "published": "2026-12-18T16:07:00Z",
+   "fetched": "2026-12-22T04:57:20Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "99146f8815a4",
    "lang": "en",
    "title": "Russia accuses Ukraine of Black Sea escalation",
@@ -11302,62 +11353,6 @@
    "fallback_image": "",
    "topics": [
     "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a89dbdb6ab41",
-   "lang": "en",
-   "title": "Germany could board uncooperative vessels in Russian shadow fleet crackdown, minister says",
-   "titles": {
-    "en": "Germany could board uncooperative vessels in Russian shadow fleet crackdown, minister says"
-   },
-   "summary": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to ​step up action against Russia's shadow fleet, ‌Interior Minister Alexander Dobrindt said on Thursday.",
-   "url": "https://www.reuters.com/world/germany-could-board-uncooperative-vessels-russian-shadow-fleet-crackdown-2026-12-17/",
-   "source": "Reuters",
-   "published": "2026-12-17T06:33:00Z",
-   "fetched": "2026-12-17T14:54:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "MarineLink",
-     "url": "https://www.marinelink.com/news/germany-board-uncooperative-russian-545189"
-    },
-    {
-     "source": "europesays",
-     "url": "https://www.europesays.com/3452888/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "36ded6a535f1",
-   "lang": "en",
-   "title": "European Council Condemns Russian Attacks on Black Sea Shipping, Calls for Energy Ceasefire",
-   "titles": {
-    "en": "European Council Condemns Russian Attacks on Black Sea Shipping, Calls for Energy Ceasefire"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeEhEUUowdjd2cG53aFBxMkR1cW9iOVA2bV9JYWdWYmZjWmpZMFNOR3VBeURIbmFQNGVBdWlvQW9TcmJqR0VqTmVUc2ctSk00VEJ1SFl2WGJGUk96ZWZOVjE1TGlQaUlzdXJXYTFISEpZUEFVUVdJVDF2SjlLZ2gyVjRTVkhlcjVjRnhJbWZKclpkYS1laFpfVXFqYkpQbjEzclBiRFZYaklBd21kVHdvUUlYRFRVOGxzOVZFMQ?oc=5",
-   "source": "БТА",
-   "published": "2026-12-17T06:23:50Z",
-   "fetched": "2026-12-22T03:55:45Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
     "shipping"
    ],
    "places": [],
