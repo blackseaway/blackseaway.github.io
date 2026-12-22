@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-21T23:46:14Z",
+ "updated": "2026-12-22T01:10:33Z",
  "items": [
+  {
+   "id": "9f2119be810c",
+   "lang": "en",
+   "title": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping",
+   "titles": {
+    "en": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQm8tS01WSDZ4YUcyTEdlYUl6bXRMUDBDWHI3T256NlppNzYxeEVqVmN0em5qQTQ4cG1BLWtWTnZ6ZnhnSjFDazFzSzRNQ2MxNWdsV0lNTGlBODdldDAtcTZaOTdTM1ZJU0pqYkdTV3ZLR0c5bHNfUkJQUXowTnNMSXZkSlpyc1RLTzJyQy1GQzlWcEdkVlZMMlVvRUxONUtGcnVJR192WFE?oc=5",
+   "source": "The Maritime Executive",
+   "published": "2026-12-22T00:26:10Z",
+   "fetched": "2026-12-22T01:06:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "04d5259f6a70",
+   "lang": "en",
+   "title": "Romania Accuses Russia of Drone Strikes on Three Black Sea Ships",
+   "titles": {
+    "en": "Romania Accuses Russia of Drone Strikes on Three Black Sea Ships"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5",
+   "source": "Limapagi",
+   "published": "2026-12-22T00:08:03Z",
+   "fetched": "2026-12-22T01:06:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "d36d9cc166a7",
    "lang": "en",
@@ -490,7 +534,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnh1YldnMGsyZ1g4MWtMZUdCNGNJVUZzTlBGWVlYOXJUV1dqVng2VWNUd3lfcFRGN2I4Zk9QeU9hVTh3V1BmMWtqY2dWVVBteUpkYXU1eGd2S0RlaFVoLVRJUC0wakRDdzhlMVl6cThYQXU5VkZ0elJNLTJHbXNaNERUYmZiUnBUeVJ5b3dUdzdMbjRp?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -4107,6 +4156,10 @@
     {
      "source": "bTV Новините",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWF1LWVlUnhKdnJ4UzRWR21PcENXSnYwYjFubUFid0tOcU5meU8tbGJhZ3VrNXd5RklvYV9KTUNBYjZya0RFWjJxS01zcHJ6Y1pTWEFNVHJWNTVYd0Z4NHNkYTlqTW40bTAybS1oRC1ZNE9lOGs5WGtlRU9mRkx1a2gwaW9zbTlrTmZxd1RERlE5bHVwSFNTbDMzcS1ZUlF0Qk10cUxnNXlNLTU1X0w2TXNkNGR3T2lfRWxneHdDM2hOUkVST3pZU1VSLTUtczM3ZmJz?oc=5"
+    },
+    {
+     "source": "DarikNews.bg",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG55QUUtNzAzZzFuUDFiVGc1b3hTR1VaY3R2ZXRmYVhHeGtjVDRSWGZydmlDcExzbDM5dy1ta1hsekt1QTliSmwySksxX20xaGVDay1CNUtMeHliV0pRdF9qX040SGx1ZGI5WXNENWs0QkhvXzBXOEFzc0t6eEJoYU9kTGJHTDEwZUVUM1ZqaDNGNjFKQkFyMTZhMnRrWHU3MW92YVNzS28xbG1scHVkalhxZjRmZkVHWVN3b2wxNTYwVkt2dEk5eXhoWVEwa2pnalE?oc=5"
     }
    ],
    "img_tried": true,
@@ -8375,6 +8428,27 @@
    "img_checked": true
   },
   {
+   "id": "04559494805e",
+   "lang": "en",
+   "title": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi",
+   "titles": {
+    "en": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5",
+   "source": "The Independent",
+   "published": "2026-12-18T06:46:00Z",
+   "fetched": "2026-12-22T01:06:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "a9b48ad99100",
    "lang": "bg",
    "title": "Нова размяна на удари по кораби в Черно море - Maritime.bg",
@@ -11284,89 +11358,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "00e5861965ac",
-   "lang": "bg",
-   "title": "Москва: Поразихме кораб край Одеса - Maritime.bg",
-   "titles": {
-    "bg": "Москва: Поразихме кораб край Одеса - Maritime.bg"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85cnRRcWZmMm1oOVNXS2ZNOEFlUDhfQVFjTUlWMW1fcFFQUnpBUHFKcFVPYmFfQ1p6SUhlT09lNTQwNndlcnc?oc=5",
-   "source": "Maritime.bg - Морският портал",
-   "published": "2026-12-17T06:00:05Z",
-   "fetched": "2026-12-17T06:13:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [
-    {
-     "source": "Maritime.bg - Морският портал",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1leHE1TVVpNzZrU0JlQVFvbEtkblg4Z2FmN1o1ejIxaGEzX3NtbGVuU2pXTktpc3NDTTctN2tWQUlyLWtOS2c?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "ee09c124fabb",
-   "lang": "ro",
-   "title": "Cum funcționează porturile României la marginea unui război",
-   "titles": {
-    "ro": "Cum funcționează porturile României la marginea unui război"
-   },
-   "summary": "Traficul de mărfuri prin Constanța s-a stabilizat în primele nouă luni ale anului 2026. Cifrele nu reflectă însă toate costurile pe care războiul din vecinătate le generează ...",
-   "url": "https://www.presshub.ro/cum-functioneaza-porturile-romaniei-la-marginea-unui-razboi-426850/",
-   "source": "PRESShub",
-   "published": "2026-12-17T05:24:00Z",
-   "fetched": "2026-12-17T14:03:18Z",
-   "image": "https://www.presshub.ro/wp-content/uploads/2026/12/portul-Constanta.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._Jg8ZCAu_rU2USdq3vzHXQ&pid=News",
-   "topics": [
-    "ports",
-    "prices"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9411dc242d9e",
-   "lang": "ro",
-   "title": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa",
-   "titles": {
-    "ro": "Contract de 115 milioane de euro pentru modernizarea infrastructurii rutiere din Portul Constanţa"
-   },
-   "summary": "O asociere condusă de UTI Construction and Facility Management (UTI CFM) va realiza lucrări de extindere, modernizare şi reabilitare a drumurilor şi pasajelor din Portul Constanţa, în cadrul unui proi ...",
-   "url": "https://www.bursa.ro/contract-de-115-milioane-de-euro-pentru-modernizarea-infrastructurii-rutiere-din-portul-constanta-87474169",
-   "source": "BURSA",
-   "published": "2026-12-17T05:19:00Z",
-   "fetched": "2026-12-21T23:42:44Z",
-   "image": "https://www.bursa.ro/_img/articole/mare/614747.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Qg5C3qFAMKuHhi1HA8hy9g&pid=News",
-   "topics": [
-    "policy",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/portul-constanta-investitie-721-milioane-lei-modernizare-infrastructura-rutiera/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
