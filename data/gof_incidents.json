@@ -3989,6 +3989,20 @@
    "lat": 59.8485,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273127630-41618",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-22T09:51:35Z",
+   "mmsi": "273127630",
+   "imo": "9402263",
+   "name": "EVKLAZ",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.856,
+   "lat": 59.8453,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
