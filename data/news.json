@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:37:57Z",
+ "updated": "2026-12-22T08:07:10Z",
  "items": [
   {
    "id": "80245094f894",
@@ -7435,6 +7435,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-22T08:03:41Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -11336,36 +11360,6 @@
    "also": [],
    "img_tried": true,
    "img_checked": true
-  },
-  {
-   "id": "670d16e8ac4f",
-   "lang": "en",
-   "title": "Two Indians were aboard oil tanker hit in Black Sea drone strike after Modi-Zelensky Brussels meet: Why it matters",
-   "titles": {
-    "en": "Two Indians were aboard oil tanker hit in Black Sea drone strike after Modi-Zelensky Brussels meet: Why it matters"
-   },
-   "summary": "The oil tanker 'Oris Sofi' with two Indians onboard, had been one of three ships targeted by drone strikes on Dec 18—a day after Ukrainian President Zelensky urged PM Modi to help aid a Black Sea revi ...",
-   "url": "https://www.theweek.in/news/maritime/2026/12/19/oris-sofi-tanker-attacked-in-black-sea.html",
-   "source": "The Week",
-   "published": "2026-12-17T11:50:04Z",
-   "fetched": "2026-12-17T12:58:02Z",
-   "image": "https://img.theweek.in/content/dam/week/en/archive/news/maritime/images/2026/12/19/oris-sofi-attack-tanker-black-sea-x.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.WpaPiL8gsyRBiMF5PfxjbQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Assam Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1lJRTVrSjdncFJWOEpXT052c19WOEd0aFU0QkJXOXZRZXJ6N2ZBeFQyYVRLaEY5U2hybWg5eVB1b0MxVHprbnRfOWR4NGVScEpoX2E4cnNIZmRrMTE2WFF2YWdTUHlWNzZiUTA1UWZrZGp1cmtOS0dOM2FlUmVVaVIyQ2MyNFFsdzV2YU5YRHJodkY1T0RHdlZzSHZBckxseld4aFJRbVVvTUhLSHRYc1MxUVFsa2JPN0HSAb8BQVVfeXFMTnFUb1RxYXh0LXBDTkNkTzRGSk0zYnVGTE9WT3MtZnAxSDJ1OGpGd1p1V2hTN0llQ19YN1pGNnNtTnJqSlJ1WkJhS0ZxX1RQek4xakhzOU5VOThJaHh6RGxJY09lblZ3clhkeHg5eTd5LVV3ckowN0JNVXpnSFIxUzM3cWphMDZDS0REbzBCQURMSTBtck5vaXBTcnltdl84OE42MkpSbktEbEZJMFE3REJZTlNRRWozTy1ZMzFRcDA?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
   }
  ]
 }
