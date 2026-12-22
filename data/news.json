@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:01:16Z",
+ "updated": "2026-12-22T03:59:49Z",
  "items": [
   {
    "id": "aef09ad18a34",
@@ -64,7 +64,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -8382,28 +8387,6 @@
    "img_checked": true
   },
   {
-   "id": "74a7ffc29b7d",
-   "lang": "en",
-   "title": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026",
-   "titles": {
-    "en": "Sunflower Prices Mixed in Black Sea and SAFEX, 18 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVphcWt4bXBZQnJWQzVPcW9XdUxCN0pib2Uzbk1WdHVWUGNPOWJCR0V3OTJucmtyUXI2elZzOFljTUVrRXBQU1J0cE5IVWxGZ2REWHZCbHZ4TWZqbHhVTF82TDl2RldSSWhhQk9XZXlMdHhoMXVHc1JYU0syNmhqWUFhMjVadVo2SjZRb3Q3eHJhMkljdlp6OEdOZHkwUQ?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-18T07:37:18Z",
-   "fetched": "2026-12-22T02:08:19Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "4f8fd31c44f1",
    "lang": "en",
    "title": "Drone hits tanker ORIS SOFI off Sulina, master missing",
@@ -11356,6 +11339,29 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "36ded6a535f1",
+   "lang": "en",
+   "title": "European Council Condemns Russian Attacks on Black Sea Shipping, Calls for Energy Ceasefire",
+   "titles": {
+    "en": "European Council Condemns Russian Attacks on Black Sea Shipping, Calls for Energy Ceasefire"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeEhEUUowdjd2cG53aFBxMkR1cW9iOVA2bV9JYWdWYmZjWmpZMFNOR3VBeURIbmFQNGVBdWlvQW9TcmJqR0VqTmVUc2ctSk00VEJ1SFl2WGJGUk96ZWZOVjE1TGlQaUlzdXJXYTFISEpZUEFVUVdJVDF2SjlLZ2gyVjRTVkhlcjVjRnhJbWZKclpkYS1laFpfVXFqYkpQbjEzclBiRFZYaklBd21kVHdvUUlYRFRVOGxzOVZFMQ?oc=5",
+   "source": "БТА",
+   "published": "2026-12-17T06:23:50Z",
+   "fetched": "2026-12-22T03:55:45Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   }
  ]
