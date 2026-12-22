@@ -5368,6 +5368,19 @@
    "name": "CORAL PEARL",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-22T03:00:45Z",
+   "dir": "out",
+   "mmsi": "636017134",
+   "imo": "9437684",
+   "name": "CHRYSALIS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
