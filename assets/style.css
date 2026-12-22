@@ -103,10 +103,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; }
 .more-link { display: inline-block; margin-top: 10px; font-weight: 600; font-size: 14px; }
 
 /* posts */
-.post-card { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.post-card { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
 .post-card h3 { margin: 0 0 6px; font-size: 20px; }
 .post-card p { margin: 0; color: var(--ink-2); font-size: 15px; }
-.post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; }
+.post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
 
 /* ports table */
 .table-wrap { overflow-x: auto; }

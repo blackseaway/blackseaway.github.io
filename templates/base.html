@@ -54,9 +54,9 @@
   </div>
   <nav class="wrap main-nav" aria-label="Main">
     <a href="{{ url(nav_lang ~ '/') }}" {% if page_id=='home' %}aria-current="page"{% endif %}>{{ t.nav_home }}</a>
+    <a href="{{ url(nav_lang ~ '/articles/') }}" {% if page_id=='articles' %}aria-current="page"{% endif %}>{{ t.nav_articles }}</a>
     <a href="{{ url(nav_lang ~ '/news.html') }}" {% if page_id=='news' %}aria-current="page"{% endif %}>{{ t.nav_news }}</a>
     <a href="{{ url(nav_lang ~ '/statements.html') }}" {% if page_id=='statements' %}aria-current="page"{% endif %}>{{ t.nav_statements }}</a>
-    <a href="{{ url(nav_lang ~ '/articles/') }}" {% if page_id=='articles' %}aria-current="page"{% endif %}>{{ t.nav_articles }}</a>
     <a class="nav-hl" href="{{ url(nav_lang ~ '/gulf-of-finland.html') }}" {% if page_id=='gof' %}aria-current="page"{% endif %}>{{ t.nav_gof }}</a>
     <a href="{{ url(nav_lang ~ '/stats.html') }}" {% if page_id=='stats' %}aria-current="page"{% endif %}>{{ t.nav_stats }}</a>
     <a href="{{ url(nav_lang ~ '/about.html') }}" {% if page_id=='about' %}aria-current="page"{% endif %}>{{ t.nav_about }}</a>

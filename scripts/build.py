@@ -83,6 +83,9 @@ def load_posts(cfg: dict) -> list[dict]:
                 "pinned": bool(pin_until and pin_until >= dt.date.today()),
                 # `home: false` keeps a short note off the home page (it stays in the article list, feeds and search)
                 "home": meta.get("home", True) is not False}
+        # picture for the section page: the cover, else the first picture (or video poster) inside the article
+        inner = re.search(r'(?:<img[^>]*?\ssrc|<video[^>]*?\sposter)="/?((?:assets|media)/[^"]+)"', base["html"])
+        post["card_image"] = post["image"] or (inner.group(1) if inner else None)
         digest = hashlib.sha1(json.dumps(base, sort_keys=True).encode()).hexdigest()[:16]
         for lang in langs:
             if lang == src_lang:
