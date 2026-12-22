@@ -9,7 +9,7 @@ draft: false
 ---
 Every week dozens of laden tankers from Russia's shadow fleet sail through the Gulf of Finland, a few kilometres off Estonia's northern coast and the Lahemaa national park. Black Sea Way's monitor followed 236 tankers and watchlisted ships in the gulf last week, 93 of them under sanctions ([Black Sea Way](/en/articles/gulf-of-finland-shadow-fleet-weekly-2026-w51.html)).
 
-Black Sea Way asked Aleksei Lotman what a large spill from one of these ships would mean for Estonia, and who would pay for it. Lotman is a biologist who sat in Estonia's parliament, the Riigikogu, for the Estonian Greens from 2007 to 2011 and now works for the Estonian Fund for Nature (ELF), one of the country's largest environmental NGOs. He answered in writing on 21 December, noting that "given the fluid situation" his replies were "quite general".
+Black Sea Way asked Aleksei Lotman what a large spill from one of these ships would mean for Estonia, and who would pay for it. Lotman is a biologist and works for the Estonian Fund for Nature (ELF), one of the country's largest environmental NGOs; from 2007 to 2011 he sat in Estonia's parliament, the Riigikogu, for the Estonian Greens. He answered in writing on 21 December, noting that "given the fluid situation" his replies were "quite general".
 
 ## "From bad to disastrous"
 
