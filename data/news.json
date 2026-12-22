@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:03:47Z",
+ "updated": "2026-12-22T10:10:04Z",
  "items": [
   {
    "id": "ff08f77e7958",
@@ -108,6 +108,28 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d26a45bf0fc6",
+   "lang": "en",
+   "title": "NATO provides anti-drone systems to Romania and steps up Black Sea patrols",
+   "titles": {
+    "en": "NATO provides anti-drone systems to Romania and steps up Black Sea patrols"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPajNUcklfaEJ1Wm9Lb0RGcGxrb3AwT19kdTdOWHVESnZmM2dRWVk5MHZOQ2FMNlRTT2ktV05tRTJKcTJmN2c4dWc4ZmtHRW1YZ2xwY1Q0MjZZTkZWRWNHSU9EWi1SZDhxV2JWcEtNS0hrYmRLOHQ0NmpKOWg3TlFZVVdjaUNhMUQ0?oc=5",
+   "source": "UkrMedia News",
+   "published": "2026-12-22T06:40:37Z",
+   "fetched": "2026-12-22T10:05:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -223,7 +245,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Ship & Bunker",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmVGNTRrQm1tRFd6Q0pCMHZ0N1hlNEppVWZqNUJTbTFWLTl6SXdCS3Bka0lfRnpNLXVWSTZBbFRiRHB4SHhERzhtbUtlUDFQZGZVSHFyYTRfSG50bGNlbGEwb0ZoT29XeFFGMk11OVk5dXpnSU81YWJINjRtOWVqOG9vTDlfZWxqckNiLTR5MzU1TnNZRmlOeDJYa3FXYUhVaS1z?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -454,6 +481,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "afe79bb5f23b",
+   "lang": "en",
+   "title": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
+   "titles": {
+    "en": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships"
+   },
+   "summary": "Allies have deployed counter-UAS capabilities to Romania to deter Russian aggression in the Black Sea region. NATO member states have reinforced Romania’s counter-UAS capabilities amid Russian attacks ...",
+   "url": "https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/",
+   "source": "militarnyi",
+   "published": "2026-12-21T14:04:00Z",
+   "fetched": "2026-12-22T10:05:57Z",
+   "image": "https://s.militarnyi.com/EmWw8dnN2easHW0L/i/1200x630/p/a/ab/69c3489a7f82e9e811fc6a71ae0e8aba.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2oYRZfbjgkUX8hpAFGA_vQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1057,6 +1108,27 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "24c7f6089736",
+   "lang": "en",
+   "title": "Russia says it hit vessel with military cargo in Black Sea, Interfax reports",
+   "titles": {
+    "en": "Russia says it hit vessel with military cargo in Black Sea, Interfax reports"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaVpEeUZnQWNSdXp1N3Z0cndCVDVkN0pjOFlrc1FXOVBzempvMUV4XzZnaERvdGU3c0NqcjZVQ09VdGVaTHJ2aUlUNjVQR1FVZ3JUN1ktdmdRWF9GbDdNNnZFNm05RnhtQ2NBLVcySWsxdEZmekRHTEpxNlRLUFNGS0E4YW1TS19LclN5ZXV4NGl3UmFkY191THVTa3NFWDFfVmtxa1B2RTRJVFo5Ul9LcTRPSDMzeExsVEpldllmcVdvWFF4M1HSAcsBQVVfeXFMTlhhenZLa19jdlJYeGREdktOMDBzeG8zaTZENDVXS0poR3lLUlc5azNNTHdWa2Z6b1hRRHNLWTNxX2xpTXQ1ajZFR3VuaGk3N3puZDZJQ2Jjdl9WUTNINkdXSXhhQm1zeUpxaDJmTEVBQ19hWEp0YmNrQ245XzhMSmNWaVZndm9WWFFtY01NcHpFbklqNGJKYm02Y1hNVU1leDNIWkdEX3Foa2lPNndic1F4Y0wyRlhOT2YwcnZYX2cyYXNjZzVrWHVoNzQ?oc=5",
+   "source": "Al Arabiya English",
+   "published": "2026-12-21T05:28:00Z",
+   "fetched": "2026-12-22T10:05:57Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -7305,6 +7377,10 @@
     {
      "source": "ClashReport",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVh4N1dOeXhTV1lZejh5WHI0b0F4OWQ3R2Z4Zlg1VmlaYTU3YkcycGF3RW43QVpGaGd5dXVuTFAxSDZ6dVNQQkIwN1B2a0UzYlFzYlpMZWNpM29DUlZGWGFfR3VBMjBxdUFPYTFtWjZLOUI3YWlBZmE4OXFVWXJNVk5UbmQwWmp2YlpJRDF6YmxBT0dUX2pGMUhPalZpSllsbkRIRTJ4LUdzUW5zS2FhOGF2RUVkTnZxYXJ4cDdwZklZa28?oc=5"
+    },
+    {
+     "source": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT1JoZ0lZQWVocUNMU2xYOHpFTmpiXzhMeXlIb29uSzlLNTBYVGpreXJxeWtVQ00yN1h6bFNBQXh0N0UtMTFIdW5FTUlUTUttajNsYWMtdE9FWUxhRFpLcTNscTZLV3VqMmNpSDVCcDhNT1JKOVJuTDBmTmpDNnd0ZTJyWFZxU3RaNHMyRU85YllaVnpuNGExUUFUZk5IZG5GLU5pTDRCcWE0c0U1cUpyYXg3REp5Z2M4bzUySkR5b1lDaXRoaUMwUGp3bFNEN0xoeDlJTDNBVkI?oc=5"
     }
    ],
    "img_tried": true,
@@ -7688,30 +7764,6 @@
    ],
    "places": [],
    "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-22T09:59:32Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11326,51 +11378,6 @@
    ],
    "img_checked": true,
    "img_tried": true
-  },
-  {
-   "id": "dd0435773e1a",
-   "lang": "bg",
-   "title": "Осем държави обсъждат в Берлин сигурността на морските търговски маршрути",
-   "titles": {
-    "bg": "Осем държави обсъждат в Берлин сигурността на морските търговски маршрути"
-   },
-   "summary": "Германия е домакин на международна среща, посветена на заплахите за търговското корабоплаване в Черно море и Близкия изток. Инициативата е на германския външен министър Йохан Вадефул, който обвинява Р ...",
-   "url": "https://www.24chasa.bg/mezhdunarodni/article/24127799",
-   "source": "24 Часа",
-   "published": "2026-12-17T16:01:00Z",
-   "fetched": "2026-12-18T12:43:29Z",
-   "image": "https://cache1.24chasa.bg/Images/Cache/803/IMAGE_24127803_1200_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fI-IW3BvwYK6w_BDI2URNA&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "22101b7da0f6",
-   "lang": "en",
-   "title": "The Black Sea: Turkey’s key role",
-   "titles": {
-    "en": "The Black Sea: Turkey’s key role"
-   },
-   "summary": "Romania, Bulgaria, and Turkey are expanding their security cooperation in the Black Sea. However, Ankara remains cautious about a stronger NATO presence and the planned EU security center.",
-   "url": "https://table.media/en/security/news/the-black-sea-turkeys-key-role",
-   "source": "Table.Media",
-   "published": "2026-12-17T16:00:00Z",
-   "fetched": "2026-12-18T04:53:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
   }
  ]
 }
