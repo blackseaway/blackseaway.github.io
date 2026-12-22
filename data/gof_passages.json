@@ -5425,6 +5425,19 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-22T09:08:12Z",
+   "dir": "out",
+   "mmsi": "511101557",
+   "imo": "9328297",
+   "name": "YILDIZ",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
