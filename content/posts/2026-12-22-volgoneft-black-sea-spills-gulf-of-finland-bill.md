@@ -4,7 +4,7 @@ date: 2026-12-22
 publish_at: 2026-12-22T07:00:00Z
 summary: "Two years after the Volgoneft tankers broke apart in the Kerch Strait, satellites still saw oil over the wrecks, and in April a shadow fleet tanker was linked to a new spill off Anapa. Cargo inspector Ēriks Ozols argues that the Black Sea shows what a spill in the Gulf of Finland would look like, and who would end up paying."
 author: Ēriks Ozols, blogger, cargo inspector
-image: assets/uploads/2026-12-22-volgoneft-212-tanker.jpg
+image: assets/uploads/2026-12-22-kerch-spill-cleanup-mchs.jpg
 kind: analysis
 draft: false
 ---
@@ -68,4 +68,4 @@ Against that, the preparations so far are modest. In November 2026 the Finnish g
 
 The Volgoneft and Sofia disasters showed two things: Russia lacks the capacity to fight winter spills of heavy oil, and the public learns of accidents late. In the Gulf of Finland the same pattern would play out with ten times more oil on board each ship, false flags and jammed satellite navigation. As long as the EU and the coastal states let uninsured shadow-fleet tankers use the narrow corridor between Helsinki and Tallinn freely, they are in effect signing an open-ended cheque that Finnish and Estonian taxpayers, ports and fishermen would have to cash on the day of an accident.
 
-*Cover: the river-sea tanker Volgoneft-212 on the Volga in 2018. Photo: Alexxx1979 / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped.*
+*Cover: Russian emergency workers clearing up after the Kerch Strait oil spill on the Krasnodar coast, 24 December 2024. Photo: Mchs.gov.ru / Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
