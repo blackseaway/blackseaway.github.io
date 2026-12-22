@@ -5359,6 +5359,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-22T02:12:38Z",
+   "dir": "in",
+   "mmsi": "244870430",
+   "imo": "9425253",
+   "name": "CORAL PEARL",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
