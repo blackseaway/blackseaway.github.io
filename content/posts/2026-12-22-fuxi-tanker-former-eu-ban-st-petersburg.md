@@ -1,7 +1,7 @@
 ---
 title: "Once banned from EU ports, tanker FUXI is on its way to St Petersburg again, with Italian class and a London insurer"
 date: 2026-12-22
-summary: "Germany detained the tanker in Kiel in 2023 with 42 deficiencies, and it was then banned from European ports for skipping repairs. The ban was lifted in March 2025. FUXI now sails regularly to St Petersburg, while the Equasis database still lists the company responsible for its safety as unknown."
+summary: "Germany detained the tanker in Kiel in 2023 with 42 deficiencies, and it was then banned from European ports for skipping repairs. The ban was lifted in January 2025. FUXI now sails regularly to St Petersburg, while the Equasis database still lists the company responsible for its safety as unknown."
 author: Marina Valdi, journalist
 image: assets/uploads/2026-12-22-fuxi-marinetraffic-gulf-of-finland.jpg
 kind: news
@@ -27,7 +27,7 @@ Two weeks later the ship made headlines again. On 10 February 2024 a Greek coast
 
 Equasis lists Nauticalnova Enterprises Ltd of Saint John's, Antigua and Barbuda, as owner and commercial manager since 1 February 2024, the same date from which it records the new name and flag.
 
-Ship-tracking data from Global Fishing Watch show the tanker at Tuzla, Turkey's main shipyard district, from June 2024 to February 2025. On 11 February 2025 it was surveyed by the Italian classification society RINA. On 14 March 2025 the Paris MoU announced that the ban had been lifted ([Paris MoU](https://parismou.org/2025/03/ban-mv-fuxi-ex-arina-imo-no-9246463-has-been-lifted)). Equasis still displays the 2024 ban without noting that it has ended.
+Ship-tracking data from Global Fishing Watch show the tanker at Tuzla, Turkey's main shipyard district, from June 2024 to February 2025. The ban was lifted on 26 January 2025, a year after it was imposed, according to a notice the Paris MoU dated 14 March 2025 ([Paris MoU](https://parismou.org/2025/03/ban-mv-fuxi-ex-arina-imo-no-9246463-has-been-lifted)). On 11 February 2025 the ship was surveyed by the Italian classification society RINA. Equasis still displays the 2024 ban without noting that it has ended.
 
 Port inspections since then have found far fewer problems: six deficiencies in Trabzon, Turkey, on 24 March 2025, two in Belawan, Indonesia, on 26 July 2025 and one in Kalamata, Greece, on 26 August 2025. None led to a detention. For three later inspections in Indonesia, the last in Dumai on 24 October 2026, Equasis lists no deficiencies.
 
