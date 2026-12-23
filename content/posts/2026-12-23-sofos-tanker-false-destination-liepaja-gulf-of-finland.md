@@ -9,14 +9,24 @@ draft: false
 ---
 On the afternoon of 23 December 2026 the oil products tanker **SOFOS** (IMO 9278064) was sailing through Russian waters in the Gulf of Finland, on a course that leads towards the oil ports of Primorsk and Vysotsk. In its public tracking data, it was still on its way to Liepaja in Latvia, where it had been due four days earlier.
 
-SOFOS is 22 years old and flies the flag of Sierra Leone. It has been under [EU sanctions](https://www.dma.dk/growth-and-framework-conditions/maritime-sanctions/general-information/eu-vessel-designations) since 24 October 2025, which bar it from EU ports except in emergencies. The UK, Canada, Australia, Switzerland, Ukraine and New Zealand have [listed it too](https://www.opensanctions.org/entities/NK-irBxEMvVySkZxpGpRZvr3v/). It has lost its class with Italy's RINA and moved to the Russian Maritime Register of Shipping, has no confirmed Western liability insurance, and has not had a Paris MoU port inspection for more than three and a half years.
+SOFOS is 22 years old and flies the flag of Sierra Leone. It has been under [EU sanctions](https://www.dma.dk/growth-and-framework-conditions/maritime-sanctions/general-information/eu-vessel-designations) since 24 October 2025, which bar it from EU ports except in emergencies. The UK, Canada, Australia, Switzerland, Ukraine and New Zealand have [listed it too](https://www.opensanctions.org/entities/NK-irBxEMvVySkZxpGpRZvr3v/).
+
+The ship's record in the international database Equasis, dated 18 December 2026, shows how far it has moved out of the Western safety system:
+
+- **Class.** Italy's RINA withdrew its class on 29 October 2025, five days after the EU sanctions took effect. Equasis gives the reason only as "by society for other reasons". The Russian Maritime Register of Shipping took over the same month.
+- **Insurance.** The record names no liability (P&I) insurer.
+- **Inspections.** The last inspection under the Paris MoU, which covers European and North Atlantic ports, was in Milford Haven in the UK on 17 March 2023 and found five deficiencies. Since the ship changed owners in May 2023, Equasis lists only three port inspections, all in Russia: in Tuapse and twice in Taman, the latest on 5 April 2025.
 
 ## How SOFOS "sailed to Latvia" and ended up in Russia
 
 - **8 November: Turkey.** SOFOS left Mersin on the morning of 8 November, according to MarineTraffic.
-- **17 November: Algeria.** Global Fishing Watch recorded the tanker in the port of Algiers from 10:53 to 18:36 local time. By 19 November it was off Tarifa in Spain, and from there it went north to the Baltic. Its reported draught of 8.4 metres, against a maximum of 13.21, suggests it was sailing empty.
-- **18 December: past Latvia.** The tanker's declared destination was Liepaja, with arrival at 04:00 Latvian time on 19 December. It did not call there. By 15:46 Estonian time on 18 December, more than 12 hours before that arrival time, our [Gulf of Finland monitor](/en/gulf-of-finland.html) recorded it entering the gulf. At 20:21 it was crossing the Helsinki–Tallinn ferry route.
+- **17 November: Algeria.** Global Fishing Watch recorded the tanker in the port of Algiers from 10:53 to 18:36 local time. From there it went to the Baltic. Its reported draught of 8.4 metres, against a maximum of 13.21, suggests it was sailing empty.
+- **18 December: past Latvia.** The tanker's declared destination was Liepaja, with arrival at 04:00 Latvian time on 19 December. But at 09:15 Estonian time on 18 December SOFOS was already west of the Estonian island of Hiiumaa, about 270 km north of Liepaja, and sailing north-east, away from Latvia. At 15:46, more than 12 hours before the declared arrival, our [Gulf of Finland monitor](/en/gulf-of-finland.html) recorded it entering the gulf. At 20:21 it was crossing the Helsinki–Tallinn ferry route.
 - **23 December: Russian waters.** At 12:25 Estonian time the monitor recorded SOFOS heading east from a point about 16 km from the Estonian island of Vaindloo. At 16:43 Russian time it was east of the Russian island of Hogland, at about 60°02′ N, 27°17′ E, making 11.3 knots on a course of 58°. MarineTraffic still showed the voyage as Mersin to Liepaja.
+
+![MarineTraffic data for SOFOS on 18 December 2026: west of Hiiumaa, speed 10.3 knots, course 36 degrees, destination Liepaja](/assets/uploads/2026-12-18-sofos-marinetraffic-hiiumaa.jpg)
+
+*SOFOS at 09:15 Estonian time on 18 December 2026: west of Hiiumaa and already far north of Liepaja, its declared destination. Screenshot: MarineTraffic.*
 
 Liepaja was not the only outdated entry. On the same day another tracking service, [ShipNext](https://shipnext.com/vessel/9278064-mtm-hudson), listed the tanker as bound for Ingeniero White in Argentina, with an arrival date of 2 December.
 
@@ -57,6 +67,6 @@ For journalists and independent analysts who follow dozens of tankers at once, s
 
 The shadow fleet benefits not only from gaps in the law of the sea, but also from the distance between what states see on their own systems and what the public can prove from open data. A false line in AIS will not stop a naval patrol. It can muffle public attention, and that attention is one of the few things that pushes European governments to stop treating these tankers as ordinary merchant ships.
 
-*Sources: MarineTraffic, 23 December 2026; Global Fishing Watch port visit data; Black Sea Way Gulf of Finland monitor; Danish Maritime Authority; OpenSanctions; ShipNext; BlackSeaNews; Fintraffic; IMO; Reuters.*
+*Sources: Equasis ship folder of 18 December 2026; MarineTraffic, 18 and 23 December 2026; Global Fishing Watch port visit data; Black Sea Way Gulf of Finland monitor; Danish Maritime Authority; OpenSanctions; ShipNext; BlackSeaNews; Fintraffic; IMO; Reuters.*
 
 *Cover: SOFOS on 23 December 2026, east of Hogland, with Liepaja still shown as its destination. The time on the screenshot is UTC+2; it was 16:43 in Russia. Screenshot: MarineTraffic.*
