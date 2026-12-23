@@ -5932,6 +5932,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T19:01:09Z",
+   "dir": "out",
+   "mmsi": "352002610",
+   "imo": "9179555",
+   "name": "ALASEHIR",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

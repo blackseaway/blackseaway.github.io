@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:56:04Z",
+ "updated": "2026-12-23T19:02:15Z",
  "items": [
   {
    "id": "4b2b454e9a48",
@@ -197,6 +197,29 @@
    "img_checked": true
   },
   {
+   "id": "ba2e241d4acd",
+   "lang": "ro",
+   "title": "România își întărește apărarea la Marea Neagră. O nouă navă militară ar urma să fie construită în Turcia",
+   "titles": {
+    "ro": "România își întărește apărarea la Marea Neagră. O nouă navă militară ar urma să fie construită în Turcia"
+   },
+   "summary": "România intenționează să achiziționeze o nouă navă de război din Turcia, precum și sisteme de apărare împotriva dronelor, pe fondul intensificării amenințărilor de securitate din regiunea Mării Negre.",
+   "url": "https://cugetliber.ro/stiri-economie-romania-isi-intareste-apararea-la-marea-neagra-o-noua-nava-militara-ar-urma-sa-fie-construita-in-turcia-573331",
+   "source": "Cuget Liber",
+   "published": "2026-12-22T21:19:00Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "https://cugetliber.ro/imagini/mari/gallery-4ee46fc6b6bc33ca48ce0ac9df944c4e.webp",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "b96012239dcb",
    "lang": "bg",
    "title": "Турция ще продаде военен кораб и системи за защита от дронове на Румъния",
@@ -267,6 +290,10 @@
     {
      "source": "Aleph News",
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbUZMWG1KTnltN0RGZ3M5QXpOVVRwYVp4TE9sMHRrbkhCUWM1SDh1eFFTZUh5XzlSVEtDOTgtVHFYUU9SWEk0QTFWZXJtZ1RoQ05ZcWh3SS1wOTcyd1FBcFBLZGJVOWFTOFJwdkV1ZmUyS3BNZjlvZ3NzZFNUdHg2NUxNdENnbjZ0Y1dTM19qNHdtZ0pHZGEzZzFKRUIwV1Vqd0ppZUhBUHFGWkJfWDJFUnBjUnF1b0NNMGdyWktHXzhkWmVqenNLSmRubTQtbHFGNUhNaDFXYjl0UmtXZWg1S0ZzNjZHc1BDM2wybTZvYkk1WGRUOXQ2MEJ3Q1JOcDlJUnJoeFBHd1dGNGZw0gGSAkFVX3lxTE9KUXpYbVY5RGJZSzY1LWppMlFaLXYwc1RNU2F4QVpPNGRoejVTOEFVM2hQUjNfTE1xWE9xMkk2dDRocWlwVDR1M2hKcUdxZ25ibThTVnVLSjM1U3lidGxXYnNxTF9FTDZYallwcW1sUVR2WVVYVlJ3dWdMaldZWndDWlhVMF96ejUwS3A5dU1ESlU4ajN5T1VnU1dpcDdIeDFoSVBkSDVDbEFrUkdDVUNJTUk3R1p4ajFlOWlySjhUNXZJVFlacjMySkNwTlBPTDc5UWlRVnUzU1p0djFKU195cjRsdk95TmF0VERKcEI1QlZWSmFRa3RWekdxSWIxQTdabkYzSXY4ZWtaMTBLTG10aHc?oc=5"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/cultura/bloomberg-turcia-va-construi-o-a-doua-nava-de-razboi-pentru-romania-la-solicitarea-directa-a-tarii-noastre-atacurile-din-marea-neagra-s-au-intensificat/"
     }
    ],
    "img_tried": true,
@@ -915,6 +942,28 @@
    "topics": [
     "attacks",
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e89c488281c0",
+   "lang": "en",
+   "title": "Putin’s New War Front? Black Sea Drone Attacks Put NATO On Alert",
+   "titles": {
+    "en": "Putin’s New War Front? Black Sea Drone Attacks Put NATO On Alert"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbld2bXJzek96UFdxOXVYVFRCU3gzNHNHR3BiR2U1T0QzcExoRk9BRFExd0xOUVRvcmxvakpacXBKT3BiUDNVSVVFUFpIampidl9ZblNzSGs4aFowLUtYNzlaVHNnck04a2J5WmRmSzBubW1YZmpyQXFjdWF2TUxCXzA2X1B4dnVpU1JtSm5uTUNFbXEweklvWHlvd3RWS2pleUROWkRfNkhDU3dCVkp0aFVqVkMtZk3SAbwBQVVfeXFMTlBYa3RoTlFGb19WcFA4alB0ZERhUzBLM2lnb0tHOV90Uy15Uk1jSDMtVE9DRmtfS1M0YlI1eHB2YWpRX1dlWHVaUDhOcFl2RVNCRktXcUtVVVYzdTRPUEg5ZE16Vi1lUURuSTdjVi1aaWx5d0lqREZsUVllTlNIMVNqTWs0SDZrM2FJejQzcXllVFBlNVpwSnRFQ3V6bjY3NkFOOWRfUEh5bHFYeFhwU19zQkg0b0pPSnFZZzc?oc=5",
+   "source": "News18",
+   "published": "2026-12-22T10:30:00Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -6311,6 +6360,28 @@
    "img_checked": true
   },
   {
+   "id": "b21a3e8fe94a",
+   "lang": "en",
+   "title": "Captain missing after drones strike three merchant ships in Black Sea",
+   "titles": {
+    "en": "Captain missing after drones strike three merchant ships in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-19T08:51:02Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
@@ -7073,38 +7144,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T17:51:47Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -7199,44 +7238,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6876677cadc3",
-   "lang": "ro",
-   "title": "Nicușor Dan spune că Rusia a lansat din Crimeea dronele care au lovit trei nave lângă Sulina. „Dovada este traiectoria lor”",
-   "titles": {
-    "ro": "Nicușor Dan spune că Rusia a lansat din Crimeea dronele care au lovit trei nave lângă Sulina. „Dovada este traiectoria lor”"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjl4eTFHWGZ6SkpkZlJkVDFweHl3WjY3QXpnY3pDbWhrZ3BMZ1A0T1VpUjVOdjBnT21zN0JtRDRiSEQ1VWpBczRxSzZkVHlSaEJNMl9BRG00MVpyRzhtTGpmVU16OXVsMXFLSGtzX3lUbDdzamhscnN5c1lMcUlzTEdJa2lGU0FiU3Q0aGpzZklGQQ?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-12-19T06:15:47Z",
-   "fetched": "2026-12-21T01:34:41Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "Spotmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTNEaHpTbC1OWU9hWjM0TWFpeXp1dUs4bXNBODFZbFlrNjRDaFZza01Oa2staTdpM3d0X3pNVERiaUlXWW9Pc3R2Yl8wMEFzV1pycS1ETHFIeGhtdHo1VC1YSUp3Y0t6TURyLXIzZ2tGLTR0NHlGcVBEZVAyVll0UTB6WnpKQmNrTkJxMlAxSWR6aUtlcUpWbmVvclNVYmJ5cEY0dWxmbGZTcURTb0s1Mm9US2IwYWI2UnVNTF9Fdkk5TWdjS0RLSTBQWTVNbDI0bDZHS2F5VkdVUQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWZLSWI0aDVyQW5jdWFucFhPZG1jWGhVWS1DdWFKUFJuOU96c2pNbnlaek5rR0N5eGZUZndvZTVlSGp6ZGRkZXN2dmFtQnhLYUJ2bmd0dThESl9iZXk2dzdKVF9XbTlLa2pVa3pIY1BsSng4TFlmbUk5RFVZdVpwNHFReTlFWTQ2VTJrS0hzRDNUNmU0RGVwSVZabWE3dFgyaUtmTnU3NUZsNTd5LU1ONGZVTTM5M3doeTQwcFdDS0JVajliRlV3Yk9hX2hmd3FNaG5HTTBpR2s2NmRKVk93blFuR2pmY1pEQmVIVTNuTmEzV3FaN0h1cXQ0VXNJYXh6ejJr?oc=5"
-    },
-    {
-     "source": "MediaFLUX.ro",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLU9vZDZPMFM2SWtLY09pUnhIdzZJS194eXdkQ1dCOC1ITHFKMTBJNEI5cVgxUktjTi1IdlZNdGJFbkpITDE5czZjRUV1UXFGb0VjYWxwOU5hdkFOOUIyRFFfdENaVlZERUw4VVd3VG05aTdKcXA4WllsQU9XMzlhaDV0cmZLaDVibVUzcGJGYlpFbHVsaXBsd1ZRRC1ocE9GbXFxczdLSUFQLXc4M1VBZEdTa21WQWZodmJrSlcyYnFkMFBHQkF4MVdRalU2QnNOWUdGZk9XRVNMQW1rNDN2UWRzZmZJQQ?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -7605,55 +7606,6 @@
    "img_checked": true
   },
   {
-   "id": "b060267e084e",
-   "lang": "ro",
-   "title": "Nicușor Dan, ședință de urgență după atacurile cu drone din Marea Neagră. Se analizează riscurile pentru România după ce trei nave au fost lovite",
-   "titles": {
-    "ro": "Nicușor Dan, ședință de urgență după atacurile cu drone din Marea Neagră. Se analizează riscurile pentru România după ce trei nave au fost lovite"
-   },
-   "summary": "Preşedintele Nicuşor Dan participă sâmbătă, la un briefing de securitate pe tema situaţiei din Marea Neagră, după ce trei nave au fost vizate de atacuri cu drone. Şedinţa are loc de la ora 10.00, la s ...",
-   "url": "https://www.digifm.ro/stiri/nicusor-dan-sedinta-de-urgenta-dupa-atacurile-cu-drone-din-marea-neagra-se-analizeaza-riscurile-pentru-romania-dupa-ce-trei-nave-au-fost-lovite-384533",
-   "source": "Digi FM",
-   "published": "2026-12-19T02:34:00Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZWRpZ2lmbTEucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYzMCUyRjI5ODM3MTJfMjk4MzcxMl9u/aWN1c29yLWRhbi0xOS5qcGcmdz02NDAm/aD00ODAmemM9MSZoYXNoPWIxOGFjNjNmOTQyYzg2NTYwOTk1ZGMxNTczOWY5MjM2.thumb.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Veridica.md",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFkxb3VqZGpiZ1Q3Y0lVLTFPU0xNcDBuRDV3NzJqeWttOG93WjRSMFZVa0UxT2hnYkMtaWY4RXJ2b1A0Q1hFUl81eTA3Rm84LUhHamhmTXoxYWt0SjllT0JvY1FELS13SHlydWs0bjI0MkhYTUttN0NBc2g4UVlpek1Qb2hlVXQ4b3M5eHF1S1JMSUhQeFhSMGVLbE1USTEwUzgtRTFsSG9CR0JIenJkcURzUkU1VVZweTdSUVBGMXIzS2Y2bDhmajRDLW9VanVTa01TUFF5c0NDMmVNZi1RblFNVC10YkRlR2djYTRiOFpaTmZKY2lYWGYxVlZwNTg?oc=5"
-    },
-    {
-     "source": "Digi FM",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa2pzcGJiYWt6QWhZMkpJcVpGc3ZLVTc2SDFWdlhIX0FHRHBHWkROd3haTk1ya2dEbjdmZFBGYjE5UmVKMm5HNlE2OXFGcGRjSWxSRnduZ3ZjbjdhNFJKWm9VdW1reDREVXFsRm5TNWlnakNsSk5Tb3hjbXdCVWd6bWx0V0JvWDNqQXo4X1RISnlOSEpVYjhxZ2VaalJGV2NyWXRhY24ySXJQLWw2Y2EyNE1Fc1RMMXV6WVgwQUM2SU9vV1dheU5ZenExTjNkNWk0ZlA4TzVRU0dMRk0xQ2k3Y3VtY1pIY2NkRUZr?oc=5"
-    },
-    {
-     "source": "GAZETA de SUD",
-     "url": "https://www.gds.ro/Actualitate/2026-12-19/nicusor-dan-acuza-rusia-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-este-vorba-despre-o-agresiune-rusa/"
-    },
-    {
-     "source": "veridica",
-     "url": "https://www.veridica.md/stiri/presedintele-romaniei-nicusor-dan-afirma-ca-dronele-care-au-lovit-trei-nave-comerciale-in-marea-neagra-aproape-de-orasul-sulina-sunt-rusesti"
-    },
-    {
-     "source": "HotNews.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQWw2aTBGQVNyMzdFZG1BOE5lZ1pMWG9nYy1ONUpPeWpsa2Z4VktWSXo0VVRqTnU1Wi1mcWo5Q1Z2RTRxZkRLbmYydHRfa1hJbmhXalJoVnNpS3R4S3VZbTB1NVIweW5ndnh6U0RzRGFHQWRMOXJwNmpaY3g5Y2dRV3AzYllObklGckQxeC1SdDh5N3dWd1RTX1VqMTkza0JQclhvQ2pqREc5M2ZCZV9jMThKd1kzV0xia0V4eEVNSzNIUFJXMXo4WTdWSl9uRmVBOWFzTkxkR2tfb1Z5TDVVbg?oc=5"
-    },
-    {
-     "source": "Digi24",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUJCeW15YlhMNy1WTlNramFzaXpVWi0wQVBuYVFPX25OUG10ZGFJcGpxUEEwcW11VkRONk5kRFZmRDB1Szd5WjdrRmhDcC1hYUxVdkdDOUx0VmJETFRnNnd2cUNKdXZkSWJOZHkzcmxibmdNTGRjbm5uRUIxeWZyR0JZYzhhdE1YdUhzcUNfaUJvSGsydmlKdUkwRE1ZWFBqX0Z0RnNaWUNVQnEwdVBnZ0Z2d2kxS1hVSVAwRWM3QzN4TTJFOXZSOUpQdURoUWdsaEJDaENaUFdSc2ozZHZZMklvWVZvOExSMkhtNtIB9wFBVV95cUxQNlU0LTE0T0Z1WXIyanhOeHJod29BUm9PYTJkVm9WX180a2c2RDNHSHRaVXlnbjh1SFVhV3BBbm9mMXJfRFljYVl3LVN4NGJDTXJFbk00Y0RJcGNQSUF5dWRDT1JEcDZxMnBpRzh4N2FWYlJueGh0TXZGdy1hYjJOZnVLTVFRcEJOc2plaVYzZE1Ya01BWjNtUmRReUl0MGpyNzNXUmgxQ25Yb1FqOVI0Q1ZfUURCWk0zN0F0UmZnV21zRUNISEpJQ2NUUjBuQWx0bDF4XzFjX280MnA2TG0xX3B6THZBYWE2bGMyVk9WQktVTGs0bVZn?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "0bd3640915fc",
    "lang": "en",
    "title": "Romanian air alert following drone attacks on three ships in the Black Sea",
@@ -7821,47 +7773,6 @@
    "img_checked": true
   },
   {
-   "id": "5df5c523cc83",
-   "lang": "ro",
-   "title": "Nicușor Dan, briefing de securitate la MAI după atacurile din Marea Neagră. Bolojan cere măsuri ferme împreună cu aliații NATO",
-   "titles": {
-    "ro": "Nicușor Dan, briefing de securitate la MAI după atacurile din Marea Neagră. Bolojan cere măsuri ferme împreună cu aliații NATO"
-   },
-   "summary": "Președintele Nicușor Dan participă, sâmbătă, la un briefing de securitate privind situația din Marea Neagră, după ce trei nave comerciale au fost lovite de drone în apropierea litoralului românesc. Co ...",
-   "url": "https://www.aktual24.ro/nicusor-dan-briefing-de-securitate-la-mai-dupa-atacurile-din-marea-neagra-bolojan-cere-masuri-ferme-impreuna-cu-aliatii-nato/",
-   "source": "Aktual24",
-   "published": "2026-12-19T01:42:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://cdn.aktual24.ro/wp-content/uploads/2026/12/nicusor-1200x645.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NLQCu5px8G0FD2haZqi4xw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Radio France Internationale",
-     "url": "https://www.rfi.fr/ro/rom%C3%A2nia/20261219-pre%C5%9Fedintele-nicu%C5%9For-dan-particip%C4%83-la-un-briefing-de-securitate-pe-tema-securit%C4%83%C8%9Bii-din-marea-neagr%C4%83"
-    },
-    {
-     "source": "Puterea.ro",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdVFPYWtiU0xQOWZOVnVaS0JkRlc3Yi1SM28xTEc4aWZPUWc0MEJ6aWVheldnVDRnOUZFR3FJTXljaFZsNVphTEVfY2FQMEtPQmRiMExsTjJmR3NXQUZfYmNvT09rNS1tX2s5SE05VHBGXzdZb2RqSU1PbGlzT3EzeExrMDEweDRjRWR2RldqbnhGdktkbDdUTktNNV9pRTItLW5nejVKeGJXUi03cmxhUS14SURhNkhLUlVn?oc=5"
-    },
-    {
-     "source": "Romania TV",
-     "url": "https://www.romaniatv.net/bolojan-condamna-atacurile-cu-drone-in-marea-neagra-romania-trebuie-sa-ia-masuri-ferme-impreuna-cu-aliatii-din-nato-pentru-a-intari-apararea-si-a-descuraja-orice-amenintare_9987001.html"
-    },
-    {
-     "source": "QWER.ro",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU4zSUlXcFVNSVpEeC1sVE0xQVQwNFotOC1VczZtaFo4VV9vRGhVcklwZzFkWklBY2RmZmhYeVpBRmxJX09fVHNQTXdQS3FRSHplRWVpX0l4QjVDX2IyU0QxZndWenJ0VUk2M1hrSFNMLWpzVWczd2VnMGN0SWx4WVhpNUQwRmY4ZVdHQVBjU2dlNVNybFJyT282c3BjMEh6QWV2RUVPTGFUVzNLb3pfWjlaczh5YjRZUW1JRmtEYVhPZw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "608e5183966d",
    "lang": "ro",
    "title": "MAE condamne atacurile cu drone de la Marea Neagră",
@@ -7877,6 +7788,29 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e0ec84acc30f",
+   "lang": "ro",
+   "title": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei",
+   "titles": {
+    "ro": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei"
+   },
+   "summary": "Forțele navale și aeriene din șase state membre ale Uniunii Europene au desfășurat, în perioada 7-17 decembrie, exerciții și activități militare comune în Marea Mediterană și în Marea Egee, în cadrul.",
+   "url": "https://www.antena3.ro/externe/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-815542.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-19T01:26:00Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/12/19/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-1128760.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zpC45Pola1LskhmM7e100A&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -7902,6 +7836,62 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "abed5718e88a",
+   "lang": "ro",
+   "title": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan",
+   "titles": {
+    "ro": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan"
+   },
+   "summary": "Președintele Nicușor Dan participă sâmbătă, de la ora 10.00, la un briefing de securitate la sediul Ministerului Afacerilor Interne (MAI), anunță Administrația Prezidențială. Discuțiile vin la o zi ...",
+   "url": "https://www.cotidianul.ro/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-participa-si-nicusor-dan/",
+   "source": "Cotidianul",
+   "published": "2026-12-19T01:00:00Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "https://cdn.aktual24.ro/wp-content/uploads/2026/12/nicusor-1200x645.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.RGD-8xe5EzrSqXLei-0xew&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s"
+    },
+    {
+     "source": "Aktual24",
+     "url": "https://www.aktual24.ro/nicusor-dan-briefing-de-securitate-la-mai-dupa-atacurile-din-marea-neagra-bolojan-cere-masuri-ferme-impreuna-cu-aliatii-nato/"
+    },
+    {
+     "source": "Radio France Internationale",
+     "url": "https://www.rfi.fr/ro/rom%C3%A2nia/20261219-pre%C5%9Fedintele-nicu%C5%9For-dan-particip%C4%83-la-un-briefing-de-securitate-pe-tema-securit%C4%83%C8%9Bii-din-marea-neagr%C4%83"
+    },
+    {
+     "source": "Puterea.ro",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdVFPYWtiU0xQOWZOVnVaS0JkRlc3Yi1SM28xTEc4aWZPUWc0MEJ6aWVheldnVDRnOUZFR3FJTXljaFZsNVphTEVfY2FQMEtPQmRiMExsTjJmR3NXQUZfYmNvT09rNS1tX2s5SE05VHBGXzdZb2RqSU1PbGlzT3EzeExrMDEweDRjRWR2RldqbnhGdktkbDdUTktNNV9pRTItLW5nejVKeGJXUi03cmxhUS14SURhNkhLUlVn?oc=5"
+    },
+    {
+     "source": "Romania TV",
+     "url": "https://www.romaniatv.net/bolojan-condamna-atacurile-cu-drone-in-marea-neagra-romania-trebuie-sa-ia-masuri-ferme-impreuna-cu-aliatii-din-nato-pentru-a-intari-apararea-si-a-descuraja-orice-amenintare_9987001.html"
+    },
+    {
+     "source": "QWER.ro",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU4zSUlXcFVNSVpEeC1sVE0xQVQwNFotOC1VczZtaFo4VV9vRGhVcklwZzFkWklBY2RmZmhYeVpBRmxJX09fVHNQTXdQS3FRSHplRWVpX0l4QjVDX2IyU0QxZndWenJ0VUk2M1hrSFNMLWpzVWczd2VnMGN0SWx4WVhpNUQwRmY4ZVdHQVBjU2dlNVNybFJyT282c3BjMEh6QWV2RUVPTGFUVzNLb3pfWjlaczh5YjRZUW1JRmtEYVhPZw?oc=5"
+    },
+    {
+     "source": "Digi FM",
+     "url": "https://www.digifm.ro/stiri/nicusor-dan-sedinta-de-urgenta-dupa-atacurile-cu-drone-din-marea-neagra-se-analizeaza-riscurile-pentru-romania-dupa-ce-trei-nave-au-fost-lovite-384533"
+    },
+    {
+     "source": "Veridica.md",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFkxb3VqZGpiZ1Q3Y0lVLTFPU0xNcDBuRDV3NzJqeWttOG93WjRSMFZVa0UxT2hnYkMtaWY4RXJ2b1A0Q1hFUl81eTA3Rm84LUhHamhmTXoxYWt0SjllT0JvY1FELS13SHlydWs0bjI0MkhYTUttN0NBc2g4UVlpek1Qb2hlVXQ4b3M5eHF1S1JMSUhQeFhSMGVLbE1USTEwUzgtRTFsSG9CR0JIenJkcURzUkU1VVZweTdSUVBGMXIzS2Y2bDhmajRDLW9VanVTa01TUFF5c0NDMmVNZi1RblFNVC10YkRlR2djYTRiOFpaTmZKY2lYWGYxVlZwNTg?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9172,27 +9162,6 @@
    "img_checked": true
   },
   {
-   "id": "4d28313aaa52",
-   "lang": "en",
-   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
-   "titles": {
-    "en": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T17:53:01Z",
-   "fetched": "2026-12-23T17:51:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "93755c9f93dc",
    "lang": "ro",
    "title": "Peste 30 de nave au fost avariate după atacurile cu drone din Marea Neagră, iar 50 de marinari au murit sau sunt dispăruţi, anunță Sindicatul Liber al Navigatorilor",
@@ -10180,6 +10149,33 @@
    "img_checked": true
   },
   {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T18:57:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "80a66cdbf9dd",
    "lang": "en",
    "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
@@ -10981,43 +10977,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a62ede09e7a5",
-   "lang": "ro",
-   "title": "O nouă misiune de salvare lângă Sulina, după un apel „MAYDAY”: a doua alertă în Marea Neagră într-o singură zi",
-   "titles": {
-    "ro": "O nouă misiune de salvare lângă Sulina, după un apel „MAYDAY”: a doua alertă în Marea Neagră într-o singură zi"
-   },
-   "summary": "O nouă misiune de salvare are loc lângă Sulina, după ce o navă a transmis un apel de urgență „MAYDAY”. Este a doua alertă de vineri, 18 decembrie, după ce un alt vas a luat foc în apropierea apelor ro ...",
-   "url": "https://www.libertatea.ro/stiri/inca-un-incident-in-marea-neagra-langa-sulina-dupa-un-apel-mayday-a-doua-alerta-intr-o-singura-zi-kcclp0b",
-   "source": "Libertatea",
-   "published": "2026-12-18T11:39:00Z",
-   "fetched": "2026-12-22T17:50:27Z",
-   "image": "https://images.libertatea.ro/1/Xk5k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yMDY5NTcxOWEzNjc0MDBmNDM5MzU2NjQzZjQxZGE1Mi5wbmeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Pex2pflK8p2r2yEeb-f4ww&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTG5iNmFvNkVLODNiczl6ZzdtUjl0RWZDQkxIR2dlSUJfM1hIbnN5UmtFZ0F5NC1sY2N0bWp3dzJSVXBmLV9yWG9oQ0ZVdWNaeEt5clpRNHJodmNLamdsdl8wb3FkbkRSREQ1NDRIMjNMZnY2NXhQN3FtVWt3dlhZQUdOWDd4QTRVanJlUzQwQzRNS3dCaF9tRmNycjF5Q0ZZMTd2eXNES2FOWE1BWmItUWMtNl9ZM0lCR2M1dUpYV1ZsSGtj?oc=5"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmlQZEFyNEtLQ1d2bjZRazFDSDZyYXo2R0hUX196VXpSNkZVTlNFZUZQSnhEQldLcFYwWTl4VHlDa1NXSlR3M09oUnZoMGo1MGhTSDJxRzVfMjVDaUplbTZUc2R6MU9Pa05hVEJtZ180TVlXeXVxem5aTDBrVEdTZFk5WFoxdTc5dV9PM1dIQThhWHJONno4Y1VjUEoxVHpvUHdmWE0yT3YyUkd5YnFPS2djaHRoT0R4SUpiaVU4R3Vta0MxS2ZqZ0c4N25jM0JJSDdn?oc=5"
-    },
-    {
-     "source": "Observator News",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDY4Z0FrektoX0daTk9tR3VRTnlpZDR3aTdvc3ZIYzhSdmNEM2FrT2Q2OS1vblZZNGxybDdUdXlGRU80eW0tZVk2eUtEcXVXcnJybDdJLXo4QVZCeGZ2Y0dEQ1dUcGYyZDFCUUtXRjJTVGxwWVJINW9oVFYxYVFuLUl2VU9HMGZJeDFzV2hhNm9vSWRBZGNTUjZ1V1FSZ0dQMEhfWEJmdXBKQ1pYU1lpcFYtWWZHVkZpendHcVFOLVk2Qi04REkwYm5mdWpCOVdWZV8yVjM5cw?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
