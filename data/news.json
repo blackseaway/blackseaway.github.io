@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:50:36Z",
+ "updated": "2026-12-23T23:48:16Z",
  "items": [
   {
    "id": "47b65067314a",
@@ -88,6 +88,31 @@
    "img_checked": true
   },
   {
+   "id": "be0aad6b9952",
+   "lang": "en",
+   "title": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker",
+   "titles": {
+    "en": "Ukrainian drone attack on Russia’s Tuapse port kills two, including teenage girl, hits oil tanker"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkJuenlMWTdLRFkzQlU0cFJqaEpCRWVnZzJlQTdyRFdXZWM2TEYyRnNjMVAyZzdDSFV3VzNqZGo0cVlWYXNfazNncWFKYmk4WmY3aTJsM1I4dEU0emRUX2ZTdTlSMWlCR3d2Y0hkWVVpdGFISzQybGVRelozaXZJaEVCUEo5cFY2V1k1VnJQV3FMS2VQcmxoTDZYXzU1N2NOWEU1UkFheFU4a3lSZjZtejdnOFBoYkJVUzhWVg?oc=5",
+   "source": "DD News",
+   "published": "2026-12-23T11:33:21Z",
+   "fetched": "2026-12-23T23:44:34Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "tuapse"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "44136ed34500",
    "lang": "ro",
    "title": "Șpagă pentru containerele din Portul Constanța. Șeful Biroului Vamal, trimis în judecată de DNA",
@@ -172,6 +197,31 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.9TeJsMP1Y2oCGHpxuEInGg&pid=News",
    "topics": [
     "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "962e7a57e71d",
+   "lang": "ro",
+   "title": "Intermodal Transports a pierdut și ultima carte în procesul cu Portul Constanța. Adio, DESPĂGUBIRI de aproape 2,5 milioane de euro!",
+   "titles": {
+    "ro": "Intermodal Transports a pierdut și ultima carte în procesul cu Portul Constanța. Adio, DESPĂGUBIRI de aproape 2,5 milioane de euro!"
+   },
+   "summary": "Compania de pilotaj maritim Intermodal Transports SRL a pierdut și contestația în anulare formulată împotriva deciziei prin care a rămas fără despăgubirile de ...",
+   "url": "https://focuspress.ro/intermodal-transports-a-pierdut-si-ultima-carte-in-procesul-cu-portul-constanta-adio-despagubiri-de-aproape-25-milioane-de-euro-80e3f710d/",
+   "source": "FocusPress",
+   "published": "2026-12-23T02:00:00Z",
+   "fetched": "2026-12-23T23:44:34Z",
+   "image": "https://focuspress.ro/wp-content/uploads/2025/10/img-20251006-wa0035-1024x768.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.lxOekQxehVBh8rsdLYapeA&pid=News",
+   "topics": [
+    "policy",
     "ports"
    ],
    "places": [
@@ -7131,46 +7181,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T22:46:31Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QUpYdFVkR01PcTZJMk9Xd3dMM0g5UlItQnJEaktJX2R0TzZGMVlyR2FHem91Sl8wZGpqQ3RZMXVoR3JTeFpZZXRXNGExRDlqUUZTMjBMc19GczNodV80czJ4RnpteXBiZWp1d0JhbDBJYmVUTGxKRE1zMXQtOWc?oc=5"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
-    },
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -10291,33 +10301,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2013236745e3",
-   "lang": "en",
-   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
-   "titles": {
-    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T14:52:52Z",
-   "fetched": "2026-12-23T22:46:31Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {

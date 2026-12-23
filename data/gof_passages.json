@@ -5989,6 +5989,19 @@
    "name": "STEN BERGEN",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-23T23:48:15Z",
+   "dir": "out",
+   "mmsi": "636026289",
+   "imo": "9636943",
+   "name": "PUFFIN S",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
