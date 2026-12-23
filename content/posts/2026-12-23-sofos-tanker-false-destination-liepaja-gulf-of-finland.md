@@ -23,14 +23,21 @@ The ship's record in the international database Equasis, dated 18 December 2026,
 - **17 November: Algeria.** Global Fishing Watch recorded the tanker in the port of Algiers from 10:53 to 18:36 local time.
 - **19 November: Spain.** The tanker stopped for eight hours at Tarifa, by the Strait of Gibraltar, according to the tracking service [Rynda](https://rynda.io/vessels/9278064-sofos), and then left for the Baltic. Its reported draught in December was 8.4 metres, against a maximum of 13.21, which suggests it was carrying little or no cargo. Rynda lists it as part laden.
 - **18 December: past Latvia.** The tanker's declared destination was Liepaja, with arrival at 04:00 Latvian time on 19 December. But at 09:15 Estonian time on 18 December SOFOS was already west of the Estonian island of Hiiumaa, about 270 km north of Liepaja, and sailing north-east, away from Latvia. At 15:46, more than 12 hours before the declared arrival, our [Gulf of Finland monitor](/en/gulf-of-finland.html) recorded it entering the gulf. At 20:21 it was crossing the Helsinki–Tallinn ferry route.
-- **19 December: off Estonia.** Rynda records the end of the voyage from Tarifa on this day at Viinistu, on Estonia's north coast. The service may simply be naming the nearest port: we have found no evidence that SOFOS entered it.
-- **23 December: Russian waters.** At 12:25 Estonian time the monitor recorded SOFOS heading east from a point about 16 km from the Estonian island of Vaindloo. At 16:43 Russian time it was east of the Russian island of Hogland, at about 60°02′ N, 27°17′ E, making 11.3 knots on a course of 58°. MarineTraffic still showed the voyage as Mersin to Liepaja.
+- **18–23 December: a long stop off Estonia.** [Maritime Optima](https://maritimeoptima.com/public/vessels/pages/imo:9278064/mmsi:667002413/SOFOS.html) records a stay at Ust-Luga from 23:46 Estonian time on 18 December to 12:40 on 23 December. The position does not fit: at 12:25 on 23 December our monitor had SOFOS about 16 km from the Estonian island of Vaindloo, some 130 km west of Ust-Luga. Rynda ends the voyage on 19 December at Viinistu, on Estonia's north coast. Taken together, the data suggest the tanker spent more than four days waiting off Estonia, near Vaindloo, where [tankers bound for Russian ports often anchor](https://www.thestar.com.my/news/world/2026/04/10/estonia-says-detaining-russia039s-tankers-in-baltic-sea-is-too-risky).
+- **23 December: Russian waters.** SOFOS then set off east. At 16:43 Russian time it was east of the Russian island of Hogland, at about 60°02′ N, 27°17′ E, making 11.3 knots on a course of 58°. MarineTraffic still showed the voyage as Mersin to Liepaja.
 
 ![MarineTraffic data for SOFOS on 18 December 2026: west of Hiiumaa, speed 10.3 knots, course 36 degrees, destination Liepaja](/assets/uploads/2026-12-18-sofos-marinetraffic-hiiumaa.jpg)
 
 *SOFOS at 09:15 Estonian time on 18 December 2026: west of Hiiumaa and already far north of Liepaja, its declared destination. Screenshot: MarineTraffic.*
 
-Liepaja was not the only outdated entry. On the same day another tracking service, [ShipNext](https://shipnext.com/vessel/9278064-mtm-hudson), listed the tanker as bound for Ingeniero White in Argentina, with an arrival date of 2 December.
+On the same day, four tracking services gave four different answers to the question of where SOFOS was going:
+
+- **MarineTraffic:** Liepaja, Latvia.
+- **[ShipNext](https://shipnext.com/vessel/9278064-mtm-hudson):** Ingeniero White, Argentina, with an arrival date of 2 December.
+- **Rynda:** "For orders", meaning no port named.
+- **Maritime Optima:** Svetly, Russia. The port of that name is in the Kaliningrad region, in the opposite direction from the ship's course.
+
+These services update at different times, so some of the entries may simply be old.
 
 SOFOS is no stranger to Russian ports. Global Fishing Watch data show it around St Petersburg and Ust-Luga from January to March 2026, after which it [sailed to Port Sudan](https://tankers.blackseanews.net/voyages/m7vPNGn6).
 
@@ -69,6 +76,6 @@ For journalists and independent analysts who follow dozens of tankers at once, s
 
 The shadow fleet benefits not only from gaps in the law of the sea, but also from the distance between what states see on their own systems and what the public can prove from open data. A false line in AIS will not stop a naval patrol. It can muffle public attention, and that attention is one of the few things that pushes European governments to stop treating these tankers as ordinary merchant ships.
 
-*Sources: Equasis ship folder of 18 December 2026; MarineTraffic, 18 and 23 December 2026; Global Fishing Watch port visit data; Black Sea Way Gulf of Finland monitor; Danish Maritime Authority; OpenSanctions; ShipNext; BlackSeaNews; Rynda; Fintraffic; IMO; Reuters.*
+*Sources: Equasis ship folder of 18 December 2026; MarineTraffic, 18 and 23 December 2026; Global Fishing Watch port visit data; Black Sea Way Gulf of Finland monitor; Danish Maritime Authority; OpenSanctions; ShipNext; BlackSeaNews; Rynda; Maritime Optima; Fintraffic; IMO; Reuters.*
 
 *Cover: SOFOS on 23 December 2026, east of Hogland, with Liepaja still shown as its destination. The time on the screenshot is UTC+2; it was 16:43 in Russia. Screenshot: MarineTraffic.*
