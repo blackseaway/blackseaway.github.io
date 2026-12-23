@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:24:15Z",
+ "updated": "2026-12-23T10:56:12Z",
  "items": [
   {
    "id": "f46fb3b1016c",
@@ -43,31 +43,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "6a4ab5fa1e7e",
-   "lang": "ro",
-   "title": "Dronele maritime Triton, cu tehnologie americană, vor fi introduse la apă în Portul Constanța",
-   "titles": {
-    "ro": "Dronele maritime Triton, cu tehnologie americană, vor fi introduse la apă în Portul Constanța"
-   },
-   "summary": "Cele patru drone maritime Triton, cu tehnologie americană, achiziționate recent vor fi introduse la apă în Portul Constanța, anunță, miercuri, CNAPMC, ...",
-   "url": "https://www.g4media.ro/dronele-maritime-triton-cu-tehnologie-americana-vor-fi-introduse-la-apa-in-portul-constanta.html",
-   "source": "G4Media.ro",
-   "published": "2026-12-23T01:43:00Z",
-   "fetched": "2026-12-23T09:56:01Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/976801366_3213556898850064_7352556050813120519_n.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.oPF7ENsu_kIk6t5vsrwR-g&pid=News",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -141,6 +116,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "16dc655e441b",
+   "lang": "en",
+   "title": "A vessel from Russia's shadow fleet was put up for auction in Odesa for the first time",
+   "titles": {
+    "en": "A vessel from Russia's shadow fleet was put up for auction in Odesa for the first time"
+   },
+   "summary": "The dry cargo ship GLADIUS, which, according to the SBU, was illegally exporting Ukrainian grain from occupied Crimea, has been put up for sale for the first time. The vessel was seized in the port of ...",
+   "url": "https://intent.press/en/news/economy/2026/a-vessel-from-russia-s-shadow-fleet-was-put-up-for-auction-in-odesa-for-the-first-time/",
+   "source": "Intent",
+   "published": "2026-12-22T17:41:00Z",
+   "fetched": "2026-12-23T10:52:38Z",
+   "image": "https://cdn.intent.press/cache/18/f7/18f79b9cbf84599160b2948ce2292adc.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ua1unuawr7k-soQ0wkcjuQ&pid=News",
+   "topics": [
+    "shipping",
+    "grain",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "odesa",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -368,6 +371,39 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "09589a1d2029",
+   "lang": "ro",
+   "title": "Patru drone maritime americane tip Triton vor supraveghea permanent Portul Constanța. Ce misiune au",
+   "titles": {
+    "ro": "Patru drone maritime americane tip Triton vor supraveghea permanent Portul Constanța. Ce misiune au"
+   },
+   "summary": "Patru sisteme autonome maritime Triton, de tehnologie americană, vor fi introduse la apă și operaționalizate în perioada următoare în acvatoriul Portului Constanța. Echipamentele vor avea o prezență p ...",
+   "url": "https://www.mediafax.ro/politic/patru-drone-maritime-americane-tip-triton-vor-supraveghea-permanent-portul-constanta-ce-misiune-au-23864791",
+   "source": "Mediafax",
+   "published": "2026-12-22T14:12:00Z",
+   "fetched": "2026-12-23T10:52:38Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/976801366_3213556898850064_7352556050813120519_n.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.q1XQDyy-wdnTDhQ3Vxi_zA&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Economedia.ro",
+     "url": "https://economedia.ro/foto-patru-drone-maritime-triton-apara-portul-constanta-investitie-de-peste-68-milioane-de-lei-in-tehnologia-americana.html"
+    },
+    {
+     "source": "G4Media.ro",
+     "url": "https://www.g4media.ro/dronele-maritime-triton-cu-tehnologie-americana-vor-fi-introduse-la-apa-in-portul-constanta.html"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -6687,38 +6723,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T10:20:49Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9719,6 +9723,33 @@
    "img_checked": true
   },
   {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T10:52:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "80a66cdbf9dd",
    "lang": "en",
    "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
@@ -10049,7 +10080,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Stirile ProTV",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVpZUE9WYnJqLVN3Und2VzJOQTJkeklaZHBHNUxlRThPWFYwUU9jS0VjbUJLenFFYTJWYUhSQlZES2RLeWphSlI2SE93S2RuTVJtYXF2b2ljM2lURVU5MGE5NUE5a3piNnNveGtWSW1meldFYVdMMnZER0pqd1EtS0xJaHozaEhodVdLTklXX0hld0FKb09wMF80c1BHV1ZWU1gzZXMteHAxc1d4X0wyTjg1VTExLTl0YldpLTY3WGp4ejJoci1XdGlHcDl6N0dIZ3Z3WFk3ckVhSnh5cUZvS3B2ZHpqeE9ZZXFOaVdB?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11019,31 +11055,6 @@
     "grain"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1bb97ea00e40",
-   "lang": "en",
-   "title": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage",
-   "titles": {
-    "en": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2RRWFExSG94YWZnWXFPMkUyMVpOdzZWZ1FRamp0a0M3QXFRQmZpRUh1OUlUOGlKdWFLdUhkckt0SGdIU0NfTUZuX3NsU0l0WXQyQ3VRYnpZOWRSemlRWGNuUDRGLW1lcWRJU2NBdC1rXzJhQ19YY2dCSlRjRTBzb2YwU2NieWRQN1dFTTRGcGF4eGlidTFuZGRyVy00MV83bEFKZDk1Ynd1T1hXSlk5NU01SFptSE5wMHpqbzdwTkpraTA?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-18T08:00:00Z",
-   "fetched": "2026-12-21T01:34:41Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "odesa"
-   ],
    "also": [],
    "img_checked": true
   }

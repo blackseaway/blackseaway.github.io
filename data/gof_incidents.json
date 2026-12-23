@@ -4115,6 +4115,20 @@
    "lat": 59.9186,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273126530-1798023356",
+   "type": "ENTRY_RED",
+   "t": "2026-12-23T10:57:03Z",
+   "mmsi": "273126530",
+   "imo": "9305568",
+   "name": "BREEZE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3125,
+   "lat": 59.5333,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
