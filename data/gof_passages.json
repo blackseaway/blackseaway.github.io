@@ -5906,6 +5906,32 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T17:55:43Z",
+   "dir": "out",
+   "mmsi": "352005520",
+   "imo": "9290361",
+   "name": "KAI 1",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-23T17:55:39Z",
+   "dir": "out",
+   "mmsi": "230690000",
+   "imo": "9797802",
+   "name": "LUNNI",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

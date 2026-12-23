@@ -4157,6 +4157,34 @@
    "lat": 59.7699,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273293820-41621",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-23T17:56:55Z",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8406,
+   "lat": 59.7664,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273127040-20810",
+   "type": "COURSE_RU",
+   "t": "2026-12-23T17:56:55Z",
+   "mmsi": "273127040",
+   "imo": "9409259",
+   "name": "KASTOR",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2427,
+   "lat": 59.9337,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
