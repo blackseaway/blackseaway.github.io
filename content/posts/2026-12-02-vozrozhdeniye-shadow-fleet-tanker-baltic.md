@@ -18,7 +18,7 @@ The vessel belongs to Russia's "shadow fleet", the tankers that carry Russian oi
 
 - **Type:** crude oil tanker, built in 2007
 - **Size:** 235 metres long, about 105,000 tonnes deadweight
-- **Flag:** Russia (earlier flags included Greece, Liberia and Malta)
+- **Flag:** Russia (earlier flags: Greece, Malta, Liberia, Panama and Sierra Leone)
 - **Owner:** Lafafa Shipping Ltd (Seychelles), a company whose fleet consists of this one tanker, according to sanctions databases
 
 ## Why shadow fleet tankers are a risk

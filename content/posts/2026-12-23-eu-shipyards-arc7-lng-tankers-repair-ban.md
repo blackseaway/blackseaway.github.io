@@ -5,7 +5,6 @@ summary: "From 1 January 2027 EU companies may no longer service LNG tankers ope
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-23-arc7-repair-yards-map.jpg
 kind: news
-pin_until: 2026-12-24
 draft: false
 ---
 The icebreaking tankers that carry liquefied natural gas from Russia's Arctic will lose access to repair yards in the European Union on 1 January 2027. The ban on imports of Russian LNG under long-term contracts takes effect on the same day.
