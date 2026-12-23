@@ -5787,6 +5787,28 @@
    "name": "SEACOD",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-23T06:07:48Z",
+   "dir": "in",
+   "mmsi": "636024336",
+   "imo": "9393084",
+   "name": "BAM BAM",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-23T06:07:45Z",
+   "dir": "out",
+   "mmsi": "210048000",
+   "imo": "9870666",
+   "name": "NORMA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
