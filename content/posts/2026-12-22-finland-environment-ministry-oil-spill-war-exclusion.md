@@ -1,7 +1,8 @@
 ---
-title: "Finland's Environment Ministry: no one pays for a spill caused by war, and the national fund stops at €30 million"
+title: "Finland's Environment Ministry: shipowners and international funds are not liable for a spill caused by war"
 date: 2026-12-22
-summary: "Asked who would pay if a shadow-fleet tanker spilled oil in the Gulf of Finland, Finland's Ministry of the Environment told Black Sea Way that neither the shipowner nor the international compensation funds are liable for damage caused by acts of war, and that the national Environmental Damage Fund can pay at most €30 million per incident."
+updated: 2026-12-23
+summary: "Asked who would pay if a shadow-fleet tanker spilled oil in the Gulf of Finland, Finland's Ministry of the Environment told Black Sea Way that neither the shipowner nor the international compensation funds are liable for damage caused by acts of war, and that compensation from the national Environmental Damage Fund is capped at €30 million per incident and is not automatic."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-10-gulf-of-finland-30000-tonnes.jpg
 kind: news
@@ -18,6 +19,8 @@ Finland is a member of the 1992 International Oil Pollution Compensation Fund (I
 "However, neither the shipowner nor the Fund is liable for damage resulting from acts of war," the ministry wrote.
 
 Finland also has a national Environmental Damage Fund. It pays for prevention, clean-up and restoration when the polluter is insolvent, unknown or cannot be reached and no insurance or other scheme covers the damage. But it "does not supplement the international oil pollution compensation regime in any respect," the ministry said, and it can pay at most **€30 million** for a single incident.
+
+This is a ceiling, not a guaranteed sum: compensation can be granted only if the statutory conditions are met, the ministry added on 23 December. It also stressed that its answer on acts of war concerned only the shipowner and the international funds, not other parties that might be responsible.
 
 For comparison, the Centre for Research on Energy and Clean Air (CREA) has estimated that cleaning up the full cargo of an Aframax tanker in Europe could cost about USD 860 million ([Centrum Balticum](https://centrumbalticum.org/bsr-policy-briefing-8-2026)). A laden Aframax leaving Primorsk or Ust-Luga carries about 100,000 tonnes of crude.
 
@@ -37,4 +40,6 @@ Responsibility for fighting spills from ships lies mainly with the Ministry of t
 
 Read more: [What Russia's Black Sea spills tell Finland and Estonia about the bill they could face](/en/articles/volgoneft-black-sea-spills-gulf-of-finland-bill.html) · [Aleksei Lotman: "A gap the width of the Gulf of Finland"](/en/articles/lotman-gulf-of-finland-spill-compensation-gap.html) · [HELCOM's BRISK II findings](/en/articles/helcom-brisk-ii-gulf-of-finland-oil-spill.html)
 
-*Source: written replies from the Ministry of the Environment of Finland to Black Sea Way, 22 December 2026.*
+*Source: written replies from the Ministry of the Environment of Finland to Black Sea Way, 22 and 23 December 2026.*
+
+*Correction, 23 December 2026: An earlier headline said that no one pays for a spill caused by war. The ministry's statement concerned only the shipowner and the international compensation funds. The article has also been updated to clarify the conditions for payments from Finland's Environmental Damage Fund.*
