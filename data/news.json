@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:55:56Z",
+ "updated": "2026-12-23T15:03:23Z",
  "items": [
   {
    "id": "0659b8167bfd",
@@ -6924,38 +6924,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T14:51:43Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8996,6 +8964,28 @@
    "img_checked": true
   },
   {
+   "id": "256eb2da6716",
+   "lang": "en",
+   "title": "Romania's Black Sea port grain exports rise by double digits",
+   "titles": {
+    "en": "Romania's Black Sea port grain exports rise by double digits"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWS1HZGdwNmZ5ZE1Da0VROEVQZXItQ2tLMDI4bkYyNHRzczNVcmZnTFQwM3BSNXk0YnhORnVRb0NJSUZPbjBndE0zaURqOFVoUnVKQ0ZTcjd3SnBHeUI3dEdvcl9oU0x6NjJHOE5IdjZ5QlhWeDloYVdaQmpCVHplVGM0RGUyQ1NxMEI4cVdhaDFYSFJIWUVER3ZsT1NfbXR0UTNYakM5a9IBtAFBVV95cUxQYmJCQ3BmWGRtYkJlNUZ6QmVfajAwdG4tWlA2Z1h3YmNMVnA4U0dhT0lxemtQRWxvanY1Z3VKVEp2UUk4Q2gycERZWWc2MzZKMnZETzByVHBQZFBpOTNiMnR6blp5eTRkdnFQNVpqMlR2MF8zdThvOXlHVlpCYnlFY09jTXllVzF4eWJwdHhpV1E4amEyeTQ3eG9FSVkzd1M2aTJHVWxNR04ydndGa2V0UWYxS08?oc=5",
+   "source": "Baird Maritime",
+   "published": "2026-12-18T18:01:20Z",
+   "fetched": "2026-12-23T14:59:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "48440d3ce7c2",
    "lang": "ro",
    "title": "Încă un apel de urgență de pe o navă aflată în Marea Neagră. SAR Apollo a plecat în misiune",
@@ -9011,6 +9001,27 @@
    "fallback_image": "",
    "topics": [
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "4d28313aaa52",
+   "lang": "en",
+   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
+   "titles": {
+    "en": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T17:53:01Z",
+   "fetched": "2026-12-23T14:59:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -9763,6 +9774,30 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-23T14:59:01Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -11027,68 +11062,6 @@
     {
      "source": "Стандарт Нюз",
      "url": "https://www.standartnews.com/svyat/novi-vzrivove-kray-krimskiya-most-rumaniya-obvini-rusiya-za-udari-po-tri-koraba-656947.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d1a799582350",
-   "lang": "en",
-   "title": "Moscow reports strike on a vessel and substation in Ukraine",
-   "titles": {
-    "en": "Moscow reports strike on a vessel and substation in Ukraine"
-   },
-   "summary": "The Russian military claims that a dry cargo vessel southeast of Odesa and a substation near Lutsk were hit. There is no independent confirmation of the data ...",
-   "url": "https://fakti.bg/en/world/1112743-moscow-reports-strike-on-a-vessel-and-substation-in-ukraine",
-   "source": "Fakti.bg",
-   "published": "2026-12-18T10:30:00Z",
-   "fetched": "2026-12-22T15:04:25Z",
-   "image": "https://www.bing.com/th?id=ONUT.c8VujBa9Mo-MI-xKg3u-Hw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.c8VujBa9Mo-MI-xKg3u-Hw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6a54db02a4d1",
-   "lang": "ro",
-   "title": "Misiuni ARSVOM, în Marea Neagră: Două nave comerciale au cerut ajutor, în zona Barei Sulina | VIDEO",
-   "titles": {
-    "ro": "Misiuni ARSVOM, în Marea Neagră: Două nave comerciale au cerut ajutor, în zona Barei Sulina | VIDEO"
-   },
-   "summary": "La ora 18 și 40 de minute, nava de salvare SAR Apollo, aparținând Agenției Române de Salvare a Vieții Omenești pe Mare (ARSVOM), a plecat din Sulina, la solicitarea Centrului Maritim de Coordonare ...",
-   "url": "https://www.radioromania.ro/Actualitate/misiuni-arsvom-in-marea-neagra-doua-nave-comerciale-au-cerut-ajutor-in-zona-barei-sulina-video-id251434.html",
-   "source": "radioromania",
-   "published": "2026-12-18T10:21:00Z",
-   "fetched": "2026-12-18T18:54:18Z",
-   "image": "https://www.radioromania.ro/img.php?u=https%3A%2F%2Fwww.radioromania.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F18%2F251434%2Fc177-542f0c1e-1797619220637d9b0b.jpg&w=960&h=540&c=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kFkxDiFN3A1uhW6BW2_n2w&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/social/update-noua-misiune-a-arsvom-in-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-in-pericol-in-zona-barei-sulina-nava-care-a-transmis-apelul-mayday-are-un-incendiu-la-bord-1922400518002026121923067325"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-video-1922400518002026121923067325"
-    },
-    {
-     "source": "News.ro",
-     "url": "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-incendiul-stins-video-1922400518002026121923067325"
     }
    ],
    "img_tried": true,
