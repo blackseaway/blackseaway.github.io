@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:04Z",
+ "updated": "2026-12-23T06:20:43Z",
  "items": [
   {
    "id": "175be726d407",
@@ -71,6 +71,29 @@
     "shipping"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "bc62332ba1f9",
+   "lang": "en",
+   "title": "Odesa Port Plant to be put up for sale under new terms: what investors are being offered",
+   "titles": {
+    "en": "Odesa Port Plant to be put up for sale under new terms: what investors are being offered"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcmFYVjUwUXkyZ2ItZFM2d3BIVWFEa0t3bUE5NHJLSGc3UVZCbmJ2ajF0d0s5ZmNrRmNySE9rMnJBWHd3WTQwcS1WZHBYd3NSeGRZNV91eW0xTmIydlRUY2U4am4yY1MtdE5HZ3A2WTAwODIzRWhEZHFFUjFiLUppQnpPVDZXZENQSm9NSTJYRnhsR1RWRmV6MnpMTGNpWXBOUkFnX2Q1VER2a1FYS0xuanB4RkRvVXJLVFppa2NRbGNVdknSAcgBQVVfeXFMTkdLaWZnQUdOXzZzM01uOE44c3V4OWZhcmlhMDJ3cjU0bFFjME4wenItVld3STZWSGdkbHVScVFxaWdQUTZYQmF3a1ItNTFNdjgzSzROaWhvU3d3NzZoSlM2QWQwSlR5NUE2R3VhSWRMRlYyVVAtclZVUlhGa1p3cExrTnF6ZmRoWEZKM29BcmpQYzBsMmFNOHhtZGtlWG1jb3Y1bVQ1T2Fvd1M2bTZpQWpnc3BRc0VCVkhzRDN6WGNJeVBTay1EOUg?oc=5",
+   "source": "LIGA.net",
+   "published": "2026-12-22T17:26:07Z",
+   "fetched": "2026-12-23T06:16:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -5809,28 +5832,6 @@
    "img_checked": true
   },
   {
-   "id": "b21a3e8fe94a",
-   "lang": "en",
-   "title": "Captain missing after drones strike three merchant ships in Black Sea",
-   "titles": {
-    "en": "Captain missing after drones strike three merchant ships in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTkyU29SZnFicUJCcWVKV2pHSzFOT0lPY0Y0Q1ZZaWhxTmdVQU1aTVFNWkluQkF4d3RBYzRmV1M4LUFFTGJwcDlGcHhhOGNVTk5JSlFNaS1OMDFqMGRfS0VPWnNpaVZwMGhtcnhlaEVNWEl1VEpTR3l6RDVwOFppdl9kN1hkTkRzaWhlcXNDRlJ4MWtKRUhQa2U5c2MyOWJadGtHZ1FwdWlGYkstOUxN?oc=5",
-   "source": "Newswav",
-   "published": "2026-12-19T08:51:02Z",
-   "fetched": "2026-12-23T06:10:10Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
@@ -6590,6 +6591,34 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "titles": {
+    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
+   "source": "سانا",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T06:16:38Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTkyU29SZnFicUJCcWVKV2pHSzFOT0lPY0Y0Q1ZZaWhxTmdVQU1aTVFNWkluQkF4d3RBYzRmV1M4LUFFTGJwcDlGcHhhOGNVTk5JSlFNaS1OMDFqMGRfS0VPWnNpaVZwMGhtcnhlaEVNWEl1VEpTR3l6RDVwOFppdl9kN1hkTkRzaWhlcXNDRlJ4MWtKRUhQa2U5c2MyOWJadGtHZ1FwdWlGYkstOUxN?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11002,27 +11031,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "04559494805e",
-   "lang": "en",
-   "title": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi",
-   "titles": {
-    "en": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3JCSWVFbVFpaXhaLVh1SjFxeElCZGp4azdyU2JRSVc5TGRWbF9laGFNdUdIOTNtdlF4Z2RSN2ozOHN1SlFuYzZJYmQtV3Byci1UclFNNGpMMnV2bmF6U0VHNmFDbk5GUjVQcUY3VThsN0xrVFJNM3pNMkxCaUdnTmM2RlZCS3lXZlRhSlc1OGJlRFBFaHUxMk01VUI4OTVTMmlzQXVMM09MVHAxa0Q5UDBn?oc=5",
-   "source": "The Independent",
-   "published": "2026-12-18T06:46:00Z",
-   "fetched": "2026-12-22T01:06:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

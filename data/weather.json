@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:53Z",
+ "updated": "2026-12-23T06:21:31Z",
  "source": "Open-Meteo.com",
  "ports": {
   "odesa": {
@@ -28,12 +28,12 @@
      "wind_max": 12.5
     }
    ],
-   "wind_speed": 9.6,
-   "wind_direction": 108,
-   "wind_gusts": 16.7,
+   "wind_speed": 9.8,
+   "wind_direction": 107,
+   "wind_gusts": 17.5,
    "air_temp": 6.0,
    "gusts_max_24h": 17.7,
-   "updated": "2026-12-23T06:13:05Z"
+   "updated": "2026-12-23T06:20:44Z"
   },
   "danube": {
    "wave_height": 0.94,
@@ -61,16 +61,16 @@
      "wind_max": 21.8
     }
    ],
-   "wind_speed": 6.2,
-   "wind_direction": 166,
-   "wind_gusts": 8.9,
+   "wind_speed": 6.3,
+   "wind_direction": 164,
+   "wind_gusts": 8.7,
    "air_temp": 8.9,
    "gusts_max_24h": 21.0,
-   "updated": "2026-12-23T06:13:07Z"
+   "updated": "2026-12-23T06:20:45Z"
   },
   "constanta": {
    "wave_height": 0.8,
-   "wave_direction": 137,
+   "wave_direction": 136,
    "wave_period": 4.65,
    "sea_temp": 8.5,
    "wave_max_24h": 1.1,
@@ -95,11 +95,11 @@
     }
    ],
    "wind_speed": 6.6,
-   "wind_direction": 194,
-   "wind_gusts": 9.5,
+   "wind_direction": 192,
+   "wind_gusts": 9.3,
    "air_temp": 9.7,
    "gusts_max_24h": 12.6,
-   "updated": "2026-12-23T06:13:08Z"
+   "updated": "2026-12-23T06:20:47Z"
   },
   "varna": {
    "wave_height": 0.58,
@@ -129,14 +129,14 @@
    ],
    "wind_speed": 1.0,
    "wind_direction": 281,
-   "wind_gusts": 1.6,
-   "air_temp": 9.1,
+   "wind_gusts": 1.7,
+   "air_temp": 9.0,
    "gusts_max_24h": 6.6,
-   "updated": "2026-12-23T06:13:10Z"
+   "updated": "2026-12-23T06:20:48Z"
   },
   "burgas": {
    "wave_height": 0.36,
-   "wave_direction": 104,
+   "wave_direction": 103,
    "wave_period": 4.2,
    "sea_temp": 8.1,
    "wave_max_24h": 0.5,
@@ -161,16 +161,16 @@
     }
    ],
    "wind_speed": 1.4,
-   "wind_direction": 262,
-   "wind_gusts": 3.1,
-   "air_temp": 8.5,
+   "wind_direction": 254,
+   "wind_gusts": 1.9,
+   "air_temp": 8.7,
    "gusts_max_24h": 8.0,
-   "updated": "2026-12-23T06:13:47Z"
+   "updated": "2026-12-23T06:21:25Z"
   },
   "bosphorus": {
    "wave_height": 0.28,
-   "wave_direction": 95,
-   "wave_period": 3.8,
+   "wave_direction": 92,
+   "wave_period": 3.9,
    "sea_temp": 9.8,
    "wave_max_24h": 0.3,
    "days": [
@@ -196,9 +196,9 @@
    "wind_speed": 3.4,
    "wind_direction": 193,
    "wind_gusts": 6.4,
-   "air_temp": 11.5,
+   "air_temp": 11.6,
    "gusts_max_24h": 11.3,
-   "updated": "2026-12-23T06:13:48Z"
+   "updated": "2026-12-23T06:21:27Z"
   },
   "georgia": {
    "wave_height": 0.38,
@@ -226,12 +226,12 @@
      "wind_max": 20.2
     }
    ],
-   "wind_speed": 4.1,
+   "wind_speed": 4.4,
    "wind_direction": 41,
-   "wind_gusts": 6.2,
+   "wind_gusts": 7.2,
    "air_temp": 12.9,
    "gusts_max_24h": 11.7,
-   "updated": "2026-12-23T06:13:50Z"
+   "updated": "2026-12-23T06:21:28Z"
   },
   "russia": {
    "wave_height": 0.96,
@@ -259,12 +259,12 @@
      "wind_max": 10.4
     }
    ],
-   "wind_speed": 7.2,
-   "wind_direction": 121,
-   "wind_gusts": 15.2,
-   "air_temp": 12.6,
+   "wind_speed": 7.3,
+   "wind_direction": 122,
+   "wind_gusts": 14.6,
+   "air_temp": 12.7,
    "gusts_max_24h": 16.7,
-   "updated": "2026-12-23T06:13:52Z"
+   "updated": "2026-12-23T06:21:30Z"
   }
  }
 }
