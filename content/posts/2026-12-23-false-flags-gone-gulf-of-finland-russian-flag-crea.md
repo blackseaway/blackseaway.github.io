@@ -5,7 +5,7 @@ summary: "No tanker has loaded Russian oil in the Gulf of Finland under a false 
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-23-russian-flag-tanker-calliope.jpg
 kind: news
-draft: true
+draft: false
 ---
 No tanker has loaded Russian oil at the ports of the Gulf of Finland under a false flag since the end of May 2026. A year ago such ships were part of the regular traffic there: from September to November 2025 they took away 23 cargoes, or 2.2 million tonnes.
 
