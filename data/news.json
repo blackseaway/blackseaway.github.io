@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:02:39Z",
+ "updated": "2026-12-23T11:53:43Z",
  "items": [
   {
    "id": "f46fb3b1016c",
@@ -407,8 +407,67 @@
     {
      "source": "G4Media.ro",
      "url": "https://www.g4media.ro/dronele-maritime-triton-cu-tehnologie-americana-vor-fi-introduse-la-apa-in-portul-constanta.html"
+    },
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/drone-maritime-americane-vor-supraveghea-portul-constanta-care-este-misiunea-lor_3946803"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/english/four-american-maritime-drones-to-provide-permanent-surveillance-of-the-port-of-constanta-23864832"
+    },
+    {
+     "source": "spotmedia.ro",
+     "url": "https://spotmedia.ro/stiri/eveniment/patru-drone-triton-vor-proteja-permanent-portul-constanta-foto"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "3fa304556e81",
+   "lang": "bg",
+   "title": "Румънският президент: Дроновете, ударили търговски кораби в Черно море вчера, са руски",
+   "titles": {
+    "bg": "Румънският президент: Дроновете, ударили търговски кораби в Черно море вчера, са руски"
+   },
+   "summary": "Румънският президент Никушор Дан заяви днес, че дроновете, ударили търговски кораби в Черно море вчера, са руски, предаде Аджерпрес, цитирана от БТА.",
+   "url": "https://budnaera.com/2026m/2026-12/26-12-23-680c5.html",
+   "source": "БУДНАЕРА",
+   "published": "2026-12-22T14:00:00Z",
+   "fetched": "2026-12-23T11:50:09Z",
+   "image": "https://www.budnaera.com/stock/russia-01.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.jbKh0o9aptXWeq-7hPYcCQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c75ed36b6471",
+   "lang": "bg",
+   "title": "Русия обяви, че е поразила 3 кораба в Черно море",
+   "titles": {
+    "bg": "Русия обяви, че е поразила 3 кораба в Черно море"
+   },
+   "summary": "Руските въоръжени сили са нанесли удари по три плавателни съда в Черно море, за които Москва твърди, че са превозвали военни товари за украинската армия. Това съобщи руското Министерство на отбраната ...",
+   "url": "https://budnaera.com/2026m/2026-12/26-12-23-e0048.html",
+   "source": "БУДНАЕРА",
+   "published": "2026-12-22T14:00:00Z",
+   "fetched": "2026-12-23T11:50:09Z",
+   "image": "https://www.budnaera.com/2026m/2026-12-pix/26-12-23-e0048.webp",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2304,6 +2363,28 @@
    "source": "Bugün Kıbrıs",
    "published": "2026-12-21T07:52:58Z",
    "fetched": "2026-12-22T07:08:44Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "86a8792849ac",
+   "lang": "ro",
+   "title": "Rusia atacă o navă de marfă care aproviziona armata ucraineană în Marea Neagră.",
+   "titles": {
+    "ro": "Rusia atacă o navă de marfă care aproviziona armata ucraineană în Marea Neagră."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMklyV3FQWUxNRlpieGFVeVFkclhGUVhIMk1vbjRBSnRNSEFNTm0xVlVBODBfSTJ3bk9rQklmalpLV0IzaEVHTWF1R2MxRHJkM2tIeHhZblB3aU04LXQwM0lTRVFfUDJDSWVpdms2eEdtbVB4d3VKSm5JTkxRdHltUHFFaDlFa3BZMTJB?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-21T07:22:16Z",
+   "fetched": "2026-12-23T11:50:09Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -6728,38 +6809,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T10:58:08Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9524,30 +9573,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-23T04:58:35Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -9757,6 +9782,33 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T11:50:09Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10981,30 +11033,6 @@
    "img_checked": true
   },
   {
-   "id": "7c396b37e0be",
-   "lang": "ro",
-   "title": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român",
-   "titles": {
-    "ro": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român"
-   },
-   "summary": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român.",
-   "url": "https://www.mediafax.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-portul-constanta-in-pericol-de-privatizare-mascata-aur-solicita-garantii-pentru-pastrarea-controlului-statului-roman-23861817",
-   "source": "Mediafax",
-   "published": "2026-12-18T08:55:00Z",
-   "fetched": "2026-12-23T10:58:08Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6cUgYSqeML4uTxhJomdxaA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "104cbf4e352f",
    "lang": "en",
    "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
@@ -11038,28 +11066,6 @@
    "source": "Shipping Telegraph",
    "published": "2026-12-18T08:00:00Z",
    "fetched": "2026-12-20T17:55:37Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "22c3271d828c",
-   "lang": "en",
-   "title": "Black Sea: Ukraine appealed to IMO over 52 Russian attacks on ships in six weeks",
-   "titles": {
-    "en": "Black Sea: Ukraine appealed to IMO over 52 Russian attacks on ships in six weeks"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYlhtUXdmWXpqRVZUQU1JaEdYUjI4VFgxek9tV1lGQmh2c1g1a1F3aE10N1Z1c0VFZ2M4SUFHazRKdjJmeW5KUjFfMVhSS0htazMzbWxxa2JJTVUxeHhCQWFPRXRzZ3J4Z1NTRGFKdzB4QnpVZjh0MEdsWkY2azV1SUF5bjFZT2Zubjd2VmhYOENPOWRla1pJXzBvWFFVV2luZXV3MmswNU13azVVMjhoeHEtdnh0bm1zdUIxV0RWNXlrODhyUFJSbUJIZ3g4aDA?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-18T08:00:00Z",
-   "fetched": "2026-12-20T19:44:59Z",
    "image": "",
    "fallback_image": "",
    "topics": [

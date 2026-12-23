@@ -1,18 +1,18 @@
-[fetch]  65/ 81 kept  Google News en
+[fetch]  65/ 82 kept  Google News en
 [fetch]  21/ 38 kept  Google News en
-[fetch]  14/ 23 kept  Google News en
-[fetch]  16/ 30 kept  Google News en
+[fetch]  15/ 24 kept  Google News en
+[fetch]  14/ 28 kept  Google News en
 [fetch]  39/ 58 kept  Google News en
-[fetch]  31/ 57 kept  Google News en
-[fetch]  70/100 kept  Google News en
-[fetch]  43/ 56 kept  Google News ro
-[fetch] FAIL https://news.google.com/rss/search?q=portul%20Constan%C8%9Ba%20transport%20r%C4%83zboi%20w: HTTP Error 429: Too Many Requests
+[fetch]  32/ 58 kept  Google News en
+[fetch]  71/100 kept  Google News en
+[fetch]  41/ 53 kept  Google News ro
+[fetch]   5/  7 kept  Google News ro
 [fetch]  34/ 46 kept  Google News ro
-[fetch]   5/ 17 kept  Google News ro
-[fetch]  32/ 50 kept  Google News bg
+[fetch]   4/ 17 kept  Google News ro
+[fetch]  31/ 50 kept  Google News bg
 [fetch]  11/ 12 kept  Google News bg
 [fetch]   1/  1 kept  Google News bg
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Alloydslist.com%20%22Black%20Sea%22%20when%3A7d: HTTP Error 429: Too Many Requests
+[fetch]   3/  7 kept  Google News en
 [fetch]   5/ 20 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
@@ -21,7 +21,7 @@
 [fetch]   1/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
-[fetch] FAIL https://news.google.com/rss/search?q=site%3Adocuments.un.org%20%22Black%20Sea%22%20when%3A: HTTP Error 429: Too Many Requests
+[fetch]   0/  0 kept  Google News en
 [fetch]   1/ 12 kept  gCaptain
 [fetch]   0/ 10 kept  Splash247
 [fetch]   1/ 20 kept  Hellenic Shipping News
@@ -30,7 +30,7 @@
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   1/232 kept  Digi24
+[fetch]   1/234 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
 [fetch]   0/ 10 kept  Naval News
@@ -40,34 +40,34 @@
 [fetch] FAIL https://www.helsinkitimes.fi/?format=feed&type=rss: HTTP Error 403: Forbidden
 [fetch]  10/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
+[fetch]   6/ 10 kept  Bing News en
 [fetch]   9/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   9/ 11 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]  10/ 12 kept  Bing News ro
-[fetch]   9/ 11 kept  Bing News bg
-[fetch]  12/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
+[fetch]  11/ 12 kept  Bing News bg
+[fetch]  11/ 12 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News en
 [fetch]  10/ 11 kept  Bing News en
-[fetch]   8/ 11 kept  Bing News ro
-[fetch]   8/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
+[fetch]   9/ 12 kept  Bing News ro
 [fetch]   3/ 12 kept  Bing News ro
-[fetch]   4/ 11 kept  Bing News ro
+[fetch]   3/ 11 kept  Bing News ro
 [fetch]  11/ 12 kept  Bing News bg
-[fetch]   9/ 12 kept  Bing News bg
-[fetch]   3/  9 kept  Bing News bg
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   6/ 12 kept  Bing News bg
+[fetch]   5/ 10 kept  Bing News bg
+[fetch]   8/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
-[fetch]   6/ 11 kept  Bing News en
-[fetch]  10/ 12 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
+[fetch]   7/ 10 kept  Bing News en
+[fetch]   7/ 12 kept  Bing News en
 [fetch]  10/ 11 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News ro
-[fetch]   8/ 11 kept  Bing News bg
+[fetch]   7/ 11 kept  Bing News bg
 [fetch]   5/ 12 kept  Bing News bg
 [fetch]   2/ 12 kept  Bing News en
-[fetch]   3/  9 kept  Bing News en
+[fetch]   3/ 10 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
@@ -76,26 +76,26 @@
 [fetch]   0/  0 kept  Bing News en
 [fetch]   0/ 12 kept  Bing News en
 [fetch]   0/  0 kept  Bing News en
-[fetch]   2/ 12 kept  Bing News en
+[fetch]   2/ 11 kept  Bing News en
 [fetch]   4/ 12 kept  Bing News en
 [fetch]   8/ 11 kept  Bing News en
-[fetch]   1/ 12 kept  Bing News en
-[fetch]   3/ 11 kept  Bing News en
+[fetch]   1/ 11 kept  Bing News en
+[fetch]   2/ 11 kept  Bing News en
 [fetch]   4/ 10 kept  Bing News en
-[fetch]   1/ 12 kept  Bing News en
+[fetch]   0/ 12 kept  Bing News en
 [fetch]  11/ 11 kept  Bing News en
 [fetch]   1/  5 kept  Bing News ro
 [fetch]   4/  6 kept  Bing News bg
-[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[fetch]   1/ 36 kept  GDELT en
 [fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
 [images] 2/2 pictures found
-[images] verified 2: 2 usable on the site
+[images] verified 4: 2 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +59 new, 400 total, 25 from the last 24 h, newest 2026-12-23T06:37:01Z
+[news] +63 new, 400 total, 26 from the last 24 h, newest 2026-12-23T06:37:01Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 962 positions, 852 vessel records
-[gof] tracked 90 vessels in the Gulf now (22 red), 0 new incidents, feed ok=True (median age 2.3 min)
+[gof] digitraffic: 955 positions, 853 vessel records
+[gof] tracked 90 vessels in the Gulf now (22 red), 0 new incidents, feed ok=True (median age 2.5 min)
