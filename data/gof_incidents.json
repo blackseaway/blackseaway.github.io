@@ -4087,6 +4087,34 @@
    "lat": 59.4666,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273127040-1798021404",
+   "type": "ENTRY_RED",
+   "t": "2026-12-23T10:25:03Z",
+   "mmsi": "273127040",
+   "imo": "9409259",
+   "name": "KASTOR",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3343,
+   "lat": 59.5345,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002413-20810",
+   "type": "COURSE_RU",
+   "t": "2026-12-23T10:25:03Z",
+   "mmsi": "667002413",
+   "imo": "9278064",
+   "name": "SOFOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.149,
+   "lat": 59.9186,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

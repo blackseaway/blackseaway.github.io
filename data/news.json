@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:59:42Z",
+ "updated": "2026-12-23T10:24:15Z",
  "items": [
   {
    "id": "f46fb3b1016c",
@@ -389,6 +389,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "18f570526238",
+   "lang": "ro",
+   "title": "FOTO. Sistemele autonome Triton intră în acvatoriul Portului Constanța Patru drone maritime de generație nouă, operaționalizate în scop defensiv!",
+   "titles": {
+    "ro": "FOTO. Sistemele autonome Triton intră în acvatoriul Portului Constanța Patru drone maritime de generație nouă, operaționalizate în scop defensiv!"
+   },
+   "summary": "Echipamente autonome si specializate de tip Triton vor fi introduse la apa si operationalizate in perioada imediat urmatoare in acvatoriul Portului Constanta, a anuntat miercuri, 23 decembrie 2026, ..",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-sistemele-autonome-triton-intra-in-acvatoriul-portului-constanta-patru-drone-maritime-de-generatie-noua-operationalizate-in-scop-defensiv-965160.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-22T13:47:00Z",
+   "fetched": "2026-12-23T10:20:49Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/23/Claudia%20M%C4%82NASE/port.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ZqrQROUR-o4hvWAOfq7swQ&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -6662,6 +6687,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T10:20:49Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -10988,71 +11045,6 @@
     "odesa"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4d28313aaa52",
-   "lang": "en",
-   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
-   "titles": {
-    "en": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQMnJDcmJBQUt0dERlQlhKNE55RE1ucE5NT2JSQ3o3eG5jdXF5eVpESUFpRGdRcjk4SnJwMW1nZTlONmZobkhQcG94MW12LVBMbmhNOWRQZnhLMHA4Vjk3QWhubFZMMk5kZHZ2SGRaTVRDRTZsY2gyVDBFdE40dUM1SzR6OWZUcWI1dFJvNGZZdmlsSFdDM1dCUlZ0U2JUNWpZRHh1QTcyeV9aN1QwNkZ5MXQ3YW9mLXJIb2Y3RlViMU4yWEk2NjlxU2o1VHhRSElvSkswaE5vZmJ1SE1IUlFNbHdLc1FWYXQtMlYzOHpqWWZwQkFiTFJtYUZMVnBaSzY3dHhyTm9YMWlNLUhMeG9oVWVKRnBhMHVlc0VpTXBlMUM1TTI3LUpFQThxVmtXdklYVTBrTlpoUi1jS1dPdXNZWTVtdDRsdnE2YmR0YVU4YVVpMmpFb19qQTZZZWpYbGpLQmVEY2FkV2pxamxHc1F4WmtjZWVGYjFtb2x4dFZkQXlLbXZqaFFjcXhfdkZWZTd5eUZxMFc4RTRESDF1dEx1d2hOeE9HM01uWFE?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T08:00:00Z",
-   "fetched": "2026-12-23T08:17:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5"
-    },
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "4f8fd31c44f1",
-   "lang": "en",
-   "title": "Drone hits tanker ORIS SOFI off Sulina, master missing",
-   "titles": {
-    "en": "Drone hits tanker ORIS SOFI off Sulina, master missing"
-   },
-   "summary": "Tanker ORIS SOFI was hit by a drone off Sulina in the Black Sea, Maritime.bg sources say. Fire in the superstructure, master missing, 13 of 14 seafarers safe.",
-   "url": "https://www.maritime.bg/159962/",
-   "source": "maritime",
-   "published": "2026-12-18T07:33:00Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "https://www.bing.com/th?id=ONUT.cffxoUgfUcim_Cjr2C_mXg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.cffxoUgfUcim_Cjr2C_mXg&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Around Prague",
-     "url": "https://aroundprague.cz/en/news/war-in-ukraine/tanker-on-fire-in-the-black-sea-captain-missing"
-    },
-    {
-     "source": "El-Balad",
-     "url": "https://www.el-balad.com/17077196"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

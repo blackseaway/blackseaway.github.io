@@ -5844,6 +5844,24 @@
    "name": "STAV VIKING",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-23T10:23:24Z",
+   "dir": "in",
+   "mmsi": "273127040",
+   "imo": "9409259",
+   "name": "KASTOR",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-23T10:23:15Z",
+   "dir": "in",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
