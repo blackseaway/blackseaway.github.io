@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:00:57Z",
+ "updated": "2026-12-23T05:03:03Z",
  "items": [
   {
    "id": "175be726d407",
@@ -6571,42 +6571,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T03:56:49Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "IFN",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRnlieHltaWxGb2piakNSUFoyZmNNOHZBX2EtZFVsT0JPakVMclMydUw2b2JSR2hUSDJpOXFsOXJxbEZpcWdNQXRPamR5Y3FwY21mM25LaldMRjItOXRFdnBhakFwcGtRb2tVUTdpcjdrc3JkYkgxWkgtME9wZFVYY0FjNS1GXzFyRDQwWThERUZyZFZHcUdDd0E2TW5MclNfWTN3WkJLbW5RU3R1ZEdEVlZCN2FXY2tFeFozNmQzUWlfLUlRc0tHYU1ORVB5Z0c20gHWAUFVX3lxTE4wQi1KR1BaM0ZrOVR4aUd0U2Fha1JlMml1T0pBSDJJZkdTZENlRGlydl8ydnVaZ0sxRmtUcUFIbWpBcHpMMjNqbkFwcmZheDZaZ1JXeDMxTENBdkZ1R0RlU3A4akU5cUJLR3B0bmVxTTNNWlBoUFlhS2JPa0RGUURIcjg0MlVyR2hOT1FxWTRUdGxnMDI5eHQycktKTWJuMjloZ1ZQWHhZQVBmNTltYW5ITTdJZU8xQUs0M3gtZjFrbklMdjdOaGZsLVZXSExWZk5ZYmpNLWc?oc=5"
-    },
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9315,6 +9279,30 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-23T04:58:35Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
