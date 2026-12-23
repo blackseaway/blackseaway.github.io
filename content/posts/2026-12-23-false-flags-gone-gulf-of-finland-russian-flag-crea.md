@@ -3,7 +3,7 @@ title: "False flags have vanished from the Gulf of Finland's Russian oil ports. 
 date: 2026-12-23
 summary: "No tanker has loaded Russian oil in the Gulf of Finland under a false flag since the end of May, according to figures CREA shared with Black Sea Way. Shadow tankers under the Russian flag now carry 22% of the oil leaving these ports, up from 3% a year ago. The volume of oil has hardly changed."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-23-crea-flags-gulf-of-finland.jpg
+image: assets/uploads/2026-12-23-russian-flag-tanker-calliope.jpg
 kind: news
 draft: true
 ---
@@ -14,6 +14,8 @@ The figures come from the Centre for Research on Energy and Clean Air (CREA), wh
 ## The oil still flows, under another flag
 
 "Shadow" tankers flying the Russian flag have filled the gap. From September to November 2026 they loaded 7.2 million tonnes in the four ports, compared with 1.0 million a year earlier.
+
+![Bar chart: share of Russian oil loaded at Gulf of Finland ports by shadow tankers. Under a false flag: 7% in September to November 2025, 0% in 2026. Under the Russian flag: 3% in 2025, 22% in 2026](/assets/uploads/2026-12-23-crea-flags-gulf-of-finland.jpg)
 
 | Russian oil loaded at Gulf of Finland ports | Sept–Nov 2025 | Sept–Nov 2026 |
 |---|---|---|
@@ -43,3 +45,5 @@ The Finnish Border Guard has seen the same trend. It told Black Sea Way earlier 
 These end-of-month counts cannot be compared directly with CREA's earlier figure of 113 vessels, which [our columnist Ēriks Ozols cited](/en/articles/volgoneft-black-sea-spills-gulf-of-finland-bill.html). That figure included every ship that used a false flag at any point in the first three quarters of 2025.
 
 *Source: CREA data and written comments to Black Sea Way, 22 December 2026; CREA monthly analysis for November 2026. Chart: Black Sea Way, based on CREA data.*
+
+*Cover: the stern of the tanker Calliope with the Russian flag, Volgograd, August 2017. Archive photo used as an illustration; the ship is not mentioned in the CREA data. Photo: Alexxx1979 / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped.*
