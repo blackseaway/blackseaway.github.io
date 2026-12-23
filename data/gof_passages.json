@@ -5760,6 +5760,24 @@
    "name": "DENEB",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-23T05:46:08Z",
+   "dir": "in",
+   "mmsi": "351341000",
+   "imo": "9882396",
+   "name": "SOLAR KATHERINE",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-23T05:46:02Z",
+   "dir": "in",
+   "mmsi": "636023630",
+   "imo": "9344007",
+   "name": "HARDRADA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
