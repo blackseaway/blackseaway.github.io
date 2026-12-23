@@ -5871,6 +5871,19 @@
    "name": "BREEZE",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-23T13:06:58Z",
+   "dir": "out",
+   "mmsi": "538010053",
+   "imo": "9574028",
+   "name": "AGIA MONI",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

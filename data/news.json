@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:53:43Z",
+ "updated": "2026-12-23T13:08:09Z",
  "items": [
   {
    "id": "f46fb3b1016c",
@@ -419,6 +419,14 @@
     {
      "source": "spotmedia.ro",
      "url": "https://spotmedia.ro/stiri/eveniment/patru-drone-triton-vor-proteja-permanent-portul-constanta-foto"
+    },
+    {
+     "source": "Știrile PRO TV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/drone-maritime-triton-vor-fi-introduse-permanent-in-portul-constanta-anuntul-administratiei-porturilor-maritime.html"
+    },
+    {
+     "source": "Go4IT",
+     "url": "https://www.go4it.ro/tehnologie-militara/patru-sisteme-maritime-autonome-americane-triton-intra-in-dotarea-portului-constanta-intr-o-investitie-de-aproape-70-de-milioane-de-lei-19291962/"
     }
    ],
    "img_checked": true
@@ -512,7 +520,16 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziare.com",
+     "url": "https://ziare.com/razboi-ucraina/portul-costanta-aparat-drone-maritime-triton-tehnologie-americana-2055321"
+    },
+    {
+     "source": "ctnews",
+     "url": "https://www.ctnews.ro/sisteme-autonome-triton-introduse-in-acvatoriul-portului-constanta-prezenta-lor-nu-semnaleaza-o-urgenta/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -6809,6 +6826,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T13:03:49Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9573,6 +9622,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-23T13:03:49Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -9782,33 +9855,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2013236745e3",
-   "lang": "en",
-   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
-   "titles": {
-    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T14:52:52Z",
-   "fetched": "2026-12-23T11:50:09Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -10515,6 +10561,28 @@
    "img_checked": true
   },
   {
+   "id": "376b36002da2",
+   "lang": "ro",
+   "title": "Un nou apel de urgență în Marea Neagră. Mesajul Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare",
+   "titles": {
+    "ro": "Un nou apel de urgență în Marea Neagră. Mesajul Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare"
+   },
+   "summary": "Reprezentanţii ARSVOM desfăşoară o nouă misiune, vineri seara, după primirea unui apel Mayday de la o navă aflată în Marea Neagră.",
+   "url": "https://adevarul.ro/stiri-interne/evenimente/un-nou-apel-de-urgenta-in-marea-neagra-mesajul-2580305.html",
+   "source": "Adevărul",
+   "published": "2026-12-18T12:11:00Z",
+   "fetched": "2026-12-23T13:03:49Z",
+   "image": "https://cdn.adh.reperio.news/image-f/f0a8d73c-1446-4fd5-b2da-b534586b30bc/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.DP9qeAAFbmXJwbK9NUeXhA&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "bd08784aa72e",
    "lang": "ro",
    "title": "Nicușor Dan, la ședința de securitate la MAI, după atacurile cu drone asupra navelor comerciale din Marea Neagră",
@@ -11030,50 +11098,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "104cbf4e352f",
-   "lang": "en",
-   "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
-   "titles": {
-    "en": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUZiY3ctX2pCRVZSWlk0TDdSckNBTVlTRTBzcC1FSllsZjU2cE1mdWJfY1dBRUk0UUZMSjNGbldzbmpvOW1yb2xHX1pQWFVXaF92ZzM2d0RnTlVQS2huZEZoQVhXMmlZME1xRl8wd1RNOTNkN2Z1V0lfa05sZTdORDFrOUo1UkVNT0RReDVQRXNGQjRISzhCbU5IdnVRZ0V6Z2k0NUJiREFiSkRh?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-18T08:00:00Z",
-   "fetched": "2026-12-20T13:58:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "36e4b10975cc",
-   "lang": "en",
-   "title": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news",
-   "titles": {
-    "en": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnRXNmNCTTZQbEhsWUtrZ3RFejFQM2ZEeHlmRXduRHNaM2NKdVRIRXRQRkIyc3Z4WGoteE1HWVlBcGJ4N2JYZG1LMFVPVnUtYmMyQjlxSjNGemhRNU9wZkFwWlRUT2JRNHRCZGZPU21lTFZNVmM4YWhxZW1pQ3UwZDRkekNjdzFTYzM4MDNJY2JjNjZ2QlhwcVNhNHVmaHBiMWQxLTV1TVZyNUZ4M1FadXF4NzdldFdqUXozZnNPMDY5ZjJh?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-12-18T08:00:00Z",
-   "fetched": "2026-12-20T17:55:37Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
