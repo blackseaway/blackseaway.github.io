@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T13:08:09Z",
+ "updated": "2026-12-23T13:26:24Z",
  "items": [
+  {
+   "id": "1addc624316c",
+   "lang": "en",
+   "title": "Russia claims further cargo ship strikes in the Black Sea ahead of Christmas truce",
+   "titles": {
+    "en": "Russia claims further cargo ship strikes in the Black Sea ahead of Christmas truce"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFZmUHBfQXYzbDBZbWlEamRRNVh2cFBIMF9PNTlSTzZOZFM5SWtNVHBiRjAwWWdWbkQ1YUhzQ0dDZFVyQndmaEhIUlQ1V0Z4NUJjVVotVXZtaUNtX1VRMTBCUzJETDlnQmtzcUJxc2kySkwwMVBtR3VzZEdHOG43VVZvSm45OGlFZDRpeDlaenRrR0F0dG94YXMzLWN5QjN3dmE0SFhxUHo2Zw?oc=5",
+   "source": "safety4sea",
+   "published": "2026-12-23T11:40:33Z",
+   "fetched": "2026-12-23T13:22:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f46fb3b1016c",
    "lang": "en",
@@ -427,6 +449,10 @@
     {
      "source": "Go4IT",
      "url": "https://www.go4it.ro/tehnologie-militara/patru-sisteme-maritime-autonome-americane-triton-intra-in-dotarea-portului-constanta-intr-o-investitie-de-aproape-70-de-milioane-de-lei-19291962/"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/4-drone-maritime-americane-triton-cumparate-cu-14-milioane-de-euro-vor-supraveghea-permanent-portul-constanta-xm4nfd9"
     }
    ],
    "img_checked": true
@@ -2077,6 +2103,10 @@
     {
      "source": "Нова Варна",
      "url": "https://novavarna.net/2026/12/22/%D1%81%D0%BB%D0%B5%D0%B4-%D0%B0%D1%82%D0%B0%D0%BA%D0%B8%D1%82%D0%B5-%D1%81-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5-%D1%81%D0%B0%D1%89/"
+    },
+    {
+     "source": "armymedia",
+     "url": "https://armymedia.bg/2026/12/22/%D1%81%D0%B0%D1%89-%D0%BF%D0%BE%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%85%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D0%B0-%D1%81%D0%B8-%D0%B7%D0%B0-%D1%80%D1%83%D0%BC%D1%8A%D0%BD/"
     }
    ],
    "img_tried": true,
@@ -6826,38 +6856,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T13:03:49Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8252,6 +8250,30 @@
    "img_checked": true
   },
   {
+   "id": "3c9f8e2ead65",
+   "lang": "en",
+   "title": "Pakistan, seven other nations call for end to shipping attacks threatening global trade at Berlin talks",
+   "titles": {
+    "en": "Pakistan, seven other nations call for end to shipping attacks threatening global trade at Berlin talks"
+   },
+   "summary": "Foreign ministers meeting in Berlin warn that disruptions in the Strait of Hormuz, Red Sea and Black Sea threaten global supply chains, energy flows and food security ...",
+   "url": "https://profit.pakistantoday.com.pk/2026/12/19/pakistan-seven-other-nations-call-for-end-to-shipping-attacks-threatening-global-trade-at-berlin-talks",
+   "source": "Profit by Pakistan Today",
+   "published": "2026-12-18T20:30:00Z",
+   "fetched": "2026-12-23T13:22:13Z",
+   "image": "https://profit.pakistantoday.com.pk/uploads/foreign-ministers-in-Berlin-1797654531414-io97gw.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.FWkmE-BR1tXC0SKxjBw7gQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a668c42f4fd0",
    "lang": "en",
    "title": "Three Black Sea ships struck by drones: Romania",
@@ -9622,30 +9644,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-23T13:03:49Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -9855,6 +9853,33 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T13:22:13Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11074,29 +11099,6 @@
      "url": "https://www.24chasa.bg/mezhdunarodni/article/24132126"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9305d59cabb1",
-   "lang": "bg",
-   "title": "site.btaГермания е домакин на среща на европейски и регионални сили за обсъждане на морската ...",
-   "titles": {
-    "bg": "site.btaГермания е домакин на среща на европейски и регионални сили за обсъждане на морската ..."
-   },
-   "summary": "Германският външен министър Йохан Вадефул ще бъде днес домакин на среща за обсъждане на свободата на корабоплаване и защитата на морските търговски маршрути в Близкия изток и Черно море, след като обв ...",
-   "url": "https://www.bta.bg/bg/news/world/1270237-germaniya-e-domakin-na-sreshta-na-evropeyski-i-regionalni-sili-za-obsazhdane-na-",
-   "source": "БТА",
-   "published": "2026-12-18T09:04:00Z",
-   "fetched": "2026-12-22T15:04:25Z",
-   "image": "https://www.bing.com/th?id=ONUT.FTaJEVmBZi2rctrJPC2Jgw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FTaJEVmBZi2rctrJPC2Jgw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
