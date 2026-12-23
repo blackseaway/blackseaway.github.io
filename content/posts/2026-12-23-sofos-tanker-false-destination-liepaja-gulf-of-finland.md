@@ -30,7 +30,7 @@ The ship's record in the international database Equasis, dated 18 December 2026,
 
 *SOFOS at 09:15 Estonian time on 18 December 2026: west of Hiiumaa and already far north of Liepaja, its declared destination. Screenshot: MarineTraffic.*
 
-On the same day, four tracking services gave four different answers to the question of where SOFOS was going:
+On 23 December four tracking services gave four different answers to the question of where SOFOS was going:
 
 - **MarineTraffic:** Liepaja, Latvia.
 - **[ShipNext](https://shipnext.com/vessel/9278064-mtm-hudson):** Ingeniero White, Argentina, with an arrival date of 2 December.
