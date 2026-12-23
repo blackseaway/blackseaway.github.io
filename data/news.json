@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:50:11Z",
+ "updated": "2026-12-23T22:50:36Z",
  "items": [
   {
    "id": "47b65067314a",
@@ -7131,6 +7131,46 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T22:46:31Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QUpYdFVkR01PcTZJMk9Xd3dMM0g5UlItQnJEaktJX2R0TzZGMVlyR2FHem91Sl8wZGpqQ3RZMXVoR3JTeFpZZXRXNGExRDlqUUZTMjBMc19GczNodV80czJ4RnpteXBiZWp1d0JhbDBJYmVUTGxKRE1zMXQtOWc?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
+    },
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -10254,6 +10294,33 @@
    "img_checked": true
   },
   {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T22:46:31Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "80a66cdbf9dd",
    "lang": "en",
    "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
@@ -10912,58 +10979,6 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWlDLWV2dWZ0NjRoOUs5ZFBaWGFkeXVOZkpIbE83N2taWDJIakFocVFNUkR3ZXZreGlBcjlvVC16Y3VRMnFPWUdUVE1DVFl1djE5YlhWbXZJZXFFTDJpRGxRQXdURkFDN1QwOXk4ZVdyMkdWVS1vaFMwaUxWVzdtUnM1WXMySEJwUHBnOS1nNlhISF9kdzZ3TWlNN3U3TVBWMndXUWlPamdXZ25FUDJUQkpn?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "66f72ad8efb7",
-   "lang": "en",
-   "title": "How NATO states on the Black Sea are being drawn into Ukraine war escalation",
-   "titles": {
-    "en": "How NATO states on the Black Sea are being drawn into Ukraine war escalation"
-   },
-   "summary": "Attacks on cargo vessels off the coast of NATO alliance members Romania and Bulgaria have surged in recent weeks, the latest fallout from the escalating fighting between Russia and Ukraine in the ...",
-   "url": "https://www.reuters.com/world/europe/how-nato-states-black-sea-are-being-drawn-into-ukraine-war-escalation-2026-12-18/",
-   "source": "Reuters",
-   "published": "2026-12-18T12:23:00Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/world-news/how-nato-states-on-black-sea-are-being-drawn-into-ukraine-war-escalation-126122000164_1.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1e7973929847",
-   "lang": "en",
-   "title": "CMA CGM sets US$500 per 40ft PSS from Türkiye and Black Sea to US East Coast",
-   "titles": {
-    "en": "CMA CGM sets US$500 per 40ft PSS from Türkiye and Black Sea to US East Coast"
-   },
-   "summary": "CMA CGM will apply a peak season surcharge (PSS) on cargo from Türkiye, Greece and the Black Sea to the US East Coast from 15 January 2027, until further notice ...",
-   "url": "https://container-mag.com/update/cma-cgm-sets-us-500-per-40ft-pss-from-t-rkiye-and-black-sea--mxtd77k4",
-   "source": "Container Management",
-   "published": "2026-12-18T11:11:00Z",
-   "fetched": "2026-12-23T21:46:17Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
