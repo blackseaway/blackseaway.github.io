@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:47:12Z",
+ "updated": "2026-12-23T05:58:34Z",
  "items": [
   {
    "id": "175be726d407",
@@ -6571,38 +6571,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T05:43:06Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -11033,6 +11001,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "397072b48e6e",
+   "lang": "ro",
+   "title": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța",
+   "titles": {
+    "ro": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța"
+   },
+   "summary": "Comvex Constanța, cel mai mare operator portuar specializat în manipularea, depozitarea și transbordarea materiilor prime solide vrac din arealul Mării Negre, a obținută o finanțare nerambursabilă de ...",
+   "url": "https://www.economica.net/comvex-terminal-constanta_1006387.html",
+   "source": "Economica.net",
+   "published": "2026-12-18T06:40:00Z",
+   "fetched": "2026-12-23T05:55:15Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/comvex.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.KkpslEVUo9YpCDNpGxZ5lQ&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]
