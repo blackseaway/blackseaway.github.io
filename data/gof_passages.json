@@ -5835,6 +5835,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T09:58:58Z",
+   "dir": "in",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

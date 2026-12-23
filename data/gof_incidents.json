@@ -4073,6 +4073,20 @@
    "lat": 59.8443,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273126530-20810",
+   "type": "COURSE_RU",
+   "t": "2026-12-23T09:59:55Z",
+   "mmsi": "273126530",
+   "imo": "9305568",
+   "name": "BREEZE",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.9341,
+   "lat": 59.4666,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }

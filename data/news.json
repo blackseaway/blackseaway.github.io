@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-23T08:21:40Z",
+ "updated": "2026-12-23T09:59:42Z",
  "items": [
+  {
+   "id": "f46fb3b1016c",
+   "lang": "en",
+   "title": "Black Sea drone strikes near NATO waters rattle global grain trade",
+   "titles": {
+    "en": "Black Sea drone strikes near NATO waters rattle global grain trade"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVozVXctWjNOZjM3LVYxb3RSOXA1TGg0UmxwZDlSdzBCQmY0MGNnUnpvczBWMUtIMWxRQzlXOE43eEZZb284dDk2Q2N2LXU5YTlidkVpSUtsQVRyQkdKSzJ6M2hScVZxSFFSSDRDd1dtQUgweFMzME5RMldub1h1R2RyTi02aktrUVJSZnQyTE9Fb3JzQ2J3WGFiOWdHVmVRbjgzNFlsdTRlZmg4cFE?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-23T06:37:01Z",
+   "fetched": "2026-12-23T09:56:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "ffd65a819cb3",
    "lang": "en",
@@ -20,6 +43,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6a4ab5fa1e7e",
+   "lang": "ro",
+   "title": "Dronele maritime Triton, cu tehnologie americană, vor fi introduse la apă în Portul Constanța",
+   "titles": {
+    "ro": "Dronele maritime Triton, cu tehnologie americană, vor fi introduse la apă în Portul Constanța"
+   },
+   "summary": "Cele patru drone maritime Triton, cu tehnologie americană, achiziționate recent vor fi introduse la apă în Portul Constanța, anunță, miercuri, CNAPMC, ...",
+   "url": "https://www.g4media.ro/dronele-maritime-triton-cu-tehnologie-americana-vor-fi-introduse-la-apa-in-portul-constanta.html",
+   "source": "G4Media.ro",
+   "published": "2026-12-23T01:43:00Z",
+   "fetched": "2026-12-23T09:56:01Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/976801366_3213556898850064_7352556050813120519_n.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.oPF7ENsu_kIk6t5vsrwR-g&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1378,6 +1426,10 @@
     {
      "source": "AGERPRES",
      "url": "https://agerpres.ro/politica/2026/12/22/x--1624801"
+    },
+    {
+     "source": "Financial Intelligence",
+     "url": "https://financialintelligence.ro/ue-implica-china-in-demersurile-pentru-restabilirea-libertatii-de-navigatie-in-marea-neagra-comisia-europeana-accelereaza-infiintarea-centrului-de-securitate-maritima-coordonat-de-romania-si-bulgaria/"
     }
    ],
    "img_tried": true,
@@ -1731,6 +1783,28 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "5b7559ca03bd",
+   "lang": "en",
+   "title": "Black Sea: Three vessels struck by drones leaving one captain missing",
+   "titles": {
+    "en": "Black Sea: Three vessels struck by drones leaving one captain missing"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0JfVjJ2TDlmSVROX255RjZkMHBtSkFlbEJVZmhjeGNJN0ROTlo5STJrbm9DRVVqMTlva0xpamhOSlF0NjdjZU1CQ3NpVUxVaFp1NU1yc3hWUUxqWjM3eHcxTjZ2OG1pZFdCQ1VHN0VEQWJtV1dQLUpSS29nYmRPRVM1YkgzWm9DNVFKc2NsV0ptaHVybXIw?oc=5",
+   "source": "safety4sea",
+   "published": "2026-12-21T13:27:25Z",
+   "fetched": "2026-12-23T09:56:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -6588,38 +6662,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T08:17:29Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -6820,6 +6862,10 @@
     {
      "source": "БТА",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWNzWE4yWlZMNjZaSTRSSmlUSk9icTc5SXBtN21pZ2pTbWw4SkFyWFZBdnF2WWRBQWdWN1BxSGVFZm1OX04xYVdfeFMwOHZWU0NSV0h1S0pNSlgzeFJhRVNzdkJyb1FmSm1sN3Fia3pqU3cwRmJWcUV3czNvQTYyS0dDcHNVRENGRnR1RzVoZ3hNUzFidG9mSDgzVmZPSXlCb2NjQkk2TnR5NTU3bjYzYUlTWGxpb3ZOdDBQRVMtdjc?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTBLN19YWl8xTC1URzdXNUVkMm1WTDdVRFNOdnJZN3F1bTNoa3lvMlFLTGc1NW9pR0FhY0hQajFINExCbWdBbWJzcHZTZmJrdUN0RVFNcUJYdkp3Rmh3WWhQYmoycEIyVEo5MWRKTW1DSHJCSGNuMUlaLS13bjRXc2R4N2VpbUNRS1dNcjVjSmJkWFlLSl9ya3E1SHQ5R3MtT0EyNFhyVGlkc1ZscnhRQ0xRVmF4QQ?oc=5"
     }
    ],
    "img_tried": true,
@@ -11006,52 +11052,6 @@
      "url": "https://www.el-balad.com/17077196"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3ffb993e58b3",
-   "lang": "en",
-   "title": "Germany has called for stepping up the fight against Russia's shadow fleet and considering the confiscation of vessels",
-   "titles": {
-    "en": "Germany has called for stepping up the fight against Russia's shadow fleet and considering the confiscation of vessels"
-   },
-   "summary": "The German Bundestag passed a resolution calling on the federal government to step up efforts to counter Russia’s shadow fleet. Among the proposed measures are the introduction of criminal liability ...",
-   "url": "https://ua.news/en/world/nimechchina-zaklikala-posiliti-borotbu-z-rosiiskim-tinovim-flotom-i-rozglianuti-konfiskatsiiu-suden",
-   "source": "UA.NEWS",
-   "published": "2026-12-18T06:57:00Z",
-   "fetched": "2026-12-21T14:58:44Z",
-   "image": "https://cdn-cabinet.ua.news/uploads/images/world_news_telegram_6b09ba9935ead.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.AIsIJBdnt6eR6sympMIYeg&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "11279ab818ad",
-   "lang": "en",
-   "title": "Germany hosts European and regional powers to discuss maritime security",
-   "titles": {
-    "en": "Germany hosts European and regional powers to discuss maritime security"
-   },
-   "summary": "Germany's foreign minister is hosting talks to discuss freedom of navigation and maritime trade protection in the Middle East and Black Sea.",
-   "url": "https://www.journalgazette.net/business/germany-hosts-european-and-regional-powers-to-discuss-maritime-security/article_34fbad6c-1648-5fca-84f8-b9056d174bd0.html",
-   "source": "The Journal Gazette",
-   "published": "2026-12-18T06:54:00Z",
-   "fetched": "2026-12-22T21:44:36Z",
-   "image": "https://bloximages.chicago2.vip.townnews.com/journalgazette.net/content/tncms/assets/v3/editorial/8/f0/8f0b4b59-3d47-57d0-94d9-7b1772a13f82/6b254b931c368.image.jpg?crop=1480%2C777%2C106%2C96&resize=1200%2C630&order=crop%2Cresize",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UinPzJBpR3pkmUtZk0-t-w&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
