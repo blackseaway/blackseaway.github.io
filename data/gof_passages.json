@@ -5720,6 +5720,19 @@
    "name": "STI PIMLICO",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-23T02:58:37Z",
+   "dir": "out",
+   "mmsi": "636025005",
+   "imo": "9312846",
+   "name": "BOURDA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:12:21Z",
+ "updated": "2026-12-23T03:00:07Z",
  "items": [
   {
    "id": "175be726d407",
@@ -139,6 +139,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7dc062ce4cc4",
+   "lang": "en",
+   "title": "Russia claims it hit two dry cargo ships in latest Ukraine port attack",
+   "titles": {
+    "en": "Russia claims it hit two dry cargo ships in latest Ukraine port attack"
+   },
+   "summary": "It’s defence ministry claims the unidentified vessels were delivering military cargoes to the port of Chornomorsk ...",
+   "url": "https://www.tradewindsnews.com/casualties/russia-claims-it-hit-two-dry-cargo-ships-in-latest-ukraine-port-attack/2-1-2092904",
+   "source": "TradeWinds",
+   "published": "2026-12-22T16:01:00Z",
+   "fetched": "2026-12-23T02:56:07Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/5d0251d2ab9cddc3fd9f19b823473c81?crop=2400%2C1200%2Cx0%2Cy0%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.MTIymisGsLqP6t5fyKwKww&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "trusted": true,
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -6539,42 +6567,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-23T02:07:56Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "IFN",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRnlieHltaWxGb2piakNSUFoyZmNNOHZBX2EtZFVsT0JPakVMclMydUw2b2JSR2hUSDJpOXFsOXJxbEZpcWdNQXRPamR5Y3FwY21mM25LaldMRjItOXRFdnBhakFwcGtRb2tVUTdpcjdrc3JkYkgxWkgtME9wZFVYY0FjNS1GXzFyRDQwWThERUZyZFZHcUdDd0E2TW5MclNfWTN3WkJLbW5RU3R1ZEdEVlZCN2FXY2tFeFozNmQzUWlfLUlRc0tHYU1ORVB5Z0c20gHWAUFVX3lxTE4wQi1KR1BaM0ZrOVR4aUd0U2Fha1JlMml1T0pBSDJJZkdTZENlRGlydl8ydnVaZ0sxRmtUcUFIbWpBcHpMMjNqbkFwcmZheDZaZ1JXeDMxTENBdkZ1R0RlU3A4akU5cUJLR3B0bmVxTTNNWlBoUFlhS2JPa0RGUURIcjg0MlVyR2hOT1FxWTRUdGxnMDI5eHQycktKTWJuMjloZ1ZQWHhZQVBmNTltYW5ITTdJZU8xQUs0M3gtZjFrbklMdjdOaGZsLVZXSExWZk5ZYmpNLWc?oc=5"
-    },
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8237,6 +8229,10 @@
     {
      "source": "PRO TV Chișinău",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczJVWndORzNObHlRSTdGZDZxRzZRclhsc2NHTm9mOVowLS1yaWYwa0JMLWkyWVBZcy1UUlVEMGlZcG80cU5fSEQ4QlJXREh3RTEtblBoX1dyNXlsYTJmYUMwakQ2dGp6YVo0bVFpTjgwekM5UnJXNW56QjhiSVF6dUcta043SktodkNKNW9pZmQzbFMxZnMwZUpaWTFpUVN3RnNOMzZBUUtORjN6blFmLVYwXzNLb05taUVmZ0tYS2xNbUhuVm5kaFBKaktsZw?oc=5"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1FEZlU3aEU4STJKVU0zcExMTm5ZZ2EyMnluMEt6dUk2QWdNcTkwZTlKc2pIdmhwVVk1MEtaX3QxUmkwZjh0Ny1zWDhueU44ZXBaYXY2aU9oNzVvb3FQeE9MbnRyYXdsdU9kSjhjVFRzaUc0N0hZeG15bkNnU0ZWcGEwSGx4T2pmTnNkMW1XV3duWDFta3ZGWGtDOGpNTWRUSUtFdnl4b0d4X00wRDNUZkMwQUZ0YzEzRXhvbnpPWEcybUV2ZzlOazViQkRsTzd5eEdLN29WV2NHUENaUFRXSkFBa0VNZDFGYmxreXVzeWVBSWx5RDN2Ym5KclpBQlVYSHo5S1dncjZENWVEUldFWlRuaFVaWEl5SURndU9kLXFnWEJLdVNQYnV1Z9IBsAJBVV95cUxPNjlpS05PYW1QZ0FxWHVENHJkRUoxVmgyY0w5S0QydHlhQUxTY1MwNnZBVW9BM04za0Z1VmFuYWJ5M1dnVzBRbzVVUjl3blBZZldUUEpZS01BYTJ0NXJ5Q2d6RTR1RkhKVERUcGpvU0hLYlRoZTBtQ3dVaEJHZTdISWpseUN6c0hySGdXWWlveHIzcGhtT3VvaGE2cVdxbVpuSEJJdlBONEpvRmtZdG5xck1Bc3ZjNzg3NzlVTmF6NU5sVGtCcGZ1SWJlZndSM0QyTkxUbXFveGZ4LXhUU3U5Ni1OLWg5cHJ3cHc2UVEzczEydzEzM3pjZl9NSGVmelVvX1Q3MjZrTzVVWnZDd1B4WTFNbUVUakNuZzFGR3h6QXFWSHdNeFVMdjFUa25WOVJY?oc=5"
     }
    ],
    "img_checked": true,
@@ -10736,35 +10732,6 @@
    "img_checked": true
   },
   {
-   "id": "7c396b37e0be",
-   "lang": "ro",
-   "title": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român",
-   "titles": {
-    "ro": "Comunicat de presă: Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român"
-   },
-   "summary": "Portul Constanța, în pericol de „privatizare mascată”? AUR solicită garanții pentru păstrarea controlului statului român.",
-   "url": "https://www.mediafax.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-portul-constanta-in-pericol-de-privatizare-mascata-aur-solicita-garantii-pentru-pastrarea-controlului-statului-roman-23861817",
-   "source": "Mediafax",
-   "published": "2026-12-18T08:55:00Z",
-   "fetched": "2026-12-23T02:07:56Z",
-   "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6cUgYSqeML4uTxhJomdxaA&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
-   "also": [
-    {
-     "source": "Agrointeligența",
-     "url": "https://agrointel.ro/366207/portul-constanta-risc-de-privatizare-mascata-se-cer-garantii-ca-statul-nu-va-ceda-actiuni-strainilor"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "104cbf4e352f",
    "lang": "en",
    "title": "Drone sank Black Sea cargo ship near Romania, killing 1 (Video)",
@@ -11030,6 +10997,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "397072b48e6e",
+   "lang": "ro",
+   "title": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța",
+   "titles": {
+    "ro": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța"
+   },
+   "summary": "Comvex Constanța, cel mai mare operator portuar specializat în manipularea, depozitarea și transbordarea materiilor prime solide vrac din arealul Mării Negre, a obținută o finanțare nerambursabilă de ...",
+   "url": "https://www.economica.net/comvex-terminal-constanta_1006387.html",
+   "source": "Economica.net",
+   "published": "2026-12-18T06:40:00Z",
+   "fetched": "2026-12-23T02:56:07Z",
+   "image": "https://www.economica.net/wp-content/uploads/2026/12/comvex.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.KkpslEVUo9YpCDNpGxZ5lQ&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]
