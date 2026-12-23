@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:03:23Z",
+ "updated": "2026-12-23T15:58:28Z",
  "items": [
   {
    "id": "0659b8167bfd",
@@ -43,6 +43,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "44136ed34500",
+   "lang": "ro",
+   "title": "Șpagă pentru containerele din Portul Constanța. Șeful Biroului Vamal, trimis în judecată de DNA",
+   "titles": {
+    "ro": "Șpagă pentru containerele din Portul Constanța. Șeful Biroului Vamal, trimis în judecată de DNA"
+   },
+   "summary": "Șeful Biroului Vamal de Frontieră Constanța Sud, Lică Octavian Parfenie, a fost trimis în judecată de procurorii DNA, fiind acuzat de luare de mită în ...",
+   "url": "https://spotmedia.ro/stiri/eveniment/spaga-pentru-containerele-din-portul-constanta-seful-biroului-vamal-trimis-in-judecata-de-dna",
+   "source": "spotmedia.ro",
+   "published": "2026-12-23T07:38:00Z",
+   "fetched": "2026-12-23T15:54:58Z",
+   "image": "https://spotmedia.ro/wp-content/uploads/2024/09/DNA-intrare.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Iu-D0fB2HWkxMq_1XzWK6Q&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1218,7 +1243,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWdsUGl0c1o0dTJsOVlqb2wxTzlTLVd5b19aMjk0b0dEU3VxYjhyWW5YQ0g2Tks3aVMwMGszS2FTZnBJU21iMWJRNF9IS0lRLUVuWmxyV0ZyT2FMQjdRbkRNSHZoS1V5QlBqUE8wd3Zra3BobjB1aG5qdHZ0dUNGSy0yNFBMNzA1dnZpNWhZLUhsU0ZnellHUFVR?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -6924,6 +6954,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T15:54:58Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -7765,49 +7827,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "52270eeb8a07",
-   "lang": "en",
-   "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
-   "titles": {
-    "en": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1QQ2F5RUhIMHpzcFhjODU4eW5IMlh1UlJJa2kxQjhhUjNWMTVKcjNHVTdleU84NnpPSEh1cFY1blpvN25aWlE1VlJBTndsbWhIcXMwcnlmcUpkSk1RMHB4UThXM2VDeVRXNHB0Ukh6WTNYWEJDdmRVdXFwbGV4NlRWa0lYanJsRm5GTVpueGkzOVYzTW9ncg?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-18T23:35:40Z",
-   "fetched": "2026-12-23T08:17:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbU5PSTZCeHJqVDZTMHRobzRyb0Vpa2E2Sm5WbzktLWhvX2Npbk1kRDBHWlpUNTQydDRYYktBVnpaUVhlWVlaZGVMVlpydEZYUDk0RjVMd2x1dmtFODRLZGE3SGd2UlpuUUYtTk1TMEVWd0cxbVpWeTl4blJjdTNkQl9kWGZGbThIQm5RS2Q2RkMzbmozTWs0b09aY09RWkJoMmJ5eE1GNWtTVWNXS3lzS1hn?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREFtaS1fcjhYOGtqMUxfc2hfUWdFUk01UXlpX2Y5VU5XS1k3MWtQSzhPRWU0WHdJTG51R0NyZ3BBYjBKU05Ea3MtVlhpMnZvVFgwVG5tMEU5NTJ2QWk0ZUR5VVJKd2M4ZGJaOFo5Z001OFVaY1FhcExpaXZSMV9NZmZpZzZ4dTduUnd4X1VPUDBXWnN6Z0xGR2FZSk5SV016SnEw?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJYYUt6bURYOUVrNDhiUVh3MC1Ob1NwUjlLMVZMQi12TFRDSTlaNERrcmQ5S1JIeW1IRnBYLW56dUhKSXktZWlLUFN1b05yWmFUczZJcGpRNm8wS0ltQnRMbGR6QWJ2cG85X1N6N0RoMW0yNFpjbFVONlBHbGt4NkMtakdWN0hmdkhJQUFxQ2hzSGl1MjROZ3dPVDNQRWdhY3ZCRVlB?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUNXaHdHZmYtU2FfSlV3T0lTdFhNUjB3XzFVTVNpSHM2ZjRRbGxZbHRxczNKX2l2MTNyZUtxWTA3aUk0YkRNMTU4ZDVzT1hmczdRUjAxQ29hRXBDdDdCUF92ZVFCeGFUZGw2eVA5cjBSWU5GamZSWXVpa255azFlSUNHZWppUjZYMW5FVmRLVU9VcENyNXczSDNUR09yaGdnYkE?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -9007,27 +9026,6 @@
    "img_checked": true
   },
   {
-   "id": "4d28313aaa52",
-   "lang": "en",
-   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
-   "titles": {
-    "en": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T17:53:01Z",
-   "fetched": "2026-12-23T14:59:01Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "93755c9f93dc",
    "lang": "ro",
    "title": "Peste 30 de nave au fost avariate după atacurile cu drone din Marea Neagră, iar 50 de marinari au murit sau sunt dispăruţi, anunță Sindicatul Liber al Navigatorilor",
@@ -10012,6 +10010,33 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2013236745e3",
+   "lang": "en",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
+   "titles": {
+    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-18T14:52:52Z",
+   "fetched": "2026-12-23T15:54:58Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [
+    {
+     "source": "TradeWinds News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -11007,63 +11032,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4933af1df917",
-   "lang": "bg",
-   "title": "Нови удари с дронове в Черно море край Румъния",
-   "titles": {
-    "bg": "Нови удари с дронове в Черно море край Румъния"
-   },
-   "summary": "Дронове удариха три търговски кораба в Черно море край Румъния през изминалите 12 часа, предава БНТ. Пожар на борда на танкер е предизвикан от безпилотна машина. Той се е намирал на 6 морски мили от ...",
-   "url": "https://news.bg/konflikti/novi-udari-s-dronove-v-cherno-more-kray-rumaniya.html",
-   "source": "News.bg",
-   "published": "2026-12-18T10:59:00Z",
-   "fetched": "2026-12-19T08:29:06Z",
-   "image": "https://webnews.bg/uploads/images/61/3861/783861/768x432.jpg?_=1792748898",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.kUiDu5Bl0SFG9lni8QN6jw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "БНТ Новини",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjZ4Z2ZJbEZSTGxxTlFONDBtSXg0TzNhdmFaaHQ0bFVQc0lwbFduV1F6TXNWREdaNFVncUxpUmFFNnYxRmw1SE9JSmphX25RWmVKc1h5VEJDb2syRU1RVXdodmVreWVrYW1XdVB3eEUtVEJaYjc5RmlscG10S0JocEJSLTVKUFFxdW43ZFlFVkRpVVZIVVpEa19LXzVpLUF0MlAyMFYxdTdrSnotbXNDX1p3?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2NrYXBIVll1WmY0MXB0X2k1eDlpSXBaQy1xaFpUdUJCUXg4bFBOenk3dHRqR1FlR01TbzNYNU9PTmFGR3l4azM4d3JLalc2Wk9EV2hORklUSG9kaTB0N2tOMmJ2Wl9nSk1RekR4eVU2SVdXTDdaVnJNMDhlLURzbW5n?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
-    },
-    {
-     "source": "Darik.bg",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamNzX29vQnRLQVpISDJ4XzUxenE4ZGw4TDZNWUpNR2psS2dYaW93Y2h2QUMwQUhyYTZsaWVPS2djbnk5SFE2S2h6VGM5emRYczNNYXN2TkJXM2tqYlBkZGw0T3ZndXdvZ3ZDeW81R0xKUHc1ZVBraXZNVUx6ZVVodm1CcUp1M3E5Wkt6Ymd5Zl90VEVqbGpkQUFSRmJaOURv?oc=5"
-    },
-    {
-     "source": "Нова телевизия",
-     "url": "https://nova.bg/news/view/2026/12/19/563486/%D0%B2%D1%8A%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D0%B8-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D1%83%D0%B4%D0%B0%D1%80%D0%B8%D1%85%D0%B0-%D0%B4%D0%B2%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D0%B2-%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D1%81%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8-%D0%BA%D1%80%D0%B0%D0%B9-%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0-%D1%81%D1%83%D0%BB%D0%B8%D0%BD%D0%B0/"
-    },
-    {
-     "source": "darik",
-     "url": "https://darik.bg/udarite-s-dronove-v-cherno-more-pone-tri-zasegnati-koraba-krai-rumania~556532.html"
-    },
-    {
-     "source": "БНТ Новини",
-     "url": "https://bntnews.bg/news/udarite-s-dronove-v-cherno-more-pone-tri-zasegnati-koraba-krai-rumaniya-1428309news.html"
-    },
-    {
-     "source": "Стандарт Нюз",
-     "url": "https://www.standartnews.com/svyat/novi-vzrivove-kray-krimskiya-most-rumaniya-obvini-rusiya-za-udari-po-tri-koraba-656947.html"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
