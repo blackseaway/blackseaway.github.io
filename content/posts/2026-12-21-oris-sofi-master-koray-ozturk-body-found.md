@@ -5,7 +5,7 @@ summary: "The body of Koray Öztürk, 42, the Turkish master of the tanker Oris 
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-18-oris-sofi-master-cover.jpg
 kind: news
-pin_until: 2026-12-23
+pin_until: 2026-12-22
 draft: false
 ---
 The body of **Koray Öztürk**, the master of the tanker Oris Sofi, has been found, Turkish media reported on the evening of 20 December, citing the news agency İHA. He was 42.
