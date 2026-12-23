@@ -1,19 +1,19 @@
-[fetch]  64/ 81 kept  Google News en
-[fetch]  21/ 41 kept  Google News en
+[fetch]  65/ 81 kept  Google News en
+[fetch]  21/ 38 kept  Google News en
 [fetch]  14/ 23 kept  Google News en
 [fetch]  16/ 30 kept  Google News en
 [fetch]  39/ 58 kept  Google News en
-[fetch]  32/ 57 kept  Google News en
-[fetch]  71/100 kept  Google News en
-[fetch]  46/ 59 kept  Google News ro
-[fetch]   6/  8 kept  Google News ro
+[fetch]  31/ 57 kept  Google News en
+[fetch]  70/100 kept  Google News en
+[fetch]  43/ 56 kept  Google News ro
+[fetch] FAIL https://news.google.com/rss/search?q=portul%20Constan%C8%9Ba%20transport%20r%C4%83zboi%20w: HTTP Error 429: Too Many Requests
 [fetch]  34/ 46 kept  Google News ro
 [fetch]   5/ 17 kept  Google News ro
-[fetch]  30/ 49 kept  Google News bg
+[fetch]  32/ 50 kept  Google News bg
 [fetch]  11/ 12 kept  Google News bg
 [fetch]   1/  1 kept  Google News bg
-[fetch]   3/  7 kept  Google News en
-[fetch]   5/ 19 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=site%3Alloydslist.com%20%22Black%20Sea%22%20when%3A7d: HTTP Error 429: Too Many Requests
+[fetch]   5/ 20 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  3 kept  Google News en
@@ -21,7 +21,7 @@
 [fetch]   1/  3 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
-[fetch]   0/  0 kept  Google News en
+[fetch] FAIL https://news.google.com/rss/search?q=site%3Adocuments.un.org%20%22Black%20Sea%22%20when%3A: HTTP Error 429: Too Many Requests
 [fetch]   1/ 12 kept  gCaptain
 [fetch]   0/ 10 kept  Splash247
 [fetch]   1/ 20 kept  Hellenic Shipping News
@@ -86,16 +86,16 @@
 [fetch]  11/ 11 kept  Bing News en
 [fetch]   1/  5 kept  Bing News ro
 [fetch]   4/  6 kept  Bing News bg
-[fetch]   1/ 36 kept  GDELT en
-[fetch]   0/  0 kept  GDELT en
-[images] 1/1 pictures found
-[images] verified 3: 2 usable on the site
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
+[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
+[images] 2/2 pictures found
+[images] verified 2: 2 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +62 new, 400 total, 25 from the last 24 h, newest 2026-12-23T06:37:01Z
+[news] +59 new, 400 total, 25 from the last 24 h, newest 2026-12-23T06:37:01Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 964 positions, 851 vessel records
-[gof] tracked 89 vessels in the Gulf now (22 red), 1 new incidents, feed ok=True (median age 2.8 min)
+[gof] digitraffic: 962 positions, 852 vessel records
+[gof] tracked 90 vessels in the Gulf now (22 red), 0 new incidents, feed ok=True (median age 2.3 min)
