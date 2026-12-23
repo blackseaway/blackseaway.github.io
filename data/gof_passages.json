@@ -5809,6 +5809,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T07:15:24Z",
+   "dir": "out",
+   "mmsi": "667002372",
+   "imo": "9252967",
+   "name": "YVIKA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
