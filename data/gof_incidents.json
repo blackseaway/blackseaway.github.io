@@ -4129,6 +4129,34 @@
    "lat": 59.5333,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273293820-1798034942",
+   "type": "ENTRY_RED",
+   "t": "2026-12-23T14:10:20Z",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2934,
+   "lat": 59.5401,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273127040-41621",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-23T14:10:20Z",
+   "mmsi": "273127040",
+   "imo": "9409259",
+   "name": "KASTOR",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8895,
+   "lat": 59.7699,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

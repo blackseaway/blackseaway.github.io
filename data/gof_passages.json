@@ -5884,6 +5884,28 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T14:09:02Z",
+   "dir": "in",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-23T14:09:05Z",
+   "dir": "out",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
