@@ -1,5 +1,5 @@
 ---
-title: "\"Bound for Liepaja\" in Russian waters: who is a sanctioned tanker's false destination meant to fool?"
+title: "\"Bound for Liepaja\" in Russian waters: who does a sanctioned tanker's false destination fool?"
 date: 2026-12-23
 summary: "The EU-sanctioned tanker SOFOS declared the Latvian port of Liepaja as its destination, sailed past it and on 23 December was in Russian waters, still showing Latvia. Coast guards can see where it is really going. The false entry mostly misleads automated filters, journalists and the public."
 author: Marina Valdi, journalist
@@ -10,10 +10,6 @@ draft: false
 On the afternoon of 23 December 2026 the oil products tanker **SOFOS** (IMO 9278064) was sailing through Russian waters in the Gulf of Finland, on a course that leads towards the oil ports of Primorsk and Vysotsk. In its public tracking data, it was still on its way to Liepaja in Latvia, where it had been due four days earlier.
 
 SOFOS is 22 years old and flies the flag of Sierra Leone. It has been under [EU sanctions](https://www.dma.dk/growth-and-framework-conditions/maritime-sanctions/general-information/eu-vessel-designations) since 24 October 2025, which bar it from EU ports except in emergencies. The UK, Canada, Australia, Switzerland, Ukraine and New Zealand have [listed it too](https://www.opensanctions.org/entities/NK-irBxEMvVySkZxpGpRZvr3v/). It has lost its class with Italy's RINA and moved to the Russian Maritime Register of Shipping, has no confirmed Western liability insurance, and has not had a Paris MoU port inspection for more than three and a half years.
-
-![MarineTraffic data for SOFOS on 23 December 2026: in the Gulf of Finland, speed 11.3 knots, course 58 degrees, voyage from Mersin to Liepaja](/assets/uploads/2026-12-23-sofos-marinetraffic-gulf-of-finland.jpg)
-
-*SOFOS on 23 December 2026, east of Hogland, with Liepaja still shown as its destination. The time on the screenshot is UTC+2; it was 16:43 in Russia. Screenshot: MarineTraffic.*
 
 ## How SOFOS "sailed to Latvia" and ended up in Russia
 
@@ -62,3 +58,5 @@ For journalists and independent analysts who follow dozens of tankers at once, s
 The shadow fleet benefits not only from gaps in the law of the sea, but also from the distance between what states see on their own systems and what the public can prove from open data. A false line in AIS will not stop a naval patrol. It can muffle public attention, and that attention is one of the few things that pushes European governments to stop treating these tankers as ordinary merchant ships.
 
 *Sources: MarineTraffic, 23 December 2026; Global Fishing Watch port visit data; Black Sea Way Gulf of Finland monitor; Danish Maritime Authority; OpenSanctions; ShipNext; BlackSeaNews; Fintraffic; IMO; Reuters.*
+
+*Cover: SOFOS on 23 December 2026, east of Hogland, with Liepaja still shown as its destination. The time on the screenshot is UTC+2; it was 16:43 in Russia. Screenshot: MarineTraffic.*
