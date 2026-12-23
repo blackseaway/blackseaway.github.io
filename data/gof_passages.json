@@ -5945,6 +5945,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-23T20:53:31Z",
+   "dir": "out",
+   "mmsi": "563243600",
+   "imo": "9527271",
+   "name": "INCE ANADOLU",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

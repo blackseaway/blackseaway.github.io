@@ -4185,6 +4185,20 @@
    "lat": 59.9337,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273293820-20810",
+   "type": "COURSE_RU",
+   "t": "2026-12-23T20:53:57Z",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0437,
+   "lat": 59.9137,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
