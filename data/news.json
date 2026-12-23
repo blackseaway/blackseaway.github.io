@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:02:15Z",
+ "updated": "2026-12-23T19:56:04Z",
  "items": [
   {
    "id": "4b2b454e9a48",
@@ -17,6 +17,27 @@
    "fallback_image": "",
    "topics": [
     "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "49d266b2f738",
+   "lang": "en",
+   "title": "Türkiye to Sell Romania Another Warship and Anti-Drone Systems Amid Russian Black Sea Attacks",
+   "titles": {
+    "en": "Türkiye to Sell Romania Another Warship and Anti-Drone Systems Amid Russian Black Sea Attacks"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2lhWEJqTU0yOENwSlIyTmtkczJmb2RrdTg2NDBmdnlzYUxCQ0VmMHJZQ1E5RDdPbXpxOHJTak0xRHVkZWxpWkh6U3NxM0MtbVZ0SC0yUmdlVnNzaS1Sc3NjQVJiUHdUSXhqcVpkT0hVX0F1UVpaeGk0bHQ0cjg0Wk5waG5SZHFMY0wwcGN5OGRLLUdkV0kxb2ZFa2dxalFRXzdaOWdGcVN5bEpWa1RNRFlfN09Id2ZtTUFIT0l4N2RtdndSOW1xVU94UQ?oc=5",
+   "source": "UNITED24 Media",
+   "published": "2026-12-23T16:22:23Z",
+   "fetched": "2026-12-23T19:51:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
     "attacks"
    ],
    "places": [],
@@ -294,6 +315,10 @@
     {
      "source": "Aleph News",
      "url": "https://alephnews.ro/cultura/bloomberg-turcia-va-construi-o-a-doua-nava-de-razboi-pentru-romania-la-solicitarea-directa-a-tarii-noastre-atacurile-din-marea-neagra-s-au-intensificat/"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/bloomberg-turcia-va-construi-o-a-doua-nava-de-razboi-pentru-romania-la-solicitarea-directa-a-tarii-noastre-atacurile-din-marea-neagra-s-au-intensificat/"
     }
    ],
    "img_tried": true,
@@ -6360,28 +6385,6 @@
    "img_checked": true
   },
   {
-   "id": "b21a3e8fe94a",
-   "lang": "en",
-   "title": "Captain missing after drones strike three merchant ships in Black Sea",
-   "titles": {
-    "en": "Captain missing after drones strike three merchant ships in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-19T08:51:02Z",
-   "fetched": "2026-12-23T18:57:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
@@ -7144,6 +7147,42 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T19:51:51Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
+    },
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -7213,6 +7252,10 @@
     {
      "source": "News.bg",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
+    },
+    {
+     "source": "Стандарт нюз",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdG9uR2lhVDV2NllWWDdpSml5R1JCQ1Bnd1BBR1F1RFdidFoxT1k2YWNlc19kQVNEUHZNUks3N1ctbEhxdUV2TUlIM1J5WHVjWkgxY2pXazFCRElBMWx5aTB1QUhKYVZjOU5sMEFQaXpTQ29tdGk5VGVDV21VZlY1S0RmN2pPbkZ4elpsNWE4cW4zMi1Kbm9MSkRxd2YwZHplME1faHdYdWhxNGRSbVhlanJUai1JREZjVzVuenA1RDVjc2hL?oc=5"
     }
    ],
    "img_checked": true
@@ -7935,34 +7978,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "67a9e271ce67",
-   "lang": "ro",
-   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
-   "titles": {
-    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
-   },
-   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
-   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
-   "source": "Cotidianul",
-   "published": "2026-12-19T00:23:00Z",
-   "fetched": "2026-12-22T20:51:28Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/marius-lazurca-consilierul-lui-nicusor-dan-a-vorbit-la-cnn-despre-amenintarea-rusa-suntem-preocupati-dar-nu-intram-in-panica-posibila-vulnerabilitate-a-zacamantului-de-gaze-neptun-deep_3946415"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -9213,21 +9228,20 @@
    "img_checked": true
   },
   {
-   "id": "c98ccc79d4a2",
+   "id": "4b5bda12ca21",
    "lang": "ro",
-   "title": "ALERTĂ la Sulina: Alte nave ar fi fost lovite de drone. Nava GMA SULTAN a lansat un apel MAYDAY",
+   "title": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina, după apelul „MAYDAY” transmis de o navă",
    "titles": {
-    "ro": "ALERTĂ la Sulina: Alte nave ar fi fost lovite de drone. Nava GMA SULTAN a lansat un apel MAYDAY"
+    "ro": "A doua alertă pe mare într-o singură zi: ce s-a întâmplat lângă Sulina, după apelul „MAYDAY” transmis de o navă"
    },
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0kwcWMtZU5tem5jczc0bGhpVTNiamxkMFVxUmZjRi1PZmxSYndkNFE3S2Y5SWVxWmw2RDdqZUk1aFpPcmNWTmFINjZza0d0VXJqSmFqY1l6UE9EN0QyM2otUVBnZ3I1NEFUdFN3WlNtclVJQW54alFLRGFYd0JvQWhpemZLWVVHTndzUnVyMWVJUk1mbWRQWnZLNGVUaDEwdkhKWlJkMGZlWi1FN2V2dXczUWl3Q0NFWUJJUG0yUUhLS3pH?oc=5",
-   "source": "FocusPress",
-   "published": "2026-12-18T17:38:47Z",
-   "fetched": "2026-12-22T17:50:27Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmlQZEFyNEtLQ1d2bjZRazFDSDZyYXo2R0hUX196VXpSNkZVTlNFZUZQSnhEQldLcFYwWTl4VHlDa1NXSlR3M09oUnZoMGo1MGhTSDJxRzVfMjVDaUplbTZUc2R6MU9Pa05hVEJtZ180TVlXeXVxem5aTDBrVEdTZFk5WFoxdTc5dV9PM1dIQThhWHJONno4Y1VjUEoxVHpvUHdmWE0yT3YyUkd5YnFPS2djaHRoT0R4SUpiaVU4R3Vta0MxS2ZqZ0c4N25jM0JJSDdn?oc=5",
+   "source": "Libertatea",
+   "published": "2026-12-18T17:39:06Z",
+   "fetched": "2026-12-23T19:51:51Z",
    "image": "",
    "fallback_image": "",
    "topics": [
-    "attacks",
     "shipping"
    ],
    "places": [
@@ -9265,6 +9279,36 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d9104730727c",
+   "lang": "ro",
+   "title": "Nouă misiune de salvare în Marea Neagră, după ce o navă a lansat un apel Mayday",
+   "titles": {
+    "ro": "Nouă misiune de salvare în Marea Neagră, după ce o navă a lansat un apel Mayday"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTG5iNmFvNkVLODNiczl6ZzdtUjl0RWZDQkxIR2dlSUJfM1hIbnN5UmtFZ0F5NC1sY2N0bWp3dzJSVXBmLV9yWG9oQ0ZVdWNaeEt5clpRNHJodmNLamdsdl8wb3FkbkRSREQ1NDRIMjNMZnY2NXhQN3FtVWt3dlhZQUdOWDd4QTRVanJlUzQwQzRNS3dCaF9tRmNycjF5Q0ZZMTd2eXNES2FOWE1BWmItUWMtNl9ZM0lCR2M1dUpYV1ZsSGtj?oc=5",
+   "source": "Digi24",
+   "published": "2026-12-18T17:29:48Z",
+   "fetched": "2026-12-23T19:51:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "FocusPress",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0kwcWMtZU5tem5jczc0bGhpVTNiamxkMFVxUmZjRi1PZmxSYndkNFE3S2Y5SWVxWmw2RDdqZUk1aFpPcmNWTmFINjZza0d0VXJqSmFqY1l6UE9EN0QyM2otUVBnZ3I1NEFUdFN3WlNtclVJQW54alFLRGFYd0JvQWhpemZLWVVHTndzUnVyMWVJUk1mbWRQWnZLNGVUaDEwdkhKWlJkMGZlWi1FN2V2dXczUWl3Q0NFWUJJUG0yUUhLS3pH?oc=5"
+    },
+    {
+     "source": "Observator News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDY4Z0FrektoX0daTk9tR3VRTnlpZDR3aTdvc3ZIYzhSdmNEM2FrT2Q2OS1vblZZNGxybDdUdXlGRU80eW0tZVk2eUtEcXVXcnJybDdJLXo4QVZCeGZ2Y0dEQ1dUcGYyZDFCUUtXRjJTVGxwWVJINW9oVFYxYVFuLUl2VU9HMGZJeDFzV2hhNm9vSWRBZGNTUjZ1V1FSZ0dQMEhfWEJmdXBKQ1pYU1lpcFYtWWZHVkZpendHcVFOLVk2Qi04REkwYm5mdWpCOVdWZV8yVjM5cw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9913,30 +9957,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-23T14:59:01Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10149,33 +10169,6 @@
    "img_checked": true
   },
   {
-   "id": "2013236745e3",
-   "lang": "en",
-   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
-   "titles": {
-    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T14:52:52Z",
-   "fetched": "2026-12-23T18:57:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "80a66cdbf9dd",
    "lang": "en",
    "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
@@ -10253,6 +10246,38 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ec3827358620",
+   "lang": "ro",
+   "title": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm",
+   "titles": {
+    "ro": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm"
+   },
+   "summary": "Ministerul Afacerilor Externe (MAE) califică incidentele de vineri, când trei nave comerciale aflate în Marea Neagră au fost lovite de drone, drept „o nouă escaladare iresponsabilă”. „Rusia îşi ...",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/mae-dupa-navele-lovite-in-marea-neagra-o-noua-escaladare-iresponsabila-atacurile-arata-amploarea-riscurilor-cu-care-ne-confruntam-4087165",
+   "source": "Digi24",
+   "published": "2026-12-18T14:39:00Z",
+   "fetched": "2026-12-23T19:51:51Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/"
+    },
+    {
+     "source": "Stiri pe surse",
+     "url": "https://www.stiripesurse.ro/marius-lazurca-consilierul-lui-nicusor-dan-a-vorbit-la-cnn-despre-amenintarea-rusa-suntem-preocupati-dar-nu-intram-in-panica-posibila-vulnerabilitate-a-zacamantului-de-gaze-neptun-deep_3946415"
+    }
+   ],
    "img_checked": true
   },
   {
