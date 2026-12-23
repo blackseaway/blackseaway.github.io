@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23T06:20:43Z",
+ "updated": "2026-12-23T06:25:36Z",
  "items": [
+  {
+   "id": "ffd65a819cb3",
+   "lang": "en",
+   "title": "Argentina and Australia could benefit most from Black Sea grain export disruptions",
+   "titles": {
+    "en": "Argentina and Australia could benefit most from Black Sea grain export disruptions"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWi15bE1BVUtGSUNhZ283RVN5OUxJTTVkOC16ak0yNHlkQ05QLS1Kc3NpT2xaOEtCeTJDbGdDV3Y5UHpFaTBXOXk1RWZac1M4dkFNQmowX2JSSFBMd0NyMXFBVlhERDduV0dXMkE5S2lYd1BKUWlPaWdkQ1l0WW4wSS1UZktCZG45N0l4bmNGcGJ1Uld4dm1TdjZfWWpSUjJnZzhXZ3ZHckwwWmNxMmppU1V3NW5xdlBEZ3c?oc=5",
+   "source": "УкрАгроКонсалт",
+   "published": "2026-12-23T05:27:13Z",
+   "fetched": "2026-12-23T06:22:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "175be726d407",
    "lang": "en",
@@ -6596,30 +6617,38 @@
   {
    "id": "d8fe9fed0da3",
    "lang": "en",
-   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
    "titles": {
-    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
-   "source": "سانا",
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
    "published": "2026-12-19T06:47:53Z",
    "fetched": "2026-12-23T06:16:38Z",
-   "image": "",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
-    "shipping",
-    "energy"
+    "shipping"
    ],
-   "places": [],
+   "places": [
+    "danube",
+    "crimea"
+   ],
    "also": [
     {
      "source": "Newswav",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTkyU29SZnFicUJCcWVKV2pHSzFOT0lPY0Y0Q1ZZaWhxTmdVQU1aTVFNWkluQkF4d3RBYzRmV1M4LUFFTGJwcDlGcHhhOGNVTk5JSlFNaS1OMDFqMGRfS0VPWnNpaVZwMGhtcnhlaEVNWEl1VEpTR3l6RDVwOFppdl9kN1hkTkRzaWhlcXNDRlJ4MWtKRUhQa2U5c2MyOWJadGtHZ1FwdWlGYkstOUxN?oc=5"
+    },
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "aa6eb086b8e7",
@@ -10999,38 +11028,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4d28313aaa52",
-   "lang": "en",
-   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
-   "titles": {
-    "en": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
-   },
-   "summary": "A Turkish captain is missing after his tanker was hit by an aerial drone in the Black Sea. The Maritime.bg website cited the Romanian Maritime Administration as saying a search has begun for the ...",
-   "url": "https://www.tradewindsnews.com/tankers/master-missing-from-burning-greek-tanker-that-was-hit-by-projectile-in-black-sea/2-1-2091361",
-   "source": "TradeWinds",
-   "published": "2026-12-18T06:48:00Z",
-   "fetched": "2026-12-18T17:42:35Z",
-   "image": "https://image.dngroup.com/global/nhst/binary/6d6f5674bec82ec7c86e3f16fb5efbf2?crop=1242%2C621%2Cx0%2Cy23%2Csafe&width=1200&format=webp&quality=80",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5"
-    },
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
