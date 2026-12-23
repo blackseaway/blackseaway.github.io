@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:26:24Z",
+ "updated": "2026-12-23T13:44:48Z",
  "items": [
   {
    "id": "1addc624316c",
@@ -65,6 +65,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "242b331bd0f1",
+   "lang": "ro",
+   "title": "Dosar de corupție în Portul Constanța Fostul șef al Vămii Constanța Sud, trimis în judecată! Câți bani ar fi cerut pentru containere",
+   "titles": {
+    "ro": "Dosar de corupție în Portul Constanța Fostul șef al Vămii Constanța Sud, trimis în judecată! Câți bani ar fi cerut pentru containere"
+   },
+   "summary": "Procurorii din cadrul Directiei Nationale Anticoruptie DNA -Sectia de combatere a infractiunilor asimilate infractiunilor de coruptie au dispus, astazi, 23 decembrie 2026, trimiterea in judecata a ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/justitie/dosar-de-coruptie-in-portul-constanta-fostul-sef-al-vamii-constanta-sud-trimis-in-judecata-cati-bani-ar-fi-cerut-pentru-containere-965187.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-23T05:27:00Z",
+   "fetched": "2026-12-23T13:40:33Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/23/Claudia%20M%C4%82NASE/dna.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9TeJsMP1Y2oCGHpxuEInGg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -6856,6 +6881,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-23T13:40:33Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9644,6 +9701,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-23T13:40:33Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -9853,33 +9934,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2013236745e3",
-   "lang": "en",
-   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea",
-   "titles": {
-    "en": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFRYaEhueEM2XzdkNDFuMUxuX3o3SjM2MzdyRm5ZcldBYnlJT004YTdvd2hJbTB0c1dFX1UwSHNWXzZRQUlMdWlXc2RvX3lOMmNBWWh3UmxUWnRsQ1JRTHAyTGF6cmYwSmZfUEhiYjR1Ym9DYWVyaTh4dzFJLXpPcmpBaXdnU3gxZDFhcng0dE5lMXNqMjU5YUdUT1hsMVFaM0gzLVotR0Y0OG55OF9MWUZUYzZIYkgwb05iNXVoZjF6cnFmVEV2NVFNR0hDdjQ?oc=5",
-   "source": "TradeWinds News",
-   "published": "2026-12-18T14:52:52Z",
-   "fetched": "2026-12-23T13:22:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekplaEpxem84NkJ3OGRzRmhQRnhTcl80UjYxc0M4WmhFTUpWaXJ4UW9hRVJOUFE5cXg1RTctMGJucnV0QXo5SU03S3JCLTBtSjUxRkgwT3A5WmZ3VldXVmZRTGMwbUxfYk1BakFfRy0xSzZWbnRYSzRDTlpOVjEwa0VMR3dCREs3OEs4UEtZcEwybXpUY2tPcnJlU1ZnVm8zTnBMVkNxNVNza0tDUmJYcXFialdBRThfZzJwT1pJbjVleC1SSWZMMk1nbw?oc=5"
-    }
-   ],
    "img_checked": true
   },
   {
@@ -11045,60 +11099,6 @@
     "danube"
    ],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a20fb46e0391",
-   "lang": "en",
-   "title": "Russia Accuses Ukraine of Escalation in the Black Sea",
-   "titles": {
-    "en": "Russia Accuses Ukraine of Escalation in the Black Sea"
-   },
-   "summary": "Moscow claims Kyiv is using the grain corridor to transport military cargo. Ukraine says its actions are aimed at Russian military logistics ...",
-   "url": "https://fakti.bg/en/world/1112878-russia-accuses-ukraine-of-escalation-in-the-black-sea",
-   "source": "Fakti.bg",
-   "published": "2026-12-18T09:49:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "https://www.bing.com/th?id=ONUT._oMOfa8gQi1_pK_cwZhoYg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._oMOfa8gQi1_pK_cwZhoYg&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "0ef571b7f76c",
-   "lang": "bg",
-   "title": "Напрежението в Черно море ескалира: Русия обвини Украйна за атаките край България и Румъния",
-   "titles": {
-    "bg": "Напрежението в Черно море ескалира: Русия обвини Украйна за атаките край България и Румъния"
-   },
-   "summary": "Руското външно министерство обвини Украйна в петък в ескалиране на напрежението в Черно море, заявявайки, че тя използва коридор, предназначен за превоз на... Прочетете цялата новина тук на Vesti.bg ...",
-   "url": "https://www.vesti.bg/sviat/naprezhenieto-v-cherno-more-eskalira-rusiia-obvini-ukrajna-za-atakite-kraj-bylgariia-i-rumyniia-6279588",
-   "source": "Vesti.bg",
-   "published": "2026-12-18T09:33:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "https://m5.netinfo.bg/media/images/51431/51431307/1920-1080-rusiia-ukrajna-cherno-more-azovsko-more-konflikt-karta.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3E2cBKa7NGnJ9enLntd-xA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1112878-rusia-obvini-ukraina-v-eskalacia-v-cherno-more"
-    },
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24132126"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
