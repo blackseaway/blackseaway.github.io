@@ -6011,6 +6011,32 @@
    "name": "PERTH I",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-24T02:14:00Z",
+   "dir": "out",
+   "mmsi": "636024304",
+   "imo": "9365374",
+   "name": "APIASTOS",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-24T02:14:00Z",
+   "dir": "out",
+   "mmsi": "266273000",
+   "imo": "9308558",
+   "name": "EXCELLO",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
