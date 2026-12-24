@@ -1,6 +1,7 @@
 ---
 title: "No names, no proof: Russia says every merchant ship it hits off Odesa was carrying weapons"
 date: 2026-12-21
+updated: 2026-12-24
 summary: "Russia's defence ministry has released drone footage of strikes on three cargo ships in the Black Sea and says they were carrying military cargo for Ukraine. As with every such claim this month, it named no ship, no flag and no cargo, and gave no evidence. When ships hit off Odesa have been identified, they were carrying grain and soybeans."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-21-rvvoenkor-geran-three-ships-post.jpg
@@ -53,10 +54,14 @@ Under the law of armed conflict a merchant ship is a civilian object. It loses t
 
 By attaching the same phrase to every strike, Moscow turns the whole trade with Ukraine's ports into a declared target, while giving owners, insurers and crews nothing they could check or dispute.
 
-## Not the ships off Sulina
+## One of the ships may be GMA SULTAN
 
-The Russian statements and the video concern ships near Odesa and Chornomorsk. They do not cover the tanker ORIS SOFI and the cargo ships GMA SULTAN and QUEEN B II, which were hit by drones on 18 December in Romania's territorial sea off Sulina. Russia has said nothing about those attacks. Romania's president has said there is no doubt that those drones were Russian and were launched from Crimea ([Black Sea Way](/en/articles/nicusor-dan-russian-drones-crimea-sulina.html)). The footage released on 21 December cannot be matched to the ships off Sulina, and Black Sea Way does not present it as such.
+The ministry did not say where the ships in the video were hit. The Bulgarian site [Maritime.bg](https://www.maritime.bg/160020/) says one of them is most likely the cargo ship GMA SULTAN, which was hit by a drone on 18 December in Romania's territorial sea off Sulina. Our own comparison [supports that reading but does not prove it](/en/articles/russian-video-gma-sultan-strike-romanian-waters.html).
+
+In the statements we have seen, Russia has not acknowledged striking ships in Romanian waters. Romania's president has said there is no doubt that the drones that hit the ORIS SOFI, GMA SULTAN and QUEEN B II were Russian and were launched from Crimea ([Black Sea Way](/en/articles/nicusor-dan-russian-drones-crimea-sulina.html)).
 
 Black Sea Way records every confirmed attack on shipping in our [incident tracker](/en/incidents.html).
 
 *Sources: Russian Ministry of Defence statements via TASS, Gazeta.ru, Giport and Krasnaya Vesna; Telegram channel @RVvoenkor; Reuters via gCaptain; Marine Insight; Maritime Bell; Hamer Intel; Black Sea Way reporting. Checked on 21 December 2026.*
+
+*Correction, 24 December: an earlier version said that the video concerned ships near Odesa and Chornomorsk and could not be matched to the ships off Sulina. The ministry had not given a location, and at least one ship in the video resembles GMA SULTAN.*

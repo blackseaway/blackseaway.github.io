@@ -6,7 +6,7 @@ summary: "Foreign Policy reports that a seafarer warned Finland in early Decembe
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-23-gulf-of-finland-cables-map.jpg
 kind: news
-pin_until: 2026-12-24
+pin_until: 2026-12-23
 draft: false
 ---
 In early December, a seafarer told the Finnish authorities that crew members of a shadow fleet tanker planned to drag its anchor across undersea infrastructure in the Gulf of Finland, [Foreign Policy reported on 22 December](https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/).
