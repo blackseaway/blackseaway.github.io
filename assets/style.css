@@ -353,7 +353,8 @@ td.nowrap { white-space: nowrap; }
 .st-links { font-size: 13px; color: var(--ink-2); margin: 0; }
 
 /* site search */
-.main-nav a.nav-search { display: inline-flex; align-items: center; gap: 5px; }
+.main-nav a.nav-search { display: inline-flex; align-items: center; gap: 5px; margin-left: auto; }
+@media (min-width: 641px) and (max-width: 1100px) { .main-nav { column-gap: 18px; } }
 .search-page { padding: 28px 20px 48px; max-width: 860px; }
 .search-page h1 { margin: 0 0 14px; }
 .search-form { display: flex; gap: 8px; margin-bottom: 12px; }
