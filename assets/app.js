@@ -19,7 +19,8 @@
     var empty = document.getElementById("empty");
     var PAGE = 40, limit = PAGE, topic = "";
     var params = new URLSearchParams(location.search);
-    if (params.get("topic")) topic = params.get("topic");
+    // links to a topic that has no news now (its chip is hidden) show all news
+    chips.forEach(function (c) { if (c.dataset.topic === params.get("topic")) topic = c.dataset.topic; });
 
     function apply() {
       var term = (q && q.value || "").trim().toLowerCase();

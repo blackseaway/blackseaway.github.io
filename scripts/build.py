@@ -626,7 +626,7 @@ def build():
                indicators=[indicator_view(i, lang) for i in indicators][:4], stats=stats,
                ports=[dict(p, latest=[news_view(i, lang) for i in p["latest"]]) for p in ports],
                counters=counters, safety=safety, weather=weather, hubs=hubs, **common_ctx)
-        render("news.html", "news.html", lang, news=cut_v, topics=list(sources["topics"].keys()), **common_ctx)
+        render("news.html", "news.html", lang, news=cut_v, topics=[tp for tp in sources["topics"] if any(tp in n["topics"] for n in cut_v)], **common_ctx)
         render("contact.html", "contact.html", lang, **common_ctx)
         render("thanks.html", "thanks.html", lang, **common_ctx)
         render("stats.html", "stats.html", lang, stats=stats, ports=ports, safety=safety,
