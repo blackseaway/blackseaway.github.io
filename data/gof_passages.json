@@ -6090,6 +6090,28 @@
    "name": "SOLSTRAUM",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-24T08:43:04Z",
+   "dir": "in",
+   "mmsi": "636025194",
+   "imo": "9312858",
+   "name": "ANEMONI",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-24T08:42:59Z",
+   "dir": "out",
+   "mmsi": "667002360",
+   "imo": "9299771",
+   "name": "MIRES",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

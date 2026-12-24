@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:21:39Z",
+ "updated": "2026-12-24T08:42:47Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -182,6 +182,29 @@
    "img_checked": true
   },
   {
+   "id": "b0b7ebd60115",
+   "lang": "en",
+   "title": "Odessa Port Plant Privatisation Planned for Spring 2027 - Oj",
+   "titles": {
+    "en": "Odessa Port Plant Privatisation Planned for Spring 2027 - Oj"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVJaYmxJaEUxV1Z0ZGZvVjEyenZPZ0xpYXdJMFRYbXdjRHN1NE9WWS1UZURkcENvSzFhbzJubFI3WnpvcmhJVFhOOTlRcXBzQkxDWG5qNC00aUl1Umw4TElXZG5jbFdvUUpvelNMNDZXb05Ndnhyc0JFT1M2T29iUGNuWUtRcGhZTzBiUzdrZjltMW44QjRDRzdockVGUXJrNzFKalhnVzE2UUtVNWVNSTdaSGg1RUNk?oc=5",
+   "source": "Odessa Journal",
+   "published": "2026-12-23T10:45:43Z",
+   "fetched": "2026-12-24T08:40:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "9af6ab76d308",
    "lang": "en",
    "title": "EXCLUSIVE Ranking of countries in relevant Romanian online sources: Russia dominates the foreign affairs agenda amid attacks in the Black Sea",
@@ -225,6 +248,53 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "def14d51a9a8",
+   "lang": "en",
+   "title": "Russia says it struck cargo ship in Odessa region",
+   "titles": {
+    "en": "Russia says it struck cargo ship in Odessa region"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1pHeVVsbWs2LUpfQ0F0emhqLWY3LXhUUUxkQ0lYeXVCRlZjLWRCdm9GdTFzNEEwVVRXVGMwMVJmREZraWZDMms1ZElQY0Y4LWczTUFWajBKOFBaWVNMbFZzS1NOU2ZES0Z6Y3JPNFkyV196TmxFU1JCak5Jby0tQWZsNVpsRFBfYTBoZWExcnRkZGlMUTJUX0Rn?oc=5",
+   "source": "Breakingthenews.net",
+   "published": "2026-12-23T07:17:00Z",
+   "fetched": "2026-12-24T08:40:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "438103f0f717",
+   "lang": "en",
+   "title": "Russia hits a ship allegedly carrying military cargo in Odessa",
+   "titles": {
+    "en": "Russia hits a ship allegedly carrying military cargo in Odessa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGpaTFlCSVRTOEZfOWhaSjBJOTltNHJXeUVYY2VkTFFfcWpROGlYOUVQYU45R3VNR2NZcjc2S19qWVNGNGR4ZHpKd09UZzM2R3g3b0Q5cDlaV0Y2bjhhQ3BMcWtweWlWVzJUN3RlYWU0S1UxLUpqclo2d3AwTndSY2hSODM0MzdldlB1THZOaVVCd180ajdkb3lqZGl2dw?oc=5",
+   "source": "Modern.az",
+   "published": "2026-12-23T07:01:00Z",
+   "fetched": "2026-12-24T08:40:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -4334,7 +4404,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Breakingthenews.net",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUC1rN1FxREpwdWNqbFNXZTZFam5aSERnd1M4R3h5dWhDOW53VnB3ZjMwX3h3SUNyYnBMZmxUaGJ1Z2t6WG1aSmVPRko3OHdhWmpnMnh2THdxRF81ZHB3YWVQc3JQOHJtX1VCOThOcE04LTZXdWRKQmc0aUg1M09fOTFEd0VXbi1mellRMzBzVHFuODllV2ZJVE5Gcw?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -6599,38 +6674,6 @@
    "img_checked": true
   },
   {
-   "id": "b21a3e8fe94a",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T08:51:02Z",
-   "fetched": "2026-12-24T08:10:44Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
@@ -7380,6 +7423,42 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-24T08:40:02Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -9269,6 +9348,44 @@
    "img_checked": true
   },
   {
+   "id": "8a7ddecb37e6",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T18:52:00Z",
+   "fetched": "2026-12-24T08:40:02Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    },
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "53f511701af4",
    "lang": "ro",
    "title": "Incidente grave în Marea Neagră: trei nave lovite de drone și încălcări ale spațiului aerian…",
@@ -10313,30 +10430,6 @@
    "img_checked": true
   },
   {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-24T08:17:59Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10820,79 +10913,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d779d42ad42f",
-   "lang": "ro",
-   "title": "DCNews › Stiri › Social › Trei nave lovite de drone lângă Sulina. Gen. (r) Mircea Mîndrescu dă alarma: Nu mai este sfidare, e atac pe teritoriu românesc",
-   "titles": {
-    "ro": "DCNews › Stiri › Social › Trei nave lovite de drone lângă Sulina. Gen. (r) Mircea Mîndrescu dă alarma: Nu mai este sfidare, e atac pe teritoriu românesc"
-   },
-   "summary": "Trei nave lovite într-un atac drone Marea Neagră lângă Sulina. Gen. (r) Mircea Mîndrescu explică de ce nu mai e sfidare, e atac pe teritoriul nostru.",
-   "url": "https://www.dcnews.ro/trei-nave-lovite-drone-sulina-gen-mircea-mindrescu-alarma_1103855.html",
-   "source": "DCNews",
-   "published": "2026-12-18T13:41:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/19/trei-nave-lovite-drone-sulina-gen-mircea-mindrescu-alarma-5478884.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.dvAUvBtGxTuBZAFhiBOXqQ&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "DefenseRomania.ro",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkpZRTk5ZkQ0N29zanAxU2E1bnpHWVhGdHFzUUl1ZTBsZUpfbkVUY1RWLVpKUUhmM0duMmVyT2c0UzFJd0JkZ1JhcHdSTXBDU1U2anlCSHVVZmw1YWw2OF80TUZUaVRnaS1Ncm1CNXRUcFFsVDJ1QVFiaUVGLTF5aEtKbU1kWFlmaEx1YzM2Mmt5Nk9QTVV5ZHJTem1HUEw2RGlxcWtiSFZ4VUZCbkNqZVJucEZiZExhSFU4aHFNdHBfTjZRS3RmV2hUbmhHTW1BTDNRaHlZdVZyZmZCSm5JVGhIcklhakV6cnlRRDJlcl8?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "975dc7b681d1",
-   "lang": "en",
-   "title": "Berlin talks to address shipping threats in Black Sea, Hormuz and Red Sea",
-   "titles": {
-    "en": "Berlin talks to address shipping threats in Black Sea, Hormuz and Red Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjRNSzJPUmZyMkk2N1dNT250bHBRdGU3eTF0cGl6aTNJcENNb1ZiOGl2c0R2RTU2N0VKWlpHcVN3QUxWRUVvZ1ZaQXR1WnZmaXVobWE4NXFCTzlqeEw4clVlOFRBMTZDbGZWUHZlb0U0V2NGZ1MyRXNXRkw4anY3UlNzcS1wVU9nbm52XzRYcktUYVVXYUlYaE5MVHJzMmVISFdZTGY4akhmdUhVcmc?oc=5",
-   "source": "Marine Link",
-   "published": "2026-12-18T13:40:55Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "43c51362039a",
-   "lang": "bg",
-   "title": "Пожар е избухнал на борда на търговски кораб в румънските териториални води в Черно море",
-   "titles": {
-    "bg": "Пожар е избухнал на борда на търговски кораб в румънските териториални води в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUpyaGw5eEd1dklfN3lOQy1yWmhvTU9mRjZrZFpHN3R3cUVTdGZ3ekd6cXhDVDlaUU1NcnphcFNjbElqYjZhdmRlNHVrU3JGUHpjemh4Zm5KenVBWno4dTNFY09Kd2RnVl9GWUtoYlMwTHZFTy1lUkRmX1czTkVDVzd5MldINVdzNGJqd0o1eThYS25adTFGZWNZa0kzNm52RVFEYklRUXVQanc5Tjh5aGtva2k0cU1NWTNscHNrcldWemha?oc=5",
-   "source": "БТА",
-   "published": "2026-12-18T13:35:00Z",
-   "fetched": "2026-12-24T08:10:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
