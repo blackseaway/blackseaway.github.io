@@ -6187,6 +6187,19 @@
    "name": "JANE",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-24T15:00:14Z",
+   "dir": "out",
+   "mmsi": "218019000",
+   "imo": "9352315",
+   "name": "SEACOD",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
