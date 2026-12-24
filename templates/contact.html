@@ -2,7 +2,7 @@
 {% set page_id = 'contact' %}
 {% set title = t.contact_title %}
 {% block content %}
-<div class="wrap article">
+<div class="wrap article page-left">
   <h1>{{ t.contact_title }}</h1>
   <p class="lead">{{ t.contact_intro }}</p>
   <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-ajax="https://api.web3forms.com/submit" data-email="{{ cfg.contact_email }}" data-thanks="{{ url(lang ~ '/thanks.html') }}" data-sending="{{ t.f_sending }}" data-fallback="{{ t.f_fallback }}">
