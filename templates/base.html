@@ -41,7 +41,8 @@
     <nav class="lang-switch" aria-label="Language">
       {% for l in langs %}<a href="{{ url(l ~ '/' ~ path|replace('index.html','')) }}" hreflang="{{ l }}" lang="{{ l }}" {% if l==lang %}aria-current="true"{% endif %}>{{ l|upper }}</a>{% endfor %}
     </nav>
-    <nav class="social" aria-label="{{ t.follow_us }}">
+    <button class="social-toggle" type="button" aria-expanded="false" aria-controls="social-links">{{ t.social_menu }}</button>
+    <nav class="social" id="social-links" aria-label="{{ t.follow_us }}">
       {% for s in cfg.social %}<a href="{{ s.url }}" rel="me noopener" target="_blank">{{ s.name }}</a>{% endfor %}
     </nav>
   </div>
@@ -97,7 +98,7 @@
   </div>
 </footer>
 {% block scripts %}{% endblock %}
-<script src="{{ url('assets/app.js') }}" defer></script>
+<script src="{{ url('assets/app.js') }}?v={{ build_time.strftime('%Y%m%d%H%M') }}" defer></script>
 {% if cfg.goatcounter %}<script data-goatcounter="https://{{ cfg.goatcounter }}.goatcounter.com/count" async src="{{ url('assets/gc-count.js') if gc_local else '//gc.zgo.at/count.js' }}"></script>{% endif %}
 {% if cfg.cloudflare_analytics %}<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cfg.cloudflare_analytics }}"}'></script><!-- End Cloudflare Web Analytics -->{% endif %}
 </body>

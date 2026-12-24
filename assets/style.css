@@ -31,6 +31,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; }
 .lang-switch a { color: var(--ink-2); font-weight: 600; }
 .lang-switch a[aria-current] { color: var(--ink); border-bottom: 2px solid var(--gold); }
 .social a { font-weight: 600; }
+.social-toggle { display: none; font: inherit; font-weight: 600; color: var(--ink); background: none; border: 0; padding: 6px 0; margin: -6px 0; cursor: pointer; }
+.social-toggle::after { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 2px 3px 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.social-toggle[aria-expanded="true"]::after { margin-bottom: -1px; transform: rotate(225deg); }
+@media (max-width: 640px) {
+  .topbar { flex-wrap: wrap; }
+  .social-toggle { display: block; }
+  .social { display: none; }
+  .social-toggle[aria-expanded="true"] + .social { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0 14px; flex-basis: 100%; margin-top: 10px; padding: 4px 0; border-top: 1px solid var(--line); }
+  .social a { padding: 9px 0; font-size: 14px; }
+}
 .brand-row { display: flex; justify-content: flex-start; padding: 14px 20px 10px; }
 .logo { display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .logo:hover { text-decoration: none; }

@@ -9,6 +9,13 @@
     });
   });
 
+  // phones: social links open under the top bar
+  var social = document.querySelector(".social-toggle");
+  if (social) social.addEventListener("click", function () {
+    var open = social.getAttribute("aria-expanded") !== "true";
+    social.setAttribute("aria-expanded", String(open));
+  });
+
   // news filters
   var list = document.getElementById("news-list");
   if (list) {
