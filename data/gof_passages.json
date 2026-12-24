@@ -6257,6 +6257,41 @@
    "name": "MSC ZLATA R",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-24T19:51:50Z",
+   "dir": "in",
+   "mmsi": "273263300",
+   "imo": "1065289",
+   "name": "LARUS",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-24T19:51:51Z",
+   "dir": "out",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-24T19:51:52Z",
+   "dir": "out",
+   "mmsi": "370751000",
+   "imo": "9206140",
+   "name": "ISKENDERUN-M",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
