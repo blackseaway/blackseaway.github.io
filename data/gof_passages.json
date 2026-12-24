@@ -6292,6 +6292,37 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T20:54:54Z",
+   "dir": "in",
+   "mmsi": "273298320",
+   "imo": "9398046",
+   "name": "SMP NOVODVINSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-24T20:54:56Z",
+   "dir": "out",
+   "mmsi": "219029722",
+   "imo": "9909649",
+   "name": "TERN ISLAND",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-24T20:54:55Z",
+   "dir": "in",
+   "mmsi": "215078000",
+   "imo": "9798351",
+   "name": "ELDIA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
