@@ -6072,6 +6072,24 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T08:15:05Z",
+   "dir": "in",
+   "mmsi": "538004371",
+   "imo": "9482562",
+   "name": "VELOS POLARIS",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-24T08:14:57Z",
+   "dir": "in",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
