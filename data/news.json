@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:04:20Z",
+ "updated": "2026-12-24T09:10:10Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -6294,6 +6294,29 @@
    "img_checked": true
   },
   {
+   "id": "8034a05b1a4e",
+   "lang": "en",
+   "title": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters",
+   "titles": {
+    "en": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWViaDhldksxeHVNTHRUaVh4TllTVGhhbmJjVG9Wa1BRX2FDZWRWMndacGQ5WTNhU3FjcXVTWUxZakMxd2dOeWZzLVBHWHhUUWJoQmpIZGN3aWFnX2g0bmFqcElVd0RZaWtVcUdZVG5CMGVTUmdoV2lnS09sbTVsVklLWWR1MDZ6STJNSjRLYVkzRmRoY29aSE5sSnlwcVVu?oc=5",
+   "source": "The Sofia Globe",
+   "published": "2026-12-19T11:00:05Z",
+   "fetched": "2026-12-24T09:06:08Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "ba87dc159e40",
    "lang": "bg",
    "title": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ...",
@@ -7429,25 +7452,34 @@
   {
    "id": "d8fe9fed0da3",
    "lang": "en",
-   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
    "titles": {
-    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
-   "source": "سانا",
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
    "published": "2026-12-19T06:47:53Z",
    "fetched": "2026-12-24T09:00:00Z",
-   "image": "",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
-    "shipping",
-    "energy"
+    "shipping"
    ],
-   "places": [],
-   "also": [],
-   "img_checked": true
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "aa6eb086b8e7",
@@ -9335,44 +9367,6 @@
    "img_checked": true
   },
   {
-   "id": "8a7ddecb37e6",
-   "lang": "en",
-   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
-   "titles": {
-    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
-   },
-   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
-   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
-   "source": "Social News XYZ",
-   "published": "2026-12-18T18:52:00Z",
-   "fetched": "2026-12-24T09:00:00Z",
-   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
-    },
-    {
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
-    },
-    {
-     "source": "themalteseherald",
-     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "53f511701af4",
    "lang": "ro",
    "title": "Incidente grave în Marea Neagră: trei nave lovite de drone și încălcări ale spațiului aerian…",
@@ -10417,6 +10411,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-24T09:06:08Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10874,32 +10892,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2b070375c06b",
-   "lang": "bg",
-   "title": "Проведоха извънреден брифинг в Румъния с президента след ударите по три кораба",
-   "titles": {
-    "bg": "Проведоха извънреден брифинг в Румъния с президента след ударите по три кораба"
-   },
-   "summary": "Президентът Никушор Дан участва в срещата след атаките с дронове край Сулина и нарушенията на румънското въздушно пространство ...",
-   "url": "https://fakti.bg/world/1112935-provedoha-izvanreden-brifing-v-rumania-s-prezidenta-sled-udarite-po-tri-koraba",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-18T13:41:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/af8/provedoha-izvanreden-brifing-v-rumania-s-prezidenta-sled-udarite-po-tri-koraba-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.3PPDw-RHNyIYSR4e6lmnRw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
