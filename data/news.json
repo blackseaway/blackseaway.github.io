@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:18:12Z",
+ "updated": "2026-12-24T11:00:11Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -130,6 +130,28 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7106329a515f",
+   "lang": "ro",
+   "title": "Neptun Deep, în fața amenințărilor din Marea Neagră. Ce s-ar întâmpla dacă proiectul ar fi atacat",
+   "titles": {
+    "ro": "Neptun Deep, în fața amenințărilor din Marea Neagră. Ce s-ar întâmpla dacă proiectul ar fi atacat"
+   },
+   "summary": "Atacurile cu drone, sabotajul și atacurile cibernetice se numără printre riscurile analizate de specialiști în cazul proiectului Neptun Deep.",
+   "url": "https://www.realitatea.net/stiri/locale/neptun-deep-in-fata-amenintarilor-din-marea-neagra-ce-s-ar-intampla-daca-proiectul-ar-fi-atacat-dbqufs",
+   "source": "Realitatea.NET",
+   "published": "2026-12-23T14:01:00Z",
+   "fetched": "2026-12-24T10:57:17Z",
+   "image": "https://www.realitatea.net/storage/media/7/2026/07/neptun-deep-mGtXvS.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SVZF-kqwnD692tZrMrg77g&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -433,6 +455,10 @@
     {
      "source": "DefenseRomania.ro",
      "url": "https://www.defenseromania.ro/turcia-va-vinde-romaniei-o-a-doua-nava-de-razboi-si-sisteme-anti-drona-de-ce-grabeste-bucurestiul-achizitiile-pe-fondul-atacurilor-rusesti-din-marea-neagra_653522.html"
+    },
+    {
+     "source": "DefenseRomania.ro",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdzBVVEpxTzAxLTlFemhZTFI4Q2ZGdEFvMDVnYzAwQVNQQ2dVdVlCMXVFVGRUVDBTbmpGM1VGYi1Rb3ZGNmRhZVNYcm53MFNNZzRkTFJxSUtvR0sweGpzcWFXbVlUX25HSWxGcmlOd1lRMzk5VmNzcDA3VXNlQkJIWFhUVmtLbXpOa2h4SVlHSjdfMXBUckgyOTZOYU5Za0RYZVRHS1ZDREswR3ZMdTFMWk52bTlLNVV0bkVKWGVaZm9INVo0emtJQVZYUkFkWkxGTlJXREpISW5LMzQtbHExd3hGV19EVE1TNld6d0hUYmxUbnBoa0pTbGJJbnZGNlJrVjUyWGhDMXNMakxvQkhEcDhGbElsWmV0dHhhQ2FkM3dsdEU?oc=5"
     }
    ],
    "img_checked": true
@@ -7439,6 +7465,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-24T10:57:17Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9324,6 +9382,48 @@
    "img_checked": true
   },
   {
+   "id": "8a7ddecb37e6",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T18:52:00Z",
+   "fetched": "2026-12-24T10:57:17Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    },
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    },
+    {
+     "source": "POLITICO.eu",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "53f511701af4",
    "lang": "ro",
    "title": "Incidente grave în Marea Neagră: trei nave lovite de drone și încălcări ale spațiului aerian…",
@@ -10826,74 +10926,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a7c38dcb39ed",
-   "lang": "en",
-   "title": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria",
-   "titles": {
-    "en": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGJ1SW14TUZ3YmVRcVYxV2VTc0J6aG9tNmR4MTNIeEZhdjZNUVlsWTNKWHZxMmx2Z05HSHlKRThFYXBIMzR6U2t6em8yekluT3l3c2JQUnktbFJZUld0eWlUUlpOdjhhMmVJZ1J1emctT1BtR3E5M0FkcjBDbWdsT3Q1XzdyVHNCWjQyclp2dUZOLTBaaUVzYllqNENZSHJNTlBOSVVYTnFacmtjRHUyNXBlZHNEcjQx?oc=5",
-   "source": "EUalive",
-   "published": "2026-12-18T13:58:53Z",
-   "fetched": "2026-12-24T07:01:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "43c51362039a",
-   "lang": "bg",
-   "title": "Пожар е избухнал на борда на търговски кораб в румънските териториални води в Черно море",
-   "titles": {
-    "bg": "Пожар е избухнал на борда на търговски кораб в румънските териториални води в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnhDRERiSk1FdEp1eXdDN2tBclpQLWpxTVJTM3dWOWpoNkFWajZZUzkxMjFTVkhSYkxPMEtMY0t2bUFxMnQ5TTlxeHliMW1ubjZvdkFCUHNSTkxBbXJGZWJVYnlXRkw3V1JaVTlxakF0T19KaWdnTWt2M3BQellPRUt0TkVENmlmR1FQMTZiVFFwUWkyMWdWM3lhc3BsbkJ4SzRKd3FEU0RKOGQwZDdYU1NuLXItUUNlWi1vcGF4Qlg?oc=5",
-   "source": "БТА",
-   "published": "2026-12-18T13:35:00Z",
-   "fetched": "2026-12-24T10:13:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "816611c29ac5",
-   "lang": "ro",
-   "title": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi",
-   "titles": {
-    "ro": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzRObzZlUnlKSjk5OUl0LV96RE90RjB0Q2ZIemZaNXVmTFJuNFhoMlJXOXJ6ZGJpMEdlczUxdTgyVDZhWnRVWV94engyeXJ5eGsxTFR0a1lCNV9fc2pCbU1qa3dSX3hENkdXZ2YycXVYZ3VuenUwVlFybm0xYjBkRWprQlNiZXAxbnV1OTF2NVF3Wl9kbnA5OHdoQUJQYTVtZUJBamRXaEdzbXk1eW5HcEIxZ2pPQkkwTGJMWTdQd05oX3hyZUJWOTBPS0xQTHZyMmVUcGVyT21aTFFOUTBuVXZoR1JUUUVfOXdNdGpNTmJjM1A3bURtMGdEeTd3ZnZ5eHE5M1RiNG9EQ3IzZmc?oc=5",
-   "source": "Financial Intelligence",
-   "published": "2026-12-18T13:23:49Z",
-   "fetched": "2026-12-24T10:13:57Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]

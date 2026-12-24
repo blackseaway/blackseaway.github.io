@@ -6152,6 +6152,19 @@
    "name": "ROYAL ICE",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-24T10:59:03Z",
+   "dir": "out",
+   "mmsi": "212123000",
+   "imo": "9390305",
+   "name": "STOC MARCIA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
