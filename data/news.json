@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:03:30Z",
+ "updated": "2026-12-24T05:48:14Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -7328,38 +7328,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-24T04:59:08Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8941,6 +8909,27 @@
    "fallback_image": "",
    "topics": [
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "edef45fd066f",
+   "lang": "ro",
+   "title": "Alertă în Marea Neagră. Trei nave din apele teritoriale ale României au cerut ajutor în…",
+   "titles": {
+    "ro": "Alertă în Marea Neagră. Trei nave din apele teritoriale ale României au cerut ajutor în…"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1hHMGRVXzF5TDhpOW5kNGNRZzZ1OXZMSWJxOWs2N0hRcG91WlVKc21WcmJfUzVacDlUa2V0MTNPX3FkQ1NhWjl5NTZiV005MGFoSUlqTkZSR1lPeDlPTjE1bkxjYkw3ZElJcG0zZHdNTm1kdXh0azYtbE5ueU5SVWxyTHJBeC0zMEh1S2xEZ9IBlAFBVV95cUxQMjRUY1NYZDlDVkNJZkVGQ3REd3owQTFZVlh0NzZRNVUwMC1JX0lKd2p5SXNkMzNTUjZRRURlUWM5cmpwZXVvaU5FbTM2Ti1hazl1VjJ1R1JvN3NJVDlfQ202ek5tTl9kcTNsTTlQYW04Ym10V0llWC05RDBPWUhITzhGZlBZOXIyYzlQaDRPcjZzZUJw?oc=5",
+   "source": "Gândul",
+   "published": "2026-12-18T19:50:32Z",
+   "fetched": "2026-12-24T05:44:32Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -10751,7 +10740,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "DefenseRomania.ro",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkpZRTk5ZkQ0N29zanAxU2E1bnpHWVhGdHFzUUl1ZTBsZUpfbkVUY1RWLVpKUUhmM0duMmVyT2c0UzFJd0JkZ1JhcHdSTXBDU1U2anlCSHVVZmw1YWw2OF80TUZUaVRnaS1Ncm1CNXRUcFFsVDJ1QVFiaUVGLTF5aEtKbU1kWFlmaEx1YzM2Mmt5Nk9QTVV5ZHJTem1HUEw2RGlxcWtiSFZ4VUZCbkNqZVJucEZiZExhSFU4aHFNdHBfTjZRS3RmV2hUbmhHTW1BTDNRaHlZdVZyZmZCSm5JVGhIcklhakV6cnlRRDJlcl8?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
