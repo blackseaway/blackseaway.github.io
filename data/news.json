@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:58:38Z",
+ "updated": "2026-12-24T17:52:01Z",
  "items": [
   {
    "id": "6191b6f86a55",
@@ -276,6 +276,33 @@
    "img_checked": true
   },
   {
+   "id": "3d57cd4c53aa",
+   "lang": "en",
+   "title": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities",
+   "titles": {
+    "en": "Russian strike on cargo ship in Ukraine's Odesa region kills captain: authorities"
+   },
+   "summary": "KYIV, Ukraine, Sept 23, 2026 (BSS/AFP) - A Russian attack on a commercial cargo ship in Ukraine's southern Black Sea port of Odesa killed its captain, Ukrainian authorities said on Wednesday. Attacks ...",
+   "url": "https://www.bssnews.net/international/427416",
+   "source": "Bangladesh Sangsbad Sangstha",
+   "published": "2026-12-23T16:00:00Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "7106329a515f",
    "lang": "ro",
    "title": "Neptun Deep, în fața amenințărilor din Marea Neagră. Ce s-ar întâmpla dacă proiectul ar fi atacat",
@@ -411,6 +438,31 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "de5bf4b6cbe8",
+   "lang": "ro",
+   "title": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța",
+   "titles": {
+    "ro": "O nouă navă, atacată cu drone, în Marea Neagră! Vasul se îndrepta spre portul Constanța"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEpjWkhkM0l6Y0J2NDhjbFNsS09SUlIySmQ3ekNCbHN0eU40RkphUXFCY0hXRG1GZWx1TXkycTdnWER2bUFXRkhhRUpkVXg3cEREaFFLY19JeUM3UjFCTjlZOHVBYWFNMnNMV0tpaHRJcWNFZWFUQlN2WXY0Nk1keHNrdkg3Q0llU1llWnBVazk2aDZmeGhucHQ2YzZzRUtpZE5qUmRwRlNaUUpTcVhkNTVOR3ZfZ9IBuwFBVV95cUxPMUJCdHh0X1Q0ci0zNHRXd09oWlRtZWN1a2F0UjlRZjVpaElLb3FYb20wOFhwODR4WW1Yckt5VFQ3d3hoektpbkN3RkFWbUM4TGY2TjR6UGd4cEdPNFF3amIzR1hYYktJNUdrWkZncnRTcVpzSzFkRm03bUNoQXJodFNKbHc0cWdQR1dYdGJCQ3dYY1J2QXQwZV9sT0R5akx1RWNEbVd6RUxpaGpZQ29ESU02UDUyam9NaE1B?oc=5",
+   "source": "Kanal D Romania",
+   "published": "2026-12-23T07:24:05Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -2825,6 +2877,29 @@
      "url": "https://armymedia.bg/2026/12/22/%D1%81%D0%B0%D1%89-%D0%BF%D0%BE%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%85%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D0%B0-%D1%81%D0%B8-%D0%B7%D0%B0-%D1%80%D1%83%D0%BC%D1%8A%D0%BD/"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1b0e1bcfa702",
+   "lang": "ro",
+   "title": "TREI NAVE COMERCIALE LOVITE DE DRONE ÎN ULTIMELE ZILE",
+   "titles": {
+    "ro": "TREI NAVE COMERCIALE LOVITE DE DRONE ÎN ULTIMELE ZILE"
+   },
+   "summary": "România se află în vizorul unei campanii ruseşti de război hibrid în plină expansiune, confruntându-se cu atacuri la Marea Neagră şi cu incidente de sabotaj ...",
+   "url": "https://www.stiripesurse.ro/marius-lazurca-consilierul-lui-nicusor-dan-a-vorbit-la-cnn-despre-amenintarea-rusa-suntem-preocupati-dar-nu-intram-in-panica-posibila-vulnerabilitate-a-zacamantului-de-gaze-neptun-deep_3946415",
+   "source": "Stiri pe surse",
+   "published": "2026-12-21T12:36:00Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -6425,6 +6500,29 @@
    "img_checked": true
   },
   {
+   "id": "8034a05b1a4e",
+   "lang": "en",
+   "title": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters",
+   "titles": {
+    "en": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWViaDhldksxeHVNTHRUaVh4TllTVGhhbmJjVG9Wa1BRX2FDZWRWMndacGQ5WTNhU3FjcXVTWUxZakMxd2dOeWZzLVBHWHhUUWJoQmpIZGN3aWFnX2g0bmFqcElVd0RZaWtVcUdZVG5CMGVTUmdoV2lnS09sbTVsVklLWWR1MDZ6STJNSjRLYVkzRmRoY29aSE5sSnlwcVVu?oc=5",
+   "source": "The Sofia Globe",
+   "published": "2026-12-19T11:00:05Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "ba87dc159e40",
    "lang": "bg",
    "title": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ...",
@@ -7538,25 +7636,34 @@
   {
    "id": "d8fe9fed0da3",
    "lang": "en",
-   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
    "titles": {
-    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
-   "source": "سانا",
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
    "published": "2026-12-19T06:47:53Z",
    "fetched": "2026-12-24T16:54:37Z",
-   "image": "",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
-    "shipping",
-    "energy"
+    "shipping"
    ],
-   "places": [],
-   "also": [],
-   "img_checked": true
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "aa6eb086b8e7",
@@ -7880,6 +7987,57 @@
     {
      "source": "News.ro",
      "url": "https://www.news.ro/eveniment/dupa-sedinta-privind-securitatea-marea-neagra-ultima-perioada-capacitatea-reactie-statului-consolidata-coordonarea-stransa-interventiilor-schimbul-operativ-informatii-1922405519562026121323069606"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "acea8726ed10",
+   "lang": "bg",
+   "title": "site.btaРумънското външно министерство осъди нападенията срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "site.btaРумънското външно министерство осъди нападенията срещу търговски кораби в Черно море"
+   },
+   "summary": "Министерството на външните работи на Румъния категорично осъжда нападенията срещу търговски плавателни съдове в Черно море, се посочва в прессъобщение на министерството, изпратено и до БТА. Прессъобще ...",
+   "url": "https://www.bta.bg/bg/news/balkans/1270824-rumanskoto-vanshno-ministerstvo-osadi-napadeniyata-sreshtu-targovski-korabi-v-ch",
+   "source": "БТА",
+   "published": "2026-12-19T04:41:00Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "https://www.bing.com/th?id=ONUT.uxpOdon7UoQdVQDqsd71ew&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.uxpOdon7UoQdVQDqsd71ew&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "80a66cdbf9dd",
+   "lang": "en",
+   "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
+   "titles": {
+    "en": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo"
+   },
+   "summary": "Russia accused Ukraine on Friday of using the Black Sea corridor to transport military cargo under the guise of agricultural exports.",
+   "url": "https://anewz.tv/world/world-news/28328/russia-accuses-ukraine-of-black-sea-escalation/news",
+   "source": "anewz",
+   "published": "2026-12-19T04:39:00Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "https://anewz.tv/data/images/2026-12-19/41384_2026-12-19t003243z-1-lynxnpembi00v-rtroptp-4-ukraine-crisis-attack-blacksea_gd.JPG?t=1797678340",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Mif3Y_kM8dwu6M0mvWSxLg&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSEpaZ0ZxbHRYcmtpVzRaU1lPMFRFY2FBWW1UNUVYNmtEQVRVQVdzcEFsdnpYTWU3NEd6LVE0OHE2VDBJcmZOU1FLSjNvOWFmSzdkUkl3UWtMcEw4S2Q5V1lEWDJOV1ExX0VBU21KSjBLakRON0JTM0VTQXA3bTRrelh0RVBwZGk4LWpXRlJLZmpFd3g0LURkaS1teU1nNGZ4NnAtQUNkeUpiV0RwYmx3?oc=5"
     }
    ],
    "img_tried": true,
@@ -8490,6 +8648,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "67a9e271ce67",
+   "lang": "ro",
+   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
+   "titles": {
+    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
+   },
+   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
+   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
+   "source": "Cotidianul",
+   "published": "2026-12-19T00:23:00Z",
+   "fetched": "2026-12-24T17:47:51Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Curs De Guvernare",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -9534,44 +9720,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8a7ddecb37e6",
-   "lang": "en",
-   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
-   "titles": {
-    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
-   },
-   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
-   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
-   "source": "Social News XYZ",
-   "published": "2026-12-18T18:52:00Z",
-   "fetched": "2026-12-24T16:54:37Z",
-   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
-    },
-    {
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
-    },
-    {
-     "source": "themalteseherald",
-     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10651,218 +10799,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e636007422d8",
-   "lang": "ro",
-   "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
-   "titles": {
-    "ro": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXo1d2hIQmw1eEt2cmZiOU1kcG9JS2hTM0pNdWNJN1g5WjBzTWgxN1FaSFhaUkswRGtnVEtLUkl2b1gtYTZmNmQ3UWU1RHBMejhkNXdVVFBKV3gxX0Rta19DaEV5amhtYUszR3JpX2xsVF9jeWR0czhlSFFoaWtpXzF2ZkVFYW9XVmVNdDln?oc=5",
-   "source": "DCNews",
-   "published": "2026-12-18T15:24:00Z",
-   "fetched": "2026-12-18T15:44:32Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "69d0acfd2aff",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este...",
-   "titles": {
-    "ro": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este..."
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSG9jU3pVVUd6RXowUHpiYmdsQlMybzQ1YktVWHBwYzgtQ2xsMXNIVk8yVFBMMkZJcWcyTDlKVmNkeTVORzBhTWlUTUNRTUV3OUpoMUw1VW1aUE9ndmlkclJXal81LXUwR0pfaVl1LUZ1dWdVUDc3Z2pOWDZ0SHp4eHpTWWs4aFFDQUZLZnF1bjZ3Y2sxSGE1dlFKYW4yWmlpV0hjRHpXeWw1LXA1OHpoWDF5SnJnanJqSWdxNDBudlpHYlUyS096SmUxblFnUGRpNmfSAdcBQVVfeXFMUEsweVRTeWRLYnNrdk0yMFdZb2NoQkU2LWJBdlk1b3VtRTdycmVhRzJTSzI1N21LNk41Y1EtaFFRVmFDOFUya1dhNEdZeTZ1b0dudUc2NFVkZGdRZFFWcndxclloanBvZjZpbWZRSlN4em9LclF5dV91QTg1UmhwZHFsMUMtTGozaWV5cUQteXQtTzZDelMwTXZQM1kxWkM4WU5CQmtiejRLc0dqWGRtdVZiWVY4QlZIODcyV3lmendvN0JiczAwZDN4RDVkZTB4MlBuTEVqdG8?oc=5",
-   "source": "Kanal D Romania",
-   "published": "2026-12-18T15:18:50Z",
-   "fetched": "2026-12-19T07:51:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "9654424dbdf7",
-   "lang": "en",
-   "title": "Romanian president says Russian drones hit three commercial vessels in the Black Sea",
-   "titles": {
-    "en": "Romanian president says Russian drones hit three commercial vessels in the Black Sea"
-   },
-   "summary": "Russian drones launched from the Crimean Peninsula struck three commercial vessels in the Black Sea near Romania’s port of Sulina on Friday, President Nicusor Dan said on Saturday, describing the ...",
-   "url": "https://seenews.com/news/romanian-president-says-russian-drones-hit-three-commercial-vessels-in-the-black-sea-1307093",
-   "source": "SeeNews",
-   "published": "2026-12-18T15:08:00Z",
-   "fetched": "2026-12-19T11:45:31Z",
-   "image": "https://images.timesnownews.com/thumb/msid-156697967,thumbsize-1437171,width-1280,height-720,resizemode-75/156697967.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7gwzbW0l2BqXatTvcHDGCg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "Times Now",
-     "url": "https://www.timesnownews.com/world/europe/black-sea-escalation-three-ships-hit-by-drones-near-romania-russia-and-ukraine-trade-blame-article-156697941"
-    },
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzhfcE8tYUttYVhTcjM5cmdobXZ4SzU2WC03TVM2ZVVFbUZiUGZlbkR4dWlha1NnZEhYUkVmcmRyRGoxR3FUUE1FMkI5T1VzbEFSS2xONVhVNVZKaEg4aV9tdHctQXBoUmFDOHl2NDFwbm5CZkU3LW9aUmVyemx5RUxwNDVJM2J5cFVTLVdoaTRGWHJFSjBlcWthZnQ?oc=5"
-    },
-    {
-     "source": "Times Now",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ1VyLXZ6Y2h1YVFtTzFXWWxZX0JCaGZvNVpQMmJ5R201azVRT2RrcDN4UXVIalpnYXZzM3J4anZoNXpYNll1ek9JWUktU3B3ZUhzbGtHVXYzMkh5aDBTb3NPWUFDU2VHTkhaZFJrbWlMdUV0T01lZlBXbjF6ZzJ4VTBqczB2bG5pWTU1OXpGZHVybTdxUG9GUzVOeUpzVVRVVkhjYXhzbUFmTTlTVExhN2hfOHdiTHFxV3ZfM04zS2lQYjJEMDFNSnQwMGFRa0RZZThuMVZrYmVDanBIb1VLT05TZW3SAeoBQVVfeXFMTmt6UWpCYW1pZnA2WnBPSDNUY1NNT3ktVTVNcTVsMkNQRVVUUDhOMndtcVdCcmw3eWNBYlRPamcwZ2ptTjNjZzdJVnpxU05NdG8tRFFmQjhKd2E2eDJiaDFuQmZxZVZlQ1AxSTFQcnVJS251SlhLRURzc3dySXIyZVlEQnl3VEpXbUNWaVRSMXRqdnJqbC1nbUhkcmRyQUxRQm1MN1VkUzRobmNUUnphU3JPeFR0aHgyaGhyWkNuOGVwY2tsaEhJYTdScW0tX1V3a19KQmZVQlhYbW9jaE5MX0haOHJlWEhMYUp3?oc=5"
-    },
-    {
-     "source": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQOV9rbEZPdDA3RDVfY29iTzlQYVhBeFZSUVhfZVhjTDM4ekFpVzVFLVM5elRJSnNFZDNJQjhnbjgxb0ZCN2R5cUlMVXhCYXQtejh6aHBTeFJzdVNTTG1OZi1ydkc0WUtGTVhILWw3MA?oc=5"
-    },
-    {
-     "source": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjRaUm56QVViaXlVcS1zRml0OEs1X19qZEMzc0Z0RmxNczVaanczYkEwcGdYQTc0N2Z2SmktUWZURFMxNlhaeUJKaU9mdUFnUGQyWDhIZXp1MGV4cDRrZTRFR1VST0xnMGxOZlBKN05McDdINFAwSVNHNC1DRGJ3a21MX19NY1BFSUHSAYgBQVVfeXFMTVc0c0o0M1BUSGFGNnQwdlg2QmlYUTBwbktncUJyVVY0cEVndkk4aWdUeDVlME5ERzBsYXJ1Z2RnMVZ2ekJ6bFZxUWZDcFVLOUVUcldpSk9YaHNjeUQ2NjREdEtYU3p0U0dMSk15RFNLaWp2TUdLTHVPNFJRc1dTU21mMm8xM0Q3NQ?oc=5"
-    },
-    {
-     "source": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2pzaHNBcTd0cmtoRDlhNTBGYnVtdHpxemtqRVJJSkxNRmFNSkVaZUlpdkZyVGRsbHlZakp2YjRsSzJNdWhad3Z1bmxRTmtHVzRSODQwWmFyRTZ3WWltYllydGJSYWZMN1BBVmdnR1ZyVXJYTUNzbGMwNk1Bdkd0T0VKMlptbWJCR2ZvM204RmtnZ3J0VjNwQ1VoNTR1TlVxWnR1ekNKNURrUU9qUkV5di1OQ3V5SnVKSTJ2RDFyUktoYlE?oc=5"
-    },
-    {
-     "source": "Times Now on MSN",
-     "url": "https://www.msn.com/en-in/money/general/black-sea-escalation-three-ships-hit-by-drones-near-romania-russia-and-ukraine-trade-blame/ar-AA2jViiW"
-    },
-    {
-     "source": "SeeNews",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlBRSElqRU1oSFM1cGJnbFZQMEQ5TWVCdW5tcENuaXdRZEk0YmU3R2tfN2ZsOVMxcFpMT21wZExUbzd4d2htdXpYQmJXb3ZRN3pNNWdsWnZTU08xZWFoUWRuYVVKVmVUcG9nOHlJVHgxZko3WEU2TEE3amkwN21NT2tTQzBYTU8tR2JmRkNZRmZFalhsQUcycXNlZEtKWlRkd1lzR2ZsTlY5S1RIaHhNSHdmYU8xblJ0?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "c1838cb94412",
-   "lang": "en",
-   "title": "Ukraine Plans State Grain Fleet as 3 Vessels Hit Near Romania’s Sulina Port",
-   "titles": {
-    "en": "Ukraine Plans State Grain Fleet as 3 Vessels Hit Near Romania’s Sulina Port"
-   },
-   "summary": "Ukraine’s government is reportedly working on a plan to buy a state-owned fleet to export grain by sea, as drones strike more ships off Romania’s coast and ...",
-   "url": "https://www.europesays.com/3452821/",
-   "source": "europesays",
-   "published": "2026-12-18T15:04:00Z",
-   "fetched": "2026-12-19T01:58:02Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797635053.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.aA3xVP2SuN1R1zkPLzGEwg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Kyiv Post",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9udXNkbDZxamFHbXNLVGZheERCN1FtUjFHejF2N000Q0puQUVUNGU3c3k2RDRJS1d3aUctWGw0VjYwVUtZYnY3aEVJSQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bf46c27931ff",
-   "lang": "ro",
-   "title": "MAE condamnă atacurile din Marea Neagră. „Acțiunile destabilizatoare ale Rusiei au consecințe directe asupra securității României”",
-   "titles": {
-    "ro": "MAE condamnă atacurile din Marea Neagră. „Acțiunile destabilizatoare ale Rusiei au consecințe directe asupra securității României”"
-   },
-   "summary": "Ministerul Afacerilor Externe (MAE) a condamnat vineri seara atacurile asupra unor nave comerciale din Marea Neagră, considerate drept „o nouă escaladare iresponsabilă”.",
-   "url": "https://www.antena3.ro/actualitate/mae-condamna-atacurile-din-marea-neagra-actiunile-destabilizatoare-ale-rusiei-au-consecinte-directe-asupra-securitatii-romaniei-815528.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-12-18T14:57:00Z",
-   "fetched": "2026-12-19T07:01:18Z",
-   "image": "https://www.bing.com/th?id=ONUT.ACEFyB8I9MoF8dz_nGAGIQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7f60J5-dHvybn9eIxpNB2w&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ct100.ro",
-     "url": "https://www.ct100.ro/mae-dupa-atacurile-asupra-celor-trei-nave-de-langa-sulina-actiunile-rusiei-au-consecinte-directe-asupra-securitatii-romaniei/"
-    },
-    {
-     "source": "Antena 3",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQml1ZFNycVV4WmF0REFId1hvUFdWWGtYV0wtcFhjX1QzdDJtSzVKQTJvcW9tR0R2ZEliMGsxdExIOXBMdWVub3RTblY0T283Mm45NlJha29pSDlQc0k4UUZQVWhzX3hxV29ETDBEY0dBejNjdWJGUkN2UzhBTExCTUZhMFd0cjczUUdNTFJzSW5sRllvUXZ4aHBUYlpmeTdNMlZPZEMyYTdOTHhaUVl0Vl9nWWxGbl9oQkhiQTVaV1U3ZEdZMzhKaTNxalg2M1hMVE1RZW5YMGVwYUVRNEpSUVNXa1BiQ0ZMWWNaWHBKMGUxUFFrZzNVaU9MN2NXQUZLSmVFRNIB-gFBVV95cUxPYXhfejUzZnRmdFhRWXp5bkxQeUJ6THlRLVZmNFdGT0RmdVhPamxxR0ZLeFdrR1IycUZseG5nRGl6SXZTR0JnVEdCY3AtbmNPYjRGQVpVTV8weVhvU0FzdUJtRWZSSzI4R3c2MVlYSkdIQ29tQnV1dWt1cHNRU0FGeVhiVm81a1I4RWxwc2pjeDVRSFlBLXZMMGhfUHZMb2hNeUtCNXZaaWNNZ1lsZWFTOTBTd0tvejJXa05taENTdkZVclRxWk9Ecng5dGNpUHQwN3lGeFVxOU5sUzZkM25LUE5SMGJRdHpxYTRFdFRNTWlyV2ZKUDlqcDhn?oc=5"
-    },
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2lFTG9rSE1XWWRJVGJLZUUyUDZacHo2MDVxRW9tUi1GejlQUW5jMk5NakVTV1poZ3FoS3pnUGNFX3E5WjZ1c1pDbTVDZE9ZSWRWUUZ1OHdKSERCZzhFZVB1YXBQTkU3ZHgzQVoxS1ZkTlEwdjhpMzRBNjBLOVlIN19VbHA2THNsVW5MUWpzem5YSEtoWkFaYnkzUnBNeTFhVlFNZjl1Njg4NjJHWGR4WjItMA?oc=5"
-    },
-    {
-     "source": "Veridica.ro",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUx6MmdLT3U1VDJWUThfWEZzWl9FZWZibjVqSk1oOW1VbTNaM2xFVnVmcGJEaE14d3M2TDl5dmRFQXdldjFtTHhIUHlqbHR3amFkaGFXb0hVRDJDX3pBR2xUaVYxeXJVYVhvX1VJem4tUU11U2piVkxpT2lVbzROaDlHLVhWem5ObnM1dUFnQUgwOEpZVjV0VkVJczRnR0xV?oc=5"
-    },
-    {
-     "source": "Veridica.ro",
-     "url": "https://www.veridica.ro/stiri/romania-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra"
-    },
-    {
-     "source": "FocusPress",
-     "url": "https://focuspress.ro/reactia-mae-dupa-atacurile-asupra-navelor-din-zona-sulina-o-noua-escaladare-iresponsabila-securitatea-romaniei-afectata-de-actiunile-rusiei-a5135ad38/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "faf15c59ff83",
-   "lang": "ro",
-   "title": "Alertă în Marea Neagră: noi drone se îndreaptă spre Sulina. O a treia explozie a fost confirmată în apropierea navei „SKY MARINE”",
-   "titles": {
-    "ro": "Alertă în Marea Neagră: noi drone se îndreaptă spre Sulina. O a treia explozie a fost confirmată în apropierea navei „SKY MARINE”"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaU9uQW9DblRNNkhzVW5CaG95V1BtOFNIVEdEQ0Y2YUN1dG1MWVZQR2RuUkRLYmdYdU9BckVTTDBGUTFJSUZLczhBZ25GYW1wZk0ybnV0RTIyWmYyQ2dJMHNqUzV0bXJZNmZGdFJvbGFaWEFMSGowQTRfSEMxN1JFRnZuS1VPS1N1d0RnSnZJVlJjNVlMb3dzTmR6OTdZTzd0TkZfdVNCM0xIelQxUEpNNFI2ZDhmVlUyM2R0LUo2WFpiZkd6Y0FXV3FJakQyMU9UOW8xM1BGaEtta0l3c0pmVm5leFhlQkNPUkYwak1rWTkwUUlyWkwzRW9WODZnU29Wbmc?oc=5",
-   "source": "Realitatea.NET",
-   "published": "2026-12-18T14:53:00Z",
-   "fetched": "2026-12-18T14:58:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]

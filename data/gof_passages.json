@@ -6248,6 +6248,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T17:51:26Z",
+   "dir": "in",
+   "mmsi": "636016436",
+   "imo": "9227314",
+   "name": "MSC ZLATA R",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
