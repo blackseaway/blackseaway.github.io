@@ -4325,6 +4325,34 @@
    "lat": 59.7844,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273291710-20811",
+   "type": "COURSE_RU",
+   "t": "2026-12-24T17:00:46Z",
+   "mmsi": "273291710",
+   "imo": "9157014",
+   "name": "SOLSTRAUM",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0656,
+   "lat": 59.9031,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273396870-20811",
+   "type": "COURSE_RU",
+   "t": "2026-12-24T17:00:46Z",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1117,
+   "lat": 59.915,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

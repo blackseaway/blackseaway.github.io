@@ -6222,6 +6222,32 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T16:59:37Z",
+   "dir": "out",
+   "mmsi": "356726000",
+   "imo": "9267405",
+   "name": "JI LI",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-24T16:59:39Z",
+   "dir": "out",
+   "mmsi": "230688000",
+   "imo": "9892444",
+   "name": "JATULI",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:59:01Z",
+ "updated": "2026-12-24T16:58:38Z",
  "items": [
   {
    "id": "6191b6f86a55",
@@ -20,6 +20,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "0431d490e6e7",
+   "lang": "en",
+   "title": "Court Looms For Sea Captain In Case Seen As 'Test Balloon' For Combating Russia's Shadow Fleet",
+   "titles": {
+    "en": "Court Looms For Sea Captain In Case Seen As 'Test Balloon' For Combating Russia's Shadow Fleet"
+   },
+   "summary": "Early next year, a 38-year-old Indian sea captain is due to step into a London courtroom facing charges of violating sanctions imposed on Russia for its full-scale invasion of Ukraine nearly five ...",
+   "url": "https://www.rferl.org/a/russia-shadow-fleet-smyrtos-captain-court-trial-sanctions/33923407.html",
+   "source": "Radio Free Europe/Radio Liberty",
+   "published": "2026-12-24T08:38:00Z",
+   "fetched": "2026-12-24T16:54:37Z",
+   "image": "https://gdb.rferl.org/f9cd412e-5265-43a4-371c-08df5c3f1f53_cx0_cy8_cw0_w1200_h630.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -5112,37 +5135,6 @@
    "img_checked": true
   },
   {
-   "id": "974138461a35",
-   "lang": "en",
-   "title": "Wheat Prices Rise in Black Sea Region, 19 Dec 2026",
-   "titles": {
-    "en": "Wheat Prices Rise in Black Sea Region, 19 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREFtaS1fcjhYOGtqMUxfc2hfUWdFUk01UXlpX2Y5VU5XS1k3MWtQSzhPRWU0WHdJTG51R0NyZ3BBYjBKU05Ea3MtVlhpMnZvVFgwVG5tMEU5NTJ2QWk0ZUR5VVJKd2M4ZGJaOFo5Z001OFVaY1FhcExpaXZSMV9NZmZpZzZ4dTduUnd4X1VPUDBXWnN6Z0xGR2FZSk5SV016SnEw?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-19T20:11:50Z",
-   "fetched": "2026-12-23T16:55:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJYYUt6bURYOUVrNDhiUVh3MC1Ob1NwUjlLMVZMQi12TFRDSTlaNERrcmQ5S1JIeW1IRnBYLW56dUhKSXktZWlLUFN1b05yWmFUczZJcGpRNm8wS0ltQnRMbGR6QWJ2cG85X1N6N0RoMW0yNFpjbFVONlBHbGt4NkMtakdWN0hmdkhJQUFxQ2hzSGl1MjROZ3dPVDNQRWdhY3ZCRVlB?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "a767dcafb7c9",
    "lang": "bg",
    "title": "Брюксел с остра реакция след руските удари по кораби в Черно море",
@@ -7544,6 +7536,29 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Drones strike three merchant ships in Black Sea, tanker captain missing",
+   "titles": {
+    "en": "Drones strike three merchant ships in Black Sea, tanker captain missing"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5",
+   "source": "سانا",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-24T16:54:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8478,6 +8493,45 @@
    "img_checked": true
   },
   {
+   "id": "52270eeb8a07",
+   "lang": "en",
+   "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
+   "titles": {
+    "en": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1QQ2F5RUhIMHpzcFhjODU4eW5IMlh1UlJJa2kxQjhhUjNWMTVKcjNHVTdleU84NnpPSEh1cFY1blpvN25aWlE1VlJBTndsbWhIcXMwcnlmcUpkSk1RMHB4UThXM2VDeVRXNHB0Ukh6WTNYWEJDdmRVdXFwbGV4NlRWa0lYanJsRm5GTVpueGkzOVYzTW9ncg?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-18T23:35:40Z",
+   "fetched": "2026-12-24T16:54:37Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbU5PSTZCeHJqVDZTMHRobzRyb0Vpa2E2Sm5WbzktLWhvX2Npbk1kRDBHWlpUNTQydDRYYktBVnpaUVhlWVlaZGVMVlpydEZYUDk0RjVMd2x1dmtFODRLZGE3SGd2UlpuUUYtTk1TMEVWd0cxbVpWeTl4blJjdTNkQl9kWGZGbThIQm5RS2Q2RkMzbmozTWs0b09aY09RWkJoMmJ5eE1GNWtTVWNXS3lzS1hn?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREFtaS1fcjhYOGtqMUxfc2hfUWdFUk01UXlpX2Y5VU5XS1k3MWtQSzhPRWU0WHdJTG51R0NyZ3BBYjBKU05Ea3MtVlhpMnZvVFgwVG5tMEU5NTJ2QWk0ZUR5VVJKd2M4ZGJaOFo5Z001OFVaY1FhcExpaXZSMV9NZmZpZzZ4dTduUnd4X1VPUDBXWnN6Z0xGR2FZSk5SV016SnEw?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJYYUt6bURYOUVrNDhiUVh3MC1Ob1NwUjlLMVZMQi12TFRDSTlaNERrcmQ5S1JIeW1IRnBYLW56dUhKSXktZWlLUFN1b05yWmFUczZJcGpRNm8wS0ltQnRMbGR6QWJ2cG85X1N6N0RoMW0yNFpjbFVONlBHbGt4NkMtakdWN0hmdkhJQUFxQ2hzSGl1MjROZ3dPVDNQRWdhY3ZCRVlB?oc=5"
+    },
+    {
+     "source": "CMB News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "88ae1a175fa4",
    "lang": "en",
    "title": "Attacks in the Black Sea/ Albania Reacts: Serious Threat",
@@ -9069,7 +9123,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "POLITICO.eu",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9475,6 +9534,44 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8a7ddecb37e6",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T18:52:00Z",
+   "fetched": "2026-12-24T16:54:37Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    },
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10533,6 +10630,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-24T16:54:37Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10741,144 +10862,6 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "80a66cdbf9dd",
-   "lang": "en",
-   "title": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo",
-   "titles": {
-    "en": "Russia accuses Ukraine of using Black Sea corridor to transport military cargo"
-   },
-   "summary": "Russia accused Ukraine on Friday of using the Black Sea corridor to transport military cargo under the guise of agricultural exports.",
-   "url": "https://anewz.tv/world/world-news/28328/russia-accuses-ukraine-of-black-sea-escalation/news",
-   "source": "anewz",
-   "published": "2026-12-18T14:39:00Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://anewz.tv/data/images/2026-12-19/41384_2026-12-19t003243z-1-lynxnpembi00v-rtroptp-4-ukraine-crisis-attack-blacksea_gd.JPG?t=1797678340",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Mif3Y_kM8dwu6M0mvWSxLg&pid=News",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Operativ Məlumat Mərkəzi",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSEpaZ0ZxbHRYcmtpVzRaU1lPMFRFY2FBWW1UNUVYNmtEQVRVQVdzcEFsdnpYTWU3NEd6LVE0OHE2VDBJcmZOU1FLSjNvOWFmSzdkUkl3UWtMcEw4S2Q5V1lEWDJOV1ExX0VBU21KSjBLakRON0JTM0VTQXA3bTRrelh0RVBwZGk4LWpXRlJLZmpFd3g0LURkaS1teU1nNGZ4NnAtQUNkeUpiV0RwYmx3?oc=5"
-    },
-    {
-     "source": "operativmm",
-     "url": "https://operativmm.az/en/post/russia-accuses-ukraine-of-moving-military-cargo-through-black-sea-corridor/93134"
-    },
-    {
-     "source": "dukagjini.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWxYNGx1bFNqVmVMb2lQdTMwc1pyMVpKaEVmcTFpVGhjSkNGektnaDVPdklHempWaExpbDFVbVlwRVN5QVpZbTlsZ24zaFNZRGV6ak1yZDY5Uk9BUHlYS09BX1pTZi01NktnbmJhNkFFWVhBanQ0dkFXMm5zUzgtUEViem9hVDBJc1g1NEtxMTdUeUxseW81NGE0bjFzT0dlOXc2R003WEphcWx2cDhzQ09DOG16dw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "acea8726ed10",
-   "lang": "bg",
-   "title": "site.btaРумънското външно министерство осъди нападенията срещу търговски кораби в Черно море",
-   "titles": {
-    "bg": "site.btaРумънското външно министерство осъди нападенията срещу търговски кораби в Черно море"
-   },
-   "summary": "Министерството на външните работи на Румъния категорично осъжда нападенията срещу търговски плавателни съдове в Черно море, се посочва в прессъобщение на министерството, изпратено и до БТА. Прессъобще ...",
-   "url": "https://www.bta.bg/bg/news/balkans/1270824-rumanskoto-vanshno-ministerstvo-osadi-napadeniyata-sreshtu-targovski-korabi-v-ch",
-   "source": "БТА",
-   "published": "2026-12-18T14:39:00Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://www.bing.com/th?id=ONUT.uxpOdon7UoQdVQDqsd71ew&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uxpOdon7UoQdVQDqsd71ew&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24133040"
-    },
-    {
-     "source": "Новини.бг",
-     "url": "https://novini.bg/article/2026121910561765933"
-    },
-    {
-     "source": "bTV Новините",
-     "url": "https://btvnovinite.bg/svetut/rumanija-osadi-napadenijata-sreshtu-targovski-korabi-v-cherno-more.html"
-    },
-    {
-     "source": "DW",
-     "url": "https://www.dw.com/bg/rumnia-obvini-rusia-za-napadenia-sresu-trgovski-korabi/a-80266347"
-    },
-    {
-     "source": "БТА",
-     "url": "https://www.bta.bg/bg/news/world/1270939-rumaniya-es-germaniya-i-frantsiya-obviniha-moskva-za-atakite-sreshtu-tri-targo"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ec3827358620",
-   "lang": "ro",
-   "title": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm",
-   "titles": {
-    "ro": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm"
-   },
-   "summary": "Ministerul Afacerilor Externe (MAE) califică incidentele de vineri, când trei nave comerciale aflate în Marea Neagră au fost lovite de drone, drept „o nouă escaladare iresponsabilă”. „Rusia îşi ...",
-   "url": "https://www.digi24.ro/stiri/actualitate/politica/mae-dupa-navele-lovite-in-marea-neagra-o-noua-escaladare-iresponsabila-atacurile-arata-amploarea-riscurilor-cu-care-ne-confruntam-4087165",
-   "source": "Digi24",
-   "published": "2026-12-18T14:39:00Z",
-   "fetched": "2026-12-23T19:51:51Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Cotidianul",
-     "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/"
-    },
-    {
-     "source": "Stiri pe surse",
-     "url": "https://www.stiripesurse.ro/marius-lazurca-consilierul-lui-nicusor-dan-a-vorbit-la-cnn-despre-amenintarea-rusa-suntem-preocupati-dar-nu-intram-in-panica-posibila-vulnerabilitate-a-zacamantului-de-gaze-neptun-deep_3946415"
-    },
-    {
-     "source": "Curs De Guvernare",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "cd2afe1e08c7",
-   "lang": "bg",
-   "title": "Капитан на танкер е в неизвестност след поредна атака с дрон в Черно море (ВИДЕО)",
-   "titles": {
-    "bg": "Капитан на танкер е в неизвестност след поредна атака с дрон в Черно море (ВИДЕО)"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWdaU1oxYnJpZlIzY1RKb0RDSno3dzU3cTVVZ2tleC11VlpUMUh2NnRRRGpnUTJGTVlLalFzTnV6Y09hVWNOODhwX3dVYXVGWTFMVDBaYnMzRXEzRmN6RzNZdWIzQzA0bVpUOWdNVjlzbXBZeUpVTHBBVGZUTE96SmpBcS1NS1VGVkE1U2pMMHJDbjFLWkpXUmVPQUFNTUJlWTdZZ3hEb1VtTThMMEE?oc=5",
-   "source": "bTV Новините",
-   "published": "2026-12-18T14:12:28Z",
-   "fetched": "2026-12-24T15:54:49Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }
