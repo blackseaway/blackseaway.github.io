@@ -44,6 +44,8 @@ The ship had already drawn attention before the magazine's report. On 8 December
 
 The analyst also said the tanker had made an unusual detour on 23 November to the source of signal jamming, hours after a severe 48-hour jamming event had died down. The post does not mention cables or a warning, and we have not verified its data independently. Close escort would be consistent with the monitoring Foreign Policy describes, but it does not show why the frigate was there.
 
+Another analyst, Johan West, [identified the frigate](https://bsky.app/profile/johanwest.eurosky.social/post/3n46icxhog22w) as the Danish Navy's Niels Juel and wrote that it had followed the tanker from Bornholm. A [later analysis](https://bsky.app/profile/kajaosint.bsky.social/post/3n4uw5x3m7l2t) by the account kajaosint concluded that the Vozrozhdeniye was not the source of the jamming: it was 300–670 kilometres to the south at the time and reached the area about a day after the signal stopped. We have not verified these findings independently.
+
 ## What does not settle it
 
 The match is not unique. We checked 11 Russian-flagged tankers that left the Gulf between 3 and 14 December. Four of them, including the Vozrozhdeniye, had moved directly from the flag of Sierra Leone to that of Russia.
@@ -58,4 +60,4 @@ We have seen no evidence that anyone on board tried to damage undersea infrastru
 
 *Map: Black Sea Way. Cable and pipeline routes are approximate.*
 
-*Updated on 24 December: added the analyst's observations of 8 December.*
+*Updated on 24 December: added open-source analysts' observations of the frigate and of the tanker's detour in November.*
