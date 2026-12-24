@@ -4283,6 +4283,20 @@
    "lat": 59.5343,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-613471021-1798106170",
+   "type": "ENTRY_RED",
+   "t": "2026-12-24T09:57:28Z",
+   "mmsi": "613471021",
+   "imo": "9323340",
+   "name": "ROYAL ICE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2244,
+   "lat": 59.5338,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
