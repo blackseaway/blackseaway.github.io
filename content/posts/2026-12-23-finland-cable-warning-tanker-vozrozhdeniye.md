@@ -1,6 +1,7 @@
 ---
 title: "Finland was warned of a plan to damage undersea cables. A source says the tanker was Vozrozhdeniye"
 date: 2026-12-23
+updated: 2026-12-24
 summary: "Foreign Policy reports that a seafarer warned Finland in early December about a shadow fleet tanker, but did not name the ship. A source has told Black Sea Way it was the Vozrozhdeniye. Its flag history and movements fit the description, but they do not prove it, and no cables were damaged."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-23-gulf-of-finland-cables-map.jpg
@@ -37,6 +38,12 @@ Finnish authorities, including the Security and Intelligence Service, run hotlin
 
 Our monitor recorded no suspicious slowdown by the ship over the cables and pipelines it tracks.
 
+## Noticed two weeks earlier
+
+The ship had already drawn attention before the magazine's report. On 8 December the open-source analyst auonsson, who tracks shipping and signal jamming in the Baltic, [wrote on Bluesky](https://bsky.app/profile/auonsson.bsky.social/post/3n46kaoq4dk2m) that a Danish frigate had stayed close to the Vozrozhdeniye for two days as it was leaving the Baltic Sea.
+
+The analyst also said the tanker had made an unusual detour on 23 November to the source of signal jamming, hours after a severe 48-hour jamming event had died down. The post does not mention cables or a warning, and we have not verified its data independently. Close escort would be consistent with the monitoring Foreign Policy describes, but it does not show why the frigate was there.
+
 ## What does not settle it
 
 The match is not unique. We checked 11 Russian-flagged tankers that left the Gulf between 3 and 14 December. Four of them, including the Vozrozhdeniye, had moved directly from the flag of Sierra Leone to that of Russia.
@@ -50,3 +57,5 @@ The Vozrozhdeniye, formerly the Monterey and the Monarch I, is under EU, UK, Can
 We have seen no evidence that anyone on board tried to damage undersea infrastructure. We will add any comment from the Finnish authorities or the ship's manager.
 
 *Map: Black Sea Way. Cable and pipeline routes are approximate.*
+
+*Updated on 24 December: added the analyst's observations of 8 December.*
