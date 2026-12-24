@@ -6037,6 +6037,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T04:00:16Z",
+   "dir": "in",
+   "mmsi": "538007841",
+   "imo": "9755658",
+   "name": "ECO FREEZE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
