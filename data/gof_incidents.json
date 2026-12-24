@@ -4311,6 +4311,20 @@
    "lat": 59.8712,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-613471021-41623",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-24T14:09:25Z",
+   "mmsi": "613471021",
+   "imo": "9323340",
+   "name": "ROYAL ICE",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8777,
+   "lat": 59.7844,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
