@@ -4227,6 +4227,20 @@
    "lat": 60.2193,
    "detail": "risk score rose to critical",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273148510-20811",
+   "type": "COURSE_RU",
+   "t": "2026-12-24T05:04:18Z",
+   "mmsi": "273148510",
+   "imo": "8711289",
+   "name": "RZK CONSTANTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0443,
+   "lat": 59.9056,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
