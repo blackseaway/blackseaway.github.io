@@ -4269,6 +4269,20 @@
    "lat": 59.4058,
    "detail": "heading for Vysotsk",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273396870-1798103103",
+   "type": "ENTRY_RED",
+   "t": "2026-12-24T09:05:08Z",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.1866,
+   "lat": 59.5343,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }

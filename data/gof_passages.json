@@ -6121,6 +6121,15 @@
    "name": "SPETSA",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-24T09:05:03Z",
+   "dir": "in",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
