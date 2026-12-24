@@ -28,7 +28,7 @@
 }|tojson }}</script>
 {% endblock %}
 {% block content %}
-<article class="wrap article">
+<article class="wrap article page-left">
   <header>
     <div class="kicker"><a href="{{ url(lang ~ '/articles/') }}">{{ t.articles_title }}</a> · {{ post.date|date(lang) }} · {{ post.minutes }} {{ t.minutes_read }}</div>
     <h1 lang="{{ post.lang if v.untranslated else lang }}">{{ v.title }}</h1>

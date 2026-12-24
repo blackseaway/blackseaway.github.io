@@ -190,7 +190,7 @@ table.data td:last-child, table.data th:last-child { text-align: right; font-var
 
 /* article */
 .article { max-width: 720px; padding-top: 36px; padding-bottom: 36px; }
-/* About, Contact: text column starts at the left edge of the site */
+/* Articles, About, Contact: text column starts at the left edge of the site */
 .article.page-left { max-width: 1160px; }
 .page-left > * { max-width: 680px; }
 .article h1 { font-size: clamp(32px, 4.5vw, 46px); line-height: 1.12; margin: 8px 0 14px; }
