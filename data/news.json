@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:55:29Z",
+ "updated": "2026-12-24T13:07:31Z",
  "items": [
   {
    "id": "6191b6f86a55",
@@ -20,6 +20,56 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e2a7b215d69e",
+   "lang": "ro",
+   "title": "20 Iulie 2026 - Navă comercială turcească, lovită cu rachete în Marea Neagră. Ucraina acuză Rusia că este autoarea atacului care a dus la moartea a cinci marinari",
+   "titles": {
+    "ro": "20 Iulie 2026 - Navă comercială turcească, lovită cu rachete în Marea Neagră. Ucraina acuză Rusia că este autoarea atacului care a dus la moartea a cinci marinari"
+   },
+   "summary": "Marina ucraineană acuză Rusia că a lovit cu trei rachete o navă comercială turcească încărcată cu cereale, în timp ce aceasta părăsea zona de luptă, atac soldat cu moartea a cinci ...",
+   "url": "https://ziare.com/cautare/putin-trump-ucraina-pag315",
+   "source": "Ziare.com",
+   "published": "2026-12-24T04:32:00Z",
+   "fetched": "2026-12-24T13:03:17Z",
+   "image": "https://www.bing.com/th?id=ONUT.5EqciCmm8zgC8XwRHpZH_Q&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.5EqciCmm8zgC8XwRHpZH_Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "78d71971be50",
+   "lang": "en",
+   "title": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea",
+   "titles": {
+    "en": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea"
+   },
+   "summary": "News of the World ✎ An informant warned Finnish authorities about the tanker crew’s suspected plans to damage cables in the Gulf of Finland. The vessel left the Baltic ...",
+   "url": "https://unn.ua/en/news/finland-thwarted-a-suspected-act-of-sabotage-by-russias-shadow-fleet-in-the-baltic-sea",
+   "source": "Ukrainian National News",
+   "published": "2026-12-23T20:31:00Z",
+   "fetched": "2026-12-24T13:03:17Z",
+   "image": "https://unn.ua/img/2026/12/24/1798115493-3552-large.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rDVXqUtTj_EBJCrtutaVcQ&pid=News",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "gulf-of-finland",
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2116,7 +2166,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlLTRHSGswNEtBSWo5QVRuR1pjbjFRVDdXdzdwY1Z6dEMzWGdSNHhVTWtFVGV3TWdNSEpSRmV0TGxRN1NGTjJzNVBSRlZ1dHZWSmoxQzZOaEV1QTh4bF8yQVhZYml1U2pDdUM2N3RtZmNLT0ZQ?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7486,6 +7541,38 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-24T13:03:17Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -9375,6 +9462,48 @@
    "img_checked": true
   },
   {
+   "id": "8a7ddecb37e6",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T18:52:00Z",
+   "fetched": "2026-12-24T13:03:17Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    },
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    },
+    {
+     "source": "POLITICO.eu",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "53f511701af4",
    "lang": "ro",
    "title": "Incidente grave în Marea Neagră: trei nave lovite de drone și încălcări ale spațiului aerian…",
@@ -10764,142 +10893,6 @@
      "url": "https://www.stiripesurse.ro/marius-lazurca-consilierul-lui-nicusor-dan-a-vorbit-la-cnn-despre-amenintarea-rusa-suntem-preocupati-dar-nu-intram-in-panica-posibila-vulnerabilitate-a-zacamantului-de-gaze-neptun-deep_3946415"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "a6ab236fb546",
-   "lang": "ro",
-   "title": "Bilanț alarmant al incidentelor maritime în Marea Neagră: 28 de nave avariate și 50 de morți sau dispăruți în 2026",
-   "titles": {
-    "ro": "Bilanț alarmant al incidentelor maritime în Marea Neagră: 28 de nave avariate și 50 de morți sau dispăruți în 2026"
-   },
-   "summary": "Un bilanț al incidentelor maritime prezentat de Sindicatul Liber al Navigatorilor, care acoperă anul 2025 și perioada până la data de 19 decembrie 2026, arată o escaladare puternică a riscurilor de se ...",
-   "url": "https://www.radioconstanta.ro/2026/12/19/bilant-alarmant-al-incidentelor-maritime-in-marea-neagra-28-de-nave-avariate-si-50-de-morti-sau-disparuti-in-2026/",
-   "source": "radioconstanta",
-   "published": "2026-12-18T14:22:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://www.radioconstanta.ro/wp-content/uploads/2026/12/Captura-de-ecran-2026-12-18-155922.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IBqYVDo_tJGuE0uovNJK0g&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "FocusPress",
-     "url": "https://focuspress.ro/bilant-alarmant-al-atacurilor-cu-drone-in-marea-neagra-19-nave-avariate-in-zona-romaniei-in-2026-sln-anunta-50-de-navigatori-morti-sau-disparuti-a67cd18c4/"
-    },
-    {
-     "source": "ziarulamprenta",
-     "url": "https://ziarulamprenta.ro/stirile-zilei/bilant-ingrijorator-al-incidentelor-maritime-in-marea-neagra-19-nave-avariate-in-romania-si-50-de-navigatori-morti-sau-disparuti-in-2026/613001/"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://www.realitatea.net/stiri/social/bilant-dramatic-in-marea-neagra-19-nave-avariate-50-de-marinari-morti-sau-disparuti-in-2026-in-zona-romaniei-iadh2g"
-    },
-    {
-     "source": "Realitatea.NET",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdFl2cGpicmNDNVRORXI5U2UxU0w2S2dqY3MwUzVZM2ZKeGdfSWdkU0p4cWJOMU5VUGlrQndGeE0xcWMtYXRteV9jMXJUZU50QzR4Qld5dzlCSllGRFVoYVcxc2Vnb2tNU1gxR0xlb1pzWTRjdENCWXpWVmxoRkVNNi15TmFlNmI5Z1RvOURzQkhNYXZzNEljcmhDQmp6cjJYb0RBenFsZnlWZGFZTVZUUXIzY2FQNllhOUNKZ1JiUzVOcVZYTldJcmRLeFZEb0RZVjFDeWVha2JETHBFT3Z0UmFXX1RKU0M3dkl3?oc=5"
-    },
-    {
-     "source": "tvrinfo.ro",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNakxBT1AyeWg5ZTZ6b2RacVBEb1M3V0pMY2xMS2hvbGFTWmw5SWxzWmZ4MDZwYjk5eGRwaVZKMEdmc2VwVlJQNC1LZDcyMF93eTA5UXFSbXhIQ3FvMklzYmlxYlFqdkVwNEZ1QUlRM1lhTEhHc1ZxVnZyZ3JFaEVEakg2cmRrcGljQ2thNGxvVHp5a2J0b3FQZ0pReVR5U1RGZW9HRGFWSmZHNk16M2pwbGJsNEVEa0hKc3FOdy0wUUlvc0dYR3BTWThTa3pxa1RrdUtzWEI1NzBNcXBvdUI4?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "cd2afe1e08c7",
-   "lang": "bg",
-   "title": "Дрон подпали петролен танкер край Румъния, турският капитан изчезна в Черно море ВИДЕО",
-   "titles": {
-    "bg": "Дрон подпали петролен танкер край Румъния, турският капитан изчезна в Черно море ВИДЕО"
-   },
-   "summary": "Нов инцидент с търговски кораб в Черно море засилва тревогата за сигурността на корабоплаването. Петролен танкер под панамски флаг е бил атакуван с безпилотен ...",
-   "url": "https://www.marica.bg/svqt/dron-podpali-petrolen-tanker-kray-rumaniq-turskiqt-kapitan-izchezna-v-cherno-more-video",
-   "source": "Марица",
-   "published": "2026-12-18T14:12:28Z",
-   "fetched": "2026-12-18T14:53:28Z",
-   "image": "http://www.bing.com/th?id=ONUT.8fatWAy7fQ5GT-jnXvnJ8w&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8fatWAy7fQ5GT-jnXvnJ8w&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Флагман.Бг",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyUUFTQ0Q1LU9OZWZoM05HaUxBUHBuR2FPT19SaDBTUGlfR1NNUGpJRDF5bm9FbDVqa0s0M1RKLUdPc044SmwySzhyaXdGUdIBXEFVX3lxTFBuTXVwa0xoSmtxMXZzNUpNOGwzU3JIT3RpZmsybTR4NTdKSjVsc2FHMmYtNG9EX2JOV0E0QVVMcHowTnZCTkVZSE1tLXNkZ2UwTmZYV0VxOU8xRFF3?oc=5"
-    },
-    {
-     "source": "Епицентър",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExFeUI0bDBEazlKMnFxUVZtQVQ4YzdLX1ZYMmZlTGJ3QmZFTVIyallRTEoyZFFvLXdDWDFTdE82UFB4ekp3bDRIVWtEV1htdjBlekF1MVRYMWRFTEZrY1ZOVFB4ZmFidUdjVTQtVXM5eEZEeE5KZktPc3gwTU1fV0lqTFBtc05qQTBHNExXUVcxNUo5ejBIZ2JvUQ?oc=5"
-    },
-    {
-     "source": "bTV Новините",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWdaU1oxYnJpZlIzY1RKb0RDSno3dzU3cTVVZ2tleC11VlpUMUh2NnRRRGpnUTJGTVlLalFzTnV6Y09hVWNOODhwX3dVYXVGWTFMVDBaYnMzRXEzRmN6RzNZdWIzQzA0bVpUOWdNVjlzbXBZeUpVTHBBVGZUTE96SmpBcS1NS1VGVkE1U2pMMHJDbjFLWkpXUmVPQUFNTUJlWTdZZ3hEb1VtTThMMEE?oc=5"
-    },
-    {
-     "source": "Dnes.bg",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2UzQ3ZadEQ5eEFCcC00QmxmcjdTb0RKMWptQl9xR1lIaU9IUjNKVjBVUE1lTG5RZVVnMmxkbXVYUmUycEhqNVRBVlJNYkpIYmJNRVdSS1BnXzAtOEgzU0Foa2EtMTRUQWMyTXlQal9YLTZLdHFzRFEwU1I2S2RDREtsNjVfOGlIaVR3YWVkUF9zb1E4aGMw?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
-   "id": "f6166f068aa9",
-   "lang": "ro",
-   "title": "Ilie Bolojan, despre atacurile cu drone din Marea Neagră: „România trebuie să ia măsuri ferme”",
-   "titles": {
-    "ro": "Ilie Bolojan, despre atacurile cu drone din Marea Neagră: „România trebuie să ia măsuri ferme”"
-   },
-   "summary": "Ilie Bolojan, fostul premier al României, a publicat pe Facebook un mesaj în care condamnă atacurile de vineri din Marea Neagră, când mai multe drone au lovit trei nave comerciale. Acesta a mai adăuga ...",
-   "url": "https://www.cotidianul.ro/ilie-bolojan-despre-navele-atacate-cu-drone-in-marea-neagra-autoritatile-romane-trebuie-sa-clarifice-cu-celeritate-circumstantele-acestor-atacuri/",
-   "source": "Cotidianul",
-   "published": "2026-12-18T14:00:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2026/10/original_whatsapp_image_2026-09-01_at_17.56.05.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zMVEBT_qH4N1IDPlvHhL4Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/bolojan-dupa-atacurile-cu-drone-asupra-navelor-comerciale-din-marea-neagra-romania-trebuie-sa-ia-masuri-ferme/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a7c38dcb39ed",
-   "lang": "en",
-   "title": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria",
-   "titles": {
-    "en": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGJ1SW14TUZ3YmVRcVYxV2VTc0J6aG9tNmR4MTNIeEZhdjZNUVlsWTNKWHZxMmx2Z05HSHlKRThFYXBIMzR6U2t6em8yekluT3l3c2JQUnktbFJZUld0eWlUUlpOdjhhMmVJZ1J1emctT1BtR3E5M0FkcjBDbWdsT3Q1XzdyVHNCWjQyclp2dUZOLTBaaUVzYllqNENZSHJNTlBOSVVYTnFacmtjRHUyNXBlZHNEcjQx?oc=5",
-   "source": "EUalive",
-   "published": "2026-12-18T13:58:53Z",
-   "fetched": "2026-12-24T11:51:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]

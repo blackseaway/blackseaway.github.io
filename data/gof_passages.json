@@ -6178,6 +6178,15 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T13:07:11Z",
+   "dir": "in",
+   "mmsi": "255915916",
+   "imo": "9364588",
+   "name": "JANE",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

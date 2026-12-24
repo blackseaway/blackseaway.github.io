@@ -4297,6 +4297,20 @@
    "lat": 59.5338,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273611740-20811",
+   "type": "COURSE_RU",
+   "t": "2026-12-24T13:07:47Z",
+   "mmsi": "273611740",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 30.214,
+   "lat": 59.8712,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
