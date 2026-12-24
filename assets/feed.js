@@ -20,7 +20,7 @@
     head.appendChild(el("meta", { name: "viewport", content: "width=device-width, initial-scale=1" }));
     head.appendChild(el("meta", { name: "robots", content: "noindex" }));
     head.appendChild(el("title", null, txt(ch, "title") + " · RSS"));
-    head.appendChild(el("link", { rel: "icon", href: "/assets/favicon.png" }));
+    head.appendChild(el("link", { rel: "icon", href: "/assets/favicon.png?v=2" }));
     head.appendChild(el("link", { rel: "stylesheet", href: "/assets/feed-page.css" }));
     var header = el("header"), hw = el("div", { "class": "wrap" });
     hw.appendChild(el("h1", null, txt(ch, "title")));
