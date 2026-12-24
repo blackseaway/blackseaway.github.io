@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:48:14Z",
+ "updated": "2026-12-24T06:00:16Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -957,6 +957,30 @@
     "burgas"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "299d38736d23",
+   "lang": "ro",
+   "title": "UE caută sprijinul Chinei pentru relansarea navigației comerciale în Marea Neagră",
+   "titles": {
+    "ro": "UE caută sprijinul Chinei pentru relansarea navigației comerciale în Marea Neagră"
+   },
+   "summary": "Uniunea Europeană și China au discutat despre modalități de protejare a navigației comerciale în Marea Neagră, în contextul în care atacurile asupra navelor civile au perturbat grav comerțul regional, ...",
+   "url": "https://ziare.com/razboi-ucraina/uniunea-europeana-china-marea-neagra-atcuri-rusia-2055201",
+   "source": "Ziare.com",
+   "published": "2026-12-22T12:48:00Z",
+   "fetched": "2026-12-24T05:56:36Z",
+   "image": "https://s2.ziareromania.ro/?mmid=5cf5c56af0b68d2479",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.wqcaBA0FthVNU0K-eBEdlg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -2173,7 +2197,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Antena 3 CNN",
+     "url": "https://www.antena3.ro/externe/sua-reactioneaza-dupa-atacurile-asupra-navelor-din-apropiere-de-sulina-vom-continua-sa-aparam-fiecare-centimetru-de-teritoriu-aliat-815766.html"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -3130,6 +3159,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "811f724aec8c",
+   "lang": "ro",
+   "title": "Franța sprijină România în urma atacurilor rusești din Marea Neagră. Jean-Noël Barrot: „Este un act de gravitate extremă, care subminează suveranitatea și ...",
+   "titles": {
+    "ro": "Franța sprijină România în urma atacurilor rusești din Marea Neagră. Jean-Noël Barrot: „Este un act de gravitate extremă, care subminează suveranitatea și ..."
+   },
+   "summary": "Ministrul francez de Externe, Jean-Noël Barrot, a anunțat că Franța este pregătită să răspundă unei eventuale solicitări de sprijin din partea României ...",
+   "url": "https://alephnews.ro/guvern/franta-sprijina-romania-in-urma-atacurilor-rusesti-din-marea-neagra-jean-noel-barrot-este-un-act-de-gravitate-extrema-care-submineaza-suveranitatea-si-integritatea-teritoriala-a-unui-stat/",
+   "source": "Aleph News",
+   "published": "2026-12-21T03:32:00Z",
+   "fetched": "2026-12-24T05:56:36Z",
+   "image": "https://media.alephnews.ro/2026/12/barrot_un_20260427_c.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yQJ_2giu193v_oWfOwN08A&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -7328,6 +7380,42 @@
    "img_checked": true
   },
   {
+   "id": "d8fe9fed0da3",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-19T06:47:53Z",
+   "fetched": "2026-12-24T05:56:36Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
+    },
+    {
+     "source": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -10257,6 +10345,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-24T05:56:36Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10787,135 +10899,6 @@
    "fallback_image": "",
    "topics": [
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a7c38dcb39ed",
-   "lang": "en",
-   "title": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria",
-   "titles": {
-    "en": "After a pause, another strike near the Danube Delta brings the war closer to Romania and Bulgaria"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGJ1SW14TUZ3YmVRcVYxV2VTc0J6aG9tNmR4MTNIeEZhdjZNUVlsWTNKWHZxMmx2Z05HSHlKRThFYXBIMzR6U2t6em8yekluT3l3c2JQUnktbFJZUld0eWlUUlpOdjhhMmVJZ1J1emctT1BtR3E5M0FkcjBDbWdsT3Q1XzdyVHNCWjQyclp2dUZOLTBaaUVzYllqNENZSHJNTlBOSVVYTnFacmtjRHUyNXBlZHNEcjQx?oc=5",
-   "source": "EUalive",
-   "published": "2026-12-18T13:34:11Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "816611c29ac5",
-   "lang": "ro",
-   "title": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi",
-   "titles": {
-    "ro": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzRObzZlUnlKSjk5OUl0LV96RE90RjB0Q2ZIemZaNXVmTFJuNFhoMlJXOXJ6ZGJpMEdlczUxdTgyVDZhWnRVWV94engyeXJ5eGsxTFR0a1lCNV9fc2pCbU1qa3dSX3hENkdXZ2YycXVYZ3VuenUwVlFybm0xYjBkRWprQlNiZXAxbnV1OTF2NVF3Wl9kbnA5OHdoQUJQYTVtZUJBamRXaEdzbXk1eW5HcEIxZ2pPQkkwTGJMWTdQd05oX3hyZUJWOTBPS0xQTHZyMmVUcGVyT21aTFFOUTBuVXZoR1JUUUVfOXdNdGpNTmJjM1A3bURtMGdEeTd3ZnZ5eHE5M1RiNG9EQ3IzZmc?oc=5",
-   "source": "Financial Intelligence",
-   "published": "2026-12-18T13:23:49Z",
-   "fetched": "2026-12-22T19:54:56Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Stirile ProTV",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVpZUE9WYnJqLVN3Und2VzJOQTJkeklaZHBHNUxlRThPWFYwUU9jS0VjbUJLenFFYTJWYUhSQlZES2RLeWphSlI2SE93S2RuTVJtYXF2b2ljM2lURVU5MGE5NUE5a3piNnNveGtWSW1meldFYVdMMnZER0pqd1EtS0xJaHozaEhodVdLTklXX0hld0FKb09wMF80c1BHV1ZWU1gzZXMteHAxc1d4X0wyTjg1VTExLTl0YldpLTY3WGp4ejJoci1XdGlHcDl6N0dIZ3Z3WFk3ckVhSnh5cUZvS3B2ZHpqeE9ZZXFOaVdB?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "1054a1b689d7",
-   "lang": "en",
-   "title": "Drones attacked three merchant ships off the coast of Romania",
-   "titles": {
-    "en": "Drones attacked three merchant ships off the coast of Romania"
-   },
-   "summary": "On Friday, December 18, drones attacked three merchant ships in the Black Sea near the Romanian coast. A fire broke out on one of the ships; one crew member was injured, and the captain is missing.",
-   "url": "https://ua.news/en/war-vs-rf/droni-atakuvali-tri-torgovelni-sudna-poblizu-uzberezhzhia-rumuniyi",
-   "source": "UA.NEWS",
-   "published": "2026-12-18T13:23:00Z",
-   "fetched": "2026-12-19T09:42:54Z",
-   "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797665816-640.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.u33OIzg8EMObV80-YvxgZg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Social News XYZ",
-     "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/"
-    },
-    {
-     "source": "The Kyiv Independent",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbERPRlJiaV83dHA5ZW9XZTNYY1NRVlE2ZWRUSWJKdTFsUWtUZ0d6MzZkblo5S1MzSS1jQTJtU01HOGtRbTE4aTJBak5FN0ZRaDZCRGlaSlRqV3c1Z096WmJ0czVwMko3YkdwQXNBb0FCOWR4M3dKMHRicldfdkpqNV9IeS1LZw?oc=5"
-    },
-    {
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
-    },
-    {
-     "source": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4196973-drones-strike-three-ships-in-black-sea-off-romanian-coast.html"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/drones-strike-3-ships-off-001807269.html"
-    },
-    {
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0JKM3hoWlNtWDE1a3hUa0hZaU1lR1NQYVpuVXFWQko5Qm5kcEl0TWlFeGRuNnhoUUV2ZFRIY0xHX1N4akVvX21seWNuVFM5MDlIZUZvVGJwTlJIOFA2dlJTODByTklvZUU4bV9lTHZkZGh1RmVRek02QXl0RV9LSHExM1NuX1FWRzQybHdFbEJGY05reFhjWXRtWnoxSnhpWjAyd3NqaC1iaGlBMExwd1QxLU9Zc21OSFHSAb8BQVVfeXFMT0RCbG5FNHBPYUNkLUpVaHl6Tlc1WUFLZTg4QUhHajBDSFo2elhVMk0xOGRGNmNFTW8zb3Q5blpvUWR2RjYwQjMyeUVZc0NGNEZHOWxaOFQyNlFWTXlpQW1kOUFYSXhmTmJRLWk4cTFhdTZCbVpxX2dZaGxFdV9YUEtvU2FyUEhSMF9PNjdRVG91TmdOLUNYSG91UlRDdmxyUVRQZnA3Wi1YRXRDZTlRR1JKZm5ZUEhPOHVJQXFGQ0k?oc=5"
-    },
-    {
-     "source": "UNITED24 Media",
-     "url": "https://united24media.com/world/three-commercial-ships-hit-by-drones-near-natos-black-sea-coast-romania-scrambles-f-16s-25384"
-    },
-    {
-     "source": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "a3091934687b",
-   "lang": "bg",
-   "title": "Танкер пламна в Черно море, румънските власти изпратиха спасителен кораб ВИДЕО",
-   "titles": {
-    "bg": "Танкер пламна в Черно море, румънските власти изпратиха спасителен кораб ВИДЕО"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHJCSHdpT1VPVnRDQkRjUDRyMHl2TFllSHpoY1l1NW9fX0lZTHhkTGd4N1dFaFB3YlBhb0kyZjhjVTJuUm41UllWbFFCU1pxOF9adWtFNlRUTUJFRVdyTGtkeFZ1MWNLdHQ2NDZiYWNHQ3d2WnJRVnBiTl9MYkQta3loUkE1dWtIbXRyR2hZcTg?oc=5",
-   "source": "Glasnews.bg",
-   "published": "2026-12-18T13:20:00Z",
-   "fetched": "2026-12-18T13:41:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
    ],
    "places": [],
    "also": [],
