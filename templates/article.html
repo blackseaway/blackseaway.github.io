@@ -28,7 +28,7 @@
 }|tojson }}</script>
 {% endblock %}
 {% block content %}
-<article class="wrap article page-left">
+<article class="wrap article page-left{% if related %} with-side{% endif %}">
   <header>
     <div class="kicker"><a href="{{ url(lang ~ '/articles/') }}">{{ t.articles_title }}</a> · {{ post.date|date(lang) }} · {{ post.minutes }} {{ t.minutes_read }}</div>
     <h1 lang="{{ post.lang if v.untranslated else lang }}">{{ v.title }}</h1>
@@ -49,7 +49,10 @@
   {% if related %}
   <aside class="related">
     <h2 class="section-title">{{ t.more_from }}</h2>
-    <ul class="latest">{% for r in related %}{% set rv = r.versions[lang] %}<li><time>{{ r.date|date(lang) }}</time> <a href="{{ url(lang ~ '/articles/' ~ r.slug ~ '.html') }}">{{ rv.title }}</a></li>{% endfor %}</ul>
+    <ul class="related-list">{% for r in related %}{% set rv = r.versions[lang] %}{% set href = url(lang ~ '/articles/' ~ r.slug ~ '.html') %}
+      <li>{% if r.card_image %}<a class="thumb" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ url(r.card_image) if not r.card_image.startswith('http') else r.card_image }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
+        <div><time>{{ r.date|date(lang) }}</time><a href="{{ href }}" lang="{{ r.lang if rv.untranslated else lang }}">{{ rv.title }}</a></div></li>{% endfor %}
+    </ul>
   </aside>
   {% endif %}
 </article>

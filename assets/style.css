@@ -252,6 +252,17 @@ a.mail { color: var(--link); font-weight: 600; }
 .hero-img { width: 100%; margin: 8px 0 24px; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .related { margin-top: 36px; }
+.related-list { list-style: none; margin: 0; padding: 0; }
+.related-list li { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.35; font-weight: 600; }
+.related-list time { display: block; margin-bottom: 3px; font-size: 12px; font-weight: 700; color: var(--gold); }
+.related-list .thumb { flex: 0 0 108px; width: 108px; height: 60px; }
+.related-list .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* wide screens: other articles stand beside the text and stay in view */
+@media (min-width: 1080px) {
+  .article.with-side { display: grid; grid-template-columns: 680px 340px; justify-content: space-between; align-items: start; }
+  .with-side > * { grid-column: 1; min-width: 0; }
+  .with-side > .related { grid-column: 2; grid-row: 1 / span 5; position: sticky; top: 20px; margin-top: 4px; }
+}
 
 /* topics */
 .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 12px; }
