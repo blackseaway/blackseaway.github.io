@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:14:54Z",
+ "updated": "2026-12-24T08:21:39Z",
  "items": [
   {
    "id": "9ba2cb697505",
@@ -6601,24 +6601,34 @@
   {
    "id": "b21a3e8fe94a",
    "lang": "en",
-   "title": "Captain missing after drones strike three merchant ships in Black Sea",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
    "titles": {
-    "en": "Captain missing after drones strike three merchant ships in Black Sea"
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5",
-   "source": "Yahoo",
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
    "published": "2026-12-19T08:51:02Z",
    "fetched": "2026-12-24T08:10:44Z",
-   "image": "",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
-   "places": [],
-   "also": [],
-   "img_checked": true
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "a9e6fcc0e53a",
@@ -10303,6 +10313,30 @@
    "img_checked": true
   },
   {
+   "id": "ef596895df46",
+   "lang": "en",
+   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
+   "titles": {
+    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
+   },
+   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
+   "url": "https://www.europesays.com/3452888/",
+   "source": "europesays",
+   "published": "2026-12-18T15:40:00Z",
+   "fetched": "2026-12-24T08:17:59Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e636007422d8",
    "lang": "ro",
    "title": "Nava ORIS SOFI, sub pavilion Panama, ar fi fost lovită de o dronă lângă Sulina",
@@ -10858,30 +10892,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "816611c29ac5",
-   "lang": "ro",
-   "title": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi",
-   "titles": {
-    "ro": "Incendiu la bordul petrolierului ORIS SOFI, în apropiere de Bara Sulina; comandantul navei este dat dispărut, iar 13 membri ai echipajului sunt teferi"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzRObzZlUnlKSjk5OUl0LV96RE90RjB0Q2ZIemZaNXVmTFJuNFhoMlJXOXJ6ZGJpMEdlczUxdTgyVDZhWnRVWV94engyeXJ5eGsxTFR0a1lCNV9fc2pCbU1qa3dSX3hENkdXZ2YycXVYZ3VuenUwVlFybm0xYjBkRWprQlNiZXAxbnV1OTF2NVF3Wl9kbnA5OHdoQUJQYTVtZUJBamRXaEdzbXk1eW5HcEIxZ2pPQkkwTGJMWTdQd05oX3hyZUJWOTBPS0xQTHZyMmVUcGVyT21aTFFOUTBuVXZoR1JUUUVfOXdNdGpNTmJjM1A3bURtMGdEeTd3ZnZ5eHE5M1RiNG9EQ3IzZmc?oc=5",
-   "source": "Financial Intelligence",
-   "published": "2026-12-18T13:23:49Z",
-   "fetched": "2026-12-24T08:10:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
    "also": [],
    "img_checked": true
   }
