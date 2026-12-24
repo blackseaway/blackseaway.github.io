@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:52:01Z",
+ "updated": "2026-12-24T18:58:30Z",
  "items": [
   {
    "id": "6191b6f86a55",
@@ -91,6 +91,36 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8417fcd1d30f",
+   "lang": "ro",
+   "title": "Video - Patru drone autonome vor supraveghea Portul Constanța, la suprafață și sub apă. Pot patrula peste 30 de zile",
+   "titles": {
+    "ro": "Video - Patru drone autonome vor supraveghea Portul Constanța, la suprafață și sub apă. Pot patrula peste 30 de zile"
+   },
+   "summary": "Vezi cele mai noi știri video! Intră pe stirileprotv.ro și vezi ultimele știri în imagini, știri actuale din Romania și internaționale.",
+   "url": "https://stirileprotv.ro/video/play/patru-drone-autonome-vor-supraveghea-portul-constanta-la-suprafata-si-sub-apa-pot-patrula-peste-30-de-zile/",
+   "source": "Știrile PRO TV",
+   "published": "2026-12-24T01:42:00Z",
+   "fetched": "2026-12-24T18:54:26Z",
+   "image": "https://stirileprotv.ro/img/2026/12/24/173810/19drone_si_nava_turca-t7838.webp?fm=jpg&q=80&fit=crop&crop=768%2C432%2C0%2C0&w=1200",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xaG40xq5yTREhnIdQ9-Peg&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Știrile PRO TV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/patru-drone-autonome-vor-supraveghea-portul-constanta-la-suprafata-si-sub-apa-pot-patrula-peste-30-de-zile.html"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -4551,6 +4581,29 @@
    "img_checked": true
   },
   {
+   "id": "69d0acfd2aff",
+   "lang": "ro",
+   "title": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este...",
+   "titles": {
+    "ro": "Alertă în Marea Neagră! Trei nave, implicate în incidente în apropiere de Sulina. Un comandant este..."
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSG9jU3pVVUd6RXowUHpiYmdsQlMybzQ1YktVWHBwYzgtQ2xsMXNIVk8yVFBMMkZJcWcyTDlKVmNkeTVORzBhTWlUTUNRTUV3OUpoMUw1VW1aUE9ndmlkclJXal81LXUwR0pfaVl1LUZ1dWdVUDc3Z2pOWDZ0SHp4eHpTWWs4aFFDQUZLZnF1bjZ3Y2sxSGE1dlFKYW4yWmlpV0hjRHpXeWw1LXA1OHpoWDF5SnJnanJqSWdxNDBudlpHYlUyS096SmUxblFnUGRpNmfSAdcBQVVfeXFMUEsweVRTeWRLYnNrdk0yMFdZb2NoQkU2LWJBdlk1b3VtRTdycmVhRzJTSzI1N21LNk41Y1EtaFFRVmFDOFUya1dhNEdZeTZ1b0dudUc2NFVkZGdRZFFWcndxclloanBvZjZpbWZRSlN4em9LclF5dV91QTg1UmhwZHFsMUMtTGozaWV5cUQteXQtTzZDelMwTXZQM1kxWkM4WU5CQmtiejRLc0dqWGRtdVZiWVY4QlZIODcyV3lmendvN0JiczAwZDN4RDVkZTB4MlBuTEVqdG8?oc=5",
+   "source": "Kanal D Romania",
+   "published": "2026-12-20T08:09:28Z",
+   "fetched": "2026-12-24T18:54:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "12d01b139eae",
    "lang": "en",
    "title": "Test First, Insure Later: Protecting Black Sea Shipping​",
@@ -6881,6 +6934,28 @@
    "img_checked": true
   },
   {
+   "id": "b21a3e8fe94a",
+   "lang": "en",
+   "title": "Captain missing after drones strike three merchant ships in Black Sea",
+   "titles": {
+    "en": "Captain missing after drones strike three merchant ships in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVl0aFpRaTBMUGlzeXpYeXpKOUFlTFVweVB0cFYzc3Q0MjZWQ0s5bFA5dTNCMHdmSjMtV0ZicjhKNkJRZGIwZUF6MzZVV1pkVzRJWGhxTmhOSm1TcXc2QzNDaWd1OUFsT2RQSVdtajlQNDN0MGFRMElSbENNZlhjd2JSM3Y3bzlhSXc?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-19T08:51:02Z",
+   "fetched": "2026-12-24T18:54:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
@@ -7634,38 +7709,6 @@
    "img_checked": true
   },
   {
-   "id": "d8fe9fed0da3",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-19T06:47:53Z",
-   "fetched": "2026-12-24T16:54:37Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNkotYTBfU2pKNVlHSTZBQkV2Y1VwNlo3TU5YRHk4cnBPdkRTLVZlQlRrM0tOS2R2bmhhZDNpMW81YjU5d1RRLUE3NXU0azJ1ZU1z?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": true
-  },
-  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -8038,6 +8081,10 @@
     {
      "source": "Operativ Məlumat Mərkəzi",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSEpaZ0ZxbHRYcmtpVzRaU1lPMFRFY2FBWW1UNUVYNmtEQVRVQVdzcEFsdnpYTWU3NEd6LVE0OHE2VDBJcmZOU1FLSjNvOWFmSzdkUkl3UWtMcEw4S2Q5V1lEWDJOV1ExX0VBU21KSjBLakRON0JTM0VTQXA3bTRrelh0RVBwZGk4LWpXRlJLZmpFd3g0LURkaS1teU1nNGZ4NnAtQUNkeUpiV0RwYmx3?oc=5"
+    },
+    {
+     "source": "operativmm",
+     "url": "https://operativmm.az/en/post/russia-accuses-ukraine-of-moving-military-cargo-through-black-sea-corridor/93134"
     }
    ],
    "img_tried": true,
@@ -8447,6 +8494,28 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "318222648dfc",
+   "lang": "en",
+   "title": "Sorghum Prices Steady in Black Sea, 19 Dec 2026: EUR 0.25/kg FCA",
+   "titles": {
+    "en": "Sorghum Prices Steady in Black Sea, 19 Dec 2026: EUR 0.25/kg FCA"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHBiNE52QVBtNGZJMXBYREJHX1ZpMGVqNEcxS2xkX2UxZEpqa3FOWExzWjRyUmcyN3ZFODVDYkRfNFIzX3g1RnoxQ2dpcWVLc1BROTBxU1p6eUs3el9oYjFocGRlQ3ZsT1JzaGR0dzVIOGt6aHB1S05OeVRXZXBCTDRnbEhiUEpRNkJrVTU3MW1YMEU?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-19T02:00:00Z",
+   "fetched": "2026-12-24T18:54:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -9723,6 +9792,48 @@
    "img_checked": true
   },
   {
+   "id": "8a7ddecb37e6",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T18:52:00Z",
+   "fetched": "2026-12-24T18:54:26Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BS1dCS2lvb29nSmVuYktEeGRBTXgtSmdqV2x2Y3NxaVd4ZkpUUDBWUTNjYXRQa05Xb0dLRlJmQXlEdm1xX1c2Y2lkQmZGUkw5WUgyd05mTWJaSTdKOHVkRHJhRTPSAXBBVV95cUxOQlBhUFppYXQ3U0UybHFiOGlKbWRJTGdsUWc2d1NNZ2VnVnpsaVZ2VmVMRGw1ejZqNllfWml5OEJrWDZhZi1BYmRBYk1CVEItdmI3eW9oU0IzczFOWm1wT0docDJTZHJwVjBROXVPeFh2?oc=5"
+    },
+    {
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUljWU1wY1IwajFvcUpRREJJN0dNM01qRGluYktkaG1qeWduNGJvUDc1bV9QaDhmU2dQbURmTEhOQVZUT1FRUGJHN2pCSnJHUWRyMUx4eEVYSk1Ob05QVG1aTU1QZnNaQWxtRDJoLVVHTkg4d0w2UDZycTdzQU5ZMUNjTkc4SjlUSEhweVRQNmszaGJiUGx6M180WjZmOWhJVnNGdzVnM0ViTTg?oc=5"
+    },
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    },
+    {
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0JKM3hoWlNtWDE1a3hUa0hZaU1lR1NQYVpuVXFWQko5Qm5kcEl0TWlFeGRuNnhoUUV2ZFRIY0xHX1N4akVvX21seWNuVFM5MDlIZUZvVGJwTlJIOFA2dlJTODByTklvZUU4bV9lTHZkZGh1RmVRek02QXl0RV9LSHExM1NuX1FWRzQybHdFbEJGY05reFhjWXRtWnoxSnhpWjAyd3NqaC1iaGlBMExwd1QxLU9Zc21OSFHSAb8BQVVfeXFMT0RCbG5FNHBPYUNkLUpVaHl6Tlc1WUFLZTg4QUhHajBDSFo2elhVMk0xOGRGNmNFTW8zb3Q5blpvUWR2RjYwQjMyeUVZc0NGNEZHOWxaOFQyNlFWTXlpQW1kOUFYSXhmTmJRLWk4cTFhdTZCbVpxX2dZaGxFdV9YUEtvU2FyUEhSMF9PNjdRVG91TmdOLUNYSG91UlRDdmxyUVRQZnA3Wi1YRXRDZTlRR1JKZm5ZUEhPOHVJQXFGQ0k?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "53f511701af4",
    "lang": "ro",
    "title": "Incidente grave în Marea Neagră: trei nave lovite de drone și încălcări ale spațiului aerian…",
@@ -10694,110 +10805,6 @@
      "url": "https://evz.ro/briefing-de-securitate-dupa-atacurile-din-marea-neagra-va-participa-si-nicusor-dan.html"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "23bed53a67fc",
-   "lang": "ro",
-   "title": "Peste 900 de controale în porturile Constanța, Agigea și Mangalia, pentru combaterea traficului ilegal de deșeuri! Bilanțul Gărzii de Mediu",
-   "titles": {
-    "ro": "Peste 900 de controale în porturile Constanța, Agigea și Mangalia, pentru combaterea traficului ilegal de deșeuri! Bilanțul Gărzii de Mediu"
-   },
-   "summary": "Garda Națională de Mediu – Comisariatul Județean Constanța a anunțat, sâmbătă, 19 decembrie 2026, că continuă acțiunile de verificare și monitorizare a transporturilor de deșeuri în porturile ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/peste-900-de-controale-in-porturile-constanta-agigea-si-mangalia-pentru-combaterea-traficului-ilegal-de-deseuri-bilantul-garzii-de-mediu-964694.html",
-   "source": "ziuaconstanta",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T08:23:13Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/19/Claudia%20M%C4%82NASE/gardademediu.jpg",
-   "fallback_image": "",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta",
-    "mangalia"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "70626b925bd8",
-   "lang": "en",
-   "title": "Analysis: Russia’s Black Sea War Threatens Romania, NATO and Ukraine’s Grain Exports",
-   "titles": {
-    "en": "Analysis: Russia’s Black Sea War Threatens Romania, NATO and Ukraine’s Grain Exports"
-   },
-   "summary": "Romania condemned a new wave of drone attacks on commercial vessels in the Black Sea on Friday, Dec. 18, warning that Russia’s ongoing aggression against ...",
-   "url": "https://www.europesays.com/3453423/",
-   "source": "europesays",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T09:42:54Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797657311.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.ZmPZBdYQjVemRVya4v_dyA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Kyiv Post",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "44211ac03b9f",
-   "lang": "en",
-   "title": "Condemnation of Russian drone attacks in the Black Sea",
-   "titles": {
-    "en": "Condemnation of Russian drone attacks in the Black Sea"
-   },
-   "summary": "I strongly condemn the reported Russian drone attacks targeting commercial vessels in Romania’s territorial waters. My thoughts are with all those affected, particularly the crews and their families.",
-   "url": "https://www.consilium.europa.eu/fi/european-council/president/x-posts/2026-12-19-135200/",
-   "source": "Consilium",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-21T13:07:35Z",
-   "image": "https://www.bing.com/th?id=ONUT.oGbrYe6iJzpJe8JZDp71BA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.oGbrYe6iJzpJe8JZDp71BA&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ef596895df46",
-   "lang": "en",
-   "title": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media",
-   "titles": {
-    "en": "EU Expands Shadow Fleet Crackdown Beyond Europe With Second Boarding This Month — UNITED24 Media"
-   },
-   "summary": "The European Union’s naval force boarded the oil tanker MD Miranda in the Gulf of Aden on December 16 over suspected links to Russia’s shadow fleet, marking ...",
-   "url": "https://www.europesays.com/3452888/",
-   "source": "europesays",
-   "published": "2026-12-18T15:40:00Z",
-   "fetched": "2026-12-24T16:54:37Z",
-   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797637273.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Uqv8XvmB887rs9FGuYDXzQ&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
