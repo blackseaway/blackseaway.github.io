@@ -4213,6 +4213,20 @@
    "lat": 59.5211,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "TIER_RED-273273150-20811",
+   "type": "TIER_RED",
+   "t": "2026-12-24T01:11:54Z",
+   "mmsi": "273273150",
+   "imo": "9280184",
+   "name": "EBRU",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.8226,
+   "lat": 60.2193,
+   "detail": "risk score rose to critical",
+   "alert": true
   }
  ]
 }

@@ -6002,6 +6002,15 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T01:11:29Z",
+   "dir": "in",
+   "mmsi": "248550000",
+   "imo": "9583550",
+   "name": "PERTH I",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
