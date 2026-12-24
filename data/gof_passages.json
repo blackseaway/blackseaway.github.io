@@ -6332,6 +6332,32 @@
    "name": "SGV-FLOT",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-24T22:53:55Z",
+   "dir": "out",
+   "mmsi": "258849000",
+   "imo": "9390991",
+   "name": "GOLFSTRAUM",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-24T22:53:57Z",
+   "dir": "out",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
