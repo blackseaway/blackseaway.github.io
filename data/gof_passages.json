@@ -6059,6 +6059,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T07:35:20Z",
+   "dir": "out",
+   "mmsi": "538012518",
+   "imo": "9309978",
+   "name": "CHARA",
+   "score": 0,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
