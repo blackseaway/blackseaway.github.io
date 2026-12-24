@@ -6112,6 +6112,15 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T08:57:27Z",
+   "dir": "in",
+   "mmsi": "636025892",
+   "imo": "9337004",
+   "name": "SPETSA",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
