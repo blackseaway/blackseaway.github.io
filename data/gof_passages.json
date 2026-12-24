@@ -6165,6 +6165,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-24T11:55:57Z",
+   "dir": "out",
+   "mmsi": "273393560",
+   "imo": "9838199",
+   "name": "TAMARA",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
