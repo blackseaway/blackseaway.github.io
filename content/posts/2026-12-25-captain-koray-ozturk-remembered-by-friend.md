@@ -3,7 +3,7 @@ title: "\"We waited until morning for good news\": a fellow captain on the death
 date: 2026-12-25
 summary: "Exclusive. A kiwi sapling, a little soup shared between friends, maths contests and studying until morning. Captain Harun Akbaş, who went to school with Koray Öztürk, the master of the Oris Sofi killed in a Russian drone attack off Romania, tells Black Sea Way who his friend was and how he wants the world to remember him."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-25-koray-ozturk-portrait.jpg
+image: assets/uploads/2026-12-25-koray-ozturk-uniform-cover.jpg
 kind: news
 pin_until: 2026-12-26
 draft: false
@@ -24,9 +24,9 @@ Harun Akbaş is a captain too. He chairs ORFADDER, the association of maritime s
 
 Koray and I met in high school. We went to the same school and were friends for many years. He was quiet, calm, successful and an idealist. He got on well with everyone, stayed away from quarrels and noise, and was respectful and modest. People loved him and felt at peace around him. He was someone you would hold up as an example.
 
-![Koray Öztürk as a young man in a white naval-style dress uniform and cap, standing on a lawn](/assets/uploads/2026-12-25-koray-ozturk-uniform.jpg)
+![Koray Öztürk in a white polo shirt at an outdoor table under a tree](/assets/uploads/2026-12-25-koray-ozturk-portrait.jpg)
 
-*Koray Öztürk in uniform. Photo published by the Menderes Ordulular association on Facebook.*
+*Koray Öztürk. Portrait published by Türkiye Gazetesi.*
 
 He chose the sea because he truly loved it. He was a thoughtful man who was happy when he could help the people around him.
 
@@ -96,4 +96,4 @@ Captain Koray's death, the family he left behind and his child, now without a fa
 
 **From Black Sea Way:** The funeral of Captain Koray Öztürk is on Friday, 25 December 2026, in his home district of Perşembe, in Turkey's Ordu province. The ceremony will be held in Perşembe Municipality Square (Perşembe Belediye Meydanı) after the midday prayer, [Ordu Yeni Dönem](https://www.orduyenidonem.com.tr/ordulu-kaptan-koray-ozturk-son-yolculuguna-ugurlanacak) reports. In Ordu the prayer time that day begins at [12:33 Turkish time](https://www.hukukihaber.net/ordu-persembe-namaz-vakitleri). He will be laid to rest in Perşembe, his cousin Kayhan Öztürk [said](https://www.orduyorum.com/ordulu-kaptana-bakanlik-sahip-cikmadi-kuzeni-disisleri-bakanligini-elestirdi). We offer our condolences to his family, his friends and his crew.
 
-*Captain Akbaş replied to Black Sea Way in writing, in Turkish, on 25 December 2026. We translated his answers, shortened them slightly and arranged them as a continuous story.*
+*Captain Akbaş replied to Black Sea Way in writing, in Turkish, on 25 December 2026. We translated his answers, shortened them slightly and arranged them as a continuous story. Main photo: Koray Öztürk in uniform, published by the Menderes Ordulular association on Facebook.*
