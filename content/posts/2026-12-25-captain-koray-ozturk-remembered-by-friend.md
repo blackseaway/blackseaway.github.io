@@ -56,6 +56,10 @@ Some friendships do not lose their value, however much time passes. One of my gr
 
 What stood out most in Koray was his calm. He was as disciplined as he was calm, and respectful, helpful and modest. He kept to himself, harmed no one and tried to be useful to those around him. I believe that is how he stays in the memory of everyone who knew him.
 
+![Koray Öztürk in a dark jacket, with a bay and moored boats behind him](/assets/uploads/2026-12-25-koray-ozturk-by-the-sea.jpg)
+
+*Koray Öztürk.*
+
 ## "The fears we voiced for years"
 
 Koray and I never spoke specifically about the dangers in the Black Sea. But at ORFADDER we raised them constantly, in our WhatsApp groups and at every meeting and seminar where we had the chance. We have talked about the threats to merchant ships and seafarers since the first days of the war, when drifting mines began to appear in the Black Sea.
