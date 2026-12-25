@@ -6402,6 +6402,19 @@
    "name": "ARUNA NAZIK",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-25T03:00:12Z",
+   "dir": "out",
+   "mmsi": "255806192",
+   "imo": "9327047",
+   "name": "AGNES ESSBERGER",
+   "score": 0,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
