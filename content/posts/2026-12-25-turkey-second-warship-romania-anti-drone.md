@@ -15,7 +15,7 @@ Romania asked for the ship directly, the officials said. The Turkish-made anti-d
 
 Turkey's defence ministry declined to comment, and Romania's did not respond to Bloomberg. As of 24 December neither government had publicly confirmed a new contract, [Atlas News reported](https://www.atlasnews.ro/romania-turcia-nava-militara-sisteme-antidrona/). The type of ship, its price and the delivery dates have not been disclosed.
 
-There had been earlier signs. In October the Turkish outlet 12punto, citing representatives of the state-owned builder ASFAT, wrote that Romania was in technical talks on another warship, according to [Profit.ro](https://www.profit.ro/bloomberg/romania-va-cumpara-a-doua-nava-de-lupta-din-turcia-23082793). On 3 December Romanian Foreign Minister Dan Neculăescu said Turkey would soon supply counter-drone equipment, [Turkish Minute reported](https://turkishminute.com/2026/12/24/turkey-to-supply-romania-with-second-warship-drone-defenses-report/).
+There had been earlier signs. In October the Turkish outlet 12punto, citing representatives of the state-owned builder ASFAT, wrote that Romania was in technical talks on another warship, according to [Profit.ro](https://www.profit.ro/bloomberg/romania-va-cumpara-a-doua-nava-de-lupta-din-turcia-23082793). On 3 December Romanian Foreign Minister Dan Neculaescu said Turkey would soon supply counter-drone equipment, [Turkish Minute reported](https://turkishminute.com/2026/12/24/turkey-to-supply-romania-with-second-warship-drone-defenses-report/).
 
 ## The first ship
 
