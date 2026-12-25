@@ -92,7 +92,13 @@ Moartea căpitanului Koray, familia pe care a lăsat-o în urmă și copilul lui
 
 ## Funeraliile
 
-**Din partea Black Sea Way:** Funeraliile căpitanului Koray Öztürk au loc vineri, 25 decembrie 2026, în districtul său natal, Perşembe, din provincia turcă Ordu. Ceremonia se va ține în piața primăriei din Perşembe (Perşembe Belediye Meydanı), după rugăciunea de la amiază, relatează [Ordu Yeni Dönem](https://www.orduyenidonem.com.tr/ordulu-kaptan-koray-ozturk-son-yolculuguna-ugurlanacak). În Ordu, rugăciunea începe în această zi la [ora 12:33, ora Turciei](https://www.hukukihaber.net/ordu-persembe-namaz-vakitleri). Va fi înmormântat la Perşembe, [a spus](https://www.orduyorum.com/ordulu-kaptana-bakanlik-sahip-cikmadi-kuzeni-disisleri-bakanligini-elestirdi) vărul său, Kayhan Öztürk.
+**Din partea Black Sea Way:** Căpitanul Koray Öztürk a fost înmormântat vineri, 25 decembrie 2026, în districtul său natal, Perşembe, din provincia turcă Ordu. Rugăciunea funerară a avut loc după rugăciunea de vineri, la Moscheea Centrală din Perşembe (Merkez Camii), iar căpitanul a fost înmormântat în cartierul İstanbulboğazı, relatează [Haber Denizde](https://www.haberdenizde.com/denizde-gundem/koray-kaptana-son-veda/), în [cimitirul familiei](https://www.orduyorum.com/geminin-kaptanini-gozyaslariyla-ugurladi). Familia, localnicii și oficialitățile locale au venit să își ia rămas-bun. Părinții lui se numesc Atike și Şenel. Lasă în urmă o soție și un copil.
+
+![Bărbați poartă un sicriu acoperit cu pânză verde printr-o mulțime îndoliată](/assets/uploads/2026-12-25-koray-ozturk-funeral.jpg)
+
+*Funeraliile căpitanului Koray Öztürk la Perşembe, 25 decembrie 2026. Foto: [Haber Denizde](https://www.haberdenizde.com/denizde-gundem/koray-kaptana-son-veda/).*
+
+Într-o înregistrare video de la înmormântare se aude o rugăciune: „Dăruiește-i fratelui nostru raiul. Dăruiește-le, Doamne, răbdare și tărie soției, copilului, fratelui, mamei, tatălui și rudelor apropiate pe care îi lasă în urmă.”
 
 Redacția Black Sea Way transmite sincere condoleanțe familiei căpitanului Koray Öztürk.
 

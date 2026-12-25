@@ -92,7 +92,13 @@ summary: "Ексклузивно. Фиданка киви, малко супа, 
 
 ## Погребението
 
-**От Black Sea Way:** Погребението на капитан Корай Йозтюрк е в петък, 25 декември 2026 г., в родния му район Першембе в турския вилает Орду. Церемонията ще се състои на площада пред общината в Першембе (Perşembe Belediye Meydanı) след обедната молитва, съобщава [Ordu Yeni Dönem](https://www.orduyenidonem.com.tr/ordulu-kaptan-koray-ozturk-son-yolculuguna-ugurlanacak). В Орду молитвата в този ден започва в [12:33 ч. турско време](https://www.hukukihaber.net/ordu-persembe-namaz-vakitleri). Капитанът ще бъде погребан в Першембе, [каза](https://www.orduyorum.com/ordulu-kaptana-bakanlik-sahip-cikmadi-kuzeni-disisleri-bakanligini-elestirdi) братовчед му Кайхан Йозтюрк.
+**От Black Sea Way:** Капитан Корай Йозтюрк беше погребан в петък, 25 декември 2026 г., в родния му район Першембе в турския вилает Орду. Заупокойната молитва беше отслужена след петъчната молитва в Централната джамия в Першембе (Merkez Camii), а капитанът беше погребан в квартал İstanbulboğazı, съобщава [Haber Denizde](https://www.haberdenizde.com/denizde-gundem/koray-kaptana-son-veda/), в [семейното гробище](https://www.orduyorum.com/geminin-kaptanini-gozyaslariyla-ugurladi). Близките му, местни жители и представители на властите дойдоха да се сбогуват с него. Родителите му се казват Атике и Шенел. Той остави съпруга и дете.
+
+![Мъже носят ковчег, покрит със зелен плат, сред множество опечалени](/assets/uploads/2026-12-25-koray-ozturk-funeral.jpg)
+
+*Погребението на капитан Корай Йозтюрк в Першембе, 25 декември 2026 г. Снимка: [Haber Denizde](https://www.haberdenizde.com/denizde-gundem/koray-kaptana-son-veda/).*
+
+Във видео от погребението се чува молитва: „Дари нашия брат с рая. Дари, Господи, търпение и сила на съпругата, детето, брата, майката, бащата и близките роднини, които остави.“
 
 Редакцията на Black Sea Way поднася искрените си съболезнования на семейството на капитан Корай Йозтюрк.
 
