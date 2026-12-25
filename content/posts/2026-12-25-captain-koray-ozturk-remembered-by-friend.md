@@ -98,6 +98,8 @@ Captain Koray's death, the family he left behind and his child, now without a fa
 
 ## Funeral
 
-**From Black Sea Way:** The funeral of Captain Koray Öztürk is on Friday, 25 December 2026, in his home district of Perşembe, in Turkey's Ordu province. The ceremony will be held in Perşembe Municipality Square (Perşembe Belediye Meydanı) after the midday prayer, [Ordu Yeni Dönem](https://www.orduyenidonem.com.tr/ordulu-kaptan-koray-ozturk-son-yolculuguna-ugurlanacak) reports. In Ordu the prayer time that day begins at [12:33 Turkish time](https://www.hukukihaber.net/ordu-persembe-namaz-vakitleri). He will be laid to rest in Perşembe, his cousin Kayhan Öztürk [said](https://www.orduyorum.com/ordulu-kaptana-bakanlik-sahip-cikmadi-kuzeni-disisleri-bakanligini-elestirdi). We offer our condolences to his family, his friends and his crew.
+**From Black Sea Way:** The funeral of Captain Koray Öztürk is on Friday, 25 December 2026, in his home district of Perşembe, in Turkey's Ordu province. The ceremony will be held in Perşembe Municipality Square (Perşembe Belediye Meydanı) after the midday prayer, [Ordu Yeni Dönem](https://www.orduyenidonem.com.tr/ordulu-kaptan-koray-ozturk-son-yolculuguna-ugurlanacak) reports. In Ordu the prayer time that day begins at [12:33 Turkish time](https://www.hukukihaber.net/ordu-persembe-namaz-vakitleri). He will be laid to rest in Perşembe, his cousin Kayhan Öztürk [said](https://www.orduyorum.com/ordulu-kaptana-bakanlik-sahip-cikmadi-kuzeni-disisleri-bakanligini-elestirdi).
+
+The Black Sea Way newsroom offers its sincere condolences to the family of Captain Koray Öztürk.
 
 *Captain Akbaş replied to Black Sea Way in writing, in Turkish, on 25 December 2026. We translated his answers, shortened them slightly and arranged them as a continuous story. Main photo: Koray Öztürk in uniform, published by the Menderes Ordulular association on Facebook.*
