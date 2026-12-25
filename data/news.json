@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:04:51Z",
+ "updated": "2026-12-25T05:47:02Z",
  "items": [
   {
    "id": "56fe106a912b",
@@ -22,6 +22,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "e8f166644bda",
+   "lang": "ro",
+   "title": "Portul Constanța, tot mai important pentru tranzitul și importul de ulei de floarea-soarelui din Ucraina",
+   "titles": {
+    "ro": "Portul Constanța, tot mai important pentru tranzitul și importul de ulei de floarea-soarelui din Ucraina"
+   },
+   "summary": "Volumele de tranzit și export ale uleiului de floarea-soarelui din Ucraina prin portul românesc Constanța au ajuns la aproximativ 106.100 de tone în ...",
+   "url": "https://www.g4media.ro/portul-constanta-tot-mai-important-pentru-tranzitul-si-importul-de-ulei-de-floarea-soarelui-din-ucraina.html",
+   "source": "G4Media.ro",
+   "published": "2026-12-24T16:00:00Z",
+   "fetched": "2026-12-25T05:42:51Z",
+   "image": "https://www.g4media.ro/wp-content/uploads/2026/05/ulei.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.2qG9MYgK-CwKqQN5Y9R3uw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -66,6 +90,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c222e01a774e",
+   "lang": "en",
+   "title": "Russian strikes curtail Ukrainian grain exports",
+   "titles": {
+    "en": "Russian strikes curtail Ukrainian grain exports"
+   },
+   "summary": "Kyiv is seeking new routes via the Danube, Europe and the Baltic after attacks on ports and ships restricted supplies to global markets ...",
+   "url": "https://fakti.bg/en/world/1114653-russian-strikes-curtail-ukrainian-grain-exports",
+   "source": "Fakti.bg",
+   "published": "2026-12-24T09:00:00Z",
+   "fetched": "2026-12-25T05:42:51Z",
+   "image": "https://www.bing.com/th?id=ONUT.sdGx9q-w51f9llso7D0HuQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.sdGx9q-w51f9llso7D0HuQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "grain",
+    "ports"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -5662,27 +5714,6 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZnU4NFdxMVpvMUsxTVhUbTFsSnQzcWNVeUg5MGRDT3dTSlNwV3ZwbjlSQXRJYjRrTTZDUEU3dktOUGVGT0Fac3FxSk1WaEN4Sl9DNWdUMDZUYU95SENpTVpMQ2ZJOHZWRmYzdU1DLUFNT0JjbHhIbm5NSWZHa1hMZUp4VENjNG9DaWZCSUJMTXdVQQ?oc=5",
-   "source": "gCaptain",
-   "published": "2026-12-19T17:05:06Z",
-   "fetched": "2026-12-24T19:49:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "8d768306eec2",
    "lang": "en",
    "title": "Türkiye, Romania, Bulgaria Widen Black Sea Mine Group to Guard Gas",
@@ -10825,29 +10856,6 @@
      "url": "https://www.bloombergtv.bg/a/2-novini/168470-rumaniya-obvini-ruski-dronove-ot-krim-za-udarite-po-korabi-v-cherno-more"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "7f380a0d9e85",
-   "lang": "ro",
-   "title": "Arhive petrolier Sulina",
-   "titles": {
-    "ro": "Arhive petrolier Sulina"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUeGhMMDNWRjRZZ29DUlNqWTAxS1BxWmhxeFJZNF9fQl9pV2tUY3dGUXNKUXc4N0dqeTlRa19pM3hqZ0wyc2wzd2EtckZOczNPd2dJ?oc=5",
-   "source": "Spotmedia.ro",
-   "published": "2026-12-18T16:07:00Z",
-   "fetched": "2026-12-22T04:57:20Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]
