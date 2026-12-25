@@ -5,7 +5,7 @@ summary: "A thermal clip released by Moscow on 20 December matches the outline o
 author: Black Sea Way OSINT Desk
 image: assets/uploads/2026-12-24-gma-sultan-superstructure-comparison.jpg
 kind: analysis
-pin_until: 2026-12-25
+pin_until: 2026-12-24
 draft: false
 ---
 A video released by Russia's Ministry of Defence appears to show a drone hitting the cargo ship GMA SULTAN, which was struck on 18 December in Romania's territorial sea off Sulina.
