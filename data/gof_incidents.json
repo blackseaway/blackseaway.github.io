@@ -4423,6 +4423,20 @@
    "lat": 59.9147,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273122040-20812",
+   "type": "COURSE_RU",
+   "t": "2026-12-25T13:01:06Z",
+   "mmsi": "273122040",
+   "imo": "9333785",
+   "name": "RODOLIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0378,
+   "lat": 59.9053,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
