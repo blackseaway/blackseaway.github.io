@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:47:02Z",
+ "updated": "2026-12-25T06:02:56Z",
  "items": [
   {
    "id": "56fe106a912b",
@@ -9291,6 +9291,28 @@
    "img_checked": true
   },
   {
+   "id": "88c8251014bb",
+   "lang": "en",
+   "title": "NATO allies deploy anti-drone equipment in Romania after Black Sea strikes",
+   "titles": {
+    "en": "NATO allies deploy anti-drone equipment in Romania after Black Sea strikes"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9TTXRKUDJhR0R5UTFMcUxOWGFrcm9qd1paT2h0b0VlS194MGlQaGlOSkJ4Q0R3dVZnc014QmR5Q2thY1NtRXpjdWR5cDlseXNhV242aFVxdjZVWC01R1o5RHZ3aUJtM2s4VEJLVUZIUzlRYWpBSlBCMURUWl9kVXF0Vmo?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-18T21:18:11Z",
+   "fetched": "2026-12-25T05:58:18Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "2fb4ed02918a",
    "lang": "ro",
    "title": "Video \"Ne-au lovit din spate\". Mărturiile marinarilor care au trăit coșmarul atacurilor cu drone din Marea Neagră",
@@ -10808,54 +10830,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bb8e1cce4d1a",
-   "lang": "bg",
-   "title": "site.btaДроновете, които удариха търговски кораби в Черно море вчера, са руски, заяви румънският ...",
-   "titles": {
-    "bg": "site.btaДроновете, които удариха търговски кораби в Черно море вчера, са руски, заяви румънският ..."
-   },
-   "summary": "Румънският президент Никушор Дан заяви днес, че дроновете, ударили търговски кораби в Черно море вчера, са руски, предаде Аджерпрес. Изявлението на румънския държавен глава идва, след като вчера общо ...",
-   "url": "https://www.bta.bg/bg/news/balkans/1270859-dronovete-koito-udariha-targovski-korabi-v-cherno-more-vchera-sa-ruski-zayavi",
-   "source": "БТА",
-   "published": "2026-12-18T16:07:00Z",
-   "fetched": "2026-12-19T12:52:42Z",
-   "image": "https://cache1.24chasa.bg/Images/Cache/223/IMAGE_24133223_0_0.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.H2iDLua91rV6lwd-2PPB7A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "24 Часа",
-     "url": "https://www.24chasa.bg/mezhdunarodni/article/24133221"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWJMeWdqM1czaTBXeThRbjlES0luTDZKS2p0a2RxZUp4a09FUjZvVmJtVV9PN2ZIMHR2UEVTS3NJTU9qeC14aFY4M2Q4aFlsdDNJU3NDR3lxV0lkNkhKQjZTYVdkNHhiYTNPVm51R24telhFeXMzcTJFV2MzaUI4T3B5SHpzdnhnVnU1aWtsOHJxNTFETk41cHY1MnVRMWlJVGtmQWhLVWRudWZvNUhNQzVfMWZmU0lqdUpFbw?oc=5"
-    },
-    {
-     "source": "Dnes.dir.bg",
-     "url": "https://dnes.dir.bg/svyat/rumanskiyat-prezident-dronovete-udarili-targovski-korabi-v-cherno-more-vchera-sa-ruski"
-    },
-    {
-     "source": "bTV Новините",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUpJajFwZFNfc2MzZi0xQ005UE5EWGtHZS1sa0ZKOTlQTzd0VGQwc19IdEliUnNpS3BOTjM0dU9oek5YbHBPYVdmOWRvbGF2bGdYcENVaHVHVU9Qb2t4UkRPSV9xWWJ6bENVY2x4OXdKXzdKQkJfMkxMUV96OWJydWpFS1VNUTV0MGlBY1hUTzA1SkxUYnluSTZMQ28tN0xqTjQyN2Q4NnBpcjVWdEVNWVhUNDJzOGhJVUE?oc=5"
-    },
-    {
-     "source": "darik",
-     "url": "https://darik.bg/dronovete-koito-udariha-targovski-korabi-v-cherno-more-vchera-sa-ruski-zaavi-rumanskiat-prezident-nikushor-dan~556577.html"
-    },
-    {
-     "source": "Bloomberg TV Bulgaria",
-     "url": "https://www.bloombergtv.bg/a/2-novini/168470-rumaniya-obvini-ruski-dronove-ot-krim-za-udarite-po-korabi-v-cherno-more"
-    }
-   ],
    "img_checked": true
   }
  ]
