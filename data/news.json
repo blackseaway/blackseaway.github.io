@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-25T06:02:56Z",
+ "updated": "2026-12-25T07:16:36Z",
  "items": [
+  {
+   "id": "97202e939b6c",
+   "lang": "en",
+   "title": "India condemns attack on vessel in Black Sea; three Indian crew members safe",
+   "titles": {
+    "en": "India condemns attack on vessel in Black Sea; three Indian crew members safe"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHRzR01SNzNRWkh1U1R5Vlh3NlFEeDhHcGdjYmRQN3hXRjh4V2lPMVNKZzBrWTdrYlVKNGZ0QXpOSEdQS3FRZ1QyZ2R5a19yZkpMWDlTVkFUT2NaRDNYdXRHYnNiR0FtX2ZvdTcyVjRUS3pST1dmdF9iY0lvdGI3MWNKX1VDZm80YWxRclh3UWtBeENoOU03YUwzMnUxMEJUQlpn?oc=5",
+   "source": "DD News",
+   "published": "2026-12-25T04:58:21Z",
+   "fetched": "2026-12-25T07:12:58Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "56fe106a912b",
    "lang": "en",
@@ -6907,6 +6930,37 @@
    "img_checked": true
   },
   {
+   "id": "9cb7dd4ab10b",
+   "lang": "bg",
+   "title": "Румъния обвини руски дронове от Крим за ударите по кораби в Черно море",
+   "titles": {
+    "bg": "Румъния обвини руски дронове от Крим за ударите по кораби в Черно море"
+   },
+   "summary": "Обвинение за ударите: Румънският президент заяви, че дроновете, поразили три търговски кораба в румънски териториални води, са изстреляни от Русия от Кримския полуостров. Нов инцидент с дрон: В събота ...",
+   "url": "https://www.bloombergtv.bg/a/2-novini/168470-rumaniya-obvini-ruski-dronove-ot-krim-za-udarite-po-korabi-v-cherno-more",
+   "source": "Bloomberg TV Bulgaria",
+   "published": "2026-12-19T10:27:00Z",
+   "fetched": "2026-12-25T07:12:58Z",
+   "image": "https://www.bloombergtv.bg/media/files/resized/article/1280x720/358/0ba58e63b925366a718170b9912b3358-479567754.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4Q8PlQTFs5c2e6IXwXCKeA&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnJXTUpsODVSd3V0Y0JYTEc3OW1FeVFucFBoU1BZVFpzXzFudEdyU2RoaEVYZzRFSVUyZ214djFzR3hZdU42N3E0UVpwQldhamV5SzBPTlhZMEZIYXpfUjhUQVZlci1Mc3BRRFVjY2hrUnBLNnE4bm5jQ1dabTF5cDdGdThRMEJWYnQwbWxUbHphQkdDNmlSMEtoWDNkUFBkRzZlQVpZWWMwMWhCQkoxdzhlUGJOR0RFd01LZzduTERpVDk5dUEw?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ab23d4b86873",
    "lang": "ro",
    "title": "Bolojan, după ce trei nave au fost lovite în Marea Neagră: „Autoritățile trebuie să clarifice cu celeritate circumstanțele atacurilor”",
@@ -10782,53 +10836,6 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT1JoZ0lZQWVocUNMU2xYOHpFTmpiXzhMeXlIb29uSzlLNTBYVGpreXJxeWtVQ00yN1h6bFNBQXh0N0UtMTFIdW5FTUlUTUttajNsYWMtdE9FWUxhRFpLcTNscTZLV3VqMmNpSDVCcDhNT1JKOVJuTDBmTmpDNnd0ZTJyWFZxU3RaNHMyRU85YllaVnpuNGExUUFUZk5IZG5GLU5pTDRCcWE0c0U1cUpyYXg3REp5Z2M4bzUySkR5b1lDaXRoaUMwUGp3bFNEN0xoeDlJTDNBVkI?oc=5"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "99146f8815a4",
-   "lang": "en",
-   "title": "Russia accuses Ukraine of Black Sea escalation",
-   "titles": {
-    "en": "Russia accuses Ukraine of Black Sea escalation"
-   },
-   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black ​Sea, saying it was using a corridor meant for grain shipments to transport military cargoes.",
-   "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
-   "source": "Reuters",
-   "published": "2026-12-18T16:21:00Z",
-   "fetched": "2026-12-25T05:00:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3df897e68677",
-   "lang": "ro",
-   "title": "Sindicatul Liber al Navigatorilor: 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone / Câte incidente au avut loc în apele teritoriale ...",
-   "titles": {
-    "ro": "Sindicatul Liber al Navigatorilor: 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone / Câte incidente au avut loc în apele teritoriale ..."
-   },
-   "summary": "Sindicatul Liber al Navigatorilor (SLN) a anunţat că 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone. 19 dintre aceste incidente au avut loc în zona economică exclu ...",
-   "url": "https://www.news.ro/eveniment/sindicatul-liber-navigatorilor-32-nave-au-avariate-acest-an-marea-neagra-urma-atacurilor-drone-cate-incidente-au-avut-loc-apele-teritoriale-romanesti-zona-economica-exclusiva-imediata-apropiere-1922400819242026121423069565",
-   "source": "News.ro",
-   "published": "2026-12-18T16:09:00Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "https://i0.1616.ro/media/2/2701/33631/23069565/2/arsvom.jpg?width=640",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-K4-NsEcFYEQDR0FdyYuOw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
