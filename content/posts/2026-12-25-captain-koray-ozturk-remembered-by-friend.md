@@ -5,6 +5,7 @@ summary: "A kiwi sapling, a little soup shared between friends, maths contests a
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-koray-ozturk-portrait.jpg
 kind: news
+pin_until: 2026-12-26
 draft: false
 ---
 > I hope Koray's name stays as a lump in the throat of those who decide on war, those who give the orders to attack and those who stay silent about all of it, and as a wound on their conscience that never closes. I hope this pain stirs the conscience of humanity, so that other children do not lose their fathers, other families do not suffer the same grief, and this war ends as soon as possible.
