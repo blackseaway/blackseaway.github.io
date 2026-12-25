@@ -4437,6 +4437,48 @@
    "lat": 59.9053,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273350220-1798226503",
+   "type": "ENTRY_RED",
+   "t": "2026-12-25T19:23:19Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.054,
+   "lat": 59.6572,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273350220-20812",
+   "type": "COURSE_RU",
+   "t": "2026-12-25T19:23:19Z",
+   "mmsi": "273350220",
+   "imo": "8414477",
+   "name": "FLANDRIA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.054,
+   "lat": 59.6572,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352004616-20812",
+   "type": "COURSE_RU",
+   "t": "2026-12-25T19:23:19Z",
+   "mmsi": "352004616",
+   "imo": "9399480",
+   "name": "LLEVANT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2461,
+   "lat": 59.9293,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }
