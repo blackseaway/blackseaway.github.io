@@ -1,0 +1,88 @@
+---
+title: "Finland shot down a Russian Kh-101 missile, Stubb says. What we know about the weapon"
+date: 2026-12-25
+summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. Finland has so far found no reason to believe it was aimed at the country. The investigation continues. We explain what a Kh-101 is and how Russia uses it against Ukraine."
+author: Black Sea Way newsroom
+image: assets/uploads/2026-12-25-kh-101-illustrative-cover.jpg
+kind: news
+draft: false
+---
+*Illustrative photo: Russian ground crew prepare a Kh-101 cruise missile for loading onto an aircraft. This is not the missile shot down over Finland.*
+
+The object that a Finnish fighter jet shot down on 23 December was "highly likely a Russian KH-101 cruise missile, and it contained explosives", President **Alexander Stubb** said on Friday, 25 December ([AFP via Kyiv Post](https://www.kyivpost.com/post/93947)).
+
+Finland has no grounds so far to consider it an attack. "We have no reason to believe that this was a deliberate directed act against Finland," Stubb said, adding: "at least not so far". He said the country faces no direct military threat, but called the incident "very serious and exceptional". The investigation is still under way.
+
+Stubb spoke at a press conference with Prime Minister **Petteri Orpo**, after an extraordinary meeting of the president and the government's foreign and security policy committee. The [official statement](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) also describes the object as very probably a Kh-101, a missile launched from an aircraft.
+
+## Half an hour in Finnish airspace
+
+The missile crossed the border from the southeast at about 11:18 on Wednesday, and two F/A-18 Hornets followed it. Air Force commander Major General Timo Herranen gave the order to fire at 11:43, and about ten minutes later a radar-guided missile brought it down ([Yle](https://yle.fi/a/74-20264001)). It fell in the Havukkamäki area of Pyhäjärvi, Northern Ostrobothnia. No one was hurt. Police found the wreckage early on 24 December ([Black Sea Way](/en/articles/finland-shoots-down-unidentified-object-havukkamaki.html)).
+
+One reason for shooting it down was a Defence Forces explosives depot at Haapajärvi, a few tens of kilometres away. Stubb warned against drawing conclusions from that, saying it was only one factor ([Lapin Kansa](https://www.lapinkansa.fi/presidentti-stubb-pyhajarvella-ammuttiin-alas-erit/13825937)).
+
+![Map: Havukkamäki in Finland, where the object was shot down at 11:53 on 23 December](/assets/uploads/2026-12-23-finland-havukkamaki-shootdown-map.jpg)
+
+## Where it came from
+
+The Finnish authorities have not said where the missile was launched, what its target was, or why it entered Finland. Before Friday's announcement, some Finnish reports had suggested that the object might be Ukrainian ([Yle](https://yle.fi/a/74-20263911)).
+
+It came down while Russia was carrying out a large attack on Ukraine. Ukraine's Air Force counted 36 Kh-101 missiles launched against the country between the evening of 22 December and 14:00 on 23 December, and said it had stopped 33 of them ([LB.ua](https://lb.ua/society/2026/12/23/790494_sili_ppo_zbili_33_rosiyski.html)). We found no official statement linking the missile in Finland to that attack.
+
+It would not be the first time the weapon has reached a NATO country. Three Kh-101 missiles fell in Poland on 20 November 2026, according to Polish prosecutors ([Militarnyi](https://militarnyi.com/en/news/three-kh-101-missiles-enter-poland-on-november-20-country-calls-for-stronger-nato-air-defenses/)).
+
+Stubb said the risk of unintended escalation is real ([Ilkka-Pohjalainen](https://www.ilkkapohjalainen.fi/keskiviikkona-pyhajarvella-ammuttiin-alas-erittain/13825993)). Orpo said Russia's war "is leading to reckless and dangerous situations like this" ([AFP via Kyiv Post](https://www.kyivpost.com/post/93947)).
+
+## NATO and Moscow
+
+Stubb said he had been in contact with allies and NATO Secretary General Mark Rutte, and would continue to address the matter with them. We have not found a separate NATO statement on Friday's findings.
+
+The Finnish Border Guard, which is investigating a suspected territorial violation, has contacted the Russian authorities. By the time of the press conference no reply had come ([Lapin Kansa](https://www.lapinkansa.fi/presidentti-stubb-pyhajarvella-ammuttiin-alas-erit/13825937)).
+
+On 24 December, before Finland named the missile, Kremlin spokesman Dmitry Peskov said the object could have come from anywhere and that Moscow would not comment until the investigation was complete ([Daily Northern, citing Yle](https://www.dailynorthern.com/43316/kremlin-says-downed-object-in-finland-could-have-come-from-anywhere/)). We have not found a Russian response to Friday's announcement.
+
+## What is a Kh-101
+
+The Kh-101 is a Russian long-range cruise missile. It has a jet engine, short wings and no pilot, and flies to a target on the ground that is set in advance. It entered service in 2012. These figures come from the [CSIS Missile Threat](https://missilethreat.csis.org/missile/kh-101-kh-102) database unless stated otherwise.
+
+- **Launch:** from aircraft in flight. In the war against Ukraine it is fired by Tu-95MS and Tu-160 strategic bombers.
+- **Size:** 7.45 metres long, 2.3–2.4 tonnes at launch.
+- **Range:** 2,500–2,800 km. Russia's defence ministry has claimed up to 4,500 km, which is unconfirmed.
+- **Warhead:** 450 kg, conventional. A separate version, the Kh-102, carries a nuclear warhead. Finland has said only that the missile it shot down contained explosives.
+- **Guidance:** inertial and satellite navigation, plus a system that compares the ground below with stored images.
+
+![Illustrative photo: a downed Kh-101 cruise missile in a field in Ukraine's Vinnytsia region](/assets/uploads/2026-12-25-kh-101-downed-in-field-illustrative.jpg)
+
+*Illustrative photo: a Kh-101 cruise missile shot down over Ukraine's Vinnytsia region on 26 January 2023. This is not the missile shot down over Finland. Photo: [Ukrainian Air Force](https://www.rbc.ua/rus/news/povitryani-sili-pokazali-foto-zbitoyi-rosiyskoyi-1675017199.html).*
+
+## A heavier warhead, a shorter range
+
+Russia has changed the missile during the war. A version with two warheads appeared in 2024. Ukrainian military bloggers put their combined weight at about 800 kg, and Britain's defence ministry assessed that the second warhead had probably cut the range by half ([The War Zone](https://www.twz.com/air/russia-now-firing-kh-101-cruise-missiles-modified-with-two-warheads-at-ukraine)). Finland has not said which version crossed its border.
+
+## Why it is hard to stop
+
+On its attack run the missile can fly just 30–60 metres above the ground, which keeps it below the view of many radars, and its body uses radar-absorbing material (CSIS). Ukraine's defence ministry says newer versions also carry a radar jammer and decoy flares.
+
+It can still be shot down. The ministry says Ukraine intercepted about 88% of the Kh-101 and older Kh-55 and Kh-555 missiles launched between the start of 2026 and May ([Ukrainian Ministry of Defence](https://mod.gov.ua/en/news/russia-modified-kh-101-missiles-four-times-to-strengthen-its-aerial-terror-campaign-ukraine-still-intercepts-88)). This is the ministry's own figure.
+
+Russia makes 40–50 of them a month, according to a Ukrainian officer quoted by the General Staff in June ([Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/06/13/8039173/)).
+
+## What it does when it gets through
+
+On 8 July 2024 a missile hit the Okhmatdyt children's hospital in Kyiv. Two people were killed there and 32 injured, Ukraine's interior minister said when the rescue work ended ([LIGA](https://news.liga.net/ua/politics/news/v-okhmadyti-zavershyly-avariino-riatuvalni-roboty-zahynulo-dvoie-liudei-32-poraneni)). Bellingcat compared video of the strike with a 3D model and studied photos of the debris, and concluded that the evidence pointed to a Russian Kh-101 ([Bellingcat](https://www.bellingcat.com/news/2024/07/09/russian-missile-identified-in-kyiv-childrens-hospital-attack)).
+
+![Four video stills of a missile falling over Kyiv on 8 July 2024](/assets/uploads/2026-12-25-okhmatdyt-kh-101-video-stills.jpg)
+
+*Kyiv, 8 July 2024: the missile moments before it hit the Okhmatdyt children's hospital. Stills from a video posted on the Telegram channel [Tsaplienko](https://t.me/Tsaplienko/56581), via Bellingcat.*
+
+![Rescuers and rubble outside the damaged Okhmatdyt children's hospital in Kyiv](/assets/uploads/2026-12-25-okhmatdyt-aftermath.jpg)
+
+*Kyiv, 8 July 2024: rescuers at the Okhmatdyt children's hospital after the strike.*
+
+![Illustrative photo: a missile crater in a forest in Ukraine](/assets/uploads/2026-12-25-missile-crater-ukraine-illustrative.jpg)
+
+*Illustrative photo: a crater left by a Russian missile in Ukraine, not in Finland. The type of missile has not been confirmed. Photo: Reuters.*
+
+Read more: [Finland joins NATO's permanent air surveillance from 2027](/en/articles/finland-nato-permanent-air-surveillance-gulf-of-finland.html) · [Finland builds a counter-drone network along its Russian border](/en/articles/finland-border-guard-counter-drone-system.html)
+
+*All times are Finnish. Checked on 25 December 2026 at 14:10. This is a developing story.*
