@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:22:30Z",
+ "updated": "2026-12-25T20:26:08Z",
  "items": [
   {
    "id": "7a2b9ed72a8e",
@@ -116,6 +116,10 @@
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/actualitate/misiune-de-salvare-pe-mare-in-ziua-de-craciun-un-pacient-a-fost-evacuat-de-pe-o-nava-aflata-in-largul-portului-constanta-4094923"
+    },
+    {
+     "source": "Jurnalul",
+     "url": "https://jurnalul.ro/stiri/locale/evacuare-medicala-nava-portul-constanta-craciun-1053070.html"
     }
    ],
    "img_checked": true
@@ -6685,6 +6689,46 @@
    "img_checked": true
   },
   {
+   "id": "829a5c53a0e4",
+   "lang": "en",
+   "title": "Romania’s president blames Russia for drone strikes on ships in the Black Sea",
+   "titles": {
+    "en": "Romania’s president blames Russia for drone strikes on ships in the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGkzbGNXZFBReWtXd3oycE1FalByRFNCWmllQ0xnLUxSVnRET1BNV1VlTURyLUJOVGZucl9ybkZQTjJWZ19MbmNpUmg0LWs0OGRoNkJwdUd5Q1lUb3FqazJMZk1oUmdFOHZCSkYyT0NoNmduZm1BSXJJXzdjVk9SZ2FGeE5hd1BYQUdlV1NBRVRBYm9OdHQtQWZmZ3B1cjFLaFhNOXktRGRXVVdEb21oeDVTVWt6a0FYcGc?oc=5",
+   "source": "The Straits Times",
+   "published": "2026-12-19T13:16:00Z",
+   "fetched": "2026-12-25T20:22:06Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnM3VGo3bFFoSHRSZnNRd0RoS0lsUGdITFFPWlBJWUhJRk8xcTdGa0RJYWZHQmozTldQRUpsbmdnQUY0SURPQjNjb0ZrYzVGLXRLWGc1dUs5SnVHWTZ4NXlwVENqa2NhUDNYV2M3ODZQbUsyRVpURzBwRlNjanFreDRwNWpETWFTeFVlWkFvempYQkFHYWg5emtPRHhYdEszUUZ4QTJzb29JSVBwLXc4ZEhMSFhGOS1adU8xV1dYSXhGNXN3ZTZVTUJTUkRiYWFkX3JpaDVvVWhNdUHSAeIBQVVfeXFMT1Y4YmRmNTNQaElmYlFBTTBTTUhQZHB5RzNlVlNNbFl6VW5fNUpMNUlmREJQRzlKYWdUbFBLeVM2VGpmeVRmcW9YT0VmcU9QSHo3VDVaTldCTkc3SnE2UnVEc1lYdnh2R0ZfQlVEdkdNOFVqSnRFamJLd1p4ZDRYRl8xZ3BRaFlCMEkwOUstb0REWG1nS2pNYlh2QmlmdjFEcGR2UzF4UWw3TUJhNU5TVWpCeXVoWnZHalB3TXRBdjF6ejBDeVBCdGNTMWFzSmp4NWhKemRON0NKSzN0WHBSVmEtZw?oc=5"
+    },
+    {
+     "source": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHfSAbMBQVVfeXFMTzBRTTVBZWJQOUdzdmZDUDFwUWEtY3NBWUxwaHhsaFFXV0ZOU2xidnVIU2dSQ3lKTXJSaWRQQmROYlh4SlAwc1FIN1QySUMxRTc4bjhTb05JYkx4bm8tWFp6NEk5cHp6OHV4b1RyMWxxbnNrMDFPSzRNWExlOGI1WnNua292YUZnMlFrMzQ5WTNhajM4bm9pSFN1SmkweHNuc2NhLWJzVGRqcUFjRHFmWmN0SU0?oc=5"
+    },
+    {
+     "source": "WHTC",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjBBdms2Rk9tZnlOMldabVN1SGxza0FIbUhVekhUMjJvNGNHSDAxTGlNWXJBbjFvM3dfc0RjVGw0cXhtaTFqaVdpaWw4aU5JRmVjczE3ZWUwQjliOFFBanpZS3lTNjV0YjZvLTFRUWtYTzJGM0hKcUJibV8xdnRHc1dRbTViYjE3YXBPNlk5S3dSNzU5Q3NWSnR2NmtpaHFTbGk3VWlET1A?oc=5"
+    },
+    {
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMVNKMlkzWlpQLXlKdXFpS21lZWg4SE15dkpVQ2V4UnFCRUdCN1pvV2dsOUFIR0tlWkUzRlQ4QnRNTTJobnFmWTlCTVE1MlBTMlp0Q0ZQWFVBYlNBMFpJWEdUNzNfVzBzV3J4Zzh6Tlh1Tm5rdUZJWVpGbUhpS0w5SThwX0dZVXVpWTBqeGVzMllBbUhxLUxHZkc1MDlhZjUtQjB6WDRZWUx5VDhhNTI0NldISWhlUEk3b2xJTHYxQ3RCeG9neF85UktGSjBiQ1hwMmthVzlyemdIbUNXZDNqbWdBaw?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
    "id": "a69529198db5",
    "lang": "ro",
    "title": "Peste 30 de nave, avariate după atacurile cu drone din Marea Neagră într-un singur an. Șapte incidente, în apele teritoriale românești",
@@ -7114,19 +7158,18 @@
   {
    "id": "1bf4050103cb",
    "lang": "en",
-   "title": "Three Commercial Ships Hit by Drones Near NATO’s Black Sea Coast, Romania Scrambles F-16s",
+   "title": "Russian Drones Hit Three Ships in Romania’s Black Sea Waters",
    "titles": {
-    "en": "Three Commercial Ships Hit by Drones Near NATO’s Black Sea Coast, Romania Scrambles F-16s"
+    "en": "Russian Drones Hit Three Ships in Romania’s Black Sea Waters"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2pzaHNBcTd0cmtoRDlhNTBGYnVtdHpxemtqRVJJSkxNRmFNSkVaZUlpdkZyVGRsbHlZakp2YjRsSzJNdWhad3Z1bmxRTmtHVzRSODQwWmFyRTZ3WWltYllydGJSYWZMN1BBVmdnR1ZyVXJYTUNzbGMwNk1Bdkd0T0VKMlptbWJCR2ZvM204RmtnZ3J0VjNwQ1VoNTR1TlVxWnR1ekNKNURrUU9qUkV5di1OQ3V5SnVKSTJ2RDFyUktoYlE?oc=5",
-   "source": "UNITED24 Media",
+   "summary": "Three commercial vessels were struck by drones in Romania’s territorial waters on Friday, 18 December, while a drone exploded near a Romanian rescue vessel responding to an emergency call. The captain ...",
+   "url": "https://www.romaniajournal.ro/society-people/russian-drones-hit-three-ships-in-romanias-black-sea-waters/",
+   "source": "romaniajournal",
    "published": "2026-12-19T10:32:51Z",
    "fetched": "2026-12-25T19:18:15Z",
-   "image": "",
-   "fallback_image": "",
+   "image": "http://www.bing.com/th?id=ONUT.jwOz1jlgeUvgcCehnmPleQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.jwOz1jlgeUvgcCehnmPleQ&pid=News",
    "topics": [
-    "policy",
     "attacks",
     "shipping"
    ],
@@ -7143,9 +7186,18 @@
     {
      "source": "The Business Standard",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5SbUttQ1BQOTFXR1FkcWJScHQ0VlpnVjV3bFZ4cGQxRk83XzZfUm5CZzlOY3lwZGJoNXR0cEpiTG9RT05jVkh2TFItRE1XMzdlWnVjZDd5QkZsVERPVHI5eHQta29tdGhYV3lTb183UU9Pby15RDI2UFhJVlluMDl5YWUweGM4NkNScTRzNU9yR3p4MEpzTGFSSUN0ZEk1TVdsLWhUVGs4eDFJNWRfN0pDMmlOelJEYUE?oc=5"
+    },
+    {
+     "source": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2pzaHNBcTd0cmtoRDlhNTBGYnVtdHpxemtqRVJJSkxNRmFNSkVaZUlpdkZyVGRsbHlZakp2YjRsSzJNdWhad3Z1bmxRTmtHVzRSODQwWmFyRTZ3WWltYllydGJSYWZMN1BBVmdnR1ZyVXJYTUNzbGMwNk1Bdkd0T0VKMlptbWJCR2ZvM204RmtnZ3J0VjNwQ1VoNTR1TlVxWnR1ekNKNURrUU9qUkV5di1OQ3V5SnVKSTJ2RDFyUktoYlE?oc=5"
+    },
+    {
+     "source": "The Business Standard",
+     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
     }
    ],
-   "img_checked": true
+   "img_checked": true,
+   "img_tried": true
   },
   {
    "id": "9cb7dd4ab10b",
@@ -10806,38 +10858,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "93755c9f93dc",
-   "lang": "ro",
-   "title": "Peste 30 de nave au fost avariate după atacurile cu drone din Marea Neagră, iar 50 de marinari au murit sau sunt dispăruţi, anunță Sindicatul Liber al Navigatorilor",
-   "titles": {
-    "ro": "Peste 30 de nave au fost avariate după atacurile cu drone din Marea Neagră, iar 50 de marinari au murit sau sunt dispăruţi, anunță Sindicatul Liber al Navigatorilor"
-   },
-   "summary": "Sindicatul Liber al Navigatorilor a anunţat sâmbătă, 19 decembrie, că 32 de nave au fost avariate numai în acest an în Marea Neagră în urma atacurilor cu drone. De asemenea, în urma atacurilor din ult ...",
-   "url": "https://www.libertatea.ro/stiri/peste-30-de-nave-au-fost-avariate-dupa-atacurile-cu-drone-din-marea-neagra-iar-50-de-marinari-au-murit-sau-sunt-disparuti-anunta-sindicatul-liber-al-navigatorilor-swwqqcr",
-   "source": "Libertatea",
-   "published": "2026-12-18T17:47:00Z",
-   "fetched": "2026-12-19T14:40:50Z",
-   "image": "https://images.libertatea.ro/1/Dksk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hOWM0YjM4NjU4M2JiNzUxMWY4OTA4NmVjYWE5ODJlMy5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Z1RoSpcJXbDqPmWj9MOdUw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Evenimentul Zilei",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnVkTHp2UDhiRmoxdzhrVmRWNm5SdGpzVmdyM3ZBakhZNkZpTE5UME5qSE9EbU83NVJ2dmJtd1FONFotUzhUMkdoNE8wMTBkaVRxOUx2anBoRjB4elhVRW9STHI3Y2JPMVU4X0RENlItZTZXcFdZWmtRSVhocmsyMV9VXzhfSWJuU0tfU3p2RFl1YVZZY1JoQWZqYXhoc19hZzdjZmpuUS1JUQ?oc=5"
-    },
-    {
-     "source": "MediaFLUX.ro",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdy0yVVhRVkJaaE9UajhUU0pWV09HSHhLU25tU25TVVAzZWZHeW9sVXBNUWlyTDRrdnhUNkphaTA5THI0UDFvVzRKQnRjdTRITi1ETVdrWlcxRW81RGoyam4wT3FQN2VyUVBBcWxtMWFEYmkyZ2E1ZUw2SkgxMUV4Zm5oN3d1Q05hMkhoWU5HTU1UYW45YUk5VE5PM1gxQ2l3cHU2UGVRS3Itak9McmNkdzNRUndhRFVXYkpTZmctNm91Ynl5Ti12WllsaHRzRDhod0FicUNwQjlPam5XWHdCUEVaNA?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
