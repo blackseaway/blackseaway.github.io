@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:00:42Z",
+ "updated": "2026-12-25T04:02:20Z",
  "items": [
   {
    "id": "9bd8f7ec22a3",
@@ -144,6 +144,33 @@
      "url": "https://stirileprotv.ro/stiri/actualitate/patru-drone-autonome-vor-supraveghea-portul-constanta-la-suprafata-si-sub-apa-pot-patrula-peste-30-de-zile.html"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "43129c120499",
+   "lang": "en",
+   "title": "Grain Freight Rates from Danube Ports Decline in Ukraine",
+   "titles": {
+    "en": "Grain Freight Rates from Danube Ports Decline in Ukraine"
+   },
+   "summary": "Freight rates for grain transportation from Ukrainian Danube ports continue to decline amid a seasonal slowdown in business activity ahead of the Christmas and ...",
+   "url": "https://agronews.ua/en/news/grain-freight-rates-from-danube-ports-decline-in-ukraine/",
+   "source": "agronews",
+   "published": "2026-12-24T00:07:00Z",
+   "fetched": "2026-12-25T03:57:56Z",
+   "image": "https://agronews.ua/wp-content/uploads/2026/12/podeshevshav-frakht-zerna.webp",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain",
+    "ports",
+    "prices"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -8833,6 +8860,34 @@
    "img_checked": true
   },
   {
+   "id": "67a9e271ce67",
+   "lang": "ro",
+   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
+   "titles": {
+    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
+   },
+   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
+   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
+   "source": "Cotidianul",
+   "published": "2026-12-19T00:23:00Z",
+   "fetched": "2026-12-25T03:57:56Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Curs De Guvernare",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "6c455d8e95ed",
    "lang": "en",
    "title": "Drones strike 3 ships off Romania's Black Sea coast",
@@ -10782,66 +10837,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "99146f8815a4",
-   "lang": "en",
-   "title": "Russia accuses Ukraine of Black Sea escalation",
-   "titles": {
-    "en": "Russia accuses Ukraine of Black Sea escalation"
-   },
-   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black ​Sea, saying it was using a corridor meant for grain shipments to transport military cargoes.",
-   "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
-   "source": "Reuters",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T01:01:53Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f4689708a45c",
-   "lang": "en",
-   "title": "Ukraine-bound tanker attacked in Romanian territorial waters",
-   "titles": {
-    "en": "Ukraine-bound tanker attacked in Romanian territorial waters"
-   },
-   "summary": "The Panamanian-flagged chemical tanker Oris Sofi was likely attacked by a drone in Romania’s Black Sea territorial waters, Romanian news outlet DCNews reported on Dec. 18.",
-   "url": "https://english.nv.ua/nation/ukraine-bound-tanker-attacked-in-romania-s-waters-50669449.html",
-   "source": "The New Voice of Ukraine",
-   "published": "2026-12-18T16:00:00Z",
-   "fetched": "2026-12-19T01:01:53Z",
-   "image": "https://static.nv.ua/shared/system/Article/posters/003/424/118/original/05591f39e79bb69d9838bd80bfb3a3e1.png?q=85&stamp=20261219004203&f=webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.E8WtD753gNLxD_GCV7iQHQ&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
-    },
-    {
-     "source": "UA.NEWS",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2hJcHFTUFRDQ2Q2NmlfWVBxcENxTnlXdExjdjFhTEpQODRvZFQ5RGwwZFNlZGNYVDNVckdicjh1S2NDRF9IbFJXTElYZ3NrdEpWRzFDN29iMXQ0NW9YVVlDLVZHU2ZRTG5ZTWRiSU9BTC1rZnJxTmhFUURBM3RXOGNncENqT3JnY0JjTHl5czc0YlZyN3dFZkt1WXg?oc=5"
-    },
-    {
-     "source": "Цензор.НЕТ",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDZheVJ6ckRIakpNX1Z5d1JDQ3dhVGRFQ2FMZ2tpaDNwMmVUdnFCWGpCV1FfS3dlWTdGZE9rbXFkOFU5S2ZTZFQ5M1YxM0JUSFNPeEEtVDZTQi1iWHJ1ZjREeGtmYWFEcEdfc2VVNDh1WEFPY3lTN3ZaWDNQbXRCeC1EelpFeGpkNV9iaVppMld4MVlUbWRQV2FRN2l4MXdhMkNFVThNclpTc19RQ2xiRTBqeFFyOVhvUndRNG14VlVzUmptM3c?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

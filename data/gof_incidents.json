@@ -4381,6 +4381,20 @@
    "lat": 59.5289,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273263300-20812",
+   "type": "COURSE_RU",
+   "t": "2026-12-25T04:02:36Z",
+   "mmsi": "273263300",
+   "imo": "1065289",
+   "name": "LARUS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2397,
+   "lat": 59.9317,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

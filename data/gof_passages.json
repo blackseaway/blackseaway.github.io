@@ -6415,6 +6415,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-25T04:00:35Z",
+   "dir": "in",
+   "mmsi": "538002622",
+   "imo": "9283679",
+   "name": "RES COGITANS",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
