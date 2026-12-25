@@ -103,7 +103,7 @@ Black Sea Way cannot establish who is behind @dan_kuz2 without access to the acc
 
 Coastal residents who answer such ads should know that collecting and passing on information about ship movements, ports or military activity in an EU and NATO member state can carry serious criminal liability, whatever the recruiter calls the job.
 
-## Update, 25 December: the case goes to Constanța police
+## Update, 25 December: our questions forwarded to Constanța police
 
 The Romanian Coast Guard has told Black Sea Way that it forwarded our requests about the recruitment of people through Telegram to the Constanța County Police Inspectorate, for resolution within its competence. The reply, dated 24 December, does not answer our questions about the account and the ads, and does not say whether they are being checked.
 
