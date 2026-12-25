@@ -1,7 +1,7 @@
 ---
-title: "\"We waited until morning for good news\": a school friend on the death of Captain Koray Öztürk"
+title: "\"We waited until morning for good news\": a fellow captain on the death of his friend Koray Öztürk"
 date: 2026-12-25
-summary: "A kiwi sapling, a little soup shared between friends, maths contests and studying until morning. Captain Harun Akbaş, who went to school with Koray Öztürk, the master of the Oris Sofi killed in a Russian drone attack off Romania, tells Black Sea Way who his friend was and how he wants the world to remember him."
+summary: "Exclusive. A kiwi sapling, a little soup shared between friends, maths contests and studying until morning. Captain Harun Akbaş, who went to school with Koray Öztürk, the master of the Oris Sofi killed in a Russian drone attack off Romania, tells Black Sea Way who his friend was and how he wants the world to remember him."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-koray-ozturk-portrait.jpg
 kind: news
@@ -14,11 +14,11 @@ draft: false
 >
 > May my dear brother, and all our seafarers torn from life in their innocence, rest in heaven, and may their souls be at peace.
 >
-> **Captain Harun Akbaş, a school friend of Koray Öztürk**
+> **Captain Harun Akbaş, a school friend of Koray Öztürk, exclusively for Black Sea Way**
 
 Koray Öztürk, 42, was the master of the tanker Oris Sofi. On 18 December a Russian drone [hit his ship](/en/articles/tanker-oris-sofi-fire-sulina.html) while it was at anchor off Sulina, in Romania's territorial sea. Thirteen crew members were rescued. After a two-day search the captain [was found dead](/en/articles/oris-sofi-master-koray-ozturk-body-found.html). Romania's president, Nicușor Dan, said that the drones that hit ships there that day were "without doubt" [Russian and were launched from Crimea](/en/articles/nicusor-dan-russian-drones-crimea-sulina.html). Russia's Defence Ministry later boasted of strikes on other civilian ships with a video. In one part of it, Black Sea Way's OSINT team was able to confirm [a strike on a ship in Romania's territorial waters](/en/articles/russian-video-gma-sultan-strike-romanian-waters.html).
 
-Harun Akbaş is a captain too. He chairs ORFADDER, the association of maritime school graduates in Fatsa, in Turkey's Ordu province. This is his story of his friend, in his own words.
+Harun Akbaş is a captain too. He chairs ORFADDER, the association of maritime school graduates in Fatsa, in Turkey's Ordu province. He told the story of his friend exclusively to Black Sea Way. Here it is, in his own words.
 
 ## "People felt at peace around him"
 
