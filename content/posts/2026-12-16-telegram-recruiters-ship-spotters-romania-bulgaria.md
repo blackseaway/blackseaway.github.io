@@ -1,6 +1,7 @@
 ---
 title: "From the Danube Delta to Burgas: a Telegram recruiter seeks Russian-speaking ship spotters in Romania and Bulgaria"
 date: 2026-12-16
+updated: 2026-12-25
 summary: "The same Telegram account has placed ads in Russian-language groups in Bulgaria and Romania looking for people on the coast to watch ships, report incidents at sea and, ideally, own a camera with a telephoto lens. After readers called it espionage, the ad came back on 16 December rebranded as legal 'civil monitoring'."
 author: Black Sea Way OSINT Desk
 image: assets/uploads/2026-12-16-telegram-ship-spotters-cartoon.jpg
@@ -101,6 +102,10 @@ Black Sea Way cannot establish who is behind @dan_kuz2 without access to the acc
 - it recasts physical observation of ships as "open-source monitoring" after being called out.
 
 Coastal residents who answer such ads should know that collecting and passing on information about ship movements, ports or military activity in an EU and NATO member state can carry serious criminal liability, whatever the recruiter calls the job.
+
+## Update, 25 December: the case goes to Constanța police
+
+The Romanian Coast Guard has told Black Sea Way that it forwarded our requests about the recruitment of people through Telegram to the Constanța County Police Inspectorate, for resolution within its competence. The reply, dated 24 December, does not answer our questions about the account and the ads, and does not say whether they are being checked.
 
 *Black Sea Way checked all three ads and the replies under the first Bulgarian post on 16 December 2026. We did not contact the recruiter. Names of group members who commented have been left out.*
 
