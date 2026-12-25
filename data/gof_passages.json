@@ -6367,6 +6367,41 @@
    "name": "ALISA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-25T02:13:00Z",
+   "dir": "out",
+   "mmsi": "352004997",
+   "imo": "9292515",
+   "name": "PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-25T02:12:56Z",
+   "dir": "out",
+   "mmsi": "636020889",
+   "imo": "9412086",
+   "name": "ANIKITOS STAR",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-25T02:13:03Z",
+   "dir": "in",
+   "mmsi": "538010428",
+   "imo": "9583146",
+   "name": "ARUNA NAZIK",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

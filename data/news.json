@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:12:27Z",
+ "updated": "2026-12-25T02:12:54Z",
  "items": [
   {
    "id": "9bd8f7ec22a3",
@@ -8106,7 +8106,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "БТА",
+     "url": "https://www.bta.bg/bg/news/world/1270939-rumaniya-es-germaniya-i-frantsiya-obviniha-moskva-za-atakite-sreshtu-tri-targo"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -8803,34 +8808,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "67a9e271ce67",
-   "lang": "ro",
-   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
-   "titles": {
-    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
-   },
-   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
-   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
-   "source": "Cotidianul",
-   "published": "2026-12-19T00:23:00Z",
-   "fetched": "2026-12-24T17:47:51Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Curs De Guvernare",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10170,7 +10147,12 @@
    "places": [
     "danube"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziarul Financiar",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNDRtd1Boa1p6T3JWbzRLTlIxRmhVV1FkaWhfYmZpNUxocHJzQTNVYXpRWFdBU3hOVjJjdWwxOU8tUmhnR19nQmlrWFhrUktMc2doVXlpcGQtVmwtVlQ0SmJlaUlIcm1oUlZkczRlcHVyc3huTUlxWktMMU1pbDdzSHRLZjZQMDVpYTBJazBNVWkyaUVqWXJDaGZCRHFHTUJ1clp3VjdCNjNTaVVReUp4SlhwbnZKd3RiVGZpd0dBQXBMWEFnaHFoc25hWHk4Q3kwTXRwMk1POHhXbmFKWjJDOFZrRy04MzY2THZzZkZsN2VUN3hjVEdhU05NOGg1eERNOVVZeNIBhwJBVV95cUxOLVZKMDRiTUFTR2hVM2xwaGFSZzNaMThVYXZQUDRTclRMT0dDSkxqOEhmY1F4ZXh5amVxS3IwUWgxRHRYZklJNUU4Vk5sQ3lTT3F4eUNqX2RQYWtmSlRCU2FMeGlkY3BnUVdZZXAzck1nV09jTC1xNzJUUzJqaHVFTXppYTRTaXczMDdpWV9wMXhLU2FOcVlIcGpldEgyZzVWV1JDRDByRjZZY0tDRnZldVNCeHp3akFqOUZJbGJ2aGhrWEh2UXNzLTRsVzFacVFkODJocVdHQTlHVlFZb1NrQ3ROZ0oxc0hXSUNkbjBSbHFCS2l0NDBpYk1BREk1MmhOdDNPeW82NA?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -10838,6 +10820,38 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ec3827358620",
+   "lang": "ro",
+   "title": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm",
+   "titles": {
+    "ro": "MAE, după navele lovite în Marea Neagră: O nouă escaladare iresponsabilă. Atacurile arată amploarea riscurilor cu care ne confruntăm"
+   },
+   "summary": "Ministerul Afacerilor Externe (MAE) califică incidentele de vineri, când trei nave comerciale aflate în Marea Neagră au fost lovite de drone, drept „o nouă escaladare iresponsabilă”. „Rusia îşi ...",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/mae-dupa-navele-lovite-in-marea-neagra-o-noua-escaladare-iresponsabila-atacurile-arata-amploarea-riscurilor-cu-care-ne-confruntam-4087165",
+   "source": "Digi24",
+   "published": "2026-12-18T14:39:00Z",
+   "fetched": "2026-12-25T02:08:48Z",
+   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/"
+    },
+    {
+     "source": "Curs De Guvernare",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWxRTUxfc1NJWTFTcVB0c2dFNVNCazNsemdnbEZCNUpoRHhpdC1hN0hYb1Fqc0FjdTU3UVlFVXAzWjJFcXRxX2ljdG44ZDdUcjZqOUZJMnpVeDN4TzBPa2hCUGRUc2JwTWtZZmNCNVAzRTVTcGVfTU0yelZ0Rk14LWYwRXI?oc=5"
+    }
+   ],
    "img_checked": true
   }
  ]
