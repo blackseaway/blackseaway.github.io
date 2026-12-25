@@ -1,14 +1,14 @@
 [fetch]  61/ 79 kept  Google News en
 [fetch]  17/ 41 kept  Google News en
 [fetch]  23/ 32 kept  Google News en
-[fetch]  15/ 31 kept  Google News en
-[fetch]  35/ 58 kept  Google News en
-[fetch]  32/ 58 kept  Google News en
+[fetch]  14/ 30 kept  Google News en
+[fetch]  36/ 58 kept  Google News en
+[fetch]  31/ 59 kept  Google News en
 [fetch]  75/100 kept  Google News en
-[fetch]  36/ 46 kept  Google News ro
+[fetch]  37/ 46 kept  Google News ro
 [fetch]   5/  6 kept  Google News ro
-[fetch]  36/ 47 kept  Google News ro
-[fetch]   5/ 14 kept  Google News ro
+[fetch]  36/ 46 kept  Google News ro
+[fetch]   5/ 13 kept  Google News ro
 [fetch]  27/ 46 kept  Google News bg
 [fetch]  12/ 14 kept  Google News bg
 [fetch]   1/  1 kept  Google News bg
@@ -23,17 +23,17 @@
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/ 12 kept  gCaptain
-[fetch]   0/ 10 kept  Splash247
+[fetch]   0/  0 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch]   1/187 kept  Digi24
+[fetch] FAIL https://www.digi24.ro/rss: <urlopen error timed out>
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
-[fetch]   0/ 10 kept  Naval News
+[fetch] FAIL https://www.navalnews.com/feed/: HTTP Error 503: Service Unavailable
 [fetch]   0/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
@@ -47,7 +47,7 @@
 [fetch]  10/ 12 kept  Bing News ro
 [fetch]  12/ 12 kept  Bing News bg
 [fetch]  11/ 12 kept  Bing News en
-[fetch]   8/ 12 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
 [fetch]  11/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News ro
@@ -80,22 +80,23 @@
 [fetch]   5/ 11 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
 [fetch]   4/ 11 kept  Bing News en
-[fetch]   2/ 11 kept  Bing News en
-[fetch]   4/ 11 kept  Bing News en
+[fetch]   2/ 10 kept  Bing News en
+[fetch]   3/ 11 kept  Bing News en
 [fetch]   0/ 10 kept  Bing News en
 [fetch]  11/ 11 kept  Bing News en
 [fetch]   2/  8 kept  Bing News ro
 [fetch]   3/  4 kept  Bing News bg
-[fetch]   0/ 11 kept  GDELT en
+[fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
 [fetch]   0/  1 kept  GDELT en
-[images] 0/0 pictures found
-[images] verified 3: 0 usable on the site
+[images] romaniajournal: HTTP Error 403: Forbidden
+[images] 0/1 pictures found
+[images] verified 2: 1 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +46 new, 400 total, 6 from the last 24 h, newest 2026-12-25T07:22:07Z
+[news] +47 new, 400 total, 6 from the last 24 h, newest 2026-12-25T07:22:07Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 824 positions, 789 vessel records
-[gof] tracked 84 vessels in the Gulf now (23 red), 0 new incidents, feed ok=True (median age 3.2 min)
+[gof] digitraffic: 823 positions, 789 vessel records
+[gof] tracked 85 vessels in the Gulf now (23 red), 0 new incidents, feed ok=True (median age 2.8 min)

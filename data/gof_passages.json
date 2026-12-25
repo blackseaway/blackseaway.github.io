@@ -6459,6 +6459,15 @@
    "name": "RODOLIT",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-25T09:56:27Z",
+   "dir": "in",
+   "mmsi": "259888000",
+   "imo": "9401544",
+   "name": "STAVFJORD",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
