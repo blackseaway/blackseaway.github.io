@@ -4395,6 +4395,20 @@
    "lat": 59.9317,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273122040-1798175051",
+   "type": "ENTRY_RED",
+   "t": "2026-12-25T05:05:39Z",
+   "mmsi": "273122040",
+   "imo": "9333785",
+   "name": "RODOLIT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4793,
+   "lat": 59.5735,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }

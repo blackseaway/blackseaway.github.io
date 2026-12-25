@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-25T04:02:20Z",
+ "updated": "2026-12-25T05:04:51Z",
  "items": [
+  {
+   "id": "56fe106a912b",
+   "lang": "en",
+   "title": "India condemns attacks on commercial ships in Black Sea, seeks immediate cessation",
+   "titles": {
+    "en": "India condemns attacks on commercial ships in Black Sea, seeks immediate cessation"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVRYSkU5U0RtSWIyRDRVSkZyQklTVlNQUFdIeDJQTFJNVFdTQ0hrVzRXWjhQdm5pZFM4aFlmTmpFWjRYVlhETzBlOGtrNDJyMmMwRnplRGhiME1takotYjg1UElQdEJrajJtY1dySVdXYWhoNlFINTlJdmd4MENfenBRWXlNTGl3MDNzOVpmUlFQUDYzb1NUOWJfcXhJNmkzT1p5eUU1R19TVk0?oc=5",
+   "source": "DD News",
+   "published": "2026-12-24T18:58:48Z",
+   "fetched": "2026-12-25T05:00:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9bd8f7ec22a3",
    "lang": "en",
@@ -175,32 +198,6 @@
    "img_checked": true
   },
   {
-   "id": "78d71971be50",
-   "lang": "en",
-   "title": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea",
-   "titles": {
-    "en": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea"
-   },
-   "summary": "News of the World ✎ An informant warned Finnish authorities about the tanker crew’s suspected plans to damage cables in the Gulf of Finland. The vessel left the Baltic ...",
-   "url": "https://unn.ua/en/news/finland-thwarted-a-suspected-act-of-sabotage-by-russias-shadow-fleet-in-the-baltic-sea",
-   "source": "Ukrainian National News",
-   "published": "2026-12-23T20:31:00Z",
-   "fetched": "2026-12-24T13:03:17Z",
-   "image": "https://unn.ua/img/2026/12/24/1798115493-3552-large.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.rDVXqUtTj_EBJCrtutaVcQ&pid=News",
-   "topics": [
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "gulf-of-finland",
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "9ba2cb697505",
    "lang": "bg",
    "title": "За пореден път правителството не успява да защити гражданите си, заяви кандидатът за президент Андрей Гюров по повод ударения в Черно море кораб",
@@ -221,28 +218,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ae95f3f20ec6",
-   "lang": "en",
-   "title": "Finland Prevented Damage to Undersea Cables by Shadow Fleet Tanker",
-   "titles": {
-    "en": "Finland Prevented Damage to Undersea Cables by Shadow Fleet Tanker"
-   },
-   "summary": "A sailor alerted Finnish authorities to the crew’s possible plans to drag the anchor along the seabed in the vicinity of undersea cables and the Balticconnector gas pipeline. Finland then enlisted the ...",
-   "url": "https://militarnyi.com/en/news/finland-prevented-damage-to-undersea-cables-by-shadow-fleet-tanker/",
-   "source": "militarnyi",
-   "published": "2026-12-23T18:58:00Z",
-   "fetched": "2026-12-24T15:54:49Z",
-   "image": "https://s.militarnyi.com/zwvB_S4YqfSjxKnr/i/1200x630/p/0/99/e1f8a075f2aba173275acb5fceca4990.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qLy2lfQie6Og_Ff2aGIz-A&pid=News",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -380,6 +355,36 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "0893f882365a",
+   "lang": "en",
+   "title": "Finland Thwarted Suspected Cable Sabotage by Shadow Fleet Tanker After Sailor’s Tip, Report Says",
+   "titles": {
+    "en": "Finland Thwarted Suspected Cable Sabotage by Shadow Fleet Tanker After Sailor’s Tip, Report Says"
+   },
+   "summary": "Takeaways Up Front 1. Finnish authorities reportedly thwarted a suspected sabotage attempt involving an oil tanker linked to Russia’s shadow fleet after ...",
+   "url": "https://www.sofx.com/finland-thwarted-suspected-cable-sabotage-by-shadow-fleet-tanker-after-sailors-tip-report-says/",
+   "source": "sofx.com",
+   "published": "2026-12-23T16:00:00Z",
+   "fetched": "2026-12-25T05:00:39Z",
+   "image": "https://s.militarnyi.com/zwvB_S4YqfSjxKnr/i/1200x630/p/0/99/e1f8a075f2aba173275acb5fceca4990.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zdqEMqX-sbtMIn7DeaGe1w&pid=News",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "militarnyi",
+     "url": "https://militarnyi.com/en/news/finland-prevented-damage-to-undersea-cables-by-shadow-fleet-tanker/"
+    },
+    {
+     "source": "Ukrainian National News",
+     "url": "https://unn.ua/en/news/finland-thwarted-a-suspected-act-of-sabotage-by-russias-shadow-fleet-in-the-baltic-sea"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -9539,6 +9544,30 @@
    "img_checked": true
   },
   {
+   "id": "48a9fea4e776",
+   "lang": "en",
+   "title": "Drone struck tanker en route to Izmail in Romanian territorial waters in the Black Sea, - media",
+   "titles": {
+    "en": "Drone struck tanker en route to Izmail in Romanian territorial waters in the Black Sea, - media"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDZheVJ6ckRIakpNX1Z5d1JDQ3dhVGRFQ2FMZ2tpaDNwMmVUdnFCWGpCV1FfS3dlWTdGZE9rbXFkOFU5S2ZTZFQ5M1YxM0JUSFNPeEEtVDZTQi1iWHJ1ZjREeGtmYWFEcEdfc2VVNDh1WEFPY3lTN3ZaWDNQbXRCeC1EelpFeGpkNV9iaVppMld4MVlUbWRQV2FRN2l4MXdhMkNFVThNclpTc19RQ2xiRTBqeFFyOVhvUndRNG14VlVzUmptM3c?oc=5",
+   "source": "Цензор.НЕТ",
+   "published": "2026-12-18T20:25:00Z",
+   "fetched": "2026-12-25T05:00:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [
+    "izmail"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "f7ac70d44ab9",
    "lang": "en",
    "title": "Bulgarian MEPs Urge EU to Protect Black Sea Shipping and Compensate Industries Hit by War",
@@ -10704,6 +10733,30 @@
    "img_checked": true
   },
   {
+   "id": "99146f8815a4",
+   "lang": "en",
+   "title": "Russia accuses Ukraine of Black Sea escalation",
+   "titles": {
+    "en": "Russia accuses Ukraine of Black Sea escalation"
+   },
+   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black ​Sea, saying it was using a corridor meant for grain shipments to transport military cargoes.",
+   "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
+   "source": "Reuters",
+   "published": "2026-12-18T16:21:00Z",
+   "fetched": "2026-12-25T05:00:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3df897e68677",
    "lang": "ro",
    "title": "Sindicatul Liber al Navigatorilor: 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone / Câte incidente au avut loc în apele teritoriale ...",
@@ -10794,48 +10847,6 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e54f5df3167a",
-   "lang": "ro",
-   "title": "Arhive atac dronă Marea Neagră",
-   "titles": {
-    "ro": "Arhive atac dronă Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnSGZLaFZ5N0FxNlg0cURsWWtPV3NEaHhCVE1DdWh3UHdNZTVVUWRWNlJ0UXd0SGFhZmNpV0VtVldKZmRjZTZhT2pra2RmSl9IdEpmV0d5VXZJX2F6?oc=5",
-   "source": "Spotmedia.ro",
-   "published": "2026-12-18T16:07:00Z",
-   "fetched": "2026-12-22T05:42:13Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a6bfb6623d89",
-   "lang": "ro",
-   "title": "Arhive foc navă Marea Neagră",
-   "titles": {
-    "ro": "Arhive foc navă Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZOXpNUDI3R3ZucGRHUWpmOEtsMWo5dHd1VkwzbThOU3NPR3M1ME1IbVA3Wjh1cU5mRmdXUlZHZ2RndkozV1p5aDAta21YTjNqTi1Ed09xS1FRQQ?oc=5",
-   "source": "Spotmedia.ro",
-   "published": "2026-12-18T16:07:00Z",
-   "fetched": "2026-12-22T23:43:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
    "also": [],
    "img_checked": true
   }
