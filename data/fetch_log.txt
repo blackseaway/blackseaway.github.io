@@ -1,39 +1,39 @@
-[fetch]  61/ 79 kept  Google News en
+[fetch]  60/ 79 kept  Google News en
 [fetch]  17/ 41 kept  Google News en
 [fetch]  23/ 32 kept  Google News en
 [fetch]  14/ 30 kept  Google News en
 [fetch]  36/ 58 kept  Google News en
 [fetch]  31/ 59 kept  Google News en
 [fetch]  75/100 kept  Google News en
-[fetch]  37/ 46 kept  Google News ro
-[fetch]   5/  6 kept  Google News ro
 [fetch]  36/ 46 kept  Google News ro
+[fetch]   5/  5 kept  Google News ro
+[fetch]  36/ 45 kept  Google News ro
 [fetch]   5/ 13 kept  Google News ro
-[fetch]  27/ 46 kept  Google News bg
-[fetch]  12/ 14 kept  Google News bg
+[fetch]  27/ 45 kept  Google News bg
+[fetch]  12/ 15 kept  Google News bg
 [fetch]   1/  1 kept  Google News bg
 [fetch]   3/  7 kept  Google News en
-[fetch]   2/ 16 kept  Google News en
+[fetch]   3/ 17 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  1 kept  Google News en
-[fetch]   0/  3 kept  Google News en
+[fetch]   0/  2 kept  Google News en
 [fetch]   1/  1 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   0/  2 kept  Google News en
 [fetch]   0/  0 kept  Google News en
 [fetch]   1/ 12 kept  gCaptain
-[fetch]   0/  0 kept  Splash247
+[fetch]   0/ 10 kept  Splash247
 [fetch]   0/ 20 kept  Hellenic Shipping News
 [fetch]   0/  0 kept  SAFETY4SEA
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 30 kept  Ukrinform
 [fetch]   0/ 29 kept  Euromaidan Press
 [fetch] FAIL https://www.novinite.com/services/news_rdf.php: HTTP Error 403: Forbidden
-[fetch] FAIL https://www.digi24.ro/rss: <urlopen error timed out>
+[fetch]   1/180 kept  Digi24
 [fetch] FAIL https://www.bta.bg/bg/rss/free: HTTP Error 403: Forbidden
 [fetch]   0/ 30 kept  Дневник
-[fetch] FAIL https://www.navalnews.com/feed/: HTTP Error 503: Service Unavailable
+[fetch]   0/ 10 kept  Naval News
 [fetch]   0/ 30 kept  USNI News
 [fetch]   0/ 20 kept  Yle News
 [fetch]   0/ 50 kept  ERR News
@@ -48,22 +48,22 @@
 [fetch]  12/ 12 kept  Bing News bg
 [fetch]  11/ 12 kept  Bing News en
 [fetch]   9/ 12 kept  Bing News en
-[fetch]  11/ 12 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News ro
-[fetch]   9/ 12 kept  Bing News ro
+[fetch]   7/ 12 kept  Bing News ro
 [fetch]   2/ 12 kept  Bing News ro
 [fetch]   4/ 11 kept  Bing News ro
 [fetch]   9/ 12 kept  Bing News bg
 [fetch]   9/ 12 kept  Bing News bg
 [fetch]   7/ 12 kept  Bing News bg
-[fetch]   7/ 12 kept  Bing News en
-[fetch]   4/ 11 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
+[fetch]   4/ 11 kept  Bing News en
+[fetch]   9/ 12 kept  Bing News en
 [fetch]   5/ 11 kept  Bing News en
 [fetch]   8/ 12 kept  Bing News en
 [fetch]  12/ 12 kept  Bing News ro
-[fetch]   7/ 12 kept  Bing News ro
+[fetch]   6/ 11 kept  Bing News ro
 [fetch]   6/ 10 kept  Bing News bg
 [fetch]   5/ 12 kept  Bing News bg
 [fetch]   2/ 12 kept  Bing News en
@@ -87,16 +87,15 @@
 [fetch]   2/  8 kept  Bing News ro
 [fetch]   3/  4 kept  Bing News bg
 [fetch] FAIL gdelt:"black sea" (attack OR drone OR shipping OR vessel OR tanker OR insurance OR port): HTTP Error 429: Too Many Requests
-[fetch]   0/  1 kept  GDELT en
-[images] romaniajournal: HTTP Error 403: Forbidden
-[images] 0/1 pictures found
-[images] verified 2: 1 usable on the site
+[fetch] FAIL gdelt:("gulf of finland" OR "baltic sea") (tanker OR "shadow fleet" OR "undersea cable" OR: HTTP Error 429: Too Many Requests
+[images] 0/0 pictures found
+[images] verified 1: 0 usable on the site
 [deepl] monthly budget reached (382500/450000)
 [deepl] translated 0 headlines, used this month ≈ 382500 chars
-[news] +47 new, 400 total, 6 from the last 24 h, newest 2026-12-25T07:22:07Z
+[news] +41 new, 400 total, 6 from the last 24 h, newest 2026-12-25T07:22:07Z
 [weather] 8/8 ports updated
 Ran 15 tests in 0.001s
 
 OK
-[gof] digitraffic: 823 positions, 789 vessel records
-[gof] tracked 85 vessels in the Gulf now (23 red), 0 new incidents, feed ok=True (median age 2.8 min)
+[gof] digitraffic: 823 positions, 790 vessel records
+[gof] tracked 90 vessels in the Gulf now (25 red), 0 new incidents, feed ok=True (median age 2.2 min)
