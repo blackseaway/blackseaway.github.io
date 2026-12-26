@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:38:33Z",
+ "updated": "2026-12-26T16:36:30Z",
  "items": [
   {
    "id": "6ddf4636cca3",
@@ -168,6 +168,51 @@
     "attacks",
     "grain",
     "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8fedec97bd6c",
+   "lang": "bg",
+   "title": "Руският посланик у нас Митрофанова не посочи чии са дроновете в Черно море",
+   "titles": {
+    "bg": "Руският посланик у нас Митрофанова не посочи чии са дроновете в Черно море"
+   },
+   "summary": "Руският посланик Митрофанова не посочи произхода на дроновете в Черно море и призова да се изчака официалното разследване.",
+   "url": "https://paragraf.bg/ruskiyat-poslanik-u-nas-mitrofanova-ne-posochi-chii-sa-dronovete-v-cherno-more/",
+   "source": "paragraf",
+   "published": "2026-12-25T19:44:00Z",
+   "fetched": "2026-12-26T16:32:21Z",
+   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1798299897194947.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.igluENl0j89bAxhmdcB18g&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "cd64a58ef462",
+   "lang": "bg",
+   "title": "Митрофанова за дроновете в Черно море: Има ли значение чии са?",
+   "titles": {
+    "bg": "Митрофанова за дроновете в Черно море: Има ли значение чии са?"
+   },
+   "summary": "По думите ѝ самото наличие на инцидент в тази зона не означава непременно, че той е бил насочен срещу България ...",
+   "url": "https://www.dnes.bg/a/1-bulgaria/747193-mitrofanova-za-dronovete-v-cherno-more-ima-li-znachenie-chii-sa",
+   "source": "DNES.BG",
+   "published": "2026-12-25T19:35:00Z",
+   "fetched": "2026-12-26T16:32:21Z",
+   "image": "https://www.dnes.bg/media/files/resized/article/1280x720/cb8/ab130665b261ac9f3824508cc829ecb8-ae84d3a8-6065-4cbf-855b-84fb06ad04ec.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yQjn1yiSkKefJ00eF7AuSA&pid=News",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -4756,6 +4801,30 @@
    "img_checked": true
   },
   {
+   "id": "759006233096",
+   "lang": "bg",
+   "title": "Русия показа кадри от ударите по кораби край Сулина - Maritime.bg",
+   "titles": {
+    "bg": "Русия показа кадри от ударите по кораби край Сулина - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqM1BtN2V0RjBhbEtCUngwaURmTmRhOW1VNHZZYS1pNk9Wa2Y1TUFVOU9Td25YYmFVVEJfVENoMlZqdi02TkE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-20T18:19:44Z",
+   "fetched": "2026-12-26T16:32:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "62561b9b9ba8",
    "lang": "en",
    "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
@@ -6018,6 +6087,10 @@
     {
      "source": "News.ro",
      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQaW45MmtWMkJhNEpGOHgyaXhxeFZBY09ESV9iTmtlOUNnRDdyRE5kOENob0NKaDgyOXRlcXhZdWZkeHgzNnFaQTM4YlVVTjlkQ19tWTU1UWc1eVJzRGwxYlY4WUsyOVV5QmtMcFE2YkdkWWJBSFpGVGJlUlQ5QnNVTlRWQkozYm9CM1dyNkVJY2J5RFpudjdtb3BpbE1kc1lqMjAyOG9lTHVwY2ZibEotVk9IQ0tHUi1tdlFUVk9rWUlNdFBoS3FjQndfeTVQRXBRYUhsWXJZS2lsN1BMbjB0Q1dnSHN2MWxaY1dPSnNDSDAwV3lHb0lveEVuV2p5SFE2MHY5TE1hSkYxU0loMzhfN3hYUnN6cV9nUFI0S3NlSkZ5djg0OUlRalAxeG5KMExoZDQ1Sy10dmtFVS1NUjNnZ1VhWmZFTlpIV0RpSzc2dmFqNjRCZjAyWWVWZE1nY21TSlAydEdSaEU3NkphclgtanlCWnZsOUp1?oc=5"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZGk4eTRFYlA1azAtZ3ZuRnlBNnhpSlVaV083WE1BMDV6eHU4Z0pvbXBkM2RSTk05Tjl2WVdfbkNwbDJVNTRmNXVITFVLaUlHUnlFRjBzMjhSUTJsT2FpSnJqZVdURjBNT2hXMmlEMWhfYUZfajBVbzRSVVZPTEpyTTUwU0xBYzRUbXVpVWNNMG5iUHJmSzJ3bGFuOU51TU5HemNBTFRmVUpvUFY2eW1TaXNkVkl4c3NfNVI5ZlZHanFEUHpFTmpHVGVXVnZ1cll0WUtTUHZ1clJnaHZTNmhaVGRkbklweWdDeW5RSG9oeTdhRUdaUzlMajJWRml4eUnSAYoCQVVfeXFMUFdrTlBfaTNqV2Z3MWNMQXhqUkx5Umo5R0ZoOXo0Zmt4RHZkdUhob1BqX01OaVdNRDRCbkpUeFNESU9WZmRYX1VNVnU4eng3cFQ4ZkZmTllqYW9fa3hodGI1ZTB3MFBNQ0VKQVI3UHR5TXBObXUzZlcwUFpUSlV0SnFxcXFSdkk4M2NuTTBSWHd2c20zZWpXc1JLLWxpSHd4V1NkLWo2RGVmNERDeEoySnlzaDVCOE9OU0E4Rm9LNVJjS2RrbURhdFozTFVwaDI3eTlhNTRGZ1BhZXhwVHUtQTRrNm5KOGZxYjhOZXlocHVUbVYtZjJjZ18xY1hDTXc3Wk4yc3NxZkhZT0E?oc=5"
     }
    ],
    "img_tried": null,
@@ -10246,6 +10319,43 @@
    "img_checked": true
   },
   {
+   "id": "50242ede75f6",
+   "lang": "en",
+   "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+   "titles": {
+    "en": "Romanian president blames Russia for drone strikes on ships in the Black Sea"
+   },
+   "summary": "Russia was \"without ​a doubt\" behind Friday's drone strikes against three merchant ships in ‌or near Romanian territorial waters in the Black Sea, President Nicusor Dan said on Saturday.",
+   "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+   "source": "Reuters",
+   "published": "2026-12-18T21:11:00Z",
+   "fetched": "2026-12-26T16:32:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnM3VGo3bFFoSHRSZnNRd0RoS0lsUGdITFFPWlBJWUhJRk8xcTdGa0RJYWZHQmozTldQRUpsbmdnQUY0SURPQjNjb0ZrYzVGLXRLWGc1dUs5SnVHWTZ4NXlwVENqa2NhUDNYV2M3ODZQbUsyRVpURzBwRlNjanFreDRwNWpETWFTeFVlWkFvempYQkFHYWg5emtPRHhYdEszUUZ4QTJzb29JSVBwLXc4ZEhMSFhGOS1adU8xV1dYSXhGNXN3ZTZVTUJTUkRiYWFkX3JpaDVvVWhNdUHSAeIBQVVfeXFMT1Y4YmRmNTNQaElmYlFBTTBTTUhQZHB5RzNlVlNNbFl6VW5fNUpMNUlmREJQRzlKYWdUbFBLeVM2VGpmeVRmcW9YT0VmcU9QSHo3VDVaTldCTkc3SnE2UnVEc1lYdnh2R0ZfQlVEdkdNOFVqSnRFamJLd1p4ZDRYRl8xZ3BRaFlCMEkwOUstb0REWG1nS2pNYlh2QmlmdjFEcGR2UzF4UWw3TUJhNU5TVWpCeXVoWnZHalB3TXRBdjF6ejBDeVBCdGNTMWFzSmp4NWhKemRON0NKSzN0WHBSVmEtZw?oc=5"
+    },
+    {
+     "source": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHfSAbMBQVVfeXFMTzBRTTVBZWJQOUdzdmZDUDFwUWEtY3NBWUxwaHhsaFFXV0ZOU2xidnVIU2dSQ3lKTXJSaWRQQmROYlh4SlAwc1FIN1QySUMxRTc4bjhTb05JYkx4bm8tWFp6NEk5cHp6OHV4b1RyMWxxbnNrMDFPSzRNWExlOGI1WnNua292YUZnMlFrMzQ5WTNhajM4bm9pSFN1SmkweHNuc2NhLWJzVGRqcUFjRHFmWmN0SU0?oc=5"
+    },
+    {
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMVNKMlkzWlpQLXlKdXFpS21lZWg4SE15dkpVQ2V4UnFCRUdCN1pvV2dsOUFIR0tlWkUzRlQ4QnRNTTJobnFmWTlCTVE1MlBTMlp0Q0ZQWFVBYlNBMFpJWEdUNzNfVzBzV3J4Zzh6Tlh1Tm5rdUZJWVpGbUhpS0w5SThwX0dZVXVpWTBqeGVzMllBbUhxLUxHZkc1MDlhZjUtQjB6WDRZWUx5VDhhNTI0NldISWhlUEk3b2xJTHYxQ3RCeG9neF85UktGSjBiQ1hwMmthVzlyemdIbUNXZDNqbWdBaw?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "67554d961d91",
    "lang": "ro",
    "title": "Ministrul Apărării a discutat cu omologul din Ţările de Jos despre securitatea la Marea Neagră",
@@ -10636,111 +10746,6 @@
      "url": "https://www.msn.com/en-in/news/other/romanian-president-blames-russia-for-drone-attacks-on-three-ships-in-black-sea/ar-AA2jXlqX"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "b1a9930e7589",
-   "lang": "en",
-   "title": "Azerbaijani citizen among crew of burning tanker in Black Sea",
-   "titles": {
-    "en": "Azerbaijani citizen among crew of burning tanker in Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15U3ZOR0Z0X0tRVFAxU3ZBUGR6bzVWYlFsZXRxTDJ3SjBnZXY1blRyaUE0eVhoc29OMVktZEhaMFNPNUJPNU5ubVk0ZW5nbTVSWEpBMHdfTQ?oc=5",
-   "source": "Trend News Agency",
-   "published": "2026-12-18T19:59:31Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0054325a92a5",
-   "lang": "en",
-   "title": "Germany, UK Among 8 Nations Urging Black Sea Grain Truce in Joint Statement",
-   "titles": {
-    "en": "Germany, UK Among 8 Nations Urging Black Sea Grain Truce in Joint Statement"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hc2s5eDh5STVaTmdTbGtKT1pNSDlyTmhxamZSRjBXSHlEUkw3Snh2cE9NMDlIZl9pMVVqMWFPQkhaRGVMZW1oUV8zMA?oc=5",
-   "source": "Kyiv Post",
-   "published": "2026-12-18T19:50:15Z",
-   "fetched": "2026-12-18T20:44:25Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "e8459bbddb92",
-   "lang": "en",
-   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
-   "titles": {
-    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
-   },
-   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
-   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
-   "source": "Social News XYZ",
-   "published": "2026-12-18T19:42:00Z",
-   "fetched": "2026-12-26T14:35:06Z",
-   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
-    },
-    {
-     "source": "themalteseherald",
-     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
-    },
-    {
-     "source": "Latin Times",
-     "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "99146f8815a4",
-   "lang": "en",
-   "title": "Russia accuses Ukraine of Black Sea escalation",
-   "titles": {
-    "en": "Russia accuses Ukraine of Black Sea escalation"
-   },
-   "summary": "Russia's Foreign Ministry accused Ukraine on Friday of escalating tensions in the Black ​Sea, saying it was using a corridor meant for grain shipments to transport military cargoes.",
-   "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
-   "source": "Reuters",
-   "published": "2026-12-18T16:21:00Z",
-   "fetched": "2026-12-26T14:35:06Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
