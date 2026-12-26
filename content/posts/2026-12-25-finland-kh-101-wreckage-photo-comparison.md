@@ -1,7 +1,8 @@
 ---
 title: "OSINT: what the Finnish missile photo shows. We compared the wreckage with known Kh-101 debris"
 date: 2026-12-25
-summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type."
+updated: 2026-12-26
+summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type. Updated with the views of experts and officials on whether it was an accident."
 author: Black Sea Way OSINT team
 image: assets/uploads/2026-12-25-kh-101-osint-overview.jpg
 kind: analysis
@@ -11,7 +12,7 @@ draft: false
 
 The wreckage in the photo released by Finland's Border Guard is consistent with a Russian Kh-101 cruise missile, a comparison by the Black Sea Way OSINT team has found. Two of the pieces resemble known Kh-101 hull debris in colour and in the way the metal has torn. But the photo shows no serial number or marking, so it cannot confirm the type on its own.
 
-That confirmation comes from the Finnish authorities. The head of the Border Guard, Vice Admiral **Markku Hassinen**, said on 25 December that information gathered from the object on the ground had been compared with data held by the authorities, and that it was a Russian Kh-101 launched from an aircraft ([Maaseudun Tulevaisuus](https://www.maaseuduntulevaisuus.fi/uutiset/4979dc13-ab50-4053-b563-c526f112169f)). He did not say which features identified it. A Finnish fighter jet had [shot the missile down](/en/articles/finland-shot-down-russian-kh-101-missile-stubb.html) over Pyhäjärvi two days earlier.
+That confirmation comes from the Finnish authorities. The head of the Border Guard, Vice Admiral **Markku Hassinen**, said on 25 December that information gathered from the object on the ground had been compared with data held by the authorities, and that it was a Russian Kh-101 launched from an aircraft ([Maaseudun Tulevaisuus](https://www.maaseuduntulevaisuus.fi/uutiset/4979dc13-ab50-4053-b563-c526f112169f)). He did not say which features identified it. President Alexander Stubb said the same day that the object was "highly likely" a Kh-101 ([AFP via Kyiv Post](https://www.kyivpost.com/post/93947)). A Finnish fighter jet had [shot the missile down](/en/articles/finland-shot-down-russian-kh-101-missile-stubb.html) over Pyhäjärvi two days earlier.
 
 ## What we compared
 
@@ -108,6 +109,23 @@ Clearer evidence would be a 13-digit serial number, which the guide says is repe
 *Straight-line distance, not the flight path. Map: Black Sea Way.*
 
 Only a month earlier, on 20 November, Kh-101 missiles fell in three places in Poland during a large Russian attack on Ukraine ([Lublin prosecutor's office](https://www.gov.pl/web/po-lublin/aktualny-stan-czynnosci-procesowych-w-sprawie-ujawnienia-obiektow-latajacych-na-na-terenie-wojewodztwa-lubelskiego-i-podkarpackiego-22112026-r); [Polsat News](https://www.polsatnews.pl/wiadomosc/2026-11-22/nie-dwa-a-trzy-pociski-prokuratura-ujawnia-co-spadlo-na-polske/)). Poland borders Ukraine, so it could at least be argued that those missiles had crossed Ukraine and flown on. Even that is open to doubt: Prime Minister Donald Tusk said it looked like "an intentional provocation" ([Grosswald](https://www.grosswald.org/poland-three-kh-101-cruise-missiles-prosecutors/)). In Finland that explanation does not work at all. A missile does not reach Pyhäjärvi by overshooting Ukraine.
+
+### What experts and officials say
+
+*Added on 26 December.*
+
+On the type of missile, the Finnish authorities and our comparison point the same way. On whether it was an accident, several experts have, independently of us, voiced doubts like ours:
+
+- **Lasse Laaksonen**, a Finnish military historian, says it is much more likely that the missile was sent on purpose. Such missiles often have a self-destruct function in case they stray, he notes, and this one was not destroyed. He does not rule out a technical fault ([Svenska Yle](https://yle.fi/a/7-10111030)).
+- **Justin Crump**, head of the British defence intelligence firm Sibylline, told the [BBC](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo) that a deliberate provocation was the most likely explanation.
+- **Veli-Pekka Tynkkynen**, a professor at the University of Helsinki who studies Russia, says Moscow had time to correct the missile's course or destroy it, so it probably did not drift in by accident ([Daily Northern, citing Yle](https://www.dailynorthern.com/43389/experts-say-russia-is-testing-finlands-limits-with-airspace-incursions/)).
+- **Joakim Paasikivi**, a Swedish military expert, says he does not really understand how a cruise missile could be launched by mistake ([Yle](https://yle.fi/a/74-20263911)). He also says a technical or programming error is possible.
+
+The EU's foreign policy chief, **Kaja Kallas**, called the incident part of a growing series of "reckless provocations by Moscow" ([LaPresse](https://uk.lapresse.it/world-en/2026/12/25/finland-kallas-another-reckless-provocation-from-russia/)).
+
+Finland's leaders have not gone that far. Stubb and the head of the Border Guard say nothing so far suggests that the missile was aimed at Finland on purpose.
+
+Some experts think a fault is more likely. **Erik Kannike**, an Estonian defence technology specialist, argues that an error in a single bit of launch data could have turned a missile meant for Kyiv towards Finland. **Esa Kelloniemi**, a retired Finnish lieutenant colonel who runs the Air Defence Museum, finds that mathematically logical and thinks the missile was probably meant for Kyiv, but does not exclude a deliberate act ([Maaseudun Tulevaisuus](https://www.maaseuduntulevaisuus.fi/uutiset/10d1f329-19a5-44aa-b729-0202a256676d)).
 
 ### The depot on its path
 
