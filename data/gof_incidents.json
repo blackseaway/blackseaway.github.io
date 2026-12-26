@@ -4493,6 +4493,20 @@
    "lat": 59.903,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-613471021-83252",
+   "type": "SPOOFING",
+   "t": "2026-12-26T05:53:24Z",
+   "mmsi": "613471021",
+   "imo": "9323340",
+   "name": "ROYAL ICE",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.9205,
+   "lat": 60.4297,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
