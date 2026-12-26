@@ -6608,6 +6608,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T08:23:59Z",
+   "dir": "out",
+   "mmsi": "630001235",
+   "imo": "9230218",
+   "name": "ECON LEPTON",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
