@@ -659,6 +659,11 @@ def build():
 
     # root: language redirect + 404
     write(OUT / "index.html", env.get_template("root_index.html").render(t=i18n["en"], lang="en", path=""))
+    # first address of the site (blackseaway.github.io/blackseaway/)
+    write(OUT / "blackseaway" / "index.html", (
+        '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Black Sea Way</title>'
+        f'<link rel="canonical" href="{cfg["base_url"]}/"><meta http-equiv="refresh" content="0; url={cfg["base_url"]}/">'
+        f'</head><body><p><a href="{cfg["base_url"]}/">Black Sea Way</a></p></body></html>'))
     write(OUT / "404.html", env.get_template("404.html").render(t=i18n["en"], lang="en", path=""))
     if cfg.get("indexnow_key"):  # IndexNow checks the key at the site root
         write(OUT / f"{cfg['indexnow_key']}.txt", cfg["indexnow_key"])

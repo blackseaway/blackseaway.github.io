@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* the site first lived under /blackseaway/: send those old addresses to the same page here */
+if (location.pathname.indexOf("/blackseaway/") === 0) location.replace(location.pathname.slice(12) + location.search + location.hash);</script>
 <title>404 · {{ cfg.name }}</title><link rel="stylesheet" href="{{ url('assets/style.css') }}"></head>
 <body class="center-page">
   <h1>404</h1>
