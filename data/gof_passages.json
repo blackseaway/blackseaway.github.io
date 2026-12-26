@@ -6678,6 +6678,32 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T18:07:40Z",
+   "dir": "out",
+   "mmsi": "477764400",
+   "imo": "9579054",
+   "name": "HORIZON JADE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T18:07:46Z",
+   "dir": "out",
+   "mmsi": "246878000",
+   "imo": "9617698",
+   "name": "CORAL ENERGY",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
