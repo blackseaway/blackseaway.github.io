@@ -6512,6 +6512,58 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T00:01:50Z",
+   "dir": "out",
+   "mmsi": "255804460",
+   "imo": "9480980",
+   "name": "JOHANN ESSBERGER",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T00:01:44Z",
+   "dir": "out",
+   "mmsi": "636023630",
+   "imo": "9344007",
+   "name": "HARDRADA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T00:01:48Z",
+   "dir": "out",
+   "mmsi": "244870430",
+   "imo": "9425253",
+   "name": "CORAL PEARL",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T00:01:47Z",
+   "dir": "out",
+   "mmsi": "273414840",
+   "imo": "9846237",
+   "name": "OLGA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
