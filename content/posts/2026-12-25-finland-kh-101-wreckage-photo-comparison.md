@@ -3,6 +3,8 @@ title: "OSINT: what the Finnish missile photo shows. We compared the wreckage wi
 date: 2026-12-25
 updated: 2026-12-26
 summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type. Updated with the views of experts and officials on whether it was an accident."
+quote: "Russia is continuing its military aggression, which extends beyond Ukraine, in part to reduce aid and support for Ukraine from European states."
+quote_by: "Roman Bobeshto, editor-in-chief of Black Sea Way"
 author: Black Sea Way OSINT team
 image: assets/uploads/2026-12-25-kh-101-osint-overview.jpg
 kind: analysis

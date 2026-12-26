@@ -81,6 +81,7 @@ def load_posts(cfg: dict) -> list[dict]:
         if isinstance(pin_until, str):
             pin_until = dt.date.fromisoformat(pin_until[:10])
         post = {"slug": slug, "date": date, "lang": src_lang, "author": meta.get("author", cfg["editor"]),
+                "quote": str(meta.get("quote", "")), "quote_by": str(meta.get("quote_by", "")),
                 "image": meta.get("image"), "minutes": max(1, round(words / 220)), "versions": {},
                 "kind": meta.get("kind", "analysis"),
                 "modified": str(meta.get("updated") or date) + "T08:00:00Z",

@@ -212,6 +212,9 @@ table.data td:last-child, table.data th:last-child { text-align: right; font-var
   .prose table { display: block; overflow-x: auto; font-size: 14px; }
   .prose th, .prose td { min-width: 130px; padding: 9px 12px; }
 }
+.top-quote { border-left: 3px solid var(--gold); margin: 14px 0 18px; padding: 2px 18px; font-size: 1.1rem; line-height: 1.5; }
+.top-quote p { margin: 0 0 4px; }
+.top-quote footer { font-size: .9rem; color: var(--ink-2); }
 .prose blockquote { border-left: 3px solid var(--gold); margin: 20px 0; padding: 4px 20px; color: var(--ink-2); }
 .share { display: flex; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 30px; padding-top: 14px; font-size: 14px; }
 .share a { font-weight: 600; color: var(--link); }
