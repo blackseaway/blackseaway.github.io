@@ -6621,6 +6621,50 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T13:00:03Z",
+   "dir": "out",
+   "mmsi": "538010830",
+   "imo": "9376854",
+   "name": "CLEAN IMPERIAL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T13:00:01Z",
+   "dir": "out",
+   "mmsi": "636023986",
+   "imo": "9590967",
+   "name": "IRMGARD",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T12:59:59Z",
+   "dir": "in",
+   "mmsi": "538009926",
+   "imo": "9933468",
+   "name": "ECO SORCERER",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-26T12:59:55Z",
+   "dir": "in",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
