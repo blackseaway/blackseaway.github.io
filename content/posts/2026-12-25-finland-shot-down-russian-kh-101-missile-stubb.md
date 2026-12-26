@@ -1,13 +1,28 @@
 ---
 title: "Finland shot down a Russian Kh-101 missile, Stubb says. What we know about the weapon"
 date: 2026-12-25
-summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. Finland has so far found no reason to believe it was aimed at the country. The investigation continues. We explain what a Kh-101 is and how Russia uses it against Ukraine."
+updated: 2026-12-26
+summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-kh-101-illustrative-cover.jpg
 kind: news
 draft: false
 ---
 *Illustrative photo: Russian ground crew prepare a Kh-101 cruise missile for loading onto an aircraft. This is not the missile shot down over Finland.*
+
+## Update, 26 December
+
+- **The missile has been destroyed.** The Defence Forces blew it up where it lay at 17:00 on 25 December ([Yle](https://yle.fi/a/74-20263911)). No one was hurt and nothing was damaged. The area remains cordoned off and closed to flights while forensic work continues ([Finnish police](https://poliisi.fi/-/pyhajarvella-alas-ammuttu-ohjus-raivattiin-onnistuneesti)). How much explosive the missile carried has not been confirmed ([Kaleva](https://www.kaleva.fi/pietarin-lennonjohto-varoitti-ilmavoimia-puolustus/13826060)).
+- **St Petersburg gave a warning.** Air traffic control there told Finland that an unidentified object was approaching before it crossed the border, Air Force commander Major General Timo Herranen said (Kaleva).
+- **Russia has sent first replies.** Finland asked whether the missile had a warhead, where it was launched and why it entered Finnish airspace. The head of the Border Guard, Vice Admiral Markku Hassinen, did not say what the replies contain. He said nothing so far suggests the missile was fired at Finland on purpose (Kaleva).
+- **The Russian ambassador was summoned** on 25 December, Foreign Minister Elina Valtonen said ([AP via PBS](https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile)).
+- **Police are treating the case as suspected aggravated negligent endangerment** ([Suomenmaa](https://suomenmaa.fi/uutiset/venaja-varoitti-suomea-pyhajarven-ohjuksesta)). The National Bureau of Investigation leads the inquiry.
+- **NATO has responded.** Secretary General Mark Rutte called it "yet another dangerous incident resulting from Russia's war on Ukraine" (AP).
+- **A second suspected violation.** A Russian military aircraft is suspected of entering Finnish airspace off Porvoo, in the Gulf of Finland, on the evening of 25 December ([Finnish Ministry of Defence](https://defmin.fi/-/epailty-alueloukkaus-suomenlahdella)). The Border Guard is investigating. We have found no official statement naming the type of aircraft or linking the two cases.
+
+*The text below was written on 25 December.*
+
+## What Finland announced
 
 The object that a Finnish fighter jet shot down on 23 December was "highly likely a Russian KH-101 cruise missile, and it contained explosives", President **Alexander Stubb** said on Friday, 25 December ([AFP via Kyiv Post](https://www.kyivpost.com/post/93947)).
 
@@ -35,11 +50,11 @@ Stubb said the risk of unintended escalation is real ([Ilkka-Pohjalainen](https:
 
 ## NATO and Moscow
 
-Stubb said he had been in contact with allies and NATO Secretary General Mark Rutte, and would continue to address the matter with them. We have not found a separate NATO statement on Friday's findings.
+Stubb said he had been in contact with allies and NATO Secretary General Mark Rutte, and would continue to address the matter with them.
 
-The Finnish Border Guard, which is investigating a suspected territorial violation, has contacted the Russian authorities. By the time of the press conference no reply had come ([Lapin Kansa](https://www.lapinkansa.fi/presidentti-stubb-pyhajarvella-ammuttiin-alas-erit/13825937)).
+The Finnish Border Guard, which is investigating a suspected territorial violation, has contacted the Russian authorities. By the time of the president's press conference no reply had come ([Lapin Kansa](https://www.lapinkansa.fi/presidentti-stubb-pyhajarvella-ammuttiin-alas-erit/13825937)).
 
-On 24 December, before Finland named the missile, Kremlin spokesman Dmitry Peskov said the object could have come from anywhere and that Moscow would not comment until the investigation was complete ([Daily Northern, citing Yle](https://www.dailynorthern.com/43316/kremlin-says-downed-object-in-finland-could-have-come-from-anywhere/)). We have not found a Russian response to Friday's announcement.
+On 24 December, before Finland named the missile, Kremlin spokesman Dmitry Peskov said the object could have come from anywhere and that Moscow would not comment until the investigation was complete ([Daily Northern, citing Yle](https://www.dailynorthern.com/43316/kremlin-says-downed-object-in-finland-could-have-come-from-anywhere/)).
 
 ## What is a Kh-101
 
@@ -85,4 +100,4 @@ On 8 July 2024 a missile hit the Okhmatdyt children's hospital in Kyiv. Two peop
 
 Read more: [Finland joins NATO's permanent air surveillance from 2027](/en/articles/finland-nato-permanent-air-surveillance-gulf-of-finland.html) · [Finland builds a counter-drone network along its Russian border](/en/articles/finland-border-guard-counter-drone-system.html)
 
-*All times are Finnish. Checked on 25 December 2026 at 14:10. This is a developing story.*
+*All times are Finnish. First published on 25 December 2026, updated on 26 December. This is a developing story.*
