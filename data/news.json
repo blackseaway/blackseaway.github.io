@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:07:16Z",
+ "updated": "2026-12-26T20:08:55Z",
  "items": [
   {
    "id": "4522c8babfed",
@@ -22,6 +22,29 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8902077e08cc",
+   "lang": "en",
+   "title": "Boluda Towage enters Black Sea market with acquisition of Ukrainian operator LBSH",
+   "titles": {
+    "en": "Boluda Towage enters Black Sea market with acquisition of Ukrainian operator LBSH"
+   },
+   "summary": "Boluda Towage acquires Ukrainian harbour towage operator LBSH, expanding into the Black Sea and strengthening its European port services network.",
+   "url": "https://container-news.com/boluda-towage-enters-black-sea-market-with-acquisition-of-ukrainian-operator-lbsh/",
+   "source": "container-news",
+   "published": "2026-12-26T10:30:00Z",
+   "fetched": "2026-12-26T20:05:26Z",
+   "image": "https://www.bing.com/th?id=ONUT.nNogdihnp8Dc91dTVO6jhg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.nNogdihnp8Dc91dTVO6jhg&pid=News",
+   "topics": [
+    "policy",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -509,6 +532,28 @@
    "img_checked": true
   },
   {
+   "id": "932efd76a025",
+   "lang": "bg",
+   "title": "Румъния осъди атаките срещу търговски кораби в Черно море",
+   "titles": {
+    "bg": "Румъния осъди атаките срещу търговски кораби в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlSDNJNTFubEQtY1FOSUh4OXVvSUtVRXc0U09MZTNBMk1JX0JrTFBfRWRUdy0xZkxLRVNhOUZIUlI4Z3VVUTFuTHFGVFVpRmdtdEswajduNnU?oc=5",
+   "source": "БТА",
+   "published": "2026-12-24T17:05:37Z",
+   "fetched": "2026-12-26T20:05:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "e8f166644bda",
    "lang": "ro",
    "title": "Portul Constanța, tot mai important pentru tranzitul și importul de ulei de floarea-soarelui din Ucraina",
@@ -586,6 +631,28 @@
    ],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "3d3f791aae7a",
+   "lang": "bg",
+   "title": "Руските военноморски дронове са заплаха за страните с излаз на Черно море, заяви говорител на украинския флот",
+   "titles": {
+    "bg": "Руските военноморски дронове са заплаха за страните с излаз на Черно море, заяви говорител на украинския флот"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnk4WjF4U1lEOFRvTXFJaG9kOGFfVHJDYkpPV0t4Y3NTNWh6SThCODlyUVBoRkF4MzZqVGlKVFY0eDE4NnFpd3BjaWZhTzY4RnJOYURTVnFVY29WLThsU0tWMUt4QXZlVGJhcXhqSTZzaTYzWHRCakhadUw2Yk9fVXBadDZoNHN6SVhFamJjQVlOVUcxTmpLU0JuMmdCZkkxeXh2VkVOZHZBb2dsck9DUldjYVg?oc=5",
+   "source": "БТА",
+   "published": "2026-12-24T14:24:00Z",
+   "fetched": "2026-12-26T20:05:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -3055,7 +3122,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "G4Media",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd2pTRkhnNnlMQlNZWFdmM2YyaHM2QjNiM3hiUGI3WkJPVHlXNVJNVVE3eElETm5qZEFzRUM0VF9rWWNBdktWaF80SVk4ZUFUdTd4VmZLakVteGtjeXNiSm9YeUl1Tk1YOHhPQ0JMc2daWVB4Z1V0VGp0dzZFczQ0WndicDhtOGo2SVU1QlQ0RXBNLWFXazJheWRJM0NPLTRselJsNDAxY05hZ050STcxLTJxeWc0cHFhRVB2anRkUzhhTjV6dXd3UkFBam94bmtjbE5QQmhTd0FmS2Y2a2dleWw5dENPY1lNMDg0c2U1c1JUMHgyRXYwYW84N0g5QmtydTRfWUFjaWx3azNsSnhJbA?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7926,30 +7998,6 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2026-12-26T18:03:33Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10677,52 +10725,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "48a9fea4e776",
-   "lang": "en",
-   "title": "Drone struck tanker en route to Izmail in Romanian territorial waters in the Black Sea, - media",
-   "titles": {
-    "en": "Drone struck tanker en route to Izmail in Romanian territorial waters in the Black Sea, - media"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDZheVJ6ckRIakpNX1Z5d1JDQ3dhVGRFQ2FMZ2tpaDNwMmVUdnFCWGpCV1FfS3dlWTdGZE9rbXFkOFU5S2ZTZFQ5M1YxM0JUSFNPeEEtVDZTQi1iWHJ1ZjREeGtmYWFEcEdfc2VVNDh1WEFPY3lTN3ZaWDNQbXRCeC1EelpFeGpkNV9iaVppMld4MVlUbWRQV2FRN2l4MXdhMkNFVThNclpTc19RQ2xiRTBqeFFyOVhvUndRNG14VlVzUmptM3c?oc=5",
-   "source": "Цензор.НЕТ",
-   "published": "2026-12-18T20:25:00Z",
-   "fetched": "2026-12-25T05:00:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [
-    "izmail"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "f7ac70d44ab9",
-   "lang": "en",
-   "title": "Bulgarian MEPs Urge EU to Protect Black Sea Shipping and Compensate Industries Hit by War",
-   "titles": {
-    "en": "Bulgarian MEPs Urge EU to Protect Black Sea Shipping and Compensate Industries Hit by War"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHd0T2VDT1ZSeUFRUmxtd3loYmtsZ2Z5RjJWc3c4aU9uMUx3ekhOajB0RVFySlQ2cmtZQnptVWQ0LTRWMmxaN0JRdG56WkZqWXVYbzBpc20td3lfQnZabEw5WmRiRmJPLW43WkVRYlFiYm9KU1A4U2hlTG5MTll4bGNIM2ZNOXpwS1RtbGU0UGVLeWJIbjRMSGRhZWRpVUtGWm5FbXZZWElSMEJ5SmEwYUJJQy1ZSXFIOTJUWHZfc2MxZw?oc=5",
-   "source": "БТА",
-   "published": "2026-12-18T20:15:38Z",
-   "fetched": "2026-12-19T12:36:06Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

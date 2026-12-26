@@ -4507,6 +4507,20 @@
    "lat": 60.4297,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "COURSE_RU-525121121-20813",
+   "type": "COURSE_RU",
+   "t": "2026-12-26T20:09:45Z",
+   "mmsi": "525121121",
+   "imo": "9309980",
+   "name": "STAR HAWK",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0899,
+   "lat": 59.91,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
