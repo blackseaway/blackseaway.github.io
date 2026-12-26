@@ -6730,6 +6730,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T21:49:02Z",
+   "dir": "out",
+   "mmsi": "477297600",
+   "imo": "9441398",
+   "name": "KIRA OCEAN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
