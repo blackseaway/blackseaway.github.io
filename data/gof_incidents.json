@@ -4479,6 +4479,20 @@
    "lat": 59.9293,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-631010126-20813",
+   "type": "COURSE_RU",
+   "t": "2026-12-26T05:47:49Z",
+   "mmsi": "631010126",
+   "imo": "9247443",
+   "name": "SKIRON",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.0274,
+   "lat": 59.903,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

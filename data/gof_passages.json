@@ -6564,6 +6564,50 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-26T05:46:32Z",
+   "dir": "in",
+   "mmsi": "230707000",
+   "imo": "9818278",
+   "name": "HALTI",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-26T05:46:29Z",
+   "dir": "out",
+   "mmsi": "273127520",
+   "imo": "9332781",
+   "name": "YANTAR",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-26T05:46:30Z",
+   "dir": "in",
+   "mmsi": "311001726",
+   "imo": "9284805",
+   "name": "SLED",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-26T05:46:34Z",
+   "dir": "out",
+   "mmsi": "636025413",
+   "imo": "1024974",
+   "name": "KALYMNOS I",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
