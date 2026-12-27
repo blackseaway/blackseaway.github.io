@@ -5,6 +5,7 @@ summary: "Finland says nothing so far suggests that the Kh-101 it shot down was 
 author: Roman Bobeshto
 image: assets/uploads/2026-12-26-kh-101-nose-vinnytsia-2023.jpg
 kind: analysis
+pin_until: 2026-12-28
 draft: false
 ---
 *Opinion. The views expressed are the author's own.*
