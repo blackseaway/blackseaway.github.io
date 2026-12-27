@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T06:47:06Z",
+ "updated": "2026-12-27T08:51:25Z",
  "items": [
+  {
+   "id": "0a3fa1239117",
+   "lang": "ro",
+   "title": "Rusia afirmă că a lovit o navă de marfă în apropiere de Odesa, în Ucraina",
+   "titles": {
+    "ro": "Rusia afirmă că a lovit o navă de marfă în apropiere de Odesa, în Ucraina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUZ3QVl0OVpUdmtGYXBuTWtLMVhfM2xQZVFabmJGNndITEJaZjJmU3NGd1AydlJPLUVUTWtRcFF3b2xVVVRnSF9pSm5URVU2b3daT3JKLXFMSVpGTDBHVWNHVFJZNVlDdTdWTFBlNEVSMjlyVVdHb01GRG12YTk3LVpyaXpMMl9tbFRrZE84dE9SNUozazRXaFRPUWh5V3lXMk1URmtOX0w?oc=5",
+   "source": "Rador",
+   "published": "2026-12-27T08:26:53Z",
+   "fetched": "2026-12-27T08:47:20Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "0356e6362016",
    "lang": "ro",
@@ -45,6 +69,53 @@
     "ports"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "76fdab4d2b98",
+   "lang": "en",
+   "title": "Türkiye to Command Black Sea Naval Forces After a Ceasefire",
+   "titles": {
+    "en": "Türkiye to Command Black Sea Naval Forces After a Ceasefire"
+   },
+   "summary": "Türkiye will lead the Maritime Component Command of the Coalition of the Willing for Ukraine in the Black Sea. The command will begin operating after ...",
+   "url": "https://ssbulten.com.tr/en/editoryal/detay/karadeniz-ateskes-sonrasi-turkiye-deniz-komutasi-en--34279",
+   "source": "ssbulten",
+   "published": "2026-12-26T16:00:00Z",
+   "fetched": "2026-12-27T08:47:20Z",
+   "image": "https://www.bing.com/th?id=ONUT.1zqAoGmIsVaBjVZ-x9XMjw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.1zqAoGmIsVaBjVZ-x9XMjw&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f276d2dae9a7",
+   "lang": "ro",
+   "title": "Railport Arad primește primul tren de containere din Portul Constanța. 50 de containere din China sunt transportate către proiectul Dama Solar din județul Arad",
+   "titles": {
+    "ro": "Railport Arad primește primul tren de containere din Portul Constanța. 50 de containere din China sunt transportate către proiectul Dama Solar din județul Arad"
+   },
+   "summary": "Containerele au fost transportate inițial pe cale maritimă până în Portul Constanța, de unde au fost încărcate pe tren și expediate către terminalul Railport Arad. Ultima etapă a transportului este ...",
+   "url": "https://mobilitate.eu/railport-arad-tren-122626/",
+   "source": "Mobilitate.eu",
+   "published": "2026-12-26T16:00:00Z",
+   "fetched": "2026-12-27T08:47:20Z",
+   "image": "https://www.bing.com/th?id=ONUT.QB0dBMGOFP0-FVFLFQQWMw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QB0dBMGOFP0-FVFLFQQWMw&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -469,6 +540,10 @@
     {
      "source": "وكالة سبأ",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkOVBMckR0UnZBd0RJcjJSbEc3MzhSX0l3VFR5WUFNX0F0Y2dtZmtOamg1c3FRcVp4bENYY0ppX3VwWUQ4bXF6WFBGZWZyNVE?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/"
     }
    ],
    "img_tried": true,
@@ -724,7 +799,12 @@
     "attacks"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNEVhV3NiMkE1Q25iTHlpR09xemRHWXJUVDhxQ1hTcFViY1ZsWkRVSTQzbDlIN3U1eC1ha19Ib1BHRkxLU2h5akNzSlFEOV91U3lPeGFWM0VyY3YzczAzUG9QQzJlY3hnWlpWOUJZQUhXUWxLX1hfblJ1YmZhNzIzd2dfWERldFhJ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -3889,6 +3969,10 @@
     {
      "source": "armymedia",
      "url": "https://armymedia.bg/2026/12/22/%D1%81%D0%B0%D1%89-%D0%BF%D0%BE%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%85%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D0%B0-%D1%81%D0%B8-%D0%B7%D0%B0-%D1%80%D1%83%D0%BC%D1%8A%D0%BD/"
+    },
+    {
+     "source": "Нова Варна",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNQ2pmbUNYTS1aU0ptQ0V2d1pvSWwtUW9RTFNlTGFXY2NWWVFuUGlXWGl4dTNTNzlCTHlSTFhGWDlhc09sYkxlZm01d0VhLTB5UnNRX0I4cjJjNlE1bnBtUkl5SlJIOEhway1GQVFzR1BFc0dCUk55WHJ6R2JKWkRidDB5aVgyR19DWWRvNkcyVy1EY0lKOTdiajZkd09ZbE1hc1pRQmRTaWVaY1JkQ0hnaTRERU5sbW1XTnpfYm9sOVMyLVpXLTJLZzB4ODE5aW0yZWNRVzlNQTZKZWpWWFE1M3JhN3huSnZPZEVhZlp1ajkwX2s0OGRHSUt4SkstRUNveXE1S0s5NlNybmhiOVNFMlIzYkQtR1g5eHpVR2hmekVBWnVjbjJyOURCSFBrVUhOcUVRMmtVb2RmcFRhdDR3LWdUT2k2QW1MVzBIYUdmSmlXWlnSAdgCQVVfeXFMTWpQSUJISTFqdmNUNmF6bFVUNjNwbi1Yd0RpMG1rczNYclpqdEY5Q0l3V3doNFhqQmt0QVp3czF5THNjc2RwMmdwWHNyN1h6MWNpUzA5eUFNNWxkY2pWUTFSRU9XYkZHMmxWLVFWUzRXdFlseGY0VkxnQ0gwcGstYnpKdWowWUxLa3F6M1J1b1U3M2xtWXVDRExEQVNhb0lJRi14eC1WU1lWS3Atcnp6Yy1JMzJEMmJmQWRVSW12R2trUlJ2LW1CcjQzeXRvU0tOTEJSNzhWZlR4dWtvSmw2UVVzQWdQeWNlRUtrNW1DUXlITkY3NG04MDdLb0c4QWVnNVlEZEhaazljcWRjdHhkOXJKaGROeDFrNG5Xd0dTSTdBR3VMNG9hNmJMVGRVU1Q4cHI5UDFpcW8tRDBxbllnRjVwVXo5ZTZGRmdxTUdxcUFsQjQ3allsQkI?oc=5"
     }
    ],
    "img_tried": true,
@@ -8058,6 +8142,30 @@
    "img_checked": true
   },
   {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2026-12-27T08:47:20Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10632,108 +10740,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "772f3c634e61",
-   "lang": "ro",
-   "title": "Securitatea la Marea Neagră, analizată la MAI. Au fost informaţi aliaţii din NATO şi partenerii din UE",
-   "titles": {
-    "ro": "Securitatea la Marea Neagră, analizată la MAI. Au fost informaţi aliaţii din NATO şi partenerii din UE"
-   },
-   "summary": "Aliații din NATO și partenerii din Uniunea Europeană au fost informați cu privire la măsurile adoptate de România, în urma atacurilor cu drone din Marea Neagră, informează sâmbătă Ministerul Afacerilo ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/securitatea-la-marea-neagra-analizata-la-mai-au-fost-informa-i-alia-ii-din-nato-si-partenerii-din-ue.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-18T21:00:00Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "https://stirileprotv.ro/img/2026/12/15/112547/vlcsnap-2026-12-15-13h17m22s501.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.GP8kJmP9Xm8swIzoFbCFtg&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "742bb48838f1",
-   "lang": "en",
-   "title": "Romania reports drone attacks on three Black Sea vessels",
-   "titles": {
-    "en": "Romania reports drone attacks on three Black Sea vessels"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObl9YZjY2N05HQ1VkQ01KakZNVXJRSEJ0Nk1tNWIzZDE0T1J2NlpHY3JZclhuMDdGeHNpSEcxdHhJRkhTeG1hLWlSdDF4eWV4Z2hUeldBR2hTWjA4WDYyd2lianlfVlF3OVhwY285MDdkbmhjRXlrTlVvQWpsV3VSLVNIXzRCRDAtOC0zRUx2RVFwZVJhUU1J?oc=5",
-   "source": "Operativ Məlumat Mərkəzi",
-   "published": "2026-12-18T20:55:49Z",
-   "fetched": "2026-12-18T21:42:20Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "b0caa7ac21ee",
-   "lang": "ro",
-   "title": "Rusia a deschis front de război în apele României. SLN: 32 nave civile lovite în Marea Neagră, 50 de morți și dispăruți",
-   "titles": {
-    "ro": "Rusia a deschis front de război în apele României. SLN: 32 nave civile lovite în Marea Neagră, 50 de morți și dispăruți"
-   },
-   "summary": "Peste 30 de nave civile au fost lovite de drone anul acesta în Marea Neagră, cele mai multe în apele României, iar 50 de oameni au murit sau au dispărut, arată SLN. În spatele tuturor agresiunilor se ...",
-   "url": "https://stirileprotv.ro/stiri/actualitate/rusia-a-deschis-front-de-razboi-in-apele-romaniei-sln-32-nave-civile-lovite-in-marea-neagra-50-de-morti-si-disparuti.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-18T20:51:00Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "https://stirileprotv.ro/img/2026/10/15/143132/vlcsnap-2026-10-15-17h30m45s494.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hZKpzeeTFp2A5fuTYauqfA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e8459bbddb92",
-   "lang": "en",
-   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
-   "titles": {
-    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
-   },
-   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
-   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
-   "source": "Social News XYZ",
-   "published": "2026-12-18T19:42:00Z",
-   "fetched": "2026-12-27T06:42:55Z",
-   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
-    },
-    {
-     "source": "Latin Times",
-     "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]
