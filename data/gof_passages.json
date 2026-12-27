@@ -6743,6 +6743,37 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-27T05:46:22Z",
+   "dir": "out",
+   "mmsi": "667002338",
+   "imo": "9248849",
+   "name": "SILVERA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-27T05:46:26Z",
+   "dir": "in",
+   "mmsi": "273611350",
+   "imo": "9319583",
+   "name": "NOVIK ANNA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-27T05:46:29Z",
+   "dir": "in",
+   "mmsi": "219015298",
+   "imo": "9372652",
+   "name": "TARNBRIS",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
