@@ -6774,6 +6774,19 @@
    "name": "TARNBRIS",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-27T06:40:56Z",
+   "dir": "out",
+   "mmsi": "538007841",
+   "imo": "9755658",
+   "name": "ECO FREEZE",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
