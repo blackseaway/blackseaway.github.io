@@ -4521,6 +4521,62 @@
    "lat": 59.91,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273317640-1798404193",
+   "type": "ENTRY_RED",
+   "t": "2026-12-27T20:43:56Z",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4309,
+   "lat": 59.5536,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273317640-20814",
+   "type": "COURSE_RU",
+   "t": "2026-12-27T20:43:56Z",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4309,
+   "lat": 59.5536,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273396150-1798404196",
+   "type": "ENTRY_RED",
+   "t": "2026-12-27T20:43:56Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8143,
+   "lat": 59.6083,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273396150-20814",
+   "type": "COURSE_RU",
+   "t": "2026-12-27T20:43:56Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8143,
+   "lat": 59.6083,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }

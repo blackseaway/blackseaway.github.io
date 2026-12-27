@@ -6809,6 +6809,59 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-27T20:43:21Z",
+   "dir": "out",
+   "mmsi": "373834000",
+   "imo": "9773947",
+   "name": "SEA SHELL",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-27T20:43:15Z",
+   "dir": "in",
+   "mmsi": "311002065",
+   "imo": "9362231",
+   "name": "BROAD BONNIE",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-27T20:43:13Z",
+   "dir": "in",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-27T20:43:17Z",
+   "dir": "out",
+   "mmsi": "314001174",
+   "imo": "9309423",
+   "name": "ERVA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-27T20:43:16Z",
+   "dir": "in",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }
