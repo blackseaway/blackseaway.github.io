@@ -45044,7 +45044,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60811,7 +60812,8 @@
     "UA": {
      "since": "2026-09-23",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60821,7 +60823,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60831,7 +60834,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60841,7 +60845,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60851,7 +60856,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60861,7 +60867,8 @@
     "UA": {
      "since": "2026-09-23",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60871,7 +60878,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60881,7 +60889,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60891,7 +60900,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60901,7 +60911,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -60911,7 +60922,8 @@
     "UA": {
      "since": "2026-06-09",
      "until": null,
-     "noted": "2026-12-16"
+     "noted": "2026-12-16",
+     "delisted": "2026-12-27"
     }
    }
   },
@@ -61346,6 +61358,6 @@
    }
   }
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Every vessel ever seen on a sanctions list (OpenSanctions). since = listing date given by the list; until = end date given by the list; delisted = date the ship disappeared from the list in our daily check."
 }
