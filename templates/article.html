@@ -32,7 +32,7 @@
   <header>
     <div class="kicker"><a href="{{ url(lang ~ '/articles/') }}">{{ t.articles_title }}</a> · {{ post.date|date(lang) }} · {{ post.minutes }} {{ t.minutes_read }}</div>
     <h1 lang="{{ post.lang if v.untranslated else lang }}">{{ v.title }}</h1>
-    {% if post.quote %}<blockquote class="top-quote" lang="{{ post.lang }}"><p>“{{ post.quote }}”</p>{% if post.quote_by %}<footer>{{ post.quote_by }}</footer>{% endif %}</blockquote>{% endif %}
+    {% if post.quote %}<blockquote class="top-quote" lang="{{ post.lang }}"><p>{% if post.quote_slug %}<a href="{{ url(lang ~ '/articles/' ~ post.quote_slug ~ '.html') }}">“{{ post.quote }}”</a>{% else %}“{{ post.quote }}”{% endif %}</p>{% if post.quote_by %}<footer>{{ post.quote_by }}</footer>{% endif %}</blockquote>{% endif %}
     {% if v.summary %}<p class="lead" lang="{{ post.lang if v.untranslated else lang }}">{{ v.summary }}</p>{% endif %}
     <p class="byline">{{ post.author }}</p>
     {% if v.auto %}<p class="notice">{{ t.auto_translated_article }} <a href="{{ url('en/articles/' ~ post.slug ~ '.html') }}">EN</a></p>
