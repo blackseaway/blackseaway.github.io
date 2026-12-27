@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:40:34Z",
+ "updated": "2026-12-27T06:47:06Z",
  "items": [
   {
    "id": "0356e6362016",
@@ -8058,30 +8058,6 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2026-12-27T06:37:02Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10723,6 +10699,40 @@
    ],
    "places": [],
    "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e8459bbddb92",
+   "lang": "en",
+   "title": "Drones hit three merchant ships off Romania, tanker captain missing",
+   "titles": {
+    "en": "Drones hit three merchant ships off Romania, tanker captain missing"
+   },
+   "summary": "Drones struck three merchant ships off Romania's Black Sea coast on Friday, setting a tanker ablaze and leaving its captain missing, Romanian authorities said, in the latest attack on commercial... - ...",
+   "url": "https://www.socialnews.xyz/2026/12/18/drones-hit-three-merchant-ships-off-romania-tanker-captain-missing/",
+   "source": "Social News XYZ",
+   "published": "2026-12-18T19:42:00Z",
+   "fetched": "2026-12-27T06:42:55Z",
+   "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/10/23/202610233989545.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9-1N5JD6AMP9QmEJ7KEa8A&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+    },
+    {
+     "source": "Latin Times",
+     "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   }
