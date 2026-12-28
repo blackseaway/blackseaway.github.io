@@ -6954,6 +6954,24 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-28T07:43:52Z",
+   "dir": "in",
+   "mmsi": "352003439",
+   "imo": "9453391",
+   "name": "NEW KNIGHT",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-28T07:43:53Z",
+   "dir": "in",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

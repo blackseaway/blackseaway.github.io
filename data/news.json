@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:41:10Z",
+ "updated": "2026-12-28T07:44:45Z",
  "items": [
   {
    "id": "3d61c912e4db",
@@ -135,6 +135,35 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "53d765d051b7",
+   "lang": "ro",
+   "title": "Triton maritime systems to be deployed at the Port of Constanța — Romania Insider",
+   "titles": {
+    "ro": "Triton maritime systems to be deployed at the Port of Constanța — Romania Insider"
+   },
+   "summary": "The Constanța Maritime Ports Administration will deploy four autonomous Triton systems for surveillance and maritime security in the port waters.",
+   "url": "https://ua.news/en/dovkolo-svitu/u-portu-konstantsa-rozgornut-morski-sistemi-triton-romania-insider",
+   "source": "UA.NEWS",
+   "published": "2026-12-27T10:36:00Z",
+   "fetched": "2026-12-28T07:41:16Z",
+   "image": "https://cdn-cabinet.ua.news/uploads/images/constanta_port_to_deploy_triton_maritime_1798439786539.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xPySUbdc0zJmDbTftSYq3w&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Romania Insider",
+     "url": "https://www.romania-insider.com/society/triton-maritime-drones-provide-surveillance-romanias-constanta-port"
+    }
+   ],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10556,29 +10585,6 @@
    "fallback_image": "",
    "topics": [
     "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e0ec84acc30f",
-   "lang": "ro",
-   "title": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei",
-   "titles": {
-    "ro": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei"
-   },
-   "summary": "Forțele navale și aeriene din șase state membre ale Uniunii Europene au desfășurat, în perioada 7-17 decembrie, exerciții și activități militare comune în Marea Mediterană și în Marea Egee, în cadrul.",
-   "url": "https://www.antena3.ro/externe/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-815542.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-12-19T01:26:00Z",
-   "fetched": "2026-12-23T18:57:47Z",
-   "image": "https://www.antena3.ro/thumbs/amp/2026/12/19/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-1128760.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zpC45Pola1LskhmM7e100A&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
    ],
    "places": [],
    "also": [],
