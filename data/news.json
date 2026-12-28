@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T09:13:57Z",
+ "updated": "2026-12-28T11:04:23Z",
  "items": [
+  {
+   "id": "8f38a5f88f92",
+   "lang": "bg",
+   "title": "Рогински: Дронът Magura потопи десетки руски кораби в Черно море",
+   "titles": {
+    "bg": "Рогински: Дронът Magura потопи десетки руски кораби в Черно море"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT19BTkx4bG5aZmI2OVlYQVNibEpMYWtoWnQzUWN3T1Q0MzF0MkxIRmRKUUVRdEh3aDFLWC1jRl9Dd1h5TVNnNzlxdjlsbkhRWkMyWUY4UlF2X3Q3SzFQb2M0dUtFNkhTbUFJMkxZb2dxY3VjUUhTNTBlUDFLUENTME90UGEwemp2Qzg4LXI2VGtXV1k5WHphT29hOEhiUGZpaU9HTjZzRFVySDQzZWNoOTNzVFlhSVZ4cm5j?oc=5",
+   "source": "www.bloombergtv.bg",
+   "published": "2026-12-28T09:01:00Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "8dd4a291d055",
    "lang": "en",
@@ -43,6 +65,28 @@
    "places": [
     "mangalia"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "85a5665a7919",
+   "lang": "en",
+   "title": "Drone-Hit Container Ship Sinks Off Bulgaria’s Black Sea Coast",
+   "titles": {
+    "en": "Drone-Hit Container Ship Sinks Off Bulgaria’s Black Sea Coast"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDMzaVRrYmdyOEdfeVFOdDBnbXQ4QUhDYU5ySnpDOWVvMGZZM1NRM0kwNTIwcWk1WTc3T0tfdmgzbGd5M1FEbDRMSWhlOUNyWUFEcDBVTFBPN1dtUlA5OVh5SEJ0Z21nOVkya0VHdzJEeHVVVWR6dmp1QUxWN19YbHI5dkNWOC0ySmR1dGhtNFlNMzdO?oc=5",
+   "source": "tovima.com",
+   "published": "2026-12-28T07:33:48Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -207,6 +251,92 @@
    "img_checked": true
   },
   {
+   "id": "7b9d15fb5111",
+   "lang": "ro",
+   "title": "Lovitură de milioane în Portul Constanța: Peste 1.000 de colete cu încălțăminte posibil contrafăcută, descoperite într-un container din China, cu destinația Ucraina",
+   "titles": {
+    "ro": "Lovitură de milioane în Portul Constanța: Peste 1.000 de colete cu încălțăminte posibil contrafăcută, descoperite într-un container din China, cu destinația Ucraina"
+   },
+   "summary": "Poliţiştii de frontieră din cadrul Gărzii de Coastă au descoperit, în Portul Constanţa şi în zona Ostrov, bunuri susceptibile a fi contrafăcute, în valoare de aproximativ 32 de milioane de lei. Cea ...",
+   "url": "https://www.stiripesurse.ro/lovitura-de-milioane-in-portul-constanta-peste-1000-de-colete-cu-incaltaminte-posibil-contrafacuta-descoperite-intr-un-container-din-china-cu-destinatia-ucraina_3947647",
+   "source": "stiripesurse",
+   "published": "2026-12-27T14:35:00Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "ct100.ro",
+     "url": "https://www.ct100.ro/incaltaminte-posibil-contrafacuta-in-valoare-de-peste-31-milioane-de-lei-descoperita-intr-un-container-din-portul-constanta/"
+    },
+    {
+     "source": "FocusPress",
+     "url": "https://focuspress.ro/bunuri-suspectate-a-fi-contrafacute-de-32-de-milioane-de-lei-descoperite-in-portul-constanta-si-la-ostrov-baca6795d/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "31bfe1558ac3",
+   "lang": "ro",
+   "title": "Produse contrafăcute în valoare de zeci de milioane de lei, găsite în Portul Constanța. Ce destinație aveau",
+   "titles": {
+    "ro": "Produse contrafăcute în valoare de zeci de milioane de lei, găsite în Portul Constanța. Ce destinație aveau"
+   },
+   "summary": "Polițiștii de frontieră din cadrul Gărzii de Coastă au descoperit, în Portul Constanța și în zona Ostrov, bunuri susceptibile a fi contrafăcute, în valoare de aproximativ 32 de milioane de lei. Cea ma ...",
+   "url": "https://ziare.com/contrabanda/produse-contrafacute-port-constanta-2056023",
+   "source": "Ziare.com",
+   "published": "2026-12-27T13:26:00Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "https://s1.ziareromania.ro/?mmid=89b3c56b0d450a138b",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.PoUeQFSosPvTLOCX1RZyqQ&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "România Liberă",
+     "url": "https://romanialibera.ro/la-zi/captura-de-marfa-contrafacuta-de-32-de-milioane-de-lei-in-portul-constanta-si-la-ostrov/"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ec9875cc5178",
+   "lang": "bg",
+   "title": "Рогински: В Черно море използваме десетки автономни лодки",
+   "titles": {
+    "bg": "Рогински: В Черно море използваме десетки автономни лодки"
+   },
+   "summary": "Повечето европейски военноморски сили все още разчитат на тези огромни кораби. Същото важи и за американския военноморски флот. Например, самолетоносачи променят маршрута си и се насочват към Близкия ...",
+   "url": "https://www.bloombergtv.bg/a/35-bloomberg-world/168656-roginski-v-cherno-more-izpolzvame-desetki-avtonomni-lodki",
+   "source": "Bloomberg TV Bulgaria",
+   "published": "2026-12-27T13:03:00Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "https://www.bloombergtv.bg/media/files/resized/article/1280x720/d55/06da7e863ad8dce0266904e040c02d55-media-player-24-dec-26-14402-am.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.yhkRGQmX_r60uTLDC7DgjQ&pid=News",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "82e7a09b3e14",
    "lang": "ro",
    "title": "LOVITURĂ a polițiștilor în Portul Constanța: Încălțăminte, lenjerie intimă și parfumuri de 32 de milioane de lei, cu destinația Ucraina și Republica Moldova",
@@ -339,6 +469,28 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2e705a9602d1",
+   "lang": "ro",
+   "title": "Rusia a atacat ținte ale industriei militare ucrainene și o navă de marfă în Marea Neagră",
+   "titles": {
+    "ro": "Rusia a atacat ținte ale industriei militare ucrainene și o navă de marfă în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3VsUGdIS1pmcmhWanROR0p4MHlDTmJQcGxMemxwX1lTYVZGWTJKcGFoNzE5Zk9KNW5yMjVzaXZtQ3RuUXEzaklHbkdMcFA0Tm5HQmpsWldYeVF5SDZkM0Zlb0FzYkRmRXBOcTlVV3BFRVZwOVhqbzBqVzJVUWFRZXp6amlZLTVuUl93YWNqLS1HYllOSlVPX1lucjZOaXd4TTJzQko5QVpuYVRrSWtCM3ViZXBvalVzREYwQ21mVHFYYTZwWjA1N2tjdVphNXZRdUlaa2JtYVYzYkNfbU5PbkVVd2lqUG5JMGRnZjIwb1Q2U2F0Xzh0TmFB?oc=5",
+   "source": "Agenzia Nova",
+   "published": "2026-12-27T09:00:07Z",
+   "fetched": "2026-12-28T10:59:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -10397,167 +10549,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "64432b30e8c6",
-   "lang": "en",
-   "title": "E4 and R4 ministers call for Black Sea grain ceasefire and secure Gulf navigation",
-   "titles": {
-    "en": "E4 and R4 ministers call for Black Sea grain ceasefire and secure Gulf navigation"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONTFLamc3NlBjT1pNbjNONU5IamhhdWExdlZzMnloRUg1RDlKRWNnaGJmY1RDU3U3VHZCQjVBdGZody1HNzZneVFLckp3eTRpakNXaGVhT2JCM0VOWGd0c3RJMWwzNGpPWU1WOC1tSkpSTl8yOFA5TnpHNERQZGs3bDJ3Y0c5TlZoT0V6UEZSejFlbkhadXM4Wk5mU21GUHd5QThaWVlCZGFQaUU2blRKYnFnWnZRVWl5TkVEVzY0OXlMeGxiNS1iM0VfV1Q5Rl9TeEhkN2ZIaVBNQmFuWVRlZUxn?oc=5",
-   "source": "INSIGHT EU MONITORING",
-   "published": "2026-12-19T03:03:36Z",
-   "fetched": "2026-12-19T09:42:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4f7e189c4053",
-   "lang": "ro",
-   "title": "Ce urmărește Rusia în Marea Neagră și de ce România a devenit o țintă strategică - Analiză Kyiv Post",
-   "titles": {
-    "ro": "Ce urmărește Rusia în Marea Neagră și de ce România a devenit o țintă strategică - Analiză Kyiv Post"
-   },
-   "summary": "Escaladarea acțiunilor militare și a războiului hibrid al Rusiei împotriva României testează determinarea NATO și pune în pericol securitatea alimentară globală.",
-   "url": "https://ziare.com/razboi-ucraina/rusia-atacuri-nave-marea-neagra-2054647",
-   "source": "Ziare.com",
-   "published": "2026-12-19T02:51:00Z",
-   "fetched": "2026-12-24T15:54:49Z",
-   "image": "https://s1.ziareromania.ro/?mmid=70b9b56b29508b846b",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.H8aWCx1BMYQmW-SD6ow2Ow&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "tvrinfo.ro",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDBxUTlFUExDVE5vcGM0N25uTXU2X0xSM19XM3ZMblZ4SjAzOVUzZHRoWGtWcm1UWjJMeWtyRmNkVWlmcXViWU5LeW5MMTZpWDNOT0I5RHlTakR2LVRmZURQd2E3X2VSN2JwdjFHOUJXMFJDZUlUNG9YNFQ4VUI0dDROY3BFRjdDSDRZNFR3Y2FmSU9weS1SNG5QUHFkZ3pJSlFuMGE2d1lHREFIZzZUOGdqQ0kwOXRyeFlzYmJB?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "397cc3e9bc54",
-   "lang": "ro",
-   "title": "FOTO+VIDEO.Marius Horia Țuțuianu, după atacurile cu drone de la Sulina „Nu mă așteptam să mai ajungă încă două drone”",
-   "titles": {
-    "ro": "FOTO+VIDEO.Marius Horia Țuțuianu, după atacurile cu drone de la Sulina „Nu mă așteptam să mai ajungă încă două drone”"
-   },
-   "summary": "Secretarul de stat in Ministerul Transporturilor, Marius Horia Tutuianu, a declarat astazi, 19 decembrie 2026, ca atacurile cu drone asupra navelor din apropiere de Sulina au produs mai multe interven ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-marius-horia-tutuianu-dupa-atacurile-cu-drone-de-la-sulina-nu-ma-asteptam-sa-mai-ajunga-inca-doua-drone-964700.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-19T02:45:00Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/19/Claudia%20M%C4%82NASE/tutuianu.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.wkHRNbTjHkuOAXMIV-62AQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "6268d75cdc87",
-   "lang": "ro",
-   "title": "Rusia acuză Ucraina de amplificarea tensiunilor în Marea Neagră și de folosirea coridorului cerealier pentru transporturi militare",
-   "titles": {
-    "ro": "Rusia acuză Ucraina de amplificarea tensiunilor în Marea Neagră și de folosirea coridorului cerealier pentru transporturi militare"
-   },
-   "summary": "Atât Rusia, cât și Ucraina au atacat nave din Marea Neagră, invocând faptul că acestea transportau încărcături cu destinație militară. Ministerul de Externe al Rusiei a acuzat vineri Ucraina că ...",
-   "url": "https://www.radioromania.ro/Actualitate/rusia-acuza-ucraina-de-amplificarea-tensiunilor-in-marea-neagra-si-de-folosirea-coridorului-cerealier-pentru-transporturi-militare-id251557.html",
-   "source": "radioromania",
-   "published": "2026-12-19T02:41:00Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI1JTJGMzAyOTMxOF8zMDI5/MzE4X3Byb2ZpbWVkaWEtMDMxMzA1NzM5/Mi5qcGcmaGFzaD1kYTEzNjRjOGRiNTQzMzUyMGQwNTNmNzUxY2M2MjNhYQ==.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.faw1bhzndrl6PqTe8epdQQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/rusia-acuza-ucraina-ca-foloseste-un-coridor-din-marea-neagra-pentru-transportul-de-cereale-pentru-incarcaturi-militare-escaladare-4087557"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "0bd3640915fc",
-   "lang": "en",
-   "title": "Romanian air alert following drone attacks on three ships in the Black Sea",
-   "titles": {
-    "en": "Romanian air alert following drone attacks on three ships in the Black Sea"
-   },
-   "summary": "Romania announced that three ships were subjected to drone attacks in the Black Sea, leading to an air alert and a Russian condemnation of Ukraine.",
-   "url": "https://alquds.com/en/posts/529728-romanian-air-alert-following-drone-attacks-on-three-ships-in-the-black-sea",
-   "source": "alquds",
-   "published": "2026-12-19T02:34:00Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "https://www.bing.com/th?id=ONUT.Xo4v4yTi8at2PZJgYbsu5g&pid=News",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ssbulten",
-     "url": "https://ssbulten.com.tr/en/gundem/detay/romania-says-three-ships-from-turkish-ports-attacked-by-drones-in-black-sea-f-16s-scrambled-under-nato-air-policing--33530"
-    },
-    {
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTNDMVA0NzkwWjV2QTZ5UkZGdXFoOVdMRWxBY1hha1YyZG04blJKOTdVcU9CYXdEZ2NnNU8zb2tTOFNOZ1RlZVFWVk9hRUtzQ3l5V19oei1CUVJ0Q21MdmlDbHZSQWJDVU1raHdhbjdSaWFqZ2Y4WDNnR2xUa0xpYk45dnc0UjhmbndrV2hFcHh6eDFweEliaWYzaUlfbmJxNkhJ?oc=5"
-    },
-    {
-     "source": "ssbulten.com.tr",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUXdFQlkzeDV6NmpPcGVpWktWQVh5WjVoejd2SzZLNE5PVktJOUlYRGw4dEt0ZEZNZFY1ek93RjloX19EdVhNRmtES2s0ZUwxelZ4UU1XRlplbnFvSUlhWjRNWGVDUmFXamh4QmVoNHp5ajlZUVBPckEzc3Blc09aYkc5LUJLZklCT2tDMWZXS19oMXJ2Tkg2bmY4RjRtTHE3a1Z3TXNNdjV1MXU1QnJhdjROWXU0Z1dzZnJiU196MWpBSFlsNnNadkhNbFJSWnl6S3ZWNGZScHN3RWNkb29zVDF6OHlqbklxUXJxNkZ5ck1nalEt?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "ed7c1dc883f8",
-   "lang": "en",
-   "title": "Bulgarian Defence Minister, Turkish Ambassador Discuss Measures to Strengthen Black Sea Security",
-   "titles": {
-    "en": "Bulgarian Defence Minister, Turkish Ambassador Discuss Measures to Strengthen Black Sea Security"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zaXJwYkJWTHFjWFg5UFFoSmhrcUJXdVRINTZiZ2FBMlBydHAyU0tUT2VGYWpuRVMwXy1tSkJFSTJHUHFpMGVmT0FYVS1YZml0Vmd5ZA?oc=5",
-   "source": "БТА",
-   "published": "2026-12-19T02:31:45Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

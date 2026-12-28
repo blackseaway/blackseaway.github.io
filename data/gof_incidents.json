@@ -4591,6 +4591,20 @@
    "lat": 60.5233,
    "detail": "position jump implies > 35 kn",
    "alert": false
+  },
+  {
+   "id": "ENTRY_RED-273395150-1798455906",
+   "type": "ENTRY_RED",
+   "t": "2026-12-28T11:05:12Z",
+   "mmsi": "273395150",
+   "imo": "9279434",
+   "name": "KAPITAN SAKHAROV",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.4147,
+   "lat": 59.558,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
+   "alert": true
   }
  ]
 }
