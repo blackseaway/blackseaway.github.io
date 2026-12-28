@@ -3,7 +3,7 @@ title: "Bulgaria is buying drones to watch the Black Sea, but its military canno
 date: 2026-12-28
 summary: "Defence Minister Dimitar Stoyanov says Bulgaria will certainly buy an unmanned aerial system in 2027. Defence spending will rise by 17% to €3.151 billion. But the law passed on 17 December lets the military act against drones only in Bulgaria's airspace and territorial waters, not in the economic zone where merchant ships were attacked."
 author: Black Sea Way newsroom
-image: assets/uploads/2026-12-28-drone-camera-illustration.jpg
+image: assets/uploads/2026-12-28-drone-view-ship-illustration.jpg
 kind: analysis
 draft: false
 ---
