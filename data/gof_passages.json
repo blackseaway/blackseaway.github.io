@@ -6985,6 +6985,15 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-28T08:50:55Z",
+   "dir": "in",
+   "mmsi": "266454000",
+   "imo": "9442914",
+   "name": "DONIA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

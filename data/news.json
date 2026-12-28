@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:43:07Z",
+ "updated": "2026-12-28T08:51:05Z",
  "items": [
   {
    "id": "8dd4a291d055",
@@ -8823,30 +8823,6 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2026-12-28T08:39:02Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10553,6 +10529,29 @@
    "places": [
     "danube"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e0ec84acc30f",
+   "lang": "ro",
+   "title": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei",
+   "titles": {
+    "ro": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei"
+   },
+   "summary": "Forțele navale și aeriene din șase state membre ale Uniunii Europene au desfășurat, în perioada 7-17 decembrie, exerciții și activități militare comune în Marea Mediterană și în Marea Egee, în cadrul.",
+   "url": "https://www.antena3.ro/externe/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-815542.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-19T01:26:00Z",
+   "fetched": "2026-12-28T08:47:41Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/12/19/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-1128760.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.zpC45Pola1LskhmM7e100A&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
