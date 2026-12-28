@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:46:30Z",
+ "updated": "2026-12-28T06:20:45Z",
  "items": [
   {
    "id": "3d61c912e4db",
@@ -3765,6 +3765,28 @@
    "img_checked": true
   },
   {
+   "id": "e1453e108525",
+   "lang": "en",
+   "title": "Wheat Prices Rise in Black Sea Region, 21 Dec 2026",
+   "titles": {
+    "en": "Wheat Prices Rise in Black Sea Region, 21 Dec 2026"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-21T17:12:33Z",
+   "fetched": "2026-12-28T06:17:10Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "grain",
+    "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "182c34e3aebd",
    "lang": "ro",
    "title": "România a trimis cea mai nouă corvetă ca să păzească sondele petroliere din Marea Neagră. La operațiune au participat și forțe NATO",
@@ -7124,6 +7146,34 @@
    "img_checked": true
   },
   {
+   "id": "afd56e76a2b2",
+   "lang": "en",
+   "title": "Romanian F-16s Down Drone After Russian Strikes on Three Ships",
+   "titles": {
+    "en": "Romanian F-16s Down Drone After Russian Strikes on Three Ships"
+   },
+   "summary": "Romania’s president says Russian drones launched from Crimea struck three merchant ships near the Sulina Canal as a tanker captain remained missing.",
+   "url": "https://www.hngn.com/articles/274171/20261219/romania-blames-russian-drones-strikes-three-ships.htm",
+   "source": "hngn",
+   "published": "2026-12-19T16:29:00Z",
+   "fetched": "2026-12-28T06:17:10Z",
+   "image": "https://d.hngn.com/en/full/309032/file-fishermen-row-past-ship-danubes-sulina-channel.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.u0GZ9MbhJW2gXQTrvFhCNQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "20eca2ea773d",
    "lang": "bg",
    "title": "Нов удар в Черно море: Атакуваният вчера кораб край Румъния отново е бил поразен",
@@ -8530,6 +8580,30 @@
    "img_checked": true
   },
   {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2026-12-28T06:17:10Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -9686,36 +9760,6 @@
    "img_checked": true
   },
   {
-   "id": "f70f9060615d",
-   "lang": "en",
-   "title": "Three Black Sea ships struck by drones: Romania",
-   "titles": {
-    "en": "Three Black Sea ships struck by drones: Romania"
-   },
-   "summary": "The Togo-flagged general cargo ship GMA Sultan was struck 4 nautical miles south-east of Romania's Sulina Canal, which connects the Danube River to the Black Sea. Authorities could not reach the crew ...",
-   "url": "https://www.tbsnews.net/worldbiz/europe/three-black-sea-ships-struck-drones-romania-1637201",
-   "source": "The Business Standard",
-   "published": "2026-12-19T05:16:00Z",
-   "fetched": "2026-12-28T05:42:17Z",
-   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/romania_black_sea_drone_attacks.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VIvmrFHxBFabaGeihTE0ww&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Fakti.bg",
-     "url": "https://fakti.bg/en/world/1112997-romania-russian-drones-struck-three-ships-in-the-black-sea"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "150c507c11be",
    "lang": "ro",
    "title": "Briefing de securitate la Ministerul Afacerilor Interne, după incidentele din Marea Neagră",
@@ -10445,30 +10489,6 @@
    "img_checked": true
   },
   {
-   "id": "3a857eec24a7",
-   "lang": "en",
-   "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing",
-   "titles": {
-    "en": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing"
-   },
-   "summary": "Romania’s maritime rescue agency ARSVOM sent its vessel Apollo alongside a Black Hawk helicopter to support the response. While crews worked near the burning tanker, another drone fell into the sea ...",
-   "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/",
-   "source": "Marine Insight",
-   "published": "2026-12-19T01:12:00Z",
-   "fetched": "2026-12-28T05:42:17Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Black-Sea.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.vJetrUaiADgXMnEQwm4b5Q&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "abed5718e88a",
    "lang": "ro",
    "title": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan",
@@ -10620,29 +10640,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "67a9e271ce67",
-   "lang": "ro",
-   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
-   "titles": {
-    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
-   },
-   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
-   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
-   "source": "Cotidianul",
-   "published": "2026-12-19T00:23:00Z",
-   "fetched": "2026-12-28T01:01:52Z",
-   "image": "https://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
