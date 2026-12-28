@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:34:29Z",
+ "updated": "2026-12-28T06:41:10Z",
  "items": [
   {
    "id": "3d61c912e4db",
@@ -1133,6 +1133,30 @@
     "attacks"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "135ec3c55d47",
+   "lang": "ro",
+   "title": "Finlanda și aliații NATO au blocat un posibil sabotaj asupra cablurilor subacvatice din Golful Finlandei: Principalul sabotor, un petrolier rusesc din „flota din umbră”",
+   "titles": {
+    "ro": "Finlanda și aliații NATO au blocat un posibil sabotaj asupra cablurilor subacvatice din Golful Finlandei: Principalul sabotor, un petrolier rusesc din „flota din umbră”"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNUndNcDdoYnJJa1hySWwzUXNVWjV4MDVHVy1udDh3MlZ4YXpLTHlENmJnd0M3eGljYjZLZDh2UTM3QnBxREJoYVNkQ1kwZWNBT21LV0VvSUdEZUJrUVdNUEhNM29PT3k4bVItZF8xeWtqQ2RwVzhTcmI4VjM0RVBqOHB5aVlEMTh5ZFV6eTE1R2NPUUJlZ3dJOW9PYU5ONk5WUGpnMUJlTFVRcXZta2dDSXhjZWdYTEdWVUx2aURPMVExYi0zNUZNVHlUdDk0MlVrUE9RMEdZLVN0eGVoTTNZTXZ2dVBwcy1aOExBOHA5YXBPRC1QM0Q0LUh3ZGlKREJ5Y0RTM1FLelZ1ZDlqZC0yNnVtZEpDVDJTQVJvM0ZZUEJ4SDk1QzNhQ29xeTRDSUU?oc=5",
+   "source": "DefenseRomania.ro",
+   "published": "2026-12-24T13:48:00Z",
+   "fetched": "2026-12-28T06:37:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [
+    "gulf-of-finland"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -4430,6 +4454,30 @@
    "places": [],
    "also": [],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "eae9e2e48369",
+   "lang": "en",
+   "title": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth",
+   "titles": {
+    "en": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGRoSlVxSEgtZllyMEpmcFg5dk9oVkJLQUtybEhjR2JJMkVUNm1RSGs3LUJEN3VJdXFqVUNTTmRBMk1JYVJEWVQ1M00tenVCMHhIMHR2RTkwWG1rdjd4aGRxYzJ2aGJyd3ozU19iSk15bHVZV3RtTWVBT19YYkhoa1RwdkRabE9q?oc=5",
+   "source": "Marine Insight",
+   "published": "2026-12-21T12:15:15Z",
+   "fetched": "2026-12-28T06:37:01Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -10535,84 +10583,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "abed5718e88a",
-   "lang": "ro",
-   "title": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan",
-   "titles": {
-    "ro": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan"
-   },
-   "summary": "Președintele Nicușor Dan participă sâmbătă, de la ora 10.00, la un briefing de securitate la sediul Ministerului Afacerilor Interne (MAI), anunță Administrația Prezidențială. Discuțiile vin la o zi ...",
-   "url": "https://www.cotidianul.ro/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-participa-si-nicusor-dan/",
-   "source": "Cotidianul",
-   "published": "2026-12-19T01:00:00Z",
-   "fetched": "2026-12-23T18:57:47Z",
-   "image": "https://cdn.aktual24.ro/wp-content/uploads/2026/12/nicusor-1200x645.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.RGD-8xe5EzrSqXLei-0xew&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s"
-    },
-    {
-     "source": "Aktual24",
-     "url": "https://www.aktual24.ro/nicusor-dan-briefing-de-securitate-la-mai-dupa-atacurile-din-marea-neagra-bolojan-cere-masuri-ferme-impreuna-cu-aliatii-nato/"
-    },
-    {
-     "source": "Radio France Internationale",
-     "url": "https://www.rfi.fr/ro/rom%C3%A2nia/20261219-pre%C5%9Fedintele-nicu%C5%9For-dan-particip%C4%83-la-un-briefing-de-securitate-pe-tema-securit%C4%83%C8%9Bii-din-marea-neagr%C4%83"
-    },
-    {
-     "source": "Puterea.ro",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdVFPYWtiU0xQOWZOVnVaS0JkRlc3Yi1SM28xTEc4aWZPUWc0MEJ6aWVheldnVDRnOUZFR3FJTXljaFZsNVphTEVfY2FQMEtPQmRiMExsTjJmR3NXQUZfYmNvT09rNS1tX2s5SE05VHBGXzdZb2RqSU1PbGlzT3EzeExrMDEweDRjRWR2RldqbnhGdktkbDdUTktNNV9pRTItLW5nejVKeGJXUi03cmxhUS14SURhNkhLUlVn?oc=5"
-    },
-    {
-     "source": "Romania TV",
-     "url": "https://www.romaniatv.net/bolojan-condamna-atacurile-cu-drone-in-marea-neagra-romania-trebuie-sa-ia-masuri-ferme-impreuna-cu-aliatii-din-nato-pentru-a-intari-apararea-si-a-descuraja-orice-amenintare_9987001.html"
-    },
-    {
-     "source": "QWER.ro",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU4zSUlXcFVNSVpEeC1sVE0xQVQwNFotOC1VczZtaFo4VV9vRGhVcklwZzFkWklBY2RmZmhYeVpBRmxJX09fVHNQTXdQS3FRSHplRWVpX0l4QjVDX2IyU0QxZndWenJ0VUk2M1hrSFNMLWpzVWczd2VnMGN0SWx4WVhpNUQwRmY4ZVdHQVBjU2dlNVNybFJyT282c3BjMEh6QWV2RUVPTGFUVzNLb3pfWjlaczh5YjRZUW1JRmtEYVhPZw?oc=5"
-    },
-    {
-     "source": "Digi FM",
-     "url": "https://www.digifm.ro/stiri/nicusor-dan-sedinta-de-urgenta-dupa-atacurile-cu-drone-din-marea-neagra-se-analizeaza-riscurile-pentru-romania-dupa-ce-trei-nave-au-fost-lovite-384533"
-    },
-    {
-     "source": "Veridica.md",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFkxb3VqZGpiZ1Q3Y0lVLTFPU0xNcDBuRDV3NzJqeWttOG93WjRSMFZVa0UxT2hnYkMtaWY4RXJ2b1A0Q1hFUl81eTA3Rm84LUhHamhmTXoxYWt0SjllT0JvY1FELS13SHlydWs0bjI0MkhYTUttN0NBc2g4UVlpek1Qb2hlVXQ4b3M5eHF1S1JMSUhQeFhSMGVLbE1USTEwUzgtRTFsSG9CR0JIenJkcURzUkU1VVZweTdSUVBGMXIzS2Y2bDhmajRDLW9VanVTa01TUFF5c0NDMmVNZi1RblFNVC10YkRlR2djYTRiOFpaTmZKY2lYWGYxVlZwNTg?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "47f2751f06ca",
-   "lang": "en",
-   "title": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea",
-   "titles": {
-    "en": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5",
-   "source": "Arab News PK",
-   "published": "2026-12-19T00:57:13Z",
-   "fetched": "2026-12-22T22:45:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
