@@ -40,8 +40,27 @@ def read_md(path: Path) -> tuple[dict, str]:
     return meta, body.strip()
 
 
+CAPTION_START = re.compile(
+    r"(Cover|Illustrati|Photo|Image|Map\b|Charts and maps|Корица|Илюстра|Снимка|Карта|"
+    r"Copert|Ilustra|Fotografi|Foto\b|Imagine|Hart)", re.I)
+CAPTION_CREDIT = re.compile(r"(Photos?|Image|Снимка|Foto|Imagine): ")
+
+
+def mark_captions(html: str) -> str:
+    """Give photo and map captions (paragraphs fully in italics) their own small style."""
+    blocks = re.split(r"\n(?=<)", html)
+    for i, b in enumerate(blocks):
+        if not (b.startswith("<p><em>") and b.rstrip().endswith("</em></p>")):
+            continue
+        text = re.sub(r"<[^>]+>", "", b)
+        after_picture = i > 0 and re.search(r"<img|<video", blocks[i - 1])
+        if after_picture or CAPTION_START.match(text) or (i == 0 and CAPTION_CREDIT.search(text)):
+            blocks[i] = '<p class="caption">' + b[3:]
+    return "\n".join(blocks)
+
+
 def md_to_html(body: str) -> str:
-    return markdown.markdown(body, extensions=["extra", "sane_lists"], output_format="html")
+    return mark_captions(markdown.markdown(body, extensions=["extra", "sane_lists"], output_format="html"))
 
 
 def load_posts(cfg: dict) -> list[dict]:

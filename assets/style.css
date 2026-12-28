@@ -199,6 +199,9 @@ table.data td:last-child, table.data th:last-child { text-align: right; font-var
 .notice { background: var(--soft); border-left: 3px solid var(--gold); padding: 10px 14px; font-size: 14px; }
 .prose { font-family: var(--serif); font-size: 19px; line-height: 1.65; }
 .prose h2 { font-size: 24px; margin-top: 34px; }
+.prose p.caption { font-family: var(--sans); font-size: 11px; line-height: 1.45; color: var(--ink-2); margin: 6px 0 18px; }
+.prose p.caption em { font-style: normal; }
+.prose p.caption:first-child { margin-top: -16px; }
 .prose li { margin: 6px 0; }
 /* tables inside articles */
 .prose table { width: 100%; border-collapse: collapse; margin: 22px 0; font-family: var(--sans); font-size: 15px; line-height: 1.5; border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
