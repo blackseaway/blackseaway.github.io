@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:51:05Z",
+ "updated": "2026-12-28T09:13:57Z",
  "items": [
   {
    "id": "8dd4a291d055",
@@ -204,6 +204,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "82e7a09b3e14",
+   "lang": "ro",
+   "title": "LOVITURĂ a polițiștilor în Portul Constanța: Încălțăminte, lenjerie intimă și parfumuri de 32 de milioane de lei, cu destinația Ucraina și Republica Moldova",
+   "titles": {
+    "ro": "LOVITURĂ a polițiștilor în Portul Constanța: Încălțăminte, lenjerie intimă și parfumuri de 32 de milioane de lei, cu destinația Ucraina și Republica Moldova"
+   },
+   "summary": "Polițiștii de frontieră au descoperit, în Portul Constanța mai multe bunuri susceptibile a aduce atingere unor mărci protejate de lege.",
+   "url": "https://ziarulamprenta.ro/stirile-zilei/lovitura-a-politistilor-in-portul-constanta-incaltaminte-lenjerie-intima-si-parfumuri-de-32-de-milioane-de-lei-cu-destinatia-ucraina-si-republica-moldova/614882/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-27T12:52:00Z",
+   "fetched": "2026-12-28T09:10:28Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/12/Untitled-5-10.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.83a6faw84OPl3CaphbaAgw&pid=News",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -981,6 +1006,10 @@
     {
      "source": "StreetInsider.com",
      "url": "https://www.streetinsider.com/Reuters/Russia+says+it+struck+cargo+vessel+near+Ukraines%C2%A0Odesa/27514891.html"
+    },
+    {
+     "source": "Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWtvZ3RFd1owZEtTYm5YQ2hHWlpPQUlOZUVHRmwtRHlnckFxWmdxM2tPaThScjNtOUduSk9CWDIxZG1NWDFyTFhRSWJRR0RpbjU5YWhHUks4eExMN3ZlYkVCd0ZBY2xMN3lyemtzSUEyWmdXWTVJX2laZll6eE5HbjFXV1J3RGRKN1FyVHBPQ2w1VzVmdTkxUGZR0gFWQVVfeXFMT0RId2lVWi1kSVpqNFB6QUh2bndXbERNcUk0OGxIVWZQanFKM0FJUXJUVFNPMDAtTGRwOGhKUmhtU3FnUmphdy1BLXBpWXEyOHZfT3FhYmc?oc=5"
     }
    ],
    "img_tried": true,
@@ -8187,6 +8216,30 @@
    "img_checked": true
   },
   {
+   "id": "ddc8a21d16ea",
+   "lang": "ro",
+   "title": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”",
+   "titles": {
+    "ro": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”"
+   },
+   "summary": "BBC, una dintre cele mai mari instituții media din lume, acordă o atenție majoră crizei de securitate din regiune, relatând sub titlul „România acuză Rusia de atacarea a trei nave comerciale în apele ...",
+   "url": "https://www.libertatea.ro/stiri/bbc-deschidere-situatia-romania-atacuri-drone-marea-neagra-dckrdg1",
+   "source": "Libertatea",
+   "published": "2026-12-19T12:21:00Z",
+   "fetched": "2026-12-28T09:10:28Z",
+   "image": "https://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4be5a2e53b69",
    "lang": "bg",
    "title": "НАТО коментира новите атаки в Черно море: Подкрепа за Румъния, но без директно обвинение към Русия",
@@ -10505,55 +10558,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "61c466465cd4",
-   "lang": "ro",
-   "title": "Ce spune ministrul Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România",
-   "titles": {
-    "ro": "Ce spune ministrul Apărării după ce trei nave au fost lovite de drone în Marea Neagră, aproape de România"
-   },
-   "summary": "Trei nave comerciale au fost lovite de drone vineri, 18 decembrie, în Marea Neagră, în apropiere de Sulina, iar comandantul uneia dintre acestea este dat dispărut. Șeful Departamentului pentru Situați ...",
-   "url": "https://psnews.ro/ce-spune-ministrul-apararii-dupa-ce-trei-nave-au-fost-lovite-de-drone-in-marea-neagra-aproape-de-romania/",
-   "source": "PS News",
-   "published": "2026-12-19T02:30:00Z",
-   "fetched": "2026-12-25T19:18:15Z",
-   "image": "https://psnews.ro/wp-content/uploads/2025/09/Stefan-Radu-Oprea.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.nKDQ3iTfuVqRMWqGk6pPCg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e0ec84acc30f",
-   "lang": "ro",
-   "title": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei",
-   "titles": {
-    "ro": "Șase țări europene își unesc forțele în Marea Mediterană. Operațiunea militară Irini are o nouă țintă: flota din umbră a Rusiei"
-   },
-   "summary": "Forțele navale și aeriene din șase state membre ale Uniunii Europene au desfășurat, în perioada 7-17 decembrie, exerciții și activități militare comune în Marea Mediterană și în Marea Egee, în cadrul.",
-   "url": "https://www.antena3.ro/externe/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-815542.html",
-   "source": "Antena 3 CNN",
-   "published": "2026-12-19T01:26:00Z",
-   "fetched": "2026-12-28T08:47:41Z",
-   "image": "https://www.antena3.ro/thumbs/amp/2026/12/19/sase-tari-europene-isi-unesc-fortele-in-marea-mediterana-operatiunea-militara-irini-are-o-noua-tinta-flota-din-umbra-a-rusiei-1128760.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.zpC45Pola1LskhmM7e100A&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
