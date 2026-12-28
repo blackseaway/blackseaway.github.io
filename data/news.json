@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-27T20:43:09Z",
+ "updated": "2026-12-28T01:05:37Z",
  "items": [
-  {
-   "id": "2586c34179bb",
-   "lang": "ro",
-   "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
-   "titles": {
-    "ro": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate"
-   },
-   "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a vizitat duminică portul militar Tulcea și Farul de aterizare de la Sulina, unde a evaluat activitatea Forțelor Navale și măsurile de adaptare la actualul context de securitate din zona Deltei Dunării. În cadrul vizitei a fost analizată și eficiența…",
-   "url": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485",
-   "source": "Digi24",
-   "published": "2026-12-27T16:32:58Z",
-   "fetched": "2026-12-27T20:39:05Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMyM18zMTQ0/MzIzX2E4MTc2ZjhiZTNmMDRiNGExY2Iy/ZjE5NWVhZmQ2YWFhLmpwZWcmaGFzaD02/MzVkZDVjNGYyOTRiMmY2Y2FkODA4OTc1NGUwMTFlOA==.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
   {
    "id": "071dfc438139",
    "lang": "bg",
@@ -50,6 +25,29 @@
    "img_checked": true
   },
   {
+   "id": "aa382a5fa318",
+   "lang": "en",
+   "title": "Russia says it struck Ukrainian energy facilities and cargo ship in Black Sea",
+   "titles": {
+    "en": "Russia says it struck Ukrainian energy facilities and cargo ship in Black Sea"
+   },
+   "summary": "",
+   "url": "https://article.wn.com/view/2026/12/27/Russia_says_it_struck_Ukrainian_energy_facilities_and_cargo_/",
+   "source": "article.wn.com",
+   "published": "2026-12-27T16:00:00Z",
+   "fetched": "2026-12-28T01:01:52Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "2c7a9944d337",
    "lang": "bg",
    "title": "​​​​​​​Търговското корабоплаване в Черно море отново е под прицел",
@@ -68,6 +66,34 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "229e1c672589",
+   "lang": "ro",
+   "title": "Ministrul Oprea, în vizită la Tulcea și Sulina: Securitatea la Dunăre și Marea Neagră, în centrul discuțiilor",
+   "titles": {
+    "ro": "Ministrul Oprea, în vizită la Tulcea și Sulina: Securitatea la Dunăre și Marea Neagră, în centrul discuțiilor"
+   },
+   "summary": "Ministrul Apărării Naționale a efectuat o vizită de lucru la Tulcea și Sulina, unde a discutat cu militarii despre provocările de securitate de la frontiera României, protejarea rutelor navigabile și ...",
+   "url": "https://www.radioromania.ro/Actualitate/ministrul-oprea-in-vizita-la-tulcea-si-sulina-securitatea-la-dunare-si-marea-neagra-in-centrul-discutiilor-id254012.html",
+   "source": "radioromania",
+   "published": "2026-12-27T13:25:00Z",
+   "fetched": "2026-12-28T01:01:52Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMyM18zMTQ0/MzIzX2E4MTc2ZjhiZTNmMDRiNGExY2Iy/ZjE5NWVhZmQ2YWFhLmpwZWcmaGFzaD02/MzVkZDVjNGYyOTRiMmY2Y2FkODA4OTc1NGUwMTFlOA==.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.K8yQBvoeFCXMzMTuDa14tw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -1009,27 +1035,29 @@
    "img_checked": true
   },
   {
-   "id": "9bd8f7ec22a3",
+   "id": "4bcba5105527",
    "lang": "en",
-   "title": "There is no doubt: Romania blames Russia over Black Sea drone strikes",
+   "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
    "titles": {
-    "en": "There is no doubt: Romania blames Russia over Black Sea drone strikes",
-    "ro": "Nu există nicio îndoială: România acuză Rusia de atacurile cu drone din Marea Neagră",
-    "bg": "Няма никакво съмнение: Румъния обвинява Русия за ударите с дронове в Черно море"
+    "en": "'There is no doubt': Romania blames Russia over Black Sea drone strikes"
    },
    "summary": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and ...",
-   "url": "https://www.msn.com/en-in/news/other/there-is-no-doubt-romania-blames-russia-over-black-sea-drone-strikes/ar-AA2jUYe0",
-   "source": "Euronews on MSN",
-   "published": "2026-12-24T11:23:05Z",
-   "fetched": "2026-12-24T19:49:28Z",
+   "url": "https://www.yahoo.com/news/world/articles/captain-missing-drones-strike-three-085102369.html",
+   "source": "Yahoo",
+   "published": "2026-12-24T11:23:00Z",
+   "fetched": "2026-12-28T01:01:52Z",
    "image": "https://www.bing.com/th?id=ONUT.NCZCnBUhbto_cEbPyXaEew&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NCZCnBUhbto_cEbPyXaEew&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.5rJdCutcSRoukYKg9jVlBQ&pid=News",
    "topics": [
     "policy",
     "attacks"
    ],
    "places": [],
    "also": [
+    {
+     "source": "Euronews on MSN",
+     "url": "https://www.msn.com/en-in/news/other/there-is-no-doubt-romania-blames-russia-over-black-sea-drone-strikes/ar-AA2jUYe0"
+    },
     {
      "source": "AOL.co.uk",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNEVhV3NiMkE1Q25iTHlpR09xemRHWXJUVDhxQ1hTcFViY1ZsWkRVSTQzbDlIN3U1eC1ha19Ib1BHRkxLU2h5akNzSlFEOV91U3lPeGFWM0VyY3YzczAzUG9QQzJlY3hnWlpWOUJZQUhXUWxLX1hfblJ1YmZhNzIzd2dfWERldFhJ?oc=5"
@@ -1043,7 +1071,6 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXJpb2R4ZW5mWF9lU0VWcGk0bWxQSkFCOXZWUTE3WEh3Qnk2dzhrVlNnZkw4bmVHR2NNNlQ5X3FkUWhKamlvUWFJZVJ5UDNWVTB6ck9lamVoc3FiMG84bVRWb1BaSHVYSDVYRjR5bmxBOTB6WTBjc01IU2VYYjZFaUpn?oc=5"
     }
    ],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -8384,6 +8411,29 @@
    "img_checked": true
   },
   {
+   "id": "23c70004dad4",
+   "lang": "ro",
+   "title": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”",
+   "titles": {
+    "ro": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”"
+   },
+   "summary": "Dan Neculăescu a mulțumit aliaților pentru mesajele de solidaritate și a cerut un răspuns colectiv la amenințările din Marea Neagră.",
+   "url": "https://evz.ro/dan-neculaescu-mesaj-catre-aliatii-nato-dupa-atacurile-din-marea-neagra-raspunsul-nostru-colectiv-este-esential.html",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-19T09:32:00Z",
+   "fetched": "2026-12-28T01:01:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0434979a7092",
    "lang": "en",
    "title": "Drones Strike Three Ships Off Romania Near Sulina Canal",
@@ -10444,6 +10494,29 @@
    "img_checked": true
   },
   {
+   "id": "67a9e271ce67",
+   "lang": "ro",
+   "title": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră",
+   "titles": {
+    "ro": "„O nouă escaladare iresponsabilă”. Reacția MAE după ce trei nave comerciale au fost lovite de drone în Marea Neagră"
+   },
+   "summary": "Noi și partenerii noștri 598 stocăm și/sau accesăm informații pe dispozitivul dvs., precum identificatorii cookie unici pentru prelucrarea datelor cu caracter personal. Puteți accepta sau gestiona pre ...",
+   "url": "https://www.cotidianul.ro/o-noua-escaladare-iresponsabila-reactia-mae-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-marea-neagra/",
+   "source": "Cotidianul",
+   "published": "2026-12-19T00:23:00Z",
+   "fetched": "2026-12-28T01:01:52Z",
+   "image": "https://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QJmzqurVyz4CVUwWl3axWw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "52270eeb8a07",
    "lang": "en",
    "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
@@ -10597,121 +10670,6 @@
     }
    ],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ddc8a21d16ea",
-   "lang": "ro",
-   "title": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”",
-   "titles": {
-    "ro": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”"
-   },
-   "summary": "BBC, una dintre cele mai mari instituții media din lume, acordă o atenție majoră crizei de securitate din regiune, relatând sub titlul „România acuză Rusia de atacarea a trei nave comerciale în apele ...",
-   "url": "https://www.libertatea.ro/stiri/bbc-deschidere-situatia-romania-atacuri-drone-marea-neagra-dckrdg1",
-   "source": "Libertatea",
-   "published": "2026-12-18T22:21:00Z",
-   "fetched": "2026-12-19T19:41:12Z",
-   "image": "https://www.g4media.ro/wp-content/uploads/2026/12/profimedia-1153231130.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "G4Media.ro",
-     "url": "https://www.g4media.ro/bbc-marea-neagra-cea-mai-periculoasa-ruta-maritima-atacuri-nave-romania-bulgaria.html"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYktYdDB2NUlRQjBhTnhiQ2dyZmdKaG9VSkc0Nm1sUjROTWQ0UGJsNHZ6NHRvQWwyZWFDam5pd2Zydk14RThjX2psQVdtS2xPRnZfVjB6TXVnb052dFpxWEh1cXZyam5IRDVOUVdacHJ5OXVtVWp0MG1QdDNjLUR6cG5LZnljWndxcW5ybTBoNnNhdXFkZXZubWVQVWVRZ00?oc=5"
-    },
-    {
-     "source": "Europa FM",
-     "url": "https://www.europafm.ro/ce-masuri-ia-romania-la-marea-neagra-bbc-scrie-ca-marea-neagra-a-devenit-cea-mai-periculoasa-ruta-maritima-din-lume/"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "db22a2534614",
-   "lang": "en",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "titles": {
-    "en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
-   },
-   "summary": "Romania has accused Russia of drone attacks on three cargo ships in Black Sea waters, escalating fears over maritime security near Ukraine.",
-   "url": "https://www.the-star.co.ke/news/world/2026-12-19-romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-countrys-waters",
-   "source": "The Star",
-   "published": "2026-12-18T22:20:00Z",
-   "fetched": "2026-12-19T17:37:10Z",
-   "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/19/TELEMMGLPICT000515665244_17976955248570_trans_NvBQzQNjv4BqyoS_LKYdJwLiu6zDiKC-kqA7XnyAa7h0BY1qE0kp2IU.jpeg?impolicy=OG-Standard",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5"
-    },
-    {
-     "source": "The Telegraph",
-     "url": "https://www.telegraph.co.uk/world-news/2026/12/19/fighter-jets-shoot-down-russian-drones-attacking-cargo-ship/"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5"
-    },
-    {
-     "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/f-16-shoots-down-russian-160233811.html"
-    },
-    {
-     "source": "en.politis.com.cy",
-     "url": "https://en.politis.com.cy/news/world/1086721/romanian-president-accuses-russia-of-attacking-three-black-sea-vessels"
-    },
-    {
-     "source": "gbnews",
-     "url": "https://www.gbnews.com/news/world/romania-accuses-russia-attack-three-cargo-ships"
-    },
-    {
-     "source": "POLITIS - To the point",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FJQUJUdVp1eS1wWFd5bXZ3RmFQR3l6M29LLWE4aTIyYTROT01sOHlyNmpheVdHZ3lTelc0ZHU5RWQ1ZVNYN3ZxVEFuT2dIMFZZbUswaDFrYzVwd3FNSU9lT1QzMzh6NnVWUDdqN1ZkaHh2RkFTZVRfSkFzbWtJd29zNHF3MmR6dXhXV2ZPZXltWkxuSmQ4cURQMzhiOXdkcHE5MkpGYmZiMjMtUUdHa3RwR0lhZw?oc=5"
-    },
-    {
-     "source": "Minneapolis Bulletin on MSN",
-     "url": "https://www.msn.com/en-us/news/other/romania-accuses-russia-of-attacking-three-cargo-ships-in-black-sea/ar-AA2jWYOs"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "3c5108dedf7d",
-   "lang": "en",
-   "title": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says",
-   "titles": {
-    "en": "Varna Naval Base’s Role in Bulgaria’s Maritime Security to Grow Amid Rising Black Sea Risks, Defence Chief Says"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSzQ0WGhGVk43ai15ZTNRek9JRExEYXdGTlVoU1FxOW9WOTJva0NjWGlUVWlIdnREMHBCT3BhTUF0a01UTGJSMUdQWTRpcWNXOEtadnZaOEgzQk9aV3NnY0hVRVdpOWJqdGU0M1ZOeDNBcW1xMUJ1VFlrMGZxeTNTZGJqSWpRWGJMVDFVQmtsQXZ1UVhpQ29uZFhiUnpqZ1dBNjJxUDRCbFlKWnI3d0I1ejRzNFl5NjB2Nk93RjBndlMyUQ?oc=5",
-   "source": "БТА",
-   "published": "2026-12-18T22:13:36Z",
-   "fetched": "2026-12-18T23:38:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "varna"
-   ],
-   "also": [],
    "img_checked": true
   }
  ]
