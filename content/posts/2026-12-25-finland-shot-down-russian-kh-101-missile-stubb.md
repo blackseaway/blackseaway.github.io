@@ -1,7 +1,7 @@
 ---
 title: "Finland shot down a Russian Kh-101 missile, Stubb says. What we know about the weapon"
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-kh-101-illustrative-cover.jpg
@@ -9,6 +9,13 @@ kind: news
 draft: false
 ---
 *Illustrative photo: Russian ground crew prepare a Kh-101 cruise missile for loading onto an aircraft. This is not the missile shot down over Finland.*
+
+## Update, 28 December
+
+- **Police have confirmed the type.** The object was a Russian Kh-101 cruise missile, the National Bureau of Investigation (KRP) said on 27 December, after examining the site ([MTV Uutiset](https://www.mtvuutiset.fi/artikkeli/pyhajarvella-alas-ammutun-ohjuksen-hylysta-loytyi-elektroniikkaa/9439850)). President Stubb had called this very probable two days earlier, while the head of the Border Guard had already named the type.
+- **The electronics are the key evidence now.** Investigators recovered them from the wreckage. They want to establish what explosives the missile carried, how much, and where it was originally meant to go. The parts were taken away on 26 December and the cordon was lifted the next day ([Finnish police](https://poliisi.fi/-/pyhajarvelle-pudotetun-ohjuksen-tarkempi-tekninen-tutkinta-on-aloitettu)).
+- **Finnish and Russian border authorities are due to meet in person** early this week, an official source told [Yle](https://yle.fi/a/74-20264051). Finland wants to know why the missile crossed the border. It will then decide whether to contact Russia's leadership.
+- **Was it deliberate? Assessments differ.** Defence Minister Antti Häkkänen said there were signs that Russia had made a mistake, among them the warning from St Petersburg ([The Defense Post](https://thedefensepost.com/2026/12/26/finland-sees-signs-russia-misfired-cruise-missile-that-entered-its-airspace/)). Finnish officials have not ruled anything out. The US-based Institute for the Study of War (ISW) finds an unintentional violation "implausible". It points to the missile's course towards the Haapajärvi depot and to Moscow's harsher rhetoric against Finland, but accepts that a malfunction is possible ([ISW](https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026)).
 
 ## Update, 26 December
 
@@ -100,4 +107,4 @@ On 8 July 2024 a missile hit the Okhmatdyt children's hospital in Kyiv. Two peop
 
 Read more: [Finland joins NATO's permanent air surveillance from 2027](/en/articles/finland-nato-permanent-air-surveillance-gulf-of-finland.html) · [Finland builds a counter-drone network along its Russian border](/en/articles/finland-border-guard-counter-drone-system.html)
 
-*All times are Finnish. First published on 25 December 2026, updated on 26 December. This is a developing story.*
+*All times are Finnish. First published on 25 December 2026, updated on 26 and 28 December. This is a developing story.*

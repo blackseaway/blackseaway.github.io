@@ -1,7 +1,7 @@
 ---
 title: "OSINT: what the Finnish missile photo shows. We compared the wreckage with known Kh-101 debris"
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type. Updated with the views of experts and officials on whether it was an accident."
 quote: "Russia is continuing its military aggression, which extends beyond Ukraine, in part to reduce aid and support for Ukraine from European states."
 quote_by: "Roman Bobeshto, editor-in-chief of Black Sea Way"
@@ -115,7 +115,7 @@ Only a month earlier, on 20 November, Kh-101 missiles fell in three places in Po
 
 ### What experts and officials say
 
-*Added on 26 December.*
+*Added on 26 December, updated on 28 December.*
 
 On the type of missile, the Finnish authorities and our comparison point the same way. On whether it was an accident, several experts have, independently of us, voiced doubts like ours:
 
@@ -123,6 +123,7 @@ On the type of missile, the Finnish authorities and our comparison point the sam
 - **Justin Crump**, head of the British defence intelligence firm Sibylline, told the [BBC](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo) that a deliberate provocation was the most likely explanation.
 - **Veli-Pekka Tynkkynen**, a professor at the University of Helsinki who studies Russia, says Moscow had time to correct the missile's course or destroy it, so it probably did not drift in by accident ([Daily Northern, citing Yle](https://www.dailynorthern.com/43389/experts-say-russia-is-testing-finlands-limits-with-airspace-incursions/)).
 - **Joakim Paasikivi**, a Swedish military expert, says he does not really understand how a cruise missile could be launched by mistake ([Yle](https://yle.fi/a/74-20263911)). He also says a technical or programming error is possible.
+- **The Institute for the Study of War (ISW)**, a US think tank, finds an unintentional violation "implausible", though it accepts that a malfunction is possible ([ISW](https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026)).
 
 The EU's foreign policy chief, **Kaja Kallas**, called the incident part of a growing series of "reckless provocations by Moscow" ([LaPresse](https://uk.lapresse.it/world-en/2026/12/25/finland-kallas-another-reckless-provocation-from-russia/)).
 
