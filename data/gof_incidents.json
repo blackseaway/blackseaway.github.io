@@ -4605,6 +4605,20 @@
    "lat": 59.558,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~5 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273432110-1798484600",
+   "type": "ENTRY_RED",
+   "t": "2026-12-28T19:03:53Z",
+   "mmsi": "273432110",
+   "imo": "9202053",
+   "name": "SEVERNIY PROECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2512,
+   "lat": 59.5216,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
