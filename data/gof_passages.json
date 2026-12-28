@@ -6910,6 +6910,50 @@
    "name": "M/V AURELIA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-28T05:46:39Z",
+   "dir": "in",
+   "mmsi": "258751000",
+   "imo": "9358931",
+   "name": "STEN HIDRA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-28T05:46:38Z",
+   "dir": "out",
+   "mmsi": "636025194",
+   "imo": "9312858",
+   "name": "ANEMONI",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-28T05:46:38Z",
+   "dir": "in",
+   "mmsi": "230687000",
+   "imo": "9892432",
+   "name": "JAARLI",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-28T05:46:29Z",
+   "dir": "out",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

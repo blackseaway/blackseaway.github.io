@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-28T01:05:37Z",
+ "updated": "2026-12-28T05:46:30Z",
  "items": [
+  {
+   "id": "3d61c912e4db",
+   "lang": "en",
+   "title": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions",
+   "titles": {
+    "en": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUGJfTU1VMnpJYTgtNU5HcFBzLW45QjE4QVhtZjJHUkxCZWZTbXNFTUQzQTRabTVyVndwZWtqWnlCbTZFSkN0VV9TVFFubTZnbjd1MW1ERFl6WlJVdjJnYzYxbzVteFQzRnBBYzF0U1djU0kycmxybGVoOXNzWm4zLWJKS2lkLUxRaTVjbVM2Q3kwTlZ5a1J4NnZrM1otWU9GdTZxZ3JSaG1PQUhjUER0OV9UWlhvT0RpeTdvOHctd0JDOEpONnc0RjJ4QjZqVzc0am9icm56cllKa2JKcHp0cU5kYk9mVjZrZlc2aQ?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-28T03:26:22Z",
+   "fetched": "2026-12-28T05:42:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "730e6d81e217",
+   "lang": "en",
+   "title": "Russian drone strikes on Kyiv kill one, injure six; Moscow says it hit cargo ship near Odesa",
+   "titles": {
+    "en": "Russian drone strikes on Kyiv kill one, injure six; Moscow says it hit cargo ship near Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjN4c2V3Ml9FOG5kOEU5eEhaZ1pfUjlNek12eUtrNVR6Qkw0U0xhcDZzLUtwcW1iNDl3N1pnTmVuMHVUSXUyNjV4NG0xZWo3VURMOWszNHNaWm9PZHg2aE5hbmlaUUdUU254ZjR5UDJuQS1xR3hIVks4TUxqRkxLbk1UMDNUWE9KeWxHU1VBeWdKUzh5aU9Rc0Q5UWJQS083c2lpVW9YbUFSQmhpU2NXSUNnTmlwcWc?oc=5",
+   "source": "Goa Chronicle",
+   "published": "2026-12-28T02:42:02Z",
+   "fetched": "2026-12-28T05:42:17Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "071dfc438139",
    "lang": "bg",
@@ -710,7 +756,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Novinite.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcjJnSzBGMFdYV2czZEpVS2lGUWpPNmpwcF9PUDQ1UXJtVXNOOTdQZV82Yk9Ea0w3dVMzbFRYeDR3MzFGZVJXaWRqS3daRGdTcjVKSWhwSFRiaTZ1eE9SV3picnJuRXFQUk5kdzVQUjdFTDBoRnBsYjdoLXdJbHp3V2hYbVRnQ1JIYkhwSGN0Vy1OYnRFVE1DMnU2Zk16R3hJTlhmc3NoYk5aTThuZndaMTZGU0ZZV3ZZQ3lzY2ZOOA?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -8863,6 +8914,30 @@
    "img_checked": true
   },
   {
+   "id": "e695e2020e13",
+   "lang": "en",
+   "title": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
+   "titles": {
+    "en": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters"
+   },
+   "summary": "A Romanian F-16 fighter jet shot down a drone in the country’s airspace over the Black Sea, as the country blamed Russia for attacking shipping in the waterway.",
+   "url": "https://www.yahoo.com/news/world/articles/f-16-shoots-down-russian-160233811.html",
+   "source": "Yahoo",
+   "published": "2026-12-19T08:02:00Z",
+   "fetched": "2026-12-28T05:42:17Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/545160fee578365927aa19cb6be4a150d50dca86647883a6f1634060676aab2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F74d2c5ec9c9f37a171021c27c8fce5cb.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tRqvkoOpgnzwrBJI8t8fJg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "44211ac03b9f",
    "lang": "en",
    "title": "Condemnation of Russian drone attacks in the Black Sea",
@@ -9611,6 +9686,36 @@
    "img_checked": true
   },
   {
+   "id": "f70f9060615d",
+   "lang": "en",
+   "title": "Three Black Sea ships struck by drones: Romania",
+   "titles": {
+    "en": "Three Black Sea ships struck by drones: Romania"
+   },
+   "summary": "The Togo-flagged general cargo ship GMA Sultan was struck 4 nautical miles south-east of Romania's Sulina Canal, which connects the Danube River to the Black Sea. Authorities could not reach the crew ...",
+   "url": "https://www.tbsnews.net/worldbiz/europe/three-black-sea-ships-struck-drones-romania-1637201",
+   "source": "The Business Standard",
+   "published": "2026-12-19T05:16:00Z",
+   "fetched": "2026-12-28T05:42:17Z",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/romania_black_sea_drone_attacks.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.VIvmrFHxBFabaGeihTE0ww&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [
+    {
+     "source": "Fakti.bg",
+     "url": "https://fakti.bg/en/world/1112997-romania-russian-drones-struck-three-ships-in-the-black-sea"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "150c507c11be",
    "lang": "ro",
    "title": "Briefing de securitate la Ministerul Afacerilor Interne, după incidentele din Marea Neagră",
@@ -10340,6 +10445,30 @@
    "img_checked": true
   },
   {
+   "id": "3a857eec24a7",
+   "lang": "en",
+   "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing",
+   "titles": {
+    "en": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing"
+   },
+   "summary": "Romania’s maritime rescue agency ARSVOM sent its vessel Apollo alongside a Black Hawk helicopter to support the response. While crews worked near the burning tanker, another drone fell into the sea ...",
+   "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/",
+   "source": "Marine Insight",
+   "published": "2026-12-19T01:12:00Z",
+   "fetched": "2026-12-28T05:42:17Z",
+   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Black-Sea.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vJetrUaiADgXMnEQwm4b5Q&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "abed5718e88a",
    "lang": "ro",
    "title": "Briefing de securitate la MAI, după ce trei nave au fost lovite de drone în Marea Neagră. Participă și Nicușor Dan",
@@ -10513,162 +10642,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "52270eeb8a07",
-   "lang": "en",
-   "title": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026",
-   "titles": {
-    "en": "Wheat Prices Ease in Black Sea Region, 18 Dec 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1QQ2F5RUhIMHpzcFhjODU4eW5IMlh1UlJJa2kxQjhhUjNWMTVKcjNHVTdleU84NnpPSEh1cFY1blpvN25aWlE1VlJBTndsbWhIcXMwcnlmcUpkSk1RMHB4UThXM2VDeVRXNHB0Ukh6WTNYWEJDdmRVdXFwbGV4NlRWa0lYanJsRm5GTVpueGkzOVYzTW9ncg?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-18T23:35:40Z",
-   "fetched": "2026-12-24T16:54:37Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "grain",
-    "prices"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbU5PSTZCeHJqVDZTMHRobzRyb0Vpa2E2Sm5WbzktLWhvX2Npbk1kRDBHWlpUNTQydDRYYktBVnpaUVhlWVlaZGVMVlpydEZYUDk0RjVMd2x1dmtFODRLZGE3SGd2UlpuUUYtTk1TMEVWd0cxbVpWeTl4blJjdTNkQl9kWGZGbThIQm5RS2Q2RkMzbmozTWs0b09aY09RWkJoMmJ5eE1GNWtTVWNXS3lzS1hn?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREFtaS1fcjhYOGtqMUxfc2hfUWdFUk01UXlpX2Y5VU5XS1k3MWtQSzhPRWU0WHdJTG51R0NyZ3BBYjBKU05Ea3MtVlhpMnZvVFgwVG5tMEU5NTJ2QWk0ZUR5VVJKd2M4ZGJaOFo5Z001OFVaY1FhcExpaXZSMV9NZmZpZzZ4dTduUnd4X1VPUDBXWnN6Z0xGR2FZSk5SV016SnEw?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJYYUt6bURYOUVrNDhiUVh3MC1Ob1NwUjlLMVZMQi12TFRDSTlaNERrcmQ5S1JIeW1IRnBYLW56dUhKSXktZWlLUFN1b05yWmFUczZJcGpRNm8wS0ltQnRMbGR6QWJ2cG85X1N6N0RoMW0yNFpjbFVONlBHbGt4NkMtakdWN0hmdkhJQUFxQ2hzSGl1MjROZ3dPVDNQRWdhY3ZCRVlB?oc=5"
-    },
-    {
-     "source": "CMB News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "2b797ddeca2a",
-   "lang": "ro",
-   "title": "Dan Neculăescu, după atacurile asupra navelor din Marea Neagră: „Sunt recunoscător pentru sprijinul primit de România”",
-   "titles": {
-    "ro": "Dan Neculăescu, după atacurile asupra navelor din Marea Neagră: „Sunt recunoscător pentru sprijinul primit de România”"
-   },
-   "summary": "Ministrul de Externe Dan Neculăescu le mulțumește celor care au transmis mesaje de sprijin României după ce trei nave au fost lovite de drone în Marea Neagră și avertizează că Rusia continuă să escala ...",
-   "url": "https://stirileprotv.ro/stiri/politic/dan-neculaescu-dupa-atacurile-asupra-navelor-din-marea-neagra-sunt-recunoscator-pentru-sprijinul-primit-de-romania.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-18T23:22:00Z",
-   "fetched": "2026-12-26T13:58:56Z",
-   "image": "https://stirileprotv.ro/img/2026/12/10/205515/dan-neculaescu-gettyimages-2307022600.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C21&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.VdaEj7BRJobcdaJ8N0axrg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMmNCbVJaZFVMZUY3SVN3RTFXVDVwLUtnaEhSekUtcEVWd2dwU2lFQU43aElsYW1laVYxaEk4MU9ObGdGZnEzX1pjbFFTeUFRem9DaTJSWVh4d2xsamRzTFJqYXdIS0pNSGktLXhhdHhiMmtzdzV1RE9mZVE5NXppVG1heGlBejI4QWY0SmlEZ19rZ05XZktCU1lB?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "88ae1a175fa4",
-   "lang": "en",
-   "title": "Attacks in the Black Sea/ Albania Reacts: Serious Threat",
-   "titles": {
-    "en": "Attacks in the Black Sea/ Albania Reacts: Serious Threat"
-   },
-   "summary": "Black SeaEuropean countries have reacted by strongly condemning drone attacks on three merchant ships in the Black Sea, near the Romanian port of Sulina ...",
-   "url": "https://www.cna.al/english/politike/et-ne-detin-e-zi-reagon-mejp-i483855",
-   "source": "CNA",
-   "published": "2026-12-18T23:10:00Z",
-   "fetched": "2026-12-19T20:41:59Z",
-   "image": "https://media.cna.al/cna.al/media3/-1200-630-1797711126x720-404-tanker-from-turkiye-catches-fire-off-romania-as-black-sea-ship-attacks-spread-3230344-20261015090654-6b26aeb72735c-373.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.DZNR2zh9Z_dY-nUtjpZ2XQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5ad43552ce5e",
-   "lang": "en",
-   "title": "Romanian F-16s Down Black Sea Drone After Ship Attacks",
-   "titles": {
-    "en": "Romanian F-16s Down Black Sea Drone After Ship Attacks"
-   },
-   "summary": "Romanian F-16 pilots shot down a drone over the Black Sea on Saturday after Bucharest blamed Russia for Friday drone strikes on three commercial ships.",
-   "url": "https://streamlinefeed.co.ke/news/romanian-f16s-down-black-sea-drone-after-ship-attacks",
-   "source": "streamlinefeed",
-   "published": "2026-12-18T23:07:00Z",
-   "fetched": "2026-12-19T18:46:30Z",
-   "image": "https://streamlinefeed.co.ke/news-fallbacks/world-news.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.DxCzX8Zlci0cUrH09VIdLg&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Mena FN",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDk3elQyaVdHb0lhMFVmVENMQ3hJV21zaGU4cWtxXzdpVXdlN3pYV05MTTl6M1hFbUN6dGZkeHlORmtlS2Q0UTNfaE80aVRqZUsyUE1qNWtUV2RQRi05c3NOOF9IUUpjTzF2S21ia0FvTndlM29sbzl5RWQxZGtPMjBB?oc=5"
-    },
-    {
-     "source": "hngn",
-     "url": "https://www.hngn.com/articles/274171/20261219/romania-blames-russian-drones-strikes-three-ships.htm"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "2d87fcd5808d",
-   "lang": "en",
-   "title": "Romanian authorities battle tanker fire in Black Sea",
-   "titles": {
-    "en": "Romanian authorities battle tanker fire in Black Sea"
-   },
-   "summary": "Romanian authorities responded Friday to a fire that broke out aboard the Panama-flagged oil and chemical tanker Oris Sofi in the Black Sea, the Naval Authority said.",
-   "url": "https://apnews.com/video/romanian-authorities-battle-tanker-fire-in-black-sea-3d5e8a97a4f44edbb6b1096ae16e408e",
-   "source": "Associated Press News",
-   "published": "2026-12-18T22:25:00Z",
-   "fetched": "2026-12-19T08:23:13Z",
-   "image": "https://www.bing.com/th?id=ONUT.7a_-K5LOGtLteY3Y9rfLYA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7a_-K5LOGtLteY3Y9rfLYA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Cyprus Inform",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdkxYbV9jQmxkYlBGQlBha2xSaXFnVnEyT0Y2S2t4SXoxNExxdDM5akc0aXpXamNSdUkyREwzaUV0a0NyMTFYQ0ZJbkdITFNCSDQ4N25fQmJnX29Mb3R4QkpCbllkRDE1X0hTMmlRRzR1anBteThKc2k4WldGczhISVpOajBHbjNwNHJlN3daWi1fV25HdkVOOFU3ZG1DZUlTTFlpa0htYTZWakUtWGt1WFY3ZE5ZZ1JYeXB0Zy1oSlJJQnFyQlI5bkIwM2pid1E4VXpTcUR4WWs?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
