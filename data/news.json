@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:20:45Z",
+ "updated": "2026-12-28T06:34:29Z",
  "items": [
   {
    "id": "3d61c912e4db",
@@ -45,6 +45,29 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5b4219e34fb4",
+   "lang": "en",
+   "title": "Turkey's Giresunport cuts 45 jobs amid Black Sea shipping downturn",
+   "titles": {
+    "en": "Turkey's Giresunport cuts 45 jobs amid Black Sea shipping downturn"
+   },
+   "summary": "The Giresun port authority recorded five cargo vessel arrivals in November compared with 14 in June. A maritime workers’ group has called for all 45 employees to be reinstated.",
+   "url": "https://www.bairdmaritime.com/shipping/ports/giresun-port-cuts-45-jobs",
+   "source": "Baird Maritime",
+   "published": "2026-12-27T21:55:00Z",
+   "fetched": "2026-12-28T06:30:21Z",
+   "image": "https://media.assettype.com/bairdmaritime%2F2026-12-28%2Fmrifz8dt%2FGiresun-Port.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.d-sqftU5Mbl4-tBgxP12fg&pid=News",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -115,26 +138,32 @@
    "img_checked": true
   },
   {
-   "id": "229e1c672589",
+   "id": "658b753b27ca",
    "lang": "ro",
-   "title": "Ministrul Oprea, în vizită la Tulcea și Sulina: Securitatea la Dunăre și Marea Neagră, în centrul discuțiilor",
+   "title": "Securitatea în zona Deltei și la Marea Neagră, discutată de ministrul Apărării în portul militar TULCEA și la SULINA",
    "titles": {
-    "ro": "Ministrul Oprea, în vizită la Tulcea și Sulina: Securitatea la Dunăre și Marea Neagră, în centrul discuțiilor"
+    "ro": "Securitatea în zona Deltei și la Marea Neagră, discutată de ministrul Apărării în portul militar TULCEA și la SULINA"
    },
-   "summary": "Ministrul Apărării Naționale a efectuat o vizită de lucru la Tulcea și Sulina, unde a discutat cu militarii despre provocările de securitate de la frontiera României, protejarea rutelor navigabile și ...",
-   "url": "https://www.radioromania.ro/Actualitate/ministrul-oprea-in-vizita-la-tulcea-si-sulina-securitatea-la-dunare-si-marea-neagra-in-centrul-discutiilor-id254012.html",
-   "source": "radioromania",
-   "published": "2026-12-27T13:25:00Z",
-   "fetched": "2026-12-28T01:01:52Z",
+   "summary": "Ministrul Apărării Naţionale, Ştefan Radu Oprea, a vizitat duminică portul militar Tulcea şi Farul de aterizare de la Sulina, unde a analizat activitatea structurilor Forţelor Navale şi măsurile de ad ...",
+   "url": "https://www.radioconstanta.ro/2026/12/28/securitatea-in-zona-deltei-si-la-marea-neagra-discutata-de-ministrul-apararii-in-portul-militar-tulcea-si-la-sulina/",
+   "source": "radioconstanta",
+   "published": "2026-12-27T10:21:00Z",
+   "fetched": "2026-12-28T06:30:21Z",
    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMyM18zMTQ0/MzIzX2E4MTc2ZjhiZTNmMDRiNGExY2Iy/ZjE5NWVhZmQ2YWFhLmpwZWcmaGFzaD02/MzVkZDVjNGYyOTRiMmY2Y2FkODA4OTc1NGUwMTFlOA==.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.K8yQBvoeFCXMzMTuDa14tw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BzoMv6r0oW85iavqAWcYlg&pid=News",
    "topics": [
-    "policy"
+    "policy",
+    "shipping",
+    "ports"
    ],
    "places": [
     "danube"
    ],
    "also": [
+    {
+     "source": "radioromania",
+     "url": "https://www.radioromania.ro/Actualitate/ministrul-oprea-in-vizita-la-tulcea-si-sulina-securitatea-la-dunare-si-marea-neagra-in-centrul-discutiilor-id254012.html"
+    },
     {
      "source": "Digi24",
      "url": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485"
@@ -833,6 +862,28 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "2f39fe4e5d48",
+   "lang": "ro",
+   "title": "Pată uriașă de petrol în Marea Neagră, în urma atacului asupra unui petrolier rusesc. Poluarea s-a triplat într-o zi",
+   "titles": {
+    "ro": "Pată uriașă de petrol în Marea Neagră, în urma atacului asupra unui petrolier rusesc. Poluarea s-a triplat într-o zi"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUWNLSU82TTNpdkJ5QlhVUUdGR0VxUWlYS2J1ZnNLRGlKMkkzUUZVRVBIRkRuYk03UThJemtoY0laeUtGYVN1b0Q2ODN2V185RXNvbEN1YmNLa18yMFdIaUp0MU9ZclhhM0JiVHlib0FoZWUxdzVheTVFd2VGbU5EQzNicUI3QzdXVjdMSlNYMU5rdkpkRXQxckJvYmJteHpWc2NUYUhqQlZYckoyd0pqazNJMzlEd3lTcGFFd3ZjVHFZUEwxTkpjYXA2VC14QlFBaHFqeHo4bVprSFpiSldjX3pmZ3ZFWnBoVktz?oc=5",
+   "source": "Mediafax",
+   "published": "2026-12-25T08:00:00Z",
+   "fetched": "2026-12-28T06:30:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
    "img_checked": true
   },
   {
@@ -2683,6 +2734,28 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ee83813c5f4b",
+   "lang": "en",
+   "title": "Indian Seafarers Safe After Multiple Tanker Strikes In Iraq, Red Sea And Black Sea",
+   "titles": {
+    "en": "Indian Seafarers Safe After Multiple Tanker Strikes In Iraq, Red Sea And Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmtpMlRuSFY2Tm8xRFJKUzcyTkFfV3YtTUwtZHNfQXNyQldnTHN1TWFlbUVMQkl2NzRBaU9LNTEzOGdhXzBORUVyeVpBQTdHa0Y2Nlg3enp5a0tXN3cyVWFkeWROdkhvMG1UODhrQkxmNW9hem9SaXZDZkJrZ3MwdmdXVHVFd0FWazJjaW5jMTMzeDFmZFhLUGVPRGhGTWxoNmtsblZ6UE1pd9IBrwFBVV95cUxPVTFZVFZTcHlmN0VnR2xrNmpiaG15enQ0WXFWVGJCSjQyNWcycC1CdDBGSzJvX09iSHBWeXRmdUxKdmNQN19XeURLMUpEM3lIR0pOQ056Q0p2R3BSSEF1Y1BmM3pRSFpEZ2VhSmFFdTA0TTJibGNmbTNjd3dxZWZXNjBOV3ptM1VLVF9vZURaQTA4anlraHg0S05Ic3MtTXV0RDgyU1YxUy1Yb0xXY2dj?oc=5",
+   "source": "Odisha Bytes",
+   "published": "2026-12-22T12:04:00Z",
+   "fetched": "2026-12-28T06:30:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -8580,30 +8653,6 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2026-12-28T06:17:10Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10561,82 +10610,6 @@
    "topics": [
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "54bc6fa68f16",
-   "lang": "en",
-   "title": "Black Sea escalation: Three ships hit by drones near Romania; Russia and Ukraine trade blame",
-   "titles": {
-    "en": "Black Sea escalation: Three ships hit by drones near Romania; Russia and Ukraine trade blame"
-   },
-   "summary": "Three commercial vessels were struck by drones off Romania's Black Sea coast on December 18, triggering a fresh diplomatic exchange between Moscow and Kyiv over attacks on maritime traffic.",
-   "url": "https://www.msn.com/en-in/news/other/black-sea-escalation-three-ships-hit-by-drones-near-romania-russia-and-ukraine-trade-blame/ar-AA2jViiW",
-   "source": "Times Now on MSN",
-   "published": "2026-12-19T00:52:14Z",
-   "fetched": "2026-12-26T18:03:33Z",
-   "image": "https://www.marineinsight.com/wp-content/uploads/2026/12/Drone-strike.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.XZTV5Nn4iKAARhl0LqwtWA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "romaniajournal",
-     "url": "https://www.romaniajournal.ro/society-people/russian-drones-hit-three-ships-in-romanias-black-sea-waters/"
-    },
-    {
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/romania-russia-drone-strikes-merchant-ships-danube/"
-    },
-    {
-     "source": "Marine Insight",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGRoSlVxSEgtZllyMEpmcFg5dk9oVkJLQUtybEhjR2JJMkVUNm1RSGs3LUJEN3VJdXFqVUNTTmRBMk1JYVJEWVQ1M00tenVCMHhIMHR2RTkwWG1rdjd4aGRxYzJ2aGJyd3ozU19iSk15bHVZV3RtTWVBT19YYkhoa1RwdkRabE9q?oc=5"
-    },
-    {
-     "source": "GreekReporter.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdV9mWWlWUWNYZWRzdEFzYWhFMTNYUDFqNmRuenVHWVFlc3IwcUFVdFRSbFpFLTFGbk1lN19jZGRtNXNTc0tWemVvamRmMDhpMklwdEFyR2tVc2R4TzJfR3dya1BkamxPeFJOcHRSamx2ZnpOWkdkV3lwUG9vaEVuWno4TUdmTlE5?oc=5"
-    },
-    {
-     "source": "Ship & Bunker",
-     "url": "https://shipandbunker.com/news/emea/368961-romania-blames-russia-after-three-vessels-hit-in-black-sea"
-    },
-    {
-     "source": "TradeWinds News",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHZmNUdrbHFwdjE1aDdEZDZvczMwdXo0a2xsVGxUZHNoeEdTeDhZR1NRWVZUV3k5ak1MbW0zU2hYWXNCNVo2ZHZiNjNSLXl0STlPcjczd2pQZFpsd2JmdzZRMEFCRG9wbFRkLUp0Wkc5UGt0SE9rTVV3WWxmNDQ3aTdYMDNfLW5ReENoanhyUkhuLU5VMEk2YnN0Wjc2WVllc2I5cEVpYllIektTT2Etanh2SFFKQQ?oc=5"
-    },
-    {
-     "source": "The Romania Journal",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWlwcWNBTzdYWVlLaFJGVEFscDlremE0cmM5Rk1VeXdTMmNqdHNBQjB6UEJPa0w3OHNacFFva1NYNHFrY1hvOFlQb1JVN0JRcFhrSkdnSUoxOHpSMXFJY0h3UDNERnAyd3Ric0NfcVlHaGgwQU9kVXM0a2NvVTVYZklxd2tFcVNBVDFtOW10UEVpN2gwTHNYZms3bzZWdE5fbmxYOHpLUEfSAa4BQVVfeXFMUGFwaGxXMlp6MlZCYTRVRE4wMGhVQVpqUExtdWFsT0lYbktscGxZN0x2NjJGNUlwenNzX1pIRkticFFQdllldVlxZDJQMVVDd1ZzUUpZNmRGRjBVR1dCcUhXT2JlcG5oY0EwNEJCd3FIb0xoVi16bkVvQnVOVGJ3MWg0V2pWeTNVcVNNQmZtVkVwZHZMUV9EUUIxSE1kRXZYRmJXeVpUMGViNEN1ME1R?oc=5"
-    },
-    {
-     "source": "Data Portuaria",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWhpN0VjVkpQVHZ1c3ZFNDhVZU9oTXRHeUtFQU1tVHZheFMxNjhzbER3ZmpieURaeE9IampGRy1zZ1JXcElsYkMxS1NKRlBzem1RZ1NxRTM5NFNoUHRubzRSU05tNUx6VU5PN2RZNDlvWlJnVHdGS29OWWkwWjdVVUp3UEN5YVBKM3VCRS0yWDVZd3hOM3JJc2tjbHB0Zk13akhhMGhScjc4aWU3X1ZrQ1NJTFlDakU?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "9a0a5fd630d8",
-   "lang": "en",
-   "title": "Footage of Dashan tanker purportedly part of Russian shadow fleet hit by Ukraine",
-   "titles": {
-    "en": "Footage of Dashan tanker purportedly part of Russian shadow fleet hit by Ukraine"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQmt6NlVqcTRFZE92Tk9XbDZTTWFSZlk2Mno3MENWSXR3RjVpekM1cEpZZUExamFycmVVMHByTjJYQnNienlDbm42TkdFRXZVTDFqUzV4dWpyR2NkeDJYeVhvVV9BLU5MQl9OMEJwLVUtTndsd1o0YWc3dnVRNmJoWERpdHBERzZOeE1PcHFsVm1oTjlTY3c5OVVfX1h0NHpoVnpkUktSTmRMU3pvSmlaYkkwbnV4WUlpeUR0NXpmN1V4NUNNdzRCT24xMFBkZ0NVNERrcHdsUG5pb3hYN1J4Y2VLeGZCUXVOV2lkcDFfcVlKcVBrS1hyRGtBb21fUC03aVhaRjVjUnpnZw?oc=5",
-   "source": "The Lufkin Daily News",
-   "published": "2026-12-19T00:32:43Z",
-   "fetched": "2026-12-19T01:01:53Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "energy"
    ],
    "places": [],
    "also": [],

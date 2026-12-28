@@ -4577,6 +4577,20 @@
    "lat": 59.6083,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "SPOOFING-311001788-83261",
+   "type": "SPOOFING",
+   "t": "2026-12-28T06:35:17Z",
+   "mmsi": "311001788",
+   "imo": "9223916",
+   "name": "LISBON",
+   "score": 0,
+   "tier": "green",
+   "lon": 27.9747,
+   "lat": 60.5233,
+   "detail": "position jump implies > 35 kn",
+   "alert": false
   }
  ]
 }
