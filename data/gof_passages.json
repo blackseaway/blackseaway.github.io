@@ -6972,6 +6972,19 @@
    "name": "SAANA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-28T08:42:45Z",
+   "dir": "out",
+   "mmsi": "273396870",
+   "imo": "8821802",
+   "name": "TIKSY",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

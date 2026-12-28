@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-28T08:07:33Z",
+ "updated": "2026-12-28T08:43:07Z",
  "items": [
+  {
+   "id": "8dd4a291d055",
+   "lang": "en",
+   "title": "Bulgarian MP calls for stronger protection of Black Sea shipping",
+   "titles": {
+    "en": "Bulgarian MP calls for stronger protection of Black Sea shipping"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUJSQmdHcTV3clNXLVJUN1NGTTlEWW80dkNpTG5IbjQ2dF9DUW5IaDlyd2RCT3o5U2d0emFNNXlnRV9pR3dweEtJMFk1X3Q0Z1RPX2h6QzZMNF94MkJIREo2cU9mbk5tQnRjLVBwN0FaX3NsSkdaWUx5N2FnbjJKaWlCTzVBc29YQjk2MC1yUnFuTzdEczBNaF9CT2V4eGs4Z3c?oc=5",
+   "source": "УкрАгроКонсалт",
+   "published": "2026-12-28T08:18:34Z",
+   "fetched": "2026-12-28T08:39:02Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7116b5d3528b",
+   "lang": "ro",
+   "title": "Achiziția Șantierului Naval Damen Mangalia de către Rheinmetall și MSC intră în linie dreaptă. Avizul Consiliului Concurenței",
+   "titles": {
+    "ro": "Achiziția Șantierului Naval Damen Mangalia de către Rheinmetall și MSC intră în linie dreaptă. Avizul Consiliului Concurenței"
+   },
+   "summary": "Preluarea Șantierului Naval Damen Mangalia de către Rheinmetall și MSC a trecut de Consiliul Concurenței din România. Un document semnat de președintele instituției, Bogdan Chirițoiu, arată că achiziția „nu cade sub incidența Legii concurenței”, relatează News.ro. Pentru ca achiziția să fie…",
+   "url": "https://www.digi24.ro/stiri/achizitia-santierului-naval-damen-mangalia-de-catre-rheinmetall-si-msc-intra-in-linie-dreapta-avizul-consiliului-concurentei-4097003",
+   "source": "Digi24",
+   "published": "2026-12-28T08:18:21Z",
+   "fetched": "2026-12-28T08:39:02Z",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjA3JTJGMjk0OTAxOF8yOTQ5/MDE4X05EQW1hR0Z6YUQwNU5qY3paVE16/WVdKbU16ZzFPV00xTVdObE5UUXlOMkps/TW1WbFpqQTJaUV90aHVtYl8uanBnJmhh/c2g9MDFhOGI3ZmJiNTRlNGY4MDkwNTdjZTM1Yjg2Yjg5Mzc=.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [
+    "mangalia"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "3d61c912e4db",
    "lang": "en",
@@ -117,6 +162,30 @@
    "img_checked": true
   },
   {
+   "id": "67bc10135503",
+   "lang": "ro",
+   "title": "Nouă angajați au dat în judecată Compania Națională Administrația Porturilor Maritime Constanța pentru drepturi salariale",
+   "titles": {
+    "ro": "Nouă angajați au dat în judecată Compania Națională Administrația Porturilor Maritime Constanța pentru drepturi salariale"
+   },
+   "summary": "Un nou litigiu de munca a fost inregistrat la Tribunalul Constanta, unde noua salariati au chemat in judecata Compania Nationala Administratia Porturilor Maritime SA, intr-un dosar ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/justitie/noua-angajati-au-dat-in-judecata-compania-nationala-administratia-porturilor-maritime-constanta-pentru-drepturi-salariale-965569.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-27T16:00:00Z",
+   "fetched": "2026-12-28T08:39:02Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/28/Gabriela/sala-justitie-3-pixabay.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "2c7a9944d337",
    "lang": "bg",
    "title": "​​​​​​​Търговското корабоплаване в Черно море отново е под прицел",
@@ -135,6 +204,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d09754fb38b9",
+   "lang": "ro",
+   "title": "O companie din Ucraina, în consorțiul care va construi noul drum spre portul Constanța",
+   "titles": {
+    "ro": "O companie din Ucraina, în consorțiul care va construi noul drum spre portul Constanța"
+   },
+   "summary": "Un consorțiu din care face parte și compania ucraineană Avtomagistral-Pivden a câștigat o licitație pentru modernizarea și dezvoltarea infrastructurii rutiere a portului românesc Constanța, prin care ...",
+   "url": "https://agrointel.ro/366862/o-companie-din-ucraina-in-consortiul-care-va-construi-noul-drum-spre-portul-constanta",
+   "source": "Agrointeligența",
+   "published": "2026-12-27T11:52:00Z",
+   "fetched": "2026-12-28T08:39:02Z",
+   "image": "https://agrointel.ro/wp-content/uploads/2026/12/drum-nou-portul-constanta.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.4IR1pV3AKIYANGCxG0Jt0Q&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -8730,6 +8823,30 @@
    "img_checked": true
   },
   {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2026-12-28T08:39:02Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "0df830f39cfd",
    "lang": "ro",
    "title": "Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul, susține ministrul ucrainean de externe",
@@ -10436,157 +10553,6 @@
    "places": [
     "danube"
    ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "27d84c7254c7",
-   "lang": "en",
-   "title": "Moscow says Ukraine using Black Sea grain route for military cargo",
-   "titles": {
-    "en": "Moscow says Ukraine using Black Sea grain route for military cargo"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
-   "source": "Marine Link",
-   "published": "2026-12-19T02:09:54Z",
-   "fetched": "2026-12-19T02:50:02Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSWpXUkJsN1ZNTUdhV2gySkpwNDhGeXNzbjlrSTktd1M1b2FwcVljdEFzM19HSFo1NHE0ZjNLUWtoV1IxSlNsMHpocnNtNU40SFhTWWdfcjBJM0cxOEtQLVFwdkhrV1NhbXdRMlVuLXdtN0J2a21VY2FGaXB2N0RKU2M5SVlXbHd1OENGb3J1RlhEdjFCNlJkTzN4N1o5RTdlaVBBRA?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "340ad88e092d",
-   "lang": "en",
-   "title": "Eight nations urge end to Middle East attacks and safe shipping lanes",
-   "titles": {
-    "en": "Eight nations urge end to Middle East attacks and safe shipping lanes"
-   },
-   "summary": "Eight nations including Pakistan meet in Berlin to demand an end to Middle East attacks, safe shipping lanes, a Black Sea ceasefire, and unhindered Gaza aid.",
-   "url": "https://dailytimes.com.pk/1598671/eight-nations-urge-end-to-middle-east-attacks-and-safe-shipping-lanes/",
-   "source": "Daily Times",
-   "published": "2026-12-19T02:01:00Z",
-   "fetched": "2026-12-23T21:46:17Z",
-   "image": "https://dailytimes.com.pk/assets/uploads/2026/12/19/Eight-nations-urge-end-to-Middle-East-attacks-and-safe-shipping-lanes.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.0gMSwROUN0fhiMpEVFn_vw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "318222648dfc",
-   "lang": "en",
-   "title": "Sorghum Prices Steady in Black Sea, 19 Dec 2026: EUR 0.25/kg FCA",
-   "titles": {
-    "en": "Sorghum Prices Steady in Black Sea, 19 Dec 2026: EUR 0.25/kg FCA"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHBiNE52QVBtNGZJMXBYREJHX1ZpMGVqNEcxS2xkX2UxZEpqa3FOWExzWjRyUmcyN3ZFODVDYkRfNFIzX3g1RnoxQ2dpcWVLc1BROTBxU1p6eUs3el9oYjFocGRlQ3ZsT1JzaGR0dzVIOGt6aHB1S05OeVRXZXBCTDRnbEhiUEpRNkJrVTU3MW1YMEU?oc=5",
-   "source": "CMB News",
-   "published": "2026-12-19T02:00:00Z",
-   "fetched": "2026-12-24T18:54:26Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "dab62893609b",
-   "lang": "en",
-   "title": "Von der Leyen Condemns Russian Attacks on Black Sea Ships",
-   "titles": {
-    "en": "Von der Leyen Condemns Russian Attacks on Black Sea Ships"
-   },
-   "summary": "I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters.They threaten freedom of navigation and European ...",
-   "url": "https://www.miragenews.com/von-der-leyen-condemns-russian-attacks-on-black-1797869/",
-   "source": "Mirage News",
-   "published": "2026-12-19T01:48:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "https://ibgnews.com/wp-content/uploads/2026/12/EU-Condemns-Black-Sea-Attacks.png",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "1news.az",
-     "url": "https://1news.az/en/news/20261219201508778-Von-der-Leyen-condemns-Russia-s-attacks-on-commercial-vessels-in-the-Black-Sea"
-    },
-    {
-     "source": "Aleph News",
-     "url": "https://alephnews.ro/guvern/dan-neculaescu-dupa-atacurile-din-marea-neagra-raspunsul-nostru-colectiv-este-esential-ursula-von-der-leyen/"
-    },
-    {
-     "source": "Cuget Liber",
-     "url": "https://cugetliber.ro/stiri-actualitate-ursula-von-der-leyen-avertizeaza-atacurile-din-marea-neagra-ameninta-securitatea-europeana-572963"
-    },
-    {
-     "source": "1News.az",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1JZX0tSbzFlVUtnN1dVcDhlWUxfQnFhd3l1VkJ1d3NBaXRLZXRsdXlKV0lEQ2ZVelJhTElZSUwteml0Y18xa29sQmNVMDJPOXZsYmJHUFdwTEN6TW9teS1yQnJHVHJyN09qVFZnOGRlT2F3eU5SdVpiTkxielpxVFFUem5adzYtU2pDMlg1aXU1YUc1WEc5N016WkNZSl9pa2R5TkJQUGtEZUlxUnRrSm0zRTNvYTNXdXJtb1pn?oc=5"
-    },
-    {
-     "source": "HotNews.ro",
-     "url": "https://hotnews.ro/mesajul-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-2437335"
-    },
-    {
-     "source": "UA.NEWS",
-     "url": "https://ua.news/en/world/ursula-fon-der-liaien-zasudila-rosiiski-ataki-na-torgovelni-sudna-bilia-rumuniyi"
-    },
-    {
-     "source": "IBG News",
-     "url": "https://ibgnews.com/2026/12/20/eu-chief-ursula-von-der-leyen-condemns-russian-attacks-on-commercial-ships-in-romanias-waters-calls-for-stronger-black-sea-security/"
-    },
-    {
-     "source": "Informat.ro",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXI2dzNESXRYNFZablBsaDJZWWR4MzhONXNHckw4RTRSdk5LQTFUODJ6ZkExczEySG93LWFTNWpOelpxSHNVczZKLTlvYjFUejNfdXduYnBPNzNkX25rS21MTHRYRHNjU2pTdnU3YVpZRU5YV3B0ZzFUVUoxUTU4c3BUTTFUeHVNOGtORTF2a21JbEktZ1M0bQ?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "608e5183966d",
-   "lang": "ro",
-   "title": "MAE condamne atacurile cu drone de la Marea Neagră",
-   "titles": {
-    "ro": "MAE condamne atacurile cu drone de la Marea Neagră"
-   },
-   "summary": "Instituția apreciază că atacurile de ieri reprezintă o escaladare iresponsabilă care are loc în contextul războiului de agresiune al Rusiei împotriva Ucrainei. MAE notează că acțiunile ...",
-   "url": "https://www.radiobrasovfm.ro/stiri-nationale/mae-condamne-atacurile-cu-drone-de-la-marea-neagra-id221537.html",
-   "source": "Radio Brașov FM",
-   "published": "2026-12-19T01:29:00Z",
-   "fetched": "2026-12-19T10:40:15Z",
-   "image": "https://www.radiobrasovfm.ro/img.php?u=https%3A%2F%2Fwww.radiobrasovfm.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F19%2F221537%2F1797672646f03dcf64.jpg&w=960&h=540&c=1",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
