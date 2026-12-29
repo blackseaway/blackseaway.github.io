@@ -2,7 +2,7 @@
 title: "Companii respectabile în porturi sancționate: operatorul grec IMS SA și clubul West of England P&I, pe rutele petrolului rusesc"
 summary: "În două săptămâni din decembrie, Black Sea Way a urmărit în Golful Finlandei trei petroliere administrate de IMS SA din Pireu și asigurate la The West of England P&I Club. Unul a plecat încărcat din Primorsk, altul din Ust-Luga, iar al treilea se îndreaptă spre Primorsk. UE interzice tranzacțiile cu ambele porturi, dar cu o excepție pentru petrol."
 ---
-*AFOVOS pe 29 decembrie 2026, la 08:02, ora Estoniei. Coordonatele din partea de jos a hărții arată poziția cursorului, nu a navei. Captură de ecran: MarineTraffic.*
+*AFOVOS pe 29 decembrie 2026, la 08:02, ora Estoniei. Poziție aproximativă: 59,7327° N, 24,5104° E. Captură de ecran: MarineTraffic.*
 
 Când vine vorba de petrolul rusesc care pleacă din Marea Baltică, ne gândim de obicei la petrolierele ruginite ale „flotei din umbră”, sub pavilionul statului Sierra Leone sau al Camerunului, fără asigurare occidentală și cu proprietari ascunși. Monitorizarea făcută de Black Sea Way în decembrie 2026 arată și o altă imagine, mai incomodă pentru Bruxelles. Porturile petroliere rusești cu care Uniunea Europeană a interzis tranzacțiile încă din februarie 2025 sunt deservite și de companii europene cât se poate de respectabile.
 
@@ -24,7 +24,7 @@ AFOVOS este opusul „flotei din umbră”. Potrivit fișei Equasis din 29 decem
 
 ![Date MarineTraffic despre APIASTOS pe 22 decembrie 2026: acostat la Primorsk, pescaj 7,2 m](/assets/uploads/2026-12-29-apiastos-marinetraffic-primorsk.jpg)
 
-*APIASTOS la dană în Primorsk pe 22 decembrie 2026, la 12:09, ora locală. Coordonatele din partea de jos a hărții arată poziția cursorului, nu a navei. Captură de ecran: MarineTraffic.*
+*APIASTOS la dană în Primorsk pe 22 decembrie 2026, la 12:09, ora locală. Poziție aproximativă: 60,3333° N, 28,7403° E. Captură de ecran: MarineTraffic.*
 
 Managerul ISM este IMS SA, clasa este Bureau Veritas, iar asigurătorul este The West of England P&I (înregistrare din 1 decembrie 2026).
 
