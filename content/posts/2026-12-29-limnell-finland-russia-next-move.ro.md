@@ -24,17 +24,9 @@ Deputatul finlandez **Jarno Limnell** cere țării sale să nu mai trateze acți
 >
 > Finlandezii nu au motive să trăiască în teamă. Dar nu ne putem permite să fim naivi. Acțiunile Rusiei cu greu se vor opri aici. Finlanda trebuie să fie cu un pas înainte.
 
-**Textul original, în finlandeză:**
+![Captură de ecran cu postarea lui Jarno Limnell pe X, în finlandeză, 26 decembrie 2026](/assets/uploads/2026-12-29-limnell-x-post-finnish.jpg)
 
-<blockquote lang="fi" translate="no" class="notranslate">
-<p>Venäjän seuraava toimi ei välttämättä kohdistu Suomen ilmatilaan. Nyt on kyettävä ennakoimaan, ei vain reagoimaan.</p>
-<p>Lyhyessä ajassa olemme saaneet tietoja Venäjän vaatimuksesta Suomen eroamiseksi Natosta, torjuneet venäläisen risteilyohjuksen ja kohdanneet uuden epäillyn ilmatilaloukkauksen. Lisäksi mediassa on kerrottu merikaapelivaurion estämisestä.</p>
-<p>Vaikka näyttöä tapahtumien keskinäisestä yhteydestä ei ole, olisi turvallisuuspoliittinen virhe tarkastella niitä vain yksittäisinä välikohtauksina.</p>
-<p>Erityistä valppautta tarvitaan nyt kyberympäristössä, kriittisen infrastruktuurin ja puolustusteollisuuden suojaamisessa.</p>
-<p>Suomen on siirryttävä myös vastatoimissa sanoista tekoihin. On käynnistettävä oikeudellinen valmistelu Venäjän Maarianhaminan-konsulaatin sulkemiseksi, arvioitava venäläisten diplomaattipeitteellä toimivien tiedusteluhenkilöiden karkottamista ja valmisteltava korvausvaatimus ohjustapauksesta.</p>
-<p>Venäjän toiminnasta on aiheuduttava seurauksia myös Venäjälle.</p>
-<p>Suomalaisilla ei ole syytä elää pelossa. Mutta sinisilmäisyyteen meillä ei ole varaa. Venäjän toiminta tuskin jää tähän. Suomen on oltava askeleen edellä.</p>
-</blockquote>
+*Imagine: postarea originală în finlandeză, X, 26 decembrie 2026*
 
 ## La ce se referă
 
@@ -63,4 +55,4 @@ Consulatul rus din Mariehamn, capitala Insulelor Åland, se bazează pe tratatul
 - Deputat din 5 aprilie 2023 pentru circumscripția Uusimaa, ales cu 13.917 voturi. Membru al [Comisiei de apărare](https://www.eduskunta.fi/fi/kansanedustajat-ja-toimielimet/kansanedustajat/1491) din iunie 2023.
 - Doctor în științe militare. Și-a susținut teza la Universitatea Națională de Apărare a Finlandei în 2009, despre felul în care Finlanda își definea amenințările la începutul anilor 2000.
 - Specialist în securitate cibernetică și profesor practician la Universitatea Aalto.
-- Membru al consiliului municipal din Espoo și președinte al [consiliului executiv al regiunii Uusimaa](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).
+- [Președinte al consiliului municipal din Espoo](https://www.espoo.fi/en/news/2026/06/jarno-limnell-new-chairperson-city-council) din iunie 2026 și președinte al [consiliului executiv al regiunii Uusimaa](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).

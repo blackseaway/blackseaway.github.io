@@ -28,17 +28,9 @@ He [published the statement on X](https://x.com/JarnoLim/status/2136748427237015
 >
 > Finns have no reason to live in fear. But we cannot afford to be naive. Russia's actions will hardly stop here. Finland must be one step ahead.
 
-**The original text in Finnish:**
+![Screenshot of Jarno Limnell's post on X in Finnish, 26 December 2026](/assets/uploads/2026-12-29-limnell-x-post-finnish.jpg)
 
-<blockquote lang="fi" translate="no" class="notranslate">
-<p>Venäjän seuraava toimi ei välttämättä kohdistu Suomen ilmatilaan. Nyt on kyettävä ennakoimaan, ei vain reagoimaan.</p>
-<p>Lyhyessä ajassa olemme saaneet tietoja Venäjän vaatimuksesta Suomen eroamiseksi Natosta, torjuneet venäläisen risteilyohjuksen ja kohdanneet uuden epäillyn ilmatilaloukkauksen. Lisäksi mediassa on kerrottu merikaapelivaurion estämisestä.</p>
-<p>Vaikka näyttöä tapahtumien keskinäisestä yhteydestä ei ole, olisi turvallisuuspoliittinen virhe tarkastella niitä vain yksittäisinä välikohtauksina.</p>
-<p>Erityistä valppautta tarvitaan nyt kyberympäristössä, kriittisen infrastruktuurin ja puolustusteollisuuden suojaamisessa.</p>
-<p>Suomen on siirryttävä myös vastatoimissa sanoista tekoihin. On käynnistettävä oikeudellinen valmistelu Venäjän Maarianhaminan-konsulaatin sulkemiseksi, arvioitava venäläisten diplomaattipeitteellä toimivien tiedusteluhenkilöiden karkottamista ja valmisteltava korvausvaatimus ohjustapauksesta.</p>
-<p>Venäjän toiminnasta on aiheuduttava seurauksia myös Venäjälle.</p>
-<p>Suomalaisilla ei ole syytä elää pelossa. Mutta sinisilmäisyyteen meillä ei ole varaa. Venäjän toiminta tuskin jää tähän. Suomen on oltava askeleen edellä.</p>
-</blockquote>
+*Image: the original post in Finnish, X, 26 December 2026*
 
 ## What he is referring to
 
@@ -67,4 +59,4 @@ The Russian consulate in Mariehamn, the capital of the Åland Islands, rests on 
 - Member of parliament since 5 April 2023 for the Uusimaa constituency, elected with 13,917 votes. Member of the [Defence Committee](https://www.eduskunta.fi/fi/kansanedustajat-ja-toimielimet/kansanedustajat/1491) since June 2023.
 - Doctor of military sciences. He defended his thesis at Finland's National Defence University in 2009, on how Finland defined threats in the early 2000s.
 - Cyber security specialist and professor of practice at Aalto University.
-- Member of Espoo city council and chair of the [Uusimaa regional board](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).
+- [Chair of Espoo city council](https://www.espoo.fi/en/news/2026/06/jarno-limnell-new-chairperson-city-council) since June 2026 and chair of the [Uusimaa regional board](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).

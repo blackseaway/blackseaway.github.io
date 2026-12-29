@@ -24,17 +24,9 @@ summary: "Член на парламентарната комисия по от�
 >
 > Финландците нямат причина да живеят в страх. Но не можем да си позволим наивност. Действията на Русия едва ли ще спрат дотук. Финландия трябва да бъде с една крачка напред.
 
-**Оригиналният текст на фински:**
+![Екранна снимка на публикацията на Ярно Лимнел в X на фински, 26 декември 2026 г.](/assets/uploads/2026-12-29-limnell-x-post-finnish.jpg)
 
-<blockquote lang="fi" translate="no" class="notranslate">
-<p>Venäjän seuraava toimi ei välttämättä kohdistu Suomen ilmatilaan. Nyt on kyettävä ennakoimaan, ei vain reagoimaan.</p>
-<p>Lyhyessä ajassa olemme saaneet tietoja Venäjän vaatimuksesta Suomen eroamiseksi Natosta, torjuneet venäläisen risteilyohjuksen ja kohdanneet uuden epäillyn ilmatilaloukkauksen. Lisäksi mediassa on kerrottu merikaapelivaurion estämisestä.</p>
-<p>Vaikka näyttöä tapahtumien keskinäisestä yhteydestä ei ole, olisi turvallisuuspoliittinen virhe tarkastella niitä vain yksittäisinä välikohtauksina.</p>
-<p>Erityistä valppautta tarvitaan nyt kyberympäristössä, kriittisen infrastruktuurin ja puolustusteollisuuden suojaamisessa.</p>
-<p>Suomen on siirryttävä myös vastatoimissa sanoista tekoihin. On käynnistettävä oikeudellinen valmistelu Venäjän Maarianhaminan-konsulaatin sulkemiseksi, arvioitava venäläisten diplomaattipeitteellä toimivien tiedusteluhenkilöiden karkottamista ja valmisteltava korvausvaatimus ohjustapauksesta.</p>
-<p>Venäjän toiminnasta on aiheuduttava seurauksia myös Venäjälle.</p>
-<p>Suomalaisilla ei ole syytä elää pelossa. Mutta sinisilmäisyyteen meillä ei ole varaa. Venäjän toiminta tuskin jää tähän. Suomen on oltava askeleen edellä.</p>
-</blockquote>
+*Снимка: оригиналната публикация на фински, X, 26 декември 2026 г.*
 
 ## За какво говори той
 
@@ -63,4 +55,4 @@ summary: "Член на парламентарната комисия по от�
 - Депутат от 5 април 2023 г. от избирателен район Уусимаа, избран с 13 917 гласа. Член на [комисията по отбрана](https://www.eduskunta.fi/fi/kansanedustajat-ja-toimielimet/kansanedustajat/1491) от юни 2023 г.
 - Доктор по военни науки. Защитава дисертация в Националния университет по отбрана на Финландия през 2009 г. за това как Финландия определя заплахите в началото на века.
 - Специалист по киберсигурност и професор по практика в университета „Аалто“.
-- Член на градския съвет на Еспоо и председател на [регионалния управителен съвет на Уусимаа](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).
+- [Председател на градския съвет на Еспоо](https://www.espoo.fi/en/news/2026/06/jarno-limnell-new-chairperson-city-council) от юни 2026 г. и председател на [регионалния управителен съвет на Уусимаа](https://uudenmaanliitto.fi/uudenmaan-liitto-pitaa-ostersundomin-osayleiskaavaehdotusta-onnistuneena/).
