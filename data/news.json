@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:55:41Z",
+ "updated": "2026-12-29T13:29:35Z",
  "items": [
   {
    "id": "f910345d8bce",
@@ -17,6 +17,51 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "567a27d54662",
+   "lang": "ro",
+   "title": "DCNews › Stiri › Internațional › Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de ...",
+   "titles": {
+    "ro": "DCNews › Stiri › Internațional › Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de ..."
+   },
+   "summary": "Roberto Musneci vorbește despre impactul războiului din Ucraina asupra schimburilor comerciale România–Italia, riscurile de securitate din Marea Neagră și ajutorul acordat Ucrainei.",
+   "url": "https://www.dcnews.ro/comertul-romania-italia-riscurile-marea-neagra-roberto_1105698.html",
+   "source": "DCNews",
+   "published": "2026-12-29T04:39:00Z",
+   "fetched": "2026-12-29T13:26:10Z",
+   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/29/comertul-romania-italia-riscurile-marea-neagra-roberto-5481585.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.aD1VjITKk2nmOFtG36-KbA&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "811f0f7c917b",
+   "lang": "en",
+   "title": "Ukrainian drones wipe a Russian ship off the Black Sea map",
+   "titles": {
+    "en": "Ukrainian drones wipe a Russian ship off the Black Sea map"
+   },
+   "summary": "Ukrainian drones wipe a Russian ship off the Black Sea map ...",
+   "url": "https://www.msn.com/en-us/news/other/ukrainian-drones-wipe-a-russian-ship-off-the-black-sea-map/vi-AA2kxpD8",
+   "source": "Navy Media on MSN",
+   "published": "2026-12-29T03:00:00Z",
+   "fetched": "2026-12-29T13:26:10Z",
+   "image": "https://www.bing.com/th?id=ONUT.hMudZ2Ji39a9-12njR0vKg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hMudZ2Ji39a9-12njR0vKg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -133,6 +178,28 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "74daaf580a9d",
+   "lang": "ro",
+   "title": "Sprijin militar, securitate la Marea Neagră și proiecte comune. România și Ucraina pregătesc agenda bilaterală pentru 2027",
+   "titles": {
+    "ro": "Sprijin militar, securitate la Marea Neagră și proiecte comune. România și Ucraina pregătesc agenda bilaterală pentru 2027"
+   },
+   "summary": "Ministrul ucrainean de Externe, Andrii Sybiha, a anunțat că a discutat cu omologul său român, Dan Neculăescu, despre consolidarea cooperării bilaterale, securitatea la Marea Neagră și necesitatea întă ...",
+   "url": "https://www.mediafax.ro/politic/sprijin-militar-securitate-la-marea-neagra-si-proiecte-comune-romania-si-ucraina-pregatesc-agenda-bilaterala-pentru-2027-23867153",
+   "source": "Mediafax",
+   "published": "2026-12-28T16:23:00Z",
+   "fetched": "2026-12-29T13:26:10Z",
+   "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169117-mediafax_foto-alexandru_nechez.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7fn9GeYkharUaufYwx7Glw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -395,6 +462,10 @@
     {
      "source": "Oficiul de Știri",
      "url": "https://oficiuldestiri.ro/investitie-de-281-de-milioane-de-lei-in-portul-constanta-ce-presupune-modernizarea-terminalului-de-marfa"
+    },
+    {
+     "source": "Cotidianul RO",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0h5U0NhN05WbXF6UWZLd2pVcG83bDl1NEpMeV9yUHRIV2pGc0pXSm9LNG5CMnQ2VENHZHNyY3JlNlRuaDJUSU5FN2RueHVDWGpfUU5fdTZ5Q2V6cHp0UUdNS0lTM3FJNmQ4cHl1czgzU2ZUbGJraXRrc1BTbnlfbDIyVWlaTHRSNUo4TzdIZmtwT0NtcHhQZGVoTS1id0JPc1d5eFl1QklLM2FrMmJsdkljdGlhV3lmSU1UX3QxMTdPM0hPcXVJT2ZfN2Nlck9RRTNid0xQS3RHU1NTSjFXdjlUb1JULTFOeERBSWJ1d2FRWkctZzdJRDdLSEFpelFRYkowVg?oc=5"
     }
    ],
    "img_tried": true,
@@ -10249,94 +10320,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "27fd14442a51",
-   "lang": "ro",
-   "title": "Citește mai multe despre: atac drone nave Marea Neagră",
-   "titles": {
-    "ro": "Citește mai multe despre: atac drone nave Marea Neagră"
-   },
-   "summary": "Atacurile cu drone maritime și aeriene, precum și cele cu rachete, au afectat 32 de nave comerciale în Marea Neagră de la începutul anului și până la 19 decembrie ...",
-   "url": "https://spotmedia.ro/tag/atac-drone-nave-marea-neagra",
-   "source": "spotmedia.ro",
-   "published": "2026-12-19T07:28:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "https://spotmedia.ro/wp-content/uploads/2021/04/cropped-spotmediaro-logo-1.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.1pKGuejquGV2KonpFIbyaw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3768fe5c2682",
-   "lang": "bg",
-   "title": "Сибига за новата ескалация в Черно море: Русия не иска мир",
-   "titles": {
-    "bg": "Сибига за новата ескалация в Черно море: Русия не иска мир"
-   },
-   "summary": "Атаките с дронове срещу търговски кораби близо до бреговете на Румъния е доказателство за нежеланието на Русия да сложи край на войната. Безопасността на корабоплаването трябва да се засили и да се ...",
-   "url": "https://blitz.bg/voinite/sibiga-za-novata-eskalaciya-v-cherno-more-rusiya-ne-iska-mir_news1188237.html",
-   "source": "Блиц",
-   "published": "2026-12-19T07:27:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "https://www.bing.com/th?id=ONUT.K45OWkC8v-SoIqRwbkaorw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.K45OWkC8v-SoIqRwbkaorw&pid=News",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ФОКУС",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTEd0UkJMbkFrVFJlbVBsbDRDSEdfUkdxS1YtRlF4UGV2UVFBcHV0VGxSQWdjWDd3aDNfZ2FoeWViQUp5SURZVjNxMjNickxraEs4YVNCZy1DUkpwVUN2cV92aFJUSjlKRVFHZU5JR28weDVZTkZpanZhYm5LMjJyQXRkTVplZElLb0k1R0o2ZWZBd1ZNY3VYdWZpemNGeWJJbUNxMWt5UFk4ai1vWkxTM0ZpMUgzbUxMbFdSUENmOTFQSng0QXZhcFRONF94QUFoTDdKTk96Uk1USm11Z2R4MU5aT1h3NXVUTFViT25rREl4dElmYm1j?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e8a0200d200e",
-   "lang": "bg",
-   "title": "Румънският президент: Руски дронове са атакували трите търговски кораба в Черно море",
-   "titles": {
-    "bg": "Румънският президент: Руски дронове са атакували трите търговски кораба в Черно море"
-   },
-   "summary": "Руски дронове стоят зад нападенията срещу трите търговски кораба в румънските териториални води на Черно море. Това заяви румънският президент Никушор Дан на брифинг в Министерството на вътрешните ...",
-   "url": "https://nova.bg/news/view/2026/12/19/563511/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82-%D1%80%D1%83%D1%81%D0%BA%D0%B8-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D1%81%D0%B0-%D0%B0%D1%82%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D0%B8-%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
-   "source": "Нова телевизия",
-   "published": "2026-12-19T07:25:00Z",
-   "fetched": "2026-12-25T07:43:02Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1791381593.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qqjo-c1PTG9S9ZMvTlwP9g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Investor.bg",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSS10SzlwN0hoUy1pOUNsWmtiSWRHeVF0ZncxR0JVb2hwX0RYLVZPbi1aRG1iSWVoZFNvcExTQmFfeXE3ZUktUlpVOHhtVFpacVVrUnFPNUpTbXA3d3BjSTNoZ3lyblBtMjlwTzFBc3JZNndsbjNVb1FFazRjdHFwTkVhS3FZdVhFNUhtbDk3ZV91T25EOVFzYzVtZnQzNWdrQVJsenltVXQwZ0VKQkFrZzBXOW1tTEU1XzB3emZkcjZ1cnF3dFctdTB4OXRNMmJ6bHJz?oc=5"
-    },
-    {
-     "source": "БНТ Новини",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRExwa0lKV1lfMjdaRjUtSUhDcGtNcE5GalhYVTY4a2N3bjBFdUFZbzBhWndCcTlIeUJ3OWlDczRMY0wtb3E3bVJaTlF4RnY0bjdPaWZKamRuUl9hU1BQUXFGal9YTHUyazFENHRxR1hZVnYxX3NfQ0JfelR1cW4yc0padHRkSmhPSnRLdDRmazFtQi0xVThyRmZNbGwxSXBUUWw1VW5XRVNHUzJBMmV6OGR6NjNaR015MG1xVmFiWnN2YXB1YWEwQ1lZUVI0TUZKUkY0NkVfTVBQaWdRc1R6LVZGdndmUWw1QmtSQ2RYRQ?oc=5"
-    },
-    {
-     "source": "вестник Струма",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWpWU3hzTXFkUmhSTXY2NmF0WDdwRFg3X2lEWlRaMC1OZG9jWlIxMGtCdDZqNXJ1QXNUdjk4TkVnU1ozU2FNbjNtY20wQlJJY2RqS0pYcmctbFhxYnUxNXhLa05FMXNLNGFQN3dZSWpnTEh0RTBhNllrMlg3Q0M3cmFhT0xaYk5PR2M0MlR6QVZIVWpuOWNJUTFkQlE0SHRMb3ZGZ3JrZWVhWGZ0eHJWOTNiOA?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }

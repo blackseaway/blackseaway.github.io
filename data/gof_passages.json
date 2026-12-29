@@ -7232,6 +7232,32 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-29T13:28:39Z",
+   "dir": "out",
+   "mmsi": "352004616",
+   "imo": "9399480",
+   "name": "LLEVANT",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T13:28:34Z",
+   "dir": "out",
+   "mmsi": "636016436",
+   "imo": "9227314",
+   "name": "MSC ZLATA R",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
