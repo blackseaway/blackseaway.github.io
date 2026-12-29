@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:29:35Z",
+ "updated": "2026-12-29T14:40:06Z",
  "items": [
   {
    "id": "f910345d8bce",
@@ -19,6 +19,55 @@
     "attacks"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8a576f61eb5d",
+   "lang": "en",
+   "title": "'Safety Of Seafarers Must Be Guaranteed': India Raises Alarm Over Attacks On Ships In Gulf, Black Sea",
+   "titles": {
+    "en": "'Safety Of Seafarers Must Be Guaranteed': India Raises Alarm Over Attacks On Ships In Gulf, Black Sea"
+   },
+   "summary": "India has expressed deep concern over attacks on commercial vessels and seafarers in the Gulf and Black Sea regions, saying several Indian seafarers have lost their lives. The Ministry of External ...",
+   "url": "https://www.timesnownews.com/india/safety-of-seafarers-must-be-guaranteed-india-raises-alarm-over-attacks-on-ships-in-gulf-black-sea-article-156737980",
+   "source": "Times Now",
+   "published": "2026-12-29T05:47:00Z",
+   "fetched": "2026-12-29T14:35:45Z",
+   "image": "https://images.timesnownews.com/thumb/msid-156737987,thumbsize-62198,width-1280,height-720,resizemode-75/156737987.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a7e7e5326a41",
+   "lang": "bg",
+   "title": "Нови удари в Черно море: Русия атакува товарни кораби край Одеса",
+   "titles": {
+    "bg": "Нови удари в Черно море: Русия атакува товарни кораби край Одеса"
+   },
+   "summary": "Руското министерство на отбраната твърди, че сред поразените цели има плавателен съд, превозващ товари с военно предназначение Русия е нанесла удар по кораб в акваторията на Черно море край ...",
+   "url": "https://novinata.bg/sveta/novi-udari-v-cherno-more-rusiq-atakuva-tovarni-korabi-kray-odesa/",
+   "source": "Novinata.bg",
+   "published": "2026-12-29T05:15:00Z",
+   "fetched": "2026-12-29T14:35:45Z",
+   "image": "https://novinata.bg/wp-content/uploads/2026/12/photo_2026-12-29_15-01-47.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7jRumZAwALWTAVjm5xZkSQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -181,6 +230,31 @@
    "img_checked": true
   },
   {
+   "id": "15eee6120898",
+   "lang": "en",
+   "title": "Russian Oil Discounts Hit Highest Level Since 2022 as Urals Falls Below $49 at Black Sea Port",
+   "titles": {
+    "en": "Russian Oil Discounts Hit Highest Level Since 2022 as Urals Falls Below $49 at Black Sea Port"
+   },
+   "summary": "Russian Urals crude discounts reached $41.4 per barrel in Baltic ports and a record $42.9 in Novorossiysk, threatening Moscow’s oil revenues.",
+   "url": "https://united24media.com/world/russian-oil-discounts-hit-highest-level-since-2022-as-urals-falls-below-49-at-black-sea-port-25658",
+   "source": "UNITED24 Media",
+   "published": "2026-12-28T17:33:00Z",
+   "fetched": "2026-12-29T14:35:45Z",
+   "image": "https://storage.united24media.com/og/a/da/b681ce91bed8a4e28a845ebd6e261daa.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.cpRoHwrfDtd1zgG8JMToPg&pid=News",
+   "topics": [
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "novorossiysk"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "74daaf580a9d",
    "lang": "ro",
    "title": "Sprijin militar, securitate la Marea Neagră și proiecte comune. România și Ucraina pregătesc agenda bilaterală pentru 2027",
@@ -326,6 +400,31 @@
    "img_checked": true
   },
   {
+   "id": "97631b82a97f",
+   "lang": "en",
+   "title": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure",
+   "titles": {
+    "en": "President:Maritime Security Hub, with centres in Constanta and Varna, will protect maritime, coastal infrastructure"
+   },
+   "summary": "The Maritime Security Hub, with centres in Constanta and Varna, will strengthen Romania's and Bulgaria's capacity to monitor threats and protect maritime and coastal infrastructure, President Nicusor ...",
+   "url": "https://agerpres.ro/politica/2026/12/28/x--1618511",
+   "source": "AGERPRES",
+   "published": "2026-12-28T14:18:00Z",
+   "fetched": "2026-12-29T14:35:45Z",
+   "image": "https://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.OyfhZFe1jusXIjPr2pZZsg&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [
+    "constanta",
+    "varna"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "5510312ac563",
    "lang": "ro",
    "title": "Ana Birchall, avertisment pentru România după atacul SUA asupra Cubei: „Lecția este directă”. Pericolul de la Marea Neagră",
@@ -377,6 +476,14 @@
     {
      "source": "monitorulapararii",
      "url": "https://monitorulapararii.ro/mai-cumpara-o-nava-de-patrulare-si-o-aeronava-pentru-a-proteja-mai-bine-marea-neagra-1-64564"
+    },
+    {
+     "source": "Go4IT",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYTkyekh5RHNmQzZwaVdSWGI0OW9FbEM2WU43cXJ5THJ5WFJLTWJmMHZpUFNQQVJlOFNhZlpmUllhdjNuOWFTQUtKLUdEcERrTTlkR1ZJM2FhS0xiVWJfMEhBTWVDbHBCXzQxVDF6QUxRLWZpUUxIb0tuWk96OElWZlpQX0dzZUNvQVRtdmZKNDV2OTdROXpKUEQyVE4yOG5kRG1WSWNVTzR0dFkzS3pCVU5wZTQ2VWo0X0hKSVhXOS1XMkU0R3ptZkY0bGJLaUpUU0E0b09vTGRrT2NWMi1OZmptekw4SGJRVVpEZ3NUUElocjd5N0FLNm9MTmJlWFljWXBKaE1ncFVnTUlOdk1MMm1QX01ocGFFak9VOWdkbXJyWldKRmZZOXpaaw?oc=5"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeV93YmRwUG8zcUdDS0lsTVJpM1NNWkYwVDd2Q2hhWnFwZmdnTktnU0hzaWZ0RUx4TVhrY2pERVV6TER1eGl1bldtRWhVN2FkdXZ4Q3huaWkzVDh5YmhHS1lXWF9nUFpBR091b0MydHhNTUd3LXhQaEdGSTZlNVlDMWcyTnVvclA3emxIXzF4NTl3dE83U1dVOFI3VU1HZ3hlNTZsdWpqeTdOMy1aUk1KSjVPWUlFYlplZnBFTWhDQ09taFl4WVhKZmdQTFhYVThSTkdKZm5hVUFQeS1yZEVMZ2lVSWVUNUlyUUhuQmVkTHNVa1NaVjMwbVhNM3rSAYICQVVfeXFMTUtIN2ZXSjZsdHJ3U09YRm5UalVNbmVBVFhpMGN2VGh2QnR3ckswZ085T1hNa1BFWlRsM1lOWDZwX1psUTZLY2hrYUV3ckFpbDJ5ZXEwcVBTRU1abDQ5S0pKa09hVFhEdFFPc0FYV1FudkZJUWZWdUUza0tHVlIySDFVZlBPVUxVWW8wQzlzYTJwZnZyYzJHX2xmdmwyNDZlNUhiM1o5cE5reUVLcnBhSUpKQkNXRUJMbHZOZkZ4TmtyV1FZbVY5YW5HWGFGN1VMOHpXeGNNREtJX1B2T2k4WTdtVlZVTmF6MUZjNnpLVjlBa2I4Z1ZpcVA1VDBaSzVRWjN3?oc=5"
     }
    ],
    "img_checked": true
@@ -6496,6 +6603,33 @@
    "img_checked": true
   },
   {
+   "id": "704e9c7f1d88",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-20T18:59:00Z",
+   "fetched": "2026-12-29T14:35:45Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "fae3c7f28830",
    "lang": "ro",
    "title": "Statele Unite își reafirmă sprijinul pentru România și aliații NATO după atacurile rusești recente din Marea Neagră. Ce mesaj a transmis Ambasadorul SUA la NATO",
@@ -10140,187 +10274,6 @@
    "places": [],
    "trusted": true,
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2124c2604802",
-   "lang": "bg",
-   "title": "Румънски изтребители свалиха дрон над Черно море",
-   "titles": {
-    "bg": "Румънски изтребители свалиха дрон над Черно море"
-   },
-   "summary": "Пилоти от румънските военновъздушни сили свалиха дрон, навлязъл във въздушното пространство на страната над Черно море около 16:00 часа в събота, съобщават от Министерството на националната отбрана на ...",
-   "url": "https://www.dunavmost.com/novini/rumanski-iztrebiteli-svaliha-dron-nad-cherno-more",
-   "source": "DUNAVMOST",
-   "published": "2026-12-19T07:58:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.dunavmost.com/snimka/202612/Original/ca86838ad0f2407e9c986ab25fba3178.webp",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Новини СЕГА",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjZ4TXFKVk9fYUIwR2MwUVphOTBqZ2FBXy1nOUEwNHRNTWw3Um1SRkptQnZKWDhCZHgwNXRZc0Z0TG9mV0NwVy1EckNITlJDQjg1eERQR242RHIyTzVhRkVuOU83TUJYUE5qbVl5c0hOV2p2bEV6MG9BRTEyWE1DbzRIWWFuaHBwbW1zRlgxYWpqRFpCREdSVGpR?oc=5"
-    },
-    {
-     "source": "СЕГА",
-     "url": "https://www.segabg.com/hot/category-foreign-country/rumunski-f-16-svaliha-dron-nad-cherno-more"
-    },
-    {
-     "source": "Блиц",
-     "url": "https://blitz.bg/svyat/rumanski-iztrebiteli-f-16-svaliha-dron-nad-cherno-more_news1188265.html"
-    },
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1113034-rumania-svali-dron-nad-cherno-more-s-f-16"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU09QSk5rWWRIZVZCZEU5R0kwTXNESXdqWlFGMWJ3Vi1Ed2lPM1ZXa3lxVmpGRVRySHozaDVOUG9LSHZZMWh4MklCTERFQXU2MzR6dWVaT3ZFLU1zNndVT1Nfb3gxRUxyUl9VTF9veVl5eENGUGpxRVF6QWdDbk4tRHRWNA?oc=5"
-    },
-    {
-     "source": "News.bg",
-     "url": "https://news.bg/konflikti/rumanski-iztrebitel-svali-dron-nad-cherno-more.html"
-    },
-    {
-     "source": "ШУМ.БГ",
-     "url": "https://www.shum.bg/article/276150/"
-    },
-    {
-     "source": "Actualno.com",
-     "url": "https://www.actualno.com/balkani/rumynski-f-16-svali-dron-nad-cherno-more-news_2677878.html"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9f922f8d394f",
-   "lang": "ro",
-   "title": "Liderii europeni condamnă atacurile cu drone din Marea Neagră",
-   "titles": {
-    "ro": "Liderii europeni condamnă atacurile cu drone din Marea Neagră"
-   },
-   "summary": "Uniunea Europeană a condamnat ferm sâmbătă atacurile cu drone atribuite Rusiei împotriva unor nave comerciale în Marea Neagră, care au avut loc vineri în apropierea coastei României, relatează AFP. Pr ...",
-   "url": "https://www.europafm.ro/liderii-europeni-condamna-atacurile-cu-drone-din-marea-neagra/",
-   "source": "Europa FM",
-   "published": "2026-12-19T07:42:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.europafm.ro/wp-content/uploads/2026/03/Ursula-von-der-Leyen-Shutterstock.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.5Pb1sUW_XeixAvlqEQu1Yw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "5a8cef373d77",
-   "lang": "en",
-   "title": "Panama-flagged tanker carrying 2 Indians targeted in Black Sea, govt says ‘monitoring situation closely’",
-   "titles": {
-    "en": "Panama-flagged tanker carrying 2 Indians targeted in Black Sea, govt says ‘monitoring situation closely’"
-   },
-   "summary": "The vessel was subsequently abandoned, but both Indian seafarers escaped without injuries and were evacuated to Romania, Sonowal said in a post on X. | India News ...",
-   "url": "https://www.hindustantimes.com/india-news/panamaflagged-tanker-carrying-2-indians-targeted-in-black-sea-govt-says-monitoring-situation-closely-101797689949212.html",
-   "source": "Hindustan Times",
-   "published": "2026-12-19T07:41:00Z",
-   "fetched": "2026-12-19T17:37:10Z",
-   "image": "https://images.thedailyjagran.com/images/2026/12/19/template/image/Panama-1797696856161.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xtRuvLkYIolLQuIdOA7IsA&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "thedailyjagran.com",
-     "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574"
-    },
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
-    },
-    {
-     "source": "The Indian EYE",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM3ZQRzluZXI4WV91bHJvTGZyR1I3MzYyNFVBbWdPd1pIS01reHYwVWtNVFRLWFZFR2xINlpWTzVZU0Q4WDZud1hkaTNiZUVwVFREbVhpdWdLV3JRY1pjQVpUbDBtYUcwbWxaNFg1X1NkNTBEaGctbWU3V1RaUDZKOWdJd2NMRjg1N0pHUHRSNlFBekdCR3d0VzZHdEdwWDFLOE5OUGhjZlhqQXB3aEgxSmpWOVVQbzUxYkpMLWRJRTgwNnBBVHFoeHZJQXpxcnE0SXc?oc=5"
-    },
-    {
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaXRGWElvNFhWc2o0RnBLemF0LUczcHFRODZERXJ3QWxYb0RCVjBNN2ZHeVVRWTk3SEpYbENWSERhNHhpVDBNcm1jRnpkd3BsUFo4RUQwYXB4bXQwbEdBazJTX3VHYTRzNDdFRU80SGNxX3BDVjNEMDB6UFhFODVNS0lTVHR5NDRuMzRzX3o0RjZjODdnRmtnX1NmOU8tVExVekJhSF9iZERwNzdoMXhTZDRtaDNpYUtNSWtWbWZ2QjRQaW81ZlBYT2xpX3ZlaVFlUzV4enZiQzhadzVUd0JwR1FWYmVIQjMyNmxOcnBtQXg5N1p0aEHSAfsBQVVfeXFMTjJaeFM0MWRGYWljRnZINHpNaXNMRUctLVpIUzRKMGE4ZFFvNnl6ZHZrMDRONmNSSkNacFBNZzF4ZjF3NXZoUnhiekNKYWd4b0NnQmNPTzhERWx4NVR5dDg0NXRXOURVRFV3WFdRN2cyZ01PZGh3ZWF2dXJDdHBvX0dPbVpNeGdmY3NKU25XbW5IeTJaS1JDOW1MTU8tdWd0cGt1ZHkycTdFbnI4SVEyNGlUaFZHSDM1ZG5TWUFGRlV0ZGdVLXVqOVE4XzZBZlNOQjVUZWgyZ0NJMnNDU0tvUHhZN0RHWWlBLUpwQjFUVzNTd2M5bl9JOEphWW8?oc=5"
-    },
-    {
-     "source": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDZZWXNQNWlsUlJCY0dOVXdCYnN3MC1RN3ZBbzhyb3lDQndtdzR5S3g3VHhieXFnLTd0MFZDSUhsSFkyQ2dIaG1aRU5wZ2szVHJ1VFBGNlRoeEFTUTJHM25VdWNCTXkxcUR2OThhaDM1bjNqX2VjWFZuQUhPUVM2VzhIYkUteUt0cDlleDlHZFdmN0VqTmRyVUszWDM2QmRlZ1ptZjZaVE43Mi1JMDhleHRpY09CTmRFbnBJSGR2THRtaS1R0gHSAUFVX3lxTE9UdmNZMmZhT0hXeFp3UjRXaTV1Qlp4bnFTNG5hNzBlR3VPOXN5dENVT0d0d1pVdkxNOXJSUGQ0Y08xTzdndmdSVTdRMkhMZmU3M1JOUnQ3bzJkNlVQZkRmRE9aV2ZSd1E4cldmT29yemt1Q0NvSXNCN0tfQnF3QUIzcGUwRktfN0RLenkzeHBzXzBuSFd1TVVLWTBCX3dQV29IWTdNN3NER2NFOVprYmQyd0RtYTJzV1JUa0UwdVhhYUZnSXhDM0tJRFNWMGhUblZ4UQ?oc=5"
-    },
-    {
-     "source": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDZqZmhHdDVsNE1pWWZJU3JKejk3MG1xaU9wbXdsTDQ4NHF4X0pZbi1GRmhRYzVBenBLd3ZoTXV0dExmak5PTFZrLUZ3RjVlSFRveU5wVFMyV2MwNUNSa2RXTmsteWgtczAyUTFad1FrY0Etd1czWTBqbm1pMW1hMi1HMjBORE5ZYXF1emVkNFFkSEROYUd1bm8xYW53UktnVm1TQUx3aVZRMmR6ZEtVcWgxTGTSAbwBQVVfeXFMTmtwU1lNdEtNSXJ0S1dTWmczU3FzUzZ0VkplRlFwZXd1TEZpS3NYbm5LX3pLRkhqdTlxYUZIMzdfQjJrWTd3QW9WdkJ5TW9CSW9xcXVnajJMVVIyZm04eE5QMTdkYlN3SUl3WlNYOFh4cVp6akJkcm0tbkVxVTBGcjFVMGFhdlY3b3I3aV95S3BVX05mWDdPZ1pkZmxpSWRlVE0tb1hrbG1yRm9JRUNIdC11WWpEdFR1UnhLdko?oc=5"
-    },
-    {
-     "source": "DNA India",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMzJFUVB5djEzSXNLM2YzSjh2NWlIZVZnaE9NSVZteU80Z3N6UktYX2hnLUhyUzhDM1lJMDJCdGd5QlI5MXBtZzNqZlVuVGVxX2lxb3ItczVKUmlBeElHZnVkel9QYnczVHI3eVpUeDB3MTYxMi15aG8zZnItb2YxdnJvODBaSDJYc2FUV2g4SkQ2WFoxV3k3RFY5bV9NMWZIRHZhc3BDcHZpWThVdEhROGx4SWM2Rmd5YmJpS2l2Y9IBxAFBVV95cUxOY2phU2g3Z19EU1RPcnBmZjNNbHI5cllJZld6NVFManppWGlvMk1MVERUelprRUYwd2t6YU9qWnVLVHpiX2luSUkxd3FqVDA5LVdaMGYtRWhMZ2dkR0NwUWRmakhyaXVJeHd0X1l0dTVFN0V5UWprYThMQmRHODhUX1RLZ0VJWWY5ajBGY2xwMm9nYmdYYkxuWDZaT2FOZmNQMVRPV0FkNFYzcEs3QjBmZS1QQ0VrTnRBTlZwT3AtLTc4aVlT?oc=5"
-    },
-    {
-     "source": "The Daily Jagran",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnZ5Y0xMRm9DUDhvZTU2cVFNUFM5R0VzT185U3FGQXE0OHd6dk1XTHVJeEwtMUxSTUtsb2pETG9Sby10WFNwSTZRWi1wT3N2R3k5Z25DMncxLTZtbUc3V2hibkc0TzFqMVFTVjJ6YnFfT0JYdVplZk9pU2x3TlBoVUtnS2lnTjNEMnNmb1g5ekdQQ1NLTGl3TnVNMlp6VlpZS1pKU2MwSEZMYnFtWUxPRUptNGJwRXhmdTljX09ZUHk3SzFvM1Q2STlIcWVMWnI0Z3lkdjVvODQ5a25p0gHjAUFVX3lxTE5aRTZLSjFac1o2dnJscDFaYzJmc1JFQTY1Y1Npa1BGdE5YRHRlVW1sSk9WT2VqUmFuVlpRZTRKbnZrSU9XNlVFSGZhWUdjTjlFMTdsY0hJZWtXZUxfdklEbXJNUXhRMTh1VjNQaG04RjBqejl6TS1Jand4cW9PRlBVOGFxYlQ1UEJwNkoySUQ5MUx0RUh5NTRoVmM3S2pxRW5hRllTRmh6ckY2M0wxbFM2a2NnSmJ4ZTlwZlNaZGhfSWJxanJZT0NMZ1JsemxFNlNuQUtLOWI4MVpVVE5lNWkwU0lF?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "1e7eb98ba251",
-   "lang": "ro",
-   "title": "Marinarii români au reușit să stingă, după mai multe ore, incendiul izbucnit la una din navele lovite de drone în Marea Neagră",
-   "titles": {
-    "ro": "Marinarii români au reușit să stingă, după mai multe ore, incendiul izbucnit la una din navele lovite de drone în Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT01hMHZFeXlsQjdSdDdTNF80Tl9Oc0xSalpoQzdfVEl2T1JQRWlwS1pDTVlrRWdZSG5XeGh3NnE4Wnhiek9INkhHbkFjdFgxeTlha0IwT0ZNU0t0TWJqRnpuYXpOSWRuRkx1bEp0bkhmNW5YN1VIYmJmNVNzY3U4bkFGWEVoVk9wSkt3NVdnazZVRmtVdWlIVFNETTVSZXNNOWoydnpSSmFVOTA2VU5PS2Z1b0FsUFJDa2prUk9adXJsSzJhMFNDVTFWMGJaVlFZaDFaWHFpQVNmeUhMdzI3ODRDNVZOcEdpczdwdC11U3RBYVcxeDU5VFhBdEh2YmtL0gH2AUFVX3lxTFBWVXlZbWw0RG1JRndnUXRyWE1pS2pPYWRDZmNYcnNrT3l2Tkw2UkFsQjZUU2YxeUcwdzFpTWlLSm9mbF9GR3JoOGZlLXFoM3FnZzdwbmpQUFk2WnczVW03eFVSTDJ1NlBDMGZnbmJmdFVfZkxjM2NGMWY0bEpEbFo3VFBqRTllT2xXSU5LdHptZXRqZVRGejVvYThqYWc5UFMxOG9hTXNrNXRWZmdrbFhwMnowQ1l2eHV5MUNiMDdBbUxjT1NVdHFNYzRJWmRnR1poejdMWnB4VldjbDdIRTZyUjhBMkRrQ2c0ZGdMVFpMbEM1UHVGUQ?oc=5",
-   "source": "Antena 3",
-   "published": "2026-12-19T07:40:00Z",
-   "fetched": "2026-12-19T07:51:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "aab0ff7c7e4b",
-   "lang": "en",
-   "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-   "titles": {
-    "en": "Romania accuses Russia over Black Sea drone attacks on 3 ships"
-   },
-   "summary": "There is absolutely no doubt: this is Russian aggression against commercial vessels,' said Nicusor Dan, the Nato nation's president Romania's president on Saturday accused Russia of launching drone ...",
-   "url": "https://www.msn.com/en-xl/news/other/romania-accuses-russia-over-black-sea-drone-attacks-on-3-ships/ar-AA2jWgQj",
-   "source": "South China Morning Post on MSN",
-   "published": "2026-12-19T07:39:29Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

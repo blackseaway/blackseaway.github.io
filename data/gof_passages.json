@@ -7258,6 +7258,19 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-29T14:40:27Z",
+   "dir": "out",
+   "mmsi": "275541000",
+   "imo": "9170420",
+   "name": "MERSEY",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
