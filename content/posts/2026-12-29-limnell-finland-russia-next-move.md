@@ -28,6 +28,18 @@ He [published the statement on X](https://x.com/JarnoLim/status/2136748427237015
 >
 > Finns have no reason to live in fear. But we cannot afford to be naive. Russia's actions will hardly stop here. Finland must be one step ahead.
 
+**The original text in Finnish:**
+
+<blockquote lang="fi" translate="no" class="notranslate">
+<p>Venäjän seuraava toimi ei välttämättä kohdistu Suomen ilmatilaan. Nyt on kyettävä ennakoimaan, ei vain reagoimaan.</p>
+<p>Lyhyessä ajassa olemme saaneet tietoja Venäjän vaatimuksesta Suomen eroamiseksi Natosta, torjuneet venäläisen risteilyohjuksen ja kohdanneet uuden epäillyn ilmatilaloukkauksen. Lisäksi mediassa on kerrottu merikaapelivaurion estämisestä.</p>
+<p>Vaikka näyttöä tapahtumien keskinäisestä yhteydestä ei ole, olisi turvallisuuspoliittinen virhe tarkastella niitä vain yksittäisinä välikohtauksina.</p>
+<p>Erityistä valppautta tarvitaan nyt kyberympäristössä, kriittisen infrastruktuurin ja puolustusteollisuuden suojaamisessa.</p>
+<p>Suomen on siirryttävä myös vastatoimissa sanoista tekoihin. On käynnistettävä oikeudellinen valmistelu Venäjän Maarianhaminan-konsulaatin sulkemiseksi, arvioitava venäläisten diplomaattipeitteellä toimivien tiedusteluhenkilöiden karkottamista ja valmisteltava korvausvaatimus ohjustapauksesta.</p>
+<p>Venäjän toiminnasta on aiheuduttava seurauksia myös Venäjälle.</p>
+<p>Suomalaisilla ei ole syytä elää pelossa. Mutta sinisilmäisyyteen meillä ei ole varaa. Venäjän toiminta tuskin jää tähän. Suomen on oltava askeleen edellä.</p>
+</blockquote>
+
 ## What he is referring to
 
 - **The NATO demand.** The Atlantic reported in December that Russia had given US negotiators an unofficial paper demanding, among other things, that Finland leave NATO. Russia has denied it. The author did not say whether he had seen the paper himself ([Yle](https://yle.fi/a/74-20262363)).

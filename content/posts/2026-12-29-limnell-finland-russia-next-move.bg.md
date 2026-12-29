@@ -24,6 +24,18 @@ summary: "Член на парламентарната комисия по от�
 >
 > Финландците нямат причина да живеят в страх. Но не можем да си позволим наивност. Действията на Русия едва ли ще спрат дотук. Финландия трябва да бъде с една крачка напред.
 
+**Оригиналният текст на фински:**
+
+<blockquote lang="fi" translate="no" class="notranslate">
+<p>Venäjän seuraava toimi ei välttämättä kohdistu Suomen ilmatilaan. Nyt on kyettävä ennakoimaan, ei vain reagoimaan.</p>
+<p>Lyhyessä ajassa olemme saaneet tietoja Venäjän vaatimuksesta Suomen eroamiseksi Natosta, torjuneet venäläisen risteilyohjuksen ja kohdanneet uuden epäillyn ilmatilaloukkauksen. Lisäksi mediassa on kerrottu merikaapelivaurion estämisestä.</p>
+<p>Vaikka näyttöä tapahtumien keskinäisestä yhteydestä ei ole, olisi turvallisuuspoliittinen virhe tarkastella niitä vain yksittäisinä välikohtauksina.</p>
+<p>Erityistä valppautta tarvitaan nyt kyberympäristössä, kriittisen infrastruktuurin ja puolustusteollisuuden suojaamisessa.</p>
+<p>Suomen on siirryttävä myös vastatoimissa sanoista tekoihin. On käynnistettävä oikeudellinen valmistelu Venäjän Maarianhaminan-konsulaatin sulkemiseksi, arvioitava venäläisten diplomaattipeitteellä toimivien tiedusteluhenkilöiden karkottamista ja valmisteltava korvausvaatimus ohjustapauksesta.</p>
+<p>Venäjän toiminnasta on aiheuduttava seurauksia myös Venäjälle.</p>
+<p>Suomalaisilla ei ole syytä elää pelossa. Mutta sinisilmäisyyteen meillä ei ole varaa. Venäjän toiminta tuskin jää tähän. Suomen on oltava askeleen edellä.</p>
+</blockquote>
+
 ## За какво говори той
 
 - **Искането за НАТО.** През декември The Atlantic съобщи, че Русия е предала на американските преговарящи неофициален документ, в който между другото иска Финландия да напусне НАТО. Русия отрича. Авторът не уточнява дали сам е видял документа ([Yle](https://yle.fi/a/74-20262363)).
