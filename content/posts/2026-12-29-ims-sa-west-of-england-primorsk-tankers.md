@@ -7,7 +7,7 @@ image: assets/uploads/2026-12-29-afovos-marinetraffic-gulf-of-finland.jpg
 kind: analysis
 draft: false
 ---
-*AFOVOS at 08:02 Estonian time on 29 December 2026. The coordinates at the bottom of the map show the cursor position, not the ship's. Screenshot: MarineTraffic.*
+*AFOVOS at 08:02 Estonian time on 29 December 2026. Approximate position: 59.7327° N, 24.5104° E. Screenshot: MarineTraffic.*
 
 Russian oil leaving the Baltic usually brings to mind rusty "shadow fleet" tankers under the flags of Sierra Leone or Cameroon, with no Western insurance and with hidden owners. Black Sea Way's monitoring in December 2026 also shows a different picture, and a more awkward one for Brussels. Russian oil ports that the European Union put under a transaction ban back in February 2025 are also being served by thoroughly respectable European companies.
 
@@ -29,7 +29,7 @@ AFOVOS is the opposite of a shadow fleet ship. According to its Equasis record o
 
 ![MarineTraffic data for APIASTOS on 22 December 2026: moored at Primorsk, draught 7.2 m](/assets/uploads/2026-12-29-apiastos-marinetraffic-primorsk.jpg)
 
-*APIASTOS at a berth in Primorsk at 12:09 local time on 22 December 2026. The coordinates at the bottom of the map show the cursor position, not the ship's. Screenshot: MarineTraffic.*
+*APIASTOS at a berth in Primorsk at 12:09 local time on 22 December 2026. Approximate position: 60.3333° N, 28.7403° E. Screenshot: MarineTraffic.*
 
 Its ISM manager is IMS SA, its class society is Bureau Veritas and its insurer is The West of England P&I, in a record dated 1 December 2026.
 
