@@ -4619,6 +4619,48 @@
    "lat": 59.5216,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273618730-20816",
+   "type": "COURSE_RU",
+   "t": "2026-12-29T02:27:55Z",
+   "mmsi": "273618730",
+   "imo": "9866380",
+   "name": "OKEANSKY PROSPECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 22.6196,
+   "lat": 59.4048,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273395150-20816",
+   "type": "COURSE_RU",
+   "t": "2026-12-29T02:27:55Z",
+   "mmsi": "273395150",
+   "imo": "9279434",
+   "name": "KAPITAN SAKHAROV",
+   "score": 60,
+   "tier": "red",
+   "lon": 27.6603,
+   "lat": 60.1433,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273432110-20816",
+   "type": "COURSE_RU",
+   "t": "2026-12-29T02:27:55Z",
+   "mmsi": "273432110",
+   "imo": "9202053",
+   "name": "SEVERNIY PROECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4916,
+   "lat": 59.9665,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

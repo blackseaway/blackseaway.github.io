@@ -7069,6 +7069,37 @@
    "name": "SEVERNIY PROECT",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2026-12-29T02:26:16Z",
+   "dir": "out",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T02:26:15Z",
+   "dir": "in",
+   "mmsi": "273217120",
+   "imo": "9251509",
+   "name": "CRYSTAL VLADIVOSTOK",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-29T02:26:16Z",
+   "dir": "in",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

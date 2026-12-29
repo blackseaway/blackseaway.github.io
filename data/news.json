@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T19:03:03Z",
+ "updated": "2026-12-29T02:27:05Z",
  "items": [
+  {
+   "id": "c79b0a68bc5e",
+   "lang": "bg",
+   "title": "Зеленски: Украйна и Дания разработват проект за ескортиране на кораби в Черно море с помощта на дронове, които да ги защитават от руски атаки",
+   "titles": {
+    "bg": "Зеленски: Украйна и Дания разработват проект за ескортиране на кораби в Черно море с помощта на дронове, които да ги защитават от руски атаки"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82d3VtY3BHY0NtVmdZUW51TGNfbG9YY3l0YzRsYjlQTVpqVmQ4Y2RMQVU3bWFHMWt6aGczb21TdmVrWnk2SjViU2x5b3MwMmRBSldLU3ZaSndLNHhv?oc=5",
+   "source": "БТА",
+   "published": "2026-12-28T19:09:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "9ea96ddd5ccc",
    "lang": "ro",
@@ -48,6 +70,29 @@
    "img_checked": true
   },
   {
+   "id": "ba1e098eb3d4",
+   "lang": "en",
+   "title": "Argentine grain exports rise 18%, supporting dry bulk charter rates in 2026",
+   "titles": {
+    "en": "Argentine grain exports rise 18%, supporting dry bulk charter rates in 2026"
+   },
+   "summary": "Longer shipping distances following a sharp decline in Black Sea grain shipments have boosted vessel demand, particularly for geared bulk carriers.",
+   "url": "https://www.europesays.com/3474817/",
+   "source": "europesays",
+   "published": "2026-12-28T15:15:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "https://www.europesays.com/wp-content/uploads/2026/12/1798499713.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SoQM-rRY0IlO8y9YdhOhvg&pid=News",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "5510312ac563",
    "lang": "ro",
    "title": "Ana Birchall, avertisment pentru România după atacul SUA asupra Cubei: „Lecția este directă”. Pericolul de la Marea Neagră",
@@ -66,6 +111,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "2237e0c219f3",
+   "lang": "bg",
+   "title": "Атаките в Черно море: През 2026 година войната дойде до бреговете на България",
+   "titles": {
+    "bg": "Атаките в Черно море: През 2026 година войната дойде до бреговете на България"
+   },
+   "summary": "Черноморският фронт във войната между Русия и Украйна отбеляза рязка ескалация в края на 2026 г., след като удари с дронове и ракети се приближиха до водите на НАТО. Това доведе до нарушаване на ...",
+   "url": "https://www.dnes.bg/a/1-bulgaria/747209-atakite-v-cherno-more-prez-2026-godina-voynata-doyde-do-bregovete-na-balgariya",
+   "source": "DNES.BG",
+   "published": "2026-12-28T13:09:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "https://www.dnes.bg/media/files/resized/article/1280x720/e48/39a38103f23af420bba6e44cabbc7e48-2071c7a0-9f32-4435-941a-d7668702f09c.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.5l2fG5ityYCtEJFFfvM0-g&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [
+    "chornomorsk"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -310,6 +379,29 @@
    "img_checked": true
   },
   {
+   "id": "eb411d8f4d27",
+   "lang": "bg",
+   "title": "Бойко Борисов: С евтината ни нафта, добивана от петрол през Черно море, някои богатеят",
+   "titles": {
+    "bg": "Бойко Борисов: С евтината ни нафта, добивана от петрол през Черно море, някои богатеят"
+   },
+   "summary": "Лидерът на ГЕРБ разкритикува правителството на Радев за разрешения износ на дизел, България оглави ЕС по годишно поскъпване на горивата с 34,7% ...",
+   "url": "https://www.flagman.bg/article/397138",
+   "source": "Флагман.Бг",
+   "published": "2026-12-28T05:41:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "https://www.flagman.bg/news/2026/12/28/179845800117771.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.BILsp1HAP-Fzt2OQBVaPJQ&pid=News",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3d61c912e4db",
    "lang": "en",
    "title": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions",
@@ -503,6 +595,10 @@
     {
      "source": "Realitatea.NET",
      "url": "https://www.realitatea.net/stiri/social/captura-de-315-milioane-de-lei-in-portul-constanta-peste-1000-de-colete-cu-incaltaminte-suspectata-de-contrafacere-3xnicb"
+    },
+    {
+     "source": "Jurnalul de Arges",
+     "url": "https://jurnaluldearges.ro/captura-uriasa-in-portul-constanta-incaltaminte-contrafacuta-de-peste-31-de-milioane-de-lei-descoperita-intr-un-container-din-china-484949/"
     }
    ],
    "img_tried": true,
@@ -606,6 +702,10 @@
     {
      "source": "theins",
      "url": "https://theins.press/en/news/301160"
+    },
+    {
+     "source": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-economy/4199575-russian-shadow-fleet-tankers-linger-near-critical-undersea-cable-off-uk-coast-the-telegraph.html"
     }
    ],
    "img_tried": true,
@@ -2117,6 +2217,30 @@
      "url": "https://www.defenseromania.ro/finlanda-si-aliatii-nato-au-blocat-un-posibil-sabotaj-asupra-cablurilor-subacvatice-din-golful-finlandei-principalul-sabotor-un-petrolier-rusesc-din-flota-din-umbra_653531.html"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "1b66ce73b864",
+   "lang": "en",
+   "title": "Drone attacks suspend import operations in the Russian port of Novorossiysk",
+   "titles": {
+    "en": "Drone attacks suspend import operations in the Russian port of Novorossiysk"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3oteHFoSG9RUGYtcC1vanlmS3llV1VGOFdGaG1ueFFseU9DaUIxZDlOT1lVVkxpR3JJOUpVVHNzNkxrdS1YQjR0X2FycEdfNzd5RGR1M3ZJUlhNUDRBUzdIbER4TnF5cnZCR1RZQ0FaaUtuMENXQ0tTR29ZUmZQdUpMSkJXb29FbFZsQU1KZFp2V3pHTEM4ZURR?oc=5",
+   "source": "ipn.md",
+   "published": "2026-12-23T14:04:17Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "ports"
+   ],
+   "places": [
+    "novorossiysk"
+   ],
+   "also": [],
    "img_checked": true
   },
   {
@@ -7490,6 +7614,29 @@
    "img_checked": true
   },
   {
+   "id": "c65a0520091c",
+   "lang": "en",
+   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+   "titles": {
+    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+   },
+   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
+   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
+   "source": "Greater Kashmir",
+   "published": "2026-12-19T19:54:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1266556c6d8e",
    "lang": "bg",
    "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
@@ -10201,6 +10348,29 @@
    "img_checked": true
   },
   {
+   "id": "00fca5139542",
+   "lang": "ro",
+   "title": "Ministerul de Interne, după atacurile cu drone din Marea Neagră: Capacitatea de reacție a statului a fost consolidată",
+   "titles": {
+    "ro": "Ministerul de Interne, după atacurile cu drone din Marea Neagră: Capacitatea de reacție a statului a fost consolidată"
+   },
+   "summary": "Autoritățile române au consolidat capacitatea de reacție a statului printr-o coordonare mai strânsă a intervențiilor și prin schimbul operativ de informații, a anunțat sâmbătă Ministerul Afacerilor ...",
+   "url": "https://www.radioromania.ro/Actualitate/ministerul-de-interne-dupa-atacurile-cu-drone-din-marea-neagra-capacitatea-de-reactie-a-statului-a-fost-consolidata-id251609.html",
+   "source": "radioromania",
+   "published": "2026-12-19T06:47:00Z",
+   "fetched": "2026-12-29T02:23:26Z",
+   "image": "https://www.radioromania.ro/img.php?u=https%3A%2F%2Fwww.radioromania.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F19%2F251609%2F1797684633080875b3.jpg&w=960&h=540&c=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.-GGGTou3eCadQWtCrV1mLA&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "aa6eb086b8e7",
    "lang": "en",
    "title": "Romania Blames Russia for Black Sea Drone Strikes",
@@ -10221,243 +10391,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8ca55f56ac96",
-   "lang": "en",
-   "title": "8 nations urge Black Sea grain ceasefire as ship attacks mount",
-   "titles": {
-    "en": "8 nations urge Black Sea grain ceasefire as ship attacks mount"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1NnT3hWR2VTXzlkLXNvMlBGUGVBYnVNcjZpSG5RV3FyTmNPVUIweGpTenVsT0kwbnYwTjF6b2ZmSGdLTGcxSlpNVzg3a3phejF2ZW5ZTHEtclp1eHpqSjFMMk5nWkFEQ3lvOTVJWVZzOUswa2hra3kxampjYm1yenlWMGc1RGZIRmpEUFR0VFNNejZGcGN3bTNEMFZTVzJnU0ZpdHh5Tk4?oc=5",
-   "source": "Türkiye Today",
-   "published": "2026-12-19T06:33:18Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "grain"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "fa61e6a65a1c",
-   "lang": "ro",
-   "title": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels",
-   "titles": {
-    "ro": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels"
-   },
-   "summary": "Romanian President Nicușor Dan says the drones that attacked three commercial vessels in the Black Sea on 18 December were Russian and launched from Crimea.",
-   "url": "https://www.yahoo.com/news/world/articles/romanian-president-says-russia-launched-143100960.html",
-   "source": "Yahoo",
-   "published": "2026-12-19T06:32:00Z",
-   "fetched": "2026-12-26T18:03:33Z",
-   "image": "https://static.ukrinform.com/photos/2025_06/thumb_files/630_360_1750947949-864.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tqwxYgKIJu8B6kqVlyOh2Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "themalteseherald",
-     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
-    },
-    {
-     "source": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4197069-romanian-president-says-russian-drones-launched-from-crimea-attacked-ships-in-black-sea.html"
-    },
-    {
-     "source": "RBC-Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2NxT0RzcnN4OFhqU1dmLS1EbmVyVkVXUS13eDJTMlU3WFQweHVBMkFGVlpPeWpwMUxZdVdBREQyT1lTRDE3MTRweXBKVkcyUGVrbVMzWEduV0ozcXZMMWVuMEctbUc5VE55S1J1Qm5vZGJJZ1dMRFltMjg4TXRoc09TTV9oRjNBbHp2Tl9pUEJqRTdv?oc=5"
-    },
-    {
-     "source": "Інтент",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5"
-    },
-    {
-     "source": "Balkanweb.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbU9rSjhRR2xycVoyWkh6dXdGblR2WElYd2FPMGFPMVppMU5iX1Y2VTM4dmo4SnhWeTJLZi1VZXc5ZEJ2T2dmT05rSTJQY1FIYW1Qbk5oMTRVRzBsSEdFX0QydWM0Rm1xN1dsLUJhcEdRaURBcnl3cUpvMkxsMlQ1LW5JLVd0MGRKcE9qREl4bFl5RTZYdEJTWExraTk2OERnZXF0RzJFQS1NWUVnNW5CVHlYbWtRZUxja0pPUGdtUWlMaGJMLUR5YU4zTUIzUDQ?oc=5"
-    },
-    {
-     "source": "Euromaidan Press",
-     "url": "https://euromaidanpress.com/2026/12/20/romanias-president-is-certain-the-drones-that-hit-three-vessels-off-natos-coast-were-russian-and-came-from-occupied-crimea-the-proof-is-their-trajectory/"
-    },
-    {
-     "source": "Euromaidan Press",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFVpYlNTbTNUcUxVdWhSYno2eFdMMmJNVHZ0a0hwOGZRUGRLRnFLTFl3S216Uk9Rc1lmM3hYZFNrYWxnNF9xcVlfQ0dDcDhVMXpQSFY2QkJvRnlWdFR3V0c3UXdKc3I5Mnk3T3d1c09nMjE4OU82Q0p6ZFU3MUVNZWw2WWtIcmZlOVFkLWY0TTRrZmVIc2REX2UwSnlsSW0zaklWRXlPdWVDRlF0SENSZVRZQjJiM2IzVnVfWHdUZUVmOU00RV9ndlVsN3AwOG1pblpNZzZnWlJtZlZES0RXS3pCUjdNUmpMc0I5Nzk3bW5aWEtpU1dBWVZxakpNRS1uZDJvdldGYXotOHFVME5uUFFyWjUxOFVZM3EtbQ?oc=5"
-    },
-    {
-     "source": "Balkanweb.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVBKSmlsa2FiZVEyaHY4RHZxY3RLREFiZ3lhWW5FbXZLS1R0UEkzVFdQM1VEc2kzV1VIeUtWcklPRmJWek1JN2xTU19PbV9wUDFKaWpaRDFmUDJZOEhQSW9KUDdsV1RScVlhSFBBa1p2YVJ4Tk94SUEzOW5ONF9wN1RHVWs5LUNsMFktT0p6cnh3VWF4RjFVbU9GbmFwZ0d1ZVBJdHpobUZfRWFfQ0wtX29xT1Rxa0FiczZFS2dYLWNVSXl2SHc?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "b57938b01273",
-   "lang": "bg",
-   "title": "Ударите с дронове в Черно море: Поне три засегнати кораба край Румъния",
-   "titles": {
-    "bg": "Ударите с дронове в Черно море: Поне три засегнати кораба край Румъния"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamNzX29vQnRLQVpISDJ4XzUxenE4ZGw4TDZNWUpNR2psS2dYaW93Y2h2QUMwQUhyYTZsaWVPS2djbnk5SFE2S2h6VGM5emRYczNNYXN2TkJXM2tqYlBkZGw0T3ZndXdvZ3ZDeW81R0xKUHc1ZVBraXZNVUx6ZVVodm1CcUp1M3E5Wkt6Ymd5Zl90VEVqbGpkQUFSRmJaOURv?oc=5",
-   "source": "Darik.bg",
-   "published": "2026-12-19T06:30:48Z",
-   "fetched": "2026-12-23T16:55:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.bg",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3JYcDNILS1xQTRnZ3EzSEVCS2ZsbnNXTkZoU2JqLUtnX1dabHNaQzBfa0Z6elhpMzYyVFg2LVI1Rzd1WWhsVHFsWWl6dlRoTTV4S0lnRnVFVHpaZ2hOSEtkUTdicWVuOEFtbmEzbmhrNWxwRzJqcERweDFfR1ljZUhiNUtvUQ?oc=5"
-    },
-    {
-     "source": "Стандарт нюз",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdG9uR2lhVDV2NllWWDdpSml5R1JCQ1Bnd1BBR1F1RFdidFoxT1k2YWNlc19kQVNEUHZNUks3N1ctbEhxdUV2TUlIM1J5WHVjWkgxY2pXazFCRElBMWx5aTB1QUhKYVZjOU5sMEFQaXpTQ29tdGk5VGVDV21VZlY1S0RmN2pPbkZ4elpsNWE4cW4zMi1Kbm9MSkRxd2YwZHplME1faHdYdWhxNGRSbVhlanJUai1JREZjVzVuenA1RDVjc2hL?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "bec7ce2cf3ef",
-   "lang": "en",
-   "title": "Romania condemns drone attacks on three ships in the Black Sea",
-   "titles": {
-    "en": "Romania condemns drone attacks on three ships in the Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEIyNTJsV1AybWRvdjNwS1pKTGRSUEJmMGdYSW03VkFzek9DQ3RSM2Y0OXVJa2pROHFabnQ3VVVwSWNnUTlXVmxxbWRmakN1NlNMSlRNTWtObkkxeWYwOHNUcHpkcjN4TVFMQlQ0My1ma1hrdDRYWUN4M1JZTzdxS0ljcWFOMDdwci1hZXliSDF4VVYxM185Sw?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-19T06:18:00Z",
-   "fetched": "2026-12-19T06:55:46Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "d7f390990bfb",
-   "lang": "en",
-   "title": "Romania blames Russia over Black Sea drone strikes",
-   "titles": {
-    "en": "Romania blames Russia over Black Sea drone strikes"
-   },
-   "summary": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and ...",
-   "url": "https://www.msn.com/en-xl/news/other/romania-blames-russia-over-black-sea-drone-strikes/ar-AA2jV3s6",
-   "source": "Euronews on MSN",
-   "published": "2026-12-19T05:58:20Z",
-   "fetched": "2026-12-19T14:40:50Z",
-   "image": "https://www.bing.com/th?id=ONUT.eM1p-Hp7lkH-HTIlyBIuMQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.eM1p-Hp7lkH-HTIlyBIuMQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ce79c70dfc29",
-   "lang": "ro",
-   "title": "Noi detalii despre navele comerciale atacate în Marea Neagră. Șapte ținte aeriene au fost detectate de radarele MApN",
-   "titles": {
-    "ro": "Noi detalii despre navele comerciale atacate în Marea Neagră. Șapte ținte aeriene au fost detectate de radarele MApN"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTTRZM3VSZVp0YllDV0UyLTFyQUotX1FCb2oyZ3ZrOFdxb3l0alBseElUX1RlbDUtQVJFN19ILWt2RmxyWFVlOU9CdlQ1ZkNiZUJmWFltRHRaYlRkR19CQjZCVTNhOWdodnFUYUxFLTByUjQ1WWd6WFZkTFFMQnZmaGRqTGtvbVF6VWk3OWlTd3A4MVNnb0VrazhHRVdzdk1XX1AwT1JUZVRfUGE5RktrZjRxclQxYjhKbEh3d0FTNVEzNTB2VGpwNGpONWR3N255Y1hhb082QXhiX1NNaWRhOTlGalVSSVRkWVVzTjhsZWhQNVgx?oc=5",
-   "source": "Stirile ProTV",
-   "published": "2026-12-19T05:38:35Z",
-   "fetched": "2026-12-19T05:43:08Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "92eb4e81d230",
-   "lang": "bg",
-   "title": "Никушор Дан: Руски дронове са атакували корабите в Черно море",
-   "titles": {
-    "bg": "Никушор Дан: Руски дронове са атакували корабите в Черно море"
-   },
-   "summary": "Руски дронове са извършили нападенията срещу три търговски кораба в румънските териториални води на Черно море в петък, 18 декември, заяви румънският президент Никушор Дан на брифинг в Министерството ...",
-   "url": "https://www.dunavmost.com/novini/nikushor-dan-ruski-dronove-sa-atakuvali-korabite-v-cherno-more",
-   "source": "DUNAVMOST",
-   "published": "2026-12-19T05:35:00Z",
-   "fetched": "2026-12-19T14:40:50Z",
-   "image": "https://www.dunavmost.com/snimka/202612/Original/2359cae03fc648ef82637f31ae61fe46.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.8ss3hihx8hJOq5atdks2bg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Булевард България",
-     "url": "https://boulevardbulgaria.bg/articles/nikushor-dan-dronovete-koito-udariha-3-targovski-koraba-v-cherno-more-sa-ruski"
-    },
-    {
-     "source": "bTV Новините",
-     "url": "https://btvnovinite.bg/svetut/nikushor-dan-dronovete-koito-udariha-targovski-korabi-v-cherno-more-vchera-sa-ruski.html"
-    },
-    {
-     "source": "Vesti.bg",
-     "url": "https://www.vesti.bg/sviat/rumynskiiat-prezident-nikushor-dan-dronovete-udarili-korabi-v-cherno-more-sa-ruski-6279604"
-    },
-    {
-     "source": "Chernomore",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDh4S0haWVhZdWktczJibG1IWG9XYkl4ejUxTkNoVy1VQ2NWZndsWk9mc3BxbDMtUGw5cmZIbDdxbzVyWTNCVmhOREtZV2xzRDdwZU9XcEVWU3ZPMnRVc0hUek5wX0NVdUZhUXE0NjQtUTBrSkhjbUdrRkg3VzdCa0F2eWt3WUpuc1Qtbk5MRFBLS2ZlRm82NU1IQjRGUXE0NUR5RFpwU205bVQwMkNzMDBsb0doYmFs?oc=5"
-    },
-    {
-     "source": "eranova",
-     "url": "https://www.eranova.bg/nikushor-dan-dronovete-udarili-korabi-v-cherno-more-sa-ruski-34288"
-    },
-    {
-     "source": "Anons.bg",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSmhtNXpUYk1ya2lENURNbHlncXhlZVVReEh1QXROSkY5VE9NdlpnSUZuSk5IN1ZFb3NoQW1Ld01jZDlNQkNYamZSUkE3ckFwT0h2ZnhCN01MMjduVmJZVk1ROFJSLU1uSlliY2tGeDBuTVJsT1JlVndUNlZLX3hZc0tWbGRGM3JYWnFCSkFVR0ZuVTVQSDdwUXFqaG5vSHZTWXJj?oc=5"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWNzWE4yWlZMNjZaSTRSSmlUSk9icTc5SXBtN21pZ2pTbWw4SkFyWFZBdnF2WWRBQWdWN1BxSGVFZm1OX04xYVdfeFMwOHZWU0NSV0h1S0pNSlgzeFJhRVNzdkJyb1FmSm1sN3Fia3pqU3cwRmJWcUV3czNvQTYyS0dDcHNVRENGRnR1RzVoZ3hNUzFidG9mSDgzVmZPSXlCb2NjQkk2TnR5NTU3bjYzYUlTWGxpb3ZOdDBQRVMtdjc?oc=5"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTBLN19YWl8xTC1URzdXNUVkMm1WTDdVRFNOdnJZN3F1bTNoa3lvMlFLTGc1NW9pR0FhY0hQajFINExCbWdBbWJzcHZTZmJrdUN0RVFNcUJYdkp3Rmh3WWhQYmoycEIyVEo5MWRKTW1DSHJCSGNuMUlaLS13bjRXc2R4N2VpbUNRS1dNcjVjSmJkWFlLSl9ya3E1SHQ5R3MtT0EyNFhyVGlkc1ZscnhRQ0xRVmF4QQ?oc=5"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   }
