@@ -7184,6 +7184,54 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-29T10:55:00Z",
+   "dir": "in",
+   "mmsi": "273354680",
+   "imo": "9645059",
+   "name": "SOFIA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-29T10:54:57Z",
+   "dir": "out",
+   "mmsi": "219029880",
+   "imo": "9909651",
+   "name": "TERN FORS",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T10:55:01Z",
+   "dir": "out",
+   "mmsi": "636025892",
+   "imo": "9337004",
+   "name": "SPETSA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T10:55:02Z",
+   "dir": "out",
+   "mmsi": "273330620",
+   "imo": "9372561",
+   "name": "TIMOFEY GUZHENKO",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

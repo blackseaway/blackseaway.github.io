@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:32:37Z",
+ "updated": "2026-12-29T10:55:41Z",
  "items": [
   {
    "id": "f910345d8bce",
@@ -17,6 +17,29 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "1dc0e1f97058",
+   "lang": "en",
+   "title": "Putin Is Turning the Black Sea Into a Toll Booth. America Must Act | Opinion",
+   "titles": {
+    "en": "Putin Is Turning the Black Sea Into a Toll Booth. America Must Act | Opinion"
+   },
+   "summary": "\"Putin's betting that higher prices will turn Americans and Europeans against supporting Ukraine and pressure Kyiv to give up territory.\" ...",
+   "url": "https://www.newsweek.com/putin-is-turning-the-black-sea-into-a-toll-booth-america-must-act-opinion-12864644",
+   "source": "Newsweek",
+   "published": "2026-12-29T02:00:00Z",
+   "fetched": "2026-12-29T10:52:56Z",
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2299601732.jpg?w=1200&crop=1",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.I53QCeryglBoC06ENb24Vw&pid=News",
+   "topics": [
+    "policy",
+    "prices"
    ],
    "places": [],
    "also": [],
@@ -360,7 +383,20 @@
    "places": [
     "constanta"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Ziare.com",
+     "url": "https://ziare.com/portul-constanta/investitie-modernizare-terminal-marfa-2056261"
+    },
+    {
+     "source": "Cotidianul",
+     "url": "https://www.cotidianul.ro/investitie-de-peste-281-de-milioane-de-lei-in-portul-constanta-socep-modernizeaza-terminalul-intermodal-de-marfa-prin-programul-transport-2021-2027/"
+    },
+    {
+     "source": "Oficiul de Știri",
+     "url": "https://oficiuldestiri.ro/investitie-de-281-de-milioane-de-lei-in-portul-constanta-ce-presupune-modernizarea-terminalului-de-marfa"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10299,39 +10335,6 @@
     {
      "source": "вестник Струма",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWpWU3hzTXFkUmhSTXY2NmF0WDdwRFg3X2lEWlRaMC1OZG9jWlIxMGtCdDZqNXJ1QXNUdjk4TkVnU1ozU2FNbjNtY20wQlJJY2RqS0pYcmctbFhxYnUxNXhLa05FMXNLNGFQN3dZSWpnTEh0RTBhNllrMlg3Q0M3cmFhT0xaYk5PR2M0MlR6QVZIVWpuOWNJUTFkQlE0SHRMb3ZGZ3JrZWVhWGZ0eHJWOTNiOA?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "aeba90cf29d1",
-   "lang": "en",
-   "title": "Black Sea drone attack: Two Indian seafarers evacuated safely after tanker MT ORIS SOFI hit",
-   "titles": {
-    "en": "Black Sea drone attack: Two Indian seafarers evacuated safely after tanker MT ORIS SOFI hit"
-   },
-   "summary": "Two Indian seafarers aboard Panama-flagged tanker MT ORIS SOFI were safely evacuated to Romania after the vessel was targeted in a drone attack in the Black Sea on December 18.",
-   "url": "https://www.msn.com/en-in/news/other/black-sea-drone-attack-two-indian-seafarers-evacuated-safely-after-tanker-mt-oris-sofi-hit/ar-AA2jVxn1",
-   "source": "Times Now on MSN",
-   "published": "2026-12-19T07:20:51Z",
-   "fetched": "2026-12-29T09:22:11Z",
-   "image": "https://www.bing.com/th?id=ONUT.TpRd2UgSsfCADaf8aC7koA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.TpRd2UgSsfCADaf8aC7koA&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Newspoint on MSN",
-     "url": "https://www.msn.com/en-in/news/other/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/ar-AA2jXDbo"
-    },
-    {
-     "source": "Greater Kashmir",
-     "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
     }
    ],
    "img_tried": true,
