@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-29T14:40:06Z",
+ "updated": "2026-12-29T18:52:30Z",
  "items": [
+  {
+   "id": "22a235ab310f",
+   "lang": "en",
+   "title": "Operation MoLoChKa Restricts Russian Shadow Fleet Shipping in Black Sea",
+   "titles": {
+    "en": "Operation MoLoChKa Restricts Russian Shadow Fleet Shipping in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT01TRFRGREZHYjA5Q3dzQjB4R2g1R3VxTUc0MGJFbFFKcjhiVm8zaHNSVHhmSFduV0dtalh2Z01PVGx1X3NndzhFWl9RMGMzdnY4cTh4UEhOYTE1djJHUFVYbGY5TGloLTFJV0lGYVAyWEtNbGcwVGVOUWRIRklhZURSQmVCdms4bWlua2E2bE1PNXU0eFFabUVDZVp4bm95MTFvSlB3?oc=5",
+   "source": "Мілітарний",
+   "published": "2026-12-29T16:32:04Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "71f4bd9982b2",
+   "lang": "ro",
+   "title": "Misiune de evacuare medicală în Marea Neagră! Nava SAR APOLLO a ARSVOM intervine la o navă sub pavilion turcesc, în zona Sulina",
+   "titles": {
+    "ro": "Misiune de evacuare medicală în Marea Neagră! Nava SAR APOLLO a ARSVOM intervine la o navă sub pavilion turcesc, în zona Sulina"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOaWJYSWZWZW55OFBmQkI5YXVzX0E5TEUwWGpWenptSkcxZGFQUEp5c25MTDk4Y1hLRWlKN3d1SEFhTmFxRGc4V2RkdkUzNnhKTmhLbTZydFZqRGZRbF9SVlNYY1ZsMGVLM3dJY2JWM2VqUVNJdmNIVnZzZFUzNG1SdmktUnpxTWRWV3pURnh2cnJ6Sk51T1Z1QVBGb21nSmZncnVEdTVuN2R2Qm1NZUExZ1pLNmU4Yi1KaXRYYnJPVnl6QWRIdnlidWdoSVZzdVpTY29RZmc1TWxEUFFxUG1JdGRMQnpMN0M4NEFycmdqbE5sdkFsblZuMlV2RHBMeDh6WmtSVTN5WS1SaUc3eC1PRHNIVkE0Y1M0Q3pHTA?oc=5",
+   "source": "ZIUA de Constanta",
+   "published": "2026-12-29T16:09:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "f910345d8bce",
    "lang": "en",
@@ -17,6 +62,52 @@
    "fallback_image": "",
    "topics": [
     "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "00817152ed70",
+   "lang": "en",
+   "title": "Steerprop to Power MSPiR Multi-Purpose SAR Vessel for Baltic Ops",
+   "titles": {
+    "en": "Steerprop to Power MSPiR Multi-Purpose SAR Vessel for Baltic Ops"
+   },
+   "summary": "Steerprop has secured a contract with Remontowa Shipbuilding to deliver an azimuth propulsion package for a new Polish SAR vessel designed for year-round Baltic Sea operations. The ice-class ship is ...",
+   "url": "https://oceannews.com/news/milestones/steerprop-to-power-mspir-multi-purpose-sar-vessel-for-baltic-ops/",
+   "source": "oceannews",
+   "published": "2026-12-29T06:32:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://oceannews.com/wp-content/uploads/2026/12/steerprop-wins-propulsion-contract-for-polish-sar-vessel.jpg.webp",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "baltic"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "dbf6bf628c56",
+   "lang": "ro",
+   "title": "MApN avertizează asupra riscurilor de securitate la Marea Neagră | AUDIO",
+   "titles": {
+    "ro": "MApN avertizează asupra riscurilor de securitate la Marea Neagră | AUDIO"
+   },
+   "summary": "Intensificarea acțiunilor militare în regiunea Mării Negre crește riscurile de securitate, avertizează Ministerul Apărării. Armata monitorizează situația și este pregătită să răspundă defensiv oricăro ...",
+   "url": "https://www.europafm.ro/mapn-avertizeaza-asupra-riscurilor-de-securitate-la-marea-neagra/",
+   "source": "Europa FM",
+   "published": "2026-12-29T06:10:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://www.bing.com/th?id=ONUT.8pYyxbUaX4yqL-yDEp-0Vg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.8pYyxbUaX4yqL-yDEp-0Vg&pid=News",
+   "topics": [
+    "policy"
    ],
    "places": [],
    "also": [],
@@ -136,6 +227,30 @@
     "prices"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "9e4d37818362",
+   "lang": "bg",
+   "title": "ВВМУ-Варна с два проекта: Научен кораб до 2030 г. и морски хъб от март 2027-а",
+   "titles": {
+    "bg": "ВВМУ-Варна с два проекта: Научен кораб до 2030 г. и морски хъб от март 2027-а"
+   },
+   "summary": "Снимка: Петел Висшето военноморско училище 'Н. Й. Вапцаров' във Варна е на финалния етап от преговорите за осигуряване на 30,5 млн. евро за нов научноизследователски кораб. Очаква се той да влезе в ек ...",
+   "url": "https://petel.bg/VVMU-Varna-s-dva-proekta--Nauchen-korab-do-2030-g--i-morski-hab-ot-mart-2027-a__684631",
+   "source": "Petel.bg",
+   "published": "2026-12-28T23:49:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://static.petel.bg/resources/2026/12/29/medium_vvmu_-_petel.bg.jpg",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "varna"
+   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -484,6 +599,10 @@
     {
      "source": "Aleph News",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeV93YmRwUG8zcUdDS0lsTVJpM1NNWkYwVDd2Q2hhWnFwZmdnTktnU0hzaWZ0RUx4TVhrY2pERVV6TER1eGl1bldtRWhVN2FkdXZ4Q3huaWkzVDh5YmhHS1lXWF9nUFpBR091b0MydHhNTUd3LXhQaEdGSTZlNVlDMWcyTnVvclA3emxIXzF4NTl3dE83U1dVOFI3VU1HZ3hlNTZsdWpqeTdOMy1aUk1KSjVPWUlFYlplZnBFTWhDQ09taFl4WVhKZmdQTFhYVThSTkdKZm5hVUFQeS1yZEVMZ2lVSWVUNUlyUUhuQmVkTHNVa1NaVjMwbVhNM3rSAYICQVVfeXFMTUtIN2ZXSjZsdHJ3U09YRm5UalVNbmVBVFhpMGN2VGh2QnR3ckswZ085T1hNa1BFWlRsM1lOWDZwX1psUTZLY2hrYUV3ckFpbDJ5ZXEwcVBTRU1abDQ5S0pKa09hVFhEdFFPc0FYV1FudkZJUWZWdUUza0tHVlIySDFVZlBPVUxVWW8wQzlzYTJwZnZyYzJHX2xmdmwyNDZlNUhiM1o5cE5reUVLcnBhSUpKQkNXRUJMbHZOZkZ4TmtyV1FZbVY5YW5HWGFGN1VMOHpXeGNNREtJX1B2T2k4WTdtVlZVTmF6MUZjNnpLVjlBa2I4Z1ZpcVA1VDBaSzVRWjN3?oc=5"
+    },
+    {
+     "source": "Aleph News",
+     "url": "https://alephnews.ro/guvern/mai-cumpara-o-nava-de-patrulare-maritima-si-o-aeronava-pentru-politia-de-frontiera-in-contextul-riscurilor-de-securitate-de-la-marea-neagra/"
     }
    ],
    "img_checked": true
@@ -633,6 +752,28 @@
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtRm9UaWR4RzVWVFZEOWpBVTRNY0ZBbHdhZXBOMUN6NXZZbk1oS0lFUzdub3VCT1IzSG83TVRfSnNfOVBvS3c?oc=5"
     }
    ],
+   "img_checked": true
+  },
+  {
+   "id": "5e4a0c56a487",
+   "lang": "ro",
+   "title": "Comisia Europeană pregătește un protocol de urgență și accelerează înființarea hub-ului de securitate la Marea Neagră",
+   "titles": {
+    "ro": "Comisia Europeană pregătește un protocol de urgență și accelerează înființarea hub-ului de securitate la Marea Neagră"
+   },
+   "summary": "Comisia Europeană pregătește un protocol de urgență și accelerează înființarea hub-ului de securitate la Marea Neagră ...",
+   "url": "https://agerpres.ro/politica/2026/12/28/x--1624801",
+   "source": "AGERPRES",
+   "published": "2026-12-28T09:08:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://agerpres.ro/data/202612/20261222153138_475191.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.d_lOOngGWEZ6Y8G-0UmGiw&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -862,6 +1003,28 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "24f28b33c788",
+   "lang": "ro",
+   "title": "VIDEO Nicușor Dan: România a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră",
+   "titles": {
+    "ro": "VIDEO Nicușor Dan: România a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră"
+   },
+   "summary": "Președintele României, Nicușor Dan, a anunțat duminică, la Palatul Cotroceni, că România a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră, în contextul cooperării mil ...",
+   "url": "https://agerpres.ro/politica/2026/12/28/x--1621933",
+   "source": "AGERPRES",
+   "published": "2026-12-28T02:00:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://agerpres.ro/data/202612/20261213190513_988120.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.rioulzNaspNTGXZ7N3sovQ&pid=News",
+   "topics": [
+    "policy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -6603,33 +6766,6 @@
    "img_checked": true
   },
   {
-   "id": "704e9c7f1d88",
-   "lang": "en",
-   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
-   "titles": {
-    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
-   },
-   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
-   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
-   "source": "Latin Times",
-   "published": "2026-12-20T18:59:00Z",
-   "fetched": "2026-12-29T14:35:45Z",
-   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "danube",
-    "crimea"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "fae3c7f28830",
    "lang": "ro",
    "title": "Statele Unite își reafirmă sprijinul pentru România și aliații NATO după atacurile rusești recente din Marea Neagră. Ce mesaj a transmis Ambasadorul SUA la NATO",
@@ -9531,6 +9667,34 @@
    "img_checked": true
   },
   {
+   "id": "afe3c0c39ebf",
+   "lang": "bg",
+   "title": "Румънски изтребител свали дрон над Черно море",
+   "titles": {
+    "bg": "Румънски изтребител свали дрон над Черно море"
+   },
+   "summary": "Румънски изтребител F-16 е свалил дрон във въздушното пространство на страната над Черно море, съобщи The Telegraph. Същевременно президентът Никушор Дан обвини Русия за последните атаки с дронове три ...",
+   "url": "https://news.bg/konflikti/rumanski-iztrebitel-svali-dron-nad-cherno-more.html",
+   "source": "News.bg",
+   "published": "2026-12-19T10:49:00Z",
+   "fetched": "2026-12-29T18:48:45Z",
+   "image": "https://webnews.bg/uploads/images/92/3992/773992/768x432.jpg?_=1786316410",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HMIkNvDj0x8sJOCuIkoC3Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "DarikNews.bg",
+     "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "951ab3bfe7c9",
    "lang": "ro",
    "title": "„Ucraina e de vină”. Ce a susținut Rusia înainte ca Nicușor Dan să iasă și să spună ale cui erau dronele care au lovit ieri pe Marea Neagră",
@@ -10069,211 +10233,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "87316e86d3ac",
-   "lang": "bg",
-   "title": "Въздушни дронове удариха три кораба в Черно море",
-   "titles": {
-    "bg": "Въздушни дронове удариха три кораба в Черно море"
-   },
-   "summary": "Дронове удариха три търговски кораба в Черно море край Румъния през изминалите 12 часа, предава БНТ. Пожар на борда на танкер е предизвикан от безпилотна машина. Той се е намирал на 6 морски мили от к ...",
-   "url": "https://www.plovdiv-press.bg/2026/12/19/%d0%b2%d1%8a%d0%b7%d0%b4%d1%83%d1%88%d0%bd%d0%b8-%d0%b4%d1%80%d0%be%d0%bd%d0%be%d0%b2%d0%b5-%d1%83%d0%b4%d0%b0%d1%80%d0%b8%d1%85%d0%b0-%d1%82%d1%80%d0%b8-%d0%ba%d0%be%d1%80%d0%b0%d0%b1%d0%b0-%d0%b2/571717/",
-   "source": "plovdiv-press",
-   "published": "2026-12-19T08:18:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.bing.com/th?id=ONUT.IyGYq8PcAol9OEeF6P2k5g&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.IyGYq8PcAol9OEeF6P2k5g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "872696f83634",
-   "lang": "bg",
-   "title": "Напрежението в Черно море расте: Румъния обвини Русия за атаките срещу търговски кораби",
-   "titles": {
-    "bg": "Напрежението в Черно море расте: Румъния обвини Русия за атаките срещу търговски кораби"
-   },
-   "summary": "ДПрезидентът изрази благодарност и към спасителните екипи, които са реагирали изключително бързо и са успели да спасят човешки животи ...",
-   "url": "https://blitz.bg/svyat/naprezhenieto-v-cherno-more-raste-rumaniya-obvini-rusiya-za-atakite-sreshtu-targovski-korabi_news1188240.html",
-   "source": "Блиц",
-   "published": "2026-12-19T08:18:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.bing.com/th?id=ONUT.hmrEpoxSjk9S6JU6VNBHCA&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hmrEpoxSjk9S6JU6VNBHCA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "taralej",
-     "url": "https://taralej.bg/svqt/es-osadi-atakite-s-dronove-sreshtu-targovski-korabi-kray-rumaniq"
-    },
-    {
-     "source": "БТА",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRTFsYzJZUWVhNnpKSjJzMllFN0wzYXFLaWZnNm1KM3ZrT2o3b1dqWlhfV1g0SXFiRTRnUXc1V0RoOVpzOTRtRzFVN2RWb25MeHl2Y1ZXMzBCdDZjSHRmZ2V6M3ZDVzJ1bmpRcVNVVkVtN0p4b1h4NVFZbnU0VzZaRlRYcnE4QjVCZERMQmtqcUVmRHY1dG9VMnNMTTlrZnktMGZyeVZhZktnQS1aR1ZqYW1xZjBVRHlJN2JN?oc=5"
-    },
-    {
-     "source": "FROGNEWS",
-     "url": "https://frognews.bg/novini/rumaniia-ofitsialno-obvini-rusiia-atakite-sreshtu-tri-targovski-koraba-predupredi-eskalatsiia.html"
-    },
-    {
-     "source": "offnews.bg",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnNlQ25hWVJCYlBVT1B6LWZxWS0wd0h4R29NVFJXWVJpYXdRWFMwQzhlbDQ2bUFvTXd3MmhBQ2RjOEtVOGUtN1ZIOUx1eGxhOWlFRDJtOWVLOUdVcWU4Zm5XdGxRWWxaY09LdTRULUdHVnZydXpKSUtjaDZLTGlWeF9FZW1VNkRXVHhNTmJXbDFHb0MxdC1hUElwSjVmdkRPaGxqV2gzLUk?oc=5"
-    },
-    {
-     "source": "ФАКТИ.БГ",
-     "url": "https://fakti.bg/world/1113033-rumania-i-es-obviniha-moskva-za-atakite-sreshtu-trite-koraba"
-    },
-    {
-     "source": "armymedia",
-     "url": "https://armymedia.bg/2026/12/19/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D0%B8%D1%8F-%D0%B5%D1%81-%D0%B3%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B8%D1%85/"
-    },
-    {
-     "source": "bTV Новините",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWF1LWVlUnhKdnJ4UzRWR21PcENXSnYwYjFubUFid0tOcU5meU8tbGJhZ3VrNXd5RklvYV9KTUNBYjZya0RFWjJxS01zcHJ6Y1pTWEFNVHJWNTVYd0Z4NHNkYTlqTW40bTAybS1oRC1ZNE9lOGs5WGtlRU9mRkx1a2gwaW9zbTlrTmZxd1RERlE5bHVwSFNTbDMzcS1ZUlF0Qk10cUxnNXlNLTU1X0w2TXNkNGR3T2lfRWxneHdDM2hOUkVST3pZU1VSLTUtczM3ZmJz?oc=5"
-    },
-    {
-     "source": "DarikNews.bg",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG55QUUtNzAzZzFuUDFiVGc1b3hTR1VaY3R2ZXRmYVhHeGtjVDRSWGZydmlDcExzbDM5dy1ta1hsekt1QTliSmwySksxX20xaGVDay1CNUtMeHliV0pRdF9qX040SGx1ZGI5WXNENWs0QkhvXzBXOEFzc0t6eEJoYU9kTGJHTDEwZUVUM1ZqaDNGNjFKQkFyMTZhMnRrWHU3MW92YVNzS28xbG1scHVkalhxZjRmZkVHWVN3b2wxNTYwVkt2dEk5eXhoWVEwa2pnalE?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "f0c8d82a6b1c",
-   "lang": "en",
-   "title": "Romania blames Russia over drone attacks on ships in Black Sea",
-   "titles": {
-    "en": "Romania blames Russia over drone attacks on ships in Black Sea"
-   },
-   "summary": "Romanian President Nicusor Dan said Saturday that the country has evidence Russia was behind a two waves of drone strikes in its waters near the port of Sulina, near the Ukrainian border, the previous ...",
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/romania-blames-russia-over-drone-attacks-on-ships-in-black-sea_6808375_4.html",
-   "source": "Le Monde",
-   "published": "2026-12-19T08:17:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://www.bing.com/th?id=ONUT.NM4270Da-oQt1MZdqNwwbQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.NM4270Da-oQt1MZdqNwwbQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "3a342090ad22",
-   "lang": "en",
-   "title": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
-   "titles": {
-    "en": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight"
-   },
-   "summary": "On the night of 19 December, Russian forces launched drone attacks on port and energy infrastructure in the Mykolaiv region.",
-   "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
-   "source": "Ukrinform",
-   "published": "2026-12-19T08:15:00Z",
-   "fetched": "2026-12-19T08:29:06Z",
-   "image": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1772810340-247.jpeg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [
-    "mykolaiv"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "7b3f8b10a7a0",
-   "lang": "ro",
-   "title": "Președintele Consiliului European condamnă atacurile din Marea Neagră. Antonio Costa susține că dronele rusești sunt „o amenințare gravă la adresa securității ...",
-   "titles": {
-    "ro": "Președintele Consiliului European condamnă atacurile din Marea Neagră. Antonio Costa susține că dronele rusești sunt „o amenințare gravă la adresa securității ..."
-   },
-   "summary": "Președintele Consiliului European, Antonio Costa, a condamnat sâmbătă atacurile cu drone asupra celor trei nave comerciale din Marea Neagră. Costa susține că atacurile „reprezintă o amenințare serioas ...",
-   "url": "https://www.mediafax.ro/stirile-zilei/presedintele-consiliului-european-condamna-atacurile-din-marea-neagra-antonio-costa-sustine-ca-dronele-rusesti-sunt-o-amenintare-grava-la-adresa-securitatii-maritime-23863007",
-   "source": "Mediafax",
-   "published": "2026-12-19T08:06:00Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjc3NF8zMTM2/Nzc0X2FudG9uaW8tY29zdGEtc2ktdXJz/dWxhLXZvbi1kZXItbGV5ZW4tcHJvZmlt/ZWRpYS0xMTYwNzM4MTQxLnBuZyZoYXNo/PTJkNGZiOTk2Mzk0YmU3MDA5MWRhOTRiYjU4Y2ZlMGU3.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uLRS1ycfHPr0uWvq2czk7A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/reactia-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-la-adresa-securitatii-maritime-4087763"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "e695e2020e13",
-   "lang": "en",
-   "title": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
-   "titles": {
-    "en": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters"
-   },
-   "summary": "A Romanian F-16 fighter jet shot down a drone in the country’s airspace over the Black Sea, as the country blamed Russia for attacking shipping in the waterway.",
-   "url": "https://www.yahoo.com/news/world/articles/f-16-shoots-down-russian-160233811.html",
-   "source": "Yahoo",
-   "published": "2026-12-19T08:02:00Z",
-   "fetched": "2026-12-28T05:42:17Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/545160fee578365927aa19cb6be4a150d50dca86647883a6f1634060676aab2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F74d2c5ec9c9f37a171021c27c8fce5cb.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tRqvkoOpgnzwrBJI8t8fJg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "44211ac03b9f",
-   "lang": "en",
-   "title": "Condemnation of Russian drone attacks in the Black Sea",
-   "titles": {
-    "en": "Condemnation of Russian drone attacks in the Black Sea"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGJxTWZRSDNJeG9iTzVOS3pxcGlrYUVDRGd2ZTl6eldEc1ZwTEg0NWhucXY5MEpsV1J1UXZJQ2h4bGxzVTFhd2NUOG16eTYxZGQ2aC11UEI0RUNSR3RzRUNKck5aVENmSzdpN0l0RTRjZGJUQjAyWXRjQkFvbmRlRGkxaUN0UGlmRS1Ia0taZmhZdw?oc=5",
-   "source": "Council, European Union",
-   "published": "2026-12-19T08:00:00Z",
-   "fetched": "2026-12-24T19:49:28Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "trusted": true,
-   "also": [],
    "img_checked": true
   }
  ]

@@ -4689,6 +4689,20 @@
    "lat": 59.8502,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667001258-20816",
+   "type": "COURSE_RU",
+   "t": "2026-12-29T18:53:20Z",
+   "mmsi": "667001258",
+   "imo": "",
+   "name": "",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7122,
+   "lat": 60.3322,
+   "detail": "heading for Primorsk",
+   "alert": true
   }
  ]
 }

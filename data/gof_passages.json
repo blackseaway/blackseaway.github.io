@@ -7271,6 +7271,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-29T18:52:46Z",
+   "dir": "out",
+   "mmsi": "636023607",
+   "imo": "9294288",
+   "name": "EVER VIGOROUS",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
