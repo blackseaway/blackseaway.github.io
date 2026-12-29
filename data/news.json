@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:12:16Z",
+ "updated": "2026-12-29T08:18:18Z",
  "items": [
   {
    "id": "c499d1463503",
@@ -4577,6 +4577,10 @@
     {
      "source": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZW9NWEgwRGc1d2xkSU5jRmUtVXpDYTBVMjd6QzU0SEpaSXZjZmJjclhlVkt6ekJEanhuRGJtbUJ0cGxJWGNoUUVra0diLUVldzRscW0taGoya1JpRWZuNC02dm9HcHlMNTNlbm5pX05UY1kta0dXcDhNLWVYU2RwOFIteFFVeXc3X0lHUjhHMjM0TDJObDBZQTIzUlFjUFhZSmp6ajItU0tOR0F6REVBRkVOVW8wcmQ4bXNreA?oc=5"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0R5cW9obGFncmd6QWJXMlZYUmRacTdVQ1FlV1U4S3k2UDItX0VEdUdWX2NHU3p4dDl6QjRTd2xsSUpHbTJMeV9jRW54MV8tN1JqeTdIV1ktYXVGb29XZ0EwdXkzNDdsT1JZX1RmQ0QxVXVNOHR6WVVVcjlUdVRqVV9aVkd2VjNtb0VCS3EyT3VweDZyQmxaZTlUWVRzTXFZZl9uVmp0TnhxcF9XamRyQ25RYjFnX1RzbUE?oc=5"
     }
    ],
    "img_tried": true,
@@ -7726,29 +7730,6 @@
    "img_checked": true
   },
   {
-   "id": "c65a0520091c",
-   "lang": "en",
-   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-   "titles": {
-    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
-   },
-   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
-   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
-   "source": "Greater Kashmir",
-   "published": "2026-12-19T19:54:00Z",
-   "fetched": "2026-12-29T02:23:26Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1266556c6d8e",
    "lang": "bg",
    "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
@@ -10280,6 +10261,34 @@
     }
    ],
    "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "aeba90cf29d1",
+   "lang": "en",
+   "title": "Black Sea drone attack: Two Indian seafarers evacuated safely after tanker MT ORIS SOFI hit",
+   "titles": {
+    "en": "Black Sea drone attack: Two Indian seafarers evacuated safely after tanker MT ORIS SOFI hit"
+   },
+   "summary": "Two Indian seafarers aboard Panama-flagged tanker MT ORIS SOFI were safely evacuated to Romania after the vessel was targeted in a drone attack in the Black Sea on December 18.",
+   "url": "https://www.msn.com/en-in/news/other/black-sea-drone-attack-two-indian-seafarers-evacuated-safely-after-tanker-mt-oris-sofi-hit/ar-AA2jVxn1",
+   "source": "Times Now on MSN",
+   "published": "2026-12-19T07:20:51Z",
+   "fetched": "2026-12-29T08:14:50Z",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TpRd2UgSsfCADaf8aC7koA&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Greater Kashmir",
+     "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
+    }
+   ],
    "img_checked": true
   },
   {
