@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T09:09:10Z",
+ "updated": "2026-12-29T09:15:22Z",
  "items": [
+  {
+   "id": "f910345d8bce",
+   "lang": "en",
+   "title": "Another drone washes ashore on Türkiye Black Sea coast",
+   "titles": {
+    "en": "Another drone washes ashore on Türkiye Black Sea coast"
+   },
+   "summary": "",
+   "url": "https://www.hurriyetdailynews.com/another-drone-washes-ashore-on-turkiyes-black-sea-coast-231129",
+   "source": "hurriyetdailynews.com",
+   "published": "2026-12-29T08:30:00Z",
+   "fetched": "2026-12-29T09:11:07Z",
+   "image": "https://image.hurimg.com/i/hurriyet/75/200x200/6b334af8052c311acfb621a9.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "c499d1463503",
    "lang": "en",
@@ -10304,27 +10326,6 @@
      "url": "https://www.msn.com/en-in/news/other/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/ar-AA2jXDbo"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "5700778f5465",
-   "lang": "bg",
-   "title": "Напрежението в Черно море: Три атакувани кораба в румънски води за денонощие",
-   "titles": {
-    "bg": "Напрежението в Черно море: Три атакувани кораба в румънски води за денонощие"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbktsWnhTRjJLOUczamRnbmFoOVFETFd1Wm9iSmV5eFhiTjhIYzhmT1lyb2NPYS1RLXVGOEZlSGx2cDB4TEN4M2lSa3NYX2lHMjhEYUU3VU1hZEtic042OVNKbEdJTEFpOW1yc29jd1NtN0pCbks0SGxqLVZ6SWlQd1prcDRfZy1pTDRzYjNiOURobDFkaHJfdjl6TXFZVnI0MTU5eA?oc=5",
-   "source": "Frognews",
-   "published": "2026-12-19T07:15:00Z",
-   "fetched": "2026-12-19T07:51:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
