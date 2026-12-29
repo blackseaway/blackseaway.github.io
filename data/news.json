@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:25:15Z",
+ "updated": "2026-12-29T08:36:09Z",
  "items": [
   {
    "id": "c499d1463503",
@@ -977,6 +977,28 @@
    "source": "Agenzia Nova",
    "published": "2026-12-27T09:00:07Z",
    "fetched": "2026-12-28T10:59:56Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "53edbee97714",
+   "lang": "en",
+   "title": "Russia strikes Ukrainian military industry targets and cargo ship in the Black Sea",
+   "titles": {
+    "en": "Russia strikes Ukrainian military industry targets and cargo ship in the Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWdJNlBHT1hGTEItaGxhdXhGcTNyU2JIcVZTVjQxYXVNTThhVEt5emNiVEs2bGJMUWh6QmROQjY3RHluQmlUQjdHMnN0bDRFdXJyZHlyUFlsNldUNWs2Qlk3RlFGQzU4UXFDVngxWFVhMjhWcXlNTnc0NF80TlFvQUxDZzVYenRaMFh4Q01yUHJteEROMXhEYXBycURETURGalpteDVWVEU4UnJVMTlhX3BFUTY5dW1aeU80ME1B?oc=5",
+   "source": "Agenzia Nova",
+   "published": "2026-12-27T09:00:07Z",
+   "fetched": "2026-12-29T08:32:37Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -10310,56 +10332,6 @@
     {
      "source": "Aradon",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNEhLUjFvN0x5R0JuZXBZMFVnOHlpSUJmTVB6VHlBeTVZTEhnbDBQTjlDNENMdVFzcmhONllISUlBVTdMNzk3Ti1HV0FWYmlJS2ZnMFNMV2NfcGRmZFBIMDJzNkMwWS1aMUl5YlZzMHpXQjBURktpS2t5bXVJYldNYTZheW9GS1hXWGt3TjUxN01ybHRnbnkyNC04TmFDcnpBaDItcmVWUE1QUEZiRTN2VU9PeXlYNW5BMGVGNWxfQVJYS1VsQ3hTdWxmNE5QSEhTQnlSTEJNeVc3T2dnVFlSUy1SRENBM3BXRUlJOWxIdVdKRGE5c1VTbEVCSl9nYVB6aUE?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "fa61e6a65a1c",
-   "lang": "ro",
-   "title": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels",
-   "titles": {
-    "ro": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels"
-   },
-   "summary": "Romanian President Nicușor Dan says the drones that attacked three commercial vessels in the Black Sea on 18 December were Russian and launched from Crimea.",
-   "url": "https://www.yahoo.com/news/world/articles/romanian-president-says-russia-launched-143100960.html",
-   "source": "Yahoo",
-   "published": "2026-12-19T06:32:00Z",
-   "fetched": "2026-12-29T08:21:11Z",
-   "image": "https://cdn.politis.com.cy/thumbnails/577627/conversions/aeroplana_maxhtika-seo.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.tqwxYgKIJu8B6kqVlyOh2Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "crimea"
-   ],
-   "also": [
-    {
-     "source": "themalteseherald",
-     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
-    },
-    {
-     "source": "en.politis.com.cy",
-     "url": "https://en.politis.com.cy/news/world/1086721/romanian-president-accuses-russia-of-attacking-three-black-sea-vessels"
-    },
-    {
-     "source": "The Business Standard",
-     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
-    },
-    {
-     "source": "Entrevue.fr",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUZmNWtCSDVXSmMwQWd5Vng4Ml91TVVIQUsxNzg1QWFYQUNETURreGdzdmpwTGM5OHU1UFNuV1EwWWxwMXB5aERDRGw1Zk04UGEwZUhtLXBLNkEtT3pMSi12VkZQT3hERGllSlRHNnBYeWpyX09aTjJvVDkzaGoyRVZXZ2JuQzdZQ21iQkZBcDdaRVVObHE0SWhlTVJiZm44NkYwc2hB?oc=5"
-    },
-    {
-     "source": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5"
-    },
-    {
-     "source": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
     }
    ],
    "img_checked": true
