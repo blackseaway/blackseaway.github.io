@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:18:18Z",
+ "updated": "2026-12-29T08:25:15Z",
  "items": [
   {
    "id": "c499d1463503",
@@ -9410,47 +9410,6 @@
    "img_checked": true
   },
   {
-   "id": "5b9256e14706",
-   "lang": "ro",
-   "title": "Romanian President Accuses Russia Of Attacking Three Black Sea Vessels",
-   "titles": {
-    "ro": "Romanian President Accuses Russia Of Attacking Three Black Sea Vessels"
-   },
-   "summary": "Romanian President Nicușor Dan has accused Russia of being behind drone attacks on three commercial vessels in the Black Sea on Friday, describing the incidents as further evidence of the escalating ...",
-   "url": "https://en.politis.com.cy/news/world/1086721/romanian-president-accuses-russia-of-attacking-three-black-sea-vessels",
-   "source": "en.politis.com.cy",
-   "published": "2026-12-19T09:46:00Z",
-   "fetched": "2026-12-29T05:43:38Z",
-   "image": "https://cdn.politis.com.cy/thumbnails/577627/conversions/aeroplana_maxhtika-seo.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.0fSHY4nxkaq6HhRAylE-mw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "The Business Standard",
-     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
-    },
-    {
-     "source": "Entrevue.fr",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUZmNWtCSDVXSmMwQWd5Vng4Ml91TVVIQUsxNzg1QWFYQUNETURreGdzdmpwTGM5OHU1UFNuV1EwWWxwMXB5aERDRGw1Zk04UGEwZUhtLXBLNkEtT3pMSi12VkZQT3hERGllSlRHNnBYeWpyX09aTjJvVDkzaGoyRVZXZ2JuQzdZQ21iQkZBcDdaRVVObHE0SWhlTVJiZm44NkYwc2hB?oc=5"
-    },
-    {
-     "source": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5"
-    },
-    {
-     "source": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "3a8c45f03236",
    "lang": "ro",
    "title": "Atac drone Marea Neagră: avertismentul lui Mircea Mîndrescu",
@@ -10287,6 +10246,10 @@
     {
      "source": "Greater Kashmir",
      "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
+    },
+    {
+     "source": "Newspoint on MSN",
+     "url": "https://www.msn.com/en-in/news/other/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/ar-AA2jXDbo"
     }
    ],
    "img_checked": true
@@ -10347,6 +10310,56 @@
     {
      "source": "Aradon",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNEhLUjFvN0x5R0JuZXBZMFVnOHlpSUJmTVB6VHlBeTVZTEhnbDBQTjlDNENMdVFzcmhONllISUlBVTdMNzk3Ti1HV0FWYmlJS2ZnMFNMV2NfcGRmZFBIMDJzNkMwWS1aMUl5YlZzMHpXQjBURktpS2t5bXVJYldNYTZheW9GS1hXWGt3TjUxN01ybHRnbnkyNC04TmFDcnpBaDItcmVWUE1QUEZiRTN2VU9PeXlYNW5BMGVGNWxfQVJYS1VsQ3hTdWxmNE5QSEhTQnlSTEJNeVc3T2dnVFlSUy1SRENBM3BXRUlJOWxIdVdKRGE5c1VTbEVCSl9nYVB6aUE?oc=5"
+    }
+   ],
+   "img_checked": true
+  },
+  {
+   "id": "fa61e6a65a1c",
+   "lang": "ro",
+   "title": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels",
+   "titles": {
+    "ro": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels"
+   },
+   "summary": "Romanian President Nicușor Dan says the drones that attacked three commercial vessels in the Black Sea on 18 December were Russian and launched from Crimea.",
+   "url": "https://www.yahoo.com/news/world/articles/romanian-president-says-russia-launched-143100960.html",
+   "source": "Yahoo",
+   "published": "2026-12-19T06:32:00Z",
+   "fetched": "2026-12-29T08:21:11Z",
+   "image": "https://cdn.politis.com.cy/thumbnails/577627/conversions/aeroplana_maxhtika-seo.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tqwxYgKIJu8B6kqVlyOh2Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "crimea"
+   ],
+   "also": [
+    {
+     "source": "themalteseherald",
+     "url": "https://themalteseherald.com/2026/12/19/russia-strikes-three-commercial-ships-off-romanias-black-sea-coast/"
+    },
+    {
+     "source": "en.politis.com.cy",
+     "url": "https://en.politis.com.cy/news/world/1086721/romanian-president-accuses-russia-of-attacking-three-black-sea-vessels"
+    },
+    {
+     "source": "The Business Standard",
+     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
+    },
+    {
+     "source": "Entrevue.fr",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUZmNWtCSDVXSmMwQWd5Vng4Ml91TVVIQUsxNzg1QWFYQUNETURreGdzdmpwTGM5OHU1UFNuV1EwWWxwMXB5aERDRGw1Zk04UGEwZUhtLXBLNkEtT3pMSi12VkZQT3hERGllSlRHNnBYeWpyX09aTjJvVDkzaGoyRVZXZ2JuQzdZQ21iQkZBcDdaRVVObHE0SWhlTVJiZm44NkYwc2hB?oc=5"
+    },
+    {
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5"
+    },
+    {
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
     }
    ],
    "img_checked": true
