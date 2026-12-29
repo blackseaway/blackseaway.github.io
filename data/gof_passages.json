@@ -7136,6 +7136,54 @@
    "name": "CLYNELISH",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-29T08:12:50Z",
+   "dir": "in",
+   "mmsi": "255915936",
+   "imo": "9567453",
+   "name": "MIKE THOMAS",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-29T08:12:54Z",
+   "dir": "out",
+   "mmsi": "667001949",
+   "imo": "9348479",
+   "name": "TIRAL",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T08:11:01Z",
+   "dir": "out",
+   "mmsi": "538012078",
+   "imo": "9297321",
+   "name": "NYSEA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-29T08:12:50Z",
+   "dir": "out",
+   "mmsi": "372453000",
+   "imo": "9164615",
+   "name": "HONG XIANG",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
