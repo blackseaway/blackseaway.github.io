@@ -2,7 +2,7 @@
 title: "Finland shot down a Russian Kh-101 missile, Stubb says. What we know about the weapon"
 date: 2026-12-25
 updated: 2026-12-29
-summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. On 28 December Vladimir Putin acknowledged that it was Russian. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
+summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. On 28 December Vladimir Putin acknowledged that it was Russian, and a day later Russian border officials accepted that it had crossed the border illegally, according to Finland. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-kh-101-illustrative-cover.jpg
 kind: news
@@ -12,12 +12,13 @@ draft: false
 
 ## Update, 29 December
 
+- **Russia's border officials have accepted that the crossing was illegal.** Finnish and Russian border commissioners met at Nuijamaa on 29 December. They jointly found that an aircraft had unlawfully crossed the border from Russia into Finland, in breach of the border agreement between the two countries, the Finnish Border Guard said. According to the Border Guard, the Russian side acknowledged that the missile was a Kh-101 and expressed regret. It blamed a technical fault and said an attempt to destroy the missile before it reached Finland had failed ([Finnish Border Guard](https://raja.fi/-/suomen-ja-venajan-rajavaltuutetut-tapasivat-tiistaina-29.12.2026)).
 - **Putin has acknowledged that the missile was Russian.** On 28 December he told Russian state television that it was a Kh-101 with a 400 kg high-explosive warhead. He said that a "technical malfunction" had taken it into Finland, that Moscow understood its responsibility and that the case would be thoroughly investigated ([BBC via AOL](https://www.aol.com/articles/putin-admits-russian-cruise-missile-200322000.html)). CBS News described this as apparently his first acknowledgement that a Russian projectile had entered a NATO member's airspace ([CBS News](https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/)).
 - **Stubb says Putin apologised.** The two presidents spoke by phone the same day, at Putin's request, according to Stubb's office. Stubb demanded a full explanation. Putin's own public remarks, as reported, did not include an apology ([The Boston Report](https://thebostonreport.com/2026/12/29/putin-admits-russian-missile-finland-airspace-stubb-apology)).
 - **Russia tried to shoot the missile down and failed.** Stubb said the attempt was made over Lake Ladoga. According to Putin, the order came too late, when the missile was already close to the border ([Yle](https://yle.fi/a/74-20263911)).
 - **Finland knows where it was launched.** Stubb said the authorities have established where the aircraft carrying it took off, where the missile was launched, where it turned and what route it flew. He did not make the details public. He also did not say whether he finds the explanation of a technical fault credible ([Yle](https://yle.fi/a/74-20264252)).
 - **Putin also spoke about the aircraft.** He said a Russian military plane had been in Finnish airspace over the Gulf of Finland for about three minutes before a Finnish fighter ordered it to turn (Yle). The Finnish Border Guard had put the time at about two minutes.
-- **What comes next.** Finnish and Russian border authorities were due to meet on 29 December ([MTV Uutiset](https://www.mtvuutiset.fi/artikkeli/suomen-ja-venajan-rajaviranomaiset-setvivat-ohjusvalikohtausta-tanaan/9440462)). We had found no report of the outcome by the afternoon. Finland will decide on further steps after the investigation, together with the EU and its allies (Yle).
+- **What comes next.** The two countries are continuing separate investigations. Their border officials will exchange information in writing and meet again in the first half of January (Finnish Border Guard). Finland will decide on further steps after the investigation, together with the EU and its allies (Yle).
 
 ## Update, 28 December
 
