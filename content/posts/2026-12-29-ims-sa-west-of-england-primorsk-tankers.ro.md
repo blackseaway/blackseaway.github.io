@@ -76,4 +76,4 @@ Marina Valdi, jurnalistă la Black Sea Way, a trimis pe 29 decembrie cinci solic
 - **Companiei IMS SA:** pe ce temei legal fac navele sale escală la Primorsk, cum raportează autorităților grecești, de ce s-a oprit BOURDA lângă cablurile submarine și cum verifică o navă inclusă în baza War & Sanctions.
 - **The West of England P&I Club:** dacă polițele celor trei nave sunt valabile, cum verifică respectarea interdicției privind portul și a plafonului de preț și dacă aplică verificări mai stricte navelor din registrele guvernamentale de sancțiuni.
 
-Vom publica răspunsurile imediat ce le primim.
+În aceeași zi le-am trimis companiei IMS SA și clubului The West of England o întrebare suplimentară despre escala navei BOURDA la Ust-Luga și le-am cerut să răspundă până pe 5 ianuarie 2027. Vom completa articolul pe măsură ce primim răspunsurile.

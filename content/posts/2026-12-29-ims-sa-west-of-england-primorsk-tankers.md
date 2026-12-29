@@ -81,4 +81,4 @@ Black Sea Way journalist Marina Valdi sent five inquiries on 29 December, enclos
 - **IMS SA:** the legal grounds on which its ships call at Primorsk, how it reports to the Greek authorities, why BOURDA stopped near the subsea cables, and how the company vets a ship listed in the War & Sanctions database.
 - **The West of England P&I Club:** whether the three ships' policies are in force, how the club checks compliance with the port ban and the price cap, and whether it applies stricter checks to ships in government sanctions registers.
 
-We will publish the answers as soon as we receive them.
+The same day we sent IMS SA and The West of England a further question about BOURDA's call at Ust-Luga, and asked both to reply by 5 January 2027. We will add the answers to this article as they arrive.
