@@ -4,7 +4,7 @@ summary: "Un membru al Comisiei de apărare din parlamentul finlandez vrea ca ț
 ---
 ![Deputatul finlandez Jarno Limnell](/assets/uploads/2026-12-29-jarno-limnell.jpg)
 
-*Jarno Limnell, membru al parlamentului finlandez. Foto: professio.fi*
+*Jarno Limnell, membru al parlamentului finlandez. Foto: [professio.fi](https://professio.fi/)*
 
 Deputatul finlandez **Jarno Limnell** cere țării sale să nu mai trateze acțiunile recente ale Rusiei ca pe niște incidente separate și să răspundă prin pași concreți. El este membru al Comisiei de apărare a parlamentului și face parte din Partidul Coaliția Națională, partidul premierului Petteri Orpo.
 

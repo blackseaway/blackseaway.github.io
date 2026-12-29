@@ -8,7 +8,7 @@ draft: false
 ---
 ![Finnish member of parliament Jarno Limnell](/assets/uploads/2026-12-29-jarno-limnell.jpg)
 
-*Jarno Limnell, member of the Finnish parliament. Photo: professio.fi*
+*Jarno Limnell, member of the Finnish parliament. Photo: [professio.fi](https://professio.fi/)*
 
 Finnish member of parliament **Jarno Limnell** has called on his country to stop treating Russia's recent actions as separate incidents and to answer them with concrete steps. He sits on the parliament's Defence Committee and belongs to the National Coalition Party, the party of Prime Minister Petteri Orpo.
 
