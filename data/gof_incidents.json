@@ -4661,6 +4661,20 @@
    "lat": 59.9665,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273618730-1798523294",
+   "type": "ENTRY_RED",
+   "t": "2026-12-29T05:48:38Z",
+   "mmsi": "273618730",
+   "imo": "9866380",
+   "name": "OKEANSKY PROSPECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.0419,
+   "lat": 59.6488,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~2 h",
+   "alert": true
   }
  ]
 }

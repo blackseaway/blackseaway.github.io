@@ -7100,6 +7100,33 @@
    "name": "STAV VIKING",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-29T05:48:14Z",
+   "dir": "in",
+   "mmsi": "273618730",
+   "imo": "9866380",
+   "name": "OKEANSKY PROSPECT",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-29T05:48:20Z",
+   "dir": "in",
+   "mmsi": "256114000",
+   "imo": "9699880",
+   "name": "MOREA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-29T05:48:16Z",
+   "dir": "in",
+   "mmsi": "311002487",
+   "imo": "9233595",
+   "name": "TANG LAND",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

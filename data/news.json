@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:27:05Z",
+ "updated": "2026-12-29T05:47:50Z",
  "items": [
   {
    "id": "c79b0a68bc5e",
@@ -13,6 +13,28 @@
    "source": "БТА",
    "published": "2026-12-28T19:09:00Z",
    "fetched": "2026-12-29T02:23:26Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "bb8a2de3b19f",
+   "lang": "bg",
+   "title": "СДС осъжда агресивната политика на Русия в Черно море и пиратските удари по мирни търговски кораби",
+   "titles": {
+    "bg": "СДС осъжда агресивната политика на Русия в Черно море и пиратските удари по мирни търговски кораби"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGpOXzRrd0M5VzV0Ym45ZnJ6SS1lNk5WWDdSY2laSm90ZVdRaHI5RlItejlibUZnNTV1X0h4d2VFNGxXcXpGYXloRUExR21XRkRJMzNBVzlFMmpUTmRpMkhSQmpMUjVHQWZWYXR5MVR3ZEFXeWg5SFdweU0yTXlPQWE5N0xSbUs0ZFpYckpxU1VSdEhsNlZ1cHBtNlVlRi1NanVjYVlZTWF3eXJMUG1rYVFsWl9Gdw?oc=5",
+   "source": "БТА",
+   "published": "2026-12-28T19:09:00Z",
+   "fetched": "2026-12-29T05:43:38Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -45,6 +67,84 @@
     "danube"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5c725bfe59e1",
+   "lang": "ro",
+   "title": "FOTO Drona din Portul Constanța, seceta care a oprit Cernavodă și vânzarea șantierului de la Mangalia, reperele județului în 2026",
+   "titles": {
+    "ro": "FOTO Drona din Portul Constanța, seceta care a oprit Cernavodă și vânzarea șantierului de la Mangalia, reperele județului în 2026"
+   },
+   "summary": "Explozie în port în iunie, ambele reactoare de la Cernavodă oprite de seceta de pe Dunăre și un șantier naval vândut cu 138 de milioane de euro. Anul 2026 în județul Constanța.",
+   "url": "https://www.ctnews.ro/foto-drona-din-portul-constanta-seceta-care-a-oprit-cernavoda-si-vanzarea-santierului-de-la-mangalia-reperele-judetului-in-2026/",
+   "source": "ctnews",
+   "published": "2026-12-28T15:59:00Z",
+   "fetched": "2026-12-29T05:43:38Z",
+   "image": "https://www.ctnews.ro/wp-content/uploads/2025/07/cazinosea10.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.o0Oq4oz0gpLfrYgX4RZ3Og&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "danube",
+    "constanta",
+    "mangalia"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e9a117939400",
+   "lang": "ro",
+   "title": "Administrația Porturilor Maritime Constanța scoate la licitație lucrările de reabilitare a cheurilor din zona Midia. Contract estimat la aproximativ 1 milion de euro",
+   "titles": {
+    "ro": "Administrația Porturilor Maritime Constanța scoate la licitație lucrările de reabilitare a cheurilor din zona Midia. Contract estimat la aproximativ 1 milion de euro"
+   },
+   "summary": "Compania Națională „Administrația Porturilor Maritime” SA Constanța a lansat o procedură de achiziție publică pentru executarea unor lucrări de reabilitare a cheurilor aferente Șantierului Naval Midia ...",
+   "url": "https://ziarulamprenta.ro/economie/administratia-porturilor-maritime-constanta-scoate-la-licitatie-lucrarile-de-reabilitare-a-cheurilor-din-zona-midia-contract-estimat-la-aproximativ-1-milion-de-euro/615057/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-28T15:59:00Z",
+   "fetched": "2026-12-29T05:43:38Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2025/01/gara-maritima-cn-apm-sa-compania-nationala-administratia-porturilor-maritime-sa-constanta-ZA.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.a7tptjEQIACa7QVscfBTJA&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "f99cd283a869",
+   "lang": "en",
+   "title": "UK armed forces board Russian shadow fleet oil tanker in English Channel, PM says",
+   "titles": {
+    "en": "UK armed forces board Russian shadow fleet oil tanker in English Channel, PM says"
+   },
+   "summary": "British armed forces boarded a Russian shadow fleet oil tanker in the English Channel in the early hours of Sunday morning, Sir Keir Starmer has said. In an operation lasting six ...",
+   "url": "https://www.the-star.co.ke/news/world/2026-06-14-uk-armed-forces-board-russian-shadow-fleet-oil-tanker-in-english-channel-pm-says",
+   "source": "The Star",
+   "published": "2026-12-28T15:59:00Z",
+   "fetched": "2026-12-29T05:43:38Z",
+   "image": "https://cdn.radioafrica.digital/image/2026/06/468e5761-8b8a-4b03-8718-a09cd970c166.jpg?1798523267928",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -5807,37 +5907,6 @@
    "img_checked": true
   },
   {
-   "id": "174b4b67d2d5",
-   "lang": "en",
-   "title": "Russian drones in the Black Sea: Romania accuses Moscow of attacking three ships in its territorial waters",
-   "titles": {
-    "en": "Russian drones in the Black Sea: Romania accuses Moscow of attacking three ships in its territorial waters"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUZmNWtCSDVXSmMwQWd5Vng4Ml91TVVIQUsxNzg1QWFYQUNETURreGdzdmpwTGM5OHU1UFNuV1EwWWxwMXB5aERDRGw1Zk04UGEwZUhtLXBLNkEtT3pMSi12VkZQT3hERGllSlRHNnBYeWpyX09aTjJvVDkzaGoyRVZXZ2JuQzdZQ21iQkZBcDdaRVVObHE0SWhlTVJiZm44NkYwc2hB?oc=5",
-   "source": "Entrevue.fr",
-   "published": "2026-12-21T03:00:00Z",
-   "fetched": "2026-12-22T07:08:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5"
-    },
-    {
-     "source": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
    "id": "ae759b212fa6",
    "lang": "en",
    "title": "Russia \"without a doubt\" behind Black Sea ship strikes, Romania's president says",
@@ -7684,29 +7753,6 @@
    "img_checked": true
   },
   {
-   "id": "42cfa51b7cc7",
-   "lang": "ro",
-   "title": "MOZAIC ȘTIRI NAȚIONALE: FOTO: nave Trei nave atacate de drone în Marea Neagră. Nicușor Dan indică Rusia n comandantul unui petrolier rămâne dispărut, iar echipele românești au intervenit pentru salvarea marinarilor n o altă dronă a explodat în apro",
-   "titles": {
-    "ro": "MOZAIC ȘTIRI NAȚIONALE: FOTO: nave Trei nave atacate de drone în Marea Neagră. Nicușor Dan indică Rusia n comandantul unui petrolier rămâne dispărut, iar echipele românești au intervenit pentru salvarea marinarilor n o altă dronă a explodat în apro"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNQ3hhMWF0Y3BUR2Vrb3B3b3pGS2Q5Q2pBUEtQMXhtOG8yWEVSSXZLcmc4Qzl3ZW9kMDhXQVp6NWdoWTJ6WklVcXBtbXJhQUpNTGtVN0ZxRXlfeGpwaGFnSFV1LThKbnd0b2loNE4xMG9iMlc1S2FNekpGczZBSF9lTVJ3UVd4YXd0bHRqZUxHeENvQy1zeldQdnl1WnNLTDRDZDk2NUUxdFNsQkR6bFFWVGwyb1VZNV9NLV9uWHRQcTV4QkJ0WkdDOURfQi05M2ZSMEdmUVFteDMwWUZJWGlsTXR3Y0c2TVk2Q040ZkhRbEtrdkpHUEpBSVRRaWsxQXJiaHY2V1JFLWg1X251T1Z3aVpzYnJJV1hZWFdpNXRjWnpseVlDSmxHYTc5ZVBPYXc2bzBMSlR3N2xvWUplaFdCdkNNSEJ3amNEZE5tN19SdHAyRkVxUFluNUVlajN6X2o2SXVTOVFvUlRaeVgybUJrY282SEladXJzVkRkYTRYVFc3dEF1NnNRZEp2THl1Rm14ZHlxX2xGOGdCUWQwa1FwVnhLZ2tvWmctc0l2ZFZyV0c?oc=5",
-   "source": "Ziarul de Vrancea",
-   "published": "2026-12-19T19:23:00Z",
-   "fetched": "2026-12-22T19:54:56Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "586e32484499",
    "lang": "bg",
    "title": "Атаките не спират! Нов удар по кораб в Черно море",
@@ -9340,6 +9386,47 @@
    "img_checked": true
   },
   {
+   "id": "5b9256e14706",
+   "lang": "ro",
+   "title": "Romanian President Accuses Russia Of Attacking Three Black Sea Vessels",
+   "titles": {
+    "ro": "Romanian President Accuses Russia Of Attacking Three Black Sea Vessels"
+   },
+   "summary": "Romanian President Nicușor Dan has accused Russia of being behind drone attacks on three commercial vessels in the Black Sea on Friday, describing the incidents as further evidence of the escalating ...",
+   "url": "https://en.politis.com.cy/news/world/1086721/romanian-president-accuses-russia-of-attacking-three-black-sea-vessels",
+   "source": "en.politis.com.cy",
+   "published": "2026-12-19T09:46:00Z",
+   "fetched": "2026-12-29T05:43:38Z",
+   "image": "https://cdn.politis.com.cy/thumbnails/577627/conversions/aeroplana_maxhtika-seo.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.0fSHY4nxkaq6HhRAylE-mw&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Business Standard",
+     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
+    },
+    {
+     "source": "Entrevue.fr",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUZmNWtCSDVXSmMwQWd5Vng4Ml91TVVIQUsxNzg1QWFYQUNETURreGdzdmpwTGM5OHU1UFNuV1EwWWxwMXB5aERDRGw1Zk04UGEwZUhtLXBLNkEtT3pMSi12VkZQT3hERGllSlRHNnBYeWpyX09aTjJvVDkzaGoyRVZXZ2JuQzdZQ21iQkZBcDdaRVVObHE0SWhlTVJiZm44NkYwc2hB?oc=5"
+    },
+    {
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY3VNVEhxT09IM3IzVWJ6RVk5RkRaeDVjSVVzYWthcGtvNVN2dVJaNnBheV9hbVVWd25OUDFhR0t5ekoxd0RWaURseFVqSFJEdlI0RS1hODFHdFlLeGtKcmhocHpXdWJzQ3JJcjExeHJKb0E?oc=5"
+    },
+    {
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z2MFYxZXlrTElyTnp1M0ZJX1puMnYwYk1wWVJxWGJWdXp6WjlfckZHSUR2dmtwWm5pTEl2U0tMSTYtZEdDb0Naa2JBWWtBVEJrOTNGaldqekEzVTE5X1ZIek41NU9BeHhYbEZFZk95YzJMbmk2TUNrZ2JWRzF2THhHUkhSY0QwNkNxQVYteGQtZw?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "3a8c45f03236",
    "lang": "ro",
    "title": "Atac drone Marea Neagră: avertismentul lui Mircea Mîndrescu",
@@ -10321,76 +10408,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWg4bFA5aFpfdm81b2tzYXRobk1XVEEteVZvVmRWOFpzSVFuRlVYak1keWFVRzFQVVhkQmpucFRfdGhFRVJrZ1VuSmZaV0Z2VFZYelBwNDItMVE2bUNURnBHelFtelctVzhuemRReHRhYklqSEZrLUpTNFJPM1lkekJCS1lqOHhUTklzLXhYTFJBSjdUTnE4ejJEeHNsSmJ1cHFR?oc=5"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "bdfc037629f2",
-   "lang": "ro",
-   "title": "Reacția Uniunii Europene după atacurile din Marea Neagră. Avertismentul transmis de António Costa",
-   "titles": {
-    "ro": "Reacția Uniunii Europene după atacurile din Marea Neagră. Avertismentul transmis de António Costa"
-   },
-   "summary": "Uniunea Europeană a condamnat atacurile din Marea Neagră. António Costa avertizează asupra amenințărilor la adresa navigației.",
-   "url": "https://trumedia.ro/international/mesaj-antonio-costa-marea-neagra/",
-   "source": "trumedia.ro",
-   "published": "2026-12-19T07:00:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "https://trumedia.ro/wp-content/uploads/2026/12/Antonio-Costa.jpeg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.FhUdrGnjlQscrsWB00VB9A&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "00fca5139542",
-   "lang": "ro",
-   "title": "Ministerul de Interne, după atacurile cu drone din Marea Neagră: Capacitatea de reacție a statului a fost consolidată",
-   "titles": {
-    "ro": "Ministerul de Interne, după atacurile cu drone din Marea Neagră: Capacitatea de reacție a statului a fost consolidată"
-   },
-   "summary": "Autoritățile române au consolidat capacitatea de reacție a statului printr-o coordonare mai strânsă a intervențiilor și prin schimbul operativ de informații, a anunțat sâmbătă Ministerul Afacerilor ...",
-   "url": "https://www.radioromania.ro/Actualitate/ministerul-de-interne-dupa-atacurile-cu-drone-din-marea-neagra-capacitatea-de-reactie-a-statului-a-fost-consolidata-id251609.html",
-   "source": "radioromania",
-   "published": "2026-12-19T06:47:00Z",
-   "fetched": "2026-12-29T02:23:26Z",
-   "image": "https://www.radioromania.ro/img.php?u=https%3A%2F%2Fwww.radioromania.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F19%2F251609%2F1797684633080875b3.jpg&w=960&h=540&c=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-GGGTou3eCadQWtCrV1mLA&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "aa6eb086b8e7",
-   "lang": "en",
-   "title": "Romania Blames Russia for Black Sea Drone Strikes",
-   "titles": {
-    "en": "Romania Blames Russia for Black Sea Drone Strikes"
-   },
-   "summary": "Russia was \"without a doubt\" behind Friday's drone strikes against three merchant ships in or near Romanian territorial waters in the Black Sea, President Nicusor Dan said Saturday.The strikes are the ...",
-   "url": "https://www.newsmax.com/newsfront/drones-black-sea-romania/2026/12/19/id/1280130/",
-   "source": "Newsmax",
-   "published": "2026-12-19T06:43:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "https://www.bing.com/th?id=ONUT.W21hVjefL1DpXYSoBdwGoQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.W21hVjefL1DpXYSoBdwGoQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
