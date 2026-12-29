@@ -1,6 +1,6 @@
 ---
 title: "„Următoarea mișcare a Rusiei s-ar putea să nu vizeze spațiul aerian al Finlandei”: deputatul finlandez Jarno Limnell cere fapte, nu vorbe"
-summary: "Un membru al Comisiei de apărare din parlamentul finlandez vrea ca țara sa să pregătească închiderea consulatului rus din Åland, să analizeze expulzarea ofițerilor ruși de informații și să ceară despăgubiri pentru rachetă. La două zile după postarea sa, Putin a cerut scuze Finlandei."
+summary: "Un membru al Comisiei de apărare din parlamentul finlandez vrea ca țara sa să pregătească închiderea consulatului rus din Åland, să analizeze expulzarea ofițerilor ruși de informații și să ceară despăgubiri pentru rachetă. La două zile după postarea sa, Putin și-a cerut scuze, potrivit președintelui Finlandei."
 ---
 ![Deputatul finlandez Jarno Limnell](/assets/uploads/2026-12-29-jarno-limnell.jpg)
 

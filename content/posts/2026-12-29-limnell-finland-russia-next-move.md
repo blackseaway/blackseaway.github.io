@@ -1,7 +1,7 @@
 ---
 title: "\"Russia's next move may not target Finnish airspace\": Finnish MP Jarno Limnell calls for action, not words"
 date: 2026-12-29
-summary: "A member of the Finnish parliament's Defence Committee wants Finland to prepare to close Russia's consulate in Åland, consider expelling Russian intelligence officers and claim compensation for the missile. Two days after his post, Putin apologised to Finland."
+summary: "A member of the Finnish parliament's Defence Committee wants Finland to prepare to close Russia's consulate in Åland, consider expelling Russian intelligence officers and claim compensation for the missile. Two days after his post, Putin apologised, according to Finland's president."
 author: Black Sea Way newsroom
 kind: news
 draft: false

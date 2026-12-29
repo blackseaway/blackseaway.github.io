@@ -1,14 +1,23 @@
 ---
 title: "Finland shot down a Russian Kh-101 missile, Stubb says. What we know about the weapon"
 date: 2026-12-25
-updated: 2026-12-28
-summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
+updated: 2026-12-29
+summary: "President Alexander Stubb said on 25 December that the object a Finnish fighter jet brought down over Ostrobothnia two days earlier was very probably a Russian Kh-101 cruise missile and contained explosives. On 28 December Vladimir Putin acknowledged that it was Russian. Finland has so far found no reason to believe it was aimed at the country. The Defence Forces blew up the missile that evening, and police are investigating. We explain what a Kh-101 is and how Russia uses it against Ukraine."
 author: Black Sea Way newsroom
 image: assets/uploads/2026-12-25-kh-101-illustrative-cover.jpg
 kind: news
 draft: false
 ---
 *Illustrative photo: Russian ground crew prepare a Kh-101 cruise missile for loading onto an aircraft. This is not the missile shot down over Finland.*
+
+## Update, 29 December
+
+- **Putin has acknowledged that the missile was Russian.** On 28 December he told Russian state television that it was a Kh-101 with a 400 kg high-explosive warhead. He said that a "technical malfunction" had taken it into Finland, that Moscow understood its responsibility and that the case would be thoroughly investigated ([BBC via AOL](https://www.aol.com/articles/putin-admits-russian-cruise-missile-200322000.html)). CBS News described this as apparently his first acknowledgement that a Russian projectile had entered a NATO member's airspace ([CBS News](https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/)).
+- **Stubb says Putin apologised.** The two presidents spoke by phone the same day, at Putin's request, according to Stubb's office. Stubb demanded a full explanation. Putin's own public remarks, as reported, did not include an apology ([The Boston Report](https://thebostonreport.com/2026/12/29/putin-admits-russian-missile-finland-airspace-stubb-apology)).
+- **Russia tried to shoot the missile down and failed.** Stubb said the attempt was made over Lake Ladoga. According to Putin, the order came too late, when the missile was already close to the border ([Yle](https://yle.fi/a/74-20263911)).
+- **Finland knows where it was launched.** Stubb said the authorities have established where the aircraft carrying it took off, where the missile was launched, where it turned and what route it flew. He did not make the details public. He also did not say whether he finds the explanation of a technical fault credible ([Yle](https://yle.fi/a/74-20264252)).
+- **Putin also spoke about the aircraft.** He said a Russian military plane had been in Finnish airspace over the Gulf of Finland for about three minutes before a Finnish fighter ordered it to turn (Yle). The Finnish Border Guard had put the time at about two minutes.
+- **What comes next.** Finnish and Russian border authorities were due to meet on 29 December ([MTV Uutiset](https://www.mtvuutiset.fi/artikkeli/suomen-ja-venajan-rajaviranomaiset-setvivat-ohjusvalikohtausta-tanaan/9440462)). We had found no report of the outcome by the afternoon. Finland will decide on further steps after the investigation, together with the EU and its allies (Yle).
 
 ## Update, 28 December
 
@@ -107,4 +116,4 @@ On 8 July 2024 a missile hit the Okhmatdyt children's hospital in Kyiv. Two peop
 
 Read more: [Finland joins NATO's permanent air surveillance from 2027](/en/articles/finland-nato-permanent-air-surveillance-gulf-of-finland.html) · [Finland builds a counter-drone network along its Russian border](/en/articles/finland-border-guard-counter-drone-system.html)
 
-*All times are Finnish. First published on 25 December 2026, updated on 26 and 28 December. This is a developing story.*
+*All times are Finnish. First published on 25 December 2026, updated on 26, 28 and 29 December. This is a developing story.*
