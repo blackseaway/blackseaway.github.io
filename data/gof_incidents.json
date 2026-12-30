@@ -4745,6 +4745,20 @@
    "lat": 59.9349,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-667002277-20817",
+   "type": "COURSE_RU",
+   "t": "2026-12-30T13:05:21Z",
+   "mmsi": "667002277",
+   "imo": "9299898",
+   "name": "PALARA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.6368,
+   "lat": 59.9887,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
