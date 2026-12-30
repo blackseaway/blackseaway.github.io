@@ -1,0 +1,31 @@
+---
+title: "Opinie: În 2027, Putin se va cufunda tot mai adânc în lumea inventată de el"
+summary: "Armata lui Putin înaintează pe hărți, economia i se destramă, iar amenințările lui vizează întreaga lume. Redactorul-șef al Black Sea Way susține că în 2027 nu trebuie să așteptăm nimic bun de la Rusia și că Europa trebuie să fie gata să riposteze împreună."
+---
+*Opinie. Punctul de vedere exprimat îi aparține autorului.*
+
+*Foto: Podul Crimeei după operațiunea ucraineană din 17 noiembrie 2026. Foto: Serviciul de Securitate al Ucrainei (ssu.gov.ua), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KerchBridgeCollapse.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+Putin are 74 de ani și se teme de boli. Potrivit unei investigații a publicației ruse Proekt, în deplasări îl însoțește o echipă de medici ([The Insider, în rusă](https://theins.ru/news/249889)). În mai, la Beijing, observatorii au remarcat că merge cu greu ([AOL](https://www.aol.com/articles/putin-health-scares-grow-barely-080000000.html)).
+
+Dar nu acesta este lucrul cel mai înfricoșător. El trăiește într-o lume inventată de el însuși.
+
+În această lume, armata lui înaintează. În octombrie, Putin a vorbit despre 6.500 de kilometri pătrați cuceriți de la începutul anului. Potrivit Institutului pentru Studiul Războiului (ISW), cifra reală este de 45 de ori mai mică ([RBC-Ucraina](https://newsukraine.rbc.ua/news/putin-exaggerates-russia-s-battlefield-gains-1792223546.html)). Înaintările se desenează pe hărți, dar prețul este real. O bază de date a institutului rus de statistică, ajunsă la presă, consemnează cel puțin 490.000 de militari morți. Ținând cont de dispăruți și de întârzierile la înregistrare, jurnaliștii estimează pierderile la 700.000–720.000 ([Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/23/8064306/)).
+
+Amenință întreaga lume în timp ce economia i se destramă. În decembrie, rafinăriile rusești funcționau la aproximativ jumătate din capacitatea nominală ([ISW](https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026)). Deficitul bugetar este mult peste plan: 2,8% din PIB în loc de 1,6% ([bne IntelliNews](https://finance.yahoo.com/economy/policy/articles/russias-siluanov-cuts-2026-deficit-135127384.html)). Se prăbușesc și serviciile comunale. În orașul arctic Dudinka, aproximativ 19.000 de oameni au rămas pe ger fără căldură, apă și lumină ([Profil, în rusă](https://profile.ru/news/accidents/v-dudinke-posle-kommunalnoj-avarii-nashli-pogibshih-1938641/)).
+
+Ucraina, în schimb, a avut succese anul acesta. Un analist ISW a numărat cel puțin trei operațiuni contraofensive reușite ([TVP World](https://tvpworld.com/96834541/2026-ukraines-most-successful-year-of-war-since-2022-isw-analyst-george-barros)). Aproape 500 de lovituri au vizat ținte aflate la peste 500 de kilometri, în adâncul Rusiei ([My.ua](https://my.ua/en/articles/article/2026-12-30-deepstrike-2026-oil-refineries-defense-industry-plants-air-bases-and-the-kerch-bridge)). La Benghazi, în Libia, drone navale au lovit o corvetă rusă ([BISI](https://bisi.org.uk/reports/a-new-african-front-in-the-russo-ukrainian-war)). Iar 273 de metri din partea rutieră a Podului Crimeei s-au prăbușit ([UNITED24](https://united24media.com/war-in-ukraine/how-ukraine-brought-down-the-crimean-bridge-24631)).
+
+Încă o cărămidă în această lume inventată este familia lui. Nu și-a recunoscut niciodată public fiicele mai mari ([Verstka, în rusă](https://verstka.media/docheri-vladimira-putina-kto-oni-gde-zhivut-i-chem-sejchas-zanimayutsya)). Cât despre fiii mai mici, Proekt scrie că în actele lor figurează un patronimic străin, iar tatăl nu este trecut deloc. Ca mamă a unuia dintre ei apare o rudă a Alinei Kabaeva ([Ekho, în rusă](https://echofm.online/news/synovej-putina-i-kabaevoj-zapisali-v-dokumentah-igorevichami-materyu-mladshego-chislitsya-dvoyurodnaya-sestra-gimnastki-proekt)). Se teme nu doar pentru viața lui, ci și pentru viața urmașilor săi.
+
+În această stare a țării și a sănătății mintale a celui care o conduce practic de unul singur, Rusia intră în 2027. Lumea nu trebuie să aștepte nimic bun de la ea.
+
+Împotmolit în Ucraina, Putin s-a întors împotriva vecinilor. Speră să-i intimideze și, dacă poate, să ducă la capăt o mică operațiune victorioasă în zona baltică. În august, și serviciile americane de informații considerau posibil, în următorii câțiva ani, un atac limitat asupra unei țări NATO ([Nacionale](https://www.nacionale.com/en/articles/will-russia-attack-europe-nato-when-intelligence-warnings-2029-2030)). Într-un an, numărul sabotajelor atribuite Rusiei în Europa a crescut cu 16% ([NBC News](https://www.nbcnews.com/world/russia/russian-sabotage-attacks-europe-16-ukraine-supply-lines-targeted-new-r-rcna611533)). Drone, rachete și avioane pătrund pe cerul NATO. Numai în perioada Crăciunului, Finlanda [a doborât ceea ce consideră a fi, foarte probabil, o rachetă rusească](/ro/articles/finland-shot-down-russian-kh-101-missile-stubb.html) și a deschis o anchetă privind o posibilă încălcare a frontierei de către un An-124 rusesc ([The Defense Post](https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/)).
+
+Putin nu ascultă de rațiune. Este hiperfixat pe un război care, după spusele lui, a început în 2014 cu participarea Occidentului ([RIA Novosti, în rusă](https://ria.ru/20241018/ukraina-1978774925.html)). În timp ce propria țară i se năruie, încearcă să atragă întreaga lume în acest vârtej de ruină și haos.
+
+Datorită lui Trump și administrației sale, Europa și Ucraina au rămas în această perioadă grea fără sprijinul SUA. Noul ajutor militar american este, până acum, zero în 2026, potrivit [Institutului Kiel](https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/4ed2a6d5-46bf-4d88-9056-d44045b1cac0-KPB_222.pdf).
+
+Liderii europeni trebuie să deschidă ochii și să fie gata să respingă împreună o fiară nebună care se zbate în toate direcțiile. S-a băgat singur în capcană și nu vede altă ieșire decât să distrugă totul în jur, în timp ce propria casă i se năruie.
+
+*Roman Bobeshto este redactorul-șef al Black Sea Way.*
