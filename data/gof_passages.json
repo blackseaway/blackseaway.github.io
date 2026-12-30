@@ -7328,6 +7328,28 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-30T16:05:58Z",
+   "dir": "out",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-30T16:05:53Z",
+   "dir": "in",
+   "mmsi": "255892000",
+   "imo": "9939802",
+   "name": "EBERHART ESSBERGER",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
