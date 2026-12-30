@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:06:17Z",
+ "updated": "2026-12-30T08:37:32Z",
  "items": [
   {
    "id": "22a235ab310f",
@@ -8437,29 +8437,6 @@
    "img_checked": true
   },
   {
-   "id": "c65a0520091c",
-   "lang": "en",
-   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-   "titles": {
-    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
-   },
-   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
-   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
-   "source": "Greater Kashmir",
-   "published": "2026-12-19T19:54:00Z",
-   "fetched": "2026-12-30T00:35:38Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1266556c6d8e",
    "lang": "bg",
    "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
@@ -9314,35 +9291,6 @@
    ],
    "places": [],
    "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "da5a4918fd4c",
-   "lang": "en",
-   "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated",
-   "titles": {
-    "en": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
-   },
-   "summary": "A Panama-flagged tanker carrying two Indian sailors was targeted in a drone attack in the Black Sea on December 18. The crew abandoned the vessel, and the two Indian seafarers were evacuated to ...",
-   "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574",
-   "source": "thedailyjagran.com",
-   "published": "2026-12-19T13:47:00Z",
-   "fetched": "2026-12-30T00:35:38Z",
-   "image": "https://images.thedailyjagran.com/images/2026/12/19/template/image/Panama-1797696856161.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EHKyFSPD-ir3vuIz7sZ04g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
-    }
-   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10215,6 +10163,55 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2026-12-30T08:34:11Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "e6e5c42eeb4c",
+   "lang": "en",
+   "title": "The Truce Doesn't Reach the Water: Will Black Sea-Danube Grain Risk Premia Survive 24-26 December?",
+   "titles": {
+    "en": "The Truce Doesn't Reach the Water: Will Black Sea-Danube Grain Risk Premia Survive 24-26 December?"
+   },
+   "summary": "Russia's 24-26 December ceasefire is unlikely to lower the Black Sea-Danube grain premium, lacking monitoring, enforcement, or insurer recognition.",
+   "url": "https://www.ainvest.com/news/the-truce-does-not-reach-the-water-will-black-sea-danube-grain-risk-premia-survive-24-26-december-2612/",
+   "source": "ainvest",
+   "published": "2026-12-19T08:32:00Z",
+   "fetched": "2026-12-30T08:34:11Z",
+   "image": "https://cdn.ainvest.com/news/visual/visual_components/img_cfa2127162da80e8-9720e031cff2.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._iL6AEh3Bmz6UdcKyCjYfw&pid=News",
+   "topics": [
+    "insurance",
+    "grain"
+   ],
+   "places": [
+    "danube"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]
