@@ -4703,6 +4703,48 @@
    "lat": 60.3322,
    "detail": "heading for Primorsk",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-667002277-41634",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-30T07:05:00Z",
+   "mmsi": "667002277",
+   "imo": "9299898",
+   "name": "PALARA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8584,
+   "lat": 59.7639,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-314001015-20817",
+   "type": "COURSE_RU",
+   "t": "2026-12-30T07:05:00Z",
+   "mmsi": "314001015",
+   "imo": "9290646",
+   "name": "DERIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3936,
+   "lat": 59.9549,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-314115000-20817",
+   "type": "COURSE_RU",
+   "t": "2026-12-30T07:05:00Z",
+   "mmsi": "314115000",
+   "imo": "9276597",
+   "name": "LUNA PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2772,
+   "lat": 59.9349,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

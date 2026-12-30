@@ -7315,6 +7315,19 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-30T07:03:17Z",
+   "dir": "out",
+   "mmsi": "525121121",
+   "imo": "9309980",
+   "name": "STAR HAWK",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
