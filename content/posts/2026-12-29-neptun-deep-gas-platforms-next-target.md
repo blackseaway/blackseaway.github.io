@@ -5,7 +5,7 @@ summary: "In about six months Romania is due to start one of the EU's largest of
 author: Ēriks Ozols, blogger, cargo inspector
 image: assets/uploads/2026-12-29-neptun-deep-block-map.jpg
 kind: analysis
-pin_until: 2026-12-30
+pin_until: 2027-01-01
 draft: false
 ---
 *Opinion. The views expressed are the author's own.*
