@@ -7284,6 +7284,24 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-30T00:39:00Z",
+   "dir": "in",
+   "mmsi": "352003737",
+   "imo": "9233985",
+   "name": "SANTIYA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-30T00:39:03Z",
+   "dir": "in",
+   "mmsi": "266420000",
+   "imo": "9428085",
+   "name": "SOLERO",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
