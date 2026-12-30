@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:39:53Z",
+ "updated": "2026-12-30T05:58:37Z",
  "items": [
   {
    "id": "22a235ab310f",
@@ -7185,6 +7185,29 @@
    "img_checked": true
   },
   {
+   "id": "a9e6fcc0e53a",
+   "lang": "en",
+   "title": "Romania Says Russia Is Targeting Ships in Black Sea Drone Attacks",
+   "titles": {
+    "en": "Romania Says Russia Is Targeting Ships in Black Sea Drone Attacks"
+   },
+   "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze.",
+   "url": "https://en.tempo.co/read/2126044/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks",
+   "source": "Tempo.co English",
+   "published": "2026-12-20T13:11:00Z",
+   "fetched": "2026-12-30T05:54:43Z",
+   "image": "https://www.bing.com/th?id=ONUT.Dh5n-AvEWdJEZ2adr92tIw&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.Dh5n-AvEWdJEZ2adr92tIw&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "10ab9747b091",
    "lang": "en",
    "title": "Poland joins European outcry over Russian drone strikes on Black Sea ships",
@@ -10185,36 +10208,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b3b2bdec4be7",
-   "lang": "bg",
-   "title": "Румъния свика извънреден съвет за сигурност след последните атаки срещу кораби в Черно море",
-   "titles": {
-    "bg": "Румъния свика извънреден съвет за сигурност след последните атаки срещу кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQURDWjNhMmowWGhyX0RTeEN1TmNYalRyNE5hSVRQQ1g4TGhVWTNsNzBpVVZvMjRZcHVnUlVuN1pYRFpaRzhxa3dFNTAxdHNSZEFqVTA1bEIzOVZvUm1iVXpuVGVhNHdPU3VKVlg4S3VoSnJMNDI0MzZNWHN3bmctTmhocWFGTXppalQzcDdVSmtDUjdTNjZ4VTBHaHNzT3JhaU5xeVk4VVBVdUs0eTNqTTZjcVFZNkFzbTdyWU1lcWZ2dFlD?oc=5",
-   "source": "Евроком",
-   "published": "2026-12-19T08:55:00Z",
-   "fetched": "2026-12-19T09:42:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ФОКУС",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2Q1Mkd0Ynl1bngzbUVyaGVYbHp2X3h0aDhjVTZOaUVRc2F5ajJhNjZnREZyeFZocUlpT05QZlR5Ty1sOVNWUWdzTFJ1ekhPWUcwLWpuNGhpWWUxRVp5TmQzbFhsbnRhZEpaSF9scU1abk5RclRPemY4bjNZNE13aWhxOFFQOVFWcUF0eE1ZUmg4WkxzWFpRSzZfMHh6VGZJRnYxVUdXZE9LTWY0Q0FLX0oxQlNDN2ZMMjdISzVwZjI0MXlNSXNEckFncDNfLUhYX0pwQTBDdlh3NzJwUWc?oc=5"
-    },
-    {
-     "source": "Epicenter",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWQxVmpOVE1iamVfOGNFZWEwRks1d2d4X0steE1vbmQxTi11Q0dyS3F1eEVvTFBSS2tIU2hGUHBVZTEyMnF5aDBDVEdPUXBHc0NrUktyTW9lQzBSTXRYUktQdkVxcW5GV3RhQTdOWnctcGZXOHhILVoyRFRBREJRVlpBYll4d0Jsa3VtWFp0Rm5iR2JBUXl6d3p6Tkw0TVpiTjhqVUdicEluVmt6Z2xCd2dqMlcxZkQ2b0dJeWJGMUYtY0lvTkJaT3BHcUI?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]

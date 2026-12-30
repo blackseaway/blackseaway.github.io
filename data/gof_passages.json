@@ -7302,6 +7302,19 @@
    "name": "SOLERO",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-30T05:57:55Z",
+   "dir": "out",
+   "mmsi": "273217520",
+   "imo": "9156981",
+   "name": "G ROSSINI",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
