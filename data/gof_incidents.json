@@ -4759,6 +4759,34 @@
    "lat": 59.9887,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-667002574-1798647200",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-30T22:06:58Z",
+   "mmsi": "667002574",
+   "imo": "9271573",
+   "name": "VIXENA",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.6419,
+   "lat": 59.7979,
+   "detail": "no AIS for 354 min",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273126530-1798647198",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-30T22:06:58Z",
+   "mmsi": "273126530",
+   "imo": "9305568",
+   "name": "BREEZE",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8073,
+   "lat": 59.7011,
+   "detail": "no AIS for 354 min",
+   "alert": true
   }
  ]
 }

@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-30T16:12:46Z",
+ "updated": "2026-12-30T22:06:08Z",
  "items": [
+  {
+   "id": "dafa0552bf36",
+   "lang": "bg",
+   "title": "Черно море: Киев разчита на Турция за свободно корабоплаване - Maritime.bg",
+   "titles": {
+    "bg": "Черно море: Киев разчита на Турция за свободно корабоплаване - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5GU3JwNzh5NEdvNVpZeFpwcXBhVVg1bG96RHU1NjBjbU16WE4tQjUyelhrTVlDelRJYUo4R1RtOFNuQmF4dEE?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2026-12-30T19:44:35Z",
+   "fetched": "2026-12-30T22:03:18Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "cc1b86a299d0",
+   "lang": "bg",
+   "title": "България ще брани Черно море с нови бойни дронове",
+   "titles": {
+    "bg": "България ще брани Черно море с нови бойни дронове"
+   },
+   "summary": "",
+   "url": "https://news.bg/bulgaria/balgariya-shte-brani-cherno-more-s-novi-boyni-dronove.html",
+   "source": "news.bg",
+   "published": "2026-12-30T15:15:00Z",
+   "fetched": "2026-12-30T22:03:18Z",
+   "image": "https://webnews.bg/uploads/images/23/2623/782623/1200x675.jpg?_=1792050494",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "a7fefdfc457d",
    "lang": "en",
@@ -66,6 +108,32 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6cdf6e59f91c",
+   "lang": "en",
+   "title": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
+   "titles": {
+    "en": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute"
+   },
+   "summary": "EU-designated tankers carried 61% of Russia’s seaborne oil in November; 460 of 625 designated ships loaded at Russian ports after designation. Russian insurance was identified for 75 shadow tankers; ...",
+   "url": "https://finance.yahoo.com/energy/articles/russian-flagged-tankers-carry-43-180627377.html",
+   "source": "Yahoo Finance",
+   "published": "2026-12-30T10:06:00Z",
+   "fetched": "2026-12-30T22:03:18Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6102dfb30239ab5efce67611cc3ba98372ee414b5e10707e1505c50240e4efd7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2Fcc557df7e76a3d2601e75ba5df0eaf8e",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "insurance",
+    "energy",
+    "ports"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -1730,6 +1798,10 @@
     {
      "source": "Ukrinform",
      "url": "https://www.ukrinform.net/rubric-economy/4199575-russian-shadow-fleet-tankers-linger-near-critical-undersea-cable-off-uk-coast-the-telegraph.html"
+    },
+    {
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/shadow-fleet-tankers-shefa-2-cable-faroe/"
     }
    ],
    "img_tried": true,
@@ -8705,29 +8777,6 @@
    "img_checked": true
   },
   {
-   "id": "c65a0520091c",
-   "lang": "en",
-   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-   "titles": {
-    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
-   },
-   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
-   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
-   "source": "Greater Kashmir",
-   "published": "2026-12-19T19:54:00Z",
-   "fetched": "2026-12-30T12:59:49Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "1266556c6d8e",
    "lang": "bg",
    "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
@@ -9586,35 +9635,6 @@
    "img_checked": true
   },
   {
-   "id": "da5a4918fd4c",
-   "lang": "en",
-   "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated",
-   "titles": {
-    "en": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
-   },
-   "summary": "A Panama-flagged tanker carrying two Indian sailors was targeted in a drone attack in the Black Sea on December 18. The crew abandoned the vessel, and the two Indian seafarers were evacuated to ...",
-   "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574",
-   "source": "thedailyjagran.com",
-   "published": "2026-12-19T13:47:00Z",
-   "fetched": "2026-12-30T12:59:49Z",
-   "image": "https://images.thedailyjagran.com/images/2026/12/19/template/image/Panama-1797696856161.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EHKyFSPD-ir3vuIz7sZ04g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "6f116761f278",
    "lang": "en",
    "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
@@ -10133,28 +10153,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVHpGQmxDVm45VDlOR1ozWG05cm5jcElfYTNJZTlhMGkwVThlWTR3YzNoTDJyWVFaOVdyVXBwZEpMLXB4ZmVNQTdWVzlGbGZ1MGVZcE1UVXZSSEhFTk1pZ3BuS19yQXMwR0RQbnNyY0o4UEstY2w1Qk9Hc0VyT0p4a09OX1pjbXlnbVM4TmxhaGlRRHBGLTRrNS1EMXdZdndObFRNRTAxazJwMGhkazlZYXNqT29ieGR0UzFwdEFQdlI3RXJEVVY2dDJCLU5rWHJhRXBtRHRzb1JIVDctbXdJb3ROcXllNlU4RjktemI2UFJ6S3ZWV1E?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "ba87dc159e40",
-   "lang": "bg",
-   "title": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ...",
-   "titles": {
-    "bg": "България на картата на стратегическите комуникации: Черно море се превръща в ключов коридор за ..."
-   },
-   "summary": "Подводните кабели, които свързват България с Турция, Румъния, Кавказ и останалата част от Европа, придобиват все по-голямо стратегическо значение. Проектът Kardesa, съществуващата система KAFOS и р ...",
-   "url": "https://www.bgnes.bg/balgariq-na-kartata-na-strategicheskite-komunikacii-cherno-more-se-prevrashta-v-klyuchov-koridor-za-sigurnostta-na-evropa",
-   "source": "bgnes",
-   "published": "2026-12-19T11:00:00Z",
-   "fetched": "2026-12-20T07:54:56Z",
-   "image": "https://www.bgnes.bg/static/newsimages/balgariq-na-kartata-na-strategicheskite-komunikacii-cherno-more-se-prevrashta-v-klyuchov-koridor-za-sigurnostta-na-evropa-20261220090040-e7dc4f50.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2XwGlmO0OZx46Wori0qJhA&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

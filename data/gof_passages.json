@@ -7350,6 +7350,41 @@
    "name": "EBERHART ESSBERGER",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-30T22:05:57Z",
+   "dir": "out",
+   "mmsi": "219222000",
+   "imo": "9432866",
+   "name": "KATTEGAT",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-30T22:05:56Z",
+   "dir": "in",
+   "mmsi": "219029722",
+   "imo": "9909649",
+   "name": "TERN ISLAND",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-30T22:05:58Z",
+   "dir": "out",
+   "mmsi": "273614220",
+   "imo": "9741724",
+   "name": "ALARA",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
