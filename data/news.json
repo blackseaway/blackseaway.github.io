@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:07:09Z",
+ "updated": "2026-12-30T16:12:46Z",
  "items": [
   {
    "id": "a7fefdfc457d",
@@ -42,6 +42,27 @@
    "fallback_image": "",
    "topics": [
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "463146ab347a",
+   "lang": "en",
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors",
+   "titles": {
+    "en": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHVkN2lXNHppTEVITmtQeXRtWTY3QU5JRFF1eUVyejV5aVZTSkZZQUppOUpfSGNzNDZMWmduTHpCVWpOTUVtSGtjaHE0VU1sOFNicjF0TGpIQzdSdW9VZGFBaUxfQmlXSkxDR09VSWFpQUxVNzk4dzFkWjhmZnRoV2MxOTI2aGg2a2wzNC16ZHFHbG90SE9yNV9GeGFXUVRacnBzN0tCR3FUVmQzOGJIcUlIM1pmVkt4X2xsNWZaSUpHNS13cjlucjBDYWl6Q0Y5?oc=5",
+   "source": "Daily American Republic",
+   "published": "2026-12-30T10:30:20Z",
+   "fetched": "2026-12-30T16:08:28Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
    ],
    "places": [],
    "also": [],
@@ -10134,28 +10155,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c471400df311",
-   "lang": "ro",
-   "title": "Un nou front, la porțile României: 19 nave lovite de drone și rachete în Marea Neagră într-un an. Zeci de marinari au murit sau au dispărut",
-   "titles": {
-    "ro": "Un nou front, la porțile României: 19 nave lovite de drone și rachete în Marea Neagră într-un an. Zeci de marinari au murit sau au dispărut"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamJKNVBvQU9KcHlpZDdNbzNqbmtwWVpBTVFzVS16MWVXdTNYeF9Fek9CT1g5dUN6ZEJJNS1XVmtJWkFVclJDeXJCMlFoMlR1M3BNeVZfR0Z2cEJmalNRemhBYmV5UFBoR015TmJzZ3IyeTdkWi1NNE12bUtWaHFhbEstTVJZSzhEdTFpQ1J6dV9XcElNZnVoUzRDaEg?oc=5",
-   "source": "Adevarul.ro",
-   "published": "2026-12-19T10:53:56Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
