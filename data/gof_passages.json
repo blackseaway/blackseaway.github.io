@@ -7499,6 +7499,15 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-31T18:45:29Z",
+   "dir": "in",
+   "mmsi": "209508000",
+   "imo": "9804033",
+   "name": "YURIY KUCHIEV",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

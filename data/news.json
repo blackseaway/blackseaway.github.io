@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:50:14Z",
+ "updated": "2026-12-31T18:45:13Z",
  "items": [
   {
    "id": "054f544ec8f5",
@@ -46,6 +46,59 @@
    "img_checked": true
   },
   {
+   "id": "121535dd1108",
+   "lang": "ro",
+   "title": "VIDEO.Portul Constanța, bilanț de final de an Protecția infrastructurii critice rămâne prioritară",
+   "titles": {
+    "ro": "VIDEO.Portul Constanța, bilanț de final de an Protecția infrastructurii critice rămâne prioritară"
+   },
+   "summary": "Compania Nationala Administratia Porturilor Maritime SA Constanta a transmis, printr-o postare pe retelele sociale, ca in 2026 a derulat investitii importante pentru consolidarea capacitatii de ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/video-portul-constanta-bilant-de-final-de-an-protectia-infrastructurii-critice-ramane-prioritara-966073.html",
+   "source": "Ziua de Constanța",
+   "published": "2026-12-31T05:10:00Z",
+   "fetched": "2026-12-31T18:41:37Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/31/Claudia%20M%C4%82NASE/port.jpg",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "456a1188d5fc",
+   "lang": "ro",
+   "title": "Portul Constanța investește în securitate: sisteme autonome de 68 de milioane de lei pentru protejarea infrastructurii critice",
+   "titles": {
+    "ro": "Portul Constanța investește în securitate: sisteme autonome de 68 de milioane de lei pentru protejarea infrastructurii critice"
+   },
+   "summary": "Administrația Porturilor Maritime Constanța a investit în 2026 în creșterea nivelului de securitate al portului și în protejarea infrastructurii critice, într-un context în care riscurile din zona Măr ...",
+   "url": "https://adevarul.ro/economie/portul-constanta-investeste-in-securitate-sisteme-2583027.html",
+   "source": "Adevărul",
+   "published": "2026-12-31T04:59:00Z",
+   "fetched": "2026-12-31T18:41:37Z",
+   "image": "https://cdn.adh.reperio.news/image-9/92f1cdc1-fdfa-4cbc-a6a8-072f1c11e7db/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.TBxRY6ruAJTQhtGGu-Clxw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [
+    {
+     "source": "Realitatea.NET",
+     "url": "https://www.realitatea.net/stiri/social/portul-constanta-pregatit-pentru-alertele-de-securitate-investitii-masive-in-sisteme-pentru-detectarea-dronelor-6rgn1t"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "dafa0552bf36",
    "lang": "bg",
    "title": "Черно море: Киев разчита на Турция за свободно корабоплаване - Maritime.bg",
@@ -64,6 +117,30 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5a4774106bb2",
+   "lang": "ro",
+   "title": "Romania and Turkey: Can NATO Defend the Black Sea?",
+   "titles": {
+    "ro": "Romania and Turkey: Can NATO Defend the Black Sea?"
+   },
+   "summary": "George Vișan, an advisor at the Romanian Diplomatic Institute, joins TVP World's Ashim Kumar to examine the growing security challenges in the Black Sea, where Russia's attacks on commercial shipping ...",
+   "url": "https://tvpworld.com/97311276/black-sea-romania-and-turkey-under-pressure",
+   "source": "TVP World",
+   "published": "2026-12-30T18:45:00Z",
+   "fetched": "2026-12-31T18:41:37Z",
+   "image": "https://s13.tvp.pl/images2/3/6/e/uid_36e79caf64564cc497c80d2603ee0e11_width_1280_play_0_pos_0_gs_0_height_720.PNG",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.GTcFJQGTJh3W2ImRnpqlYQ&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10100,76 +10177,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "aa33e9637c3e",
-   "lang": "bg",
-   "title": "Никушор Дан с нови мерки за сигурност в Черно море: Румъния инсталира камери в пристанищата си за откриване на морски дронове",
-   "titles": {
-    "bg": "Никушор Дан с нови мерки за сигурност в Черно море: Румъния инсталира камери в пристанищата си за откриване на морски дронове"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYUN6X1lSS0gtNWxoRlVQa3F1YUQyc1pXd1hiZnR0TVozTUNBc2FYZllHVnNDMl9YT3lTR0loVllXZWV4MlA3ZFdxNGJZbmp2N0pfdXMwUGFUdXBVbk5vXzlFTS16bkxYa2pSaTV2eXlnTzdjcUpJbzI0aXMtOU93VzdSbzFOTlR1TU5ScjU4Tzd1cnFVNG1LWTdxRHVaQmlBdkdaMk1Nb08zR21YTUprZnJlZVpRdnVpNUk5bXo4NDkzSk1rMXdKQTU4OWRJM1ZzRVh2TWczMEtPWi10Ri1UTlRQQmVncXZtYzk3U1VRV0lGMERuQ0R5bTZWWWE1eEpiVGpETk0yNDNFOUxQOVlkcDdn?oc=5",
-   "source": "ФОКУС",
-   "published": "2026-12-19T12:34:12Z",
-   "fetched": "2026-12-19T12:52:42Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ddc8a21d16ea",
-   "lang": "ro",
-   "title": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”",
-   "titles": {
-    "ro": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”"
-   },
-   "summary": "BBC, una dintre cele mai mari instituții media din lume, acordă o atenție majoră crizei de securitate din regiune, relatând sub titlul „România acuză Rusia de atacarea a trei nave comerciale în apele ...",
-   "url": "https://www.libertatea.ro/stiri/bbc-deschidere-situatia-romania-atacuri-drone-marea-neagra-dckrdg1",
-   "source": "Libertatea",
-   "published": "2026-12-19T12:21:00Z",
-   "fetched": "2026-12-28T09:10:28Z",
-   "image": "https://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "4be5a2e53b69",
-   "lang": "bg",
-   "title": "НАТО коментира новите атаки в Черно море: Подкрепа за Румъния, но без директно обвинение към Русия",
-   "titles": {
-    "bg": "НАТО коментира новите атаки в Черно море: Подкрепа за Румъния, но без директно обвинение към Русия"
-   },
-   "summary": "НАТО обяви продължаващата си подкрепа за Румъния и останалите съюзници в Черноморския регион след последните атаки срещу търговски кораби до бреговете на страната, но отказа да потвърди дали директно ...",
-   "url": "https://www.focus-news.net/novini/mejdunarodni/NATO-komentira-novite-ataki-v-Cherno-more-Podkrepa-za-Rumuniya-no-bez-direktno-obvinenie-kum-Rusiya-3074817",
-   "source": "focus-news.net",
-   "published": "2026-12-19T12:11:00Z",
-   "fetched": "2026-12-20T08:49:58Z",
-   "image": "https://i.id24.bg/i/3074817.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.T5FjgTz0vFQAIjyNnK1VdQ&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "chornomorsk"
-   ],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

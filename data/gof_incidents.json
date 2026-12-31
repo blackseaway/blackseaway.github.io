@@ -4871,6 +4871,34 @@
    "lat": 59.9666,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-209508000-1798742729",
+   "type": "ENTRY_RED",
+   "t": "2026-12-31T18:46:03Z",
+   "mmsi": "209508000",
+   "imo": "9804033",
+   "name": "YURIY KUCHIEV",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.5789,
+   "lat": 59.739,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~1 h",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273127040-1798714149",
+   "type": "DARK_VESSEL",
+   "t": "2026-12-31T18:46:03Z",
+   "mmsi": "273127040",
+   "imo": "9409259",
+   "name": "KASTOR",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.1657,
+   "lat": 59.7589,
+   "detail": "no AIS for 477 min",
+   "alert": true
   }
  ]
 }
