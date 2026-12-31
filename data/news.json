@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-31T08:28:24Z",
+ "updated": "2026-12-31T10:44:42Z",
  "items": [
+  {
+   "id": "054f544ec8f5",
+   "lang": "en",
+   "title": "All eyes turn to Russian LNG fleet with hours to go before EU ban",
+   "titles": {
+    "en": "All eyes turn to Russian LNG fleet with hours to go before EU ban"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWVEyTU0zSnEwYTFkb1JOalQwSEFNeGIxQ1ZhZkJVdm1aLXR6TjBtd1RXYmZaUktCTlJGWVA3TU8tVHdTMGc5Yl9mMUNRVTR2V2d5bi1wNnNoOHBKeVhrY3JCaUg1VUtDZlR3cF9JOFpVVk1MQjlMa3NOcnVrXzltSWtPQTJwT0VWQm9tQVNRZ3N1V1UyTzZFNFdiRTE5VElSbGtGejF1d19nZG0tZDgzZ0RB?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-31T08:18:17Z",
+   "fetched": "2026-12-31T10:41:23Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "dafa0552bf36",
    "lang": "bg",
@@ -281,7 +304,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "PRESShub",
+     "url": "https://www.presshub.ro/rusia-cere-limitarea-prezentei-nato-in-europa-de-est-ce-este-in-joc-pentru-romania-la-marea-neagra-427521/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10138,30 +10166,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c962310900e0",
-   "lang": "ro",
-   "title": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos",
-   "titles": {
-    "ro": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos"
-   },
-   "summary": "Am discutat cu viceprim-ministrul și ministrul apărării din Regatul Țărilor de Jos, Dilan Yeșilgöz-Zegerius despre situația de securitate la Marea Neagră ...",
-   "url": "https://www.dcnews.ro/nave-atacate-drone-marea-neagra-radu-oprea-discutie_1103933.html",
-   "source": "DCNews",
-   "published": "2026-12-19T11:03:00Z",
-   "fetched": "2026-12-31T08:24:54Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/19/nave-atacate-drone-marea-neagra-radu-oprea-discutie-5478974.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QVINqqi7lTS1A1wvAY3I1Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

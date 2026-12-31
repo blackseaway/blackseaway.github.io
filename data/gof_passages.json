@@ -7473,6 +7473,32 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-31T10:44:29Z",
+   "dir": "out",
+   "mmsi": "636024336",
+   "imo": "9393084",
+   "name": "BAM BAM",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-31T10:44:32Z",
+   "dir": "out",
+   "mmsi": "219015298",
+   "imo": "9372652",
+   "name": "TARNBRIS",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
