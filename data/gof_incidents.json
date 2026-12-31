@@ -4857,6 +4857,20 @@
    "lat": 59.5326,
    "detail": "heading for St Petersburg",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273121120-20818",
+   "type": "COURSE_RU",
+   "t": "2026-12-31T07:24:23Z",
+   "mmsi": "273121120",
+   "imo": "9439383",
+   "name": "ONIKS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.4792,
+   "lat": 59.9666,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }
