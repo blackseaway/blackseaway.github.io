@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:44:42Z",
+ "updated": "2026-12-31T10:50:14Z",
  "items": [
   {
    "id": "054f544ec8f5",
@@ -21,6 +21,27 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "d392adbd0046",
+   "lang": "en",
+   "title": "Turkey tests anti-aircraft missile from frigate in the Black Sea — Defence24",
+   "titles": {
+    "en": "Turkey tests anti-aircraft missile from frigate in the Black Sea — Defence24"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTS1uUjNkWFZ2Y2JFUHhWUUF5UUZBNG1rQWNMTHJHOGJNSVRVbk9naWlpaXFVa1E0c3pkREpONlpCSjRGQnFYRGRzN3NjZzI1MlFqWmotQVlGdkJsU09XQTJXVkxTdkVtLXRya2poeEhxQ1lqS05rNUFoQzJrRzRJbXM5U2ZZQ2FnV2RuU0xqZWo0UU11N3RBV0ZJS0FXcjZNR2pNYS1MOC1VbVk?oc=5",
+   "source": "UA.NEWS",
+   "published": "2026-12-31T07:34:48Z",
+   "fetched": "2026-12-31T10:46:39Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -282,7 +303,12 @@
     "policy"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Daily Sabah",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzMzX2RBc1NGMUZIdS1kbHB3ZENpUUFzYkZCbjJXb1F2NVlPU0syU0Q1V0Z2N3BDMVc2aWkyNXpVVlJZRnIwRG1TQVBON1E3NXNiM1dtS09RMXI4T3NDNjdOZC1CdDNUaGp2aVVRd3o5aU11MzdyOTg2X0N4VGVhQlRIaUJDUHh2Y3NVOXFrbzNzNmJqOFVqR1B0Y3B5WUxieF9VaWwzYkVTSm9yRnpV0gG0AUFVX3lxTE1FeHRvODViQV9aY2VEWEJ4cnlpVTN6QUp6UEs2Z1h5SWVqTXJZekVVNUJnOVRrZDl6SlRSNVB2N01YdnliMVdUdGw3VUhTOEZtRmkya09iR0l5TlBLM3VmM2hnNFNlYVltR3BBMUtNa29QeE9iYWttYXZIV0J1ODFpZ1ZpeGREWHhUb21zWmtBc1lIYmstMWhXV0FzX2FRZHVOUFFaY0RGaUJzVFhvM1A2UlBQSw?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -10144,28 +10170,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "368b97182f13",
-   "lang": "bg",
-   "title": "Ескалация в Черно море: Дронове удариха три кораба",
-   "titles": {
-    "bg": "Ескалация в Черно море: Дронове удариха три кораба"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0ZmE4Z1FtX0stRHBpRnBwZmIwQWZKOGtqZW5xZ25JUnZBdWJVQk9ha0ZncnZLZTFkbUdyMnlaMkJMRlR5VE9kWnhHQmozZ3pNSm0xU05RYmRNV0Nod1pDMGNZUE9vTmpROXcwTW5jS05OMWtTcmZHV3UtQXlPdw?oc=5",
-   "source": "News24sofia.eu",
-   "published": "2026-12-19T12:02:05Z",
-   "fetched": "2026-12-26T08:20:34Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
