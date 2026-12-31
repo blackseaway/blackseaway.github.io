@@ -1,8 +1,8 @@
 ---
 title: "OSINT: what the Finnish missile photo shows. We compared the wreckage with known Kh-101 debris"
 date: 2026-12-25
-updated: 2026-12-28
-summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type. Updated with the views of experts and officials on whether it was an accident."
+updated: 2026-12-31
+summary: "Finland's Border Guard says the missile shot down on 23 December was a Russian Kh-101. We compared its aerial photo of the wreckage with debris from Ukraine and Russia. Two pieces resemble Kh-101 hull parts in colour and shape, and nothing we saw contradicts the official finding. The photo alone cannot prove the type. Updated on 31 December with photos taken on the ground, which strengthen the match in paint and correct one of our guesses."
 quote: "Russia is continuing its military aggression, which extends beyond Ukraine, in part to reduce aid and support for Ukraine from European states."
 quote_by: "Roman Bobeshto, editor-in-chief of Black Sea Way"
 quote_slug: why-russia-missile-finland-opinion
@@ -12,6 +12,34 @@ kind: analysis
 draft: false
 ---
 *Photo: Finnish Border Guard (Rajavartiolaitos), 24 December 2026. Marks added by Black Sea Way. Dashed boxes may not be missile parts.*
+
+## Update, 31 December: the first photos from the ground
+
+Finnish police have [released two photos](https://x.com/SuomenPoliisi/status/2138576611717038343) of the wreckage taken on the ground by the Finnish Defence Forces. When we first compared the wreckage with known Kh-101 debris, we had only a view from the air and wrote that close-ups would be the best way to check. They support part of our comparison and correct another part.
+
+![Close-up of the missile wreckage in snow: two large grey hull sections, one torn open](/assets/uploads/2026-12-31-kh-101-wreckage-finnish-defence-forces.jpg)
+
+*Wreckage of the missile in Pyhäjärvi. Photo: Finnish Defence Forces, released by Finnish police on 31 December 2026.*
+
+**The paint matches better than we could tell before.** The aerial photo had a strong blue cast, so we treated colour as a weak clue. In the new photos the piece we marked B is plainly green, and along its torn sheets the green gives way to pale grey. Kh-101 debris from Vinnytsia and Mykolaiv regions shows the same two colours side by side, and so does the wreck from Volgograd region. We now rate the resemblance in paint as strong.
+
+![Comparison of the green hull piece in Finland with Kh-101 debris from Ukraine and Russia](/assets/uploads/2026-12-31-kh-101-osint-green-hull.jpg)
+
+*Photos: Finnish Defence Forces; Ukrainian Air Force, via TWZ; social media, via Militarnyi; National Police of Ukraine.*
+
+**Part E is probably not an engine.** From the air it looked like a banded cylinder, and we suggested an engine casing, with a weak resemblance. From the ground, what appears to be the same object is a grey housing with rows of slots and loose cables. It looks more like an equipment unit. We cannot say which one.
+
+![Part E from the air and from the ground](/assets/uploads/2026-12-31-kh-101-osint-part-e-close.jpg)
+
+*Photos: Finnish Border Guard; Finnish Defence Forces.*
+
+**Large parts of the hull survived.** The second photo shows two big grey sections side by side. One is torn open, and a ring and ribs are visible inside. From the air, snow and branches hid most of this.
+
+We matched the parts by their position among the trees, so the pairing of B and E is our judgement. We can see no serial number or lettering in the photos. They add nothing on where the missile was going or how much explosive it carried.
+
+Police say the National Bureau of Investigation and the Border Guard are continuing their inquiries, which now focus on technical examination of the parts and on analysing information about the incident. The type is no longer in question: police [confirmed a Kh-101](/en/articles/finland-shot-down-russian-kh-101-missile-stubb.html) on 27 December, and Vladimir Putin acknowledged it the next day.
+
+*The analysis below was written on 25 December from the aerial photo alone.*
 
 The wreckage in the photo released by Finland's Border Guard is consistent with a Russian Kh-101 cruise missile, a comparison by the Black Sea Way OSINT team has found. Two of the pieces resemble known Kh-101 hull debris in colour and in the way the metal has torn. But the photo shows no serial number or marking, so it cannot confirm the type on its own.
 
@@ -74,7 +102,7 @@ These four objects are small, distant or partly hidden. The comparisons show wha
 
 *Part D. Photos: Finnish Border Guard; Ukrainian debris guide, 2022; Ukrainian Air Force, via TWZ; National Police of Ukraine.*
 
-**E, a banded cylinder. Weak.** Its bands recall the casing of a Kh-101 engine, such as the one [found after the strike on Kyiv's Okhmatdyt hospital](https://militarnyi.com/en/news/wreckage-of-russian-kh-101-missile-collected-at-the-site-of-the-attack-on-okhmatdyt-children-s-hospital/) in July 2024. Some engine casings have [pale sections](https://militarnyi.com/en/news/russians-start-installing-outdated-engines-on-kh-101-missiles/), and this object is pale too. But the photo is not sharp enough to be sure, and it could be another part altogether.
+**E, a banded cylinder. Weak.** *Superseded by the update of 31 December: this is probably not an engine.* Its bands recall the casing of a Kh-101 engine, such as the one [found after the strike on Kyiv's Okhmatdyt hospital](https://militarnyi.com/en/news/wreckage-of-russian-kh-101-missile-collected-at-the-site-of-the-attack-on-okhmatdyt-children-s-hospital/) in July 2024. Some engine casings have [pale sections](https://militarnyi.com/en/news/russians-start-installing-outdated-engines-on-kh-101-missiles/), and this object is pale too. But the photo is not sharp enough to be sure, and it could be another part altogether.
 
 ![Comparison of a banded cylinder in the Finnish photo with three Kh-101 engines](/assets/uploads/2026-12-25-kh-101-osint-part-e.jpg)
 
