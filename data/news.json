@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:06:08Z",
+ "updated": "2026-12-31T02:41:56Z",
  "items": [
   {
    "id": "dafa0552bf36",
@@ -44,6 +44,32 @@
    "img_checked": true
   },
   {
+   "id": "5fe5adc9a7f9",
+   "lang": "ro",
+   "title": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va ...",
+   "titles": {
+    "ro": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va ..."
+   },
+   "summary": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va traversa Munții Balcani și va cup ...",
+   "url": "https://adevarul.ro/stiri-externe/europa/autostrada-marii-negre-care-va-scurta-drumul-spre-2582192.html",
+   "source": "Adevărul",
+   "published": "2026-12-30T15:05:00Z",
+   "fetched": "2026-12-31T02:37:42Z",
+   "image": "https://cdn.adh.reperio.news/image-7/790c192a-4e71-4afc-b731-ba63c3477f5c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.3zeW6eBpWzpfC69d-4n1WQ&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [
+    "varna",
+    "burgas"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a7fefdfc457d",
    "lang": "en",
    "title": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says",
@@ -65,7 +91,12 @@
    "places": [
     "odesa"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "Euromaidan Press",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVEs1RWxNbTdwMWVFdnFVWDMzWVZzdVVSUTRLUEl4QTNlVnI0a2ZtRENBSmpvcW5ydnJIR0E5cUhNTzM4SF83dG1SakFvRko5WS1ubVppQzl6UjBONFJmTE8tNGJTR194RUxjZC1YOWUzQk9CLUFnUFppRVVZQk1iQ1lSV0JIZFlfbURzYzh3UXdLbVBWX3pzcF9leS1FMGlPSnhqdmF1MjZuTk9YRXBRUFJGc2M5T09wVHFXS3prVW1ucThadlVEZm9FeHJxSERVU2pMeUZfUWZaRUg1U3NHX2wtSkFzbzVBNEUzdUFQRmd1NUVrRnRGT1NqU05pSWtlU0x4ZjRJS0h5ZXlIVFR3WVF1THVmUnQt?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -453,6 +484,30 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b703dc93aa74",
+   "lang": "en",
+   "title": "Insurer sanctioned by EU over Russian shadow fleet lists Iran-linked vessels in portfolio",
+   "titles": {
+    "en": "Insurer sanctioned by EU over Russian shadow fleet lists Iran-linked vessels in portfolio"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcFQzZENtUTRGV01TazZkTExpZnl0MkxoODFpQVMzX2FrVmN5QmdZTlBKc1BBaW5rbnhFMzVBV1ptVnpDd3ZxQWlRRDF1MTg1UW5fYzQ3T2dLdEpaNWs3YXRKeGg4Tk5TdlkyNXpUNldEamx1T3lWZHVsSkR3UWxLRHREazF6QkVVeFhIZkVfSlZoaE1UTEpqX3VNNXY0dTJhZkViRkgwR3E1bGc5cGhXMDhTNm1Jd0JXOW9fcXFxblFpM1BTRUJPcm5jUmNvUUk0RkJmdmpVSW1TZw?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-29T09:22:31Z",
+   "fetched": "2026-12-31T02:37:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
    "also": [],
    "img_checked": true
   },
@@ -1471,30 +1526,6 @@
    "img_checked": true
   },
   {
-   "id": "730e6d81e217",
-   "lang": "en",
-   "title": "Russian drone strikes on Kyiv kill one, injure six; Moscow says it hit cargo ship near Odesa",
-   "titles": {
-    "en": "Russian drone strikes on Kyiv kill one, injure six; Moscow says it hit cargo ship near Odesa"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjN4c2V3Ml9FOG5kOEU5eEhaZ1pfUjlNek12eUtrNVR6Qkw0U0xhcDZzLUtwcW1iNDl3N1pnTmVuMHVUSXUyNjV4NG0xZWo3VURMOWszNHNaWm9PZHg2aE5hbmlaUUdUU254ZjR5UDJuQS1xR3hIVks4TUxqRkxLbk1UMDNUWE9KeWxHU1VBeWdKUzh5aU9Rc0Q5UWJQS083c2lpVW9YbUFSQmhpU2NXSUNnTmlwcWc?oc=5",
-   "source": "Goa Chronicle",
-   "published": "2026-12-28T02:42:02Z",
-   "fetched": "2026-12-28T05:42:17Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "24f28b33c788",
    "lang": "ro",
    "title": "VIDEO Nicușor Dan: România a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră",
@@ -1984,6 +2015,36 @@
     "odesa"
    ],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "470704e2f6fc",
+   "lang": "en",
+   "title": "Russian Defence Ministry says its drones hit cargo ship in Black Sea near Odesa",
+   "titles": {
+    "en": "Russian Defence Ministry says its drones hit cargo ship in Black Sea near Odesa"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXlzWkU3SG5jN3NyVXlHY25pX3Q0NXRraVA1bmdpaElubTlHN0VhN19LTVJNQWlpQWxRRGZUV200a0hkXzZYUFdKMkxDalJvdXc2WXkwZVRhSW9PMWJGU0pObW5fSnNjZE1HVWZsWVFkSWZhS3VweEdRZWREVDJVY0NfQ2VUMUh0YUhld2VEbnBhNnBualhHVkpveDVZZUlmeHllS0hqTHR6ZElLTDRva2JHUnVvQQ?oc=5",
+   "source": "Cyprus Inform",
+   "published": "2026-12-27T08:04:19Z",
+   "fetched": "2026-12-31T02:37:42Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [
+    {
+     "source": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjN4c2V3Ml9FOG5kOEU5eEhaZ1pfUjlNek12eUtrNVR6Qkw0U0xhcDZzLUtwcW1iNDl3N1pnTmVuMHVUSXUyNjV4NG0xZWo3VURMOWszNHNaWm9PZHg2aE5hbmlaUUdUU254ZjR5UDJuQS1xR3hIVks4TUxqRkxLbk1UMDNUWE9KeWxHU1VBeWdKUzh5aU9Rc0Q5UWJQS083c2lpVW9YbUFSQmhpU2NXSUNnTmlwcWc?oc=5"
+    }
+   ],
    "img_checked": true
   },
   {
@@ -7331,6 +7392,33 @@
    "img_checked": true
   },
   {
+   "id": "704e9c7f1d88",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-20T18:59:00Z",
+   "fetched": "2026-12-31T02:37:42Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "fae3c7f28830",
    "lang": "ro",
    "title": "Statele Unite își reafirmă sprijinul pentru România și aliații NATO după atacurile rusești recente din Marea Neagră. Ce mesaj a transmis Ambasadorul SUA la NATO",
@@ -7641,6 +7729,29 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.25FzLSvWSkCJVRcbr2NnSg&pid=News",
    "topics": [
     "prices"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a468cd1bc719",
+   "lang": "en",
+   "title": "Romania Accuses Russia of Attacking Three Merchant Vessels in the Black Sea",
+   "titles": {
+    "en": "Romania Accuses Russia of Attacking Three Merchant Vessels in the Black Sea"
+   },
+   "summary": "Romanian specialists identified the origin of the drones that attacked the merchant vessels by analyzing their flight paths.",
+   "url": "https://militarnyi.com/en/news/romania-accuses-russia-of-attacking-three-merchant-vessels-in-the-black-sea/",
+   "source": "militarnyi",
+   "published": "2026-12-20T13:28:00Z",
+   "fetched": "2026-12-31T02:37:42Z",
+   "image": "https://s.militarnyi.com/eOQU-WiSz_bLLif6/i/1200x630/p/3/d3/951460dbe51146437cd6e8286d4cbd33.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7xiXPSAranI9xeeQ6eMd5g&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
    ],
    "places": [],
    "also": [],
@@ -10053,106 +10164,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0b4bd0c11780",
-   "lang": "ro",
-   "title": "Macron condamnă atacurile cu drone din apropierea coastelor României și cere extinderea încetării focului la Marea Neagră",
-   "titles": {
-    "ro": "Macron condamnă atacurile cu drone din apropierea coastelor României și cere extinderea încetării focului la Marea Neagră"
-   },
-   "summary": "În primul caz, petrolierul Oris Sofi, sub pavilion panamez, care naviga fără încărcătură dinspre Turcia spre Ucraina, a fost lovit de o dronă și a luat foc. La bord se aflau 14 persoane, iar ...",
-   "url": "https://www.romania-actualitati.ro/stiri/in-lume/macron-condamna-atacurile-cu-drone-din-apropierea-coastelor-romaniei-si-cere-extinderea-incetarii-focului-la-marea-neagra-id239370.html",
-   "source": "Radio România Actualități",
-   "published": "2026-12-19T11:12:00Z",
-   "fetched": "2026-12-20T07:54:56Z",
-   "image": "https://www.romania-actualitati.ro/img.php?u=https%3A%2F%2Fwww.romania-actualitati.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F20%2F239370%2Fc177-4b1e4c82-179775090048bdba23.jpg&w=960&h=540&c=1",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.Cp8fQ5jK8LfvjXlK8akgww&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "d4d8e1438252",
-   "lang": "ro",
-   "title": "Nicuşor Dan: Pentru porturile noastre am instalat camere de supraveghere. Am extins capacitatea de detecţie prin radare",
-   "titles": {
-    "ro": "Nicuşor Dan: Pentru porturile noastre am instalat camere de supraveghere. Am extins capacitatea de detecţie prin radare"
-   },
-   "summary": "Preşedintele Nicuşor Dan a anunţat, după briefingul de securitate de la MAI, ce măsuri au fost luate în porturile românești, în condițiile intensificării atacurilor cu drone asupra navelor comerciale din Marea Neagră. El a precizat că pentru porturile româneşti de la mare au fost instalate camere…",
-   "url": "https://www.digi24.ro/stiri/actualitate/nicusor-dan-pentru-porturile-noastre-am-instalat-camere-de-supraveghere-am-extins-capacitatea-de-detectie-prin-radare-4087553",
-   "source": "Digi24",
-   "published": "2026-12-19T11:07:15Z",
-   "fetched": "2026-12-19T11:39:43Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjExJTJGMzA2MDcwNl8zMDYw/NzA2XzIwMjYtMTEtMTAtMDcxNS5qcGcm/aGFzaD03MTA5Y2EzYjgxOWQ3YTBhYTU5MGY4ODY0NmM0MDY3OA==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping",
-    "ports"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c962310900e0",
-   "lang": "ro",
-   "title": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos",
-   "titles": {
-    "ro": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos"
-   },
-   "summary": "Am discutat cu viceprim-ministrul și ministrul apărării din Regatul Țărilor de Jos, Dilan Yeșilgöz-Zegerius despre situația de securitate la Marea Neagră ...",
-   "url": "https://www.dcnews.ro/nave-atacate-drone-marea-neagra-radu-oprea-discutie_1103933.html",
-   "source": "DCNews",
-   "published": "2026-12-19T11:03:00Z",
-   "fetched": "2026-12-27T20:39:05Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/19/nave-atacate-drone-marea-neagra-radu-oprea-discutie-5478974.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QVINqqi7lTS1A1wvAY3I1Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "8034a05b1a4e",
-   "lang": "en",
-   "title": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters",
-   "titles": {
-    "en": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWViaDhldksxeHVNTHRUaVh4TllTVGhhbmJjVG9Wa1BRX2FDZWRWMndacGQ5WTNhU3FjcXVTWUxZakMxd2dOeWZzLVBHWHhUUWJoQmpIZGN3aWFnX2g0bmFqcElVd0RZaWtVcUdZVG5CMGVTUmdoV2lnS09sbTVsVklLWWR1MDZ6STJNSjRLYVkzRmRoY29aSE5sSnlwcVVu?oc=5",
-   "source": "The Sofia Globe",
-   "published": "2026-12-19T11:00:05Z",
-   "fetched": "2026-12-24T17:47:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "IBG News",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVHpGQmxDVm45VDlOR1ozWG05cm5jcElfYTNJZTlhMGkwVThlWTR3YzNoTDJyWVFaOVdyVXBwZEpMLXB4ZmVNQTdWVzlGbGZ1MGVZcE1UVXZSSEhFTk1pZ3BuS19yQXMwR0RQbnNyY0o4UEstY2w1Qk9Hc0VyT0p4a09OX1pjbXlnbVM4TmxhaGlRRHBGLTRrNS1EMXdZdndObFRNRTAxazJwMGhkazlZYXNqT29ieGR0UzFwdEFQdlI3RXJEVVY2dDJCLU5rWHJhRXBtRHRzb1JIVDctbXdJb3ROcXllNlU4RjktemI2UFJ6S3ZWV1E?oc=5"
-    }
-   ],
    "img_checked": true
   }
  ]

@@ -7385,6 +7385,55 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2026-12-31T02:41:50Z",
+   "dir": "in",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-31T02:41:43Z",
+   "dir": "in",
+   "mmsi": "636022304",
+   "imo": "9258600",
+   "name": "INFINITY AQUILA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2026-12-31T02:41:48Z",
+   "dir": "out",
+   "mmsi": "259272000",
+   "imo": "9962495",
+   "name": "HAVSTRAUM",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2026-12-31T02:41:48Z",
+   "dir": "in",
+   "mmsi": "273121120",
+   "imo": "9439383",
+   "name": "ONIKS",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2026-12-31T02:41:49Z",
+   "dir": "in",
+   "mmsi": "248053000",
+   "imo": "1033810",
+   "name": "PSERIMOS",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }

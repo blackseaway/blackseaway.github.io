@@ -4787,6 +4787,76 @@
    "lat": 59.7011,
    "detail": "no AIS for 354 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273342810-1798684910",
+   "type": "ENTRY_RED",
+   "t": "2026-12-31T02:42:45Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.6977,
+   "lat": 59.755,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~0 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273342810-20818",
+   "type": "COURSE_RU",
+   "t": "2026-12-31T02:42:45Z",
+   "mmsi": "273342810",
+   "imo": "9109081",
+   "name": "KHOLMOGORY",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.6977,
+   "lat": 59.755,
+   "detail": "heading for St Petersburg",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-538012984-41636",
+   "type": "FERRY_CORRIDOR",
+   "t": "2026-12-31T02:42:45Z",
+   "mmsi": "538012984",
+   "imo": "9292979",
+   "name": "AGAPY",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.8974,
+   "lat": 59.8377,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273121120-1798684908",
+   "type": "ENTRY_RED",
+   "t": "2026-12-31T02:42:45Z",
+   "mmsi": "273121120",
+   "imo": "9439383",
+   "name": "ONIKS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.7254,
+   "lat": 59.7549,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~0 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-422000148-20818",
+   "type": "COURSE_RU",
+   "t": "2026-12-31T02:42:45Z",
+   "mmsi": "422000148",
+   "imo": "9236652",
+   "name": "ENZO 2",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2907,
+   "lat": 59.5326,
+   "detail": "heading for St Petersburg",
+   "alert": true
   }
  ]
 }
