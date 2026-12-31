@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:41:56Z",
+ "updated": "2026-12-31T05:51:36Z",
  "items": [
   {
    "id": "dafa0552bf36",
@@ -20,6 +20,31 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "5ba3b10a31c2",
+   "lang": "ro",
+   "title": "Administrația Porturilor Maritime Constanța scoate la licitație serviciile de salubrizare pentru porturile Constanța și Mangalia. Contractul este estimat la aproape 16 ...",
+   "titles": {
+    "ro": "Administrația Porturilor Maritime Constanța scoate la licitație serviciile de salubrizare pentru porturile Constanța și Mangalia. Contractul este estimat la aproape 16 ..."
+   },
+   "summary": "Contractul sectorial de servicii vizează prestarea serviciului public de salubrizare pentru infrastructura administrată de Compania Națională „Administrația ...",
+   "url": "https://ziarulamprenta.ro/economie/administratia-porturilor-maritime-constanta-scoate-la-licitatie-serviciile-de-salubrizare-pentru-porturile-constanta-si-mangalia-contractul-este-estimat-la-aproape-16-milioane-de-lei/615594/",
+   "source": "ziarulamprenta",
+   "published": "2026-12-30T16:00:00Z",
+   "fetched": "2026-12-31T05:44:44Z",
+   "image": "https://ziarulamprenta.ro/wp-content/uploads/2023/05/Portul-Constanta-sursa-CNAPMC-1.jpeg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.c_hd1unAT7oFGANFN2IkyQ&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta",
+    "mangalia"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -187,6 +212,33 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c5f32230b20d",
+   "lang": "ro",
+   "title": "Explosion in Romania: Stray Ukrainian naval drone detonates near Constanța oil terminal",
+   "titles": {
+    "ro": "Explosion in Romania: Stray Ukrainian naval drone detonates near Constanța oil terminal"
+   },
+   "summary": "A stray Ukrainian naval drone, knocked off course by Russian jamming, exploded in Romania's Port of Constanța. No casualties were reported after a swift evacuation.",
+   "url": "https://www.wionews.com/world/explosion-in-romania-stray-ukrainian-naval-drone-detonates-near-constan-a-oil-terminal-1780668559399",
+   "source": "WION",
+   "published": "2026-12-30T07:28:00Z",
+   "fetched": "2026-12-31T05:44:44Z",
+   "image": "https://www.bing.com/th?id=ONUT.9DvgfJa8GxnsJ5JUGshUmQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9DvgfJa8GxnsJ5JUGshUmQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy",
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -10119,51 +10171,6 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4cGkzU3ktMDdVMUVmazBlRU8wLXczbWZoRWRuV3hBMGVPSnZiRnNoQmp4ME9XcG5fQW1yYnk3QWpGNG82N1l5aWdvNFhNeC1GUmZHY0hmdnE2MkZSdXV4TzRxWThGWnp1bmpWS18wYThVaUlCVXMxMmdn?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "472d1881df6a",
-   "lang": "ro",
-   "title": "România și Țările de Jos își consolidează cooperarea pentru securitatea la Marea Neagră",
-   "titles": {
-    "ro": "România și Țările de Jos își consolidează cooperarea pentru securitatea la Marea Neagră"
-   },
-   "summary": "Libertatea de navigatie, securitatea regionala si cooperarea militara in cadrul NATO au fost principalele teme discutate de Stefan Radu Oprea cu viceprim-ministrul si ministrul apararii din ...",
-   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/romania-si-tarile-de-jos-isi-consolideaza-cooperarea-pentru-securitatea-la-marea-neagra-964739.html",
-   "source": "Ziua de Constanța",
-   "published": "2026-12-19T11:26:00Z",
-   "fetched": "2026-12-19T19:41:12Z",
-   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/19/Gabriela/radu-stefan-oprea-fb.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.oBNmHktl2yfMGY5FBTOC3Q&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "06dc72483622",
-   "lang": "ro",
-   "title": "În Marea Neagră a fost atacată nava transportoare de gaze „Gas Husky”. Echipajul a fost salvat",
-   "titles": {
-    "ro": "În Marea Neagră a fost atacată nava transportoare de gaze „Gas Husky”. Echipajul a fost salvat"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR3AzNUlZYVpRbjZzaFAzTk1sQS1rNjlLQTBGZTI4T1RScGdZdUFXSlJ0S29sRTJrUjZSQVRVREZYWHJYNnM5WkFvcUY1anE2dWRfSXFrV0FqMV9kalFIRHM3d2tNZVAzcHJRT1Vjd3NMRW14ejJ0LXd4cGRJdXNlMHdXVFJZWUppdjJMblNFcTlCanI2RldOSzhHU3pESXB6eUlGcGtpTmpiY0I0M0VjaE95RWo3OTIzcFdFNVgtS0lnNmVjRXBCWnhLODRwT1c5dDJJRmVrQW5HZGM?oc=5",
-   "source": "noi.md",
-   "published": "2026-12-19T11:18:33Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

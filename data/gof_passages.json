@@ -7434,6 +7434,19 @@
    "name": "PSERIMOS",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2026-12-31T05:50:16Z",
+   "dir": "out",
+   "mmsi": "563330900",
+   "imo": "1055480",
+   "name": "CLYNELISH",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
