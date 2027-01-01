@@ -5109,6 +5109,20 @@
    "lat": 59.92,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-273396150-41638",
+   "type": "FERRY_CORRIDOR",
+   "t": "2027-01-01T11:27:19Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9085,
+   "lat": 59.8389,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }

@@ -1,6 +1,51 @@
 {
- "updated": "2027-01-01T10:55:10Z",
+ "updated": "2027-01-01T11:26:29Z",
  "items": [
+  {
+   "id": "6402bbce2a37",
+   "lang": "bg",
+   "title": "101 години Пилотска служба на пристанище Варна - Maritime.bg",
+   "titles": {
+    "bg": "101 години Пилотска служба на пристанище Варна - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QQ1dETjB2S3N2ZE9sdVZ4Mmk5RzVrYms2a2hGMmlHaXFQZGNxdlJXVFR2bjloWlJOOUNHQnhjWnJmajllZ0E?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2027-01-01T09:48:18Z",
+   "fetched": "2027-01-01T11:22:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "varna"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "9a0e4719d41e",
+   "lang": "en",
+   "title": "Changing Black Sea threats raise questions over future mine warfare capabilities",
+   "titles": {
+    "en": "Changing Black Sea threats raise questions over future mine warfare capabilities"
+   },
+   "summary": "Black Sea clearance teams are now encountering drones and debris alongside the mine threat. As navies introduce new mine warfare systems, are they equipping their forces for the wider range of hazards ...",
+   "url": "https://www.shephardmedia.com/news/naval-warfare/changing-black-sea-threats-raise-questions-future-mine-warfare/",
+   "source": "Shephard Media",
+   "published": "2027-01-01T03:15:00Z",
+   "fetched": "2027-01-01T11:22:21Z",
+   "image": "https://www.shephardmedia.com/media/cache/images/images/article/MCM_Black_Sea_Task_Group_NATO_Maritime_Command/2c0abd12e64fa0e9b5069f9caa6d995b.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HvwTSyLGbDJkN9peoj8ehg&pid=News",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "4f799bf2a698",
    "lang": "en",
@@ -7994,6 +8039,30 @@
    "img_checked": true
   },
   {
+   "id": "62561b9b9ba8",
+   "lang": "en",
+   "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
+   "titles": {
+    "en": "Germany might board uncooperative ships in Russian shadow fleet crackdown"
+   },
+   "summary": "Germany’s federal interior minister Alexander Dobrindt has not ruled out boarding vessels whose crews refuse to cooperate as part of ...",
+   "url": "https://shippingtelegraph.com/maritime-insurance-news/germany-might-board-uncooperative-ships-in-russian-shadow-fleet-crackdown/",
+   "source": "shippingtelegraph",
+   "published": "2026-12-20T18:01:00Z",
+   "fetched": "2027-01-01T11:22:21Z",
+   "image": "https://shippingtelegraph.com/wp-content/uploads/2026/12/EU-ATALANTA-DECEM-scaled-e1796223020895-1024x443.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UfTfEzEuyu-9vuAlryiE-w&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "5f09ef81c13e",
    "lang": "bg",
    "title": "Атаките в Черно море. И разликата между Румъния и България",
@@ -9863,30 +9932,6 @@
    "img_checked": true
   },
   {
-   "id": "c44acefa01f5",
-   "lang": "ro",
-   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
-   "titles": {
-    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
-   },
-   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
-   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
-   "source": "Libertatea",
-   "published": "2026-12-19T15:47:00Z",
-   "fetched": "2027-01-01T10:51:02Z",
-   "image": "https://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -10406,53 +10451,6 @@
      "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e6dd2b5d4ad7",
-   "lang": "bg",
-   "title": "site.btaРумъния, ЕС, Германия и Франция обвиниха Москва за атаките срещу три търговски кораба в ...",
-   "titles": {
-    "bg": "site.btaРумъния, ЕС, Германия и Франция обвиниха Москва за атаките срещу три търговски кораба в ..."
-   },
-   "summary": "Румънският президент Никушор Дан обвини Москва днес за атаката срещу три търговски кораба в Черно море – пореден случай на ескалация във войната между Русия и Украйна, предаде Франс прес.",
-   "url": "https://www.bta.bg/bg/news/world/1270939-rumaniya-es-germaniya-i-frantsiya-obviniha-moskva-za-atakite-sreshtu-tri-targo",
-   "source": "БТА",
-   "published": "2026-12-19T09:58:00Z",
-   "fetched": "2027-01-01T08:40:35Z",
-   "image": "https://www.bing.com/th?id=ONUT.t7HmSjaYotJM55LxLopI9Q&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.t7HmSjaYotJM55LxLopI9Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "23c70004dad4",
-   "lang": "ro",
-   "title": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”",
-   "titles": {
-    "ro": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”"
-   },
-   "summary": "Dan Neculăescu a mulțumit aliaților pentru mesajele de solidaritate și a cerut un răspuns colectiv la amenințările din Marea Neagră.",
-   "url": "https://evz.ro/dan-neculaescu-mesaj-catre-aliatii-nato-dupa-atacurile-din-marea-neagra-raspunsul-nostru-colectiv-este-esential.html",
-   "source": "Evenimentul Zilei",
-   "published": "2026-12-19T09:32:00Z",
-   "fetched": "2027-01-01T10:51:02Z",
-   "image": "https://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
