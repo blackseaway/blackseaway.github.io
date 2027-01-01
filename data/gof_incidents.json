@@ -5011,6 +5011,34 @@
    "lat": 59.8178,
    "detail": "no AIS for 348 min",
    "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-631010126-1798763497",
+   "type": "DARK_VESSEL",
+   "t": "2027-01-01T05:48:45Z",
+   "mmsi": "631010126",
+   "imo": "9247443",
+   "name": "SKIRON",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.047,
+   "lat": 59.7377,
+   "detail": "no AIS for 317 min",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-667001258-1798763503",
+   "type": "DARK_VESSEL",
+   "t": "2027-01-01T05:48:45Z",
+   "mmsi": "667001258",
+   "imo": "9283289",
+   "name": "JASKEL",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.2044,
+   "lat": 59.6077,
+   "detail": "no AIS for 317 min",
+   "alert": true
   }
  ]
 }
