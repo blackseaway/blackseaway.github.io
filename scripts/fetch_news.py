@@ -481,6 +481,11 @@ def translate_missing(items: list[dict], langs: list[str], per_run: int, per_run
         return 0
     # stories with pictures go to the featured block and sections, so translate them first;
     # core languages (EN/RO/BG) get their slots before the languages added later (FI/ET/LT)
+    # external headlines are only translated into the languages listed in config; RO and BG pages show
+    # headlines originally published in that language, and DeepL is kept for our own articles
+    only = (site_config().get("news") or {}).get("translate_headlines_to")
+    if only is not None:
+        langs = [l for l in langs if l in only]
     core = [l for l in langs if l in tr.core]
     extra = [l for l in langs if l not in tr.core]
     ranked = sorted(items, key=lambda i: (bool(i.get("image")), i["published"]), reverse=True)
