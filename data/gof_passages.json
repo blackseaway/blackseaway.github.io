@@ -7508,6 +7508,28 @@
    "name": "YURIY KUCHIEV",
    "score": 60,
    "tier": "red"
+  },
+  {
+   "t": "2027-01-01T00:31:40Z",
+   "dir": "in",
+   "mmsi": "273343810",
+   "imo": "9216482",
+   "name": "MIKHAIL LOMONOSOV",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-01T00:31:40Z",
+   "dir": "out",
+   "mmsi": "259936000",
+   "imo": "9401556",
+   "name": "STAV VIKING",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

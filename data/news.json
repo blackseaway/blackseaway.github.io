@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-31T18:45:13Z",
+ "updated": "2027-01-01T00:32:16Z",
  "items": [
+  {
+   "id": "6f56a87d6aeb",
+   "lang": "en",
+   "title": "Euronext wheat posts 24% yearly rise as Black Sea disruption boosts EU exports",
+   "titles": {
+    "en": "Euronext wheat posts 24% yearly rise as Black Sea disruption boosts EU exports"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDBoY1J0ODdrUld2eG9sQktDMG1yM0ttVl80X0JwbDA0QzRzM09SUk5ObUhHSjJQRzBkb0R2c0RhbTN2Z1FTQk9rSFoxSGF3ekQzQU5CN3hsYlc3RWp1aElUaEVORUl4UGJQZWVPUzBVcWVVSTVfd2xSUVdvdnNzdzdfLU9ITWRmWWlGRWFhY1MzLVc5MmtsVDZvM0dOUEtCOWNYbGYtRQ?oc=5",
+   "source": "Marine Link",
+   "published": "2026-12-31T18:49:31Z",
+   "fetched": "2027-01-01T00:28:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "86723def42fa",
+   "lang": "bg",
+   "title": "Петима души пострадаха при украинска атака срещу Рязан; Русия атакува кораб край Одеса и два моста в Запорожие",
+   "titles": {
+    "bg": "Петима души пострадаха при украинска атака срещу Рязан; Русия атакува кораб край Одеса и два моста в Запорожие"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QWkF4SzltU1VCMDY5RnVHZ3BWUzdmR2wzeE4wQ2htckM0R3hzV1liN2duNWdXemp6VHdNYnlRX0MySW1rYjZEVzAyLUUzRGtfbVJfU0NJeE8xajhQOWZydk15V2gteGs?oc=5",
+   "source": "БТА",
+   "published": "2026-12-31T14:59:30Z",
+   "fetched": "2027-01-01T00:28:25Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ba3608c61052",
+   "lang": "ro",
+   "title": "O „cârtiță” uriașă pentru metroul din Belgrad a ajuns în capitala Serbiei, după ce a plecat din portul Constanța",
+   "titles": {
+    "ro": "O „cârtiță” uriașă pentru metroul din Belgrad a ajuns în capitala Serbiei, după ce a plecat din portul Constanța",
+    "en": "A giant ‘mole’ for the Belgrade metro has arrived in the Serbian capital, having set off from the port of Constanța",
+    "bg": "Огромна „мишка“ за метрото в Белград пристигна в столицата на Сърбия, след като отплава от пристанището в Констанца"
+   },
+   "summary": "Belgradul mai are puțin și poate începe să sape la prima sa linie de metrou. Joi, în portul din capitala Serbiei a ajuns al doilea utilaj care va fora tunelurile, adus din portul Constanța, ...",
+   "url": "https://www.antena3.ro/actualitate/social/o-cartita-uriasa-pentru-metroul-din-belgrad-a-ajuns-in-capitala-serbiei-dupa-ce-a-plecat-din-portul-constanta-816683.html",
+   "source": "Antena 3 CNN",
+   "published": "2026-12-31T13:49:00Z",
+   "fetched": "2027-01-01T00:28:25Z",
+   "image": "https://www.antena3.ro/thumbs/amp/2026/12/31/o-cartita-uriasa-pentru-metroul-din-belgrad-a-ajuns-in-capitala-serbiei-dupa-ce-a-plecat-din-portul-constanta-1130912.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.j4oUIYPFib04W3o8IP5qPg&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "054f544ec8f5",
    "lang": "en",
@@ -50,7 +122,9 @@
    "lang": "ro",
    "title": "VIDEO.Portul Constanța, bilanț de final de an Protecția infrastructurii critice rămâne prioritară",
    "titles": {
-    "ro": "VIDEO.Portul Constanța, bilanț de final de an Protecția infrastructurii critice rămâne prioritară"
+    "ro": "VIDEO.Portul Constanța, bilanț de final de an Protecția infrastructurii critice rămâne prioritară",
+    "en": "VIDEO. Port of Constanța: end-of-year review – Protecting critical infrastructure remains a priority",
+    "bg": "ВИДЕО. Пристанище Констанца, обобщение в края на годината. Защитата на критичната инфраструктура остава приоритет"
    },
    "summary": "Compania Nationala Administratia Porturilor Maritime SA Constanta a transmis, printr-o postare pe retelele sociale, ca in 2026 a derulat investitii importante pentru consolidarea capacitatii de ...",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/video-portul-constanta-bilant-de-final-de-an-protectia-infrastructurii-critice-ramane-prioritara-966073.html",
@@ -74,7 +148,9 @@
    "lang": "ro",
    "title": "Portul Constanța investește în securitate: sisteme autonome de 68 de milioane de lei pentru protejarea infrastructurii critice",
    "titles": {
-    "ro": "Portul Constanța investește în securitate: sisteme autonome de 68 de milioane de lei pentru protejarea infrastructurii critice"
+    "ro": "Portul Constanța investește în securitate: sisteme autonome de 68 de milioane de lei pentru protejarea infrastructurii critice",
+    "en": "The Port of Constanța is investing in security: autonomous systems worth 68 million lei to protect critical infrastructure",
+    "bg": "Пристанището в Констанца инвестира в сигурността: автономни системи на стойност 68 милиона леи за защита на критичната инфраструктура"
    },
    "summary": "Administrația Porturilor Maritime Constanța a investit în 2026 în creșterea nivelului de securitate al portului și în protejarea infrastructurii critice, într-un context în care riscurile din zona Măr ...",
    "url": "https://adevarul.ro/economie/portul-constanta-investeste-in-securitate-sisteme-2583027.html",
@@ -124,7 +200,9 @@
    "lang": "ro",
    "title": "Romania and Turkey: Can NATO Defend the Black Sea?",
    "titles": {
-    "ro": "Romania and Turkey: Can NATO Defend the Black Sea?"
+    "ro": "Romania and Turkey: Can NATO Defend the Black Sea?",
+    "en": "Romania and Turkey: Can NATO Defend the Black Sea?",
+    "bg": "Румъния и Турция: Може ли НАТО да защити Черно море?"
    },
    "summary": "George Vișan, an advisor at the Romanian Diplomatic Institute, joins TVP World's Ashim Kumar to examine the growing security challenges in the Black Sea, where Russia's attacks on commercial shipping ...",
    "url": "https://tvpworld.com/97311276/black-sea-romania-and-turkey-under-pressure",
@@ -148,7 +226,9 @@
    "lang": "ro",
    "title": "Administrația Porturilor Maritime Constanța scoate la licitație serviciile de salubrizare pentru porturile Constanța și Mangalia. Contractul este estimat la aproape 16 ...",
    "titles": {
-    "ro": "Administrația Porturilor Maritime Constanța scoate la licitație serviciile de salubrizare pentru porturile Constanța și Mangalia. Contractul este estimat la aproape 16 ..."
+    "ro": "Administrația Porturilor Maritime Constanța scoate la licitație serviciile de salubrizare pentru porturile Constanța și Mangalia. Contractul este estimat la aproape 16 ...",
+    "en": "The Constanța Seaports Authority is putting out to tender waste management services for the ports of Constanța and Mangalia. The contract is estimated to be worth nearly 16 ...",
+    "bg": "Администрацията на морските пристанища в Констанца обявява търг за услугите по почистване на пристанищата в Констанца и Мангалия. Стойността на договора се оценява на близо 16 ..."
    },
    "summary": "Contractul sectorial de servicii vizează prestarea serviciului public de salubrizare pentru infrastructura administrată de Compania Națională „Administrația ...",
    "url": "https://ziarulamprenta.ro/economie/administratia-porturilor-maritime-constanta-scoate-la-licitatie-serviciile-de-salubrizare-pentru-porturile-constanta-si-mangalia-contractul-este-estimat-la-aproape-16-milioane-de-lei/615594/",
@@ -173,7 +253,9 @@
    "lang": "bg",
    "title": "България ще брани Черно море с нови бойни дронове",
    "titles": {
-    "bg": "България ще брани Черно море с нови бойни дронове"
+    "bg": "България ще брани Черно море с нови бойни дронове",
+    "en": "Bulgaria will defend the Black Sea with new combat drones",
+    "ro": "Bulgaria va apăra Marea Neagră cu noi drone de luptă"
    },
    "summary": "",
    "url": "https://news.bg/bulgaria/balgariya-shte-brani-cherno-more-s-novi-boyni-dronove.html",
@@ -194,7 +276,9 @@
    "lang": "ro",
    "title": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va ...",
    "titles": {
-    "ro": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va ..."
+    "ro": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va ...",
+    "en": "The Bulgarian authorities have unveiled the route of the future motorway between Varna and Burgas, part of the European corridor that will link the Black Sea to the Aegean Sea. The road will ...",
+    "bg": "Българските власти представиха трасето на бъдещата магистрала между Варна и Бургас, която е част от европейския коридор, свързващ Черно море с Егейско море. Пътят ще ..."
    },
    "summary": "Autoritățile bulgare au prezentat traseul viitoarei autostrăzi dintre Varna și Burgas, parte a coridorului european care va lega Marea Neagră de Marea Egee. Drumul va traversa Munții Balcani și va cup ...",
    "url": "https://adevarul.ro/stiri-externe/europa/autostrada-marii-negre-care-va-scurta-drumul-spre-2582192.html",
@@ -220,7 +304,9 @@
    "lang": "en",
    "title": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says",
    "titles": {
-    "en": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says"
+    "en": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says",
+    "ro": "Rusia oprește din activitate marile oțelării din Ucraina și blochează porturile din Odesa. Recesiunea economică din 2026 va fi probabil mai profundă decât se prevăzuse în octombrie, afirmă un centru de cercetare din Kiev",
+    "bg": "Русия спира производството на украинските стоманодобивни гиганти и блокира пристанищата в Одеса. Икономическият спад през 2026 г. вероятно ще бъде по-дълбок от прогнозираното през октомври, твърди аналитичен център в Киев"
    },
    "summary": "Odesa's ports moved 261,000 tons of cargo in the first half of December, against 3 million a year earlier, after Russian attacks drove ships away.",
    "url": "https://euromaidanpress.com/2026/12/30/russia-idles-ukraines-steel-giants-and-blockades-odesas-ports-2026-economic-slump-will-likely-be-deeper-than-forecast-in-october-kyiv-think-tank-says/",
@@ -292,7 +378,9 @@
    "lang": "en",
    "title": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
    "titles": {
-    "en": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute"
+    "en": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
+    "ro": "Petroliere sub pavilion rusesc transportă 43% din exporturile de petrol ale flotei fantomă – Institutul KSE",
+    "bg": "Танкерите под руски флаг превозват 43 % от износа на петрол от „сенчестия флот“ – Институт „КСЕ“"
    },
    "summary": "EU-designated tankers carried 61% of Russia’s seaborne oil in November; 460 of 625 designated ships loaded at Russian ports after designation. Russian insurance was identified for 75 shadow tankers; ...",
    "url": "https://finance.yahoo.com/energy/articles/russian-flagged-tankers-carry-43-180627377.html",
@@ -340,7 +428,9 @@
    "lang": "ro",
    "title": "Explosion in Romania: Stray Ukrainian naval drone detonates near Constanța oil terminal",
    "titles": {
-    "ro": "Explosion in Romania: Stray Ukrainian naval drone detonates near Constanța oil terminal"
+    "ro": "Explosion in Romania: Stray Ukrainian naval drone detonates near Constanța oil terminal",
+    "en": "Explosion in Romania: Stray Ukrainian naval drone detonates near the Constanța oil terminal",
+    "bg": "Експлозия в Румъния: Изгубен украински военноморски дрон експлодира в близост до нефтения терминал в Констанца"
    },
    "summary": "A stray Ukrainian naval drone, knocked off course by Russian jamming, exploded in Romania's Port of Constanța. No casualties were reported after a swift evacuation.",
    "url": "https://www.wionews.com/world/explosion-in-romania-stray-ukrainian-naval-drone-detonates-near-constan-a-oil-terminal-1780668559399",
@@ -367,7 +457,9 @@
    "lang": "en",
    "title": "Ukrainian FM points to Ankara's role in Black Sea security, peace talks",
    "titles": {
-    "en": "Ukrainian FM points to Ankara's role in Black Sea security, peace talks"
+    "en": "Ukrainian FM points to Ankara's role in Black Sea security, peace talks",
+    "ro": "Ministrul ucrainean de Externe subliniază rolul Ankarei în securitatea Mării Negre și în negocierile de pace",
+    "bg": "Украинският външен министър подчертава ролята на Анкара за сигурността в Черно море и мирните преговори"
    },
    "summary": "Ukraine considers Türkiye a key partner in restoring freedom of navigation in the Black Sea and counts on Ankara's continued support for efforts ...",
    "url": "https://www.dailysabah.com/politics/ukrainian-fm-points-to-ankaras-role-in-black-sea-security-peace-talks/news",
@@ -421,7 +513,9 @@
    "lang": "en",
    "title": "From Greece Frigates to the Lessons of the War in Ukraine : A NATO Admiral Explains the Stakes of Naval Modernization in the Black Sea ( Part II )",
    "titles": {
-    "en": "From Greece Frigates to the Lessons of the War in Ukraine : A NATO Admiral Explains the Stakes of Naval Modernization in the Black Sea ( Part II )"
+    "en": "From Greece Frigates to the Lessons of the War in Ukraine : A NATO Admiral Explains the Stakes of Naval Modernization in the Black Sea ( Part II )",
+    "ro": "De la fregatele grecești la lecțiile războiului din Ucraina: un amiral al NATO explică miza modernizării forțelor navale în Marea Neagră (Partea a II-a)",
+    "bg": "От гръцките фрегати до поуките от войната в Украйна: адмирал от НАТО обяснява залога на модернизацията на военноморските сили в Черно море (част II)"
    },
    "summary": "",
    "url": "https://www.stiripesurse.ro/from-greeces-frigates-to-the-lessons-of-the-war-in-ukraine-a-nato-admiral-explains-the-stakes-of-naval-modernization-in-the-black-sea-part-ii_3948055",
@@ -444,7 +538,9 @@
    "lang": "bg",
    "title": "СЪБИТИЯТА НА 2026: Черно море – нов фронт на войната между Русия и Украйна",
    "titles": {
-    "bg": "СЪБИТИЯТА НА 2026: Черно море – нов фронт на войната между Русия и Украйна"
+    "bg": "СЪБИТИЯТА НА 2026: Черно море – нов фронт на войната между Русия и Украйна",
+    "en": "EVENTS OF 2026: The Black Sea – a new front in the war between Russia and Ukraine",
+    "ro": "EVENIMENTELE DIN 2026: Marea Neagră – un nou front al războiului dintre Rusia și Ucraina"
    },
    "summary": "Атаките с дронове в изключителната ни икономическа зона в Черно море донесоха зловещия дъх на войната до бреговете ни. Показаха ни как може да бъде ...",
    "url": "https://bntnews.bg/news/sabitiyata-na-2026-cherno-more-%E2%80%93-nov-front-na-voinata-mezhdu-rusiya-i-ukraina-1428892news.html",
@@ -488,7 +584,9 @@
    "lang": "bg",
    "title": "Купуваме въоръжени дронове срещу заплахите в Черно море",
    "titles": {
-    "bg": "Купуваме въоръжени дронове срещу заплахите в Черно море"
+    "bg": "Купуваме въоръжени дронове срещу заплахите в Черно море",
+    "en": "We are purchasing armed drones to counter threats in the Black Sea",
+    "ro": "Achiziționăm drone înarmate pentru a face față amenințărilor din Marea Neagră"
    },
    "summary": "Военновъздушните сили ще придобият и шест противопожарни самолета амфибии, реши правителството. Двата проекта са на обща стойност близо 88 млн. евро ...",
    "url": "https://clubz.bg/183619",
@@ -557,7 +655,9 @@
    "lang": "bg",
    "title": "Нови дронове ще гарантират сигурността в Черно море",
    "titles": {
-    "bg": "Нови дронове ще гарантират сигурността в Черно море"
+    "bg": "Нови дронове ще гарантират сигурността в Черно море",
+    "en": "New drones will ensure security in the Black Sea",
+    "ro": "Noile drone vor asigura securitatea în Marea Neagră"
    },
    "summary": "Министерският съвет одобри Проект за инвестиционен разход \"Разузнаване и наблюдение на земни и морски цели, чрез използване на безпилотни летателни системи от среден и висок клас, с ударни възможности ...",
    "url": "https://www.varna24.bg/novini/Bylgaria/Novi-dronove-shte-garantirat-sigurnostta-v-Cherno-more-3079337",
@@ -580,7 +680,9 @@
    "lang": "ro",
    "title": "Radu Oprea: Rusia duce o bătălie împotriva economiei Ucrainei în Marea Neagră. De ce apele teritoriale românești au devenit o miză",
    "titles": {
-    "ro": "Radu Oprea: Rusia duce o bătălie împotriva economiei Ucrainei în Marea Neagră. De ce apele teritoriale românești au devenit o miză"
+    "ro": "Radu Oprea: Rusia duce o bătălie împotriva economiei Ucrainei în Marea Neagră. De ce apele teritoriale românești au devenit o miză",
+    "en": "Radu Oprea: Russia is waging a battle against Ukraine’s economy in the Black Sea. Why have Romanian territorial waters become a point of contention?",
+    "bg": "Раду Опреа: Русия води битка срещу украинската икономика в Черно море. Защо румънските териториални води се превърнаха в залог"
    },
    "summary": "Radu Oprea a explicat că România este direct implicată în gestionarea acestor amenințări, deoarece accesul către porturile ucrainene de pe Dunăre presupune traversarea unor zone din apele teritoriale ...",
    "url": "https://www.cotidianul.ro/radu-oprea-rusia-duce-o-batalie-impotriva-economiei-ucrainei-in-marea-neagra-de-ce-apele-teritoriale-romanesti-au-devenit-o-miza/",
@@ -604,7 +706,9 @@
    "lang": "bg",
    "title": "Правителството удължи срока за предпроектни проучвания по \"Кардеса\" в българските морски ...",
    "titles": {
-    "bg": "Правителството удължи срока за предпроектни проучвания по \"Кардеса\" в българските морски ..."
+    "bg": "Правителството удължи срока за предпроектни проучвания по \"Кардеса\" в българските морски ...",
+    "en": "The government has extended the deadline for preliminary studies on the ‘Kardesa’ project in Bulgarian waters ...",
+    "ro": "Guvernul a prelungit termenul pentru studiile preliminare privind proiectul „Kardesa” în apele teritoriale bulgare..."
    },
    "summary": "Министерският съвет удължи с една година, до 5 февруари 2028 г., срока за извършване на предпроектни проучвания в българските морски пространства в Черно море във връзка с проекта „Кардеса“ (Kardesa F ...",
    "url": "https://utroruse.com/article/1351172/",
@@ -650,7 +754,9 @@
    "lang": "bg",
    "title": "Изследванията на морските води не показват следи от ударите по кораби",
    "titles": {
-    "bg": "Изследванията на морските води не показват следи от ударите по кораби"
+    "bg": "Изследванията на морските води не показват следи от ударите по кораби",
+    "en": "Tests carried out on the seawater have revealed no traces of the ship strikes",
+    "ro": "Analizele apelor marine nu indică urme de lovituri asupra navelor"
    },
    "summary": "Новите проби на морски води на БДЧР не свързват категорично замърсяването с ударите по кораби в Черно море. Отчетени са превишения по азот и мед в три пункта.",
    "url": "https://www.maritime.bg/161778/",
@@ -721,7 +827,9 @@
    "lang": "ro",
    "title": "Retrospectivă 2026 Marea Neagră, punct strategic pentru NATO. Cum a arătat anul pentru Armata României la Constanța?",
    "titles": {
-    "ro": "Retrospectivă 2026 Marea Neagră, punct strategic pentru NATO. Cum a arătat anul pentru Armata României la Constanța?"
+    "ro": "Retrospectivă 2026 Marea Neagră, punct strategic pentru NATO. Cum a arătat anul pentru Armata României la Constanța?",
+    "en": "2026 in Review: The Black Sea, a strategic hub for NATO. How did the year go for the Romanian Armed Forces in Constanța?",
+    "bg": "Ретроспектива 2026: Черно море – стратегически пункт за НАТО. Как премина годината за румънската армия в Констанца?"
    },
    "summary": "Exercitii militare multinationale, o noua nava de lupta in dotarea Fortelor Navale Romane si investitii in protejarea infrastructurii portuare. In 2026, Constanta si litoralul romanesc au ramas in ...",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/retrospectiva-2026-marea-neagra-punct-strategic-pentru-nato-cum-a-aratat-anul-pentru-armata-romaniei-la-constanta-965760.html",
@@ -746,7 +854,9 @@
    "lang": "en",
    "title": "Another drone washes ashore on Türkiye Black Sea coast",
    "titles": {
-    "en": "Another drone washes ashore on Türkiye Black Sea coast"
+    "en": "Another drone washes ashore on Türkiye Black Sea coast",
+    "ro": "O altă dronă a eșuat pe țărmul Mării Negre din Turcia",
+    "bg": "Още един дрон изхвърли на брега на черноморското крайбрежие на Турция"
    },
    "summary": "",
    "url": "https://www.hurriyetdailynews.com/another-drone-washes-ashore-on-turkiyes-black-sea-coast-231129",
@@ -768,7 +878,9 @@
    "lang": "en",
    "title": "Steerprop to Power MSPiR Multi-Purpose SAR Vessel for Baltic Ops",
    "titles": {
-    "en": "Steerprop to Power MSPiR Multi-Purpose SAR Vessel for Baltic Ops"
+    "en": "Steerprop to Power MSPiR Multi-Purpose SAR Vessel for Baltic Ops",
+    "ro": "Steerprop va echipa cu sisteme de propulsie nava multifuncțională MSPiR dotată cu radar SAR pentru operațiuni în Marea Baltică",
+    "bg": "Steerprop ще осигури задвижването на многофункционалния кораб за SAR MSPiR за операции в Балтийско море"
    },
    "summary": "Steerprop has secured a contract with Remontowa Shipbuilding to deliver an azimuth propulsion package for a new Polish SAR vessel designed for year-round Baltic Sea operations. The ice-class ship is ...",
    "url": "https://oceannews.com/news/milestones/steerprop-to-power-mspir-multi-purpose-sar-vessel-for-baltic-ops/",
@@ -792,7 +904,9 @@
    "lang": "ro",
    "title": "MApN avertizează asupra riscurilor de securitate la Marea Neagră | AUDIO",
    "titles": {
-    "ro": "MApN avertizează asupra riscurilor de securitate la Marea Neagră | AUDIO"
+    "ro": "MApN avertizează asupra riscurilor de securitate la Marea Neagră | AUDIO",
+    "en": "Ministry of National Defence warns of security risks in the Black Sea | AUDIO",
+    "bg": "Министерството на отбраната предупреждава за рискове за сигурността в Черно море | АУДИО"
    },
    "summary": "Intensificarea acțiunilor militare în regiunea Mării Negre crește riscurile de securitate, avertizează Ministerul Apărării. Armata monitorizează situația și este pregătită să răspundă defensiv oricăro ...",
    "url": "https://www.europafm.ro/mapn-avertizeaza-asupra-riscurilor-de-securitate-la-marea-neagra/",
@@ -838,7 +952,9 @@
    "lang": "en",
    "title": "'Safety Of Seafarers Must Be Guaranteed': India Raises Alarm Over Attacks On Ships In Gulf, Black Sea",
    "titles": {
-    "en": "'Safety Of Seafarers Must Be Guaranteed': India Raises Alarm Over Attacks On Ships In Gulf, Black Sea"
+    "en": "'Safety Of Seafarers Must Be Guaranteed': India Raises Alarm Over Attacks On Ships In Gulf, Black Sea",
+    "ro": "„Siguranța marinarilor trebuie garantată”: India trage un semnal de alarmă cu privire la atacurile asupra navelor din Golful Persic și din Marea Neagră",
+    "bg": "„Безопасността на моряците трябва да бъде гарантирана“: Индия бие тревога заради нападенията над кораби в Персийския залив и Черно море"
    },
    "summary": "India has expressed deep concern over attacks on commercial vessels and seafarers in the Gulf and Black Sea regions, saying several Indian seafarers have lost their lives. The Ministry of External ...",
    "url": "https://www.timesnownews.com/india/safety-of-seafarers-must-be-guaranteed-india-raises-alarm-over-attacks-on-ships-in-gulf-black-sea-article-156737980",
@@ -862,7 +978,9 @@
    "lang": "bg",
    "title": "Нови удари в Черно море: Русия атакува товарни кораби край Одеса",
    "titles": {
-    "bg": "Нови удари в Черно море: Русия атакува товарни кораби край Одеса"
+    "bg": "Нови удари в Черно море: Русия атакува товарни кораби край Одеса",
+    "en": "New attacks in the Black Sea: Russia attacks cargo ships off Odessa",
+    "ro": "Noi atacuri în Marea Neagră: Rusia atacă nave de marfă în largul Odessei"
    },
    "summary": "Руското министерство на отбраната твърди, че сред поразените цели има плавателен съд, превозващ товари с военно предназначение Русия е нанесла удар по кораб в акваторията на Черно море край ...",
    "url": "https://novinata.bg/sveta/novi-udari-v-cherno-more-rusiq-atakuva-tovarni-korabi-kray-odesa/",
@@ -887,7 +1005,9 @@
    "lang": "ro",
    "title": "DCNews › Stiri › Internațional › Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de ...",
    "titles": {
-    "ro": "DCNews › Stiri › Internațional › Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de ..."
+    "ro": "DCNews › Stiri › Internațional › Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de ...",
+    "en": "DCNews › News › International › Trade between Romania and Italy and the risks in the Black Sea. Roberto Musneci: People haven’t realised! Aid for Ukraine, a drop in the ocean...",
+    "bg": "DCNews › Новини › Международни › Търговията между Румъния и Италия и рисковете в Черно море. Роберто Муснечи: Хората не осъзнават това! Помощта за Украйна – едно кафе от..."
    },
    "summary": "Roberto Musneci vorbește despre impactul războiului din Ucraina asupra schimburilor comerciale România–Italia, riscurile de securitate din Marea Neagră și ajutorul acordat Ucrainei.",
    "url": "https://www.dcnews.ro/comertul-romania-italia-riscurile-marea-neagra-roberto_1105698.html",
@@ -9624,6 +9744,30 @@
    "img_checked": true
   },
   {
+   "id": "c44acefa01f5",
+   "lang": "ro",
+   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
+   "titles": {
+    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
+   },
+   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
+   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
+   "source": "Libertatea",
+   "published": "2026-12-19T15:47:00Z",
+   "fetched": "2027-01-01T00:28:25Z",
+   "image": "https://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -9927,6 +10071,35 @@
    "img_checked": true
   },
   {
+   "id": "f65640c59615",
+   "lang": "en",
+   "title": "Black Sea Drone Attack: 2 Indian Seafarers Safe After Panama-Flagged Tanker Abandoned",
+   "titles": {
+    "en": "Black Sea Drone Attack: 2 Indian Seafarers Safe After Panama-Flagged Tanker Abandoned"
+   },
+   "summary": "Two Indian seafarers were safely evacuated to Romania after a Panama-flagged tanker was hit in a drone attack in the Black Sea. The government is closely monitoring the situation.",
+   "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888",
+   "source": "ABP News",
+   "published": "2026-12-19T14:01:00Z",
+   "fetched": "2027-01-01T00:28:25Z",
+   "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/10/30/a322cb9a96596b2d6a3ed145c6af0ed51793382447554708_original.jpg?impolicy=abp_cdn&imwidth=1200",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.tI3pLRX941ulK-29hd0y2Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Greater Kashmir",
+     "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "4ea8c7dcfdf7",
    "lang": "ro",
    "title": "Propunerea lui Macron pentru Trump după incidentele din Marea Neagră",
@@ -10064,119 +10237,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTDlLcTZkQnZYb0dHcWktNkNjeGRBQnYtcDZ4R0hBNUJWQUR5X29lcXJUbDVPdnBJSFdXclhMdF9RSHlaSno2aTZzM1pDMzhlTEtyNWtUbXloOTc3czBfUXBKcl9ONFpUUWRENjQ5SXJMeVV0RW1CS2FwSWNwcGwxM2YzV0FMNWxqU2tMaWRqUDhIZzFQYkpPV3NlUXZ2N2pDYkpjdnp3Nkk0TmMyTVc4QTBUcDczY050T056bnl6TTdFZlplaU5MODNlOU96a0NIaXRRNWN3cDEwQ1lTemV1blZrRnQxR3BZV2dJMExGNVktdVhrbF9QZGI3ejNIblNtaml1RnVJT01nYkV4OGhKcURrYktBb0hUNUJBWFFkOGprU3pCN3ZhQUd4RUlhemJEMDgzQU1NLWJJVEk?oc=5"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "2ed0839c550c",
-   "lang": "en",
-   "title": "The Free Sailors' Union announces 32 ships damaged in the Black Sea and 50 sailors dead or missing in 2026",
-   "titles": {
-    "en": "The Free Sailors' Union announces 32 ships damaged in the Black Sea and 50 sailors dead or missing in 2026"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3pxSTVQUGV3Y0JjTWNmc21EX0p2WGlnR1MyYUs5UUg1Q240STBWRThhVWhLS19CZkJVN3prR1ExVTZIUWRiRng1anBwT1ltS19qcDNxakpqcGhpY0tRQnVuTFU4SjdKQTFIU1dwMjNFNVJIYS1NNFBTS3AzVWZOc0hESGhjTDBaWmUxcWlrSnFwdVdsWS1KYUJ4MzA3UjQ5R0Nqd3Nwbw?oc=5",
-   "source": "Informat.ro",
-   "published": "2026-12-19T13:35:12Z",
-   "fetched": "2026-12-19T19:41:12Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "5d603a459f9c",
-   "lang": "ro",
-   "title": "Câte atacuri cu drone au fost în Marea Neagră și câți marinari au murit, potrivit statisticilor oficiale",
-   "titles": {
-    "ro": "Câte atacuri cu drone au fost în Marea Neagră și câți marinari au murit, potrivit statisticilor oficiale"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMWd4OW5nRFBsUEpBZHVWYWdfdzNuTVZ0b2Vya0tJeWtnUWVJbVAwVnlYVWtUMGttclRvbXZNdURWRW5RcmhaU1QyMUF5RWNOZGNWMFZ1Vzdqb2lfZFRuZGpOTE1oZDkzR2UwTVZGUkxEQXBZanZvYzdzTVVQb2hTV0F5SlJvTVRlX3BMZDNhaWNRa0Y2YjZkbFduNUNUUGQwaEZsM0ZRaVpYY3dINTNtQ3AzclltYzFqTEw2MjJ5LWk2MnBDY18yWFJfSUptQnpqR21jQlMyOHhPbVdQRGI0TmFGZ2NTem8yLUxZRmtkbHd5UlhuMzRUWFY1Y1R1UGlKeFVIMHFFVHVaUGUxYUlld0Y1N3BZNWZYMlBjYnFzaTNMRm9rd2Njb3VR?oc=5",
-   "source": "Libertatea",
-   "published": "2026-12-19T13:31:46Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a69529198db5",
-   "lang": "ro",
-   "title": "Peste 30 de nave, avariate după atacurile cu drone din Marea Neagră într-un singur an. Șapte incidente, în apele teritoriale românești",
-   "titles": {
-    "ro": "Peste 30 de nave, avariate după atacurile cu drone din Marea Neagră într-un singur an. Șapte incidente, în apele teritoriale românești"
-   },
-   "summary": "32 de nave au fost avariate în acest an în urma atacurilor cu drone din Marea Neagră, potrivit News.ro, care citează Sindicatul Liber al Navigatorilor (SLN). Dintre incidente, 19 s-au produs în zona economică exclusivă sau în zona contiguă a României, iar șapte au avut loc chiar în apele…",
-   "url": "https://www.digi24.ro/stiri/actualitate/evenimente/peste-30-de-nave-avariate-dupa-atacurile-cu-drone-din-marea-neagra-intr-un-singur-an-sapte-incidente-in-apele-teritoriale-romanesti-4087633",
-   "source": "Digi24",
-   "published": "2026-12-19T12:56:02Z",
-   "fetched": "2026-12-19T13:03:33Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjIl/MkYwNyUyRjA0JTJGMTUzOTUyMl8xNTM5/NTIyX05hdmUtVWNyYWluYS5qcGcmaGFz/aD0wNGRhZjk1MmJmOTgzOGY4MDM5MGFmNzI5MWY3MDk0OQ==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Spotmedia.ro",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOTZrcWJDY0RLeko0UkhFdG8wazJ1ZFc2Z0VKZHhRN2FzM3VLcDY2dG53cUdXT2N2T3JBRzQ3VEVCV3RWWTM4YWpuUkcxUlp2d2t1NGFoTDh0T1FNN3RsUmNqQ3NJSXR0NXhsYWNCSnJJNThueDgwSV9aZTVRQ2EzWFZ3OS1fZjEyMDE0YTc5S21PX1pFMzRmYmxLMm56RFNyRVVPcE1RM0g3OVNkREhWNXQyYXRQN1B5bGREbUlJbTBVRlotLVVEMkxaZG15QThTeTBJQWJFY3N4RWplTFBKTWxsam12YzBPb0RLSXlfdGFhUVdsSF9HN1p5dHdPTG9lbWdsc2pjOTRKc0M3R2k4?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "b92de2333d01",
-   "lang": "bg",
-   "title": "НАТО застава зад Румъния, без да потвърди руската отговорност в Черно море",
-   "titles": {
-    "bg": "НАТО застава зад Румъния, без да потвърди руската отговорност в Черно море"
-   },
-   "summary": "НАТО обеща подкрепа за Румъния след атаките срещу кораби в Черно море, но не потвърди оценката на Букурещ за руската отговорност.",
-   "url": "https://paragraf.bg/nato-zastava-zad-rumaniya-bez-da-potvardi-ruskata-otgovornost-v-cherno-more/",
-   "source": "paragraf",
-   "published": "2026-12-19T12:48:00Z",
-   "fetched": "2026-12-20T09:41:59Z",
-   "image": "https://paragraf.bg/wp-content/uploads/socialmark-images/1797756510189528.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.99C5UeNqEvNWOsq1Qt56vw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9054fb505df8",
-   "lang": "bg",
-   "title": "МВнР на Румъния за ударените кораби в Черно море: Нова безотговорна ескалация",
-   "titles": {
-    "bg": "МВнР на Румъния за ударените кораби в Черно море: Нова безотговорна ескалация"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMk1TWmZZLUYwdEFnMlU4dkJkWUFjcmpZS1k0NVlrRHZIZ2dBNlRFRmF5V1puRXJOc0d4R2FUeGx2LXdBTWNTd0V3TXhiSE9LMEx2UW5IcWQtYk9fTm1TS0s5OXVDdGpJQkRjNVlHaG10Unpwc0NVWkU1anNoMTZvQ2JoRGRSUGtlN3Q1R1hZVF95dEhSUTV2czZ2S3dkc0JrZjhxQVFxWDM1QVluUkYyV1BGVjJRaXBlWEdjM2tfUzk4SnpUc3AtRlo3cFY5OVk?oc=5",
-   "source": "ФОКУС",
-   "published": "2026-12-19T12:38:54Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]
