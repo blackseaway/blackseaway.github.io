@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:16:37Z",
+ "updated": "2027-01-01T14:27:51Z",
  "items": [
   {
    "id": "387d6c09ebc7",
@@ -86,7 +86,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Новини СЕГА",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanQ2NExFTDZlLTFYdV8tVWNhS3hXZmNwWkx6dGltQ09aQjFkV0pRM3FZWEVUMjZpRVltVEtoaXM1MnJHV2pYaHZrR2tuOEtOd2xqQkxzY3hPNVdFNzlqdG40eUw4NmNjakIwbll1RVRwUFBuTC12YUpKOHhMd0RxSGl0MVJLYW42UjJYdWp3VXpUZnVCOW02bHFpNmwteUk0ZkhneDlGNDdfeVA1bDQzUEZjc3lMSU5X?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
