@@ -7610,6 +7610,19 @@
    "name": "LUCKY BELLA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-01T08:16:22Z",
+   "dir": "out",
+   "mmsi": "636021603",
+   "imo": "9250945",
+   "name": "TURKAN SAYLAN",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

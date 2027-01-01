@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:05:30Z",
+ "updated": "2027-01-01T08:16:47Z",
  "items": [
   {
    "id": "40d06c9b4934",
@@ -27,6 +27,32 @@
    "img_checked": true
   },
   {
+   "id": "ba9044225621",
+   "lang": "en",
+   "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+   "titles": {
+    "en": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+    "ro": "Portul Novorossiysk acordă proprietarului un an întreg pentru a repune pe linia de plutire cargoul eșuat",
+    "bg": "Пристанището в Новоросийск дава на собственика една цяла година, за да извади от пясъка заседналия товарен кораб"
+   },
+   "summary": "",
+   "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
+   "source": "maritime-executive.com",
+   "published": "2026-12-31T21:30:00Z",
+   "fetched": "2027-01-01T08:12:34Z",
+   "image": "https://maritime-executive.com/media/images/article/1798749174_6b36bbf65ed93.png",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "novorossiysk"
+   ],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "6f56a87d6aeb",
    "lang": "en",
    "title": "Euronext wheat posts 24% yearly rise as Black Sea disruption boosts EU exports",
@@ -43,6 +69,29 @@
    "topics": [
     "policy",
     "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "8e5cfd26b79e",
+   "lang": "en",
+   "title": "Subsea7 Secures Another Year of Offshore Work at Black Sea Gas Field",
+   "titles": {
+    "en": "Subsea7 Secures Another Year of Offshore Work at Black Sea Gas Field",
+    "ro": "Subsea7 își asigură încă un an de lucrări offshore la zăcământul de gaze din Marea Neagră",
+    "bg": "Subsea7 си осигурява още една година работа в открито море на газовото находище в Черно море"
+   },
+   "summary": "",
+   "url": "https://www.oedigital.com/news/545426-subsea7-secures-another-year-of-offshore-work-at-black-sea-gas-field",
+   "source": "oedigital.com",
+   "published": "2026-12-31T15:30:00Z",
+   "fetched": "2027-01-01T08:12:34Z",
+   "image": "https://images.oedigital.com/images/maritime/w800/credit-subsea7-175912.jpg",
+   "fallback_image": "",
+   "topics": [
+    "energy"
    ],
    "places": [],
    "also": [],
@@ -3265,7 +3314,9 @@
    "lang": "ro",
    "title": "Misiune de salvare pe mare, în ziua de Crăciun. Un marinar de pe o navă aflată în largul Constanței a fost preluat de salvatori",
    "titles": {
-    "ro": "Misiune de salvare pe mare, în ziua de Crăciun. Un marinar de pe o navă aflată în largul Constanței a fost preluat de salvatori"
+    "ro": "Misiune de salvare pe mare, în ziua de Crăciun. Un marinar de pe o navă aflată în largul Constanței a fost preluat de salvatori",
+    "en": "A sea rescue operation on Christmas Day. A sailor from a ship off the coast of Constanța was rescued by the emergency services",
+    "bg": "Спасителна операция в морето на Коледа. Моряк от кораб, намиращ се в открито море край Констанца, беше спасен от спасителите"
    },
    "summary": "Misiune de salvare pe mare, de Crăciun, în Portul Constanța. Un membru al echipajului unei nave comerciale a fost preluat și dus la SMURD.",
    "url": "https://www.realitatea.net/stiri/social/misiune-de-salvare-pe-mare-in-ziua-de-craciun-un-marinar-de-pe-o-nava-aflata-in-largul-constantei-a-fost-preluat-de-salvatori-9iad6f",
@@ -3378,7 +3429,9 @@
    "lang": "en",
    "title": "How Big Is Russia’s Shadow Fleet?",
    "titles": {
-    "en": "How Big Is Russia’s Shadow Fleet?"
+    "en": "How Big Is Russia’s Shadow Fleet?",
+    "ro": "Cât de mare este flota ascunsă a Rusiei?",
+    "bg": "Колко голям е „сенчестият флот“ на Русия?"
    },
    "summary": "Russia's shadow fleet has over 700 aging tankers, the UK says, and the EU has listed over 735. How it works, who polices it, and what Europe does next.",
    "url": "https://thedefensepost.com/2026/12/25/how-big-is-russias-shadow-fleet/",
@@ -3494,7 +3547,9 @@
    "lang": "en",
    "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
    "titles": {
-    "en": "'There is no doubt': Romania blames Russia over Black Sea drone strikes"
+    "en": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+    "ro": "„Nu există nicio îndoială”: România acuză Rusia de atacurile cu drone din Marea Neagră",
+    "bg": "„Няма никакво съмнение“: Румъния обвинява Русия за ударите с дронове в Черно море"
    },
    "summary": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and ...",
    "url": "https://www.yahoo.com/news/world/articles/captain-missing-drones-strike-three-085102369.html",
@@ -4873,7 +4928,9 @@
    "lang": "bg",
    "title": "Румънският президент: Дроновете, ударили търговски кораби в Черно море вчера, са руски",
    "titles": {
-    "bg": "Румънският президент: Дроновете, ударили търговски кораби в Черно море вчера, са руски"
+    "bg": "Румънският президент: Дроновете, ударили търговски кораби в Черно море вчера, са руски",
+    "en": "The Romanian President: The drones that struck merchant ships in the Black Sea yesterday were Russian",
+    "ro": "Președintele României: Dronele care au lovit ieri nave comerciale în Marea Neagră sunt rusești"
    },
    "summary": "Румънският президент Никушор Дан заяви днес, че дроновете, ударили търговски кораби в Черно море вчера, са руски, предаде Аджерпрес, цитирана от БТА.",
    "url": "https://budnaera.com/2026m/2026-12/26-12-23-680c5.html",
@@ -4897,7 +4954,9 @@
    "lang": "bg",
    "title": "Русия обяви, че е поразила 3 кораба в Черно море",
    "titles": {
-    "bg": "Русия обяви, че е поразила 3 кораба в Черно море"
+    "bg": "Русия обяви, че е поразила 3 кораба в Черно море",
+    "en": "Russia has announced that it has struck three ships in the Black Sea",
+    "ro": "Rusia a anunțat că a lovit trei nave în Marea Neagră"
    },
    "summary": "Руските въоръжени сили са нанесли удари по три плавателни съда в Черно море, за които Москва твърди, че са превозвали военни товари за украинската армия. Това съобщи руското Министерство на отбраната ...",
    "url": "https://budnaera.com/2026m/2026-12/26-12-23-e0048.html",
@@ -4941,7 +5000,9 @@
    "lang": "ro",
    "title": "FOTO. Sistemele autonome Triton intră în acvatoriul Portului Constanța Patru drone maritime de generație nouă, operaționalizate în scop defensiv!",
    "titles": {
-    "ro": "FOTO. Sistemele autonome Triton intră în acvatoriul Portului Constanța Patru drone maritime de generație nouă, operaționalizate în scop defensiv!"
+    "ro": "FOTO. Sistemele autonome Triton intră în acvatoriul Portului Constanța Patru drone maritime de generație nouă, operaționalizate în scop defensiv!",
+    "en": "PHOTO. Triton autonomous systems enter the waters of the Port of Constanța. Four new-generation maritime drones, deployed for defensive purposes!",
+    "bg": "СНИМКА. Автономните системи „Тритон“ навлизат във водите на пристанището в Констанца. Четири морски дрона от ново поколение, пуснати в експлоатация с отбранителна цел!"
    },
    "summary": "Echipamente autonome si specializate de tip Triton vor fi introduse la apa si operationalizate in perioada imediat urmatoare in acvatoriul Portului Constanta, a anuntat miercuri, 23 decembrie 2026, ..",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/foto-sistemele-autonome-triton-intra-in-acvatoriul-portului-constanta-patru-drone-maritime-de-generatie-noua-operationalizate-in-scop-defensiv-965160.html",
@@ -5048,7 +5109,9 @@
    "lang": "ro",
    "title": "UE caută sprijinul Chinei pentru relansarea navigației comerciale în Marea Neagră",
    "titles": {
-    "ro": "UE caută sprijinul Chinei pentru relansarea navigației comerciale în Marea Neagră"
+    "ro": "UE caută sprijinul Chinei pentru relansarea navigației comerciale în Marea Neagră",
+    "en": "The EU is seeking China’s support to revive commercial shipping in the Black Sea",
+    "bg": "ЕС търси подкрепата на Китай за възобновяването на търговското корабоплаване в Черно море"
    },
    "summary": "Uniunea Europeană și China au discutat despre modalități de protejare a navigației comerciale în Marea Neagră, în contextul în care atacurile asupra navelor civile au perturbat grav comerțul regional, ...",
    "url": "https://ziare.com/razboi-ucraina/uniunea-europeana-china-marea-neagra-atcuri-rusia-2055201",
@@ -5544,7 +5607,9 @@
    "lang": "bg",
    "title": "Дронове в морето, рекорд на кея: войната не прогони корабите от Варна и Бургас",
    "titles": {
-    "bg": "Дронове в морето, рекорд на кея: войната не прогони корабите от Варна и Бургас"
+    "bg": "Дронове в морето, рекорд на кея: войната не прогони корабите от Варна и Бургас",
+    "en": "Drones at sea, a record at the quay: the war has not driven the ships away from Varna and Burgas",
+    "ro": "Dronele de pe mare, un record pe chei: războiul nu a alungat navele din Varna și Burgas"
    },
    "summary": "Златин Съръстов, гл. ас. в катедра \"Финанси\", УНСС На 18 декември дронове удариха три търговски кораба край Сулина, на шест мили от румънския бряг. Капитанът на един от тях беше обявен за изчезнал, а ...",
    "url": "https://www.topnovini.com/story/2962206378",
@@ -5576,7 +5641,9 @@
    "lang": "ro",
    "title": "Majorarea tarifelor de transport pe Marea Neagră scumpește prețul cărbunelui importat de Moldova",
    "titles": {
-    "ro": "Majorarea tarifelor de transport pe Marea Neagră scumpește prețul cărbunelui importat de Moldova"
+    "ro": "Majorarea tarifelor de transport pe Marea Neagră scumpește prețul cărbunelui importat de Moldova",
+    "en": "The rise in Black Sea freight rates is driving up the price of coal imported by Moldova",
+    "bg": "Повишаването на транспортните тарифи по Черно море води до поскъпване на вноса на въглища в Молдова"
    },
    "summary": "Prețul cărbunelui pe piața din Republica Moldova a crescut din cauza cererii externe ridicate și a majorării costurilor de transport și asigurare ...",
    "url": "https://ipn.md/majorarea-tarifelor-de-transport-pe-marea-neagra-scumpeste-pretul-carbunelui-importat-de-moldova/",
@@ -5599,7 +5666,9 @@
    "lang": "en",
    "title": "EU prolongs Russia sanctions and steps up pressure on oil shipping, LNG & energy networks with 74 vessels on shadow fleet blacklist",
    "titles": {
-    "en": "EU prolongs Russia sanctions and steps up pressure on oil shipping, LNG & energy networks with 74 vessels on shadow fleet blacklist"
+    "en": "EU prolongs Russia sanctions and steps up pressure on oil shipping, LNG & energy networks with 74 vessels on shadow fleet blacklist",
+    "ro": "UE prelungește sancțiunile împotriva Rusiei și intensifică presiunea asupra transporturilor de petrol, a GNL și a rețelelor energetice, cu 74 de nave incluse pe lista neagră a flotei fantomă",
+    "bg": "ЕС удължава санкциите срещу Русия и засилва натиска върху превоза на петрол, втечнения природен газ и енергийните мрежи, като включва 74 кораба в черния списък на „сенчестия флот“"
    },
    "summary": "EU’s 22nd sanctions package tightens maritime and energy sanctions on Russia, with new shipping, LNG, and energy infrastructure restrictions.",
    "url": "https://www.offshore-energy.biz/2026/12/22/eu-prolongs-russia-sanctions-and-steps-up-pressure-on-oil-shipping-lng-and-energy-networks-with-74-vessels-on-shadow-fleet-blacklist",
@@ -5623,7 +5692,9 @@
    "lang": "bg",
    "title": "Турция започва ракетни изпитания в Черно море край границата с България",
    "titles": {
-    "bg": "Турция започва ракетни изпитания в Черно море край границата с България"
+    "bg": "Турция започва ракетни изпитания в Черно море край границата с България",
+    "en": "Turkey begins missile tests in the Black Sea near the border with Bulgaria",
+    "ro": "Turcia începe testele cu rachete în Marea Neagră, în apropierea frontierei cu Bulgaria"
    },
    "summary": "На 23, 24 и от 27 до 29 декември ограниченията за корабоплаването и въздушния трафик ще обхванат зона с дължина около 700 км ...",
    "url": "https://bgvoice.com/turciia-zapochva-raketni-izpitaniia-v-cherno-more-krai-granicata-s-bulgariia",
@@ -5650,7 +5721,9 @@
    "lang": "ro",
    "title": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident",
    "titles": {
-    "ro": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident"
+    "ro": "NATO întărește scutul defensiv al României. Marea Neagră devine unul dintre cele mai periculoase puncte de confruntare dintre Rusia și Occident",
+    "en": "NATO is strengthening Romania’s defence shield. The Black Sea is becoming one of the most dangerous flashpoints between Russia and the West",
+    "bg": "НАТО укрепва отбранителния щит на Румъния. Черно море се превръща в една от най-опасните точки на конфронтация между Русия и Запада"
    },
    "summary": "Intensificarea atacurilor rusești asupra navelor comerciale din Marea Neagră determină accelerarea măsurilor de apărare a flancului estic al NATO. România primește noi sisteme de combatere a dronelor, ...",
    "url": "https://www.ziuaveche.ro/top-secret/armata-2/nato-intareste-scutul-defensiv-al-romaniei-marea-neagra-devine-unul-dintre-cele-mai-periculoase-puncte-de-confruntare-dintre-rusia-si-occident-354830.html/",
@@ -5674,7 +5747,9 @@
    "lang": "bg",
    "title": "ЕС съобщи за китайска готовност да съдейства за корабоплаването в Черно море",
    "titles": {
-    "bg": "ЕС съобщи за китайска готовност да съдейства за корабоплаването в Черно море"
+    "bg": "ЕС съобщи за китайска готовност да съдейства за корабоплаването в Черно море",
+    "en": "The EU has announced that China is prepared to assist with shipping in the Black Sea",
+    "ro": "UE a anunțat că China este dispusă să contribuie la asigurarea navigației în Marea Neagră"
    },
    "summary": "Кая Калас съобщи след разговор с Ван И, че Пекин е готов да съдейства за свободното корабоплаване в Черно море.",
    "url": "https://paragraf.bg/es-saobshti-za-kitajska-gotovnost-da-sadejstva-za-koraboplavaneto-v-cherno-more/",
@@ -5718,7 +5793,9 @@
    "lang": "en",
    "title": "China Offers Assistance to Protect Shipping in the Black Sea",
    "titles": {
-    "en": "China Offers Assistance to Protect Shipping in the Black Sea"
+    "en": "China Offers Assistance to Protect Shipping in the Black Sea",
+    "ro": "China oferă asistență pentru protejarea navigației în Marea Neagră",
+    "bg": "Китай предлага помощ за защита на корабоплаването в Черно море"
    },
    "summary": "Beijing will work with the EU and international partners amid a series of attacks on commercial vessels, Kaja Kallas said ...",
    "url": "https://fakti.bg/en/world/1114032-china-offers-assistance-to-protect-shipping-in-the-black-sea",
@@ -5747,7 +5824,9 @@
    "lang": "bg",
    "title": "Китай предложи помощ за защитата на корабоплаването в Черно море",
    "titles": {
-    "bg": "Китай предложи помощ за защитата на корабоплаването в Черно море"
+    "bg": "Китай предложи помощ за защитата на корабоплаването в Черно море",
+    "en": "China has offered assistance to safeguard shipping in the Black Sea",
+    "ro": "China a oferit sprijin pentru asigurarea siguranței navigației în Marea Neagră"
    },
    "summary": "По думите на Калас Пекин е готов да има конструктивна роля за продоволствената сигурност и за стабилността на промишлените вериги за доставки. Тя определи разговора като конструктивен и подчерта, че ...",
    "url": "https://fakti.bg/world/1114032-kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more",
@@ -5769,7 +5848,9 @@
    "lang": "bg",
    "title": "ЕС търси помощ от Китай за прекратяване на руските атаки в Черно море",
    "titles": {
-    "bg": "ЕС търси помощ от Китай за прекратяване на руските атаки в Черно море"
+    "bg": "ЕС търси помощ от Китай за прекратяване на руските атаки в Черно море",
+    "en": "The EU is seeking China’s help to put an end to Russian attacks in the Black Sea",
+    "ro": "UE solicită ajutorul Chinei pentru a pune capăt atacurilor rusești în Marea Neagră"
    },
    "summary": "Брюксел се опитва да привлече икономически партньори на Москва в усилията за възстановяване на свободното корабоплаване ...",
    "url": "https://bgvoice.com/es-tursi-pomosht-ot-kitai-za-prekratiavane-na-ruskite-ataki-v-cherno-more",
@@ -5791,7 +5872,9 @@
    "lang": "ro",
    "title": "Cum este protejată infrastructura energetică din Marea Neagră: anunțul ministrului Energiei, Cristian Bușoi, despre riscul unui atac",
    "titles": {
-    "ro": "Cum este protejată infrastructura energetică din Marea Neagră: anunțul ministrului Energiei, Cristian Bușoi, despre riscul unui atac"
+    "ro": "Cum este protejată infrastructura energetică din Marea Neagră: anunțul ministrului Energiei, Cristian Bușoi, despre riscul unui atac",
+    "en": "How the energy infrastructure in the Black Sea is protected: a statement by the Minister for Energy, Cristian Bușoi, on the risk of an attack",
+    "bg": "Как се защитава енергийната инфраструктура в Черно море: изявлението на министъра на енергетиката Кристиан Бушой относно риска от атака"
    },
    "summary": "România dispune de mijloacele necesare pentru a respinge posibile atacuri îndreptate împotriva infrastructurii sale energetice din Marea Neagră, a dat asigurări ministrul Energiei, Cristian Bușoi, sub ...",
    "url": "https://jurnalul.ro/stiri/observator/protectie-infrastructura-energetica-marea-neagra-cristian-busoi-neptun-deep-1052875.html",
@@ -5837,7 +5920,9 @@
    "lang": "ro",
    "title": "Ministrul Bușoi susține că România are capacitatea de a contracara atacurile asupra infrastructurii energetice din Marea Neagră",
    "titles": {
-    "ro": "Ministrul Bușoi susține că România are capacitatea de a contracara atacurile asupra infrastructurii energetice din Marea Neagră"
+    "ro": "Ministrul Bușoi susține că România are capacitatea de a contracara atacurile asupra infrastructurii energetice din Marea Neagră",
+    "en": "Minister Bușoi maintains that Romania has the capacity to counter attacks on energy infrastructure in the Black Sea",
+    "bg": "Министър Бушой твърди, че Румъния разполага с капацитет да противодейства на атаките срещу енергийната инфраструктура в Черно море"
    },
    "summary": "Ministrul Energiei, Cristian Bușoi, susține că România are capacitatea de a răspunde unor eventuale atacuri asupra infrastructurii energetice din Marea ...",
    "url": "https://www.g4media.ro/ministrul-busoi-sustine-ca-romania-are-capacitatea-de-a-contracara-atacurile-asupra-infrastructurii-energetice-din-marea-neagra.html",
@@ -5860,7 +5945,9 @@
    "lang": "en",
    "title": "India proposes Black Sea shipping safety steps for grain shipments",
    "titles": {
-    "en": "India proposes Black Sea shipping safety steps for grain shipments"
+    "en": "India proposes Black Sea shipping safety steps for grain shipments",
+    "ro": "India propune măsuri de siguranță maritimă pe Marea Neagră pentru transporturile de cereale",
+    "bg": "Индия предлага мерки за безопасност на корабоплаването в Черно море при превоза на зърно"
    },
    "summary": "India has presented proposals to Russia and Ukraine to protect commercial shipping, ensure safe grain exports via the Black Sea, and prevent strikes on energy infrastructure.",
    "url": "https://www.newsbytesapp.com/news/world/india-proposes-black-sea-shipping-safety-steps-for-grain-shipments/tldr",
@@ -5916,7 +6003,9 @@
    "lang": "bg",
    "title": "Преместват танкера „Кайрос“ от нос Колокита до безопасно място в Бургаския залив",
    "titles": {
-    "bg": "Преместват танкера „Кайрос“ от нос Колокита до безопасно място в Бургаския залив"
+    "bg": "Преместват танкера „Кайрос“ от нос Колокита до безопасно място в Бургаския залив",
+    "en": "The tanker ‘Kairos’ is being moved from Cape Kolokita to a safe location in Burgas Bay",
+    "ro": "Tankerul „Kairos” este mutat de la Capul Kolokita într-un loc sigur din Golful Burgas"
    },
    "summary": "Изпълнителна агенция „Морска администрация“ откри процедура за осигуряване на технически средства, плавателни съдове, оборудване и персонал за преместванет... Прочетете цялата новина тук на Vesti.bg ...",
    "url": "https://www.vesti.bg/bulgaria/premestvat-tankera-kajros-ot-nos-kolokita-do-bezopasno-miasto-v-burgaskiia-zaliv-6279850",
@@ -5940,7 +6029,9 @@
    "lang": "ro",
    "title": "Black Sea: Romania takes a stand",
    "titles": {
-    "ro": "Black Sea: Romania takes a stand"
+    "ro": "Black Sea: Romania takes a stand",
+    "en": "Black Sea: Romania takes a stand",
+    "bg": "Черно море: Румъния заема позиция"
    },
    "summary": "After three more drone attacks on civilian vessels off the Romanian coast, Romania's President Nicușor Dan has described the incidents as an 'undeniable act of Russian aggression against merchant ...",
    "url": "https://www.eurotopics.net/en/369122/black-sea-romania-takes-a-stand",
@@ -5964,7 +6055,9 @@
    "lang": "en",
    "title": "Kallas discussed issue of shipping in Black Sea with Chinese Foreign Minister",
    "titles": {
-    "en": "Kallas discussed issue of shipping in Black Sea with Chinese Foreign Minister"
+    "en": "Kallas discussed issue of shipping in Black Sea with Chinese Foreign Minister",
+    "ro": "Kallas a discutat cu ministrul chinez de externe despre problema transportului maritim în Marea Neagră",
+    "bg": "Калас обсъди с китайския министър на външните работи въпроса за корабоплаването в Черно море"
    },
    "summary": "The head of European diplomacy, Kaja Kallas, held talks with Chinese Foreign Minister Wang Yi regarding the safety of navigation in the Black Sea, which was ...",
    "url": "https://ukranews.com/en/news/1195630-callas-discussed-the-issue-of-shipping-in-the-black-sea-with-the-chinese-foreign-minister",
@@ -5991,7 +6084,9 @@
    "lang": "en",
    "title": "India shares proposals with Russia, Ukraine to protect Black Sea shipping, energy infrastructure",
    "titles": {
-    "en": "India shares proposals with Russia, Ukraine to protect Black Sea shipping, energy infrastructure"
+    "en": "India shares proposals with Russia, Ukraine to protect Black Sea shipping, energy infrastructure",
+    "ro": "India prezintă propuneri Rusiei și Ucrainei pentru protejarea transportului maritim și a infrastructurii energetice din Marea Neagră",
+    "bg": "Индия споделя предложения с Русия и Украйна за защита на корабоплаването в Черно море и енергийната инфраструктура"
    },
    "summary": "The Centre said 325 Indians had joined the Russian military so far, of whom 140 were released after India's intervention, while 122 remain with the force. It also confirmed that 63 had died ...",
    "url": "https://www.telegraphindia.com/india/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-energy-infrastructure/cid/2195655",
@@ -10282,58 +10377,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "ff50b8ad36e5",
-   "lang": "ro",
-   "title": "Presa italiană. Atacul cu drone de lângă Sulina, în prim-planul relatărilor despre războiul din Ucraina",
-   "titles": {
-    "ro": "Presa italiană. Atacul cu drone de lângă Sulina, în prim-planul relatărilor despre războiul din Ucraina"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeS1TdVgzc3l2MHhLWmI0OFFhLTZWQmIza2E5ajZucVE0RDVNR3BaSGUtbWZzS1NzcnFVeUtvNTZLRFlSWmdNa0JVdVFFX2dOc2kyVHBuTVhJdmhrU0VDMWNVMlg0VlpteUY5d016YnM3U29MbDlkRWlsdGRnQWtpS2k0Y2dlWEdtN0dyMjNaSjFUU08yaTZUWmZVNlFHNTg2NjdISjlPT1M5VUMwbVBGMXNySm1jcjA1WElvdVUzRkZOOXIzeG5fZEk4ZmlrUzBDLVhrWmtqU2pGZ9IB3wFBVV95cUxNalZRelJXdVlLZ21QRzlNUkhMSDV6RTR4TFlxbWdYZ0J0TWgzRHFjRnVoUnNYLVlhMUVBRnNQQkk5UVNPNVlVQmpKNGswY2VBYzNpWmg0bEk5cGlTR2ZUZnY4dUtWUlBVQ0dqYlhjSnBYVmRrcVhCNTN5V2pEVG1PNDd3eTZLMkVEcmY2ajdRWk5lc3pUaVF3Smk0WE5xUkFORExtMXdBcWg1V0FUQVpxWkRrbWJyTlhjTHZwRGJ2aFpLZXdpSHlBT1dZUVBYQURIT2I0dXJYb3pjRUlMdnJB?oc=5",
-   "source": "Mediafax",
-   "published": "2026-12-19T13:36:21Z",
-   "fetched": "2026-12-19T13:45:29Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [
-    {
-     "source": "Stiripesurse",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTDlLcTZkQnZYb0dHcWktNkNjeGRBQnYtcDZ4R0hBNUJWQUR5X29lcXJUbDVPdnBJSFdXclhMdF9RSHlaSno2aTZzM1pDMzhlTEtyNWtUbXloOTc3czBfUXBKcl9ONFpUUWRENjQ5SXJMeVV0RW1CS2FwSWNwcGwxM2YzV0FMNWxqU2tMaWRqUDhIZzFQYkpPV3NlUXZ2N2pDYkpjdnp3Nkk0TmMyTVc4QTBUcDczY050T056bnl6TTdFZlplaU5MODNlOU96a0NIaXRRNWN3cDEwQ1lTemV1blZrRnQxR3BZV2dJMExGNVktdVhrbF9QZGI3ejNIblNtaml1RnVJT01nYkV4OGhKcURrYktBb0hUNUJBWFFkOGprU3pCN3ZhQUd4RUlhemJEMDgzQU1NLWJJVEk?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "c962310900e0",
-   "lang": "ro",
-   "title": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos",
-   "titles": {
-    "ro": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos"
-   },
-   "summary": "Am discutat cu viceprim-ministrul și ministrul apărării din Regatul Țărilor de Jos, Dilan Yeșilgöz-Zegerius despre situația de securitate la Marea Neagră ...",
-   "url": "https://www.dcnews.ro/nave-atacate-drone-marea-neagra-radu-oprea-discutie_1103933.html",
-   "source": "DCNews",
-   "published": "2026-12-19T11:03:00Z",
-   "fetched": "2027-01-01T05:43:39Z",
-   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/19/nave-atacate-drone-marea-neagra-radu-oprea-discutie-5478974.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.QVINqqi7lTS1A1wvAY3I1Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]
