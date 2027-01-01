@@ -3,7 +3,7 @@ title: "The EU ban on Russian LNG begins with a Yamal cargo off Morocco, on a sh
 date: 2027-01-01
 summary: "The Georgiy Brusilov was expected to bring one of the last Russian cargoes to Europe. Instead it went on to Morocco, where it approached an empty tanker. Both ships fly EU flags and are managed from Greece. EU rules leave room for such trade with third countries until at least July."
 author: Black Sea Way newsroom
-image: assets/uploads/2027-01-01-yamal-lng-brusilov-map.jpg
+image: assets/uploads/2027-01-01-yamal-lng-route-map.jpg
 kind: news
 pin_until: 2027-01-03
 draft: false
