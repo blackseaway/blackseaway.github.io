@@ -34,9 +34,17 @@ Competența de a **opri avarierea** ține de ceea ce face nava. În descrierile 
 
 În decembrie, Garda de Frontieră a declarat pentru Black Sea Way că neregulile privind pavilionul scad, deoarece tot mai multe nave ale flotei fantomă sunt înmatriculate de Rusia. Am scris atunci că proiectul este [o lege utilă pentru o problemă care se micșorează](/ro/articles/finland-right-of-visit-russian-flag.html).
 
+## Alarma din decembrie: petrolierul Vozrozhdeniye
+
+La începutul lunii decembrie, un marinar a avertizat Finlanda că membri ai echipajului unui petrolier din flota fantomă plănuiau să târască ancora peste infrastructura submarină din Golful Finlandei. Finlanda și-a alertat aliații din NATO și alte state de la Marea Baltică, iar petrolierul a fost supravegheat prin golf, prin Marea Baltică și prin strâmtorile daneze până în Atlantic, [a relatat Foreign Policy](https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/). Revista nu a numit nava.
+
+O sursă a declarat pentru Black Sea Way că este vorba despre petrolierul sub pavilion rusesc Vozrozhdeniye (IMO 9377779). Nu am putut confirma independent această informație; [materialul nostru despre Vozrozhdeniye](/ro/articles/finland-cable-warning-tanker-vozrozhdeniye.html) arată ce se potrivește și ce nu. Nava a părăsit golful la 5 decembrie, potrivit monitorizării noastre. Analiști care lucrează cu surse deschise au scris că o fregată daneză a stat în apropierea ei timp de două zile, la ieșirea din Marea Baltică ([auonsson](https://bsky.app/profile/auonsson.bsky.social/post/3n46kaoq4dk2m)), și au identificat fregata drept Niels Juel ([Johan West](https://bsky.app/profile/johanwest.eurosky.social/post/3n46icxhog22w)).
+
+Cazul arată ce schimbă noua lege și ce nu. Un petrolier înregistrat valabil în Rusia nu ar putea fi inspectat pe motiv că nu are naționalitate. Dacă însă echipajul său ar începe să avarieze un cablu în zona economică a Finlandei sau ar fi pe punctul de a o face, Garda de Frontieră ar avea acum o competență explicită de a interveni.
+
 ## De ce acum
 
-La începutul lunii decembrie, un marinar a avertizat Finlanda că echipajul unui petrolier sub pavilion rusesc plănuia să își târască ancora peste infrastructura submarină din Golful Finlandei. Nava a fost supravegheată și nu au fost raportate avarii ([articolul nostru](/ro/articles/two-undersea-cable-alarms-faroe-finland-shadow-fleet-tankers.html)). La 31 decembrie 2025, cabluri submarine de telecomunicații din golf au fost avariate, potrivit instanței, de ancora navei de marfă Fitburg, iar forțele finlandeze au coborât pe ea din elicoptere. În noiembrie 2026, Tribunalul Districtual Helsinki i-a condamnat la închisoare pe căpitan și pe șeful de echipaj pentru sabotaj în formă agravată ([Yle](https://yle.fi/a/74-20255306)). Aceștia au negat acuzațiile și au făcut apel ([Yle](https://yle.fi/a/74-20261094)).
+La 31 decembrie 2025, cabluri submarine de telecomunicații din golf au fost avariate, potrivit instanței, de ancora navei de marfă Fitburg, iar forțele finlandeze au coborât pe ea din elicoptere. În noiembrie 2026, Tribunalul Districtual Helsinki i-a condamnat la închisoare pe căpitan și pe șeful de echipaj pentru sabotaj în formă agravată ([Yle](https://yle.fi/a/74-20255306)). Aceștia au negat acuzațiile și au făcut apel ([Yle](https://yle.fi/a/74-20261094)).
 
 ## Ce a observat Suedia
 
