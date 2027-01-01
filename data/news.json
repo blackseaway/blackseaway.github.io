@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:26:29Z",
+ "updated": "2027-01-01T13:11:27Z",
  "items": [
   {
    "id": "6402bbce2a37",
@@ -256,7 +256,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "europesays",
+     "url": "https://www.europesays.com/3482791/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -8039,30 +8044,6 @@
    "img_checked": true
   },
   {
-   "id": "62561b9b9ba8",
-   "lang": "en",
-   "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
-   "titles": {
-    "en": "Germany might board uncooperative ships in Russian shadow fleet crackdown"
-   },
-   "summary": "Germany’s federal interior minister Alexander Dobrindt has not ruled out boarding vessels whose crews refuse to cooperate as part of ...",
-   "url": "https://shippingtelegraph.com/maritime-insurance-news/germany-might-board-uncooperative-ships-in-russian-shadow-fleet-crackdown/",
-   "source": "shippingtelegraph",
-   "published": "2026-12-20T18:01:00Z",
-   "fetched": "2027-01-01T11:22:21Z",
-   "image": "https://shippingtelegraph.com/wp-content/uploads/2026/12/EU-ATALANTA-DECEM-scaled-e1796223020895-1024x443.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UfTfEzEuyu-9vuAlryiE-w&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "5f09ef81c13e",
    "lang": "bg",
    "title": "Атаките в Черно море. И разликата между Румъния и България",
@@ -9927,6 +9908,30 @@
    "places": [
     "burgas"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c44acefa01f5",
+   "lang": "ro",
+   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
+   "titles": {
+    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
+   },
+   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
+   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
+   "source": "Libertatea",
+   "published": "2026-12-19T15:47:00Z",
+   "fetched": "2027-01-01T13:07:47Z",
+   "image": "https://images.libertatea.ro/1/7Dmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YjQ4M2NmMDZhZWNlOTZkZWU1ZTZkODEwMmQwNTEwNy5qcGeRkwXNBLDNAqPeAAGhMQQ",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
