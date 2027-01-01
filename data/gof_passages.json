@@ -7672,6 +7672,41 @@
    "name": "DEVBULK DORUK",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-01T16:43:30Z",
+   "dir": "in",
+   "mmsi": "273128320",
+   "imo": "9437983",
+   "name": "TSITRIN",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-01T16:43:33Z",
+   "dir": "out",
+   "mmsi": "636024262",
+   "imo": "9428346",
+   "name": "AFOVOS",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-01T16:43:35Z",
+   "dir": "out",
+   "mmsi": "314115000",
+   "imo": "9276597",
+   "name": "LUNA PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

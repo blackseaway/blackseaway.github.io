@@ -5123,6 +5123,34 @@
    "lat": 59.8389,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273278840-20819",
+   "type": "COURSE_RU",
+   "t": "2027-01-01T16:43:44Z",
+   "mmsi": "273278840",
+   "imo": "9306627",
+   "name": "PROGRESS",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.5889,
+   "lat": 59.9843,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273128320-1798821810",
+   "type": "ENTRY_RED",
+   "t": "2027-01-01T16:43:44Z",
+   "mmsi": "273128320",
+   "imo": "9437983",
+   "name": "TSITRIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8347,
+   "lat": 59.6248,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
   }
  ]
 }
