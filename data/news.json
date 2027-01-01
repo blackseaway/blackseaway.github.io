@@ -1,6 +1,51 @@
 {
- "updated": "2027-01-01T08:44:35Z",
+ "updated": "2027-01-01T10:55:10Z",
  "items": [
+  {
+   "id": "4f799bf2a698",
+   "lang": "en",
+   "title": "Turkey prepares to host meeting of four countries’ naval commanders on Black Sea security",
+   "titles": {
+    "en": "Turkey prepares to host meeting of four countries’ naval commanders on Black Sea security"
+   },
+   "summary": "A meeting of the naval commanders of Ukraine, Turkey, Bulgaria and Romania is scheduled to take place in Istanbul on January 7, 2027. Representatives of the four countries will discuss coordinating ...",
+   "url": "https://glavnoe.in.ua/en/news-en/turkey-prepares-to-host-meeting-of-four-countries-naval-commanders-on-black-sea-security",
+   "source": "Glavnoe in Ukraine",
+   "published": "2027-01-01T02:14:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://img.glavnoe.in.ua/uploads/2027/01/01095832/owxu5o-fb55037bf5b30123f0e9b7f37f403636.avif",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "a9d2460c68a8",
+   "lang": "en",
+   "title": "Ukraine, Türkiye, Romania and Bulgaria to hold meeting on Black Sea security",
+   "titles": {
+    "en": "Ukraine, Türkiye, Romania and Bulgaria to hold meeting on Black Sea security"
+   },
+   "summary": "Naval commanders from Ukraine, Türkiye, Romania and Bulgaria will meet in Istanbul on 7 January to coordinate Black Sea security amid Russian drone attacks.",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-t-rkiye-romania-bulgaria-080600879.html",
+   "source": "Yahoo",
+   "published": "2027-01-01T00:07:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1054dcd27d8492cc3051c24bba7119bc2a1c3891d75d1fd239c35b0f968fbb2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2F57bcffa4b08a8ef9f8fb9c43dd5474e8.jpg",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "40d06c9b4934",
    "lang": "en",
@@ -143,6 +188,29 @@
    "places": [
     "constanta"
    ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "ae95b599c8af",
+   "lang": "en",
+   "title": "Turkey reported on security talks in the Black Sea",
+   "titles": {
+    "en": "Turkey reported on security talks in the Black Sea"
+   },
+   "summary": "The commanders of the naval forces of Turkey, Ukraine, Bulgaria, and Romania will meet in Istanbul on January 7. They will discuss security in the Black Sea.",
+   "url": "https://intent.press/en/news/war/2027/turkey-reported-on-security-talks-in-the-black-sea/",
+   "source": "Intent",
+   "published": "2026-12-31T13:00:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://cdn.intent.press/cache/0e/ac/0eac0c63358da4ab48b6184c4eaa4a9b.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hpQfFTQ-Ztly-qLHm4-o2Q&pid=News",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -6621,32 +6689,6 @@
    "img_checked": true
   },
   {
-   "id": "afe79bb5f23b",
-   "lang": "en",
-   "title": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
-   "titles": {
-    "en": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
-    "ro": "NATO desfășoară sisteme de combatere a dronelor în România, în urma atacurilor asupra navelor din Marea Neagră",
-    "bg": "НАТО разполага системи за противодействие на дронове в Румъния след атаки срещу кораби в Черно море"
-   },
-   "summary": "Allies have deployed counter-UAS capabilities to Romania to deter Russian aggression in the Black Sea region. NATO member states have reinforced Romania’s counter-UAS capabilities amid Russian attacks ...",
-   "url": "https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/",
-   "source": "militarnyi",
-   "published": "2026-12-21T14:04:00Z",
-   "fetched": "2026-12-22T10:05:57Z",
-   "image": "https://s.militarnyi.com/EmWw8dnN2easHW0L/i/1200x630/p/a/ab/69c3489a7f82e9e811fc6a71ae0e8aba.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.2oYRZfbjgkUX8hpAFGA_vQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "5b7559ca03bd",
    "lang": "en",
    "title": "Black Sea: Three vessels struck by drones leaving one captain missing",
@@ -7769,6 +7811,14 @@
     {
      "source": "Филтър",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVkwT0ZqUlMxTVkwcEZSNUpWcUpsUTdVNjJubkYyaklBUzE2b1hGSG9WNVd3STFQUjRXM1BjOVBWVlRHZXNJRFJHU2xjWE5mQllBa0Z0eU5jSDlrTXplbDcxbjFkZjBWV3Z5UmMxNC1sOGgydVpTeE1Pd1ZUZ2VjaGNsTDQyZGNZRHptSnFDd1hqcllSNGhjd1NhVGt3WFVmdTFmYktuczdISDA?oc=5"
+    },
+    {
+     "source": "militarnyi",
+     "url": "https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/"
+    },
+    {
+     "source": "FROGNEWS",
+     "url": "https://frognews.bg/politika/nato-razpolaga-dronove-prehvashtachi-rumaniia-sled-zasilvane-atakite-cherno-more.html"
     }
    ],
    "img_tried": true,
@@ -7941,30 +7991,6 @@
     "danube"
    ],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "62561b9b9ba8",
-   "lang": "en",
-   "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
-   "titles": {
-    "en": "Germany might board uncooperative ships in Russian shadow fleet crackdown"
-   },
-   "summary": "Germany’s federal interior minister Alexander Dobrindt has not ruled out boarding vessels whose crews refuse to cooperate as part of ...",
-   "url": "https://shippingtelegraph.com/maritime-insurance-news/germany-might-board-uncooperative-ships-in-russian-shadow-fleet-crackdown/",
-   "source": "shippingtelegraph",
-   "published": "2026-12-20T18:01:00Z",
-   "fetched": "2026-12-25T13:03:19Z",
-   "image": "https://shippingtelegraph.com/wp-content/uploads/2026/12/EU-ATALANTA-DECEM-scaled-e1796223020895-1024x443.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.UfTfEzEuyu-9vuAlryiE-w&pid=News",
-   "topics": [
-    "policy",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {
@@ -8165,29 +8191,6 @@
     "policy",
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e66e89c334f1",
-   "lang": "bg",
-   "title": "Атаките в Черно море заплашват доставките на олио за Индия",
-   "titles": {
-    "bg": "Атаките в Черно море заплашват доставките на олио за Индия",
-    "en": "Attacks in the Black Sea are threatening oil supplies to India"
-   },
-   "summary": "Индия зависи от Русия и Украйна за повече от три четвърти от вноса си на слънчогледово масло. Прекъсванията вече свиха доставките и повишиха цените на жълтия грах ...",
-   "url": "https://fakti.bg/biznes/1113448-atakite-v-cherno-more-zaplashvat-dostavkite-na-olio-za-india",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-20T13:50:00Z",
-   "fetched": "2026-12-21T10:05:13Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/c59/atakite-v-cherno-more-zaplashvat-dostavkite-na-olio-za-india-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.25FzLSvWSkCJVRcbr2NnSg&pid=News",
-   "topics": [
-    "prices"
    ],
    "places": [],
    "also": [],
@@ -8464,6 +8467,10 @@
     {
      "source": "The Financial Express",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5"
+    },
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/biznes/1113448-atakite-v-cherno-more-zaplashvat-dostavkite-na-olio-za-india"
     }
    ],
    "img_checked": true
@@ -9856,6 +9863,30 @@
    "img_checked": true
   },
   {
+   "id": "c44acefa01f5",
+   "lang": "ro",
+   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
+   "titles": {
+    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
+   },
+   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
+   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
+   "source": "Libertatea",
+   "published": "2026-12-19T15:47:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -10303,6 +10334,30 @@
    "img_checked": true
   },
   {
+   "id": "ddc8a21d16ea",
+   "lang": "ro",
+   "title": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”",
+   "titles": {
+    "ro": "BBC are în deschidere situația din România și atacurile cu drone din Marea Neagră: „Cea mai mortală rută maritimă din lume”"
+   },
+   "summary": "BBC, una dintre cele mai mari instituții media din lume, acordă o atenție majoră crizei de securitate din regiune, relatând sub titlul „România acuză Rusia de atacarea a trei nave comerciale în apele ...",
+   "url": "https://www.libertatea.ro/stiri/bbc-deschidere-situatia-romania-atacuri-drone-marea-neagra-dckrdg1",
+   "source": "Libertatea",
+   "published": "2026-12-19T12:21:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://images.libertatea.ro/1/nBQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83M2NmNThlNDE1YmQ1YzQwODEyN2FjYzYxODJjODNhNS5wbmeRkwXNBLDNAqPeAAGhMQQ",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.dBf5x0_oDBBfgYLG9_0qUg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "c962310900e0",
    "lang": "ro",
    "title": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos",
@@ -10379,72 +10434,22 @@
    "img_checked": true
   },
   {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "id": "23c70004dad4",
+   "lang": "ro",
+   "title": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”",
    "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+    "ro": "Dan Neculăescu, mesaj către aliații NATO după atacurile din Marea Neagră: „Răspunsul nostru colectiv este esenţial”"
    },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2027-01-01T08:31:53Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "summary": "Dan Neculăescu a mulțumit aliaților pentru mesajele de solidaritate și a cerut un răspuns colectiv la amenințările din Marea Neagră.",
+   "url": "https://evz.ro/dan-neculaescu-mesaj-catre-aliatii-nato-dupa-atacurile-din-marea-neagra-raspunsul-nostru-colectiv-este-esential.html",
+   "source": "Evenimentul Zilei",
+   "published": "2026-12-19T09:32:00Z",
+   "fetched": "2027-01-01T10:51:02Z",
+   "image": "https://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.W5Vb6A6_kMfdnFDcfZBkRQ&pid=News",
    "topics": [
     "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e6e5c42eeb4c",
-   "lang": "en",
-   "title": "The Truce Doesn't Reach the Water: Will Black Sea-Danube Grain Risk Premia Survive 24-26 December?",
-   "titles": {
-    "en": "The Truce Doesn't Reach the Water: Will Black Sea-Danube Grain Risk Premia Survive 24-26 December?"
-   },
-   "summary": "Russia's 24-26 December ceasefire is unlikely to lower the Black Sea-Danube grain premium, lacking monitoring, enforcement, or insurer recognition.",
-   "url": "https://www.ainvest.com/news/the-truce-does-not-reach-the-water-will-black-sea-danube-grain-risk-premia-survive-24-26-december-2612/",
-   "source": "ainvest",
-   "published": "2026-12-19T08:32:00Z",
-   "fetched": "2027-01-01T08:40:35Z",
-   "image": "https://cdn.ainvest.com/news/visual/visual_components/img_cfa2127162da80e8-9720e031cff2.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT._iL6AEh3Bmz6UdcKyCjYfw&pid=News",
-   "topics": [
-    "insurance",
-    "grain"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e8a0200d200e",
-   "lang": "bg",
-   "title": "Румънският президент: Руски дронове са атакували трите търговски кораба в Черно море",
-   "titles": {
-    "bg": "Румънският президент: Руски дронове са атакували трите търговски кораба в Черно море"
-   },
-   "summary": "Руски дронове стоят зад нападенията срещу трите търговски кораба в румънските териториални води на Черно море. Това заяви румънският президент Никушор Дан на брифинг в Министерството на вътрешните ...",
-   "url": "https://nova.bg/news/view/2026/12/19/563511/%D1%80%D1%83%D0%BC%D1%8A%D0%BD%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82-%D1%80%D1%83%D1%81%D0%BA%D0%B8-%D0%B4%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B5-%D1%81%D0%B0-%D0%B0%D1%82%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D0%B8-%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8-%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BC%D0%BE%D1%80%D0%B5/",
-   "source": "Нова телевизия",
-   "published": "2026-12-19T07:25:00Z",
-   "fetched": "2027-01-01T08:40:35Z",
-   "image": "https://nstatic.nova.bg/public/pics/nova/article/980x551_1791381593.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.qqjo-c1PTG9S9ZMvTlwP9g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
+    "attacks"
    ],
    "places": [],
    "also": [],

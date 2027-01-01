@@ -5053,6 +5053,62 @@
    "lat": 59.7867,
    "detail": "crossing the Helsinki – Tallinn ferry corridor",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-373638000-1798800902",
+   "type": "ENTRY_RED",
+   "t": "2027-01-01T10:56:00Z",
+   "mmsi": "373638000",
+   "imo": "9282912",
+   "name": "AFRAMAX RIVIERA",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7585,
+   "lat": 60.2099,
+   "detail": "entered the Gulf",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-373638000-20819",
+   "type": "COURSE_RU",
+   "t": "2027-01-01T10:56:00Z",
+   "mmsi": "373638000",
+   "imo": "9282912",
+   "name": "AFRAMAX RIVIERA",
+   "score": 60,
+   "tier": "red",
+   "lon": 28.7585,
+   "lat": 60.2099,
+   "detail": "heading for Primorsk",
+   "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-314115000-41638",
+   "type": "FERRY_CORRIDOR",
+   "t": "2027-01-01T10:56:00Z",
+   "mmsi": "314115000",
+   "imo": "9276597",
+   "name": "LUNA PELAGOS",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9351,
+   "lat": 59.8521,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-352002351-20819",
+   "type": "COURSE_RU",
+   "t": "2027-01-01T10:56:00Z",
+   "mmsi": "352002351",
+   "imo": "9248447",
+   "name": "BIRUNI",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.1587,
+   "lat": 59.92,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

@@ -7645,6 +7645,33 @@
    "name": "SHEN MI",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-01T10:54:59Z",
+   "dir": "in",
+   "mmsi": "314001080",
+   "imo": "9292967",
+   "name": "AVELORA",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2027-01-01T10:55:02Z",
+   "dir": "in",
+   "mmsi": "373638000",
+   "imo": "9282912",
+   "name": "AFRAMAX RIVIERA",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-01T10:55:03Z",
+   "dir": "in",
+   "mmsi": "538012914",
+   "imo": "9606041",
+   "name": "DEVBULK DORUK",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }
