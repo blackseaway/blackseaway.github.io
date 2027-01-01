@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:16:47Z",
+ "updated": "2027-01-01T08:35:31Z",
  "items": [
   {
    "id": "40d06c9b4934",
@@ -4797,28 +4797,6 @@
    "img_checked": true
   },
   {
-   "id": "ed20590a3ae8",
-   "lang": "en",
-   "title": "Moldova coal prices rise nearly 30% amid Black Sea shipping risks",
-   "titles": {
-    "en": "Moldova coal prices rise nearly 30% amid Black Sea shipping risks"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS1wNDZXZlp6dkVyekJqNTFzUDdLZFNVbVpkbFU1eFl4SUVIY3hyNHB0UldBcDBtWlRlbmJVc0tuN2JJa3NzWndIRVY3VUg3Q2tBVnBHZzVXN3RCYTh6S3ZTMVB3clRzREdTZGMzUld4NEUxdGdEVmtTbjVGRl9VMURZUnYwVTRwS0d4ZktQUmc2bk5HZFk2ZFRGa3E?oc=5",
-   "source": "Radio Moldova",
-   "published": "2026-12-22T14:39:15Z",
-   "fetched": "2026-12-22T15:54:47Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping",
-    "prices"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
    "id": "4abb1c675609",
    "lang": "en",
    "title": "China Steps In: Beijing Ready to Help Reopen Black Sea Shipping After Russia Hits 20+ Merchant Ships",
@@ -5076,31 +5054,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2e8c48e6bdbb",
-   "lang": "en",
-   "title": "Drones at Sea, a Record at the Quayside: War Has Not Driven Ships Away from Varna and Burgas",
-   "titles": {
-    "en": "Drones at Sea, a Record at the Quayside: War Has Not Driven Ships Away from Varna and Burgas"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXFDTDNjUE1LcnkyeWk0MGVwYWdWX2tTczFTVWZScWxFYUxMd2k0TUF4ckVmVHJOZ0ZSZGE3OF9YeFlXQ3hMSjMxNVNsWEJZeDFObUFWeHlvLVU2ZHN0c1FrNjMtRnFfaWpVSkJEVk9leUJRZlY1MTZJSzhVaWpMbHlDVE5rUC1kNkFDM0s2QkJmN09wcTdlRlYwU0ViYTZqeUZDR0lfNlhSY0RpSGRDQVphOUI0WWVKcVB3cy1sSm5oRkE?oc=5",
-   "source": "Fakti.bg",
-   "published": "2026-12-22T13:10:00Z",
-   "fetched": "2026-12-22T14:04:27Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "varna",
-    "burgas"
-   ],
    "also": [],
    "img_checked": true
   },
@@ -5631,6 +5584,10 @@
     {
      "source": "Fakti.bg",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3BWUF9yS3R2bmtwSUM5TFdBRmhJbHZXbXoyQ2JUMGVjTG13c0RiZXQ0cEtocFVleGFmSTdWejhYTVhFTUhDbUdlcVhDMXRSUGJOT0xDLUNheEh5MElNSllrQllGek9lUnVMMFFPV3NQNXc3Y0thUmhYYkU4WGZrb1JBT3JyVDhXQ3ZVX1FXREpZanFtdjdRR1EwelpiQTVqN3pXbnNQV3lGeUN6?oc=5"
+    },
+    {
+     "source": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXFDTDNjUE1LcnkyeWk0MGVwYWdWX2tTczFTVWZScWxFYUxMd2k0TUF4ckVmVHJOZ0ZSZGE3OF9YeFlXQ3hMSjMxNVNsWEJZeDFObUFWeHlvLVU2ZHN0c1FrNjMtRnFfaWpVSkJEVk9leUJRZlY1MTZJSzhVaWpMbHlDVE5rUC1kNkFDM0s2QkJmN09wcTdlRlYwU0ViYTZqeUZDR0lfNlhSY0RpSGRDQVphOUI0WWVKcVB3cy1sSm5oRkE?oc=5"
     }
    ],
    "img_tried": true,
@@ -5657,7 +5614,12 @@
     "prices"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Radio Moldova",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS1wNDZXZlp6dkVyekJqNTFzUDdLZFNVbVpkbFU1eFl4SUVIY3hyNHB0UldBcDBtWlRlbmJVc0tuN2JJa3NzWndIRVY3VUg3Q2tBVnBHZzVXN3RCYTh6S3ZTMVB3clRzREdTZGMzUld4NEUxdGdEVmtTbjVGRl9VMURZUnYwVTRwS0d4ZktQUmc2bk5HZFk2ZFRGa3E?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -5814,32 +5776,12 @@
     {
      "source": "Fakti.bg",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWdsUGl0c1o0dTJsOVlqb2wxTzlTLVd5b19aMjk0b0dEU3VxYjhyWW5YQ0g2Tks3aVMwMGszS2FTZnBJU21iMWJRNF9IS0lRLUVuWmxyV0ZyT2FMQjdRbkRNSHZoS1V5QlBqUE8wd3Zra3BobjB1aG5qdHZ0dUNGSy0yNFBMNzA1dnZpNWhZLUhsU0ZnellHUFVR?oc=5"
+    },
+    {
+     "source": "ФАКТИ.БГ",
+     "url": "https://fakti.bg/world/1114032-kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e7b09979b299",
-   "lang": "bg",
-   "title": "Китай предложи помощ за защитата на корабоплаването в Черно море",
-   "titles": {
-    "bg": "Китай предложи помощ за защитата на корабоплаването в Черно море",
-    "en": "China has offered assistance to safeguard shipping in the Black Sea",
-    "ro": "China a oferit sprijin pentru asigurarea siguranței navigației în Marea Neagră"
-   },
-   "summary": "По думите на Калас Пекин е готов да има конструктивна роля за продоволствената сигурност и за стабилността на промишлените вериги за доставки. Тя определи разговора като конструктивен и подчерта, че ...",
-   "url": "https://fakti.bg/world/1114032-kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more",
-   "source": "ФАКТИ.БГ",
-   "published": "2026-12-22T00:54:00Z",
-   "fetched": "2026-12-22T19:54:56Z",
-   "image": "https://cdn4.focus.bg/fakti/photos/fb/d74/kitai-predloji-pomosht-za-zashtitata-na-koraboplavaneto-v-cherno-more-2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.6ebvxAC7l7TU-apbHKeGAw&pid=News",
-   "topics": [
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   },
@@ -6118,7 +6060,9 @@
    "lang": "bg",
    "title": "site.btaРумънските военноморски сили проведоха нови мисии за сигурност и наблюдение в Черно море в ...",
    "titles": {
-    "bg": "site.btaРумънските военноморски сили проведоха нови мисии за сигурност и наблюдение в Черно море в ..."
+    "bg": "site.btaРумънските военноморски сили проведоха нови мисии за сигурност и наблюдение в Черно море в ...",
+    "en": "site.bta The Romanian Navy has carried out further security and surveillance missions in the Black Sea in ...",
+    "ro": "site.bta Forțele navale române au desfășurat noi misiuni de securitate și supraveghere în Marea Neagră în ..."
    },
    "summary": "Румънските военноморски сили проведоха нови мисии за сигурност и наблюдение в Черно море в района на петролните сондажни платформи, за да защитят морската инфраструктура и да гарантират свободата на к ...",
    "url": "https://www.bta.bg/bg/news/balkans/1272394-rumanskite-voennomorski-sili-provedoha-novi-misii-za-sigurnost-i-nablyudenie-v-c",
@@ -6209,7 +6153,9 @@
    "lang": "en",
    "title": "Kallas mulls freedom of navigation in Black Sea with China's FM",
    "titles": {
-    "en": "Kallas mulls freedom of navigation in Black Sea with China's FM"
+    "en": "Kallas mulls freedom of navigation in Black Sea with China's FM",
+    "ro": "Kallas discută cu ministrul de externe al Chinei despre libertatea de navigație în Marea Neagră",
+    "bg": "Калас обсъжда с китайския външен министър въпроса за свободата на корабоплаването в Черно море"
    },
    "summary": "EU High Representative for Foreign Affairs Kaja Kallas has discussed with Chinese Foreign Minister Wang Yi the possibility of Beijing participating in international efforts to restore freedom of ...",
    "url": "https://report.az/en/other-countries/kallas-mulls-freedom-of-navigation-in-black-sea-with-china-s-fm",
@@ -6287,7 +6233,9 @@
    "lang": "ro",
    "title": "Marea Neagră „fierbe” – Protocol de urgenţă şi accelerarea înfiinţării hub-ului de securitate, pregătite de Comisia Europeană",
    "titles": {
-    "ro": "Marea Neagră „fierbe” – Protocol de urgenţă şi accelerarea înfiinţării hub-ului de securitate, pregătite de Comisia Europeană"
+    "ro": "Marea Neagră „fierbe” – Protocol de urgenţă şi accelerarea înfiinţării hub-ului de securitate, pregătite de Comisia Europeană",
+    "en": "The Black Sea is ‘boiling’ – Emergency protocol and plans to speed up the establishment of a security hub, drawn up by the European Commission",
+    "bg": "Черно море „кипи“ – Европейската комисия подготвя протокол за извънредни ситуации и ускорява създаването на център за сигурност"
    },
    "summary": "Uniunea Europeană pregăteşte un protocol de urgenţă pentru coordonarea răspunsurilor şi sprijinirea rapidă a statelor membre care se confruntă cu acte ostile aflate sub pragul unui atac armat. Totodat ...",
    "url": "https://www.economica.net/marea-neagra-fierbe-protocol-de-urgenta-si-accelerarea-infiintarii-hub-ului-de-securitate-pregatite-de-comisia-europeana_1007420.html",
@@ -6361,7 +6309,9 @@
    "lang": "ro",
    "title": "România a trimis cea mai nouă corvetă ca să păzească sondele petroliere din Marea Neagră. La operațiune au participat și forțe NATO",
    "titles": {
-    "ro": "România a trimis cea mai nouă corvetă ca să păzească sondele petroliere din Marea Neagră. La operațiune au participat și forțe NATO"
+    "ro": "România a trimis cea mai nouă corvetă ca să păzească sondele petroliere din Marea Neagră. La operațiune au participat și forțe NATO",
+    "en": "Romania has deployed its newest corvette to guard the oil rigs in the Black Sea. NATO forces also took part in the operation",
+    "bg": "Румъния изпрати най-новата си корвета, за да охранява нефтените сондажи в Черно море. В операцията участваха и сили на НАТО"
    },
    "summary": "Forțele Navale Române au desfășurat noi misiuni de securitate și supraveghere în Marea Neagră în zona platformelor de foraj petrolier pentru protejarea infrastructurii maritime și asigurarea libertăți ...",
    "url": "https://ziare.com/razboi-ucraina/fortele-navale-romane-aliati-nato-marea-neagra-dunare-2055155",
@@ -6426,7 +6376,9 @@
    "lang": "ro",
    "title": "Uniunea Europeană discută cu China pentru restabilirea libertății de navigație în Marea Neagră. România și Bulgaria vor coordona un centru de securitate maritimă",
    "titles": {
-    "ro": "Uniunea Europeană discută cu China pentru restabilirea libertății de navigație în Marea Neagră. România și Bulgaria vor coordona un centru de securitate maritimă"
+    "ro": "Uniunea Europeană discută cu China pentru restabilirea libertății de navigație în Marea Neagră. România și Bulgaria vor coordona un centru de securitate maritimă",
+    "en": "The European Union is in talks with China to restore freedom of navigation in the Black Sea. Romania and Bulgaria will coordinate a maritime security centre",
+    "bg": "Европейският съюз води преговори с Китай за възстановяване на свободата на корабоплаването в Черно море. Румъния и България ще координират дейността на център за морска сигурност"
    },
    "summary": "Uniunea Europeana a discutat cu China despre restabilirea libertatii de navigatie in Marea Neagra si protejarea securitatii alimentare globale, in cadrul unei convorbiri purtate marti, 22 decembrie ..",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/uniunea-europeana-discuta-cu-china-pentru-restabilirea-libertatii-de-navigatie-in-marea-neagra-romania-si-bulgaria-vor-coordona-un-centru-de-securitate-965061.html",
@@ -6448,7 +6400,9 @@
    "lang": "en",
    "title": "Romania receives NATO allies’ drone-jamming equipment after attacks on merchant vessels",
    "titles": {
-    "en": "Romania receives NATO allies’ drone-jamming equipment after attacks on merchant vessels"
+    "en": "Romania receives NATO allies’ drone-jamming equipment after attacks on merchant vessels",
+    "ro": "România primește echipamente de bruiaj pentru drone de la aliații din NATO, în urma atacurilor asupra navelor comerciale",
+    "bg": "Румъния получава оборудване за блокиране на дронове от съюзниците си от НАТО след атаките срещу търговски кораби"
    },
    "summary": "NATO allies have sent Romania equipment to jam and intercept drones over the past two weeks following a series of deadly strikes on merchant vessels in the Black Sea, Reuters reported on Dec. 21, ...",
    "url": "https://english.nv.ua/nation/nato-allies-deploy-anti-drone-systems-in-romania-after-deadly-black-sea-attacks-reuters-50670113.html",
@@ -6481,7 +6435,9 @@
    "lang": "ro",
    "title": "SUA reacționează după atacurile asupra navelor în zona canalului Sulina. „Trebuie să înceteze”",
    "titles": {
-    "ro": "SUA reacționează după atacurile asupra navelor în zona canalului Sulina. „Trebuie să înceteze”"
+    "ro": "SUA reacționează după atacurile asupra navelor în zona canalului Sulina. „Trebuie să înceteze”",
+    "en": "The US reacts following the attacks on ships in the Sulina Canal area. “This must stop”",
+    "bg": "САЩ реагират след нападенията срещу кораби в района на канала „Сулина“. „Това трябва да спре“"
    },
    "summary": "SUA au reacționat după ce trei nave comerciale au fost lovite de drone în zona canalului Sulina. Ambasadorul american la NATO spune că aceste incidente sunt periculoase și trebuie să înceteze.",
    "url": "https://www.digi24.ro/stiri/externe/sua-reactioneaza-dupa-atacurile-asupra-navelor-in-zona-canalului-sulina-trebuie-sa-inceteze-4090071",
@@ -6511,7 +6467,9 @@
    "lang": "en",
    "title": "European Wheat Prices Fall Amidst Hopes of Higher Black Sea Exports",
    "titles": {
-    "en": "European Wheat Prices Fall Amidst Hopes of Higher Black Sea Exports"
+    "en": "European Wheat Prices Fall Amidst Hopes of Higher Black Sea Exports",
+    "ro": "Prețurile europene la grâu scad pe fondul speranțelor privind creșterea exporturilor din regiunea Mării Negre",
+    "bg": "Цените на пшеницата в Европа спадат на фона на надеждите за по-голям износ от Черно море"
    },
    "summary": "European wheat eased on Tuesday after hitting a two-week high in the previous session, with traders citing expectations of higher exports out of the Black ...",
    "url": "https://www.maritimeprofessional.com/news/european-wheat-prices-fall-amidst-425240",
@@ -6584,7 +6542,9 @@
    "lang": "en",
    "title": "Russian Grain Exports Drop 2.2-Fold as Southern Port Collapse Outweighs Price Incentives",
    "titles": {
-    "en": "Russian Grain Exports Drop 2.2-Fold as Southern Port Collapse Outweighs Price Incentives"
+    "en": "Russian Grain Exports Drop 2.2-Fold as Southern Port Collapse Outweighs Price Incentives",
+    "ro": "Exporturile rusești de cereale scad de 2,2 ori, întrucât colapsul porturilor din sud compensează avantajele oferite de prețuri",
+    "bg": "Износът на зърно от Русия спада 2,2 пъти, тъй като сривът в южните пристанища надделява над ценовите стимули"
    },
    "summary": "Russian grain exports fell to 1.7 million tons in early December due to a collapse in Azov-Black Sea basin shipments, despite a shift toward Baltic ports and expanding ...",
    "url": "https://pravdareport.com/news/business/177954-russian-grain-exports-december-decline/",
@@ -6630,7 +6590,9 @@
    "lang": "ro",
    "title": "Forțele Navale Române intensifică misiunile de supraveghere în Marea Neagră și pe Dunăre. Corveta „Contraamiral August Roman”, în patrulare",
    "titles": {
-    "ro": "Forțele Navale Române intensifică misiunile de supraveghere în Marea Neagră și pe Dunăre. Corveta „Contraamiral August Roman”, în patrulare"
+    "ro": "Forțele Navale Române intensifică misiunile de supraveghere în Marea Neagră și pe Dunăre. Corveta „Contraamiral August Roman”, în patrulare",
+    "en": "The Romanian Navy is stepping up its surveillance operations in the Black Sea and on the Danube. The corvette ‘Rear Admiral August Roman’ is on patrol",
+    "bg": "Румънските военноморски сили засилват мисиите за наблюдение в Черно море и по река Дунав. Корветата „Контраадмирал Август Роман“ е на патрул"
    },
    "summary": "Corveta Contraamiral August Roman - 261 a executat, in perioada 21-22 decembrie, o misiune de asigurare a securitatii cailor de comunicatii si infrastructurii maritime din zona de responsabilitate, ..",
    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/fortele-navale-romane-intensifica-misiunile-de-supraveghere-in-marea-neagra-si-pe-dunare-corveta-contraamiral-august-roman-in-patrulare-965049.html",
@@ -6660,7 +6622,9 @@
    "lang": "bg",
    "title": "НАТО разполага средства за борба с дронове в Румъния на фона на зачестилите атаки в Черно море",
    "titles": {
-    "bg": "НАТО разполага средства за борба с дронове в Румъния на фона на зачестилите атаки в Черно море"
+    "bg": "НАТО разполага средства за борба с дронове в Румъния на фона на зачестилите атаки в Черно море",
+    "en": "NATO has deployed anti-drone capabilities in Romania amid an increase in attacks in the Black Sea",
+    "ro": "NATO dispune de mijloace de combatere a dronelor în România, pe fondul intensificării atacurilor în Marea Neagră"
    },
    "summary": "През последните седмици съюзниците от НАТО разположиха оборудване за противодействие на дронове в Румъния след поредица от съкрушителни удари с дронове ...",
    "url": "https://www.kaldata.com/it-%d0%bd%d0%be%d0%b2%d0%b8%d0%bd%d0%b8/%d0%bd%d0%b0%d1%82%d0%be-%d1%80%d0%b0%d0%b7%d0%bf%d0%be%d0%bb%d0%b0%d0%b3%d0%b0-%d1%81%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%be%d1%80%d0%b1%d0%b0-%d1%81-%d0%b4%d1%80%d0%be-743024.html",
@@ -6725,7 +6689,9 @@
    "lang": "en",
    "title": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
    "titles": {
-    "en": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships"
+    "en": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
+    "ro": "NATO desfășoară sisteme de combatere a dronelor în România, în urma atacurilor asupra navelor din Marea Neagră",
+    "bg": "НАТО разполага системи за противодействие на дронове в Румъния след атаки срещу кораби в Черно море"
    },
    "summary": "Allies have deployed counter-UAS capabilities to Romania to deter Russian aggression in the Black Sea region. NATO member states have reinforced Romania’s counter-UAS capabilities amid Russian attacks ...",
    "url": "https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/",
@@ -6771,7 +6737,9 @@
    "lang": "bg",
    "title": "ЕС осъди атаките срещу кораби край Румъния, предвижда до 70 млн. евро за сигурността в Черно море",
    "titles": {
-    "bg": "ЕС осъди атаките срещу кораби край Румъния, предвижда до 70 млн. евро за сигурността в Черно море"
+    "bg": "ЕС осъди атаките срещу кораби край Румъния, предвижда до 70 млн. евро за сигурността в Черно море",
+    "en": "The EU has condemned the attacks on ships off the coast of Romania and is earmarking up to 70 million euros for security in the Black Sea",
+    "ro": "UE a condamnat atacurile împotriva navelor din largul României și prevede alocarea a până la 70 de milioane de euro pentru securitatea în Marea Neagră"
    },
    "summary": "ЕС осъди атаките срещу кораби край Румъния, предвижда до 70 млн. евро за сигурността в Черно море. Брюксел настоява евентуалното коледно примирие между Русия и Украйна да обхване и Черно море, ускоряв ...",
    "url": "https://www.flashnews.bg/es-osadi-atakite-sreshtu-korabi-kraj-rumaniya-predvizhda-do-70-mln-evro-za-sigurnostta-v-cherno-more/",
@@ -6818,7 +6786,9 @@
    "lang": "ro",
    "title": "Războiul din Marea Neagră scumpește focul din sobele moldovenilor. Tona de cărbune a ajuns la 12 mii de lei",
    "titles": {
-    "ro": "Războiul din Marea Neagră scumpește focul din sobele moldovenilor. Tona de cărbune a ajuns la 12 mii de lei"
+    "ro": "Războiul din Marea Neagră scumpește focul din sobele moldovenilor. Tona de cărbune a ajuns la 12 mii de lei",
+    "en": "The war in the Black Sea is driving up the cost of heating for Moldovans. A tonne of coal now costs 12,000 lei",
+    "bg": "Войната в Черно море оскъпява горивото за печките на молдовците. Цената на тон въглища достигна 12 хиляди леи"
    },
    "summary": "Scumpirea cărbunelui în Republica Moldova este determinată de creșterea cererii pe piețele internaționale, dar și de majorarea semnificativă a costurilor de transport și asigurare a navelor, pe fondul ...",
    "url": "https://bani.md/razboiul-din-marea-neagra-scumpeste-focul-din-sobele-moldovenilor-tona-de-carbune-a-ajuns-la-12-mii-de-lei/",
@@ -6869,7 +6839,9 @@
    "lang": "bg",
    "title": "САЩ потвърдиха подкрепата си за Румъния след атаките с дронове в Черно море",
    "titles": {
-    "bg": "САЩ потвърдиха подкрепата си за Румъния след атаките с дронове в Черно море"
+    "bg": "САЩ потвърдиха подкрепата си за Румъния след атаките с дронове в Черно море",
+    "en": "The US has reaffirmed its support for Romania following the drone attacks in the Black Sea",
+    "ro": "SUA și-au confirmat sprijinul față de România în urma atacurilor cu drone din Marea Neagră"
    },
    "summary": "Вашингтон осъди ударите срещу три търговски кораба край канала Сулина и предупреди за опасността за цивилните екипажи и свободата на корабоплаването.",
    "url": "https://btvnovinite.bg/svetut/sasht-potvardiha-podkrepata-si-za-rumanija-sled-atakite-s-dronove-v-cherno-more.html",
@@ -6916,7 +6888,9 @@
    "lang": "ro",
    "title": "Cum va acționa Centrul de Securitate Maritimă la Marea Neagră pentru protejarea navelor comerciale",
    "titles": {
-    "ro": "Cum va acționa Centrul de Securitate Maritimă la Marea Neagră pentru protejarea navelor comerciale"
+    "ro": "Cum va acționa Centrul de Securitate Maritimă la Marea Neagră pentru protejarea navelor comerciale",
+    "en": "How will the Black Sea Maritime Security Centre act to protect commercial vessels?",
+    "bg": "Как ще действа Центърът за морска сигурност в Черно море за защита на търговските кораби"
    },
    "summary": "România și Bulgaria se pregătesc pentru lansarea Centrului de Securitate Maritimă la Marea Neagră: sediul temporar va începe să funcționeze din primăvara anului 2027, iar cel permanent va fi ...",
    "url": "https://www.rfi.fr/ro/europa/20261222-cum-va-ac%C8%9Biona-centrul-de-securitate-maritim%C4%83-la-marea-neagr%C4%83-pentru-protejarea-navelor-comerciale",
@@ -7006,7 +6980,9 @@
    "lang": "ro",
    "title": "Contract de peste 506 milioane de lei atribuit pentru drumurile și pasajele din Portul Constanța. Consorțiul cu UTI, Automagistral-Pivden și OYL Company Holding a ...",
    "titles": {
-    "ro": "Contract de peste 506 milioane de lei atribuit pentru drumurile și pasajele din Portul Constanța. Consorțiul cu UTI, Automagistral-Pivden și OYL Company Holding a ..."
+    "ro": "Contract de peste 506 milioane de lei atribuit pentru drumurile și pasajele din Portul Constanța. Consorțiul cu UTI, Automagistral-Pivden și OYL Company Holding a ...",
+    "en": "A contract worth over 506 million lei has been awarded for roads and flyovers in the Port of Constanța. The consortium comprising UTI, Automagistral-Pivden and OYL Company Holding has ...",
+    "bg": "Възложен е договор на стойност над 506 милиона леи за пътищата и надлезите в пристанището на Констанца. Консорциумът, в който участват UTI, Automagistral-Pivden и OYL Company Holding, е..."
    },
    "summary": "Compania Nationala Administratia Porturilor Maritime SA Constanta CN APM a atribuit contractul de proiectare si executie aferent proiectului Master Planul infrastructurii rutiere si de acces a ...",
    "url": "https://www.ziuaconstanta.ro/informatii/achizitii-licitatii-vanzari/contract-de-peste-506-milioane-de-lei-atribuit-pentru-drumurile-si-pasajele-din-portul-constanta-consortiul-cu-uti-automagistral-pivden-si-oyl-company-holding-964980.html",
@@ -7117,7 +7093,9 @@
    "lang": "ro",
    "title": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor face fără să se gândească la consecințe, pentru că nu le pasă!”",
    "titles": {
-    "ro": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor face fără să se gândească la consecințe, pentru că nu le pasă!”"
+    "ro": "Ion Cristoiu susține că Portul Constanța ar putea să fie ținta atacurilor rusești. „O vor face fără să se gândească la consecințe, pentru că nu le pasă!”",
+    "en": "Ion Cristoiu claims that the Port of Constanța could be the target of Russian attacks. “They’ll do it without giving the consequences a second thought, because they don’t care!”",
+    "bg": "Ион Кристою твърди, че пристанището в Констанца може да се превърне в цел на руските атаки. „Те ще го направят, без да се замислят за последствията, защото не им пука!“"
    },
    "summary": "Ion Cristoiu avertizează că Rusia ar putea ataca Portul Constanța, în contextul operațiunilor militare ale Ucrainei în apropierea Libiei.",
    "url": "https://www.gandul.ro/actualitate/ion-cristoiu-avertizeaza-rusia-ar-putea-ataca-portul-constanta-21096324",
@@ -7147,7 +7125,9 @@
    "lang": "bg",
    "title": "НАТО праща още помощ срещу дроновете в Черно море",
    "titles": {
-    "bg": "НАТО праща още помощ срещу дроновете в Черно море"
+    "bg": "НАТО праща още помощ срещу дроновете в Черно море",
+    "en": "NATO is sending further assistance to counter drones in the Black Sea",
+    "ro": "NATO trimite ajutor suplimentar pentru combaterea dronelor în Marea Neagră"
    },
    "summary": "Съюзниците от НАТО разполагат системи за противовъздушна отбрана в Румъния, за да противодействат на руски дронове, на фона на зачестилите атаки в Черно море, съобщава „Ройтерс\".",
    "url": "https://www.segabg.com/hot/category-foreign-country/nato-prashta-oshte-pomosht-sreshtu-dronovete-cherno-more",
@@ -7178,7 +7158,9 @@
    "lang": "en",
    "title": "The European Union will allocate additional funds to the Black Sea Maritime Safety Centre",
    "titles": {
-    "en": "The European Union will allocate additional funds to the Black Sea Maritime Safety Centre"
+    "en": "The European Union will allocate additional funds to the Black Sea Maritime Safety Centre",
+    "ro": "Uniunea Europeană va aloca fonduri suplimentare Centrului pentru Siguranța Maritimă din Marea Neagră",
+    "bg": "Европейският съюз ще отпусне допълнителни средства за Центъра за морска безопасност в Черно море"
    },
    "summary": "The funding will strengthen search-and-rescue capabilities off the coasts of Romania and Bulgaria following attacks on three commercial vessels near Romania.",
    "url": "https://logos-pres.md/en/news/the-european-union-will-allocate-additional-funds-to-the-black-sea-maritime-safety-centre/",
@@ -7202,7 +7184,9 @@
    "lang": "ro",
    "title": "Aliații NATO au trimis sisteme antidronă în România, după intensificarea atacurilor din Marea Neagră. Când vor deveni operaționale",
    "titles": {
-    "ro": "Aliații NATO au trimis sisteme antidronă în România, după intensificarea atacurilor din Marea Neagră. Când vor deveni operaționale"
+    "ro": "Aliații NATO au trimis sisteme antidronă în România, după intensificarea atacurilor din Marea Neagră. Când vor deveni operaționale",
+    "en": "NATO allies have sent anti-drone systems to Romania following an increase in attacks in the Black Sea. When will they become operational?",
+    "bg": "Съюзниците от НАТО изпратиха системи за противодействие на дронове в Румъния след засилването на атаките в Черно море. Кога ще влязат в експлоатация?"
    },
    "summary": "Aliații NATO au trimis sisteme antidronă în România, după atacurile din Marea Neagră. Când vor deveni operaționale - Evenimentul Zilei ...",
    "url": "https://evz.ro/aliatii-nato-trimis-sisteme-antidrona-romania-atacuri-marea-neagra.html",
@@ -7371,7 +7355,9 @@
    "lang": "en",
    "title": "Black Sea Ship Strikes Reach 18 as Turkish Captain Found Dead · Clash Report",
    "titles": {
-    "en": "Black Sea Ship Strikes Reach 18 as Turkish Captain Found Dead · Clash Report"
+    "en": "Black Sea Ship Strikes Reach 18 as Turkish Captain Found Dead · Clash Report",
+    "ro": "Numărul accidentelor navale din Marea Neagră ajunge la 18, după ce un căpitan turc a fost găsit mort · Raport privind incidentul",
+    "bg": "Броят на корабокрушенията в Черно море достигна 18, след като турски капитан беше открит мъртъв · Доклад за сблъсъка"
    },
    "summary": "The body of Koray Öztürk, the Turkish captain who went missing after a drone set the Panama-flagged tanker Oris Sofi ablaze off Romania’s Sulina Canal on ...",
    "url": "https://www.europesays.com/3458979/",
@@ -7410,7 +7396,9 @@
    "lang": "en",
    "title": "Black Sea: Why these waters are so dangerous for NATO | DW News",
    "titles": {
-    "en": "Black Sea: Why these waters are so dangerous for NATO | DW News"
+    "en": "Black Sea: Why these waters are so dangerous for NATO | DW News",
+    "ro": "Marea Neagră: De ce aceste ape sunt atât de periculoase pentru NATO | DW News",
+    "bg": "Черно море: Защо тези води са толкова опасни за НАТО | DW News"
    },
    "summary": "Russia’s war of aggression against Ukraine is spreading through the Black Sea with increasing attacks, often deadly, on commercial shipping close to the waters of NATO members. Turkey has a key role ...",
    "url": "https://www.military-stuff.org/black-sea-why-these-waters-are-so-dangerous-for-nato-dw-news/",
@@ -7456,7 +7444,9 @@
    "lang": "en",
    "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
    "titles": {
-    "en": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount"
+    "en": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+    "ro": "Aliații NATO desfășoară mijloace de combatere a dronelor în România, pe fondul intensificării atacurilor din Marea Neagră",
+    "bg": "Съюзниците от НАТО разполагат средства за борба с дроновете в Румъния на фона на зачестилите атаки в Черно море"
    },
    "summary": "NATO allies have deployed anti-drone equipment to Romania in recent weeks after a series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black Sea, a government ...",
    "url": "https://www.miamiherald.com/news/nation-world/world/article318667860.html",
@@ -7584,7 +7574,9 @@
    "lang": "ro",
    "title": "Franța sprijină România în urma atacurilor rusești din Marea Neagră. Jean-Noël Barrot: „Este un act de gravitate extremă, care subminează suveranitatea și ...",
    "titles": {
-    "ro": "Franța sprijină România în urma atacurilor rusești din Marea Neagră. Jean-Noël Barrot: „Este un act de gravitate extremă, care subminează suveranitatea și ..."
+    "ro": "Franța sprijină România în urma atacurilor rusești din Marea Neagră. Jean-Noël Barrot: „Este un act de gravitate extremă, care subminează suveranitatea și ...",
+    "en": "France is supporting Romania following the Russian attacks in the Black Sea. Jean-Noël Barrot: “This is an act of the utmost gravity, which undermines sovereignty and ...",
+    "bg": "Франция подкрепя Румъния след руските атаки в Черно море. Жан-Ноел Баро: „Това е акт с изключителна тежест, който подкопава суверенитета и ..."
    },
    "summary": "Ministrul francez de Externe, Jean-Noël Barrot, a anunțat că Franța este pregătită să răspundă unei eventuale solicitări de sprijin din partea României ...",
    "url": "https://alephnews.ro/guvern/franta-sprijina-romania-in-urma-atacurilor-rusesti-din-marea-neagra-jean-noel-barrot-este-un-act-de-gravitate-extrema-care-submineaza-suveranitatea-si-integritatea-teritoriala-a-unui-stat/",
@@ -10377,6 +10369,82 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "c962310900e0",
+   "lang": "ro",
+   "title": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos",
+   "titles": {
+    "ro": "Nave atacate cu drone în Marea Neagră. Radu Oprea, discuție cu ministrul apărării din Țările de Jos"
+   },
+   "summary": "Am discutat cu viceprim-ministrul și ministrul apărării din Regatul Țărilor de Jos, Dilan Yeșilgöz-Zegerius despre situația de securitate la Marea Neagră ...",
+   "url": "https://www.dcnews.ro/nave-atacate-drone-marea-neagra-radu-oprea-discutie_1103933.html",
+   "source": "DCNews",
+   "published": "2026-12-19T11:03:00Z",
+   "fetched": "2027-01-01T08:31:53Z",
+   "image": "https://www.dcnews.ro/thumbs/amp/2026/12/19/nave-atacate-drone-marea-neagra-radu-oprea-discutie-5478974.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.QVINqqi7lTS1A1wvAY3I1Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "afe3c0c39ebf",
+   "lang": "bg",
+   "title": "Румънски изтребител свали дрон над Черно море",
+   "titles": {
+    "bg": "Румънски изтребител свали дрон над Черно море"
+   },
+   "summary": "Румънски изтребител F-16 е свалил дрон във въздушното пространство на страната над Черно море, съобщи The Telegraph. Същевременно президентът Никушор Дан обвини Русия за последните атаки с дронове три ...",
+   "url": "https://news.bg/konflikti/rumanski-iztrebitel-svali-dron-nad-cherno-more.html",
+   "source": "News.bg",
+   "published": "2026-12-19T10:49:00Z",
+   "fetched": "2027-01-01T08:31:53Z",
+   "image": "https://webnews.bg/uploads/images/92/3992/773992/768x432.jpg?_=1786316410",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.HMIkNvDj0x8sJOCuIkoC3Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "DarikNews.bg",
+     "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2027-01-01T08:31:53Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   }
  ]

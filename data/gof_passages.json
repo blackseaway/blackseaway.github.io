@@ -7623,6 +7623,28 @@
    "port": "st-petersburg",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-01T08:35:30Z",
+   "dir": "out",
+   "mmsi": "477326600",
+   "imo": "9854337",
+   "name": "JIA YUE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-01T08:35:32Z",
+   "dir": "in",
+   "mmsi": "352004593",
+   "imo": "9332078",
+   "name": "SHEN MI",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
