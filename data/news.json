@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:42:54Z",
+ "updated": "2027-01-01T16:48:58Z",
  "items": [
   {
    "id": "01ce4be9568e",
@@ -184,7 +184,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "RBC Ukraine on MSN",
+     "url": "https://www.msn.com/en-ca/news/other/t%C3%BCrkiye-to-hold-talks-with-ukraine-romania-and-bulgaria-on-black-sea-security/ar-AA2kKfpm"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -255,6 +260,28 @@
    "fallback_image": "http://www.bing.com/th?id=ONUT.FLDbEl-nO9GkyCKUi262Pg&pid=News",
    "topics": [
     "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "8944ca62e256",
+   "lang": "ro",
+   "title": "România și Bulgaria, declarație comună la 20 de ani de la aderarea la UE. Securitatea la Marea Neagră, printre prioritățile celor două state",
+   "titles": {
+    "ro": "România și Bulgaria, declarație comună la 20 de ani de la aderarea la UE. Securitatea la Marea Neagră, printre prioritățile celor două state"
+   },
+   "summary": "România și Bulgaria, declarație comună la 20 de ani de la aderarea la UE. Securitatea la Marea Neagră și protejarea frontierelor, priorități comune.",
+   "url": "https://www.cotidianul.ro/romania-si-bulgaria-declaratie-comuna-la-20-de-ani-de-la-aderarea-la-ue-securitatea-la-marea-neagra-printre-prioritatile-celor-doua-state/",
+   "source": "Cotidianul",
+   "published": "2026-12-31T19:55:00Z",
+   "fetched": "2027-01-01T16:45:30Z",
+   "image": "https://www.bing.com/th?id=ONUT._4afsSS6W39K_TAfK0vO8Q&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT._4afsSS6W39K_TAfK0vO8Q&pid=News",
+   "topics": [
+    "policy"
    ],
    "places": [],
    "also": [],
@@ -8367,6 +8394,29 @@
    "img_checked": true
   },
   {
+   "id": "a468cd1bc719",
+   "lang": "en",
+   "title": "Romania Accuses Russia of Attacking Three Merchant Vessels in the Black Sea",
+   "titles": {
+    "en": "Romania Accuses Russia of Attacking Three Merchant Vessels in the Black Sea"
+   },
+   "summary": "Romanian specialists identified the origin of the drones that attacked the merchant vessels by analyzing their flight paths.",
+   "url": "https://militarnyi.com/en/news/romania-accuses-russia-of-attacking-three-merchant-vessels-in-the-black-sea/",
+   "source": "militarnyi",
+   "published": "2026-12-20T13:28:00Z",
+   "fetched": "2027-01-01T16:45:30Z",
+   "image": "https://s.militarnyi.com/eOQU-WiSz_bLLif6/i/1200x630/p/3/d3/951460dbe51146437cd6e8286d4cbd33.webp",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.7xiXPSAranI9xeeQ6eMd5g&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "a9e6fcc0e53a",
    "lang": "en",
    "title": "Romania Says Russia Is Targeting Ships in Black Sea Drone Attacks",
@@ -10032,30 +10082,6 @@
    "img_checked": true
   },
   {
-   "id": "c44acefa01f5",
-   "lang": "ro",
-   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
-   "titles": {
-    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
-   },
-   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
-   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
-   "source": "Libertatea",
-   "published": "2026-12-19T15:47:00Z",
-   "fetched": "2027-01-01T16:39:07Z",
-   "image": "https://images.libertatea.ro/1/7Dmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YjQ4M2NmMDZhZWNlOTZkZWU1ZTZkODEwMmQwNTEwNy5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -10412,39 +10438,6 @@
      "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
     }
    ],
-   "img_checked": true
-  },
-  {
-   "id": "6f116761f278",
-   "lang": "en",
-   "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-   "titles": {
-    "en": "Romania accuses Russia of drones attacks on commercial ships in Black Sea"
-   },
-   "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe ...",
-   "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
-   "source": "CBC.ca",
-   "published": "2026-12-19T13:43:00Z",
-   "fetched": "2026-12-19T22:39:07Z",
-   "image": "https://www.bing.com/th?id=ONUT.auZp8x61I82dRyTEyV6PQQ&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.auZp8x61I82dRyTEyV6PQQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Firstpost",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWdGdTZ0VjZaYWxiNG1Ya0lSSzVuUzZYLW83bFZWQVN0TFRzSVRMT2tFUjNoQ1Z5ZFZNWlRCMWl2YTdFLUtDOFpBSVpqdzlvdmw4UVNDbERqcTRlU3MyS1JfdTVwMWxfcXhuRXNYUHQtNVo4cTh5MTNVUmo5TGFZOUVsS2VPZjMwMnBtRFF5U3BENWZRZ3B2ZlRjUWt4eGVudHoxcDdacGVDNmxMR3ZxWU5wdDR2Q1VJM3dkZEdlWUU2LU1JOTg5WXpJU1pMakItN2MyOXFWUdIB3AFBVV95cUxQZDNVdEpXZy1EWGlBVXBWdGlHYmUwb0FLUFhLbjhwQ1Zabzk2ZU5OTmZhVmtoaC1fejlORFB3ZEV1YmZOXzRiX2ZDWF9ZMjlMWG9KX0NhOWs2NUVCVnpFakNoTDN2MU80cFgyc0ZNTXBBOGJLSU1jY0tQR2I5SUdVTEF5ZklFV3pXemJlX1hGQ1pSb0FLYmI1Xy0wY0FVb0FaaENIMkNtV2R1MFllVXZ5U19hYmpqSE5RNk9uVGFqXzdfUW9EZFJEblZxNUJhZ1hFQ1I3amNiaC1fdlND?oc=5"
-    },
-    {
-     "source": "Sada Elbalad English",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOVNRbnRELWw3YUU0X0lqTnZEa01CV0hMQVpOSlYwa3NBUmdjcmdQTFZmLU4wSXFuRGpPNE92SWhfYmpaUkptZWpVLXdtaUZMak9CcmxieXltTzlhdlJabkxTWmZfTVBEWE5rMU9lbDYxajhucFllY0dXcmVyTmhIbjZzVjdwZjk4NDZuZ3F1SEc0WlpfTnROWnppZ2xQQ1NQMXc?oc=5"
-    }
-   ],
-   "img_tried": true,
    "img_checked": true
   }
  ]

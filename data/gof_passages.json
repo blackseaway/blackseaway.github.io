@@ -7707,6 +7707,15 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-01T16:48:54Z",
+   "dir": "in",
+   "mmsi": "352006667",
+   "imo": "9228382",
+   "name": "BAO RONG HAI",
+   "score": 0,
+   "tier": "green"
   }
  ]
 }
