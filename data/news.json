@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-01T13:18:38Z",
+ "updated": "2027-01-01T13:25:47Z",
  "items": [
+  {
+   "id": "387d6c09ebc7",
+   "lang": "en",
+   "title": "Natural gas production in the Black Sea to double",
+   "titles": {
+    "en": "Natural gas production in the Black Sea to double"
+   },
+   "summary": "",
+   "url": "https://www.yeniasya.com/en/economy/natural-gas-production-in-the-black-sea-to-double_730724",
+   "source": "yeniasya.com",
+   "published": "2027-01-01T12:00:00Z",
+   "fetched": "2027-01-01T13:21:33Z",
+   "image": "https://www.yeniasya.com/api/media/file/aa-20270101-43512007-1200x630.jpg",
+   "fallback_image": "",
+   "topics": [
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "6402bbce2a37",
    "lang": "bg",
@@ -10432,30 +10453,6 @@
      "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
     }
    ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "12594da0017c",
-   "lang": "en",
-   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "titles": {
-    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
-   },
-   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "source": "gCaptain",
-   "published": "2026-12-19T09:05:00Z",
-   "fetched": "2027-01-01T13:14:30Z",
-   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_tried": true,
    "img_checked": true
   }
