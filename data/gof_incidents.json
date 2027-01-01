@@ -5039,6 +5039,20 @@
    "lat": 59.6077,
    "detail": "no AIS for 317 min",
    "alert": true
+  },
+  {
+   "id": "FERRY_CORRIDOR-352002351-41638",
+   "type": "FERRY_CORRIDOR",
+   "t": "2027-01-01T08:06:18Z",
+   "mmsi": "352002351",
+   "imo": "9248447",
+   "name": "BIRUNI",
+   "score": 60,
+   "tier": "red",
+   "lon": 24.9185,
+   "lat": 59.7867,
+   "detail": "crossing the Helsinki – Tallinn ferry corridor",
+   "alert": true
   }
  ]
 }
