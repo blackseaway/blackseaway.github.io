@@ -1,6 +1,29 @@
 {
- "updated": "2027-01-01T16:48:58Z",
+ "updated": "2027-01-01T22:45:37Z",
  "items": [
+  {
+   "id": "81120ad85f22",
+   "lang": "bg",
+   "title": "Аварирал край Бургас кораб премина през Проливите - Maritime.bg",
+   "titles": {
+    "bg": "Аварирал край Бургас кораб премина през Проливите - Maritime.bg"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoN1R3R1M5WVJXTFBEU2xRb0FXMldrcGNjZ01iMElOY0k0Y2tWWXcxTWJxZWhrcEtHejR4dGtmQXZDaUdtNXc?oc=5",
+   "source": "Maritime.bg - Морският портал",
+   "published": "2027-01-01T22:07:01Z",
+   "fetched": "2027-01-01T22:42:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping"
+   ],
+   "places": [
+    "burgas"
+   ],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "01ce4be9568e",
    "lang": "bg",
@@ -41,6 +64,29 @@
    ],
    "places": [],
    "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "b823318bc7d3",
+   "lang": "ro",
+   "title": "27 Octombrie 2026 - ”Este aproape o misiune sinucigașă”. Marea Neagră a devenit cea mai periculoasă rută de navigație din lume, depășind Golful Persic",
+   "titles": {
+    "ro": "27 Octombrie 2026 - ”Este aproape o misiune sinucigașă”. Marea Neagră a devenit cea mai periculoasă rută de navigație din lume, depășind Golful Persic"
+   },
+   "summary": "Marea Neagră a devenit cea mai periculoasă rută maritimă din lume. Aproximativ 387 de nave au fost atacate în Marea Neagră în perioada iulie-septembrie, de cinci ori mai multe decât în ...",
+   "url": "https://ziare.com/cautare/cea-mai-buna-rasa-2027-pag108",
+   "source": "Ziare.com",
+   "published": "2027-01-01T09:50:00Z",
+   "fetched": "2027-01-01T22:42:47Z",
+   "image": "https://www.bing.com/th?id=ONUT.9KZ4C6gr2Ke2vV_ojYyXyg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9KZ4C6gr2Ke2vV_ojYyXyg&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
    "img_checked": true
   },
   {
@@ -262,7 +308,20 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "Antena 3 CNN",
+     "url": "https://www.antena3.ro/externe/alerta-de-securitate-la-marea-neagra-comandantii-fortelor-navale-din-romania-si-inca-3-tari-se-intalnesc-de-urgenta-la-istanbul-816770.html"
+    },
+    {
+     "source": "G4Media.ro",
+     "url": "https://www.g4media.ro/comandantii-fortelor-navale-din-ucrainaturciaromania-si-bulgaria-intalnire-pe-tema-securitatii-la-marea-neagra-pe-7-ianurie.html"
+    },
+    {
+     "source": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/comandantii-fortelor-navale-din-bulgaria-romania-turcia-si-ucraina-se-reunesc-la-istanbul-pentru-a-discuta-despre-securitatea-la-marea-neagra-3p7ex90"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -429,6 +488,29 @@
     "policy"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "6e8761e86a85",
+   "lang": "en",
+   "title": "UK insurance ban adds to upheaval of Russian LNG trade",
+   "titles": {
+    "en": "UK insurance ban adds to upheaval of Russian LNG trade"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2w1LXhmTjJWNkh4YllYNE9TUW56MDNYNHhLU2RzTGh6cnROZVNkcVdOLUg3MzF2RGQ2dTdPR1RFcXNKUGlNZV85UFhZU0FvTnI1R1dnVm5lQmI4RmJFd3hSai05LU55dThobm9UMGI1SGR1UFU3WE1yOC1pMU10UXlZeDhwdlhicGpEdzV2d3NJZlZzY1dKbktSUXdnZkhHbHhqYkVmZzZNd1E?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-31T11:27:52Z",
+   "fetched": "2027-01-01T22:42:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "insurance",
+    "energy"
+   ],
+   "places": [],
+   "trusted": true,
    "also": [],
    "img_checked": true
   },
@@ -779,6 +861,31 @@
     "prices"
    ],
    "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1bb97ea00e40",
+   "lang": "en",
+   "title": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage",
+   "titles": {
+    "en": "Ukraine claims attack on 12 Russian ships, accuses Russia of Odesa port damage"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2RRWFExSG94YWZnWXFPMkUyMVpOdzZWZ1FRamp0a0M3QXFRQmZpRUh1OUlUOGlKdWFLdUhkckt0SGdIU0NfTUZuX3NsU0l0WXQyQ3VRYnpZOWRSemlRWGNuUDRGLW1lcWRJU2NBdC1rXzJhQ19YY2dCSlRjRTBzb2YwU2NieWRQN1dFTTRGcGF4eGlidTFuZGRyVy00MV83bEFKZDk1Ynd1T1hXSlk5NU01SFptSE5wMHpqbzdwTkpraTA?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-30T08:00:00Z",
+   "fetched": "2027-01-01T22:42:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "ports"
+   ],
+   "places": [
+    "odesa"
+   ],
    "also": [],
    "img_checked": true
   },
@@ -8122,6 +8229,33 @@
    "img_checked": true
   },
   {
+   "id": "704e9c7f1d88",
+   "lang": "en",
+   "title": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain",
+   "titles": {
+    "en": "Romania Points to Crimea in Drone Strikes on Three Ships, as Accounts Split on a Missing Captain"
+   },
+   "summary": "Romania blamed Russia for drone strikes on three merchant ships near Sulina, while Romanian F-16s responded to further airspace violations and officials raised broader security concerns.",
+   "url": "https://www.latintimes.com/romania-blames-russia-drone-strikes-merchant-ships-danube-603144",
+   "source": "Latin Times",
+   "published": "2026-12-20T18:59:00Z",
+   "fetched": "2027-01-01T22:42:47Z",
+   "image": "https://d.latintimes.com/en/full/596693/panama-flagged-chemical-tanker-oris-sofi-transits-istanbuls-bosphorus.jpg",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "danube",
+    "crimea"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "fae3c7f28830",
    "lang": "ro",
    "title": "Statele Unite își reafirmă sprijinul pentru România și aliații NATO după atacurile rusești recente din Marea Neagră. Ce mesaj a transmis Ambasadorul SUA la NATO",
@@ -10306,138 +10440,6 @@
    ],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "ee4ed316e88c",
-   "lang": "en",
-   "title": "Romania blames Russia for Black Sea ship strikes",
-   "titles": {
-    "en": "Romania blames Russia for Black Sea ship strikes"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmVrdGs4WDUwQnJDYk5jNUtDZFBWN25EOWdTa1c1RGJyNXVMS3hqVVo2eThNbTN3OE1wVlVoaV9PYVNrYmRlQnBIOEZqb19jMUZIMHp3cXhQcFp2T29leUNwNG9Zd1BHLTl3Z254OEx5cjBMU3o2Z1UtOC1QNlA5b0VZMHZXWjgtdTY1bF82TTU0THhvejFITA?oc=5",
-   "source": "Breakingthenews.net",
-   "published": "2026-12-19T14:28:00Z",
-   "fetched": "2026-12-19T17:37:10Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "8569aa4ae9fb",
-   "lang": "ro",
-   "title": "Decizia NATO după atacurile asupra navelor comerciale în Marea Neagră: Ce sisteme de luptă a desfășurat în România",
-   "titles": {
-    "ro": "Decizia NATO după atacurile asupra navelor comerciale în Marea Neagră: Ce sisteme de luptă a desfășurat în România"
-   },
-   "summary": "Aliații NATO au desfășurat în ultimele săptămâni echipamente anti-drone în România, în urma unei serii de atacuri mortale cu aparate aeriene fără pilot asupra ...",
-   "url": "https://hotnews.ro/echipamente-nato-anti-drone-desfasurate-in-romania-dupa-atacurile-asupra-navelor-comerciale-in-marea-neagra-2439186",
-   "source": "HotNews.ro",
-   "published": "2026-12-19T14:20:10Z",
-   "fetched": "2026-12-26T12:56:28Z",
-   "image": "https://hotnews.ro/wp-content/uploads/2026/07/colaj-f16-drona2.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.uszdNAynJCzTVRLtAmmCJw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWh1MmtxUmxwdEpfSjFiSXJRb3lIeWhwcXhrSldXX25aSm5WRjJaZktFMWhNR3UxbG14Zl9IVmtzemlGeGI1N2I5TjlaWjdTbUlyV0czUkNDWXhFWnFSUVJMVmctUVlTNlJ1alNMXzc1cjRBWDdyd2J2aDhLSnRqNXYweEptTHB0VmF6WG5PN1BLSUp1THNVLTFVbzBPLWk5bFJ3RGNFQnJhZEsyeW5vM3NVaXl6S1pCMU1QaHY5Ml9EMjJiQWkwcGR1TW1rcEtnbGR2MGNsNlNHNFRHZVN0Z0ZHVEdTX1hpd2ZQTXVRMkhtZUZOWmpZ0gGCAkFVX3lxTE04UW1IbXZDTjlaRUVNUFVCek5LSEVRQm1LeWFVckNNcDJTOUpNbUdNOGx2NGpiTkR0NmxpQVdXTTRpa1h2cU90c3Q2ak0wMk9UTHFNMnF4d0pVdGlOemMwT3JWOHdKVHJ0MlZ6RUFZczI0QUliMnJpT3JjMmhXTG0ybmFGQXNzb0Q4cUJ3R25OZEdWMk5nV21iTndqa3NYWjR2eWYwNm81M3c2ako5Nk5rNVJpX1oyQlg0aEprd294Z194cEZ0MGlQMjYtSl9VM19WNTRLMDMzTzZfblhneGpYREFENktHeXdyNWJUVjhGbDBRTXQ1emZMaGtQV1RjcFRhQQ?oc=5"
-    },
-    {
-     "source": "Mediafax",
-     "url": "https://www.mediafax.ro/externe/aliatii-nato-au-luat-o-decizie-dupa-atacurile-asupra-navelor-comerciale-in-marea-neagra-ce-echipamente-au-fost-desfasurate-in-romania-23864083"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "a283dbf0c463",
-   "lang": "ro",
-   "title": "MAI, anunț după ședința privind securitatea la Marea Neagră: Obiectivul este identificarea din timp a pericolelor – drone, mine marine în derivă sau alte obiecte periculoase",
-   "titles": {
-    "ro": "MAI, anunț după ședința privind securitatea la Marea Neagră: Obiectivul este identificarea din timp a pericolelor – drone, mine marine în derivă sau alte obiecte periculoase"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNWEhjb2tZd0NzbjFtdS1FcWVtdjRLTGI1cTBrd3lSd3JrWFJoUFhWNnM3UTN3c2ZFbXFfUGF0THpOSVo5ck5oRlh5QUN3NThIQ3VRZ2U5bWZzNTBhMTlqYlNCWGlLbmlGaVVEenp1RVFtSkRyT3BqUWstSm50MW1HSDBhNVlyTDhiaXVqcGVOQWd5Wm9CMHFlbW4xTmFDOTFQU0wzOUZSRmRvQ1ZyYjdPbnN0Tk5menNxNFFBVXk2M0gtOFhmV1I4bFFtVHNjajAtbGdFcUs0bVRVUXVIOXNwbkFnRVJJTTdiUWNhY0lVeWVEampnSkdhNVpaZDlJTjdvN3U4aFNfZV9FYm0tcUxnQUI5XzNJTUN6QkE?oc=5",
-   "source": "MediaFLUX.ro",
-   "published": "2026-12-19T14:19:30Z",
-   "fetched": "2026-12-25T10:51:54Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "4ea8c7dcfdf7",
-   "lang": "ro",
-   "title": "Propunerea lui Macron pentru Trump după incidentele din Marea Neagră",
-   "titles": {
-    "ro": "Propunerea lui Macron pentru Trump după incidentele din Marea Neagră"
-   },
-   "summary": "Preşedintele francez Emmanuel Macron condamnă ultimele atacuri cu drone care au vizat mai multe nave comerciale în apropierea coastelor României.",
-   "url": "https://www.stiripesurse.ro/propunerea-lui-macron-pentru-trump-dupa-incidentele-din-marea-neagra_3946073",
-   "source": "Stiri pe surse",
-   "published": "2026-12-19T13:50:00Z",
-   "fetched": "2026-12-20T10:40:23Z",
-   "image": "https://www.bing.com/th?id=ONUT.51p0Cory-h097qC7ncG37g&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.51p0Cory-h097qC7ncG37g&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "da5a4918fd4c",
-   "lang": "en",
-   "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated",
-   "titles": {
-    "en": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
-   },
-   "summary": "A Panama-flagged tanker carrying two Indian sailors was targeted in a drone attack in the Black Sea on December 18. The crew abandoned the vessel, and the two Indian seafarers were evacuated to ...",
-   "url": "https://www.thedailyjagran.com/world/news/black-sea-attack-panamaflagged-tanker-carrying-2-indian-seafarers-hit-by-drone-crew-evacuated-10340574",
-   "source": "thedailyjagran.com",
-   "published": "2026-12-19T13:47:00Z",
-   "fetched": "2027-01-01T05:43:39Z",
-   "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/10/30/a322cb9a96596b2d6a3ed145c6af0ed51793382447554708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.EHKyFSPD-ir3vuIz7sZ04g&pid=News",
-   "topics": [
-    "attacks",
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABP News",
-     "url": "https://news.abplive.com/news/india/black-sea-drone-attack-2-indian-seafarers-safe-after-panama-flagged-tanker-abandoned-1880888"
-    },
-    {
-     "source": "Greater Kashmir",
-     "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599"
-    }
-   ],
    "img_checked": true
   }
  ]

@@ -7716,6 +7716,33 @@
    "name": "BAO RONG HAI",
    "score": 0,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-01T22:46:06Z",
+   "dir": "in",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-01T22:45:59Z",
+   "dir": "in",
+   "mmsi": "266476000",
+   "imo": "9410519",
+   "name": "NEPTUNUS",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2027-01-01T22:46:00Z",
+   "dir": "in",
+   "mmsi": "273414840",
+   "imo": "9846237",
+   "name": "OLGA",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

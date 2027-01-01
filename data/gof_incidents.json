@@ -5151,6 +5151,48 @@
    "lat": 59.6248,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273389870-1798843566",
+   "type": "ENTRY_RED",
+   "t": "2027-01-01T22:46:25Z",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.8987,
+   "lat": 59.6275,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273128320-20819",
+   "type": "COURSE_RU",
+   "t": "2027-01-01T22:46:25Z",
+   "mmsi": "273128320",
+   "imo": "9437983",
+   "name": "TSITRIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3149,
+   "lat": 59.9403,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273396150-1798822132",
+   "type": "DARK_VESSEL",
+   "t": "2027-01-01T22:46:25Z",
+   "mmsi": "273396150",
+   "imo": "9279422",
+   "name": "KAPITAN KOKOVIN",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3723,
+   "lat": 59.6243,
+   "detail": "no AIS for 358 min",
+   "alert": true
   }
  ]
 }
