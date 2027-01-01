@@ -49,7 +49,8 @@
     "translate_per_run_core": 25,
     "translate_headlines_to": ["en"],
     "curated_per_day": 3,
-    "deepl_monthly_limit": 450000,
+    "deepl_monthly_limit": 35000,
+    "machine_translate_posts": false,
     "deepl_stop_at_share": 0.85,
     "deepl_extra_stop_at_share": 0.7,
     "extra_translate_post_days": 21

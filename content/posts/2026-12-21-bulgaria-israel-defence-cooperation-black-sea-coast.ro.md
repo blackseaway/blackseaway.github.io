@@ -1,0 +1,11 @@
+---
+title: "Bulgaria și Israelul discută despre cooperarea în domeniul apărării, inclusiv despre protejarea coastei bulgare a Mării Negre"
+summary: "Ministrul bulgar al Apărării, Dimităr Stoianov, și ambasadorul Israelului, Yosef Levi Sfari, au discutat despre aprofundarea cooperării militar-tehnice, producție comună și posibilitatea ca Israelul să își împărtășească experiența în protejarea coastelor și a apelor teritoriale, având în vedere situația de securitate din Marea Neagră."
+---
+Ministrul bulgar al Apărării, Dimităr Stoianov, s-a întâlnit la 18 decembrie, la Sofia, cu ambasadorul Israelului în Bulgaria, Yosef Levi Sfari, pentru a discuta despre extinderea cooperării în domeniul apărării, a anunțat Ministerul bulgar al Apărării ([Armymedia](https://armymedia.bg/2026/12/18/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F-%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B5%D0%BB-%D1%89%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8F%D1%82-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B7%D1%88%D0%B8%D1%80/); [BTA](https://www.bta.bg/bg/news/bulgaria/1270473-vazmozhnostite-za-razshiryavane-na-satrudnichestvoto-v-otbranata-obsadiha-minist)).
+
+Discuțiile s-au concentrat pe cooperarea militar-tehnică și pe schimbul de experiență. Stoianov a spus că Bulgaria apreciază sprijinul Israelului pentru dezvoltarea capacităților armatei bulgare, inclusiv prin exerciții și instruire comune, și că se pregătește un nou program de investiții în apărare pentru perioada 2027–2035. Sfari a declarat că Israelul este pregătit să aprofundeze cooperarea, inclusiv prin producție comună și prin schimb de tehnologie și know-how.
+
+Cele două părți au discutat și dacă Israelul și-ar putea împărtăși experiența în protejarea coastelor și a apelor teritoriale, ținând cont de mediul de securitate complicat din regiunea Mării Negre, potrivit ministerului.
+
+Întâlnirea a avut loc în aceeași zi în care drone au lovit trei nave comerciale în marea teritorială a României, în largul Sulinei. Între octombrie și mijlocul lunii noiembrie, șapte nave comerciale au fost atacate în zona economică exclusivă a Bulgariei. La 15 decembrie, comisia parlamentară pentru apărare a respins o propunere a opoziției care ar fi permis forțelor armate să oprească dronele periculoase din zonă ([Black Sea Way](/ro/articles/bulgaria-russia-black-sea-silence-for-safety.html)).

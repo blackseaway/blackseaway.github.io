@@ -128,7 +128,8 @@ def load_posts(cfg: dict) -> list[dict]:
             recent = lang in core or (dt.date.today() - date).days <= extra_days
             if not cached or cached.get("hash") != digest:
                 cached = None
-                if not OFFLINE and recent:
+                # articles are translated by hand (<name>.ro.md / .bg.md); DeepL is a fixed total, not monthly
+                if not OFFLINE and recent and cfg["news"].get("machine_translate_posts", True):
                     if translator is None:
                         from translate import Translator
                         translator = Translator()
