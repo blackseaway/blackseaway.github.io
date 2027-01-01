@@ -2,8 +2,6 @@
 title: "Interdicția UE asupra GNL-ului rusesc începe cu o încărcătură din Yamal lângă Maroc, pe o navă sub pavilionul unui stat UE"
 summary: "Georgiy Brusilov era așteptat să aducă una dintre ultimele încărcături rusești în Europa. A mers însă mai departe spre Maroc, unde s-a apropiat de un metanier gol. Ambele nave au pavilioane ale unor state UE și sunt administrate din Grecia. Regulile UE permit un asemenea comerț cu țări terțe cel puțin până în iulie."
 ---
-![Hartă cu traseul ilustrativ al metanierului Georgiy Brusilov de la Sabetta, în Arctica rusă, până în apele din largul Marocului, și poziția navei Nikolay Zubov în Canalul Mânecii](/assets/uploads/2027-01-01-yamal-lng-brusilov-map.jpg)
-
 *Hartă: Black Sea Way, pe baza datelor de urmărire a navelor publicate de gCaptain și Energy News Beat.*
 
 Începând de astăzi, gazul natural lichefiat (GNL) rusesc nu mai poate fi importat în Uniunea Europeană nici măcar pe baza contractelor pe termen lung ([EU Perspectives](https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/)). O încărcătură așteptată chiar înainte de termen nu a mai ajuns. La 31 decembrie se afla în largul Marocului.

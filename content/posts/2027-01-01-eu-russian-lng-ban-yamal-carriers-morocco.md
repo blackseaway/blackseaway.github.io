@@ -3,11 +3,11 @@ title: "The EU ban on Russian LNG begins with a Yamal cargo off Morocco, on a sh
 date: 2027-01-01
 summary: "The Georgiy Brusilov was expected to bring one of the last Russian cargoes to Europe. Instead it went on to Morocco, where it approached an empty tanker. Both ships fly EU flags and are managed from Greece. EU rules leave room for such trade with third countries until at least July."
 author: Black Sea Way newsroom
+image: assets/uploads/2027-01-01-yamal-lng-brusilov-map.jpg
 kind: news
+pin_until: 2027-01-03
 draft: false
 ---
-![Map with an illustrative route of the LNG carrier Georgiy Brusilov from Sabetta in the Russian Arctic to the waters off Morocco, and the position of the Nikolay Zubov in the English Channel](/assets/uploads/2027-01-01-yamal-lng-brusilov-map.jpg)
-
 *Map: Black Sea Way, based on ship-tracking reports by gCaptain and Energy News Beat.*
 
 From today Russian liquefied natural gas (LNG) may no longer be imported into the European Union, even under long-term contracts ([EU Perspectives](https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/)). One cargo that had been expected just before the deadline did not arrive. On 31 December it was off the coast of Morocco.

@@ -6,7 +6,6 @@ summary: "From 1 January the Finnish Border Guard may prevent or stop damage to 
 author: Black Sea Way newsroom
 image: assets/uploads/2025-12-31-fitburg-boarding-finnish-police.jpg
 kind: news
-pin_until: 2027-01-02
 draft: false
 ---
 *Finnish forces descend from a helicopter onto the cargo ship Fitburg, 31 December 2025. Photo: Finnish Police, via [Yle](https://yle.fi/a/74-20202336), cropped.*
