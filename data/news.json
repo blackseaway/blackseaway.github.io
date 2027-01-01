@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:11:27Z",
+ "updated": "2027-01-01T13:18:38Z",
  "items": [
   {
    "id": "6402bbce2a37",
@@ -9913,30 +9913,6 @@
    "img_checked": true
   },
   {
-   "id": "c44acefa01f5",
-   "lang": "ro",
-   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
-   "titles": {
-    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
-   },
-   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
-   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
-   "source": "Libertatea",
-   "published": "2026-12-19T15:47:00Z",
-   "fetched": "2027-01-01T13:07:47Z",
-   "image": "https://images.libertatea.ro/1/7Dmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YjQ4M2NmMDZhZWNlOTZkZWU1ZTZkODEwMmQwNTEwNy5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -10456,6 +10432,30 @@
      "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123"
     }
    ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "12594da0017c",
+   "lang": "en",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "titles": {
+    "en": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+   },
+   "summary": "Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed ...",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "published": "2026-12-19T09:05:00Z",
+   "fetched": "2027-01-01T13:14:30Z",
+   "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-18T155649Z_605160640_RC2FAPA138KO_RTRMADP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA-800x446.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.xBDZy-KRmqRHmJPaKRH14Q&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
    "img_tried": true,
    "img_checked": true
   }
