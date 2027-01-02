@@ -7743,6 +7743,33 @@
    "name": "OLGA",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-02T03:29:29Z",
+   "dir": "in",
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "name": "SAANA",
+   "score": 15,
+   "tier": "green"
+  },
+  {
+   "t": "2027-01-02T03:29:34Z",
+   "dir": "in",
+   "mmsi": "636011282",
+   "imo": "9177545",
+   "name": "BERTOLLE",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2027-01-02T03:29:33Z",
+   "dir": "in",
+   "mmsi": "341806002",
+   "imo": "9292943",
+   "name": "ZEYNEP",
+   "score": 15,
+   "tier": "green"
   }
  ]
 }

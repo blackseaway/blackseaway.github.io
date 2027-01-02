@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T22:45:37Z",
+ "updated": "2027-01-02T03:29:59Z",
  "items": [
+  {
+   "id": "624c218bdf15",
+   "lang": "en",
+   "title": "Four Black Sea navies to meet in Istanbul as Russian drone strikes hit merchant ships",
+   "titles": {
+    "en": "Four Black Sea navies to meet in Istanbul as Russian drone strikes hit merchant ships"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZHlIRE1xZnNzWDA3TmplN1BjeTctUVd2YUhUSkNsWEx1dm1VSEd5bHBPZkxXekJ2WWZwSUpFUXllMWNudFc2cW9wbFpma01PRFUxVUpxOUxMT1R0MmJaV0lMVHc5RmlvNXBIQ2V6X3puX0hzTWZwR3Y0SC1UbUItTVNpUkVvX1U0RGpTUXdhTE15TUNDSHJOZWo2ZVZzbThqU3BGSVhVcFIyZ1JMaXNyM0RfZklfejFBSEdmamJ5WGotUWs?oc=5",
+   "source": "Euromaidan Press",
+   "published": "2027-01-01T23:11:44Z",
+   "fetched": "2027-01-02T03:26:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "81120ad85f22",
    "lang": "bg",
@@ -886,6 +908,28 @@
    "places": [
     "odesa"
    ],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "1466ca757676",
+   "lang": "en",
+   "title": "European Parliament calls for EU naval mission in Black Sea",
+   "titles": {
+    "en": "European Parliament calls for EU naval mission in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1c1eVRHOFpCT1djc0JGZXIyejJ2SkhlVURmeS1CUFA1Ym4yYjJnTFNXTW1hYzQ5SERDOTlSYnpOSjRXWmY2Tjcwc1F2aHJFQW9POEM0QUN1M3YwV3p2ZTRmV1NvcTNZZjg4bkgxY1hZRkZNaDdVU0NNdnZfV3dzSmdLV2cwM1RQQmpma0d0SEhTRWI3bVpPamd5OGNmRUp0MmUwZUpfOA?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-30T08:00:00Z",
+   "fetched": "2027-01-02T03:26:21Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "shipping"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -9362,6 +9406,34 @@
    "img_checked": true
   },
   {
+   "id": "b723d48a4a08",
+   "lang": "en",
+   "title": "Russian Drones Hit Three Ships in Romania’s Black Sea Waters",
+   "titles": {
+    "en": "Russian Drones Hit Three Ships in Romania’s Black Sea Waters"
+   },
+   "summary": "Three commercial vessels were struck by drones in Romania’s territorial waters on Friday, 18 December, while a drone exploded near a Romanian rescue vessel responding to an emergency call. The captain ...",
+   "url": "https://www.romaniajournal.ro/society-people/russian-drones-hit-three-ships-in-romanias-black-sea-waters/",
+   "source": "romaniajournal",
+   "published": "2026-12-20T01:43:00Z",
+   "fetched": "2027-01-02T03:26:21Z",
+   "image": "https://www.bing.com/th?id=ONUT.jwOz1jlgeUvgcCehnmPleQ&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.jwOz1jlgeUvgcCehnmPleQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "The Business Standard",
+     "url": "https://www.tbsnews.net/videos/tbs-english/romania-accuses-russia-after-three-cargo-ships-hit-black-sea-drones-1638011"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "d3afbfe966b1",
    "lang": "en",
    "title": "Black Sea ship attacks hit 460 vessels, NZ freight at risk",
@@ -9499,6 +9571,31 @@
     "attacks"
    ],
    "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "7485cc89d48c",
+   "lang": "en",
+   "title": "Romania blames Russia for attacks on three ships in Black Sea",
+   "titles": {
+    "en": "Romania blames Russia for attacks on three ships in Black Sea"
+   },
+   "summary": "Romanian president Nicusor Dan has identified Russia as responsible for attacks on a trio of merchant ships in the western area of the Black Sea over the last three days. Dan said: “For all the ...",
+   "url": "https://www.tradewindsnews.com/casualties/romania-blames-russia-for-attacks-on-three-ships-in-black-sea/2-1-2091526",
+   "source": "TradeWinds",
+   "published": "2026-12-19T21:34:00Z",
+   "fetched": "2027-01-02T03:26:21Z",
+   "image": "https://image.dngroup.com/global/nhst/binary/2721897e415282cf439477442c667c7b?crop=1443%2C722%2Cx1%2Cy81%2Csafe&width=1200&format=webp&quality=80",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "trusted": true,
    "also": [],
    "img_tried": true,
    "img_checked": true
@@ -10346,98 +10443,6 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "71f5d324dcc5",
-   "lang": "en",
-   "title": "Romania downs drone over Black Sea amid escalating attacks on cargo ships",
-   "titles": {
-    "en": "Romania downs drone over Black Sea amid escalating attacks on cargo ships"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWld6cTZHMUlnU3RkMVZXOW90bTBCbXNWTGE1RmI3clViZE0tSWtVQjNRYnZ2dWVKMHl3YjF0MUx3ci1xbzJiTkFPZkdfR3d5MGI1Z0xwRm5xQ040UnR1OWpZWTg5RDNSV3RRd1RZRmpjWFh4VlFCZXlhRmlTZlhlMHlfUHRaT21uNE1TMkU3amlnTVRfVElCUHBOSllBcVVieWFNbmpn?oc=5",
-   "source": "TVP World",
-   "published": "2026-12-19T15:06:00Z",
-   "fetched": "2026-12-22T07:08:44Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "2d65b8d40a30",
-   "lang": "ro",
-   "title": "Ministrul de Externe, Dan Neculăescu, după atacurile din Marea Neagră: „Trebuie să fie o mare a oportunităților, nu a războiului”",
-   "titles": {
-    "ro": "Ministrul de Externe, Dan Neculăescu, după atacurile din Marea Neagră: „Trebuie să fie o mare a oportunităților, nu a războiului”"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOGZPOHhvRURmUEhzUHlZVkZwMC1jZUN0TTZJbVQ4QU92U0M3ckZfY0FDcFFuTEJDam4xMnZScWgwcWk2ZHJ6cVZMRko1M0VLaGVYSnl1eVVIRHZ4eUsxSU5tcFVqNU5BUmExZVNuWTBrUVp1QzJIUzBGVnprSGJSR1Zteng1ZE8xN1E0Yi1DY3VrdTBobWZ5N2hYTFYxc25mNFZoeWdnbUhRckFvaElYb21ybnJIeW1qZ2FvU2ZlRWRSd2FlLVBaZ3FRRDhwd2ZwSktCc3psWGRhY3VMVUZYRVc2Z1hBRGttMG9GVWFXRkdNQ3lwQzgtXzdSS2E3SFk?oc=5",
-   "source": "Realitatea.NET",
-   "published": "2026-12-19T14:47:00Z",
-   "fetched": "2026-12-19T15:39:51Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "391027e9e035",
-   "lang": "ro",
-   "title": "Emmanuel Macron, după atacurile cu drone: „Încetarea focului anunțată de președintele Trump pentru Crăciun și Anul Nou trebuie să se extindă la Marea Neagră”",
-   "titles": {
-    "ro": "Emmanuel Macron, după atacurile cu drone: „Încetarea focului anunțată de președintele Trump pentru Crăciun și Anul Nou trebuie să se extindă la Marea Neagră”"
-   },
-   "summary": "Președintele francez Emmanuel Macron condamnă ultimele atacuri cu drone care au vizat mai multe nave comerciale în apropierea coastelor României. „Îmi reafirm convingerea că încetarea focului anunțată ...",
-   "url": "https://ziare.com/emmanuel-macron/nave-atacate-drone-marea-neagra-2054719",
-   "source": "Ziare.com",
-   "published": "2026-12-19T14:44:00Z",
-   "fetched": "2026-12-19T23:37:09Z",
-   "image": "https://s1.ziareromania.ro/?mmid=18b0156b0eb1874f58",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.7JvO4WKrBtOonRuq5oYm8A&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "1ec41673b3cd",
-   "lang": "ro",
-   "title": "Acționarii companiei care administrează Portul Constanța, convocați în Adunarea Generală! Rectificarea bugetului pe 2026 și modificarea contractelor administratorilor ...",
-   "titles": {
-    "ro": "Acționarii companiei care administrează Portul Constanța, convocați în Adunarea Generală! Rectificarea bugetului pe 2026 și modificarea contractelor administratorilor ..."
-   },
-   "summary": "Acționarii CN Administrația Porturilor Maritime SA Constanța, societatea care administrează Portul Constanța, au fost convocați în AGOA.",
-   "url": "https://ziarulamprenta.ro/economie/actionarii-companiei-care-administreaza-portul-constanta-convocati-in-adunarea-generala-rectificarea-bugetului-pe-2026-si-modificarea-contractelor-administratorilor-pe-ordinea-de-zi/613196/",
-   "source": "ziarulamprenta",
-   "published": "2026-12-19T14:39:00Z",
-   "fetched": "2026-12-20T11:39:52Z",
-   "image": "https://ziarulamprenta.ro/wp-content/uploads/2026/12/portul-constanta-acvatoriul-portului-constanta-seara-ZA-1.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.mDUZXEEPKlRImjsjwDZZtg&pid=News",
-   "topics": [
-    "ports"
-   ],
-   "places": [
-    "constanta"
-   ],
    "also": [],
    "img_tried": true,
    "img_checked": true
