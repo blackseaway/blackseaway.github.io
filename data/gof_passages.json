@@ -7906,6 +7906,28 @@
    "port": "primorsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-02T16:37:25Z",
+   "dir": "in",
+   "mmsi": "276462000",
+   "imo": "7004342",
+   "name": "SKORPION",
+   "score": 0,
+   "tier": "green"
+  },
+  {
+   "t": "2027-01-02T16:37:19Z",
+   "dir": "out",
+   "mmsi": "273354680",
+   "imo": "9645059",
+   "name": "SOFIA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }

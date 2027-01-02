@@ -5305,6 +5305,20 @@
    "lat": 59.7188,
    "detail": "no AIS for 231 min",
    "alert": true
+  },
+  {
+   "id": "COURSE_RU-273258030-20820",
+   "type": "COURSE_RU",
+   "t": "2027-01-02T16:39:00Z",
+   "mmsi": "273258030",
+   "imo": "9256054",
+   "name": "NEVSKIY PROSPECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.3326,
+   "lat": 59.9476,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

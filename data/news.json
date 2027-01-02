@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-02T15:19:11Z",
+ "updated": "2027-01-02T16:38:13Z",
  "items": [
+  {
+   "id": "eeb7a3a3febb",
+   "lang": "ro",
+   "title": "Nou atac rusesc în Marea Neagră",
+   "titles": {
+    "ro": "Nou atac rusesc în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teXBmTlhHUHZQQTdHUVBZWGxaeGdJbzJmVDJaLUN4Ni1CWDZabDZkSVNNRHhNN1gwR1NudTBPaW9zYkhLbWtvN09QakItRHdObXN4VkdweEJUYnVwSEdGMEE4eElveV8tQmVybElB?oc=5",
+   "source": "Veridica.ro",
+   "published": "2027-01-02T15:40:01Z",
+   "fetched": "2027-01-02T16:34:05Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "114bb9b47216",
    "lang": "bg",
@@ -67,35 +88,6 @@
    "places": [],
    "also": [],
    "img_checked": true
-  },
-  {
-   "id": "53aeb4a13db6",
-   "lang": "ro",
-   "title": "Rusia spune că forţele sale au lovit în Marea Neagră o navă care transporta marfă destinată armatei ucrainene",
-   "titles": {
-    "ro": "Rusia spune că forţele sale au lovit în Marea Neagră o navă care transporta marfă destinată armatei ucrainene"
-   },
-   "summary": "Ministerul Apărării din Rusia a declarat sâmbătă că forţele sale au lovit o navă care transporta marfă destinată armatei ucrainene în Marea Neagră, anunţând totodată sfârşitul unui armistiţiu temporar de Anul Nou.",
-   "url": "https://www.digi24.ro/stiri/externe/rusia-spune-ca-fortele-sale-au-lovit-in-marea-neagra-o-nava-care-transporta-marfa-destinata-armatei-ucrainene-4103197",
-   "source": "Digi24",
-   "published": "2027-01-02T10:42:28Z",
-   "fetched": "2027-01-02T11:25:39Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA2JTJGMzExMzEzNV8zMTEz/MTM1X05hdmEtY29tZXJjaWFsYV8uanBn/Jmhhc2g9ZDljYTc2OGIwNmI4YWNlNWU0MzNkMDg3Nzg4MWI5NDk=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0dFMUFqbW9uOEx5UWhIUllERjhsN0dBMV8xSkxMTmtBQXhXN2ZKdTJ4b25JM0xOUE9jNmE2a1haUDFWYW1UNzFacDRaTFA5bjdPeUkzNkQ0Q2JZcXhsNTdnZS1yZlBCT3lRbHJoakYwb0NQY2IxWWdTNVU5NExEZ2UzYmMxNTkybWlZS1lCYUZfRmx4SU9rOGQtX1lHZExSS3lRY0hHU2k2Qk5GMjE1NjhZbHFOeFVhOWNQZmJoVHJPMU55UkFrVGRXNzVIVi1iTk1xNg?oc=5"
-    }
-   ],
-   "img_checked": true,
-   "img_tried": null
   },
   {
    "id": "7cea0f6e3cc4",
@@ -171,6 +163,10 @@
     {
      "source": "tvrinfo.ro",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMWpCTEJBek8yMTV1NHg3TDlQa2ItODFXOXY2YUhyeG9sOWF6VGdybmpZUmpzajhDTmtxdHpXQXllODcxVF9RZTkxNzhLa3lFOEstVWw5MXJMOWxvX1JsdmVZZ3RpMV9ybmFwNTdialNpY0RNeHVUbzljN18zRmp3YzNKRENqcF9rSFBGeVBkVVdVWUVhU3FQRjhXb0k0UEZVWTBhOGJJNUVVdjlzOUJRYkk2RnZKUDJiUGxPbE90aUlNbENCQ1E?oc=5"
+    },
+    {
+     "source": "TVR Info",
+     "url": "https://tvrinfo.ro/rusia-reia-atacurile-in-marea-neagra-dupa-armistitiul-de-anul-nou-a-lovit-o-nava-cu-armament-pentru-ucraina/"
     }
    ],
    "img_tried": true,
@@ -200,6 +196,14 @@
     {
      "source": "ZiarulNational",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGhpeUpwUlpZcGhydkJrbTNSZEpKb24xbmNRZDBTQk52aWZCblpXNzI0Z1AtVGNMYldRNVNIN2VxVFdjNkpYZG1KZHJOMXFUa1lSU3d3WEZJZWJoYm51cDNpcTJBbEVST1B0UzdDSjl3SzRoYnN2eEktT3RIXzRUaXdBVk5pY2ZsTnNiQkJrcmlQZmlGRTRVU0M1TEt0ajR1eVl4R21ld3pUOUFEMV9kcmJDLUxRWUFXbm1DczNLdlNNNjQ?oc=5"
+    },
+    {
+     "source": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/rusia-spune-ca-fortele-sale-au-lovit-in-marea-neagra-o-nava-care-transporta-marfa-destinata-armatei-ucrainene-4103197"
+    },
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0dFMUFqbW9uOEx5UWhIUllERjhsN0dBMV8xSkxMTmtBQXhXN2ZKdTJ4b25JM0xOUE9jNmE2a1haUDFWYW1UNzFacDRaTFA5bjdPeUkzNkQ0Q2JZcXhsNTdnZS1yZlBCT3lRbHJoakYwb0NQY2IxWWdTNVU5NExEZ2UzYmMxNTkybWlZS1lCYUZfRmx4SU9rOGQtX1lHZExSS3lRY0hHU2k2Qk5GMjE1NjhZbHFOeFVhOWNQZmJoVHJPMU55UkFrVGRXNzVIVi1iTk1xNg?oc=5"
     }
    ],
    "img_tried": true,
