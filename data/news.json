@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T16:38:13Z",
+ "updated": "2027-01-02T18:23:26Z",
  "items": [
+  {
+   "id": "a130b80baa9d",
+   "lang": "bg",
+   "title": "Руска атака в Черно море: Поразен е кораб с военни товари за Украйна",
+   "titles": {
+    "bg": "Руска атака в Черно море: Поразен е кораб с военни товари за Украйна"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnkyNkJKS05GdmR5UFB5dVRkVWhDV2Y3Yi1RTnZybDdlSW5MS3BDUGhndDNORE1ZamkzbFR5UjBabG5vY1RXdEszc3dveHJwaTRZN1lEa2tGQ2tJS2FnNU5MQmo1Z2l4cjJTTDdZQ01kZDNkWlVUUHBjbWh3SmlIVUtJNjIwQ1lNMHd5YUVLRHJpbW0yVGFDQUpWWGNhMkFXdnpvU0QzR3VHeEpPWnFZ?oc=5",
+   "source": "Blitz.bg",
+   "published": "2027-01-02T16:47:00Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "ebfa72644aa4",
+   "lang": "bg",
+   "title": "Русия удари кораб в Черно море, превозвал оръжие за Украйна",
+   "titles": {
+    "bg": "Русия удари кораб в Черно море, превозвал оръжие за Украйна"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25oRTEwcG1wMGNvaWdyNHYzVTRGSWQzcGVhcnRTN09RQUhCemVmSzNlLURleXNLc1E2M0xWTFhDMHR2MmtDamMxLVZrLXlOUUd6NXRwd2tWNzVuWGd5d01BcjJNa0RxUWludzFQelVkQzE3U0hZaGdCUExUZFU5RDNSNTRmUkpReFZQSUpLUdIBlAFBVV95cUxPdlVrTzBSS2hEWmNIUDVXblQyVnQ3b2dwUXljdl8yOTlsTnJSUkZmZXR2a3NKUUxNbV9iWnUxTk5pVHU1Q1BDZ08tNFVDaFJKUmRCTW1ZeXJWN2Y3aUhaLW1QeDVPTWhLT2djYVVqZkdDaEVlTll1SWVWX3hZbTVSSlM4TFAtWUpBcDE5cC1ROEN2RGpU?oc=5",
+   "source": "marica.bg",
+   "published": "2027-01-02T16:20:00Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "eeb7a3a3febb",
    "lang": "ro",
@@ -90,6 +134,28 @@
    "img_checked": true
   },
   {
+   "id": "53aeb4a13db6",
+   "lang": "ro",
+   "title": "Rusia afirmă că forţele sale au lovit o navă cu legături militare în Marea Neagră",
+   "titles": {
+    "ro": "Rusia afirmă că forţele sale au lovit o navă cu legături militare în Marea Neagră"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3gtOTR1Z2pGRVpNVHBkMEdSeDYxQmdyX2VYdFpFMzBwZllBa1doY3FPcXpzYlRmbW10YVBQVE1WUEVKcDZ0NWZjd2huLTJBb0VSbGxzbGlQMW5NSVp5WTdsSVN4TGhNazVwYnNFUms3OHVaTGF0b3ZSUnJCV3RQd2ZCcGFiLUZmU1hyRkU4d3BneHZRWUJnanA2OWdjZFMxVWlYWWdhcU54cExXTlcwYmJ3bHk?oc=5",
+   "source": "FocusPress",
+   "published": "2027-01-02T10:56:28Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "7cea0f6e3cc4",
    "lang": "bg",
    "title": "Край на примирието: Русия удари кораб в Черно море",
@@ -136,6 +202,55 @@
    "img_checked": true
   },
   {
+   "id": "8e7b5da73a05",
+   "lang": "en",
+   "title": "Russia Claims Strike on Cargo Ship With Military Supplies for Ukraine",
+   "titles": {
+    "en": "Russia Claims Strike on Cargo Ship With Military Supplies for Ukraine"
+   },
+   "summary": "Russia says it struck a cargo ship southwest of Odesa that was carrying military supplies to Ukraine, hours after a New Year truce expired.",
+   "url": "https://thedefensepost.com/2027/01/02/russia-claims-strike-on-cargo-ship-with-military-supplies-for-ukraine/",
+   "source": "The Defense Post",
+   "published": "2027-01-02T06:14:00Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "https://thedefensepost.com/wp-content/uploads/2027/01/russia-strike-cargo-ship-tdp.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.At_GQsi3d68HLCXp_74FjQ&pid=News",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [
+    "odesa"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
+   "id": "c5b30c5e9a6c",
+   "lang": "ro",
+   "title": "Știri Constanța Linia 42 circulă deviat din cauza aglomerației din Portul Tomis",
+   "titles": {
+    "ro": "Știri Constanța Linia 42 circulă deviat din cauza aglomerației din Portul Tomis"
+   },
+   "summary": "CT Bus anunta modificarea temporara a traseului autobuzelor de pe linia 42, din cauza aglomeratiei din zona Portului Tomis, municipiul Constanta. Astfel, potrivit anunutului, autobuzele ...",
+   "url": "https://www.ziuaconstanta.ro/stiri/actualitate/stiri-constanta-linia-42-circula-deviat-din-cauza-aglomeratiei-din-portul-tomis-966210.html",
+   "source": "Ziua de Constanța",
+   "published": "2027-01-02T05:27:00Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "https://www.ziuaconstanta.ro/images/stories/2026/12/22/C%C4%82T%C4%82LINA/ct-bus.JPG",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.ER8KANW78paeDhikoMjQ3A&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ead105e1c1b7",
    "lang": "ro",
    "title": "Rusia a lovit o navă în Marea Neagră, imediat după expirarea armistițiului de Anul Nou",
@@ -167,6 +282,10 @@
     {
      "source": "TVR Info",
      "url": "https://tvrinfo.ro/rusia-reia-atacurile-in-marea-neagra-dupa-armistitiul-de-anul-nou-a-lovit-o-nava-cu-armament-pentru-ucraina/"
+    },
+    {
+     "source": "Evenimentul Zilei",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGxUZ0NpYjJPTFNWNm5tZ2VBanRMemZuUExFSjJmeElPbTVlMXZfOElwTlNKcEJDUW9xTjlxYmRpMkp4UUNROGFOcEp5QWhSVWhDdlB5VUpGTlVJaDJiOG03dnYwZTNEZ0tYTWJPV05qQ2poMlo4djM5OHpyb2ZFS1l3NVZNSXhJSklpOXBIcHA2cnhaNVdTV19hVDU2YXBGZDREZw?oc=5"
     }
    ],
    "img_tried": true,
@@ -9659,6 +9778,30 @@
    "img_checked": true
   },
   {
+   "id": "fdae71f1eb6a",
+   "lang": "en",
+   "title": "EU Chief Ursula von der Leyen Condemns Russian Attacks on Commercial Ships in Romania's Waters; Calls for Stronger Black Sea Security",
+   "titles": {
+    "en": "EU Chief Ursula von der Leyen Condemns Russian Attacks on Commercial Ships in Romania's Waters; Calls for Stronger Black Sea Security"
+   },
+   "summary": "EU Chief Ursula von der Leyen Condemns Russian Attacks on Commercial Ships in Romania's Waters; Calls for Stronger Black Sea Security - ...",
+   "url": "https://ibgnews.com/2026/12/20/eu-chief-ursula-von-der-leyen-condemns-russian-attacks-on-commercial-ships-in-romanias-waters-calls-for-stronger-black-sea-security/",
+   "source": "IBG News",
+   "published": "2026-12-20T08:32:00Z",
+   "fetched": "2027-01-02T18:19:47Z",
+   "image": "https://ibgnews.com/wp-content/uploads/2026/12/EU-Condemns-Black-Sea-Attacks.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.vPLrIGtwVGl-apAeCUTQfg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "ce1c96fd2996",
    "lang": "en",
    "title": "Montreux Does Not Cover Merchant Ships Beyond the Straits",
@@ -10309,157 +10452,6 @@
     "policy",
     "attacks",
     "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "b44785b22cc2",
-   "lang": "ro",
-   "title": "Kaja Kallas, după atacurile rusești asupra navelor din Marea Neagră: „Moscova nu are nicio intenție de a pune capăt războiului”",
-   "titles": {
-    "ro": "Kaja Kallas, după atacurile rusești asupra navelor din Marea Neagră: „Moscova nu are nicio intenție de a pune capăt războiului”"
-   },
-   "summary": "Șefa diplomației europene, Kaja Kallas, condamnă atacurile rusești asupra navelor comerciale din apele teritoriale ale României și afirmă că acestea demonstrează că Moscova nu intenționează să pună capăt războiului. Uniunea Europeană își reafirmă solidaritatea cu România și pregătește un protocol…",
-   "url": "https://www.digi24.ro/stiri/externe/ue/kaja-kallas-dupa-atacurile-rusesti-asupra-navelor-din-marea-neagra-moscova-nu-are-nicio-intentie-de-a-pune-capat-razboiului-4088091",
-   "source": "Digi24",
-   "published": "2026-12-19T21:20:06Z",
-   "fetched": "2026-12-26T14:35:06Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjE5JTJGMjY0NTQ2MF8yNjQ1/NDYwX2thamEta2FsbGFzLTEuanBnJmhh/c2g9N2IyNDNjNDMyYmUzMDNjNWI0ODdkOTMxNDE4MjlhY2U=.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "News.ro",
-     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQaW45MmtWMkJhNEpGOHgyaXhxeFZBY09ESV9iTmtlOUNnRDdyRE5kOENob0NKaDgyOXRlcXhZdWZkeHgzNnFaQTM4YlVVTjlkQ19tWTU1UWc1eVJzRGwxYlY4WUsyOVV5QmtMcFE2YkdkWWJBSFpGVGJlUlQ5QnNVTlRWQkozYm9CM1dyNkVJY2J5RFpudjdtb3BpbE1kc1lqMjAyOG9lTHVwY2ZibEotVk9IQ0tHUi1tdlFUVk9rWUlNdFBoS3FjQndfeTVQRXBRYUhsWXJZS2lsN1BMbjB0Q1dnSHN2MWxaY1dPSnNDSDAwV3lHb0lveEVuV2p5SFE2MHY5TE1hSkYxU0loMzhfN3hYUnN6cV9nUFI0S3NlSkZ5djg0OUlRalAxeG5KMExoZDQ1Sy10dmtFVS1NUjNnZ1VhWmZFTlpIV0RpSzc2dmFqNjRCZjAyWWVWZE1nY21TSlAydEdSaEU3NkphclgtanlCWnZsOUp1?oc=5"
-    },
-    {
-     "source": "Digi24",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZGk4eTRFYlA1azAtZ3ZuRnlBNnhpSlVaV083WE1BMDV6eHU4Z0pvbXBkM2RSTk05Tjl2WVdfbkNwbDJVNTRmNXVITFVLaUlHUnlFRjBzMjhSUTJsT2FpSnJqZVdURjBNT2hXMmlEMWhfYUZfajBVbzRSVVZPTEpyTTUwU0xBYzRUbXVpVWNNMG5iUHJmSzJ3bGFuOU51TU5HemNBTFRmVUpvUFY2eW1TaXNkVkl4c3NfNVI5ZlZHanFEUHpFTmpHVGVXVnZ1cll0WUtTUHZ1clJnaHZTNmhaVGRkbklweWdDeW5RSG9oeTdhRUdaUzlMajJWRml4eUnSAYoCQVVfeXFMUFdrTlBfaTNqV2Z3MWNMQXhqUkx5Umo5R0ZoOXo0Zmt4RHZkdUhob1BqX01OaVdNRDRCbkpUeFNESU9WZmRYX1VNVnU4eng3cFQ4ZkZmTllqYW9fa3hodGI1ZTB3MFBNQ0VKQVI3UHR5TXBObXUzZlcwUFpUSlV0SnFxcXFSdkk4M2NuTTBSWHd2c20zZWpXc1JLLWxpSHd4V1NkLWo2RGVmNERDeEoySnlzaDVCOE9OU0E4Rm9LNVJjS2RrbURhdFozTFVwaDI3eTlhNTRGZ1BhZXhwVHUtQTRrNm5KOGZxYjhOZXlocHVUbVYtZjJjZ18xY1hDTXc3Wk4yc3NxZkhZT0E?oc=5"
-    }
-   ],
-   "img_tried": null,
-   "img_checked": true
-  },
-  {
-   "id": "fc6493248442",
-   "lang": "en",
-   "title": "Ukraine Receives IRIS-T System as Russia Reports Strike on Ship off Odesa",
-   "titles": {
-    "en": "Ukraine Receives IRIS-T System as Russia Reports Strike on Ship off Odesa"
-   },
-   "summary": "Ukraine has received another IRIS-T air defence system from Germany, President Volodymyr Zelensky said in his address on 20 December. The delivery was carried out under an agreement previously reached ...",
-   "url": "https://fakti.bg/en/world/1113271-ukraine-receives-iris-t-system-as-russia-reports-strike-on-ship-off-odesa",
-   "source": "Fakti.bg",
-   "published": "2026-12-19T21:00:00Z",
-   "fetched": "2026-12-20T17:55:37Z",
-   "image": "https://www.bing.com/th?id=ONUT.fzjzAk08WuYe59zSca1ZIw&pid=News",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.fzjzAk08WuYe59zSca1ZIw&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e8f6914939b6",
-   "lang": "en",
-   "title": "The Odessa Court of Appeals Overturned the Debt for Ships Damaged by a Drone",
-   "titles": {
-    "en": "The Odessa Court of Appeals Overturned the Debt for Ships Damaged by a Drone"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUtmYzFkT1ZqSjFPTmlHYlVXUjdOMk5mRXNJeFJvN0hmQVBxVjJHZk9Nd3AtdFpwNjRrNnZ0SmE3cXdBZW1NTDh6dVo3T0RPRTYtV2pNVGM0bE1VWjY3cmxYNTVPQW1zYlhobGZPQ3NTdEpZeFdBdkt5S2pMZEpkS2EyOVJUTl9TVXZkdHJqc0VrN293RmZMejZkc0Vjazl6YkExSHQ2cS1RZ0MxZ3lUSlJqTjhadw?oc=5",
-   "source": "Інтент",
-   "published": "2026-12-19T20:43:15Z",
-   "fetched": "2026-12-20T11:39:52Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [
-    "odesa"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "1435d1ebc2bf",
-   "lang": "bg",
-   "title": "Три кораба пламнаха за ден край Сулина: Румъния вдигна F-16, Москва мълчи (ВИДЕО)",
-   "titles": {
-    "bg": "Три кораба пламнаха за ден край Сулина: Румъния вдигна F-16, Москва мълчи (ВИДЕО)"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWFaVnNVc0phdG5JNXhUSlFNWHFKUWVpSWVBRncxNVd4V1ZHc1EtclVmYU43UUcxd3E5dm9MUUgzYmtoZEZVVjRJdWNOZm5BelhqaHQxZlA3SHhGZ2FWUVpKN1dIMjFIWlY4Z2Q1S3ZNaU5wZkdfLVpacTBTRkU4d01FVl8tc2RkMzlRZWE0MFdQbzRpVUpWeWtvZTk0VG9RREE?oc=5",
-   "source": "SafeNews.bg",
-   "published": "2026-12-19T20:00:29Z",
-   "fetched": "2026-12-26T18:03:33Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "danube"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "a767dcafb7c9",
-   "lang": "bg",
-   "title": "Брюксел с остра реакция след руските удари по кораби в Черно море",
-   "titles": {
-    "bg": "Брюксел с остра реакция след руските удари по кораби в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0Q4dnJOUGpIczV6NGhmNkF6ZVIxamxNVVVTUmMyRDJNUEZnUXQ2V1ByVEZULXRkU01rSS1BQ3k1eU4zR1puWkdoTkZlVjdiNi1hUnMwbW9nOFRDMVVvX1gtU1ZSUHBTYVJTeUZCOGlDa1Y3UXRHSXFZQlZrWWdxc3ZrYXZPY2lBNW9NY3FkZEJDajlqby1LNTlxUlZvNTdmU3c?oc=5",
-   "source": "Евроком",
-   "published": "2026-12-19T19:55:00Z",
-   "fetched": "2026-12-19T20:41:59Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c65a0520091c",
-   "lang": "en",
-   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-   "titles": {
-    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
-   },
-   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
-   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
-   "source": "Greater Kashmir",
-   "published": "2026-12-19T19:54:00Z",
-   "fetched": "2027-01-02T15:15:41Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
    ],
    "places": [],
    "also": [],

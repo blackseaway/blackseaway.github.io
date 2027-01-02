@@ -7928,6 +7928,45 @@
    "port": "vysotsk",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-02T18:23:29Z",
+   "dir": "out",
+   "mmsi": "572142220",
+   "imo": "9273636",
+   "name": "SPICA",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T18:23:36Z",
+   "dir": "out",
+   "mmsi": "219034372",
+   "imo": "9992153",
+   "name": "TERN DAL",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T18:23:34Z",
+   "dir": "out",
+   "mmsi": "266476000",
+   "imo": "9410519",
+   "name": "NEPTUNUS",
+   "score": 15,
+   "tier": "green",
+   "laden": false,
+   "port": null,
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
