@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-02T07:49:47Z",
+ "updated": "2027-01-02T09:39:05Z",
  "items": [
+  {
+   "id": "e5b3a4fbd6c3",
+   "lang": "ro",
+   "title": "Bobotează 2027, la Constanța. Restricții de circulație în zona peninsulară și Portul Tomis",
+   "titles": {
+    "ro": "Bobotează 2027, la Constanța. Restricții de circulație în zona peninsulară și Portul Tomis"
+   },
+   "summary": "Cu prilejul sărbătorii Bobotezei, pe 6 ianuarie 2027, la Constanța va avea loc tradiționala procesiune religioasă, care va porni de la Catedrala Arhiepiscopală „Sfinții Apostoli Petru și Pavel” către ...",
+   "url": "https://atacdeconstanta.com/boboteaza-2027-la-constanta-restrictii-de-circulatie-in-zona-peninsulara-si-portul-tomis/",
+   "source": "atacdeconstanta",
+   "published": "2027-01-02T00:28:00Z",
+   "fetched": "2027-01-02T09:34:55Z",
+   "image": "https://atacdeconstanta.com/wp-content/uploads/2027/01/constanta-peninsula.jpg",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.9CyOw7woQ1aqGrKFANb9Zw&pid=News",
+   "topics": [
+    "ports"
+   ],
+   "places": [
+    "constanta"
+   ],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
   {
    "id": "624c218bdf15",
    "lang": "en",
@@ -256,6 +280,10 @@
     {
      "source": "RBC Ukraine on MSN",
      "url": "https://www.msn.com/en-ca/news/other/t%C3%BCrkiye-to-hold-talks-with-ukraine-romania-and-bulgaria-on-black-sea-security/ar-AA2kKfpm"
+    },
+    {
+     "source": "bgnes",
+     "url": "https://www.bgnes.com/politics/bulgaria-turkey-romania-and-ukraine-to-discuss-black-sea-security"
     }
    ],
    "img_tried": true,
@@ -976,6 +1004,50 @@
    "source": "Shipping Telegraph",
    "published": "2026-12-30T08:00:00Z",
    "fetched": "2027-01-02T07:46:14Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "a29245539505",
+   "lang": "en",
+   "title": "Multiple crewmembers killed as grain ship hit in Black Sea",
+   "titles": {
+    "en": "Multiple crewmembers killed as grain ship hit in Black Sea"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVpqTXpneFVJWEF6MGJpQkRWSGNBR3A5NzUxZFVOdmU2aFlRNFhDbHBGVDBVNmtUS2xnTnJRTjBUNmhHNmZlWG8wcGJLTnJsZ2h5VVFPR3BfSDhPcHdNT3NvcE9Na1JRRTBaVG5ZclR5amRvOTR4R3h4c3dFTU1kb3ZiRGR5REpLU0twWjhpSHpnZ1Nvc0VWbzRZcWl2bGRYTFlKRlI4X2tNZw?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-30T08:00:00Z",
+   "fetched": "2027-01-02T09:34:55Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "shipping",
+    "grain"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "7614113b46dc",
+   "lang": "en",
+   "title": "Turkish roro cargo attack prompt Ankara to renew call for Black Sea safety",
+   "titles": {
+    "en": "Turkish roro cargo attack prompt Ankara to renew call for Black Sea safety"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM29hUklad0ZDRXRnZ0xYSGJoekpLbG1pb3Y2MlF0bkUtMzRMZ0pXUWxVbzBnaDVwNjdwMmlZQ0poX2FudmVOdkhZdFBINTZldnVTRDRvSF9iRmkxUjZDZ2xSUkhBSW5fbmVmTTk3Mmg1TzVrMnhzSy1ZcWtqSUVoTEwtbGF4cHJYbTROSWc2dXhvY2t4U0ZxQm5OYXpsMnZUWWQ5LWwwR1lLNzYtdm94ZWo0aU45ajZWRkluczZqWQ?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-30T08:00:00Z",
+   "fetched": "2027-01-02T09:34:55Z",
    "image": "",
    "fallback_image": "",
    "topics": [
@@ -10362,77 +10434,6 @@
    "places": [],
    "also": [],
    "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "9b36c22a8a87",
-   "lang": "bg",
-   "title": "Брюксел обещава милиони за Черно море, ще получи ли Бургас спасителен кораб?",
-   "titles": {
-    "bg": "Брюксел обещава милиони за Черно море, ще получи ли Бургас спасителен кораб?"
-   },
-   "summary": "Европейската комисия потвърди ангажимента си за мобилизиране на 70 млн.евро за укрепване на морската сигурност и спасителните способности на България и Румъния. Председателят на ЕК Урсула фон дер ...",
-   "url": "https://www.faragency.bg/news/17977716233272/bryuksel-obeshtava-milioni-za-cherno-more-shte-poluchi-li-burgas-spasitelen-korab",
-   "source": "faragency",
-   "published": "2026-12-19T16:00:00Z",
-   "fetched": "2026-12-20T13:58:34Z",
-   "image": "https://www.faragency.bg/pic/posts/2026-12/17977716233272/gals/asdds2.webp",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.-rMV-5vy5O8m7XBNVZoEnw&pid=News",
-   "topics": [
-    "policy",
-    "shipping"
-   ],
-   "places": [
-    "burgas"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "c44acefa01f5",
-   "lang": "ro",
-   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
-   "titles": {
-    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
-   },
-   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
-   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
-   "source": "Libertatea",
-   "published": "2026-12-19T15:47:00Z",
-   "fetched": "2027-01-02T05:43:16Z",
-   "image": "https://images.libertatea.ro/1/7Dmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YjQ4M2NmMDZhZWNlOTZkZWU1ZTZkODEwMmQwNTEwNy5qcGeRkwXNBLDNAqPeAAGhMQQ",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "e234048d7177",
-   "lang": "bg",
-   "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
-   "titles": {
-    "bg": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VQUtWTk1DNzlfMEo1MzExWFVkRVBtaDlXTDZlMTExQ0o5MnM4ZkpCdmt0TzgySXJwQkxvR3o5dHZuYXZBcDR4S3NKVzFQUQ?oc=5",
-   "source": "Флагман.Бг",
-   "published": "2026-12-19T15:32:25Z",
-   "fetched": "2026-12-19T17:37:10Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
    "img_checked": true
   }
  ]

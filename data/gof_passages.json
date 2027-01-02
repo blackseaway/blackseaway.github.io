@@ -7819,6 +7819,19 @@
    "port": null,
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-02T09:38:23Z",
+   "dir": "out",
+   "mmsi": "352003954",
+   "imo": "9248899",
+   "name": "HON FA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
