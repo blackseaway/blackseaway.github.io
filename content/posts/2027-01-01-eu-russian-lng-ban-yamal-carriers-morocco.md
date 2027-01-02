@@ -5,7 +5,6 @@ summary: "The Georgiy Brusilov was expected to bring one of the last Russian car
 author: Black Sea Way newsroom
 image: assets/uploads/2027-01-01-yamal-lng-route-map.jpg
 kind: news
-pin_until: 2027-01-03
 draft: false
 ---
 *Map: Black Sea Way, based on ship-tracking reports by gCaptain and Energy News Beat.*

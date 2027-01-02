@@ -5,7 +5,6 @@ summary: "Fleet Armada was registered near Mumbai in August 2025 as a management
 author: Black Sea Way newsroom
 image: assets/uploads/2027-01-02-fleet-armada-tankers.jpg
 kind: analysis
-pin_until: 2027-01-04
 draft: false
 ---
 *Chart: Black Sea Way, from registered owner dates in the BlackSeaNews Tankers Database.*
