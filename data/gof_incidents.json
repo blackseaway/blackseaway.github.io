@@ -5235,6 +5235,34 @@
    "lat": 59.588,
    "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-538012718-1798876206",
+   "type": "ENTRY_RED",
+   "t": "2027-01-02T07:50:37Z",
+   "mmsi": "538012718",
+   "imo": "9243318",
+   "name": "TRITONEA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.3106,
+   "lat": 59.5256,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273389870-20820",
+   "type": "COURSE_RU",
+   "t": "2027-01-02T07:50:37Z",
+   "mmsi": "273389870",
+   "imo": "9268710",
+   "name": "SPARTA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.538,
+   "lat": 59.9733,
+   "detail": "heading for Ust-Luga",
+   "alert": true
   }
  ]
 }

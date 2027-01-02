@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:46:59Z",
+ "updated": "2027-01-02T07:49:47Z",
  "items": [
   {
    "id": "624c218bdf15",
@@ -346,6 +346,10 @@
     {
      "source": "Mediafax",
      "url": "https://www.mediafax.ro/politic/romania-turcia-bulgaria-si-ucraina-vor-discuta-pe-7-ianuarie-despre-securitatea-la-marea-neagra-23868623"
+    },
+    {
+     "source": "Gândul",
+     "url": "https://www.gandul.ro/actualitate/romania-turcia-bulgaria-si-ucraina-reuniune-la-istanbul-pe-7-ianuarie-securitatea-la-marea-neagra-pe-agenda-discutiilor-21103750"
     }
    ],
    "img_tried": true,
@@ -954,6 +958,28 @@
    "fallback_image": "",
    "topics": [
     "policy",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "36e4b10975cc",
+   "lang": "en",
+   "title": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news",
+   "titles": {
+    "en": "Bulker damaged in drone strike in Black Sea as attacks on shipping mount | Dry bulk shipping news"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnRXNmNCTTZQbEhsWUtrZ3RFejFQM2ZEeHlmRXduRHNaM2NKdVRIRXRQRkIyc3Z4WGoteE1HWVlBcGJ4N2JYZG1LMFVPVnUtYmMyQjlxSjNGemhRNU9wZkFwWlRUT2JRNHRCZGZPU21lTFZNVmM4YWhxZW1pQ3UwZDRkekNjdzFTYzM4MDNJY2JjNjZ2QlhwcVNhNHVmaHBiMWQxLTV1TVZyNUZ4M1FadXF4NzdldFdqUXozZnNPMDY5ZjJh?oc=5",
+   "source": "Shipping Telegraph",
+   "published": "2026-12-30T08:00:00Z",
+   "fetched": "2027-01-02T07:46:14Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
     "shipping"
    ],
    "places": [],
@@ -9830,29 +9856,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c65a0520091c",
-   "lang": "en",
-   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-   "titles": {
-    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
-   },
-   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
-   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
-   "source": "Greater Kashmir",
-   "published": "2026-12-19T19:54:00Z",
-   "fetched": "2027-01-02T05:43:16Z",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
-   "topics": [
-    "attacks",
-    "energy"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   },
   {

@@ -1,175 +1,175 @@
 {
- "updated": "2027-01-02T05:47:48Z",
+ "updated": "2027-01-02T07:50:36Z",
  "source": "Open-Meteo.com",
  "ports": {
   "odesa": {
-   "wave_height": 0.96,
-   "wave_direction": 161,
-   "wave_period": 5.55,
+   "wave_height": 0.94,
+   "wave_direction": 163,
+   "wave_period": 5.5,
    "sea_temp": 5.4,
    "wave_max_24h": 1.2,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 1.16,
-     "gust_max": 17.7,
-     "wind_max": 9.7
+     "gust_max": 18.3,
+     "wind_max": 10.8
     },
     {
      "date": "2027-01-03",
      "wave_max": 1.96,
-     "gust_max": 25.9,
-     "wind_max": 15.2
+     "gust_max": 27.2,
+     "wind_max": 15.9
     },
     {
      "date": "2027-01-04",
      "wave_max": 1.66,
-     "gust_max": 21.8,
-     "wind_max": 12.9
+     "gust_max": 24.1,
+     "wind_max": 13.9
     }
    ],
-   "wind_speed": 4.1,
-   "wind_direction": 188,
-   "wind_gusts": 7.8,
-   "air_temp": 6.6,
-   "gusts_max_24h": 17.7,
-   "updated": "2027-01-02T05:47:00Z"
+   "wind_speed": 7.2,
+   "wind_direction": 199,
+   "wind_gusts": 12.6,
+   "air_temp": 7.2,
+   "gusts_max_24h": 18.3,
+   "updated": "2027-01-02T07:49:48Z"
   },
   "danube": {
-   "wave_height": 1.06,
-   "wave_direction": 155,
-   "wave_period": 5.65,
+   "wave_height": 1.04,
+   "wave_direction": 156,
+   "wave_period": 5.7,
    "sea_temp": 8.4,
    "wave_max_24h": 1.4,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 1.44,
-     "gust_max": 19.6,
-     "wind_max": 17.0
+     "gust_max": 21.6,
+     "wind_max": 16.6
     },
     {
      "date": "2027-01-03",
      "wave_max": 2.22,
-     "gust_max": 32.9,
-     "wind_max": 24.0
+     "gust_max": 32.7,
+     "wind_max": 23.6
     },
     {
      "date": "2027-01-04",
      "wave_max": 1.88,
-     "gust_max": 24.1,
-     "wind_max": 18.0
+     "gust_max": 25.3,
+     "wind_max": 19.0
     }
    ],
-   "wind_speed": 10.5,
-   "wind_direction": 215,
-   "wind_gusts": 15.7,
-   "air_temp": 7.4,
-   "gusts_max_24h": 19.6,
-   "updated": "2027-01-02T05:47:02Z"
+   "wind_speed": 10.9,
+   "wind_direction": 211,
+   "wind_gusts": 14.8,
+   "air_temp": 7.6,
+   "gusts_max_24h": 21.6,
+   "updated": "2027-01-02T07:49:50Z"
   },
   "constanta": {
-   "wave_height": 0.94,
-   "wave_direction": 151,
-   "wave_period": 5.65,
+   "wave_height": 0.96,
+   "wave_direction": 152,
+   "wave_period": 5.75,
    "sea_temp": 7.6,
    "wave_max_24h": 1.5,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 1.52,
-     "gust_max": 24.1,
-     "wind_max": 18.4
+     "gust_max": 25.3,
+     "wind_max": 19.2
     },
     {
      "date": "2027-01-03",
      "wave_max": 2.12,
-     "gust_max": 31.9,
-     "wind_max": 23.4
+     "gust_max": 33.0,
+     "wind_max": 24.2
     },
     {
      "date": "2027-01-04",
      "wave_max": 1.68,
-     "gust_max": 28.4,
-     "wind_max": 20.8
+     "gust_max": 28.2,
+     "wind_max": 20.9
     }
    ],
-   "wind_speed": 3.8,
-   "wind_direction": 240,
-   "wind_gusts": 7.0,
-   "air_temp": 8.4,
-   "gusts_max_24h": 24.1,
-   "updated": "2027-01-02T05:47:04Z"
+   "wind_speed": 2.6,
+   "wind_direction": 207,
+   "wind_gusts": 4.7,
+   "air_temp": 8.5,
+   "gusts_max_24h": 25.3,
+   "updated": "2027-01-02T07:49:52Z"
   },
   "varna": {
-   "wave_height": 0.76,
-   "wave_direction": 147,
-   "wave_period": 5.25,
+   "wave_height": 0.8,
+   "wave_direction": 149,
+   "wave_period": 5.15,
    "sea_temp": 7.2,
    "wave_max_24h": 1.2,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 1.18,
-     "gust_max": 16.1,
-     "wind_max": 11.6
+     "gust_max": 16.3,
+     "wind_max": 12.2
     },
     {
      "date": "2027-01-03",
      "wave_max": 1.54,
-     "gust_max": 25.3,
-     "wind_max": 18.7
+     "gust_max": 27.4,
+     "wind_max": 20.0
     },
     {
      "date": "2027-01-04",
      "wave_max": 1.58,
-     "gust_max": 35.8,
-     "wind_max": 24.9
+     "gust_max": 37.1,
+     "wind_max": 26.5
     }
    ],
-   "wind_speed": 2.7,
-   "wind_direction": 210,
+   "wind_speed": 3.4,
+   "wind_direction": 204,
    "wind_gusts": 5.2,
-   "air_temp": 9.4,
-   "gusts_max_24h": 16.1,
-   "updated": "2027-01-02T05:47:05Z"
+   "air_temp": 9.3,
+   "gusts_max_24h": 16.3,
+   "updated": "2027-01-02T07:49:53Z"
   },
   "burgas": {
-   "wave_height": 0.42,
-   "wave_direction": 130,
-   "wave_period": 5.05,
-   "sea_temp": 8.0,
+   "wave_height": 0.44,
+   "wave_direction": 131,
+   "wave_period": 5.2,
+   "sea_temp": 8.1,
    "wave_max_24h": 0.6,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 0.58,
-     "gust_max": 22.2,
-     "wind_max": 11.2
+     "gust_max": 14.0,
+     "wind_max": 7.2
     },
     {
      "date": "2027-01-03",
      "wave_max": 0.78,
-     "gust_max": 26.8,
-     "wind_max": 13.7
+     "gust_max": 27.4,
+     "wind_max": 14.1
     },
     {
      "date": "2027-01-04",
      "wave_max": 1.08,
-     "gust_max": 23.7,
-     "wind_max": 12.7
+     "gust_max": 25.7,
+     "wind_max": 13.8
     }
    ],
-   "wind_speed": 1.8,
-   "wind_direction": 252,
-   "wind_gusts": 5.2,
-   "air_temp": 12.7,
-   "gusts_max_24h": 22.2,
-   "updated": "2027-01-02T05:47:42Z"
+   "wind_speed": 1.5,
+   "wind_direction": 310,
+   "wind_gusts": 4.1,
+   "air_temp": 10.6,
+   "gusts_max_24h": 14.0,
+   "updated": "2027-01-02T07:50:30Z"
   },
   "bosphorus": {
-   "wave_height": 0.74,
-   "wave_direction": 199,
+   "wave_height": 0.78,
+   "wave_direction": 200,
    "wave_period": 3.65,
    "sea_temp": 9.2,
    "wave_max_24h": 0.8,
@@ -177,65 +177,65 @@
     {
      "date": "2027-01-02",
      "wave_max": 0.8,
-     "gust_max": 30.5,
-     "wind_max": 14.1
+     "gust_max": 30.3,
+     "wind_max": 15.3
     },
     {
      "date": "2027-01-03",
      "wave_max": 0.7,
-     "gust_max": 23.5,
-     "wind_max": 12.0
+     "gust_max": 24.1,
+     "wind_max": 12.4
     },
     {
      "date": "2027-01-04",
      "wave_max": 0.58,
-     "gust_max": 18.5,
-     "wind_max": 8.2
+     "gust_max": 21.4,
+     "wind_max": 10.8
     }
    ],
-   "wind_speed": 11.2,
-   "wind_direction": 203,
-   "wind_gusts": 20.0,
-   "air_temp": 13.0,
-   "gusts_max_24h": 30.5,
-   "updated": "2027-01-02T05:47:44Z"
+   "wind_speed": 13.3,
+   "wind_direction": 207,
+   "wind_gusts": 26.6,
+   "air_temp": 14.8,
+   "gusts_max_24h": 30.3,
+   "updated": "2027-01-02T07:50:32Z"
   },
   "georgia": {
-   "wave_height": 0.3,
+   "wave_height": 0.26,
    "wave_direction": 61,
-   "wave_period": 3.0,
-   "sea_temp": 12.4,
+   "wave_period": 2.95,
+   "sea_temp": 12.5,
    "wave_max_24h": 0.4,
    "days": [
     {
      "date": "2027-01-02",
      "wave_max": 0.36,
-     "gust_max": 12.2,
-     "wind_max": 9.0
+     "gust_max": 11.5,
+     "wind_max": 8.4
     },
     {
      "date": "2027-01-03",
      "wave_max": 0.38,
-     "gust_max": 10.7,
-     "wind_max": 7.9
+     "gust_max": 10.3,
+     "wind_max": 7.3
     },
     {
      "date": "2027-01-04",
      "wave_max": 0.38,
-     "gust_max": 8.2,
-     "wind_max": 5.7
+     "gust_max": 7.4,
+     "wind_max": 5.1
     }
    ],
-   "wind_speed": 5.2,
-   "wind_direction": 59,
-   "wind_gusts": 7.2,
-   "air_temp": 11.4,
-   "gusts_max_24h": 12.2,
-   "updated": "2027-01-02T05:47:45Z"
+   "wind_speed": 6.6,
+   "wind_direction": 38,
+   "wind_gusts": 9.5,
+   "air_temp": 11.5,
+   "gusts_max_24h": 11.5,
+   "updated": "2027-01-02T07:50:34Z"
   },
   "russia": {
-   "wave_height": 0.94,
-   "wave_direction": 171,
+   "wave_height": 0.96,
+   "wave_direction": 170,
    "wave_period": 4.15,
    "sea_temp": 12.0,
    "wave_max_24h": 1.0,
@@ -243,28 +243,28 @@
     {
      "date": "2027-01-02",
      "wave_max": 1.04,
-     "gust_max": 25.9,
-     "wind_max": 14.2
+     "gust_max": 26.6,
+     "wind_max": 14.5
     },
     {
      "date": "2027-01-03",
      "wave_max": 0.94,
-     "gust_max": 21.8,
-     "wind_max": 10.0
+     "gust_max": 22.0,
+     "wind_max": 9.8
     },
     {
      "date": "2027-01-04",
      "wave_max": 0.84,
-     "gust_max": 19.6,
-     "wind_max": 10.4
+     "gust_max": 17.9,
+     "wind_max": 9.3
     }
    ],
-   "wind_speed": 12.0,
-   "wind_direction": 149,
-   "wind_gusts": 22.5,
-   "air_temp": 10.5,
-   "gusts_max_24h": 25.9,
-   "updated": "2027-01-02T05:47:47Z"
+   "wind_speed": 14.1,
+   "wind_direction": 152,
+   "wind_gusts": 25.3,
+   "air_temp": 10.8,
+   "gusts_max_24h": 26.6,
+   "updated": "2027-01-02T07:50:35Z"
   }
  }
 }
