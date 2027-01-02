@@ -1,6 +1,51 @@
 {
- "updated": "2027-01-02T11:29:50Z",
+ "updated": "2027-01-02T15:19:11Z",
  "items": [
+  {
+   "id": "114bb9b47216",
+   "lang": "bg",
+   "title": "Москва: ударен кораб в Черно море и 91 унищожени дрона",
+   "titles": {
+    "bg": "Москва: ударен кораб в Черно море и 91 унищожени дрона"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmRfRmlnaHVIWVdjSmpkY3FkcHR4ZHpCZTJIQjBlUFNFT25FSmNkb0RYak15aUhEUk9NaTNVSU5NYktkaEtlRURoOE1XU09rM2txMWdQaks2S3hGU2RkVU5OLUVRZGxmd3I4OUF1X3BlcmhTNWU3UllKeTVoV25DYXIyMjl2V2lvalBJck5YMlVOWUJoZVRNM09odmZpNVRmc2RwYS1YZlQ5VTZ3eGl1MW9uMkUxT3ZnaUx5Z3liajFjZw?oc=5",
+   "source": "Ruse news",
+   "published": "2027-01-02T12:09:05Z",
+   "fetched": "2027-01-02T15:15:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "3ec9fa7234ed",
+   "lang": "ro",
+   "title": "Atac asupra unei nave în Marea Neagră. Ce susține Ministerul rus al Apărării",
+   "titles": {
+    "ro": "Atac asupra unei nave în Marea Neagră. Ce susține Ministerul rus al Apărării"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0FoLVJtSU1NOXgwY0MtN3hYWHFnLW5qckI2bXdRTUQxcmc0YTJ6aGY4dUxDWk42MmRFekFKUmFJdHFCUFJsM2wwbXlUOExhTmIyZTI3SW5sQThnTm9lWXpOTDhuNVNZcUxXNS0wR3dvaTY2dDJTZl9YMkVxMl9rZ0c3dlFNQ1h4a25jVlpkZWVETVNvMGN4VXJVT28xMURyQlJmSkR0V3A4dTZDVWNNcXl0dThJTFRxNjczZ1FvVQ?oc=5",
+   "source": "CugetLiber.ro",
+   "published": "2027-01-02T11:47:21Z",
+   "fetched": "2027-01-02T15:15:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
   {
    "id": "79b384ba3d96",
    "lang": "en",
@@ -26,24 +71,31 @@
   {
    "id": "53aeb4a13db6",
    "lang": "ro",
-   "title": "Rusia afirmă că forţele sale au lovit o navă cu legături militare în Marea Neagră",
+   "title": "Rusia spune că forţele sale au lovit în Marea Neagră o navă care transporta marfă destinată armatei ucrainene",
    "titles": {
-    "ro": "Rusia afirmă că forţele sale au lovit o navă cu legături militare în Marea Neagră"
+    "ro": "Rusia spune că forţele sale au lovit în Marea Neagră o navă care transporta marfă destinată armatei ucrainene"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0dFMUFqbW9uOEx5UWhIUllERjhsN0dBMV8xSkxMTmtBQXhXN2ZKdTJ4b25JM0xOUE9jNmE2a1haUDFWYW1UNzFacDRaTFA5bjdPeUkzNkQ0Q2JZcXhsNTdnZS1yZlBCT3lRbHJoakYwb0NQY2IxWWdTNVU5NExEZ2UzYmMxNTkybWlZS1lCYUZfRmx4SU9rOGQtX1lHZExSS3lRY0hHU2k2Qk5GMjE1NjhZbHFOeFVhOWNQZmJoVHJPMU55UkFrVGRXNzVIVi1iTk1xNg?oc=5",
-   "source": "News.ro",
+   "summary": "Ministerul Apărării din Rusia a declarat sâmbătă că forţele sale au lovit o navă care transporta marfă destinată armatei ucrainene în Marea Neagră, anunţând totodată sfârşitul unui armistiţiu temporar de Anul Nou.",
+   "url": "https://www.digi24.ro/stiri/externe/rusia-spune-ca-fortele-sale-au-lovit-in-marea-neagra-o-nava-care-transporta-marfa-destinata-armatei-ucrainene-4103197",
+   "source": "Digi24",
    "published": "2027-01-02T10:42:28Z",
    "fetched": "2027-01-02T11:25:39Z",
-   "image": "",
+   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA2JTJGMzExMzEzNV8zMTEz/MTM1X05hdmEtY29tZXJjaWFsYV8uanBn/Jmhhc2g9ZDljYTc2OGIwNmI4YWNlNWU0MzNkMDg3Nzg4MWI5NDk=.jpg",
    "fallback_image": "",
    "topics": [
+    "policy",
     "attacks",
     "shipping"
    ],
    "places": [],
-   "also": [],
-   "img_checked": true
+   "also": [
+    {
+     "source": "News.ro",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0dFMUFqbW9uOEx5UWhIUllERjhsN0dBMV8xSkxMTmtBQXhXN2ZKdTJ4b25JM0xOUE9jNmE2a1haUDFWYW1UNzFacDRaTFA5bjdPeUkzNkQ0Q2JZcXhsNTdnZS1yZlBCT3lRbHJoakYwb0NQY2IxWWdTNVU5NExEZ2UzYmMxNTkybWlZS1lCYUZfRmx4SU9rOGQtX1lHZExSS3lRY0hHU2k2Qk5GMjE1NjhZbHFOeFVhOWNQZmJoVHJPMU55UkFrVGRXNzVIVi1iTk1xNg?oc=5"
+    }
+   ],
+   "img_checked": true,
+   "img_tried": null
   },
   {
    "id": "7cea0f6e3cc4",
@@ -92,6 +144,39 @@
    "img_checked": true
   },
   {
+   "id": "ead105e1c1b7",
+   "lang": "ro",
+   "title": "Rusia a lovit o navă în Marea Neagră, imediat după expirarea armistițiului de Anul Nou",
+   "titles": {
+    "ro": "Rusia a lovit o navă în Marea Neagră, imediat după expirarea armistițiului de Anul Nou"
+   },
+   "summary": "După o pauză de 48 de ore, Ministerul Apărării din Rusia a declarat sâmbătă, 2 ianuarie 2027, că forțele sale au lovit o navă în Marea Neagră. Potrivit părții ruse, vasul transporta marfă destinată ...",
+   "url": "https://www.cotidianul.ro/rusia-a-lovit-o-nava-in-marea-neagra-imediat-dupa-expirarea-armistitiului-de-anul-nou/",
+   "source": "Cotidianul",
+   "published": "2027-01-02T05:16:00Z",
+   "fetched": "2027-01-02T15:15:41Z",
+   "image": "https://www.bing.com/th?id=ONUT.n0i2onOY--tQczoRwJXsNg&pid=News",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.n0i2onOY--tQczoRwJXsNg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [
+    {
+     "source": "Romania TV",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWFFtam8wSVhSaDFGNk1tOE1QbE9wa1k5Rk1aX05IbEtnWGF1U09XbjFJWWVYakxkNVpzWHNrZlI3N25fYldrd012TUlqWkRsTnNnTjd3RFBWTHZNVFZlOFFINFd1QnpjWnN3aEpqUGVJRU1TTDVjdHRLWktHNzBJT190T0RFVFdqdGZ0bEdBeWNJTnZ5b1BMTXhST0Y3c2RUaWVmZkgtNnVCRHQ0T2pVRDFyb0YxYjFla0x6c2hnaThKYlF3bWo4?oc=5"
+    },
+    {
+     "source": "tvrinfo.ro",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMWpCTEJBek8yMTV1NHg3TDlQa2ItODFXOXY2YUhyeG9sOWF6VGdybmpZUmpzajhDTmtxdHpXQXllODcxVF9RZTkxNzhLa3lFOEstVWw5MXJMOWxvX1JsdmVZZ3RpMV9ybmFwNTdialNpY0RNeHVUbzljN18zRmp3YzNKRENqcF9rSFBGeVBkVVdVWUVhU3FQRjhXb0k0UEZVWTBhOGJJNUVVdjlzOUJRYkk2RnZKUDJiUGxPbE90aUlNbENCQ1E?oc=5"
+    }
+   ],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "f1bbe5761ac5",
    "lang": "ro",
    "title": "Rusia anunță că a lovit, în Marea Neagră, o navă care ar fi transportat încărcături militare pentru armata ucraineană",
@@ -111,7 +196,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "ZiarulNational",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGhpeUpwUlpZcGhydkJrbTNSZEpKb24xbmNRZDBTQk52aWZCblpXNzI0Z1AtVGNMYldRNVNIN2VxVFdjNkpYZG1KZHJOMXFUa1lSU3d3WEZJZWJoYm51cDNpcTJBbEVST1B0UzdDSjl3SzRoYnN2eEktT3RIXzRUaXdBVk5pY2ZsTnNiQkJrcmlQZmlGRTRVU0M1TEt0ajR1eVl4R21ld3pUOUFEMV9kcmJDLUxRWUFXbm1DczNLdlNNNjQ?oc=5"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -259,6 +349,27 @@
    "img_checked": true
   },
   {
+   "id": "e46a357fa309",
+   "lang": "bg",
+   "title": "БХК и БАПЧ искат прокуратурата да разследва дали атаките с дронове в Черно море са военни престъпления",
+   "titles": {
+    "bg": "БХК и БАПЧ искат прокуратурата да разследва дали атаките с дронове в Черно море са военни престъпления"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xMEtOZFFwYzVEOWZ0VmlRUjZ3UWd2cnpCOUFSWW15eVJ0SUNpMjlMLUp2SzBiOThDVDNBeGJtSkxvV2xSMlRNd3J0SjJEVVhLZTQ1V2NtcHU?oc=5",
+   "source": "БТА",
+   "published": "2027-01-01T16:22:00Z",
+   "fetched": "2027-01-02T15:15:41Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks"
+   ],
+   "places": [],
+   "also": [],
+   "img_checked": true
+  },
+  {
    "id": "61c8512f1f9b",
    "lang": "bg",
    "title": "Русия удари кораб в Черно море и обяви унищожаването на 91 украински дрона",
@@ -289,6 +400,14 @@
     {
      "source": "www.24chasa.bg",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kTmF3UTEwOTYwRTdFdE5vUXF6R0JHNGc0by1mTHJDQWpEb2VabXJSVWV1V1dCOEtBZWZNTHlLOUxzeHRHcktiTXZDM1RZSFlEakJYV29pWVE4ZVRSaWQ0TDhNMA?oc=5"
+    },
+    {
+     "source": "БТА",
+     "url": "https://www.bta.bg/bg/news/world/1276292-rusiya-saobshti-che-silite-sa-nanesli-udar-po-korab-v-cherno-more-i-sa-unisht"
+    },
+    {
+     "source": "24 Часа",
+     "url": "https://www.24chasa.bg/mezhdunarodni/article/24189067"
     }
    ],
    "img_tried": true,
@@ -546,7 +665,12 @@
     "shipping"
    ],
    "places": [],
-   "also": [],
+   "also": [
+    {
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2027/01/02/turkey-to-host-four-nation-black-sea-security-meeting-with-kyiv-at-table/"
+    }
+   ],
    "img_tried": true,
    "img_checked": true
   },
@@ -683,6 +807,10 @@
     {
      "source": "Jurnalul de Arges",
      "url": "https://jurnaluldearges.ro/reuniune-importanta-privind-securitatea-la-marea-neagra-romania-turcia-bulgaria-si-ucraina-se-intalnesc-la-istanbul-pe-7-ianuarie-485753/"
+    },
+    {
+     "source": "PS News",
+     "url": "https://psnews.ro/romania-turcia-bulgaria-si-ucraina-vor-discuta-in-7-ianuarie-despre-securitatea-la-marea-neagra/"
     }
    ],
    "img_tried": true,
@@ -10312,123 +10440,22 @@
    "img_checked": true
   },
   {
-   "id": "1266556c6d8e",
-   "lang": "bg",
-   "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
-   "titles": {
-    "bg": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия"
-   },
-   "summary": "Спасители откриха още четири тела край южния италиански остров Лампедуза - ден след като гумена лодка с мигранти от Либия се разби в скалите. Има опасения, че още хора може да са в неизвестност в морето. Инцидентът, един от...",
-   "url": "https://www.dnevnik.bg/sviat/2026/12/19/4994059_italiia_produljava_da_otkriva_tela_sled_tejko/?ref=rss",
-   "source": "Дневник",
-   "published": "2026-12-19T19:46:00Z",
-   "fetched": "2026-12-19T20:41:59Z",
-   "image": "https://img.dnevnik.bg/shimg/zx350c_4994056.jpg",
-   "fallback_image": "",
-   "topics": [
-    "shipping"
-   ],
-   "places": [
-    "pivdennyi"
-   ],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "c09c6c6805ed",
-   "lang": "ro",
-   "title": "Negrescu propune o misiune internațională la Marea Neagră: „Apărarea flancului estic înseamnă apărarea întregii Europe”",
-   "titles": {
-    "ro": "Negrescu propune o misiune internațională la Marea Neagră: „Apărarea flancului estic înseamnă apărarea întregii Europe”"
-   },
-   "summary": "Europarlamentarul PSD Victor Negrescu solicită Uniunii Europene și NATO lansarea unei misiuni comune de securitate maritimă la Marea Neagră, după modelul operațiunilor din Marea Baltică și Marea Roșie ...",
-   "url": "https://stirileprotv.ro/stiri/politic/negrescu-propune-o-misiune-internationala-la-marea-neagra-apararea-flancului-estic-inseamna-apararea-intregii-europe.html",
-   "source": "Știrile PRO TV",
-   "published": "2026-12-19T19:27:00Z",
-   "fetched": "2026-12-20T11:39:52Z",
-   "image": "https://stirileprotv.ro/img/2026/01/28/092706/victor-negrescu-europarlamentar-euromania.png?fm=jpg&q=80&fit=crop&crop=1744%2C982%2C31%2C0&watermark=og&w=1280",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.p8zIbYzXE2u9XBfk9IojsA&pid=News",
-   "topics": [
-    "policy"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "586e32484499",
-   "lang": "bg",
-   "title": "Атаките не спират! Нов удар по кораб в Черно море",
-   "titles": {
-    "bg": "Атаките не спират! Нов удар по кораб в Черно море"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03TmR2NlVwNTB6QW1qTnJUU2gyWDZPOVNyR01YLV9BSnhMOHRpRTNsXzM3M05EaXMwWUNFbnBzRzlMamNOOENuWTlHdHJqbmM0OWQzOW9RNGh3d2RLa2xfRUVfckE?oc=5",
-   "source": "bgdnes.bg",
-   "published": "2026-12-19T19:18:30Z",
-   "fetched": "2026-12-20T03:47:39Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "0e678826d165",
+   "id": "c65a0520091c",
    "lang": "en",
-   "title": "Romania blames Russia for Black Sea drone strikes on ships - ABC News & Headlines",
+   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
    "titles": {
-    "en": "Romania blames Russia for Black Sea drone strikes on ships - ABC News & Headlines"
+    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
    },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHhnOFJWYXppOUFQWGt5Rk9tVzE2OUpvSXIwNG02ZjR4LUVlMVcwQl85c085cVo1ekp4aTd3U2xKQWZTcU9ISmZOV2pPQUJyLTV3Wm9DVjhsR3VYeGZZdjg1WkhUSUhyeUxpN2FER2t5aGVHdW5GMzhZVUEwTzRKN25idGZyS2V3QjFEck90dnNuSlRNSlFfOFMwMDZWN2hzOXU0d2RBUjlFcDQ?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "published": "2026-12-19T18:51:13Z",
-   "fetched": "2026-12-20T09:41:59Z",
-   "image": "",
-   "fallback_image": "",
+   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
+   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
+   "source": "Greater Kashmir",
+   "published": "2026-12-19T19:54:00Z",
+   "fetched": "2027-01-02T15:15:41Z",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
    "topics": [
     "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0dGMEszT0pIaFc4Yy16NGlfXzJZeEc4aWFQdWJhQkxyOU5lTTNkRHZSeXhPSmZ5LTJLY0Nsa0Vlb2xlRXZEX0JENXBlTzAweW5sYXdNYW83djc2bU82RDZwMnR4ZUdseXNIdDljU29ZTVJxMlRCZ19OcFJndGF6R0N1akRPT21VU2Z2RkkxbmkxbmF5Z2s2Skg4b3BBSkctTnJWZjk1YWdZck5HeHBRUjBzdk8tTWdfalN6VkxTb2xyeHVSaTQwVWNlVjY2Yk1fb3lROXllVzVvR3gtX0R2MGZ3?oc=5"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "746abf2d394d",
-   "lang": "en",
-   "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-   "titles": {
-    "en": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea"
-   },
-   "summary": "European leaders accuse Moscow of ‘escalation’ after merchant vessels hit on Friday; two people killed in Ukraine’s Zaporizhzhia. What we know on day 1,761 ...",
-   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-   "source": "The Guardian",
-   "published": "2026-12-19T18:27:00Z",
-   "fetched": "2026-12-20T02:47:15Z",
-   "image": "https://i.guim.co.uk/img/media/955582c2e62665838d71cf9bf641df9360e593da/0_0_4955_3964/master/4955.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2c22e4185c527ca13cfa5bdc0b4a8e84",
-   "fallback_image": "",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
+    "energy"
    ],
    "places": [],
    "also": [],

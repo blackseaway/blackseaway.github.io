@@ -5263,6 +5263,48 @@
    "lat": 59.9733,
    "detail": "heading for Ust-Luga",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273293820-1798903142",
+   "type": "ENTRY_RED",
+   "t": "2027-01-02T15:20:00Z",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5602,
+   "lat": 59.5871,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273613220-20820",
+   "type": "COURSE_RU",
+   "t": "2027-01-02T15:20:00Z",
+   "mmsi": "273613220",
+   "imo": "9780940",
+   "name": "ULA",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.9713,
+   "lat": 59.966,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "DARK_VESSEL-273618730-1798889342",
+   "type": "DARK_VESSEL",
+   "t": "2027-01-02T15:20:00Z",
+   "mmsi": "273618730",
+   "imo": "9866380",
+   "name": "OKEANSKY PROSPECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.989,
+   "lat": 59.7188,
+   "detail": "no AIS for 231 min",
+   "alert": true
   }
  ]
 }

@@ -7832,6 +7832,80 @@
    "port": "ust-luga",
    "ig_pi": null,
    "dwt": null
+  },
+  {
+   "t": "2027-01-02T15:19:02Z",
+   "dir": "in",
+   "mmsi": "273293820",
+   "imo": "9240550",
+   "name": "SMP ARKHANGELSK",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-02T15:18:31Z",
+   "dir": "out",
+   "mmsi": "273317640",
+   "imo": "8318130",
+   "name": "BALTIYSK",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T15:19:08Z",
+   "dir": "out",
+   "mmsi": "538011984",
+   "imo": "9625798",
+   "name": "ERSOZ KAYE",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "ust-luga",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T15:19:05Z",
+   "dir": "out",
+   "mmsi": "273357360",
+   "imo": "9497531",
+   "name": "SPASATEL KAREV",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "st-petersburg",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T15:18:57Z",
+   "dir": "out",
+   "mmsi": "247062400",
+   "imo": "9210919",
+   "name": "MARITEA",
+   "score": 15,
+   "tier": "green",
+   "laden": true,
+   "port": "vysotsk",
+   "ig_pi": null,
+   "dwt": null
+  },
+  {
+   "t": "2027-01-02T15:18:55Z",
+   "dir": "out",
+   "mmsi": "352004840",
+   "imo": "9391402",
+   "name": "MESTRAL",
+   "score": 60,
+   "tier": "red",
+   "laden": false,
+   "port": "primorsk",
+   "ig_pi": null,
+   "dwt": null
   }
  ]
 }
