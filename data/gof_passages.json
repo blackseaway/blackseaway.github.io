@@ -7770,6 +7770,24 @@
    "name": "ZEYNEP",
    "score": 15,
    "tier": "green"
+  },
+  {
+   "t": "2027-01-02T05:46:27Z",
+   "dir": "in",
+   "mmsi": "273613220",
+   "imo": "9780940",
+   "name": "ULA",
+   "score": 60,
+   "tier": "red"
+  },
+  {
+   "t": "2027-01-02T05:46:34Z",
+   "dir": "in",
+   "mmsi": "273258030",
+   "imo": "9256054",
+   "name": "NEVSKIY PROSPECT",
+   "score": 60,
+   "tier": "red"
   }
  ]
 }

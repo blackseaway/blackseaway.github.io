@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:29:59Z",
+ "updated": "2027-01-02T05:46:59Z",
  "items": [
   {
    "id": "624c218bdf15",
@@ -342,6 +342,10 @@
     {
      "source": "Libertatea",
      "url": "https://www.libertatea.ro/stiri/comandantii-fortelor-navale-din-bulgaria-romania-turcia-si-ucraina-se-reunesc-la-istanbul-pentru-a-discuta-despre-securitatea-la-marea-neagra-3p7ex90"
+    },
+    {
+     "source": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/romania-turcia-bulgaria-si-ucraina-vor-discuta-pe-7-ianuarie-despre-securitatea-la-marea-neagra-23868623"
     }
    ],
    "img_tried": true,
@@ -556,6 +560,29 @@
    ],
    "places": [],
    "trusted": true,
+   "also": [],
+   "img_checked": true
+  },
+  {
+   "id": "14b9adf353d0",
+   "lang": "en",
+   "title": "Tanker or bulk carrier struck in the Black Sea by...?",
+   "titles": {
+    "en": "Tanker or bulk carrier struck in the Black Sea by...?"
+   },
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUhDR3JFRmpsTXY0Q0gxc1ZDb0g0cS1SRlRCN2I5aXlHRVcySjluOGJYMmROTWRFcE1rWkoxOGZmS0JvQWRqR3hIY1BjMmZrN0gtcjd3M0x2b3hvdGE3Rm16ZVNjcmpocENLbW1wY0ZDcXVwYXY2V1dyZEVCQXlpaXBmMGJBaVhiZElJ?oc=5",
+   "source": "Decrypt",
+   "published": "2026-12-31T08:00:00Z",
+   "fetched": "2027-01-02T05:43:16Z",
+   "image": "",
+   "fallback_image": "",
+   "topics": [
+    "attacks",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
    "also": [],
    "img_checked": true
   },
@@ -8368,6 +8395,30 @@
    "img_checked": true
   },
   {
+   "id": "62561b9b9ba8",
+   "lang": "en",
+   "title": "Germany might board uncooperative ships in Russian shadow fleet crackdown",
+   "titles": {
+    "en": "Germany might board uncooperative ships in Russian shadow fleet crackdown"
+   },
+   "summary": "Germany’s federal interior minister Alexander Dobrindt has not ruled out boarding vessels whose crews refuse to cooperate as part of ...",
+   "url": "https://shippingtelegraph.com/maritime-insurance-news/germany-might-board-uncooperative-ships-in-russian-shadow-fleet-crackdown/",
+   "source": "shippingtelegraph",
+   "published": "2026-12-20T18:01:00Z",
+   "fetched": "2027-01-02T05:43:16Z",
+   "image": "https://shippingtelegraph.com/wp-content/uploads/2026/12/EU-ATALANTA-DECEM-scaled-e1796223020895-1024x443.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.UfTfEzEuyu-9vuAlryiE-w&pid=News",
+   "topics": [
+    "policy",
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "5f09ef81c13e",
    "lang": "bg",
    "title": "Атаките в Черно море. И разликата между Румъния и България",
@@ -9782,6 +9833,29 @@
    "img_checked": true
   },
   {
+   "id": "c65a0520091c",
+   "lang": "en",
+   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+   "titles": {
+    "en": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea"
+   },
+   "summary": "Two Indian seafarers aboard a Panama-flagged oil tanker that came under a drone attack in the Black Sea are safe, and arrangements are being made for their return to India, the Indian Embassy in ...",
+   "url": "https://www.greaterkashmir.com/world/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea-12929599",
+   "source": "Greater Kashmir",
+   "published": "2026-12-19T19:54:00Z",
+   "fetched": "2027-01-02T05:43:16Z",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/05/28/turkey-drones-2026-05-28-21-10-00.png",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.hquCdb8dxUndenNahVxxjw&pid=News",
+   "topics": [
+    "attacks",
+    "energy"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "1266556c6d8e",
    "lang": "bg",
    "title": "Италия продължава да открива тела след тежко корабокрушение на мигранти от Либия",
@@ -10313,6 +10387,30 @@
    "img_checked": true
   },
   {
+   "id": "c44acefa01f5",
+   "lang": "ro",
+   "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”",
+   "titles": {
+    "ro": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești”"
+   },
+   "summary": "Președintele Nicușor Dan, premierul Luca Niculescu, ministrul de Interne Marian Neacșu și ministrul de Externe Dan Neculăescu se numără printre cei care participă astăzi, 19 decembrie, la un briefing ...",
+   "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
+   "source": "Libertatea",
+   "published": "2026-12-19T15:47:00Z",
+   "fetched": "2027-01-02T05:43:16Z",
+   "image": "https://images.libertatea.ro/1/7Dmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YjQ4M2NmMDZhZWNlOTZkZWU1ZTZkODEwMmQwNTEwNy5qcGeRkwXNBLDNAqPeAAGhMQQ",
+   "fallback_image": "http://www.bing.com/th?id=ONUT.SA35H_fi5G-6j7kO787Txg&pid=News",
+   "topics": [
+    "policy",
+    "attacks",
+    "shipping"
+   ],
+   "places": [],
+   "also": [],
+   "img_tried": true,
+   "img_checked": true
+  },
+  {
    "id": "e234048d7177",
    "lang": "bg",
    "title": "Тагарев след ударите по кораби в Черно море: Случайност е, че това не се случи в български води",
@@ -10332,119 +10430,6 @@
    ],
    "places": [],
    "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "380f195938dd",
-   "lang": "ro",
-   "title": "Europarlamentarul PSD Victor Negrescu: E momentul ca UE şi NATO să lanseze o misiune de securitate maritimă la Marea Neagră",
-   "titles": {
-    "ro": "Europarlamentarul PSD Victor Negrescu: E momentul ca UE şi NATO să lanseze o misiune de securitate maritimă la Marea Neagră"
-   },
-   "summary": "Europarlamentarul PSD Victor Negrescu: E momentul ca UE şi NATO să lanseze o misiune de securitate maritimă la Marea Neagră ...",
-   "url": "https://www.stiripesurse.ro/europarlamentarul-psd-victor-negrescu-e-momentul-ca-ue-si-nato-sa-lanseze-o-misiune-de-securitate-maritima-la-marea-neagra_3946134",
-   "source": "Stiri pe surse",
-   "published": "2026-12-19T15:32:00Z",
-   "fetched": "2026-12-20T12:43:15Z",
-   "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMSUyRjExJTJGMjEyNTc4NV8yMTI1/Nzg1X3ZpY3Rvci1uZWdyZXNjdS5qcGcm/aGFzaD05Y2I0ZDE3MjQ3ZjA2NWNlZGRmNTUzMzBmNDRiMDc1Yw==.jpg",
-   "fallback_image": "",
-   "topics": [
-    "policy"
-   ],
-   "places": [],
-   "also": [
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/europarlamentarul-victor-negrescu-e-momentul-ca-ue-si-nato-sa-lanseze-o-misiune-de-securitate-maritima-la-marea-neagra-4088421"
-    },
-    {
-     "source": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/victor-negrescu-cere-o-misiune-de-securitate-maritima-ue-nato-la-marea-neagra-dupa-modelul-din-marea-baltica-si-marea-rosie-vg4sn3n"
-    },
-    {
-     "source": "România Liberă",
-     "url": "https://romanialibera.ro/la-zi/victor-negrescu-cere-o-misiune-de-securitate-maritima-a-ue-si-nato-la-marea-neagra/"
-    },
-    {
-     "source": "Antena 3 CNN",
-     "url": "https://www.antena3.ro/actualitate/europarlamentarul-victor-negrescu-cere-ca-ue-si-nato-sa-lanseze-o-misiune-de-securitate-maritima-la-marea-neagra-815633.html"
-    }
-   ],
-   "img_checked": true
-  },
-  {
-   "id": "07a0f49db55f",
-   "lang": "ro",
-   "title": "Ședință cu Nicușor Dan - MAI anunță că se ia în calcul schimbarea legii după incidentele cu drone din Marea Neagră",
-   "titles": {
-    "ro": "Ședință cu Nicușor Dan - MAI anunță că se ia în calcul schimbarea legii după incidentele cu drone din Marea Neagră"
-   },
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc25tMXBZc3hLQlNzMXhkZnR1bFVuUzRmdHhheEhBeTYxakNrXzdvbS1LaUx1M0RTQVo2LUdHVm5Jb0JYUzh6eWV5Qmx5MlI3RklycnRmaEhoOTJ2d09aUkRPUUZ2MVdFMWVRVFBnbF93ZTdieEF3bVI4ZzF1TXpUV0ozcWNDWl9PcURNQlliZG1Ba1NyT0FhczJzUjFSblVXVHVyN3BYRVZNNGt3d3BXamhZNi1DeWJVNC1EZFFyeUREQ1BuaDFvVTZmNjVNZjQ5cUpJTlNJLTZhSXFkbm1vQ0pR?oc=5",
-   "source": "Stiripesurse",
-   "published": "2026-12-19T15:27:39Z",
-   "fetched": "2026-12-19T16:43:55Z",
-   "image": "",
-   "fallback_image": "",
-   "topics": [
-    "attacks"
-   ],
-   "places": [],
-   "also": [],
-   "img_checked": true
-  },
-  {
-   "id": "646089ca124b",
-   "lang": "ro",
-   "title": "Apelul lui Victor Negrescu după atacurile rusești din Marea Neagră. Ce misiune propune, după modelul din Marea Baltică",
-   "titles": {
-    "ro": "Apelul lui Victor Negrescu după atacurile rusești din Marea Neagră. Ce misiune propune, după modelul din Marea Baltică"
-   },
-   "summary": "Vicepreședintele Parlamentului European, Victor Negrescu, propune lansarea unei misiuni de securitate maritimă la Marea Neagră cu implicarea României, Bulgariei și Turciei, după modelul operațiunilor ...",
-   "url": "https://www.cotidianul.ro/apelul-lui-victor-negrescu-dupa-atacurile-rusesti-din-marea-neagra-ce-misiune-propune-dupa-modelul-din-marea-baltica/",
-   "source": "Cotidianul",
-   "published": "2026-12-19T15:21:00Z",
-   "fetched": "2026-12-20T11:39:52Z",
-   "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.gSsBAoEww1DOJp4KCu5STQ&pid=News",
-   "topics": [
-    "policy",
-    "attacks"
-   ],
-   "places": [
-    "baltic"
-   ],
-   "also": [
-    {
-     "source": "PS News",
-     "url": "https://psnews.ro/victor-negrescu-propune-o-misiune-internationala-la-marea-neagra-inseamna-apararea-intregii-europe/"
-    }
-   ],
-   "img_tried": true,
-   "img_checked": true
-  },
-  {
-   "id": "fba401f36b2e",
-   "lang": "ro",
-   "title": "Nicu Ștefănuță, după atacurile cu drone de la Marea Neagră: „România trebuie să își creeze alianțe de apărare locale europene, mai ales cu Polonia”",
-   "titles": {
-    "ro": "Nicu Ștefănuță, după atacurile cu drone de la Marea Neagră: „România trebuie să își creeze alianțe de apărare locale europene, mai ales cu Polonia”"
-   },
-   "summary": "Europarlamentarul independent Nicu Ștefănuță afirmă, în contextul ultimelor atacuri cu drone asupra unor nave comerciale în apele teritoriale românești ale Mării Negre, că Europa „și mai ales România” ...",
-   "url": "https://ziare.com/nicu-stefanuta/atacuri-drone-marea-neagra-2054720",
-   "source": "Ziare.com",
-   "published": "2026-12-19T15:09:00Z",
-   "fetched": "2026-12-19T23:37:09Z",
-   "image": "https://s1.ziareromania.ro/?mmid=51d7356a61740636af",
-   "fallback_image": "http://www.bing.com/th?id=ONUT.v-qD47LnIf-wjB8RCDH44w&pid=News",
-   "topics": [
-    "policy",
-    "attacks",
-    "shipping"
-   ],
-   "places": [],
-   "also": [],
-   "img_tried": true,
    "img_checked": true
   }
  ]

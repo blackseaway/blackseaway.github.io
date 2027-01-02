@@ -5193,6 +5193,48 @@
    "lat": 59.6243,
    "detail": "no AIS for 358 min",
    "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273613220-1798868787",
+   "type": "ENTRY_RED",
+   "t": "2027-01-02T05:47:50Z",
+   "mmsi": "273613220",
+   "imo": "9780940",
+   "name": "ULA",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.7518,
+   "lat": 59.6094,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~3 h",
+   "alert": true
+  },
+  {
+   "id": "COURSE_RU-273121220-20820",
+   "type": "COURSE_RU",
+   "t": "2027-01-02T05:47:50Z",
+   "mmsi": "273121220",
+   "imo": "9404948",
+   "name": "GRANAT",
+   "score": 60,
+   "tier": "red",
+   "lon": 26.2505,
+   "lat": 59.9551,
+   "detail": "heading for Ust-Luga",
+   "alert": true
+  },
+  {
+   "id": "ENTRY_RED-273258030-1798868794",
+   "type": "ENTRY_RED",
+   "t": "2027-01-02T05:47:50Z",
+   "mmsi": "273258030",
+   "imo": "9256054",
+   "name": "NEVSKIY PROSPECT",
+   "score": 60,
+   "tier": "red",
+   "lon": 23.5883,
+   "lat": 59.588,
+   "detail": "entered the Gulf; ETA Helsinki–Tallinn line ~4 h",
+   "alert": true
   }
  ]
 }
